@@ -40,6 +40,7 @@ dialog#anDlg::backdrop{background:rgba(0,0,0,.6)}
 #anBody{padding:12px 16px 18px;overflow:auto;max-height:calc(88vh - 62px)}
 #anBody .an .pick{display:flex!important;flex-direction:row;justify-content:space-between;align-items:center}#anBody h3{margin:0;font-size:19px}#anBody .sm{margin:2px 0 10px;color:var(--mute);font-size:13px}
 button.it .go{display:block;color:var(--acc);font-size:12px;font-weight:600}
+button.it small.xo{color:light-dark(#7b4bc4,#b99af0);font-weight:600}
 .alts{font-size:12px}.side .sm{margin:0 0 8px;color:var(--mute);font-size:13px}
 .inl{display:none}
 button.it{display:grid;grid-template-columns:1.2em minmax(0,1fr) auto;gap:2px 8px;width:100%;padding:8px 6px;border:0;border-top:1px dashed var(--rule);background:none;color:inherit;font:inherit;font-size:14px;text-align:left;cursor:pointer;border-radius:10px}
@@ -121,7 +122,7 @@ const strip=w=>{const t=w.replace(/^(Seçim|Piyasa|Risk|Güven|Dikkat)\s*:\s*/i,
 const pbar=(v,l)=>v==null||v===""?"":`<div><b>%${esc(String(v).replace(".",","))}</b>${esc(l)}<i><s style="width:${Math.max(0,Math.min(100,num(v)))}%"></s></i></div>`;
 const GRP=[["k-sec","🎯","Seçim"],["k-conf","✅","Güven"],["k-mkt","📈","Oranlar ve modeller"],["k-frm","📊","Form ve istatistik"],["k-sq","🩹","Kadro"],["k-risk","⚠️","Riskler"]];
 const analysis=i=>{const g={};(i.why||[]).forEach(w=>{let c=kind(w).c;if(c==="k-mdl")c="k-mkt";(g[c]=g[c]||[]).push(strip(w))});
- return `<div class="an"><div class="pick"><span>${esc(i.p)}<small>Nesine oranı ${esc(i.o)}${i.score?" · Skor: "+esc(i.score):""}</small></span><b>%${esc(i.pr)}<small>tutma ihtimali</small></b></div><div class="pb">${pbar(i.pm,"Nesine")}${pbar(i.pl,"iddaa·lab")}${pbar(i.pf,"football-charts")}${pbar(i.px,"Dış piyasa")}</div><div class="grid">${GRP.filter(([c])=>g[c]).map(([c,e,t])=>`<section class="grp ${c}"><h4>${e} ${t}</h4><ul>${g[c].map(x=>`<li>${esc(x)}</li>`).join("")}</ul></section>`).join("")}</div>${(i.alt||[]).length?`<p class="alts"><b>Alternatifler:</b> ${i.alt.map(esc).join(" · ")}</p>`:""}</div>`};
+ return `<div class="an"><div class="pick"><span>${esc(i.p)}<small>Nesine oranı ${esc(i.o)}${i.xo?" · Dış ort. "+esc(i.xo):""}${i.xf?" · Adil "+esc(i.xf):""}${i.score?" · Skor: "+esc(i.score):""}</small></span><b>%${esc(i.pr)}<small>tutma ihtimali</small></b></div><div class="pb">${pbar(i.pm,"Nesine")}${pbar(i.pl,"iddaa·lab")}${pbar(i.pf,"football-charts")}${pbar(i.px,"Dış piyasa")}</div><div class="grid">${GRP.filter(([c])=>g[c]).map(([c,e,t])=>`<section class="grp ${c}"><h4>${e} ${t}</h4><ul>${g[c].map(x=>`<li>${esc(x)}</li>`).join("")}</ul></section>`).join("")}</div>${(i.alt||[]).length?`<p class="alts"><b>Alternatifler:</b> ${i.alt.map(esc).join(" · ")}</p>`:""}</div>`};
 let SEL=null;let DATES=[],CUR=null,DAY=null,VOTES=[],UID=null,fb=null,unsub=null,busy=false;
 
 async function loadIndex(){
@@ -147,7 +148,7 @@ function draw(){
  <div class="lay"><div class="cps">${cps.map((c,k)=>{const cs=cpStatus(c),n=cnt(c.id),isMine=mine&&mine.c===c.id;
   return `<article class="cp ${cs}"><header><strong><span class="rank">${k+1}</span>${esc(c.name)}</strong><em class="st ${cs}">${LBL[cs]}</em></header>
   <div class="meta"><span>Oran <b>${esc(c.odd)}</b></span><span>Güven <b>%${esc(c.conf)}</b></span></div>
-  ${(c.items||[]).map(i=>{const key=c.id+"|"+i.id,on=SEL===key;return `<button type="button" class="it ${on?"sel":""}" data-sel="${esc(key)}"><span class="dot ${esc(i.res||"pending")}">${ICO[i.res]||"•"}</span><span>${esc(i.m)}<small>${esc(i.l)} · ${esc(i.t)} · ${esc(i.p)}${i.score?" · "+esc(i.score):""}</small><span class="go">🔍 Detaylı analiz için tıklayın</span></span><span class="o">${esc(i.o)}<small>%${esc(i.pr)}</small></span></button>`}).join("")}
+  ${(c.items||[]).map(i=>{const key=c.id+"|"+i.id,on=SEL===key;return `<button type="button" class="it ${on?"sel":""}" data-sel="${esc(key)}"><span class="dot ${esc(i.res||"pending")}">${ICO[i.res]||"•"}</span><span>${esc(i.m)}<small>${esc(i.l)} · ${esc(i.t)} · ${esc(i.p)}${i.score?" · "+esc(i.score):""}</small><span class="go">🔍 Detaylı analiz için tıklayın</span></span><span class="o">${esc(i.o)}<small>%${esc(i.pr)}</small>${i.xo?`<small class="xo" title="Dış piyasa ortalama oranı (BetExplorer)">Dış ${esc(i.xo)}</small>`:""}${i.xf?`<small class="xo" title="Dış piyasaya göre adil oran">Adil ${esc(i.xf)}</small>`:""}</span></button>`}).join("")}
   <button type="button" class="vote ${isMine?"mine":""}" data-c="${esc(c.id)}" ${!fb||!UID||!open||(mine&&!isMine)?"disabled":""}><span>${isMine?(open?"✓ Oyun burada · ↩ geri al":"✓ Oyun burada"):mine||!open||!fb?"Oy":"🗳 Bu kupona oy ver"}</span><b>${n}</b></button>
   <div class="vbar"><i style="width:${tot?Math.round(n*100/tot):0}%"></i></div></article>`}).join("")}</div>
  </div>`;
