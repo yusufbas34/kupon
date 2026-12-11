@@ -27,8 +27,8 @@
      "pm": 71,
      "pr": 77,
      "px": 70.8,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 0-0, MS 1-1",
      "src": [
       "Nesine bülteni (oranlar, 11 Ara 00:55)",
       "iddaa·lab Dixon-Coles modeli",
@@ -66,7 +66,7 @@
      "pl": 81,
      "pm": 76.3,
      "pr": 78,
-     "res": "pending",
+     "res": "won",
      "src": [
       "Nesine bülteni (11 Ara 10.15)",
       "iddaa·lab (gece taraması)",
@@ -84,13 +84,14 @@
      ],
      "px": 72.6,
      "xo": "1,30",
-     "xf": "1,38"
+     "xf": "1,38",
+     "score": "İY 0-2, MS 0-4"
     }
    ],
    "name": "Kupon 1",
    "note": "",
    "odd": "1,28",
-   "status": "pending"
+   "status": "won"
   },
   {
    "conf": 58,
@@ -154,8 +155,8 @@
      "pm": 71.3,
      "pr": 73,
      "px": 73.4,
-     "res": "pending",
-     "score": "",
+     "res": "lost",
+     "score": "İY 0-0, MS 0-1",
      "src": [
       "Nesine bülteni (oranlar, 11 Ara 00:55)",
       "iddaa·lab Dixon-Coles modeli",
@@ -181,7 +182,7 @@
    "name": "Kupon 2",
    "note": "",
    "odd": "1,30",
-   "status": "pending"
+   "status": "lost"
   },
   {
    "conf": 57,
@@ -204,8 +205,8 @@
      "pm": 75.6,
      "pr": 76,
      "px": 77.1,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 1-2 (maç sürüyor)",
      "src": [
       "Nesine bülteni (oranlar, 11 Ara 00:55)",
       "iddaa·lab Dixon-Coles modeli",
@@ -295,8 +296,8 @@
      "pm": 74,
      "pr": 76,
      "px": 75.4,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 0-3, MS 0-5",
      "src": [
       "Nesine bülteni (oranlar, 11 Ara 00:55)",
       "iddaa·lab Dixon-Coles modeli",
@@ -335,8 +336,8 @@
      "pm": 74.3,
      "pr": 75,
      "px": 74.8,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 0-0, MS 1-1",
      "src": [
       "Nesine bülteni (oranlar, 11 Ara 00:55)",
       "iddaa·lab Dixon-Coles modeli",
@@ -362,7 +363,7 @@
    "name": "Kupon 4",
    "note": "",
    "odd": "1,25",
-   "status": "pending"
+   "status": "won"
   },
   {
    "conf": 56,
@@ -426,8 +427,8 @@
      "pm": 72.5,
      "pr": 73,
      "px": 73.3,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 1-0 (Bolton golünü attı, maç sürüyor)",
      "src": [
       "Nesine bülteni (oranlar, 11 Ara 00:55)",
       "iddaa·lab Dixon-Coles modeli",
