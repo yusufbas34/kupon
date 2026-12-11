@@ -69,7 +69,8 @@
      "res": "pending",
      "src": [
       "Nesine bülteni (11 Ara 10.15)",
-      "iddaa·lab (gece taraması)"
+      "iddaa·lab (gece taraması)",
+      "BetExplorer dış piyasa (11 Ara 13.30, 1 şirket, pay ayıklanmış): %72.6 · ort. oran 1,30"
      ],
      "t": "20:00",
      "why": [
@@ -80,7 +81,10 @@
       "Kadro: Amedspor'da Dia Saba ve Furkan Soyalp cezalı; hücum gücünü azaltabilir, bu yüzden güven yukarı yuvarlanmadı.",
       "Risk: 1. Lig maçları temkinli başlayabiliyor; ilk yarı 1,5 Alt piyasada %64. Erken gol olmazsa maç kilitlenebilir.",
       "Bu maç gece listede yedekti; 5 kupon × 2 maç düzenine geçince onuncu maç olarak eklendi. Diğer maçlar kadar ayrıntılı form analizi yapılmadı."
-     ]
+     ],
+     "px": 72.6,
+     "xo": "1,30",
+     "xf": "1,38"
     }
    ],
    "name": "Kupon 1",
