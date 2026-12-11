@@ -4,7 +4,7 @@
  "attempt": 1,
  "oddsAt": "Nesine 11 Ara 10.15",
  "note": "Yeni düzen: 5 kupon, her kuponda 2 maç (10 farklı maç). İki maçlı kuponlarda her seçim %73–80 olunca kupon oranı 1,23–1,30'da kalıyor, güven %56–60. Art arda 5 basamak geçme ihtimali kabaca %5–6; yine de düşük. Bolton seçiminde oran 1,15'e çıktı.",
- "status": "pending",
+ "status": "skipped",
  "coupons": [
   {
    "conf": 60,

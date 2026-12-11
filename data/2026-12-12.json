@@ -1,0 +1,442 @@
+{
+ "date": "2026-12-12",
+ "n": 1,
+ "attempt": 1,
+ "oddsAt": "Nesine 11 Ara 21.00",
+ "note": "12 Aralık: 10 maçın hepsinde 3 model (Nesine piyasası, iddaa·lab, football-charts) aynı yönde. Hepsi gol sınırı pazarları; taraf (MS) seçimi yok, çünkü hiçbir maçta MS seçimi %70'i geçmedi. Kupon oranları 1,19–1,25; güven %60–66. Villarreal–Vallecano 13 Aralık'a kayabileceği için listeden çıkarıldı.",
+ "status": "pending",
+ "coupons": [
+  {
+   "conf": 66,
+   "id": "d12k1",
+   "items": [
+    {
+     "id": "bvb",
+     "code": 3372687,
+     "m": "B. Dortmund – Augsburg",
+     "l": "Almanya Bundesliga",
+     "t": "17:30",
+     "mbs": 1,
+     "p": "Ev 3,5 Alt",
+     "o": "1,08",
+     "pm": 77.1,
+     "pl": 86.7,
+     "pf": 81.0,
+     "pr": 80,
+     "res": "pending",
+     "score": "",
+     "why": [
+      "Seçim: Dortmund en fazla 3 gol atar. 4 ve üstü atarsa kaybeder.",
+      "Piyasa: Ev 3,5 Alt 1,08 → %77. MS 1,35 favori, 2,5 Üst 1,19.",
+      "iddaa·lab: Dortmund'un beklenen golü 1,95, Augsburg'unki 1,29. Dortmund'un 4+ gol ihtimali %13.",
+      "football-charts: 4+ gol ihtimali %19, yani Alt %81.",
+      "Modeller karşılıklı gol bekliyor (KG Var %64). Augsburg da gol atarsa maç dengelenir; Dortmund'un 4 gole koşması daha zorlaşır.",
+      "Guirassy'nin gol ihtimali %33, Fabio Silva %25. Tek bir oyuncu hat-trick yapmadıkça 4 gol için birden çok golcü gerekir.",
+      "Senaryolar: 1-0, 2-1, 3-1, 3-2 gibi tipik BVB galibiyetlerinin hepsi kazandırır. Sadece 4-0, 4-1, 5-1 gibi farklı skorlar kaybettirir.",
+      "Risk: Augsburg erken gol yiyip dağılırsa Dortmund evinde 4'ü bulabilir (Signal Iduna'da bu skorlar zaman zaman görülür).",
+      "Alternatif: İY 2,5 Alt 1,09 (%80), Toplam 4,5 Alt 1,21 (%75).",
+      "Güven: ortalama %81,6. BVB'nin ev hücumu için %80."
+     ],
+     "alt": [
+      "1. Yarı 2,5 Alt 1,09 (ortalama %80)",
+      "4,5 Alt 1,21 (ortalama %75)",
+      "Deplasman 0,5 Üst 1,17 (ortalama %68)"
+     ],
+     "src": [
+      "Nesine bülteni (oranlar, 11 Ara 21.00)",
+      "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
+      "football-charts.com dc_base modeli (API)"
+     ]
+    },
+    {
+     "id": "kortrijk",
+     "code": 3373099,
+     "m": "Kortrijk – Lommel SK",
+     "l": "Belçika Pro Lig",
+     "t": "18:00",
+     "mbs": 1,
+     "p": "Ev 2,5 Alt",
+     "o": "1,11",
+     "pm": 75.1,
+     "pl": 87.0,
+     "pf": 94.9,
+     "pr": 83,
+     "res": "pending",
+     "score": "",
+     "why": [
+      "Seçim: Kortrijk en fazla 2 gol atar. 3 ve üstü atarsa kaybeder, diğer bütün skorlarda kazanır.",
+      "Piyasa: Ev 2,5 Alt 1,11 → %75. MS oranları 1,93 / 3,21 / 2,70; Kortrijk hafif favori ama ezici değil.",
+      "iddaa·lab: beklenen gol 1,24 – 1,37. Lommel'i biraz daha güçlü görüyor (MS 1 %34, X %27, 2 %40). Kortrijk'in 3+ atma ihtimali %13.",
+      "football-charts: Kortrijk'i daha da zayıf görüyor (Elo 1356'ya 1560). 3+ gol ihtimali %5. Üç model içinde en uç değer bu, o yüzden güveni bir miktar kırdım.",
+      "Lig konumu: model tahminlerinde Kortrijk alt sıralarda, Lommel orta sıralarda. Kortrijk'in maç başına 3 gol bulması nadir.",
+      "Karşılıklı geçmiş: son iki maç 4-2 (Kas 2025, Kortrijk) ve 1-1. 4-2'lik maç tek başına risk sinyali.",
+      "Senaryolar: 0-0, 1-0, 1-1, 2-1, 0-2, 2-2 hepsi kazandırır. Kaybettiren tek yol Kortrijk'in 3 gol bulması, yani 3-0, 3-1, 3-2.",
+      "Risk: Lommel geride kalıp açılırsa ve Kortrijk kontrataklarla 3 gol bulursa. Belçika'da maç sonu gol fırtınası olur, ama ev sahibinin üçüncü golü nadirdir.",
+      "Alternatif kıyas: Lommel 0,5 Üst de %75 ama oran aynı. Ev 2,5 Alt üç modelin en uyumlu olduğu pazar.",
+      "Güven: ortalama %85,7. Football-charts'ın uç değeri ve Kortrijk'in son H2H'deki 4 golü için %83'e çektim."
+     ],
+     "alt": [
+      "Deplasman 0,5 Üst 1,11 (ortalama %75)",
+      "1. Yarı 0,5 Üst 1,13 (ortalama %69)"
+     ],
+     "src": [
+      "Nesine bülteni (oranlar, 11 Ara 21.00)",
+      "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
+      "football-charts.com dc_base modeli (API)"
+     ]
+    }
+   ],
+   "name": "Kupon 1",
+   "note": "",
+   "odd": "1,20",
+   "played": false,
+   "status": "pending"
+  },
+  {
+   "conf": 65,
+   "id": "d12k2",
+   "items": [
+    {
+     "id": "stevenage",
+     "code": 3373019,
+     "m": "Stevenage – Stockport",
+     "l": "İngiltere 1. Lig",
+     "t": "15:30",
+     "mbs": 2,
+     "p": "Dep 2,5 Alt",
+     "o": "1,09",
+     "pm": 73.6,
+     "pl": 89.9,
+     "pf": 89.8,
+     "pr": 82,
+     "res": "pending",
+     "score": "",
+     "why": [
+      "Seçim: Stockport en fazla 2 gol atar.",
+      "Piyasa: Dep 2,5 Alt 1,09 → %74. Stockport MS 1,52 ile net favori; toplam 2,5 Alt/Üst 1,61/1,59 ile dengede.",
+      "iddaa·lab: beklenen gol 1,06 – 1,11, yani denk bir maç görüyor (MS 34/30/36). Stockport'un 3+ gol ihtimali %10.",
+      "football-charts: Stockport 3+ gol %10, yani Alt %90. İki model birebir aynı.",
+      "Stevenage evinde düşük skorlu oynayan, kompakt bir takım. League One'da Lamex'te deplasmanın 3 gol atması zor.",
+      "Senaryolar: 0-1, 0-2, 1-1, 1-2, 2-2 hepsi kazandırır. Sadece Stockport'un 3+ gol atması kaybettirir.",
+      "Piyasa ile modeller arasındaki fark (%74'e %90): bahis şirketleri Stockport'un formuna fazla prim veriyor olabilir. Modeller fikstürden bağımsız güç ölçüyor.",
+      "Risk: MBS 2. İngiltere 3. kademesinde sürpriz 0-3'ler görülür. Stevenage erken kırmızı kart görürse maç açılır.",
+      "Alternatif: 3,5 Alt 1,15 (%79), Ev 1,5 Alt 1,11 (%73).",
+      "Güven: ortalama %84,4. MBS2 ve lig belirsizliği için %82."
+     ],
+     "alt": [
+      "3,5 Alt 1,15 (ortalama %79)",
+      "Ev Sahibi 1,5 Alt 1,11 (ortalama %73)",
+      "1. Yarı 1,5 Alt 1,23 (ortalama %72)"
+     ],
+     "src": [
+      "Nesine bülteni (oranlar, 11 Ara 21.00)",
+      "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
+      "football-charts.com dc_base modeli (API)"
+     ]
+    },
+    {
+     "id": "eyup",
+     "code": 3373294,
+     "m": "Eyüpspor – Galatasaray",
+     "l": "Türkiye Süper Ligi",
+     "t": "19:00",
+     "mbs": 1,
+     "p": "İY 2,5 Alt",
+     "o": "1,10",
+     "pm": 75.8,
+     "pl": 84.8,
+     "pf": 82.6,
+     "pr": 79,
+     "res": "pending",
+     "score": "",
+     "why": [
+      "Seçim: ilk yarıda en fazla 2 gol olur.",
+      "Piyasa: İY 2,5 Alt 1,10 → %76. Maç geneli 2,5 Üst 1,18, yani piyasa bol gol bekliyor; ama ilk yarıda 3 gol nadirdir.",
+      "iddaa·lab: beklenen gol 1,01 – 1,97 (Galatasaray favori, MS 2 %60). İlk yarıda 3+ gol ihtimali %15.",
+      "football-charts: İY 2,5 Alt %83.",
+      "Galatasaray'ın ağırlığı ikinci yarılarda gol bulmak. Eyüpspor ilk yarıyı kapalı oynamaya çalışır.",
+      "Senaryolar: İY 0-0, 0-1, 1-1, 0-2, 1-2 hepsi kazandırır. Sadece ilk yarıda 3+ gol kaybettirir (0-3, 1-2'den sonra bir gol daha vb.).",
+      "Karşılıklı geçmiş: Eyüp–GS maçları golcü geçti (örn. Ara 2024'te 2-2). Bu yüzden maç geneli pazarlarından uzak durup ilk yarıyı seçtim.",
+      "Risk: GS erken 2 gol bulur ve Eyüp yarı sonuna doğru karşılık verirse 2-1 → 3 gol olabilir. Kadro haberleri (sakat/cezalı) maç sabahı kontrol edilmeli.",
+      "Alternatif: 4,5 Alt 1,21 (%76), GS 3,5 Alt 1,30 (%76).",
+      "Güven: ortalama %81,1. GS'nin hücum gücü için %79."
+     ],
+     "alt": [
+      "4,5 Alt 1,21 (ortalama %76)",
+      "Deplasman 3,5 Alt 1,30 (ortalama %76)"
+     ],
+     "src": [
+      "Nesine bülteni (oranlar, 11 Ara 21.00)",
+      "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
+      "football-charts.com dc_base modeli (API)"
+     ]
+    }
+   ],
+   "name": "Kupon 2",
+   "note": "",
+   "odd": "1,20",
+   "played": false,
+   "status": "pending"
+  },
+  {
+   "conf": 64,
+   "id": "d12k3",
+   "items": [
+    {
+     "id": "cadiz",
+     "code": 3374844,
+     "m": "Cadiz – CE Sabadell",
+     "l": "İspanya 2. Lig",
+     "t": "18:15",
+     "mbs": 1,
+     "p": "3,5 Alt",
+     "o": "1,07",
+     "pm": 77.6,
+     "pl": 84.6,
+     "pf": 89.5,
+     "pr": 82,
+     "res": "pending",
+     "score": "",
+     "why": [
+      "Seçim: maçta en fazla 3 gol olur.",
+      "Piyasa: 3,5 Alt 1,07 → %78. 2,5 Alt bile 1,43 ile favori; piyasa net düşük skor bekliyor.",
+      "iddaa·lab: beklenen gol 1,02 – 1,04 (toplam 2,06), 3,5 Alt %85. Kart gibi dengeli bir maç (MS 34/31/35).",
+      "football-charts: 3,5 Alt %89,5.",
+      "İspanya 2. Ligi Avrupa'nın en düşük gol ortalamalı liglerinden biri (maç başı yaklaşık 2,2).",
+      "Model skor dağılımında 1-1, 1-0, 0-1, 0-0 ve 2-1 başı çekiyor; hepsi 3,5 Alt.",
+      "Senaryolar: 4 gol için iki takımın da açılması gerekir, iki tarafın beklenen golü de 1 civarında.",
+      "Risk: Sabadell'in deplasmanda geri düşüp oyunu açması, ya da 2-2'den sonra geç bir gol.",
+      "Alternatif: İY 1,5 Alt 1,17 (%76), Sabadell 1,5 Alt 1,22 (%74).",
+      "Güven: ortalama %83,9; oran düşük olduğu için %82 ile sabit tutuldu."
+     ],
+     "alt": [
+      "1. Yarı 1,5 Alt 1,17 (ortalama %76)",
+      "Deplasman 1,5 Alt 1,22 (ortalama %74)",
+      "Ev Sahibi 1,5 Alt 1,29 (ortalama %71)"
+     ],
+     "src": [
+      "Nesine bülteni (oranlar, 11 Ara 21.00)",
+      "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
+      "football-charts.com dc_base modeli (API)"
+     ]
+    },
+    {
+     "id": "rapid",
+     "code": 3373995,
+     "m": "Rapid Wien – SV Ried",
+     "l": "Avusturya Bundesliga",
+     "t": "21:30",
+     "mbs": 2,
+     "p": "Ev 3,5 Alt",
+     "o": "1,17",
+     "pm": 71.3,
+     "pl": 84.6,
+     "pf": 84.6,
+     "pr": 78,
+     "res": "pending",
+     "score": "",
+     "why": [
+      "Seçim: Rapid Wien en fazla 3 gol atar.",
+      "Piyasa: Ev 3,5 Alt 1,17 → %71. Rapid MS 1,11 ile çok net favori; piyasa farklı bir galibiyeti de fiyatlıyor.",
+      "iddaa·lab: beklenen gol 2,06 – 1,06. Rapid'in 4+ gol ihtimali %15. Scout önerisi: Rapid kazanır (5 bölüm aynı yönde).",
+      "football-charts: Rapid 4+ gol %15, yani Alt %85.",
+      "Piyasa ile modeller arasında 13 puanlık fark var. Piyasa Ried'in zayıflığını daha sert fiyatlıyor; bu farkı riske yazdım.",
+      "Senaryolar: 1-0, 2-0, 2-1, 3-0, 3-1 gibi olası Rapid galibiyetlerinin hepsi kazandırır. Kaybettiren yol 4-0, 4-1 gibi açık bir fark.",
+      "Ercan Kara'nın gol ihtimali %25. Rapid geniş rotasyonlu oynar; skor genelde 2-3 golde kalır.",
+      "Risk: Ried erken açılırsa Allianz Stadion'da 4-0 gelebilir. Kuponun en zayıf halkası bu.",
+      "Alternatif: İY 2,5 Alt 1,08 (%82) daha güvenli ama oran düşük. Ried 1,5 Alt 1,08 (%75).",
+      "Güven: ortalama %80,2. Piyasa farkı ve MBS2 için %78."
+     ],
+     "alt": [
+      "1. Yarı 2,5 Alt 1,08 (ortalama %82)",
+      "4,5 Alt 1,17 (ortalama %77)",
+      "Deplasman 1,5 Alt 1,08 (ortalama %74)"
+     ],
+     "src": [
+      "Nesine bülteni (oranlar, 11 Ara 21.00)",
+      "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
+      "football-charts.com dc_base modeli (API)"
+     ]
+    }
+   ],
+   "name": "Kupon 3",
+   "note": "",
+   "odd": "1,25",
+   "played": false,
+   "status": "pending"
+  },
+  {
+   "conf": 62,
+   "id": "d12k4",
+   "items": [
+    {
+     "id": "paderborn",
+     "code": 3373603,
+     "m": "Paderborn – Elversberg",
+     "l": "Almanya Bundesliga",
+     "t": "17:30",
+     "mbs": 1,
+     "p": "Dep 2,5 Alt",
+     "o": "1,07",
+     "pm": 77.8,
+     "pl": 80.6,
+     "pf": 83.2,
+     "pr": 79,
+     "res": "pending",
+     "score": "",
+     "why": [
+      "Seçim: Elversberg en fazla 2 gol atar.",
+      "Piyasa: Dep 2,5 Alt 1,07 → %78. MS 2,10 / 3,28 / 2,38; dengeli maç.",
+      "iddaa·lab: beklenen gol 1,58 – 1,51. Elversberg'in 3+ gol ihtimali %19. Scout: KG Var (5 bölüm aynı yönde).",
+      "football-charts: Elversberg 3+ gol %17, yani Alt %83.",
+      "Paderborn evinde gol yiyen ama farka gitmeyen bir takım. Deplasmanın 3 gol bulması için tam bir kopuş gerekir.",
+      "Senaryolar: 1-1, 2-2, 1-2, 0-2, 2-1 hepsi kazandırır. Sadece Elversberg'in 3+ gol atması kaybettirir.",
+      "Petkov (%19) Elversberg'in en tehlikeli ismi. Gol yükü dağınık, tek bir golcüye bağlı değil.",
+      "Risk: iki takım da gol yemeye açık (KG Var %63). 2-3, 1-3 gibi bir maç ihtimali az ama var.",
+      "Alternatif: 4,5 Alt 1,10 (%76), İY 0,5 Üst 1,11 (%76).",
+      "Güven: ortalama %80,5. Açık maç ihtimali için %79."
+     ],
+     "alt": [
+      "1. Yarı 0,5 Üst 1,11 (ortalama %76)",
+      "4,5 Alt 1,10 (ortalama %76)",
+      "Ev Sahibi 2,5 Alt 1,11 (ortalama %73)"
+     ],
+     "src": [
+      "Nesine bülteni (oranlar, 11 Ara 21.00)",
+      "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
+      "football-charts.com dc_base modeli (API)"
+     ]
+    },
+    {
+     "id": "hertha",
+     "code": 3372903,
+     "m": "Hertha Berlin – Darmstadt 98",
+     "l": "Almanya Bundesliga 2",
+     "t": "15:00",
+     "mbs": 1,
+     "p": "Ev 3,5 Alt",
+     "o": "1,14",
+     "pm": 73.2,
+     "pl": 84.8,
+     "pf": 85.0,
+     "pr": 79,
+     "res": "pending",
+     "score": "",
+     "why": [
+      "Seçim: Hertha en fazla 3 gol atar.",
+      "Piyasa: Ev 3,5 Alt 1,14 → %73. Hertha MS 1,17 ile güçlü favori.",
+      "iddaa·lab: beklenen gol 2,05 – 1,03. Hertha'nın 4+ gol ihtimali %15. Scout: Hertha kazanır.",
+      "football-charts: 4+ gol %15, yani Alt %85.",
+      "2. Bundesliga'da favoriler genelde 1-2 farkla kazanır; 4 gollük ev skoru az görülür.",
+      "Senaryolar: 2-0, 2-1, 3-1, 1-0, 1-1 hepsi kazandırır. Sadece 4+ Hertha golü kaybettirir.",
+      "Olimpiyat Stadı büyük bir saha; Darmstadt muhtemelen derin savunacak, bu da Hertha'nın pozisyon sayısını sınırlar.",
+      "Risk: Darmstadt 1-0 gerideyken oyunu açarsa geç gollerle 4-1 olabilir.",
+      "Alternatif: İY 2,5 Alt 1,07 (%82), Toplam 4,5 Alt 1,17 (%77).",
+      "Güven: ortalama %81. Piyasa farkı için %79."
+     ],
+     "alt": [
+      "1. Yarı 2,5 Alt 1,07 (ortalama %82)",
+      "4,5 Alt 1,17 (ortalama %77)",
+      "Deplasman 1,5 Alt 1,12 (ortalama %73)"
+     ],
+     "src": [
+      "Nesine bülteni (oranlar, 11 Ara 21.00)",
+      "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
+      "football-charts.com dc_base modeli (API)"
+     ]
+    }
+   ],
+   "name": "Kupon 4",
+   "note": "",
+   "odd": "1,22",
+   "played": false,
+   "status": "pending"
+  },
+  {
+   "conf": 61,
+   "id": "d12k5",
+   "items": [
+    {
+     "id": "nice",
+     "code": 3373923,
+     "m": "Nice – RC Lens",
+     "l": "Fransa Ligue 1",
+     "t": "22:45",
+     "mbs": 1,
+     "p": "Ev 2,5 Alt",
+     "o": "1,09",
+     "pm": 76.6,
+     "pl": 80.5,
+     "pf": 85.3,
+     "pr": 79,
+     "res": "pending",
+     "score": "",
+     "why": [
+      "Seçim: Nice en fazla 2 gol atar.",
+      "Piyasa: Ev 2,5 Alt 1,09 → %77. MS 2,05 / 3,20 / 2,50; dengeli, Lens az farkla favori.",
+      "iddaa·lab: beklenen gol 1,51 – 1,66, Lens hafif üstün (MS 2 %41). Nice'in 3+ gol ihtimali %20.",
+      "football-charts: Nice 3+ gol %15, yani Alt %85.",
+      "Lens Ligue 1'in en derli toplu savunmalarından; deplasmanda 3 gol yemesi nadir.",
+      "Modeller KG Var %65 diyor, yani gol bekleniyor; ama bunun Nice'in 3 golüne dönmesi zor.",
+      "Senaryolar: 1-1, 2-1, 1-2, 0-2, 2-2 kazandırır. Kaybettiren yol 3-1, 3-2 gibi Nice'in 3 gol bulduğu açık bir maç.",
+      "Risk: Wahi'nin (gol ihtimali %35) formu. Akşam maçında Lens erken öne geçerse oyun açılabilir.",
+      "Alternatif: Lens 0,5 Üst 1,09 (%78), İY 0,5 Üst 1,13 (%74).",
+      "Güven: ortalama %80,8. Dengeli maçın gol potansiyeli için %79."
+     ],
+     "alt": [
+      "Deplasman 0,5 Üst 1,09 (ortalama %78)",
+      "1. Yarı 0,5 Üst 1,13 (ortalama %74)"
+     ],
+     "src": [
+      "Nesine bülteni (oranlar, 11 Ara 21.00)",
+      "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
+      "football-charts.com dc_base modeli (API)"
+     ]
+    },
+    {
+     "id": "stuttgart",
+     "code": 3373002,
+     "m": "Stuttgart – Union Berlin",
+     "l": "Almanya Bundesliga",
+     "t": "17:30",
+     "mbs": 1,
+     "p": "Ev 3,5 Alt",
+     "o": "1,10",
+     "pm": 75.6,
+     "pl": 82.0,
+     "pf": 78.4,
+     "pr": 77,
+     "res": "pending",
+     "score": "",
+     "why": [
+      "Seçim: Stuttgart en fazla 3 gol atar.",
+      "Piyasa: Ev 3,5 Alt 1,10 → %76. MS 1,25 ile net favori.",
+      "iddaa·lab: beklenen gol 2,20 – 1,17, Stuttgart'ın 4+ gol ihtimali %18. Scout: Stuttgart kazanır.",
+      "football-charts: 4+ gol %22, yani Alt %78. Kuponların en yüksek ev gol beklentisi bu maçta.",
+      "Union Berlin fiziksel ve derin savunan bir takım; deplasmanda büyük fark yemesi sık değil.",
+      "Senaryolar: 2-0, 2-1, 3-1, 1-1 kazandırır. Kaybettiren yol 4-0, 4-1.",
+      "Demirovic (%35) ve Undav (%27) ikilisi tehlikeli. İkisi birden 2'şer atarsa seçim yatar.",
+      "Risk: Stuttgart evinde hücum gücü yüksek; MHPArena'da 4 gollük maçlar görülür.",
+      "Alternatif: İY 2,5 Alt 1,08 (%80), Toplam 4,5 Alt 1,18 (%74).",
+      "Güven: ortalama %78,7. Ev hücumu için %77; 10 seçimin en zayıfı."
+     ],
+     "alt": [
+      "1. Yarı 2,5 Alt 1,08 (ortalama %80)",
+      "4,5 Alt 1,18 (ortalama %74)",
+      "Deplasman 1,5 Alt 1,21 (ortalama %71)"
+     ],
+     "src": [
+      "Nesine bülteni (oranlar, 11 Ara 21.00)",
+      "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
+      "football-charts.com dc_base modeli (API)"
+     ]
+    }
+   ],
+   "name": "Kupon 5",
+   "note": "",
+   "odd": "1,20",
+   "played": false,
+   "status": "pending"
+  }
+ ]
+}
