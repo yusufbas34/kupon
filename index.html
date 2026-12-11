@@ -8,7 +8,7 @@
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0e1214);--ink:light-dark(#14161a,#e8eef0);--mute:light-dark(#5b6470,#9aa8ad);--rule:light-dark(#e3e6e9,#263033);--card:light-dark(#f5f7f8,#151c1f);--win:light-dark(#0a8a4a,#4fd38c);--winbg:light-dark(#e7f6ee,#12301f);--lose:light-dark(#c0392b,#ff7a6b);--losebg:light-dark(#fbeceb,#33181a);--wait:light-dark(#8a939c,#7d8a90);--acc:light-dark(#1f5fbf,#7fb0ff)}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
-.wrap{max-width:860px;margin:0 auto;padding:20px 14px 60px}
+.wrap{max-width:1240px;margin:0 auto;padding:20px 14px 60px}
 h1{font-size:clamp(26px,6vw,36px);line-height:1.1;margin:0 0 4px}
 .sub{color:var(--mute);margin:0 0 14px;font-size:15px}
 .bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:10px 0 4px}
@@ -19,7 +19,15 @@ h1{font-size:clamp(26px,6vw,36px);line-height:1.1;margin:0 0 4px}
 .head h2{margin:0;font-size:20px}
 .head span{font-size:13px;color:var(--mute)}
 .note{font-size:13px;color:var(--mute);margin:8px 0 0}
-.cps{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin-top:12px}
+.lay{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:18px;margin-top:12px;align-items:start}
+.cps{display:grid;gap:12px}
+.side{position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto;border-radius:16px}
+.side h3{margin:0 0 2px;font-size:20px}.side .sm{margin:0 0 8px;color:var(--mute);font-size:13px}
+.inl{display:none}
+button.it{display:grid;grid-template-columns:1.2em minmax(0,1fr) auto;gap:2px 8px;width:100%;padding:8px 6px;border:0;border-top:1px dashed var(--rule);background:none;color:inherit;font:inherit;font-size:14px;text-align:left;cursor:pointer;border-radius:10px}
+button.it:hover{background:var(--card)}button.it.sel{background:light-dark(#e6effc,#16263a);box-shadow:inset 3px 0 0 var(--acc)}
+button.it small{display:block;color:var(--mute);font-size:13px}button.it .go{display:block;color:var(--acc);font-size:12px;font-weight:600}
+@media(max-width:820px){.lay{grid-template-columns:1fr}.side{display:none}.inl{display:block}}
 .cp{border:1.5px solid var(--rule);border-radius:16px;padding:12px;display:flex;flex-direction:column;gap:6px}
 .cp.won{background:var(--winbg)}.cp.lost{background:var(--losebg)}
 .cp header{display:flex;justify-content:space-between;align-items:center;gap:8px}
@@ -42,7 +50,7 @@ details.it ol{margin:8px 0 4px;padding-left:1.3em;font-size:14px;display:grid;ga
 .vote b{font-size:18px}
 .vbar{height:6px;border-radius:3px;background:var(--rule);overflow:hidden}.vbar i{display:block;height:100%;background:var(--win)}
 .an{margin:8px 0 4px;padding:12px;border-radius:14px;background:light-dark(#f2f6fc,#121b26);border:1px solid light-dark(#d6e2f3,#22344a);display:grid;gap:10px}
-.an .pick{padding:10px 12px;border-radius:12px;background:var(--acc);color:#fff;font-weight:700;font-size:15px}
+.an .pick{padding:10px 12px;border-radius:12px;background:#1f5fbf;color:#fff;font-weight:700;font-size:15px}
 .an .pick small{display:block;font-weight:500;opacity:.9;font-size:13px}
 .pb{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px}
 .pb div{padding:8px 10px;border-radius:10px;background:var(--bg);border:1px solid var(--rule);font-size:12px;color:var(--mute)}
@@ -89,10 +97,10 @@ const cpStatus=c=>{const it=c.items||[];if(it.some(i=>i.res==="lost"))return"los
 
 const KIND=[[/^Seçim/i,"k-sec","🎯","Seçim"],[/^Piyasa|Nesine oran|marjsız/i,"k-mkt","💹","Piyasa"],[/iddaa·lab|football-charts|model/i,"k-mdl","🧮","Model"],[/^Risk|Dikkat/i,"k-risk","⚠️","Risk"],[/^Güven|kontrolü/i,"k-conf","✅","Güven"],[/Kadro|cezal|sakat/i,"k-sq","🩹","Kadro"]];
 const kind=w=>{for(const [re,c,e,t] of KIND)if(re.test(w))return {c,e,t};return {c:"k-frm",e:"📊",t:"Form ve istatistik"}};
-const strip=w=>{const t=w.replace(/^(Seçim|Piyasa|Risk|Güven|Dikkat)\s*:\s*/i,"");return t.charAt(0).toLocaleUpperCase("tr")+t.slice(1)};
+const strip=w=>{const t=w.replace(/^(Seçim|Piyasa|Risk|Güven|Dikkat)\s*:\s*/i,"");return t===w?w:t.charAt(0).toLocaleUpperCase("tr")+t.slice(1)};
 const pbar=(v,l)=>v==null||v===""?"":`<div><b>%${esc(String(v).replace(".",","))}</b>${esc(l)}<i><s style="width:${Math.max(0,Math.min(100,num(v)))}%"></s></i></div>`;
 const analysis=i=>`<div class="an"><div class="pick">${esc(i.p)} · oran ${esc(i.o)}<small>Tutma ihtimali ~%${esc(i.pr)}${i.score?" · Skor: "+esc(i.score):""}</small></div><div class="pb">${pbar(i.pm,"Nesine (marjsız)")}${pbar(i.pl,"iddaa·lab modeli")}${pbar(i.pf,"football-charts")}${pbar(i.px,"Dış piyasa")}</div>${(i.why||[]).map(w=>{const k=kind(w);return `<div class="wc ${k.c}"><em>${k.e}</em><span><b>${k.t}</b>${esc(strip(w))}</span></div>`}).join("")}${(i.alt||[]).length?`<p class="alts"><b>Alternatifler:</b> ${i.alt.map(esc).join(" · ")}</p>`:""}</div>`;
-let DATES=[],CUR=null,DAY=null,VOTES=[],UID=null,fb=null,unsub=null,busy=false;
+let SEL=null;let DATES=[],CUR=null,DAY=null,VOTES=[],UID=null,fb=null,unsub=null,busy=false;
 
 async function loadIndex(){
  try{const r=await fetch("data/index.json",{cache:"no-store"});DATES=((await r.json()).dates||[]).sort()}catch(e){DATES=[]}
@@ -101,7 +109,7 @@ async function loadIndex(){
 async function show(date){
  DAY=date;$("day").value=date;history.replaceState(null,"","#"+date);
  const i=DATES.indexOf(date);$("prev").disabled=!DATES.some(x=>x<date);$("next").disabled=!DATES.some(x=>x>date);
- CUR=null;VOTES=[];draw();
+ CUR=null;VOTES=[];SEL=null;draw();
  if(i<0){$("out").innerHTML=`<div class="empty">${esc(trDate(date))} için kupon yok. Kupon olan günler: ${DATES.length?esc(trDate(DATES[0]))+" – "+esc(trDate(DATES[DATES.length-1])):"henüz yok"}.</div>`;watch(null);return}
  try{const r=await fetch(`data/${date}.json`,{cache:"no-store"});CUR=await r.json()}catch(e){$("out").innerHTML=`<div class="empty">Kuponlar yüklenemedi, sayfayı yenile.</div>`;return}
  if(DAY!==date)return;draw();watch(date);
@@ -114,13 +122,16 @@ function draw(){
  const cnt=id=>V.filter(v=>v.c===id).length;
  const info=!fb?"Oylama bu sayfada henüz açık değil.":!UID?"Oylama bağlanıyor…":!open?"Bu günün oylaması kapandı.":mine?"Oyunu verdin ✓ Değiştirmek için yeşil düğmeye dokunup geri al.":"Bir kupona dokunarak oyunu ver.";
  $("out").innerHTML=`<div class="head"><h2>${esc(r.n)}. basamak · ${esc(trDate(r.date))}</h2><span>${r.oddsAt?"Oranlar: "+esc(r.oddsAt)+" · ":""}🗳 ${tot} oy</span></div>${r.note?`<p class="note">${esc(r.note)}</p>`:""}<p class="note">${esc(info)}</p>
- <div class="cps">${cps.map((c,k)=>{const cs=cpStatus(c),n=cnt(c.id),isMine=mine&&mine.c===c.id;
+ <div class="lay"><div class="cps">${cps.map((c,k)=>{const cs=cpStatus(c),n=cnt(c.id),isMine=mine&&mine.c===c.id;
   return `<article class="cp ${cs}"><header><strong><span class="rank">${k+1}</span>${esc(c.name)}</strong><em class="st ${cs}">${LBL[cs]}</em></header>
   <div class="meta"><span>Oran <b>${esc(c.odd)}</b></span><span>Güven <b>%${esc(c.conf)}</b></span></div>
-  ${(c.items||[]).map(i=>`<details class="it"><summary><span class="dot ${esc(i.res||"pending")}">${ICO[i.res]||"•"}</span><span>${esc(i.m)}<small>${esc(i.l)} · ${esc(i.t)} · ${esc(i.p)}${i.score?" · "+esc(i.score):""}</small><span class="go">Analizi aç ›</span></span><span class="o">${esc(i.o)}<small>%${esc(i.pr)}</small></span></summary>${analysis(i)}</details>`).join("")}
+  ${(c.items||[]).map(i=>{const key=c.id+"|"+i.id,on=SEL===key;return `<button type="button" class="it ${on?"sel":""}" data-sel="${esc(key)}"><span class="dot ${esc(i.res||"pending")}">${ICO[i.res]||"•"}</span><span>${esc(i.m)}<small>${esc(i.l)} · ${esc(i.t)} · ${esc(i.p)}${i.score?" · "+esc(i.score):""}</small><span class="go">${on?"Analiz açık":"Analizi aç ›"}</span></span><span class="o">${esc(i.o)}<small>%${esc(i.pr)}</small></span></button>${on?`<div class="inl">${analysis(i)}</div>`:""}`}).join("")}
   <button type="button" class="vote ${isMine?"mine":""}" data-c="${esc(c.id)}" ${!fb||!UID||!open||(mine&&!isMine)?"disabled":""}><span>${isMine?(open?"✓ Oyun burada · ↩ geri al":"✓ Oyun burada"):mine||!open||!fb?"Oy":"🗳 Bu kupona oy ver"}</span><b>${n}</b></button>
-  <div class="vbar"><i style="width:${tot?Math.round(n*100/tot):0}%"></i></div></article>`}).join("")}</div>`;
+  <div class="vbar"><i style="width:${tot?Math.round(n*100/tot):0}%"></i></div></article>`}).join("")}</div>
+ <aside class="side">${(()=>{const f=findSel(cps);return f?`<h3>${esc(f.i.m)}</h3><p class="sm">${esc(f.i.l)} · ${esc(f.i.t)} · ${esc(f.c.name)}</p>${analysis(f.i)}`:`<div class="empty">Soldan bir maça dokun, analizi burada açılsın.</div>`})()}</aside></div>`;
 }
+const findSel=cps=>{if(!SEL){const c=cps[0],i=c&&(c.items||[])[0];if(i&&matchMedia("(min-width:821px)").matches)SEL=c.id+"|"+i.id}
+ for(const c of cps)for(const i of c.items||[])if(c.id+"|"+i.id===SEL)return {c,i};return null};
 async function watch(date){
  if(unsub){unsub();unsub=null}
  if(!fb||!date)return;
@@ -136,7 +147,7 @@ async function vote(c){
  }catch(e){toast("Oy kaydedilemedi, tekrar dene.")}
  busy=false;
 }
-document.addEventListener("click",e=>{const b=e.target.closest(".vote");if(b&&!b.disabled)vote(b.dataset.c)});
+document.addEventListener("click",e=>{const it=e.target.closest("[data-sel]");if(it){const k=it.dataset.sel;SEL=(SEL===k&&!matchMedia("(min-width:821px)").matches)?null:k;draw();if(matchMedia("(min-width:821px)").matches){const sd=document.querySelector(".side");if(sd)sd.scrollTop=0}return}const b=e.target.closest(".vote");if(b&&!b.disabled)vote(b.dataset.c)});
 $("day").addEventListener("change",e=>{if(e.target.value)show(e.target.value)});
 $("prev").onclick=()=>{const p=DATES.filter(x=>x<DAY).pop();if(p)show(p)};
 $("next").onclick=()=>{const n=DATES.find(x=>x>DAY);if(n)show(n)};
