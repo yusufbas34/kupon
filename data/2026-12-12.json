@@ -1,53 +1,15 @@
 {
  "date": "2026-12-12",
- "n": 1,
+ "n": 2,
  "attempt": 1,
  "oddsAt": "Nesine 11 Ara 21.00",
- "note": "12 Aralık: 10 maçın hepsinde 3 model (Nesine piyasası, iddaa·lab, football-charts) aynı yönde. Hepsi gol sınırı pazarları; taraf (MS) seçimi yok, çünkü hiçbir maçta MS seçimi %70'i geçmedi. Kupon oranları 1,19–1,25; güven %60–66. Villarreal–Vallecano 13 Aralık'a kayabileceği için listeden çıkarıldı.",
+ "note": "12 Aralık (2. sürüm): 117 maçın bütün pazarlarını üç kaynakla taradım: gol alt/üst, İY, KG, MS, ÇŞ, İY/MS, handikap, 'iki yarıda gol' ve korner. İlk sürümdeki 10 seçimin hepsi Alt'tı; bu sürümde 4 Üst/gol, 2 ÇŞ, 1 İY KG Yok, 1 özel pazar ve 2 Alt var. Bu oran aralığında (1,07–1,11) MS, İY/MS, İY 1,5 Üst ve KG Var hiçbir maçta %70'e çıkmıyor. Kornerde ikinci bir kaynak yok, o yüzden kornerler sadece alternatif olarak yazıldı. Kupon oranları 1,17–1,20; güven %59–67.",
  "status": "pending",
  "coupons": [
   {
-   "conf": 66,
+   "conf": 67,
    "id": "d12k1",
    "items": [
-    {
-     "id": "bvb",
-     "code": 3372687,
-     "m": "B. Dortmund – Augsburg",
-     "l": "Almanya Bundesliga",
-     "t": "17:30",
-     "mbs": 1,
-     "p": "Ev 3,5 Alt",
-     "o": "1,08",
-     "pm": 77.1,
-     "pl": 86.7,
-     "pf": 81.0,
-     "pr": 80,
-     "res": "pending",
-     "score": "",
-     "why": [
-      "Seçim: Dortmund en fazla 3 gol atar. 4 ve üstü atarsa kaybeder.",
-      "Piyasa: Ev 3,5 Alt 1,08 → %77. MS 1,35 favori, 2,5 Üst 1,19.",
-      "iddaa·lab: Dortmund'un beklenen golü 1,95, Augsburg'unki 1,29. Dortmund'un 4+ gol ihtimali %13.",
-      "football-charts: 4+ gol ihtimali %19, yani Alt %81.",
-      "Modeller karşılıklı gol bekliyor (KG Var %64). Augsburg da gol atarsa maç dengelenir; Dortmund'un 4 gole koşması daha zorlaşır.",
-      "Guirassy'nin gol ihtimali %33, Fabio Silva %25. Tek bir oyuncu hat-trick yapmadıkça 4 gol için birden çok golcü gerekir.",
-      "Senaryolar: 1-0, 2-1, 3-1, 3-2 gibi tipik BVB galibiyetlerinin hepsi kazandırır. Sadece 4-0, 4-1, 5-1 gibi farklı skorlar kaybettirir.",
-      "Risk: Augsburg erken gol yiyip dağılırsa Dortmund evinde 4'ü bulabilir (Signal Iduna'da bu skorlar zaman zaman görülür).",
-      "Alternatif: İY 2,5 Alt 1,09 (%80), Toplam 4,5 Alt 1,21 (%75).",
-      "Güven: ortalama %81,6. BVB'nin ev hücumu için %80."
-     ],
-     "alt": [
-      "1. Yarı 2,5 Alt 1,09 (ortalama %80)",
-      "4,5 Alt 1,21 (ortalama %75)",
-      "Deplasman 0,5 Üst 1,17 (ortalama %68)"
-     ],
-     "src": [
-      "Nesine bülteni (oranlar, 11 Ara 21.00)",
-      "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
-      "football-charts.com dc_base modeli (API)"
-     ]
-    },
     {
      "id": "kortrijk",
      "code": 3373099,
@@ -55,7 +17,7 @@
      "l": "Belçika Pro Lig",
      "t": "18:00",
      "mbs": 1,
-     "p": "Ev 2,5 Alt",
+     "p": "Kortrijk 2,5 Alt",
      "o": "1,11",
      "pm": 75.1,
      "pl": 87.0,
@@ -76,13 +38,55 @@
       "Güven: ortalama %85,7. Football-charts'ın uç değeri ve Kortrijk'in son H2H'deki 4 golü için %83'e çektim."
      ],
      "alt": [
-      "Deplasman 0,5 Üst 1,11 (ortalama %75)",
-      "1. Yarı 0,5 Üst 1,13 (ortalama %69)"
+      "4,5 Alt 1,05 (ortalama %86)",
+      "Handikaplı Maç Sonucu (-2,0) 2 1,06 (ortalama %84)",
+      "1. Yarı Karşılıklı Gol Yok 1,11 (ortalama %80)",
+      "12,5 Korner Alt/Üst Alt 1,12 (sadece piyasa %72)"
      ],
      "src": [
       "Nesine bülteni (oranlar, 11 Ara 21.00)",
       "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
-      "football-charts.com dc_base modeli (API)"
+      "football-charts.com dc_base modeli (API)",
+      "Bütün pazar taraması: aynı λ değerleriyle İY/2Y ayrı Poisson (İY payı %44)"
+     ]
+    },
+    {
+     "id": "rapid",
+     "code": 3373995,
+     "m": "Rapid Wien – SV Ried",
+     "l": "Avusturya Bundesliga",
+     "t": "21:30",
+     "mbs": 2,
+     "p": "İY 2,5 Alt",
+     "o": "1,08",
+     "pm": 77.2,
+     "pl": 84.0,
+     "pf": 85.1,
+     "pr": 81,
+     "res": "pending",
+     "score": "",
+     "why": [
+      "Seçim: ilk yarıda en fazla 2 gol olur.",
+      "Neden Rapid 3,5 Alt değil: ilk kontrolde onu seçmiştim; ama piyasa farklı bir Rapid galibiyetine daha çok prim veriyor (%71). İY 2,5 Alt'ta üç kaynak da %77–85 aralığında.",
+      "Piyasa: İY 2,5 Alt 1,08 → %77. Maç 2,5 Üst 1,22, yani piyasa maçta gol bekliyor, ilk yarıda 3 gol beklemiyor.",
+      "iddaa·lab: beklenen gol 2,06 – 1,06. İlk yarıya düşen pay 1,4 gol civarı; 3+ ihtimali %16.",
+      "football-charts: İY beklenen gol 1,38 → İY 2,5 Alt %85.",
+      "Taraf: Rapid MS 1,11, ama modeller galibiyete sadece %61–63 veriyor. MS seçimi %70'in altında kaldığı için oynanmadı.",
+      "Senaryolar: İY 0-0, 1-0, 2-0, 1-1, 2-1 hepsi kazandırır. Sadece ilk 45 dakikada 3-0, 2-1+1 gibi patlama kaybettirir.",
+      "Risk: Ried'in erken gol yemesi ve açılması. MBS 2 olduğu için tek oynanamaz.",
+      "Güven: ortalama %82,1, MBS2 için %81."
+     ],
+     "alt": [
+      "Ev Sahibi 3,5 Alt 1,17 (ortalama %80)",
+      "1. Yarı Karşılıklı Gol Yok 1,09 (ortalama %78)",
+      "4,5 Alt 1,17 (ortalama %77)",
+      "En Çok Korner Ev. 1,08 (sadece piyasa %72)"
+     ],
+     "src": [
+      "Nesine bülteni (oranlar, 11 Ara 21.00)",
+      "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
+      "football-charts.com dc_base modeli (API)",
+      "Bütün pazar taraması: aynı λ değerleriyle İY/2Y ayrı Poisson (İY payı %44)"
      ]
     }
    ],
@@ -93,350 +97,7005 @@
    "status": "pending"
   },
   {
-   "conf": 65,
+   "conf": 62,
    "id": "d12k2",
    "items": [
     {
-     "id": "stevenage",
-     "code": 3373019,
-     "m": "Stevenage – Stockport",
-     "l": "İngiltere 1. Lig",
-     "t": "15:30",
-     "mbs": 2,
-     "p": "Dep 2,5 Alt",
-     "o": "1,09",
-     "pm": 73.6,
-     "pl": 89.9,
-     "pf": 89.8,
-     "pr": 82,
+     "id": "bvb",
+     "code": 3372687,
+     "m": "B. Dortmund – Augsburg",
+     "l": "Almanya Bundesliga",
+     "t": "17:30",
+     "mbs": 1,
+     "p": "Augsburg iki yarıda da gol atamaz",
+     "o": "1,07",
+     "pm": 77.8,
+     "pl": 77.8,
+     "pf": 86.6,
+     "pr": 80,
      "res": "pending",
      "score": "",
      "why": [
-      "Seçim: Stockport en fazla 2 gol atar.",
-      "Piyasa: Dep 2,5 Alt 1,09 → %74. Stockport MS 1,52 ile net favori; toplam 2,5 Alt/Üst 1,61/1,59 ile dengede.",
-      "iddaa·lab: beklenen gol 1,06 – 1,11, yani denk bir maç görüyor (MS 34/30/36). Stockport'un 3+ gol ihtimali %10.",
-      "football-charts: Stockport 3+ gol %10, yani Alt %90. İki model birebir aynı.",
-      "Stevenage evinde düşük skorlu oynayan, kompakt bir takım. League One'da Lamex'te deplasmanın 3 gol atması zor.",
-      "Senaryolar: 0-1, 0-2, 1-1, 1-2, 2-2 hepsi kazandırır. Sadece Stockport'un 3+ gol atması kaybettirir.",
-      "Piyasa ile modeller arasındaki fark (%74'e %90): bahis şirketleri Stockport'un formuna fazla prim veriyor olabilir. Modeller fikstürden bağımsız güç ölçüyor.",
-      "Risk: MBS 2. İngiltere 3. kademesinde sürpriz 0-3'ler görülür. Stevenage erken kırmızı kart görürse maç açılır.",
-      "Alternatif: 3,5 Alt 1,15 (%79), Ev 1,5 Alt 1,11 (%73).",
-      "Güven: ortalama %84,4. MBS2 ve lig belirsizliği için %82."
+      "Seçim: Augsburg iki yarının ikisinde birden gol atamaz. Augsburg tek bir yarıda (hatta aynı yarıda 2–3) gol atabilir; ikisinde de atarsa kaybeder.",
+      "Neden Dortmund 3,5 Alt değil: o seçimde football-charts %81, burada %87. Bu pazar Dortmund'un kaç attığından etkilenmiyor, sadece Augsburg'a bağlı.",
+      "Piyasa: 1,07 → %78.",
+      "iddaa·lab: Augsburg beklenen gol 1,29. İY ~0,57, 2Y ~0,72 → iki yarıda da gol %22.",
+      "football-charts: Augsburg beklenen gol 0,92 → iki yarıda da gol sadece %13.",
+      "Signal Iduna'da deplasman takımının her iki yarıda da gol bulması nadirdir. Dortmund ev maçlarında topa sahip olup rakibi az pozisyona mahkûm ediyor.",
+      "Anton Kade'nin gol ihtimali %19; Augsburg'un gol yükü tek oyuncuda.",
+      "Risk: modeller karşılıklı gol bekliyor (KG Var %64). Augsburg 1. yarıda bulup 2. yarıda kontrayla tekrar atarsa yatar.",
+      "Güven: ortalama %80,7 → %80."
      ],
      "alt": [
-      "3,5 Alt 1,15 (ortalama %79)",
-      "Ev Sahibi 1,5 Alt 1,11 (ortalama %73)",
-      "1. Yarı 1,5 Alt 1,23 (ortalama %72)"
+      "Ev Sahibi 3,5 Alt 1,08 (ortalama %82)",
+      "1. Yarı 2,5 Alt 1,09 (ortalama %81)",
+      "1. Yarı Karşılıklı Gol Yok 1,17 (ortalama %75)",
+      "En Çok Korner Ev. 1,06 (sadece piyasa %73)"
      ],
      "src": [
       "Nesine bülteni (oranlar, 11 Ara 21.00)",
       "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
-      "football-charts.com dc_base modeli (API)"
+      "football-charts.com dc_base modeli (API)",
+      "Bütün pazar taraması: aynı λ değerleriyle İY/2Y ayrı Poisson (İY payı %44)"
      ]
     },
     {
-     "id": "eyup",
-     "code": 3373294,
-     "m": "Eyüpspor – Galatasaray",
-     "l": "Türkiye Süper Ligi",
-     "t": "19:00",
+     "id": "mantova",
+     "code": 3373275,
+     "m": "Mantova 1911 – Benevento",
+     "l": "İtalya Serie B",
+     "t": "17:00",
      "mbs": 1,
-     "p": "İY 2,5 Alt",
-     "o": "1,10",
-     "pm": 75.8,
-     "pl": 84.8,
-     "pf": 82.6,
-     "pr": 79,
+     "p": "1,5 Üst",
+     "o": "1,09",
+     "pm": 76.4,
+     "pl": 80.8,
+     "pf": 78.7,
+     "pr": 77,
      "res": "pending",
      "score": "",
      "why": [
-      "Seçim: ilk yarıda en fazla 2 gol olur.",
-      "Piyasa: İY 2,5 Alt 1,10 → %76. Maç geneli 2,5 Üst 1,18, yani piyasa bol gol bekliyor; ama ilk yarıda 3 gol nadirdir.",
-      "iddaa·lab: beklenen gol 1,01 – 1,97 (Galatasaray favori, MS 2 %60). İlk yarıda 3+ gol ihtimali %15.",
-      "football-charts: İY 2,5 Alt %83.",
-      "Galatasaray'ın ağırlığı ikinci yarılarda gol bulmak. Eyüpspor ilk yarıyı kapalı oynamaya çalışır.",
-      "Senaryolar: İY 0-0, 0-1, 1-1, 0-2, 1-2 hepsi kazandırır. Sadece ilk yarıda 3+ gol kaybettirir (0-3, 1-2'den sonra bir gol daha vb.).",
-      "Karşılıklı geçmiş: Eyüp–GS maçları golcü geçti (örn. Ara 2024'te 2-2). Bu yüzden maç geneli pazarlarından uzak durup ilk yarıyı seçtim.",
-      "Risk: GS erken 2 gol bulur ve Eyüp yarı sonuna doğru karşılık verirse 2-1 → 3 gol olabilir. Kadro haberleri (sakat/cezalı) maç sabahı kontrol edilmeli.",
-      "Alternatif: 4,5 Alt 1,21 (%76), GS 3,5 Alt 1,30 (%76).",
-      "Güven: ortalama %81,1. GS'nin hücum gücü için %79."
+      "Seçim: maçta en az 2 gol olur. 0-0, 1-0, 0-1 kaybettirir.",
+      "Piyasa: 1,5 Üst 1,09 → %76. MS 1,94 / 2,98 / 2,86, dengeli.",
+      "iddaa·lab: beklenen gol 1,74 – 1,32 (toplam 3,06) → 1,5 Üst %81.",
+      "football-charts: 1,59 – 1,31 (toplam 2,91) → %79.",
+      "İki tarafın da gol beklentisi 1,3'ün üstünde, KG Var %62. Tek taraflı kapanan bir maç beklenmiyor.",
+      "Mantova'nın gol atma ihtimali %80 (Ev 0,5 Üst); Mantova'nın atamayıp 0-0/0-1 bitmesi gerekir.",
+      "Serie B dikkat: lig ortalaması düşük (2,3 civarı), 0-0'lar diğer liglerden sık. Bu yüzden güveni %78,6'dan %77'ye çektim.",
+      "Alternatif: Mantova gol atar 1,06 (%80) daha güvenli ama oran düşük.",
+      "Güven: %77."
      ],
      "alt": [
-      "4,5 Alt 1,21 (ortalama %76)",
-      "Deplasman 3,5 Alt 1,30 (ortalama %76)"
+      "Ev Sahibi 0,5 Üst 1,06 (ortalama %80)",
+      "Deplasman İki Yarıda da Gol Atamaz 1,06 (ortalama %78)",
+      "1. Yarı Karşılıklı Gol Yok 1,07 (ortalama %77)",
+      "6,5 Korner Alt/Üst Üst 1,05 (sadece piyasa %77)"
      ],
      "src": [
       "Nesine bülteni (oranlar, 11 Ara 21.00)",
       "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
-      "football-charts.com dc_base modeli (API)"
+      "football-charts.com dc_base modeli (API)",
+      "Bütün pazar taraması: aynı λ değerleriyle İY/2Y ayrı Poisson (İY payı %44)"
      ]
     }
    ],
    "name": "Kupon 2",
    "note": "",
-   "odd": "1,20",
-   "played": false,
-   "status": "pending"
-  },
-  {
-   "conf": 64,
-   "id": "d12k3",
-   "items": [
-    {
-     "id": "cadiz",
-     "code": 3374844,
-     "m": "Cadiz – CE Sabadell",
-     "l": "İspanya 2. Lig",
-     "t": "18:15",
-     "mbs": 1,
-     "p": "3,5 Alt",
-     "o": "1,07",
-     "pm": 77.6,
-     "pl": 84.6,
-     "pf": 89.5,
-     "pr": 82,
-     "res": "pending",
-     "score": "",
-     "why": [
-      "Seçim: maçta en fazla 3 gol olur.",
-      "Piyasa: 3,5 Alt 1,07 → %78. 2,5 Alt bile 1,43 ile favori; piyasa net düşük skor bekliyor.",
-      "iddaa·lab: beklenen gol 1,02 – 1,04 (toplam 2,06), 3,5 Alt %85. Kart gibi dengeli bir maç (MS 34/31/35).",
-      "football-charts: 3,5 Alt %89,5.",
-      "İspanya 2. Ligi Avrupa'nın en düşük gol ortalamalı liglerinden biri (maç başı yaklaşık 2,2).",
-      "Model skor dağılımında 1-1, 1-0, 0-1, 0-0 ve 2-1 başı çekiyor; hepsi 3,5 Alt.",
-      "Senaryolar: 4 gol için iki takımın da açılması gerekir, iki tarafın beklenen golü de 1 civarında.",
-      "Risk: Sabadell'in deplasmanda geri düşüp oyunu açması, ya da 2-2'den sonra geç bir gol.",
-      "Alternatif: İY 1,5 Alt 1,17 (%76), Sabadell 1,5 Alt 1,22 (%74).",
-      "Güven: ortalama %83,9; oran düşük olduğu için %82 ile sabit tutuldu."
-     ],
-     "alt": [
-      "1. Yarı 1,5 Alt 1,17 (ortalama %76)",
-      "Deplasman 1,5 Alt 1,22 (ortalama %74)",
-      "Ev Sahibi 1,5 Alt 1,29 (ortalama %71)"
-     ],
-     "src": [
-      "Nesine bülteni (oranlar, 11 Ara 21.00)",
-      "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
-      "football-charts.com dc_base modeli (API)"
-     ]
-    },
-    {
-     "id": "rapid",
-     "code": 3373995,
-     "m": "Rapid Wien – SV Ried",
-     "l": "Avusturya Bundesliga",
-     "t": "21:30",
-     "mbs": 2,
-     "p": "Ev 3,5 Alt",
-     "o": "1,17",
-     "pm": 71.3,
-     "pl": 84.6,
-     "pf": 84.6,
-     "pr": 78,
-     "res": "pending",
-     "score": "",
-     "why": [
-      "Seçim: Rapid Wien en fazla 3 gol atar.",
-      "Piyasa: Ev 3,5 Alt 1,17 → %71. Rapid MS 1,11 ile çok net favori; piyasa farklı bir galibiyeti de fiyatlıyor.",
-      "iddaa·lab: beklenen gol 2,06 – 1,06. Rapid'in 4+ gol ihtimali %15. Scout önerisi: Rapid kazanır (5 bölüm aynı yönde).",
-      "football-charts: Rapid 4+ gol %15, yani Alt %85.",
-      "Piyasa ile modeller arasında 13 puanlık fark var. Piyasa Ried'in zayıflığını daha sert fiyatlıyor; bu farkı riske yazdım.",
-      "Senaryolar: 1-0, 2-0, 2-1, 3-0, 3-1 gibi olası Rapid galibiyetlerinin hepsi kazandırır. Kaybettiren yol 4-0, 4-1 gibi açık bir fark.",
-      "Ercan Kara'nın gol ihtimali %25. Rapid geniş rotasyonlu oynar; skor genelde 2-3 golde kalır.",
-      "Risk: Ried erken açılırsa Allianz Stadion'da 4-0 gelebilir. Kuponun en zayıf halkası bu.",
-      "Alternatif: İY 2,5 Alt 1,08 (%82) daha güvenli ama oran düşük. Ried 1,5 Alt 1,08 (%75).",
-      "Güven: ortalama %80,2. Piyasa farkı ve MBS2 için %78."
-     ],
-     "alt": [
-      "1. Yarı 2,5 Alt 1,08 (ortalama %82)",
-      "4,5 Alt 1,17 (ortalama %77)",
-      "Deplasman 1,5 Alt 1,08 (ortalama %74)"
-     ],
-     "src": [
-      "Nesine bülteni (oranlar, 11 Ara 21.00)",
-      "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
-      "football-charts.com dc_base modeli (API)"
-     ]
-    }
-   ],
-   "name": "Kupon 3",
-   "note": "",
-   "odd": "1,25",
-   "played": false,
-   "status": "pending"
-  },
-  {
-   "conf": 62,
-   "id": "d12k4",
-   "items": [
-    {
-     "id": "paderborn",
-     "code": 3373603,
-     "m": "Paderborn – Elversberg",
-     "l": "Almanya Bundesliga",
-     "t": "17:30",
-     "mbs": 1,
-     "p": "Dep 2,5 Alt",
-     "o": "1,07",
-     "pm": 77.8,
-     "pl": 80.6,
-     "pf": 83.2,
-     "pr": 79,
-     "res": "pending",
-     "score": "",
-     "why": [
-      "Seçim: Elversberg en fazla 2 gol atar.",
-      "Piyasa: Dep 2,5 Alt 1,07 → %78. MS 2,10 / 3,28 / 2,38; dengeli maç.",
-      "iddaa·lab: beklenen gol 1,58 – 1,51. Elversberg'in 3+ gol ihtimali %19. Scout: KG Var (5 bölüm aynı yönde).",
-      "football-charts: Elversberg 3+ gol %17, yani Alt %83.",
-      "Paderborn evinde gol yiyen ama farka gitmeyen bir takım. Deplasmanın 3 gol bulması için tam bir kopuş gerekir.",
-      "Senaryolar: 1-1, 2-2, 1-2, 0-2, 2-1 hepsi kazandırır. Sadece Elversberg'in 3+ gol atması kaybettirir.",
-      "Petkov (%19) Elversberg'in en tehlikeli ismi. Gol yükü dağınık, tek bir golcüye bağlı değil.",
-      "Risk: iki takım da gol yemeye açık (KG Var %63). 2-3, 1-3 gibi bir maç ihtimali az ama var.",
-      "Alternatif: 4,5 Alt 1,10 (%76), İY 0,5 Üst 1,11 (%76).",
-      "Güven: ortalama %80,5. Açık maç ihtimali için %79."
-     ],
-     "alt": [
-      "1. Yarı 0,5 Üst 1,11 (ortalama %76)",
-      "4,5 Alt 1,10 (ortalama %76)",
-      "Ev Sahibi 2,5 Alt 1,11 (ortalama %73)"
-     ],
-     "src": [
-      "Nesine bülteni (oranlar, 11 Ara 21.00)",
-      "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
-      "football-charts.com dc_base modeli (API)"
-     ]
-    },
-    {
-     "id": "hertha",
-     "code": 3372903,
-     "m": "Hertha Berlin – Darmstadt 98",
-     "l": "Almanya Bundesliga 2",
-     "t": "15:00",
-     "mbs": 1,
-     "p": "Ev 3,5 Alt",
-     "o": "1,14",
-     "pm": 73.2,
-     "pl": 84.8,
-     "pf": 85.0,
-     "pr": 79,
-     "res": "pending",
-     "score": "",
-     "why": [
-      "Seçim: Hertha en fazla 3 gol atar.",
-      "Piyasa: Ev 3,5 Alt 1,14 → %73. Hertha MS 1,17 ile güçlü favori.",
-      "iddaa·lab: beklenen gol 2,05 – 1,03. Hertha'nın 4+ gol ihtimali %15. Scout: Hertha kazanır.",
-      "football-charts: 4+ gol %15, yani Alt %85.",
-      "2. Bundesliga'da favoriler genelde 1-2 farkla kazanır; 4 gollük ev skoru az görülür.",
-      "Senaryolar: 2-0, 2-1, 3-1, 1-0, 1-1 hepsi kazandırır. Sadece 4+ Hertha golü kaybettirir.",
-      "Olimpiyat Stadı büyük bir saha; Darmstadt muhtemelen derin savunacak, bu da Hertha'nın pozisyon sayısını sınırlar.",
-      "Risk: Darmstadt 1-0 gerideyken oyunu açarsa geç gollerle 4-1 olabilir.",
-      "Alternatif: İY 2,5 Alt 1,07 (%82), Toplam 4,5 Alt 1,17 (%77).",
-      "Güven: ortalama %81. Piyasa farkı için %79."
-     ],
-     "alt": [
-      "1. Yarı 2,5 Alt 1,07 (ortalama %82)",
-      "4,5 Alt 1,17 (ortalama %77)",
-      "Deplasman 1,5 Alt 1,12 (ortalama %73)"
-     ],
-     "src": [
-      "Nesine bülteni (oranlar, 11 Ara 21.00)",
-      "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
-      "football-charts.com dc_base modeli (API)"
-     ]
-    }
-   ],
-   "name": "Kupon 4",
-   "note": "",
-   "odd": "1,22",
+   "odd": "1,17",
    "played": false,
    "status": "pending"
   },
   {
    "conf": 61,
-   "id": "d12k5",
+   "id": "d12k3",
    "items": [
     {
-     "id": "nice",
+     "id": "preston",
+     "code": 3372870,
+     "m": "Preston – Middlesbrough",
+     "l": "İngiltere Championship",
+     "t": "15:30",
+     "mbs": 1,
+     "p": "İY KG Yok",
+     "o": "1,07",
+     "pm": 77.7,
+     "pl": 82.6,
+     "pf": 81.2,
+     "pr": 80,
+     "res": "pending",
+     "score": "",
+     "why": [
+      "Seçim: ilk yarıda iki takım birden gol atmaz. İY 0-0, 1-0, 0-1, 2-0, 0-2 hepsi kazandırır; sadece İY 1-1, 2-1, 1-2 gibi skorlar kaybettirir.",
+      "Piyasa: 1,07 → %78. Middlesbrough MS 1,29 ile net favori.",
+      "iddaa·lab: beklenen gol 0,92 – 1,67. Preston'ın ilk yarıda gol bulma ihtimali düşük (~%33). İY KG Yok %83.",
+      "football-charts: 1,08 – 1,56 → İY KG Yok %81.",
+      "Scout önerisi: Middlesbrough kazanır. Favori deplasman + zayıf ev hücumu, ilk yarıda iki tarafın da gol atmasını zorlaştırıyor.",
+      "Lankshear (%31) Boro'nun ana golcüsü; Preston'da en yüksek gol ihtimali %8 (Andy Moran).",
+      "Maç geneli 4,5 Alt da %84 ile güçlü, ama oran 1,06; İY KG Yok daha iyi oranla benzer güven veriyor.",
+      "Risk: Championship'te ilk yarı içi 1-1'ler sık; Preston duran toptan gol bulursa.",
+      "Güven: ortalama %80,5 → %80."
+     ],
+     "alt": [
+      "4,5 Alt 1,06 (ortalama %84)",
+      "Ev Sahibi 1,5 Alt 1,11 (ortalama %74)",
+      "2. Yarı Karşılıklı Gol Yok 1,17 (ortalama %74)",
+      "8,5 Korner Alt/Üst Üst 1,09 (sadece piyasa %74)"
+     ],
+     "src": [
+      "Nesine bülteni (oranlar, 11 Ara 21.00)",
+      "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
+      "football-charts.com dc_base modeli (API)",
+      "Bütün pazar taraması: aynı λ değerleriyle İY/2Y ayrı Poisson (İY payı %44)"
+     ]
+    },
+    {
+     "id": "mgladbach",
+     "code": 3372872,
+     "m": "M'gladbach – E. Frankfurt",
+     "l": "Almanya Bundesliga",
+     "t": "20:30",
+     "mbs": 1,
+     "p": "ÇŞ 1-2 (beraberlik olmaz)",
+     "o": "1,11",
+     "pm": 75.0,
+     "pl": 78.5,
+     "pf": 77.5,
+     "pr": 76,
+     "res": "pending",
+     "score": "",
+     "why": [
+      "Seçim: maç berabere bitmez; kim kazanırsa kazansın.",
+      "Piyasa: ÇŞ 1-2 1,11 → %75. 2,5 Üst 1,23, KG Var 1,21: açık maç bekleniyor.",
+      "iddaa·lab: 1,71 – 1,97 → beraberlik %22, 1-2 %78.",
+      "football-charts: 1,70 – 1,73 → 1-2 %78.",
+      "Gollü maçlarda beraberlik ihtimali düşer; beklenen toplam gol 3,4–3,7.",
+      "Frankfurt'ta Ebnoutalib (%38) ve Burkardt (%37), Gladbach'ta Mohya (%26). İki tarafta da golcü var.",
+      "Kaybettiren skorlar 0-0, 1-1, 2-2, 3-3. En olası tek skor 1-1 (%8,5).",
+      "Risk: 1-1'lik dengeli bir maç. Bu yüzden güveni %77'den %76'ya çektim.",
+      "Güven: %76."
+     ],
+     "alt": [
+      "1. Yarı 2,5 Alt 1,07 (ortalama %79)",
+      "1. Yarı 0,5 Üst 1,06 (ortalama %79)",
+      "Handikaplı Maç Sonucu (2,0) 1 1,08 (ortalama %76)",
+      "7,5 Korner Alt/Üst Üst 1,08 (sadece piyasa %75)"
+     ],
+     "src": [
+      "Nesine bülteni (oranlar, 11 Ara 21.00)",
+      "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
+      "football-charts.com dc_base modeli (API)",
+      "Bütün pazar taraması: aynı λ değerleriyle İY/2Y ayrı Poisson (İY payı %44)"
+     ]
+    }
+   ],
+   "name": "Kupon 3",
+   "note": "",
+   "odd": "1,19",
+   "played": false,
+   "status": "pending"
+  },
+  {
+   "conf": 59,
+   "id": "d12k4",
+   "items": [
+    {
+     "id": "cesena",
+     "code": 3373848,
+     "m": "AC Cesena – US Palermo",
+     "l": "İtalya Serie B",
+     "t": "19:15",
+     "mbs": 1,
+     "p": "1,5 Üst",
+     "o": "1,07",
+     "pm": 77.8,
+     "pl": 80.7,
+     "pf": 77.5,
+     "pr": 77,
+     "res": "pending",
+     "score": "",
+     "why": [
+      "Seçim: maçta en az 2 gol olur.",
+      "Piyasa: 1,07 → %78. Palermo MS 1,80 ile favori.",
+      "iddaa·lab: 1,39 – 1,65 (toplam 3,04) → %81.",
+      "football-charts: 1,22 – 1,61 (toplam 2,83) → %78.",
+      "Palermo'nun hücumu ligin iyilerinden; Vavassori (%27), Johnsen (%26), Cesena'da Shpendi (%28). İki tarafta da gol bulan oyuncu var.",
+      "Kaybettiren skorlar 0-0, 1-0, 0-1; modele göre üçünün toplamı %20 civarı.",
+      "Serie B'nin düşük gol ortalaması için %78,6'dan %77'ye çektim.",
+      "Alternatif: İY KG Yok 1,08 (%77), Palermo 2,5 Alt 1,10 (%77).",
+      "Güven: %77."
+     ],
+     "alt": [
+      "Ev Sahibi İki Yarıda da Gol Atamaz 1,05 (ortalama %78)",
+      "1. Yarı Karşılıklı Gol Yok 1,08 (ortalama %77)",
+      "Deplasman 2,5 Alt 1,10 (ortalama %77)",
+      "7,5 Korner Alt/Üst Üst 1,11 (sadece piyasa %72)"
+     ],
+     "src": [
+      "Nesine bülteni (oranlar, 11 Ara 21.00)",
+      "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
+      "football-charts.com dc_base modeli (API)",
+      "Bütün pazar taraması: aynı λ değerleriyle İY/2Y ayrı Poisson (İY payı %44)"
+     ]
+    },
+    {
+     "id": "nicelens",
      "code": 3373923,
      "m": "Nice – RC Lens",
      "l": "Fransa Ligue 1",
      "t": "22:45",
      "mbs": 1,
-     "p": "Ev 2,5 Alt",
+     "p": "Lens gol atar",
      "o": "1,09",
-     "pm": 76.6,
-     "pl": 80.5,
-     "pf": 85.3,
-     "pr": 79,
-     "res": "pending",
-     "score": "",
-     "why": [
-      "Seçim: Nice en fazla 2 gol atar.",
-      "Piyasa: Ev 2,5 Alt 1,09 → %77. MS 2,05 / 3,20 / 2,50; dengeli, Lens az farkla favori.",
-      "iddaa·lab: beklenen gol 1,51 – 1,66, Lens hafif üstün (MS 2 %41). Nice'in 3+ gol ihtimali %20.",
-      "football-charts: Nice 3+ gol %15, yani Alt %85.",
-      "Lens Ligue 1'in en derli toplu savunmalarından; deplasmanda 3 gol yemesi nadir.",
-      "Modeller KG Var %65 diyor, yani gol bekleniyor; ama bunun Nice'in 3 golüne dönmesi zor.",
-      "Senaryolar: 1-1, 2-1, 1-2, 0-2, 2-2 kazandırır. Kaybettiren yol 3-1, 3-2 gibi Nice'in 3 gol bulduğu açık bir maç.",
-      "Risk: Wahi'nin (gol ihtimali %35) formu. Akşam maçında Lens erken öne geçerse oyun açılabilir.",
-      "Alternatif: Lens 0,5 Üst 1,09 (%78), İY 0,5 Üst 1,13 (%74).",
-      "Güven: ortalama %80,8. Dengeli maçın gol potansiyeli için %79."
-     ],
-     "alt": [
-      "Deplasman 0,5 Üst 1,09 (ortalama %78)",
-      "1. Yarı 0,5 Üst 1,13 (ortalama %74)"
-     ],
-     "src": [
-      "Nesine bülteni (oranlar, 11 Ara 21.00)",
-      "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
-      "football-charts.com dc_base modeli (API)"
-     ]
-    },
-    {
-     "id": "stuttgart",
-     "code": 3373002,
-     "m": "Stuttgart – Union Berlin",
-     "l": "Almanya Bundesliga",
-     "t": "17:30",
-     "mbs": 1,
-     "p": "Ev 3,5 Alt",
-     "o": "1,10",
-     "pm": 75.6,
-     "pl": 82.0,
-     "pf": 78.4,
+     "pm": 76.3,
+     "pl": 81.0,
+     "pf": 77.3,
      "pr": 77,
      "res": "pending",
      "score": "",
      "why": [
-      "Seçim: Stuttgart en fazla 3 gol atar.",
-      "Piyasa: Ev 3,5 Alt 1,10 → %76. MS 1,25 ile net favori.",
-      "iddaa·lab: beklenen gol 2,20 – 1,17, Stuttgart'ın 4+ gol ihtimali %18. Scout: Stuttgart kazanır.",
-      "football-charts: 4+ gol %22, yani Alt %78. Kuponların en yüksek ev gol beklentisi bu maçta.",
-      "Union Berlin fiziksel ve derin savunan bir takım; deplasmanda büyük fark yemesi sık değil.",
-      "Senaryolar: 2-0, 2-1, 3-1, 1-1 kazandırır. Kaybettiren yol 4-0, 4-1.",
-      "Demirovic (%35) ve Undav (%27) ikilisi tehlikeli. İkisi birden 2'şer atarsa seçim yatar.",
-      "Risk: Stuttgart evinde hücum gücü yüksek; MHPArena'da 4 gollük maçlar görülür.",
-      "Alternatif: İY 2,5 Alt 1,08 (%80), Toplam 4,5 Alt 1,18 (%74).",
-      "Güven: ortalama %78,7. Ev hücumu için %77; 10 seçimin en zayıfı."
+      "Seçim: Lens en az 1 gol atar.",
+      "Neden Nice 2,5 Alt değil: o seçim de güçlü (%80). Ama bu kuponda Alt dışı pazarlara ağırlık verdim; Lens'in golü üç kaynakta da %76–81.",
+      "Piyasa: 1,09 → %76. Lens MS 2,50, hafif favori.",
+      "iddaa·lab: Lens beklenen gol 1,66 → gol atma %81.",
+      "football-charts: Lens beklenen gol 1,48 → %77.",
+      "Thauvin'in gol ihtimali %28. Modeller KG Var %65 diyor.",
+      "Kaybettiren tek senaryo Lens'in hiç gol atamaması (1-0, 2-0, 0-0).",
+      "Risk: Nice evinde derin oynarsa ve Lens'in kenar oyunu işlemezse.",
+      "Güven: ortalama %78,2 → %77."
      ],
      "alt": [
-      "1. Yarı 2,5 Alt 1,08 (ortalama %80)",
-      "4,5 Alt 1,18 (ortalama %74)",
-      "Deplasman 1,5 Alt 1,21 (ortalama %71)"
+      "Ev Sahibi 2,5 Alt 1,09 (ortalama %81)",
+      "4,5 Alt 1,05 (ortalama %81)",
+      "1. Yarı Karşılıklı Gol Yok 1,11 (ortalama %76)",
+      "7,5 Korner Alt/Üst Üst 1,07 (sadece piyasa %76)"
      ],
      "src": [
       "Nesine bülteni (oranlar, 11 Ara 21.00)",
       "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
-      "football-charts.com dc_base modeli (API)"
+      "football-charts.com dc_base modeli (API)",
+      "Bütün pazar taraması: aynı λ değerleriyle İY/2Y ayrı Poisson (İY payı %44)"
+     ]
+    }
+   ],
+   "name": "Kupon 4",
+   "note": "",
+   "odd": "1,17",
+   "played": false,
+   "status": "pending"
+  },
+  {
+   "conf": 59,
+   "id": "d12k5",
+   "items": [
+    {
+     "id": "juvestabia",
+     "code": 3373596,
+     "m": "Juve Stabia – Padova",
+     "l": "İtalya Serie B",
+     "t": "17:00",
+     "mbs": 1,
+     "p": "Juve Stabia ÇŞ 1-X",
+     "o": "1,08",
+     "pm": 76.8,
+     "pl": 80.7,
+     "pf": 76.2,
+     "pr": 77,
+     "res": "pending",
+     "score": "",
+     "why": [
+      "Seçim: Juve Stabia kaybetmez (galibiyet ya da beraberlik).",
+      "Piyasa: ÇŞ 1-X 1,08 → %77. MS 1,65 / 3,10 / 3,68.",
+      "iddaa·lab: Juve Stabia %57, beraberlik %24 → 1-X %81. Scout: Juve Stabia kazanır.",
+      "football-charts: 1,35 – 0,86 → 1-X %76.",
+      "Padova'nın deplasman gol beklentisi 0,86–0,88; Padova'da en yüksek gol ihtimali %8 (Luca Moro).",
+      "Di Nardo (%39) Juve Stabia'nın golcüsü; ev sahibi gol bulmasa bile 0-0 da kazandırır.",
+      "Bu seçim, Handikap (+1) ev sahibi 1,05 ile aynı sonuç ama oranı daha iyi.",
+      "Risk: Padova'nın tek bir kontrayla 0-1 kazanması. Bu skor model dağılımında %10 civarı.",
+      "Güven: ortalama %77,9 → %77."
+     ],
+     "alt": [
+      "Ev Sahibi 2,5 Alt 1,08 (ortalama %79)",
+      "Handikaplı Maç Sonucu (1,0) 1 1,05 (ortalama %77)",
+      "2. Yarı Karşılıklı Gol Yok 1,11 (ortalama %77)",
+      "7,5 Korner Alt/Üst Üst 1,08 (sadece piyasa %75)"
+     ],
+     "src": [
+      "Nesine bülteni (oranlar, 11 Ara 21.00)",
+      "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
+      "football-charts.com dc_base modeli (API)",
+      "Bütün pazar taraması: aynı λ değerleriyle İY/2Y ayrı Poisson (İY payı %44)"
+     ]
+    },
+    {
+     "id": "pisa",
+     "code": 3372962,
+     "m": "AC Pisa – Ascoli",
+     "l": "İtalya Serie B",
+     "t": "17:00",
+     "mbs": 1,
+     "p": "1,5 Üst",
+     "o": "1,09",
+     "pm": 76.7,
+     "pl": 81.0,
+     "pf": 76.4,
+     "pr": 76,
+     "res": "pending",
+     "score": "",
+     "why": [
+      "Seçim: maçta en az 2 gol olur.",
+      "Piyasa: 1,09 → %77. Pisa MS 1,63 favori.",
+      "iddaa·lab: 1,93 – 1,14 (toplam 3,07) → %81. Scout: Pisa kazanır.",
+      "football-charts: 1,61 – 1,17 (toplam 2,78) → %76.",
+      "Pisa'da Marras ve Pittarello %30'ar gol ihtimalli; ev sahibi hücumu kalabalık.",
+      "Kaybettiren skorlar 1-0, 0-0, 0-1. Pisa'nın 1-0 kazanıp kilitlemesi ana risk.",
+      "Aynı saatte Mantova da 1,5 Üst; iki Serie B maçını ayrı kuponlara koydum.",
+      "Alternatif: İY KG Yok 1,06 (%79), Pisa kaybetmez (Handikap +1) 1,06 (%75).",
+      "Güven: %78,1, Serie B ve 1-0 riski için %76."
+     ],
+     "alt": [
+      "1. Yarı Çifte Şans 1-X 1,05 (ortalama %78)",
+      "1. Yarı Karşılıklı Gol Yok 1,06 (ortalama %78)",
+      "Çifte Şans 1-X 1,08 (ortalama %76)",
+      "7,5 Korner Alt/Üst Üst 1,10 (sadece piyasa %74)"
+     ],
+     "src": [
+      "Nesine bülteni (oranlar, 11 Ara 21.00)",
+      "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
+      "football-charts.com dc_base modeli (API)",
+      "Bütün pazar taraması: aynı λ değerleriyle İY/2Y ayrı Poisson (İY payı %44)"
      ]
     }
    ],
    "name": "Kupon 5",
    "note": "",
-   "odd": "1,20",
+   "odd": "1,18",
    "played": false,
    "status": "pending"
+  }
+ ],
+ "matches": [
+  {
+   "code": 3372823,
+   "m": "Cerezo Osaka – Machida Zelvia",
+   "t": "08:00",
+   "l": "Japonya J Ligi",
+   "mbs": 2,
+   "lam": "1,33 – 1,62",
+   "xg": "0,98 – 1,70",
+   "ms": "24/26/50",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "1,5 Üst",
+     "o": "1,12",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Dep 2,5 Alt",
+     "o": "1,09",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY ÇŞ X-2",
+     "o": "1,05",
+     "pr": 78,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,13",
+     "pr": 72,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,13",
+     "pr": 75,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Dep İki Yarıda da Gol Atamaz",
+     "o": "1,21",
+     "pr": 69,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "11,5 Korner Alt",
+     "o": "1,14",
+     "pr": 71,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 78
+  },
+  {
+   "code": 3372943,
+   "m": "Shimizu – Vissel Kobe",
+   "t": "08:00",
+   "l": "Japonya J Ligi",
+   "mbs": 2,
+   "lam": "0,97 – 1,51",
+   "xg": "0,86 – 1,47",
+   "ms": "26/28/46",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Dep 0,5 Üst",
+     "o": "1,10",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "3,5 Alt",
+     "o": "1,11",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY ÇŞ X-2",
+     "o": "1,07",
+     "pr": 80,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,10",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ X-2",
+     "o": "1,13",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Dep İki Yarıda da Gol Atamaz",
+     "o": "1,13",
+     "pr": 73,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "7,5 Korner Üst",
+     "o": "1,11",
+     "pr": 73,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 80
+  },
+  {
+   "code": 3373134,
+   "m": "Gamba Osaka – Tokyo Verdy",
+   "t": "10:00",
+   "l": "Japonya J Ligi",
+   "mbs": 2,
+   "lam": "1,55 – 0,92",
+   "xg": "1,36 – 0,87",
+   "ms": "52/26/22",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "1,5 Üst",
+     "o": "1,14",
+     "pr": 70,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Ev 2,5 Alt",
+     "o": "1,09",
+     "pr": 80,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY 1,5 Alt",
+     "o": "1,24",
+     "pr": 70,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,11",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-X",
+     "o": "1,07",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev İki Yarıda da Gol Atamaz",
+     "o": "1,21",
+     "pr": 72,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "11,5 Korner Alt",
+     "o": "1,14",
+     "pr": 71,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 80
+  },
+  {
+   "code": 3373348,
+   "m": "Erzurumspor FK – Kasımpaşa",
+   "t": "13:30",
+   "l": "Türkiye Süper Ligi",
+   "mbs": 1,
+   "lam": "1,18 – 1,21",
+   "xg": "1,12 – 1,33",
+   "ms": "38/29/33",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Dep 0,5 Üst",
+     "o": "1,19",
+     "pr": 71,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "3,5 Alt",
+     "o": "1,12",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY ÇŞ X-2",
+     "o": "1,18",
+     "pr": 73,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,12",
+     "pr": 75,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,17",
+     "pr": 72,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev İki Yarıda da Gol Atamaz",
+     "o": "1,09",
+     "pr": 80,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "İY 5,5 Korner Alt",
+     "o": "1,10",
+     "pr": 74,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 80
+  },
+  {
+   "code": 3374487,
+   "m": "Werder Bremen (K) – E. Frankfurt (K)",
+   "t": "14:00",
+   "l": "Almanya Kadınlar Bundesliga",
+   "mbs": 3,
+   "lam": "",
+   "xg": "1,39 – 1,93",
+   "ms": "24/24/53",
+   "picks": [
+    {
+     "c": "Gol Alt",
+     "p": "Ev 1,5 Alt",
+     "o": "1,29",
+     "pr": 61,
+     "n": 2
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY KG Yok",
+     "o": "1,11",
+     "pr": 73,
+     "n": 2
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,23",
+     "pr": 65,
+     "n": 2
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,06",
+     "pr": 77,
+     "n": 2
+    }
+   ],
+   "sel": false,
+   "top": 77
+  },
+  {
+   "code": 3373391,
+   "m": "AC Milan (K) – Fiorentina (K)",
+   "t": "14:30",
+   "l": "İtalya Serie A, Kadınlar",
+   "mbs": 3,
+   "lam": "",
+   "xg": "1,01 – 1,32",
+   "ms": "36/25/39",
+   "picks": [
+    {
+     "c": "İlk yarı",
+     "p": "İY KG Yok",
+     "o": "1,12",
+     "pr": 78,
+     "n": 2
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,27",
+     "pr": 70,
+     "n": 2
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,08",
+     "pr": 73,
+     "n": 2
+    }
+   ],
+   "sel": false,
+   "top": 78
+  },
+  {
+   "code": 3373078,
+   "m": "Braunschweig – Karlsruhe",
+   "t": "15:00",
+   "l": "Almanya Bundesliga 2",
+   "mbs": 1,
+   "lam": "1,79 – 1,38",
+   "xg": "1,63 – 1,40",
+   "ms": "47/25/28",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Dep 0,5 Üst",
+     "o": "1,14",
+     "pr": 74,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "4,5 Alt",
+     "o": "1,05",
+     "pr": 80,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY KG Yok",
+     "o": "1,11",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,23",
+     "pr": 67,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,11",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Dep İki Yarıda da Gol Atamaz",
+     "o": "1,09",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "12,5 Korner Alt",
+     "o": "1,11",
+     "pr": 73,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 80
+  },
+  {
+   "code": 3372903,
+   "m": "Hertha Berlin – Darmstadt 98",
+   "t": "15:00",
+   "l": "Almanya Bundesliga 2",
+   "mbs": 1,
+   "lam": "2,05 – 1,03",
+   "xg": "2,04 – 1,07",
+   "ms": "71/17/12",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Ev 1,5 Üst",
+     "o": "1,16",
+     "pr": 64,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Ev 3,5 Alt",
+     "o": "1,14",
+     "pr": 81,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY 2,5 Alt",
+     "o": "1,07",
+     "pr": 82,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,21",
+     "pr": 69,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "Handikaplı Maç Sonucu (-3,0) 2",
+     "o": "1,17",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Dep Herhangi Bir Yarıyı Kazanır Hayır",
+     "o": "1,14",
+     "pr": 69,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "8,5 Korner Üst",
+     "o": "1,11",
+     "pr": 73,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 82
+  },
+  {
+   "code": 3373337,
+   "m": "Holstein Kiel – Hannover 96",
+   "t": "15:00",
+   "l": "Almanya Bundesliga 2",
+   "mbs": 1,
+   "lam": "1,33 – 1,27",
+   "xg": "1,36 – 1,16",
+   "ms": "38/27/35",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Ev 0,5 Üst",
+     "o": "1,08",
+     "pr": 75,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "3,5 Alt",
+     "o": "1,28",
+     "pr": 71,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY KG Yok",
+     "o": "1,10",
+     "pr": 80,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,21",
+     "pr": 72,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,14",
+     "pr": 73,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Dep İki Yarıda da Gol Atamaz",
+     "o": "1,12",
+     "pr": 78,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "İY 6,5 Korner Alt",
+     "o": "1,14",
+     "pr": 71,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 80
+  },
+  {
+   "code": 3372898,
+   "m": "Burton Albion – Reading",
+   "t": "15:30",
+   "l": "İngiltere 1. Lig",
+   "mbs": 2,
+   "lam": "1,33 – 1,37",
+   "xg": "1,24 – 1,45",
+   "ms": "20/23/57",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Ev 0,5 Üst",
+     "o": "1,26",
+     "pr": 69,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Dep 2,5 Alt",
+     "o": "1,19",
+     "pr": 78,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY 0,5 Üst",
+     "o": "1,11",
+     "pr": 70,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,14",
+     "pr": 71,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "Handikaplı Maç Sonucu (2,0) 1",
+     "o": "1,22",
+     "pr": 75,
+     "n": 3
+    }
+   ],
+   "sel": false,
+   "top": 78
+  },
+  {
+   "code": 3373311,
+   "m": "Chesterfield – Grimsby Town",
+   "t": "15:30",
+   "l": "İngiltere 2. Lig",
+   "mbs": 2,
+   "lam": "1,49 – 1,25",
+   "xg": "1,71 – 1,28",
+   "ms": "49/26/26",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Dep 0,5 Üst",
+     "o": "1,14",
+     "pr": 71,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Ev 2,5 Alt",
+     "o": "1,12",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY KG Yok",
+     "o": "1,07",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,19",
+     "pr": 69,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,09",
+     "pr": 75,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev İki Yarıda da Gol Atamaz",
+     "o": "1,24",
+     "pr": 68,
+     "n": 3
+    }
+   ],
+   "sel": false,
+   "top": 77
+  },
+  {
+   "code": 3372870,
+   "m": "Preston – Middlesbrough",
+   "t": "15:30",
+   "l": "İngiltere Championship",
+   "mbs": 1,
+   "lam": "0,92 – 1,67",
+   "xg": "1,08 – 1,56",
+   "ms": "15/20/65",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Dep 1,5 Üst",
+     "o": "1,30",
+     "pr": 53,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "4,5 Alt",
+     "o": "1,06",
+     "pr": 84,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY KG Yok",
+     "o": "1,07",
+     "pr": 80,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,17",
+     "pr": 74,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "Maç Sonucu 2",
+     "o": "1,29",
+     "pr": 56,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Dep Herhangi Bir Yarıyı Kazanır Evet",
+     "o": "1,11",
+     "pr": 68,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "8,5 Korner Üst",
+     "o": "1,09",
+     "pr": 74,
+     "n": 1
+    }
+   ],
+   "sel": true,
+   "top": 84
+  },
+  {
+   "code": 3372929,
+   "m": "QPR – Watford",
+   "t": "15:30",
+   "l": "İngiltere Championship",
+   "mbs": 1,
+   "lam": "1,69 – 1,06",
+   "xg": "1,54 – 0,99",
+   "ms": "62/22/16",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "1,5 Üst",
+     "o": "1,05",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Ev 2,5 Alt",
+     "o": "1,26",
+     "pr": 74,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY KG Yok",
+     "o": "1,05",
+     "pr": 81,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,14",
+     "pr": 74,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "Maç Sonucu 1",
+     "o": "1,34",
+     "pr": 55,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev Herhangi Bir Yarıyı Kazanır Evet",
+     "o": "1,14",
+     "pr": 67,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "7,5 Korner Üst",
+     "o": "1,07",
+     "pr": 75,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 81
+  },
+  {
+   "code": 3373019,
+   "m": "Stevenage – Stockport",
+   "t": "15:30",
+   "l": "İngiltere 1. Lig",
+   "mbs": 2,
+   "lam": "1,06 – 1,11",
+   "xg": "0,96 – 1,11",
+   "ms": "21/26/53",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "1,5 Üst",
+     "o": "1,10",
+     "pr": 66,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Dep 2,5 Alt",
+     "o": "1,09",
+     "pr": 84,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY 1,5 Alt",
+     "o": "1,23",
+     "pr": 72,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,10",
+     "pr": 78,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "Handikaplı Maç Sonucu (2,0) 1",
+     "o": "1,14",
+     "pr": 79,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Dep İki Yarıda da Gol Atamaz",
+     "o": "1,20",
+     "pr": 77,
+     "n": 3
+    }
+   ],
+   "sel": false,
+   "top": 84
+  },
+  {
+   "code": 3372956,
+   "m": "Stoke City – W. Bromwich",
+   "t": "15:30",
+   "l": "İngiltere Championship",
+   "mbs": 1,
+   "lam": "1,10 – 1,24",
+   "xg": "1,07 – 1,07",
+   "ms": "33/29/37",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Dep 0,5 Üst",
+     "o": "1,17",
+     "pr": 69,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "3,5 Alt",
+     "o": "1,10",
+     "pr": 79,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY ÇŞ X-2",
+     "o": "1,13",
+     "pr": 74,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,10",
+     "pr": 78,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,18",
+     "pr": 71,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Dep İki Yarıda da Gol Atamaz",
+     "o": "1,06",
+     "pr": 80,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "12,5 Korner Alt",
+     "o": "1,14",
+     "pr": 71,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 80
+  },
+  {
+   "code": 3373387,
+   "m": "Tranmere – York City",
+   "t": "15:30",
+   "l": "İngiltere 2. Lig",
+   "mbs": 2,
+   "lam": "1,41 – 1,30",
+   "xg": "1,38 – 1,61",
+   "ms": "36/26/38",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Dep 0,5 Üst",
+     "o": "1,05",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "3,5 Alt",
+     "o": "1,27",
+     "pr": 66,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY KG Yok",
+     "o": "1,08",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,19",
+     "pr": 69,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,10",
+     "pr": 74,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev İki Yarıda da Gol Atamaz",
+     "o": "1,11",
+     "pr": 74,
+     "n": 3
+    }
+   ],
+   "sel": false,
+   "top": 77
+  },
+  {
+   "code": 3389763,
+   "m": "Neom SC – AL Taawoun",
+   "t": "15:40",
+   "l": "Suudi Arabistan Pro Lig",
+   "mbs": 2,
+   "lam": "1,49 – 1,10",
+   "xg": "1,24 – 1,03",
+   "ms": "51/26/23",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "1,5 Üst",
+     "o": "1,10",
+     "pr": 71,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Ev 2,5 Alt",
+     "o": "1,07",
+     "pr": 81,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY 1,5 Alt",
+     "o": "1,23",
+     "pr": 69,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,10",
+     "pr": 75,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,10",
+     "pr": 73,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev İki Yarıda da Gol Atamaz",
+     "o": "1,18",
+     "pr": 73,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "10,5 Korner Alt",
+     "o": "1,21",
+     "pr": 64,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 81
+  },
+  {
+   "code": 3372928,
+   "m": "Alanyaspor – Samsunspor",
+   "t": "16:00",
+   "l": "Türkiye Süper Ligi",
+   "mbs": 1,
+   "lam": "1,41 – 1,17",
+   "xg": "1,48 – 1,20",
+   "ms": "40/28/32",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Ev 0,5 Üst",
+     "o": "1,10",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "3,5 Alt",
+     "o": "1,19",
+     "pr": 72,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY KG Yok",
+     "o": "1,06",
+     "pr": 80,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,16",
+     "pr": 73,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,16",
+     "pr": 73,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Dep İki Yarıda da Gol Atamaz",
+     "o": "1,07",
+     "pr": 79,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "11,5 Korner Alt",
+     "o": "1,11",
+     "pr": 73,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 80
+  },
+  {
+   "code": 3376014,
+   "m": "Hoffenheim (K) – Hamburger SV (K)",
+   "t": "16:00",
+   "l": "Almanya Kadınlar Bundesliga",
+   "mbs": 3,
+   "lam": "",
+   "xg": "1,30 – 2,88",
+   "ms": "53/23/24",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Dep 0,5 Üst",
+     "o": "1,21",
+     "pr": 80,
+     "n": 2
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Dep 1,5 Alt",
+     "o": "1,29",
+     "pr": 42,
+     "n": 2
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY KG Yok",
+     "o": "1,11",
+     "pr": 70,
+     "n": 2
+    },
+    {
+     "c": "KG",
+     "p": "KG Var",
+     "o": "1,29",
+     "pr": 66,
+     "n": 2
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,05",
+     "pr": 80,
+     "n": 2
+    }
+   ],
+   "sel": false,
+   "top": 80
+  },
+  {
+   "code": 3375451,
+   "m": "Leganes – AD Ceuta",
+   "t": "16:00",
+   "l": "İspanya 2. Lig",
+   "mbs": 1,
+   "lam": "1,67 – 1,14",
+   "xg": "1,63 – 0,90",
+   "ms": "52/26/23",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "1,5 Üst",
+     "o": "1,09",
+     "pr": 75,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Ev 2,5 Alt",
+     "o": "1,12",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY KG Yok",
+     "o": "1,05",
+     "pr": 80,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,16",
+     "pr": 73,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-X",
+     "o": "1,08",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev İki Yarıda da Gol Atamaz",
+     "o": "1,24",
+     "pr": 68,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "12,5 Korner Alt",
+     "o": "1,11",
+     "pr": 73,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 80
+  },
+  {
+   "code": 3374406,
+   "m": "Levante – Alaves",
+   "t": "16:00",
+   "l": "İspanya La Liga",
+   "mbs": 1,
+   "lam": "1,21 – 1,41",
+   "xg": "1,40 – 1,25",
+   "ms": "35/28/37",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "1,5 Üst",
+     "o": "1,12",
+     "pr": 74,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "3,5 Alt",
+     "o": "1,17",
+     "pr": 72,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY KG Yok",
+     "o": "1,05",
+     "pr": 80,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,15",
+     "pr": 73,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,17",
+     "pr": 73,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev İki Yarıda da Gol Atamaz",
+     "o": "1,09",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "11,5 Korner Alt",
+     "o": "1,13",
+     "pr": 72,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 80
+  },
+  {
+   "code": 3373320,
+   "m": "Pau – St Etienne",
+   "t": "16:00",
+   "l": "Fransa Ligue 2",
+   "mbs": 1,
+   "lam": "1,17 – 1,62",
+   "xg": "1,14 – 1,96",
+   "ms": "21/26/53",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "1,5 Üst",
+     "o": "1,11",
+     "pr": 78,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Dep 2,5 Alt",
+     "o": "1,13",
+     "pr": 74,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY 0,5 Üst",
+     "o": "1,19",
+     "pr": 72,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,14",
+     "pr": 71,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ X-2",
+     "o": "1,06",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Dep İki Yarıda da Gol Atamaz",
+     "o": "1,25",
+     "pr": 66,
+     "n": 3
+    }
+   ],
+   "sel": false,
+   "top": 78
+  },
+  {
+   "code": 3373259,
+   "m": "Red Star – Grenoble",
+   "t": "16:00",
+   "l": "Fransa Ligue 2",
+   "mbs": 1,
+   "lam": "1,70 – 0,94",
+   "xg": "1,39 – 1,00",
+   "ms": "58/24/18",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "1,5 Üst",
+     "o": "1,12",
+     "pr": 72,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Ev 2,5 Alt",
+     "o": "1,15",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY 1,5 Alt",
+     "o": "1,27",
+     "pr": 68,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,11",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "Handikaplı Maç Sonucu (-2,0) 2",
+     "o": "1,23",
+     "pr": 71,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev İki Yarıda da Gol Atamaz",
+     "o": "1,28",
+     "pr": 69,
+     "n": 3
+    }
+   ],
+   "sel": false,
+   "top": 77
+  },
+  {
+   "code": 3372962,
+   "m": "AC Pisa – Ascoli",
+   "t": "17:00",
+   "l": "İtalya Serie B",
+   "mbs": 1,
+   "lam": "1,93 – 1,14",
+   "xg": "1,61 – 1,17",
+   "ms": "51/26/23",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "1,5 Üst",
+     "o": "1,09",
+     "pr": 78,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Ev 2,5 Alt",
+     "o": "1,12",
+     "pr": 74,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY ÇŞ 1-X",
+     "o": "1,05",
+     "pr": 78,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,16",
+     "pr": 71,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-X",
+     "o": "1,08",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev İki Yarıda da Gol Atamaz",
+     "o": "1,25",
+     "pr": 66,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "7,5 Korner Üst",
+     "o": "1,10",
+     "pr": 74,
+     "n": 1
+    }
+   ],
+   "sel": true,
+   "top": 78
+  },
+  {
+   "code": 3372944,
+   "m": "Cagliari – Venezia",
+   "t": "17:00",
+   "l": "İtalya Serie A",
+   "mbs": 1,
+   "lam": "1,34 – 1,41",
+   "xg": "1,29 – 0,87",
+   "ms": "33/30/37",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Ev 0,5 Üst",
+     "o": "1,20",
+     "pr": 72,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "3,5 Alt",
+     "o": "1,11",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY ÇŞ 1-X",
+     "o": "1,17",
+     "pr": 74,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,11",
+     "pr": 75,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,20",
+     "pr": 72,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Dep İki Yarıda da Gol Atamaz",
+     "o": "1,07",
+     "pr": 80,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "11,5 Korner Alt",
+     "o": "1,13",
+     "pr": 72,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 80
+  },
+  {
+   "code": 3373596,
+   "m": "Juve Stabia – Padova",
+   "t": "17:00",
+   "l": "İtalya Serie B",
+   "mbs": 1,
+   "lam": "1,70 – 0,88",
+   "xg": "1,35 – 0,86",
+   "ms": "50/27/23",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "1,5 Üst",
+     "o": "1,13",
+     "pr": 70,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Ev 2,5 Alt",
+     "o": "1,08",
+     "pr": 79,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY 1,5 Alt",
+     "o": "1,25",
+     "pr": 70,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,11",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-X",
+     "o": "1,08",
+     "pr": 78,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev İki Yarıda da Gol Atamaz",
+     "o": "1,20",
+     "pr": 71,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "7,5 Korner Üst",
+     "o": "1,08",
+     "pr": 75,
+     "n": 1
+    }
+   ],
+   "sel": true,
+   "top": 79
+  },
+  {
+   "code": 3373275,
+   "m": "Mantova 1911 – Benevento",
+   "t": "17:00",
+   "l": "İtalya Serie B",
+   "mbs": 1,
+   "lam": "1,74 – 1,32",
+   "xg": "1,59 – 1,31",
+   "ms": "43/28/29",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Ev 0,5 Üst",
+     "o": "1,06",
+     "pr": 80,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Ev 2,5 Alt",
+     "o": "1,06",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY KG Yok",
+     "o": "1,07",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,17",
+     "pr": 69,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "Handikaplı Maç Sonucu (-2,0) 2",
+     "o": "1,05",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Dep İki Yarıda da Gol Atamaz",
+     "o": "1,06",
+     "pr": 78,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "6,5 Korner Üst",
+     "o": "1,05",
+     "pr": 77,
+     "n": 1
+    }
+   ],
+   "sel": true,
+   "top": 80
+  },
+  {
+   "code": 3389756,
+   "m": "AL Ettifaq – AL Hazem",
+   "t": "17:25",
+   "l": "Suudi Arabistan Pro Lig",
+   "mbs": 2,
+   "lam": "1,87 – 1,29",
+   "xg": "1,67 – 1,15",
+   "ms": "49/26/25",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "1,5 Üst",
+     "o": "1,05",
+     "pr": 79,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Ev 2,5 Alt",
+     "o": "1,09",
+     "pr": 74,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY 0,5 Üst",
+     "o": "1,14",
+     "pr": 72,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,14",
+     "pr": 69,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,09",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev İki Yarıda da Gol Atamaz",
+     "o": "1,21",
+     "pr": 66,
+     "n": 3
+    }
+   ],
+   "sel": false,
+   "top": 79
+  },
+  {
+   "code": 3372687,
+   "m": "B. Dortmund – Augsburg",
+   "t": "17:30",
+   "l": "Almanya Bundesliga",
+   "mbs": 1,
+   "lam": "1,95 – 1,29",
+   "xg": "2,25 – 0,92",
+   "ms": "62/20/19",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Dep 0,5 Üst",
+     "o": "1,17",
+     "pr": 68,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Ev 3,5 Alt",
+     "o": "1,08",
+     "pr": 82,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY 2,5 Alt",
+     "o": "1,09",
+     "pr": 81,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,32",
+     "pr": 67,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Dep İki Yarıda da Gol Atamaz",
+     "o": "1,07",
+     "pr": 81,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "En Çok Korner Ev.",
+     "o": "1,06",
+     "pr": 73,
+     "n": 1
+    }
+   ],
+   "sel": true,
+   "top": 82
+  },
+  {
+   "code": 3372838,
+   "m": "Köln – Leipzig",
+   "t": "17:30",
+   "l": "Almanya Bundesliga",
+   "mbs": 1,
+   "lam": "1,72 – 1,81",
+   "xg": "1,34 – 1,88",
+   "ms": "26/23/51",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Ev 0,5 Üst",
+     "o": "1,09",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "4,5 Alt",
+     "o": "1,19",
+     "pr": 73,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY 2,5 Alt",
+     "o": "1,08",
+     "pr": 80,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "KG Var",
+     "o": "1,23",
+     "pr": 66,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,09",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev İki Yarıda da Gol Atamaz",
+     "o": "1,15",
+     "pr": 72,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "12,5 Korner Alt",
+     "o": "1,12",
+     "pr": 72,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 80
+  },
+  {
+   "code": 3373603,
+   "m": "Paderborn – Elversberg",
+   "t": "17:30",
+   "l": "Almanya Bundesliga",
+   "mbs": 1,
+   "lam": "1,58 – 1,51",
+   "xg": "2,06 – 1,41",
+   "ms": "40/25/35",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Dep 0,5 Üst",
+     "o": "1,05",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Dep 2,5 Alt",
+     "o": "1,07",
+     "pr": 80,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY 0,5 Üst",
+     "o": "1,11",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,30",
+     "pr": 64,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,12",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Dep İki Yarıda da Gol Atamaz",
+     "o": "1,18",
+     "pr": 72,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "12,5 Korner Alt",
+     "o": "1,11",
+     "pr": 72,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 80
+  },
+  {
+   "code": 3373002,
+   "m": "Stuttgart – Union Berlin",
+   "t": "17:30",
+   "l": "Almanya Bundesliga",
+   "mbs": 1,
+   "lam": "2,20 – 1,17",
+   "xg": "2,37 – 0,95",
+   "ms": "66/18/16",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Ev 1,5 Üst",
+     "o": "1,19",
+     "pr": 68,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Ev 3,5 Alt",
+     "o": "1,10",
+     "pr": 79,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY 2,5 Alt",
+     "o": "1,08",
+     "pr": 80,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,26",
+     "pr": 67,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "Handikaplı Maç Sonucu (-3,0) 2",
+     "o": "1,16",
+     "pr": 74,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev Herhangi Bir Yarıyı Kazanır Evet",
+     "o": "1,08",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "En Çok Korner Ev.",
+     "o": "1,09",
+     "pr": 71,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 80
+  },
+  {
+   "code": 3373307,
+   "m": "Ayr Utd – Livingston",
+   "t": "18:00",
+   "l": "İskoçya Championship",
+   "mbs": 3,
+   "lam": "1,04 – 1,23",
+   "xg": "0,92 – 1,47",
+   "ms": "24/26/49",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "1,5 Üst",
+     "o": "1,10",
+     "pr": 69,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Dep 2,5 Alt",
+     "o": "1,05",
+     "pr": 82,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY 1,5 Alt",
+     "o": "1,22",
+     "pr": 70,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,10",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "Handikaplı Maç Sonucu (2,0) 1",
+     "o": "1,09",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Dep İki Yarıda da Gol Atamaz",
+     "o": "1,17",
+     "pr": 74,
+     "n": 3
+    }
+   ],
+   "sel": false,
+   "top": 82
+  },
+  {
+   "code": 3373529,
+   "m": "Barnet – Northampton",
+   "t": "18:00",
+   "l": "İngiltere 2. Lig",
+   "mbs": 2,
+   "lam": "1,49 – 0,92",
+   "xg": "1,48 – 0,73",
+   "ms": "56/24/20",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "1,5 Üst",
+     "o": "1,08",
+     "pr": 69,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Dep 1,5 Alt",
+     "o": "1,08",
+     "pr": 78,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY 1,5 Alt",
+     "o": "1,25",
+     "pr": 70,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,09",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "Handikaplı Maç Sonucu (-2,0) 2",
+     "o": "1,18",
+     "pr": 70,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev İki Yarıda da Gol Atamaz",
+     "o": "1,24",
+     "pr": 70,
+     "n": 3
+    }
+   ],
+   "sel": false,
+   "top": 78
+  },
+  {
+   "code": 3373141,
+   "m": "Blackburn R. – Derby County",
+   "t": "18:00",
+   "l": "İngiltere Championship",
+   "mbs": 1,
+   "lam": "1,49 – 1,03",
+   "xg": "1,36 – 1,04",
+   "ms": "42/28/30",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Ev 0,5 Üst",
+     "o": "1,11",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "3,5 Alt",
+     "o": "1,14",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY ÇŞ 1-X",
+     "o": "1,11",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,12",
+     "pr": 75,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,17",
+     "pr": 73,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev İki Yarıda da Gol Atamaz",
+     "o": "1,12",
+     "pr": 74,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "İY 3,5 Korner Üst",
+     "o": "1,14",
+     "pr": 71,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 77
+  },
+  {
+   "code": 3373095,
+   "m": "Bradford – Wimbledon",
+   "t": "18:00",
+   "l": "İngiltere 1. Lig",
+   "mbs": 2,
+   "lam": "1,57 – 0,65",
+   "xg": "1,50 – 0,68",
+   "ms": "64/21/14",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "1,5 Üst",
+     "o": "1,05",
+     "pr": 68,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "3,5 Alt",
+     "o": "1,22",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "Dep 1.Y 0,5 Alt",
+     "o": "1,17",
+     "pr": 73,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,08",
+     "pr": 80,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "Maç Sonucu 1",
+     "o": "1,24",
+     "pr": 60,
+     "n": 3
+    }
+   ],
+   "sel": false,
+   "top": 80
+  },
+  {
+   "code": 3372907,
+   "m": "Bristol Rovers – Accrington",
+   "t": "18:00",
+   "l": "İngiltere 2. Lig",
+   "mbs": 2,
+   "lam": "1,32 – 1,08",
+   "xg": "1,40 – 1,20",
+   "ms": "49/26/25",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "1,5 Üst",
+     "o": "1,08",
+     "pr": 72,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Ev 2,5 Alt",
+     "o": "1,07",
+     "pr": 81,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY 1,5 Alt",
+     "o": "1,24",
+     "pr": 68,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,12",
+     "pr": 74,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "Handikaplı Maç Sonucu (-2,0) 2",
+     "o": "1,10",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev İki Yarıda da Gol Atamaz",
+     "o": "1,18",
+     "pr": 73,
+     "n": 3
+    }
+   ],
+   "sel": false,
+   "top": 81
+  },
+  {
+   "code": 3373305,
+   "m": "Cardiff City – Southampton",
+   "t": "18:00",
+   "l": "İngiltere Championship",
+   "mbs": 1,
+   "lam": "1,74 – 1,70",
+   "xg": "1,30 – 2,09",
+   "ms": "34/24/42",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "2,5 Üst",
+     "o": "1,24",
+     "pr": 67,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Ev 2,5 Alt",
+     "o": "1,09",
+     "pr": 79,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY 2,5 Alt",
+     "o": "1,06",
+     "pr": 80,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "KG Var",
+     "o": "1,22",
+     "pr": 66,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,11",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev İki Yarıda da Gol Atamaz",
+     "o": "1,22",
+     "pr": 71,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "8,5 Korner Üst",
+     "o": "1,13",
+     "pr": 72,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 80
+  },
+  {
+   "code": 3373075,
+   "m": "Charlton – Swansea City",
+   "t": "18:00",
+   "l": "İngiltere Championship",
+   "mbs": 1,
+   "lam": "1,30 – 1,38",
+   "xg": "1,09 – 1,22",
+   "ms": "30/28/42",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Dep 0,5 Üst",
+     "o": "1,09",
+     "pr": 74,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "3,5 Alt",
+     "o": "1,17",
+     "pr": 74,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY KG Yok",
+     "o": "1,05",
+     "pr": 81,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,15",
+     "pr": 74,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,16",
+     "pr": 73,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Dep İki Yarıda da Gol Atamaz",
+     "o": "1,14",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "7,5 Korner Üst",
+     "o": "1,12",
+     "pr": 72,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 81
+  },
+  {
+   "code": 3372817,
+   "m": "Cheltenham – Crewe Alexandra",
+   "t": "18:00",
+   "l": "İngiltere 2. Lig",
+   "mbs": 2,
+   "lam": "1,26 – 1,35",
+   "xg": "1,40 – 1,52",
+   "ms": "38/27/35",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "1,5 Üst",
+     "o": "1,05",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "3,5 Alt",
+     "o": "1,22",
+     "pr": 68,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY KG Yok",
+     "o": "1,05",
+     "pr": 78,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,17",
+     "pr": 70,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,11",
+     "pr": 74,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev İki Yarıda da Gol Atamaz",
+     "o": "1,11",
+     "pr": 75,
+     "n": 3
+    }
+   ],
+   "sel": false,
+   "top": 78
+  },
+  {
+   "code": 3361579,
+   "m": "Chester – Chorley",
+   "t": "18:00",
+   "l": "İngiltere Ulusal Lig, Kuzey",
+   "mbs": 3,
+   "lam": "",
+   "xg": "2,22 – 1,12",
+   "ms": "55/24/21",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "1,5 Üst",
+     "o": "1,05",
+     "pr": 80,
+     "n": 2
+    },
+    {
+     "c": "Gol Alt",
+     "p": "3,5 Alt",
+     "o": "1,22",
+     "pr": 61,
+     "n": 2
+    },
+    {
+     "c": "İlk yarı",
+     "p": "Dep 1.Y 0,5 Alt",
+     "o": "1,28",
+     "pr": 62,
+     "n": 2
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,12",
+     "pr": 69,
+     "n": 2
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev İki Yarıda da Gol Atamaz",
+     "o": "1,27",
+     "pr": 60,
+     "n": 2
+    }
+   ],
+   "sel": false,
+   "top": 80
+  },
+  {
+   "code": 3373149,
+   "m": "Crawley Town – Newport",
+   "t": "18:00",
+   "l": "İngiltere 2. Lig",
+   "mbs": 2,
+   "lam": "1,52 – 1,25",
+   "xg": "1,38 – 1,22",
+   "ms": "31/27/42",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "1,5 Üst",
+     "o": "1,06",
+     "pr": 75,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "3,5 Alt",
+     "o": "1,19",
+     "pr": 70,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY ÇŞ 1-X",
+     "o": "1,19",
+     "pr": 72,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,15",
+     "pr": 71,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,11",
+     "pr": 74,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Dep İki Yarıda da Gol Atamaz",
+     "o": "1,13",
+     "pr": 76,
+     "n": 3
+    }
+   ],
+   "sel": false,
+   "top": 76
+  },
+  {
+   "code": 3373476,
+   "m": "Doncaster – Bromley",
+   "t": "18:00",
+   "l": "İngiltere 1. Lig",
+   "mbs": 2,
+   "lam": "1,76 – 1,13",
+   "xg": "2,02 – 1,09",
+   "ms": "58/23/20",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Dep 0,5 Üst",
+     "o": "1,25",
+     "pr": 66,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Dep 1,5 Alt",
+     "o": "1,14",
+     "pr": 70,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY KG Yok",
+     "o": "1,05",
+     "pr": 78,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,15",
+     "pr": 70,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "Handikaplı Maç Sonucu (-2,0) 2",
+     "o": "1,23",
+     "pr": 66,
+     "n": 3
+    }
+   ],
+   "sel": false,
+   "top": 78
+  },
+  {
+   "code": 3409654,
+   "m": "Dover – Brackley",
+   "t": "18:00",
+   "l": "İngiltere FA Trophy Kupası",
+   "mbs": 3,
+   "lam": "",
+   "xg": "2,02 – 1,09",
+   "ms": "41/26/33",
+   "picks": [
+    {
+     "c": "KG",
+     "p": "KG Var",
+     "o": "1,28",
+     "pr": 60,
+     "n": 2
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,11",
+     "pr": 76,
+     "n": 2
+    }
+   ],
+   "sel": false,
+   "top": 76
+  },
+  {
+   "code": 3373153,
+   "m": "Dundee Utd – St. Mirren",
+   "t": "18:00",
+   "l": "İskoçya Premiership",
+   "mbs": 2,
+   "lam": "1,76 – 1,26",
+   "xg": "1,66 – 1,01",
+   "ms": "58/21/21",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Dep 0,5 Üst",
+     "o": "1,18",
+     "pr": 69,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "4,5 Alt",
+     "o": "1,14",
+     "pr": 80,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY 2,5 Alt",
+     "o": "1,05",
+     "pr": 84,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,28",
+     "pr": 69,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,06",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Dep İki Yarıda da Gol Atamaz",
+     "o": "1,06",
+     "pr": 80,
+     "n": 3
+    }
+   ],
+   "sel": false,
+   "top": 84
+  },
+  {
+   "code": 3373369,
+   "m": "Dunfermline – Stenhousemuir",
+   "t": "18:00",
+   "l": "İskoçya Championship",
+   "mbs": 3,
+   "lam": "1,17 – 0,64",
+   "xg": "1,11 – 0,83",
+   "ms": "70/18/12",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Ev 1,5 Üst",
+     "o": "1,25",
+     "pr": 42,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "3,5 Alt",
+     "o": "1,23",
+     "pr": 80,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "Dep 1.Y 0,5 Alt",
+     "o": "1,13",
+     "pr": 72,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,05",
+     "pr": 81,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "Maç Sonucu 1",
+     "o": "1,14",
+     "pr": 54,
+     "n": 3
+    }
+   ],
+   "sel": false,
+   "top": 81
+  },
+  {
+   "code": 3373178,
+   "m": "Exeter City – Rochdale",
+   "t": "18:00",
+   "l": "İngiltere 2. Lig",
+   "mbs": 2,
+   "lam": "1,86 – 0,90",
+   "xg": "1,18 – 0,64",
+   "ms": "48/27/25",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "1,5 Üst",
+     "o": "1,10",
+     "pr": 68,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Dep 1,5 Alt",
+     "o": "1,15",
+     "pr": 78,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY 1,5 Alt",
+     "o": "1,22",
+     "pr": 71,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,11",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-X",
+     "o": "1,08",
+     "pr": 79,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev İki Yarıda da Gol Atamaz",
+     "o": "1,16",
+     "pr": 71,
+     "n": 3
+    }
+   ],
+   "sel": false,
+   "top": 79
+  },
+  {
+   "code": 3372990,
+   "m": "Falkirk – Aberdeen",
+   "t": "18:00",
+   "l": "İskoçya Premiership",
+   "mbs": 2,
+   "lam": "1,60 – 1,16",
+   "xg": "1,62 – 1,02",
+   "ms": "40/27/34",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Ev 0,5 Üst",
+     "o": "1,09",
+     "pr": 79,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "3,5 Alt",
+     "o": "1,22",
+     "pr": 70,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY KG Yok",
+     "o": "1,07",
+     "pr": 80,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,17",
+     "pr": 72,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,15",
+     "pr": 74,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Dep İki Yarıda da Gol Atamaz",
+     "o": "1,09",
+     "pr": 80,
+     "n": 3
+    }
+   ],
+   "sel": false,
+   "top": 80
+  },
+  {
+   "code": 3373005,
+   "m": "Fleetwood – Swindon Town",
+   "t": "18:00",
+   "l": "İngiltere 2. Lig",
+   "mbs": 2,
+   "lam": "1,59 – 0,93",
+   "xg": "1,42 – 1,16",
+   "ms": "56/24/20",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Dep 0,5 Üst",
+     "o": "1,26",
+     "pr": 64,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Ev 2,5 Alt",
+     "o": "1,17",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY 0,5 Üst",
+     "o": "1,12",
+     "pr": 69,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,13",
+     "pr": 74,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "Handikaplı Maç Sonucu (-2,0) 2",
+     "o": "1,20",
+     "pr": 72,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev İki Yarıda da Gol Atamaz",
+     "o": "1,29",
+     "pr": 69,
+     "n": 3
+    }
+   ],
+   "sel": false,
+   "top": 77
+  },
+  {
+   "code": 3373033,
+   "m": "Fulham – Brentford",
+   "t": "18:00",
+   "l": "İngiltere Premier Lig",
+   "mbs": 1,
+   "lam": "1,38 – 1,19",
+   "xg": "1,25 – 1,39",
+   "ms": "31/27/42",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "1,5 Üst",
+     "o": "1,09",
+     "pr": 74,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Dep 2,5 Alt",
+     "o": "1,05",
+     "pr": 84,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY KG Yok",
+     "o": "1,07",
+     "pr": 80,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,17",
+     "pr": 72,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,15",
+     "pr": 73,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev İki Yarıda da Gol Atamaz",
+     "o": "1,07",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "12,5 Korner Alt",
+     "o": "1,11",
+     "pr": 72,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 84
+  },
+  {
+   "code": 3372781,
+   "m": "Huddersfield – Leyton Orient",
+   "t": "18:00",
+   "l": "İngiltere 1. Lig",
+   "mbs": 2,
+   "lam": "1,91 – 1,02",
+   "xg": "1,68 – 1,19",
+   "ms": "64/20/16",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Dep 0,5 Üst",
+     "o": "1,29",
+     "pr": 65,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "4,5 Alt",
+     "o": "1,06",
+     "pr": 81,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY KG Yok",
+     "o": "1,06",
+     "pr": 78,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,16",
+     "pr": 70,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "Maç Sonucu 1",
+     "o": "1,26",
+     "pr": 57,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Her İki Yarı da 0,0 Üst X",
+     "o": "1,07",
+     "pr": 53,
+     "n": 3
+    }
+   ],
+   "sel": false,
+   "top": 81
+  },
+  {
+   "code": 3373137,
+   "m": "Inverness – Queen's Park",
+   "t": "18:00",
+   "l": "İskoçya Championship",
+   "mbs": 3,
+   "lam": "1,89 – 0,77",
+   "xg": "1,83 – 0,86",
+   "ms": "72/18/10",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Ev 1,5 Üst",
+     "o": "1,23",
+     "pr": 59,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "3,5 Alt",
+     "o": "1,23",
+     "pr": 70,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "Dep 1.Y 0,5 Alt",
+     "o": "1,10",
+     "pr": 71,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "Handikaplı Maç Sonucu (-3,0) 2",
+     "o": "1,11",
+     "pr": 78,
+     "n": 3
+    }
+   ],
+   "sel": false,
+   "top": 78
+  },
+  {
+   "code": 3372976,
+   "m": "Ipswich Town – Newcastle Utd",
+   "t": "18:00",
+   "l": "İngiltere Premier Lig",
+   "mbs": 1,
+   "lam": "1,37 – 1,74",
+   "xg": "1,27 – 2,00",
+   "ms": "27/26/47",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "1,5 Üst",
+     "o": "1,06",
+     "pr": 81,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Dep 2,5 Alt",
+     "o": "1,11",
+     "pr": 72,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY ÇŞ X-2",
+     "o": "1,10",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,20",
+     "pr": 67,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,14",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev İki Yarıda da Gol Atamaz",
+     "o": "1,06",
+     "pr": 78,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "7,5 Korner Üst",
+     "o": "1,11",
+     "pr": 72,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 81
+  },
+  {
+   "code": 3372912,
+   "m": "Kilmarnock – Dundee",
+   "t": "18:00",
+   "l": "İskoçya Premiership",
+   "mbs": 2,
+   "lam": "1,78 – 1,35",
+   "xg": "1,71 – 1,42",
+   "ms": "48/25/26",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Dep 0,5 Üst",
+     "o": "1,17",
+     "pr": 74,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Ev 2,5 Alt",
+     "o": "1,14",
+     "pr": 74,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY KG Yok",
+     "o": "1,10",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,22",
+     "pr": 67,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,12",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Dep İki Yarıda da Gol Atamaz",
+     "o": "1,06",
+     "pr": 76,
+     "n": 3
+    }
+   ],
+   "sel": false,
+   "top": 76
+  },
+  {
+   "code": 3373099,
+   "m": "Kortrijk – Lommel SK",
+   "t": "18:00",
+   "l": "Belçika Pro Lig",
+   "mbs": 1,
+   "lam": "1,24 – 1,37",
+   "xg": "0,82 – 1,41",
+   "ms": "43/26/31",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Dep 0,5 Üst",
+     "o": "1,11",
+     "pr": 75,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "4,5 Alt",
+     "o": "1,05",
+     "pr": 86,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY KG Yok",
+     "o": "1,11",
+     "pr": 80,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,24",
+     "pr": 73,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "Handikaplı Maç Sonucu (-2,0) 2",
+     "o": "1,06",
+     "pr": 84,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev İki Yarıda da Gol Atamaz",
+     "o": "1,23",
+     "pr": 78,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "12,5 Korner Alt",
+     "o": "1,12",
+     "pr": 72,
+     "n": 1
+    }
+   ],
+   "sel": true,
+   "top": 86
+  },
+  {
+   "code": 3373119,
+   "m": "Lancaster – Guiseley",
+   "t": "18:00",
+   "l": "İngiltere Kuzey Premier Ligi",
+   "mbs": 3,
+   "lam": "",
+   "xg": "2,02 – 1,09",
+   "ms": "23/24/53",
+   "picks": [
+    {
+     "c": "Gol Alt",
+     "p": "Ev 1,5 Alt",
+     "o": "1,20",
+     "pr": 53,
+     "n": 2
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,06",
+     "pr": 77,
+     "n": 2
+    }
+   ],
+   "sel": false,
+   "top": 77
+  },
+  {
+   "code": 3372963,
+   "m": "Liverpool – Leeds Utd",
+   "t": "18:00",
+   "l": "İngiltere Premier Lig",
+   "mbs": 1,
+   "lam": "1,73 – 1,10",
+   "xg": "1,75 – 1,05",
+   "ms": "48/26/26",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "1,5 Üst",
+     "o": "1,07",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Ev 2,5 Alt",
+     "o": "1,11",
+     "pr": 75,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY KG Yok",
+     "o": "1,08",
+     "pr": 79,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,18",
+     "pr": 71,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-X",
+     "o": "1,12",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev İki Yarıda da Gol Atamaz",
+     "o": "1,23",
+     "pr": 67,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "7,5 Korner Üst",
+     "o": "1,07",
+     "pr": 75,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 79
+  },
+  {
+   "code": 3372911,
+   "m": "Luton Town – Wigan Ath",
+   "t": "18:00",
+   "l": "İngiltere 1. Lig",
+   "mbs": 2,
+   "lam": "1,64 – 0,84",
+   "xg": "1,68 – 0,88",
+   "ms": "63/21/16",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Ev 1,5 Üst",
+     "o": "1,28",
+     "pr": 54,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Dep 1,5 Alt",
+     "o": "1,10",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY KG Yok",
+     "o": "1,05",
+     "pr": 81,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,14",
+     "pr": 75,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "Maç Sonucu 1",
+     "o": "1,27",
+     "pr": 59,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Her İki Yarı da 0,0 Üst X",
+     "o": "1,05",
+     "pr": 58,
+     "n": 3
+    }
+   ],
+   "sel": false,
+   "top": 81
+  },
+  {
+   "code": 3373201,
+   "m": "MK Dons – Cambridge",
+   "t": "18:00",
+   "l": "İngiltere 1. Lig",
+   "mbs": 2,
+   "lam": "1,29 – 1,14",
+   "xg": "1,97 – 1,15",
+   "ms": "48/26/26",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "1,5 Üst",
+     "o": "1,05",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Ev 2,5 Alt",
+     "o": "1,08",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY ÇŞ 1-X",
+     "o": "1,05",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,15",
+     "pr": 71,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,09",
+     "pr": 75,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev İki Yarıda da Gol Atamaz",
+     "o": "1,19",
+     "pr": 69,
+     "n": 3
+    }
+   ],
+   "sel": false,
+   "top": 77
+  },
+  {
+   "code": 3372704,
+   "m": "Mansfield – Wycombe",
+   "t": "18:00",
+   "l": "İngiltere 1. Lig",
+   "mbs": 2,
+   "lam": "1,37 – 1,12",
+   "xg": "1,49 – 1,34",
+   "ms": "40/26/34",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Dep 0,5 Üst",
+     "o": "1,07",
+     "pr": 72,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "3,5 Alt",
+     "o": "1,28",
+     "pr": 69,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY KG Yok",
+     "o": "1,08",
+     "pr": 78,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,20",
+     "pr": 71,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,10",
+     "pr": 74,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Dep İki Yarıda da Gol Atamaz",
+     "o": "1,11",
+     "pr": 77,
+     "n": 3
+    }
+   ],
+   "sel": false,
+   "top": 78
+  },
+  {
+   "code": 3373602,
+   "m": "Notts County – Plymouth",
+   "t": "18:00",
+   "l": "İngiltere 1. Lig",
+   "mbs": 2,
+   "lam": "1,46 – 1,24",
+   "xg": "1,19 – 1,09",
+   "ms": "39/27/34",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Ev 0,5 Üst",
+     "o": "1,07",
+     "pr": 74,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "3,5 Alt",
+     "o": "1,19",
+     "pr": 73,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY ÇŞ 1-X",
+     "o": "1,11",
+     "pr": 74,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,15",
+     "pr": 73,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,11",
+     "pr": 73,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Dep İki Yarıda da Gol Atamaz",
+     "o": "1,07",
+     "pr": 79,
+     "n": 3
+    }
+   ],
+   "sel": false,
+   "top": 79
+  },
+  {
+   "code": 3372674,
+   "m": "Oldham – Gillingham",
+   "t": "18:00",
+   "l": "İngiltere 2. Lig",
+   "mbs": 2,
+   "lam": "1,43 – 0,95",
+   "xg": "1,36 – 0,96",
+   "ms": "50/26/23",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "1,5 Üst",
+     "o": "1,10",
+     "pr": 70,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Ev 2,5 Alt",
+     "o": "1,07",
+     "pr": 81,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY 1,5 Alt",
+     "o": "1,23",
+     "pr": 70,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,10",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-X",
+     "o": "1,05",
+     "pr": 75,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev İki Yarıda da Gol Atamaz",
+     "o": "1,18",
+     "pr": 73,
+     "n": 3
+    }
+   ],
+   "sel": false,
+   "top": 81
+  },
+  {
+   "code": 3373277,
+   "m": "Oxford – Blackpool",
+   "t": "18:00",
+   "l": "İngiltere 1. Lig",
+   "mbs": 2,
+   "lam": "1,86 – 1,07",
+   "xg": "1,91 – 0,97",
+   "ms": "61/22/17",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Dep 0,5 Üst",
+     "o": "1,26",
+     "pr": 64,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "4,5 Alt",
+     "o": "1,05",
+     "pr": 81,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY KG Yok",
+     "o": "1,06",
+     "pr": 78,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,17",
+     "pr": 71,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Her İki Yarı da 0,0 Üst X",
+     "o": "1,06",
+     "pr": 53,
+     "n": 3
+    }
+   ],
+   "sel": false,
+   "top": 81
+  },
+  {
+   "code": 3372887,
+   "m": "PAE PS Kalamata – Paneitolikos",
+   "t": "18:00",
+   "l": "Yunanistan Süper Lig",
+   "mbs": 3,
+   "lam": "1,79 – 0,95",
+   "xg": "1,91 – 0,95",
+   "ms": "48/28/24",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "1,5 Üst",
+     "o": "1,11",
+     "pr": 75,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Dep 1,5 Alt",
+     "o": "1,13",
+     "pr": 74,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY 0,5 Üst",
+     "o": "1,19",
+     "pr": 70,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,10",
+     "pr": 73,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-X",
+     "o": "1,06",
+     "pr": 79,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev İki Yarıda da Gol Atamaz",
+     "o": "1,15",
+     "pr": 66,
+     "n": 3
+    }
+   ],
+   "sel": false,
+   "top": 79
+  },
+  {
+   "code": 3373239,
+   "m": "Peterborough – Barnsley",
+   "t": "18:00",
+   "l": "İngiltere 1. Lig",
+   "mbs": 2,
+   "lam": "1,85 – 1,63",
+   "xg": "1,87 – 1,46",
+   "ms": "47/24/28",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Dep 0,5 Üst",
+     "o": "1,07",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "4,5 Alt",
+     "o": "1,09",
+     "pr": 74,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY 0,5 Üst",
+     "o": "1,06",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "KG Var",
+     "o": "1,23",
+     "pr": 66,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,08",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Dep İki Yarıda da Gol Atamaz",
+     "o": "1,11",
+     "pr": 72,
+     "n": 3
+    }
+   ],
+   "sel": false,
+   "top": 77
+  },
+  {
+   "code": 3373468,
+   "m": "Portsmouth – Birmingham",
+   "t": "18:00",
+   "l": "İngiltere Championship",
+   "mbs": 1,
+   "lam": "1,17 – 1,27",
+   "xg": "1,22 – 1,23",
+   "ms": "32/28/40",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Dep 0,5 Üst",
+     "o": "1,15",
+     "pr": 72,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "3,5 Alt",
+     "o": "1,10",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY ÇŞ X-2",
+     "o": "1,11",
+     "pr": 74,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,11",
+     "pr": 75,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,17",
+     "pr": 72,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Dep İki Yarıda da Gol Atamaz",
+     "o": "1,08",
+     "pr": 78,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "7,5 Korner Üst",
+     "o": "1,11",
+     "pr": 72,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 78
+  },
+  {
+   "code": 3372841,
+   "m": "Raith Rovers – G. Morton",
+   "t": "18:00",
+   "l": "İskoçya Championship",
+   "mbs": 3,
+   "lam": "1,82 – 0,97",
+   "xg": "1,77 – 0,98",
+   "ms": "61/23/16",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "1,5 Üst",
+     "o": "1,11",
+     "pr": 75,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Ev 2,5 Alt",
+     "o": "1,13",
+     "pr": 72,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY 0,5 Üst",
+     "o": "1,18",
+     "pr": 70,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev İki Yarıda da Gol Atamaz",
+     "o": "1,26",
+     "pr": 65,
+     "n": 3
+    }
+   ],
+   "sel": false,
+   "top": 75
+  },
+  {
+   "code": 3372801,
+   "m": "Rotherham – Walsall",
+   "t": "18:00",
+   "l": "İngiltere 2. Lig",
+   "mbs": 2,
+   "lam": "1,34 – 1,21",
+   "xg": "1,40 – 1,53",
+   "ms": "37/27/36",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Ev 0,5 Üst",
+     "o": "1,05",
+     "pr": 75,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "3,5 Alt",
+     "o": "1,25",
+     "pr": 68,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY KG Yok",
+     "o": "1,07",
+     "pr": 78,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,18",
+     "pr": 70,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,11",
+     "pr": 74,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Dep İki Yarıda da Gol Atamaz",
+     "o": "1,11",
+     "pr": 75,
+     "n": 3
+    }
+   ],
+   "sel": false,
+   "top": 78
+  },
+  {
+   "code": 3372753,
+   "m": "Salford City – Colchester",
+   "t": "18:00",
+   "l": "İngiltere 2. Lig",
+   "mbs": 2,
+   "lam": "1,47 – 1,04",
+   "xg": "1,44 – 1,00",
+   "ms": "57/24/19",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Dep 0,5 Üst",
+     "o": "1,29",
+     "pr": 63,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Ev 2,5 Alt",
+     "o": "1,16",
+     "pr": 78,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY 0,5 Üst",
+     "o": "1,13",
+     "pr": 68,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,12",
+     "pr": 74,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "Handikaplı Maç Sonucu (-2,0) 2",
+     "o": "1,21",
+     "pr": 72,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev İki Yarıda da Gol Atamaz",
+     "o": "1,29",
+     "pr": 70,
+     "n": 3
+    }
+   ],
+   "sel": false,
+   "top": 78
+  },
+  {
+   "code": 3373480,
+   "m": "Sheffield Utd – Burnley",
+   "t": "18:00",
+   "l": "İngiltere Championship",
+   "mbs": 1,
+   "lam": "1,67 – 1,20",
+   "xg": "1,48 – 1,18",
+   "ms": "51/25/24",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "1,5 Üst",
+     "o": "1,08",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Ev 2,5 Alt",
+     "o": "1,13",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY KG Yok",
+     "o": "1,06",
+     "pr": 79,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,17",
+     "pr": 72,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,12",
+     "pr": 75,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev İki Yarıda da Gol Atamaz",
+     "o": "1,25",
+     "pr": 69,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "7,5 Korner Üst",
+     "o": "1,08",
+     "pr": 75,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 79
+  },
+  {
+   "code": 3372868,
+   "m": "Shrewsbury – Port Vale",
+   "t": "18:00",
+   "l": "İngiltere 2. Lig",
+   "mbs": 2,
+   "lam": "1,13 – 1,21",
+   "xg": "1,03 – 1,54",
+   "ms": "32/29/39",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Dep 0,5 Üst",
+     "o": "1,12",
+     "pr": 73,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "3,5 Alt",
+     "o": "1,08",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY ÇŞ X-2",
+     "o": "1,09",
+     "pr": 75,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,08",
+     "pr": 75,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,14",
+     "pr": 72,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Dep İki Yarıda da Gol Atamaz",
+     "o": "1,05",
+     "pr": 76,
+     "n": 3
+    }
+   ],
+   "sel": false,
+   "top": 76
+  },
+  {
+   "code": 3372708,
+   "m": "Stamford – Alvechurch",
+   "t": "18:00",
+   "l": "İngiltere Güney Ligi, Merkez",
+   "mbs": 3,
+   "lam": "",
+   "xg": "1,44 – 1,00",
+   "ms": "13/20/67",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Dep 1,5 Üst",
+     "o": "1,29",
+     "pr": 44,
+     "n": 2
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "Maç Sonucu 2",
+     "o": "1,19",
+     "pr": 47,
+     "n": 2
+    }
+   ],
+   "sel": false,
+   "top": 47
+  },
+  {
+   "code": 3373543,
+   "m": "West Ham – Bristol City",
+   "t": "18:00",
+   "l": "İngiltere Championship",
+   "mbs": 1,
+   "lam": "1,99 – 1,08",
+   "xg": "2,17 – 1,10",
+   "ms": "66/20/14",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Ev 1,5 Üst",
+     "o": "1,29",
+     "pr": 62,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "4,5 Alt",
+     "o": "1,06",
+     "pr": 79,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY KG Yok",
+     "o": "1,06",
+     "pr": 78,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,15",
+     "pr": 70,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "Maç Sonucu 1",
+     "o": "1,26",
+     "pr": 62,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev Herhangi Bir Yarıyı Kazanır Evet",
+     "o": "1,10",
+     "pr": 73,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "8,5 Korner Üst",
+     "o": "1,09",
+     "pr": 74,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 79
+  },
+  {
+   "code": 3373062,
+   "m": "Wolverhampton – Millwall",
+   "t": "18:00",
+   "l": "İngiltere Championship",
+   "mbs": 1,
+   "lam": "1,63 – 0,98",
+   "xg": "1,77 – 0,88",
+   "ms": "64/21/15",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Ev 1,5 Üst",
+     "o": "1,34",
+     "pr": 54,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Dep 1,5 Alt",
+     "o": "1,09",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY KG Yok",
+     "o": "1,05",
+     "pr": 81,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,14",
+     "pr": 74,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "Maç Sonucu 1",
+     "o": "1,29",
+     "pr": 58,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev Herhangi Bir Yarıyı Kazanır Evet",
+     "o": "1,11",
+     "pr": 69,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "İY 3,5 Korner Üst",
+     "o": "1,14",
+     "pr": 71,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 81
+  },
+  {
+   "code": 3373092,
+   "m": "Worcester City – Needham",
+   "t": "18:00",
+   "l": "İngiltere Güney Ligi, Merkez",
+   "mbs": 3,
+   "lam": "",
+   "xg": "2,22 – 1,12",
+   "ms": "34/28/39",
+   "picks": [
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,11",
+     "pr": 76,
+     "n": 2
+    }
+   ],
+   "sel": false,
+   "top": 76
+  },
+  {
+   "code": 3374844,
+   "m": "Cadiz – CE Sabadell",
+   "t": "18:15",
+   "l": "İspanya 2. Lig",
+   "mbs": 1,
+   "lam": "1,02 – 1,04",
+   "xg": "0,97 – 0,81",
+   "ms": "37/31/32",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Ev 0,5 Üst",
+     "o": "1,18",
+     "pr": 65,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "3,5 Alt",
+     "o": "1,07",
+     "pr": 84,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY 1,5 Alt",
+     "o": "1,17",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,09",
+     "pr": 81,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,21",
+     "pr": 69,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev İki Yarıda da Gol Atamaz",
+     "o": "1,05",
+     "pr": 83,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "6,5 Korner Üst",
+     "o": "1,07",
+     "pr": 75,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 84
+  },
+  {
+   "code": 3375794,
+   "m": "Villarreal – Vallecano",
+   "t": "18:15",
+   "l": "İspanya La Liga",
+   "mbs": 1,
+   "lam": "1,86 – 1,19",
+   "xg": "1,96 – 0,92",
+   "ms": "58/22/19",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Dep 0,5 Üst",
+     "o": "1,25",
+     "pr": 65,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "4,5 Alt",
+     "o": "1,07",
+     "pr": 81,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY KG Yok",
+     "o": "1,10",
+     "pr": 78,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,22",
+     "pr": 70,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "Handikaplı Maç Sonucu (-2,0) 2",
+     "o": "1,28",
+     "pr": 65,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev Herhangi Bir Yarıyı Kazanır Evet",
+     "o": "1,17",
+     "pr": 70,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "İY 3,5 Korner Üst",
+     "o": "1,13",
+     "pr": 71,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 81
+  },
+  {
+   "code": 3373565,
+   "m": "Al Wasl – Sharjah",
+   "t": "18:30",
+   "l": "BAE - Arap Körfez Ligi",
+   "mbs": 2,
+   "lam": "",
+   "xg": "2,42 – 1,02",
+   "ms": "48/26/26",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Dep 0,5 Üst",
+     "o": "1,12",
+     "pr": 68,
+     "n": 2
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Ev 2,5 Alt",
+     "o": "1,14",
+     "pr": 63,
+     "n": 2
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY ÇŞ 1-X",
+     "o": "1,06",
+     "pr": 80,
+     "n": 2
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,22",
+     "pr": 67,
+     "n": 2
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-X",
+     "o": "1,09",
+     "pr": 80,
+     "n": 2
+    },
+    {
+     "c": "Diğer",
+     "p": "Dep İki Yarıda da Gol Atamaz",
+     "o": "1,05",
+     "pr": 80,
+     "n": 2
+    }
+   ],
+   "sel": false,
+   "top": 80
+  },
+  {
+   "code": 3373237,
+   "m": "Estoril Praia – Santa Clara",
+   "t": "18:30",
+   "l": "Portekiz Premier Lig",
+   "mbs": 1,
+   "lam": "1,20 – 1,15",
+   "xg": "1,12 – 1,32",
+   "ms": "33/29/38",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Dep 0,5 Üst",
+     "o": "1,14",
+     "pr": 72,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "3,5 Alt",
+     "o": "1,12",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY ÇŞ X-2",
+     "o": "1,13",
+     "pr": 74,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,11",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,17",
+     "pr": 72,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Dep İki Yarıda da Gol Atamaz",
+     "o": "1,09",
+     "pr": 78,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "11,5 Korner Alt",
+     "o": "1,11",
+     "pr": 73,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 78
+  },
+  {
+   "code": 3373927,
+   "m": "POT Iraklis – Aris",
+   "t": "18:30",
+   "l": "Yunanistan Süper Lig",
+   "mbs": 3,
+   "lam": "1,19 – 1,06",
+   "xg": "1,36 – 1,23",
+   "ms": "27/28/44",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Dep 0,5 Üst",
+     "o": "1,10",
+     "pr": 70,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "3,5 Alt",
+     "o": "1,05",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY 1,5 Alt",
+     "o": "1,15",
+     "pr": 71,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,05",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,13",
+     "pr": 72,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Dep İki Yarıda da Gol Atamaz",
+     "o": "1,08",
+     "pr": 79,
+     "n": 3
+    }
+   ],
+   "sel": false,
+   "top": 79
+  },
+  {
+   "code": 3373383,
+   "m": "Utrecht – F. Sittard",
+   "t": "18:30",
+   "l": "Hollanda Eredivisie",
+   "mbs": 1,
+   "lam": "1,95 – 1,40",
+   "xg": "1,82 – 1,29",
+   "ms": "56/24/21",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Dep 0,5 Üst",
+     "o": "1,22",
+     "pr": 72,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "4,5 Alt",
+     "o": "1,07",
+     "pr": 78,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY 0,5 Üst",
+     "o": "1,11",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,23",
+     "pr": 66,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,10",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev Herhangi Bir Yarıyı Kazanır Evet",
+     "o": "1,20",
+     "pr": 66,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "12,5 Korner Alt",
+     "o": "1,13",
+     "pr": 72,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 78
+  },
+  {
+   "code": 3373294,
+   "m": "Eyüpspor – Galatasaray",
+   "t": "19:00",
+   "l": "Türkiye Süper Ligi",
+   "mbs": 1,
+   "lam": "1,01 – 1,97",
+   "xg": "0,76 – 2,42",
+   "ms": "",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "2,5 Üst",
+     "o": "1,18",
+     "pr": 63,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "4,5 Alt",
+     "o": "1,21",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY 2,5 Alt",
+     "o": "1,10",
+     "pr": 82,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,11",
+     "pr": 74,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "Handikaplı Maç Sonucu (1,0) 2",
+     "o": "1,23",
+     "pr": 51,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "2. Yarı Sonucu 2",
+     "o": "1,22",
+     "pr": 59,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "7,5 Korner Üst",
+     "o": "1,07",
+     "pr": 75,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 82
+  },
+  {
+   "code": 3375693,
+   "m": "Intercity – Orihuela",
+   "t": "19:00",
+   "l": "İspanya Segunda RFEF",
+   "mbs": 3,
+   "lam": "",
+   "xg": "2,22 – 1,12",
+   "ms": "46/28/25",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Dep 0,5 Üst",
+     "o": "1,26",
+     "pr": 66,
+     "n": 2
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY 0,5 Üst",
+     "o": "1,22",
+     "pr": 71,
+     "n": 2
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,08",
+     "pr": 70,
+     "n": 2
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-X",
+     "o": "1,08",
+     "pr": 78,
+     "n": 2
+    }
+   ],
+   "sel": false,
+   "top": 78
+  },
+  {
+   "code": 3375067,
+   "m": "Ordino – Rangers",
+   "t": "19:00",
+   "l": "Andorra Primera Division",
+   "mbs": 3,
+   "lam": "",
+   "xg": "1,04 – 2,24",
+   "ms": "13/20/67",
+   "picks": [
+    {
+     "c": "Sonuç / handikap",
+     "p": "Maç Sonucu 2",
+     "o": "1,20",
+     "pr": 66,
+     "n": 2
+    }
+   ],
+   "sel": false,
+   "top": 66
+  },
+  {
+   "code": 3373202,
+   "m": "WSG Tirol – Altach",
+   "t": "19:00",
+   "l": "Avusturya Bundesliga",
+   "mbs": 2,
+   "lam": "1,48 – 1,13",
+   "xg": "1,35 – 1,08",
+   "ms": "38/27/35",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Ev 0,5 Üst",
+     "o": "1,11",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "3,5 Alt",
+     "o": "1,23",
+     "pr": 73,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY KG Yok",
+     "o": "1,07",
+     "pr": 81,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,18",
+     "pr": 73,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,15",
+     "pr": 73,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Dep İki Yarıda da Gol Atamaz",
+     "o": "1,11",
+     "pr": 80,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "İY 5,5 Korner Alt",
+     "o": "1,23",
+     "pr": 66,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 81
+  },
+  {
+   "code": 3373848,
+   "m": "AC Cesena – US Palermo",
+   "t": "19:15",
+   "l": "İtalya Serie B",
+   "mbs": 1,
+   "lam": "1,39 – 1,65",
+   "xg": "1,22 – 1,61",
+   "ms": "28/26/46",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "1,5 Üst",
+     "o": "1,07",
+     "pr": 79,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Dep 2,5 Alt",
+     "o": "1,10",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY KG Yok",
+     "o": "1,08",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,19",
+     "pr": 69,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "Handikaplı Maç Sonucu (2,0) 1",
+     "o": "1,09",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev İki Yarıda da Gol Atamaz",
+     "o": "1,05",
+     "pr": 78,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "7,5 Korner Üst",
+     "o": "1,11",
+     "pr": 72,
+     "n": 1
+    }
+   ],
+   "sel": true,
+   "top": 79
+  },
+  {
+   "code": 3373823,
+   "m": "PSG – Paris",
+   "t": "19:15",
+   "l": "Fransa Ligue 1",
+   "mbs": 1,
+   "lam": "2,08 – 1,09",
+   "xg": "2,07 – 0,91",
+   "ms": "66/19/15",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Ev 1,5 Üst",
+     "o": "1,24",
+     "pr": 63,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Ev 3,5 Alt",
+     "o": "1,06",
+     "pr": 82,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY KG Yok",
+     "o": "1,10",
+     "pr": 78,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,20",
+     "pr": 70,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "Maç Sonucu 1",
+     "o": "1,26",
+     "pr": 63,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev Herhangi Bir Yarıyı Kazanır Evet",
+     "o": "1,09",
+     "pr": 74,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "11,5 Korner Alt",
+     "o": "1,11",
+     "pr": 73,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 82
+  },
+  {
+   "code": 3452229,
+   "m": "AL Jawiya – AL Kahraba",
+   "t": "19:30",
+   "l": "Irak Ligi",
+   "mbs": 3,
+   "lam": "",
+   "xg": "2,42 – 1,02",
+   "ms": "55/26/20",
+   "picks": [
+    {
+     "c": "İlk yarı",
+     "p": "İY 0,5 Üst",
+     "o": "1,21",
+     "pr": 72,
+     "n": 2
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,05",
+     "pr": 72,
+     "n": 2
+    }
+   ],
+   "sel": false,
+   "top": 72
+  },
+  {
+   "code": 3374239,
+   "m": "APO Levadeiakos – Asteras T.",
+   "t": "19:30",
+   "l": "Yunanistan Süper Lig",
+   "mbs": 3,
+   "lam": "1,65 – 0,93",
+   "xg": "1,67 – 0,90",
+   "ms": "42/31/27",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Ev 0,5 Üst",
+     "o": "1,16",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Dep 1,5 Alt",
+     "o": "1,06",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY 1,5 Alt",
+     "o": "1,08",
+     "pr": 70,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-X",
+     "o": "1,11",
+     "pr": 77,
+     "n": 3
+    }
+   ],
+   "sel": false,
+   "top": 77
+  },
+  {
+   "code": 3374126,
+   "m": "Casarano – Cosenza",
+   "t": "19:30",
+   "l": "İtalya Serie C",
+   "mbs": 3,
+   "lam": "",
+   "xg": "1,15 – 1,10",
+   "ms": "44/29/27",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "1,5 Üst",
+     "o": "1,14",
+     "pr": 68,
+     "n": 2
+    },
+    {
+     "c": "Gol Alt",
+     "p": "3,5 Alt",
+     "o": "1,10",
+     "pr": 77,
+     "n": 2
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY ÇŞ 1-X",
+     "o": "1,05",
+     "pr": 75,
+     "n": 2
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,08",
+     "pr": 76,
+     "n": 2
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,14",
+     "pr": 71,
+     "n": 2
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev İki Yarıda da Gol Atamaz",
+     "o": "1,10",
+     "pr": 77,
+     "n": 2
+    }
+   ],
+   "sel": false,
+   "top": 77
+  },
+  {
+   "code": 3373905,
+   "m": "Lecce – Sassuolo",
+   "t": "20:00",
+   "l": "İtalya Serie A",
+   "mbs": 1,
+   "lam": "1,45 – 1,22",
+   "xg": "1,18 – 1,27",
+   "ms": "36/28/36",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "1,5 Üst",
+     "o": "1,09",
+     "pr": 74,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "3,5 Alt",
+     "o": "1,23",
+     "pr": 72,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY KG Yok",
+     "o": "1,07",
+     "pr": 80,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,18",
+     "pr": 73,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,16",
+     "pr": 73,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Dep İki Yarıda da Gol Atamaz",
+     "o": "1,11",
+     "pr": 78,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "7,5 Korner Üst",
+     "o": "1,13",
+     "pr": 72,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 80
+  },
+  {
+   "code": 3374067,
+   "m": "Montpellier (K) – RC Strasbourg (K)",
+   "t": "20:00",
+   "l": "Fransa Kadınlar 1. Lig",
+   "mbs": 3,
+   "lam": "",
+   "xg": "1,08 – 1,74",
+   "ms": "30/29/41",
+   "picks": [
+    {
+     "c": "Gol Alt",
+     "p": "Ev 1,5 Alt",
+     "o": "1,23",
+     "pr": 68,
+     "n": 2
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY ÇŞ X-2",
+     "o": "1,08",
+     "pr": 77,
+     "n": 2
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,11",
+     "pr": 72,
+     "n": 2
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,14",
+     "pr": 73,
+     "n": 2
+    }
+   ],
+   "sel": false,
+   "top": 77
+  },
+  {
+   "code": 3373629,
+   "m": "Winterthur – Kriens",
+   "t": "20:00",
+   "l": "İsviçre Challenge Ligi",
+   "mbs": 3,
+   "lam": "",
+   "xg": "2,71 – 0,89",
+   "ms": "61/20/19",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "2,5 Üst",
+     "o": "1,20",
+     "pr": 68,
+     "n": 2
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Dep 1,5 Alt",
+     "o": "1,23",
+     "pr": 71,
+     "n": 2
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY KG Yok",
+     "o": "1,12",
+     "pr": 74,
+     "n": 2
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,25",
+     "pr": 67,
+     "n": 2
+    },
+    {
+     "c": "Diğer",
+     "p": "Her İki Yarı da 0,0 Üst X",
+     "o": "1,13",
+     "pr": 51,
+     "n": 2
+    }
+   ],
+   "sel": false,
+   "top": 74
+  },
+  {
+   "code": 3373776,
+   "m": "RAAL La Louviere – Antwerp",
+   "t": "20:15",
+   "l": "Belçika Pro Lig",
+   "mbs": 1,
+   "lam": "1,40 – 1,33",
+   "xg": "1,17 – 1,38",
+   "ms": "40/28/32",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "1,5 Üst",
+     "o": "1,11",
+     "pr": 74,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "3,5 Alt",
+     "o": "1,18",
+     "pr": 72,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY KG Yok",
+     "o": "1,05",
+     "pr": 80,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,15",
+     "pr": 73,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,16",
+     "pr": 73,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Dep İki Yarıda da Gol Atamaz",
+     "o": "1,06",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "7,5 Korner Üst",
+     "o": "1,12",
+     "pr": 72,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 80
+  },
+  {
+   "code": 3389759,
+   "m": "AL Nassr – AL Shabab (Sar)",
+   "t": "20:30",
+   "l": "Suudi Arabistan Pro Lig",
+   "mbs": 2,
+   "lam": "2,13 – 1,04",
+   "xg": "2,42 – 1,02",
+   "ms": "66/18/15",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Ev 1,5 Üst",
+     "o": "1,15",
+     "pr": 67,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Ev 3,5 Alt",
+     "o": "1,09",
+     "pr": 78,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY 2,5 Alt",
+     "o": "1,05",
+     "pr": 80,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,23",
+     "pr": 67,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "Maç Sonucu 1",
+     "o": "1,21",
+     "pr": 66,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Her İki Yarı da 0,0 Üst X",
+     "o": "1,15",
+     "pr": 47,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "En Çok Korner Ev.",
+     "o": "1,09",
+     "pr": 70,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 80
+  },
+  {
+   "code": 3372872,
+   "m": "M'gladbach – E. Frankfurt",
+   "t": "20:30",
+   "l": "Almanya Bundesliga",
+   "mbs": 1,
+   "lam": "1,71 – 1,97",
+   "xg": "1,70 – 1,73",
+   "ms": "32/24/43",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "2,5 Üst",
+     "o": "1,23",
+     "pr": 68,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Ev 2,5 Alt",
+     "o": "1,09",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY 2,5 Alt",
+     "o": "1,07",
+     "pr": 79,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "KG Var",
+     "o": "1,21",
+     "pr": 69,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,11",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev İki Yarıda da Gol Atamaz",
+     "o": "1,21",
+     "pr": 68,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "7,5 Korner Üst",
+     "o": "1,08",
+     "pr": 75,
+     "n": 1
+    }
+   ],
+   "sel": true,
+   "top": 79
+  },
+  {
+   "code": 3374381,
+   "m": "Malaga – Barcelona",
+   "t": "20:30",
+   "l": "İspanya La Liga",
+   "mbs": 1,
+   "lam": "1,12 – 2,40",
+   "xg": "0,83 – 3,78",
+   "ms": "",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "2,5 Üst",
+     "o": "1,06",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Dep 4,5 Alt",
+     "o": "1,14",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY KG Yok",
+     "o": "1,10",
+     "pr": 75,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,19",
+     "pr": 68,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "Handikaplı Maç Sonucu (4,0) 1",
+     "o": "1,20",
+     "pr": 72,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "2. Yarı Sonucu 2",
+     "o": "1,17",
+     "pr": 67,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "7,5 Korner Üst",
+     "o": "1,08",
+     "pr": 75,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 77
+  },
+  {
+   "code": 3374123,
+   "m": "Man. City – Chelsea",
+   "t": "20:30",
+   "l": "İngiltere Premier Lig",
+   "mbs": 1,
+   "lam": "2,18 – 1,27",
+   "xg": "2,22 – 1,12",
+   "ms": "59/21/20",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Dep 0,5 Üst",
+     "o": "1,19",
+     "pr": 70,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "4,5 Alt",
+     "o": "1,13",
+     "pr": 74,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY 2,5 Alt",
+     "o": "1,05",
+     "pr": 80,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,27",
+     "pr": 66,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Dep İki Yarıda da Gol Atamaz",
+     "o": "1,05",
+     "pr": 80,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "12,5 Korner Alt",
+     "o": "1,11",
+     "pr": 72,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 80
+  },
+  {
+   "code": 3376004,
+   "m": "Real Oviedo – R. Sociedad B",
+   "t": "20:30",
+   "l": "İspanya 2. Lig",
+   "mbs": 1,
+   "lam": "1,62 – 1,22",
+   "xg": "1,80 – 0,95",
+   "ms": "49/26/24",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "1,5 Üst",
+     "o": "1,11",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Ev 2,5 Alt",
+     "o": "1,09",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY ÇŞ 1-X",
+     "o": "1,06",
+     "pr": 79,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,14",
+     "pr": 72,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-X",
+     "o": "1,11",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev İki Yarıda da Gol Atamaz",
+     "o": "1,21",
+     "pr": 68,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "12,5 Korner Alt",
+     "o": "1,11",
+     "pr": 73,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 79
+  },
+  {
+   "code": 3373765,
+   "m": "Heerenveen – Go Ahead Eagles",
+   "t": "20:45",
+   "l": "Hollanda Eredivisie",
+   "mbs": 1,
+   "lam": "1,99 – 1,47",
+   "xg": "1,92 – 1,40",
+   "ms": "57/22/21",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Dep 0,5 Üst",
+     "o": "1,16",
+     "pr": 75,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "4,5 Alt",
+     "o": "1,17",
+     "pr": 73,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY 2,5 Alt",
+     "o": "1,07",
+     "pr": 80,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "KG Var",
+     "o": "1,28",
+     "pr": 65,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,07",
+     "pr": 78,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Dep İki Yarıda da Gol Atamaz",
+     "o": "1,08",
+     "pr": 75,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "İY 3,5 Korner Üst",
+     "o": "1,15",
+     "pr": 70,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 80
+  },
+  {
+   "code": 3374100,
+   "m": "Maritimo – Rio Ave",
+   "t": "21:00",
+   "l": "Portekiz Premier Lig",
+   "mbs": 1,
+   "lam": "1,56 – 1,44",
+   "xg": "1,53 – 1,37",
+   "ms": "46/28/26",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Ev 0,5 Üst",
+     "o": "1,09",
+     "pr": 78,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "3,5 Alt",
+     "o": "1,13",
+     "pr": 68,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY ÇŞ 1-X",
+     "o": "1,07",
+     "pr": 74,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,11",
+     "pr": 71,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "Handikaplı Maç Sonucu (-2,0) 2",
+     "o": "1,07",
+     "pr": 78,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev İki Yarıda da Gol Atamaz",
+     "o": "1,15",
+     "pr": 72,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "6,5 Korner Üst",
+     "o": "1,06",
+     "pr": 76,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 78
+  },
+  {
+   "code": 3373995,
+   "m": "Rapid Wien – SV Ried",
+   "t": "21:30",
+   "l": "Avusturya Bundesliga",
+   "mbs": 2,
+   "lam": "2,06 – 1,06",
+   "xg": "2,06 – 0,96",
+   "ms": "75/15/10",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Ev 1,5 Üst",
+     "o": "1,12",
+     "pr": 65,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Ev 3,5 Alt",
+     "o": "1,17",
+     "pr": 80,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY 2,5 Alt",
+     "o": "1,08",
+     "pr": 82,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,19",
+     "pr": 70,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "Handikaplı Maç Sonucu (-3,0) 2",
+     "o": "1,23",
+     "pr": 75,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Her İki Yarı da 0,0 Üst X",
+     "o": "1,17",
+     "pr": 50,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "En Çok Korner Ev.",
+     "o": "1,08",
+     "pr": 72,
+     "n": 1
+    }
+   ],
+   "sel": true,
+   "top": 82
+  },
+  {
+   "code": 3374185,
+   "m": "Sampdoria – LR Vicenza V.",
+   "t": "21:30",
+   "l": "İtalya Serie B",
+   "mbs": 1,
+   "lam": "1,81 – 0,87",
+   "xg": "1,80 – 1,04",
+   "ms": "52/27/21",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Ev 0,5 Üst",
+     "o": "1,05",
+     "pr": 82,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Dep 1,5 Alt",
+     "o": "1,10",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY 0,5 Üst",
+     "o": "1,25",
+     "pr": 69,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,09",
+     "pr": 75,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-X",
+     "o": "1,05",
+     "pr": 80,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev Herhangi Bir Yarıyı Kazanır Evet",
+     "o": "1,29",
+     "pr": 67,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "7,5 Korner Üst",
+     "o": "1,12",
+     "pr": 72,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 82
+  },
+  {
+   "code": 3374164,
+   "m": "Metz – Reims",
+   "t": "22:00",
+   "l": "Fransa Ligue 2",
+   "mbs": 1,
+   "lam": "1,36 – 1,54",
+   "xg": "1,59 – 1,46",
+   "ms": "38/27/35",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "1,5 Üst",
+     "o": "1,06",
+     "pr": 79,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "3,5 Alt",
+     "o": "1,28",
+     "pr": 65,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY KG Yok",
+     "o": "1,10",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,21",
+     "pr": 68,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,15",
+     "pr": 75,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev İki Yarıda da Gol Atamaz",
+     "o": "1,15",
+     "pr": 73,
+     "n": 3
+    }
+   ],
+   "sel": false,
+   "top": 79
+  },
+  {
+   "code": 3373182,
+   "m": "D. Dresden – E. Cottbus",
+   "t": "22:30",
+   "l": "Almanya Bundesliga 2",
+   "mbs": 1,
+   "lam": "1,82 – 1,35",
+   "xg": "2,13 – 1,32",
+   "ms": "51/24/25",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Dep 0,5 Üst",
+     "o": "1,12",
+     "pr": 74,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "4,5 Alt",
+     "o": "1,12",
+     "pr": 75,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY 0,5 Üst",
+     "o": "1,09",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,30",
+     "pr": 65,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,10",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Dep İki Yarıda da Gol Atamaz",
+     "o": "1,11",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "8,5 Korner Üst",
+     "o": "1,11",
+     "pr": 73,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 77
+  },
+  {
+   "code": 3373764,
+   "m": "Angers – Strasbourg",
+   "t": "22:45",
+   "l": "Fransa Ligue 1",
+   "mbs": 1,
+   "lam": "1,22 – 1,83",
+   "xg": "1,08 – 1,74",
+   "ms": "25/25/49",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "1,5 Üst",
+     "o": "1,05",
+     "pr": 79,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Dep 2,5 Alt",
+     "o": "1,14",
+     "pr": 73,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY ÇŞ X-2",
+     "o": "1,08",
+     "pr": 78,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,20",
+     "pr": 70,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,12",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev İki Yarıda da Gol Atamaz",
+     "o": "1,05",
+     "pr": 80,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "6,5 Korner Üst",
+     "o": "1,06",
+     "pr": 76,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 80
+  },
+  {
+   "code": 3373855,
+   "m": "Brest – Troyes",
+   "t": "22:45",
+   "l": "Fransa Ligue 1",
+   "mbs": 1,
+   "lam": "1,51 – 1,10",
+   "xg": "2,03 – 0,96",
+   "ms": "54/25/21",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "1,5 Üst",
+     "o": "1,10",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Ev 2,5 Alt",
+     "o": "1,14",
+     "pr": 74,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY KG Yok",
+     "o": "1,05",
+     "pr": 80,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,14",
+     "pr": 73,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-X",
+     "o": "1,06",
+     "pr": 78,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev Herhangi Bir Yarıyı Kazanır Evet",
+     "o": "1,24",
+     "pr": 66,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "6,5 Korner Üst",
+     "o": "1,08",
+     "pr": 75,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 80
+  },
+  {
+   "code": 3374286,
+   "m": "Como 1907 – Bologna",
+   "t": "22:45",
+   "l": "İtalya Serie A",
+   "mbs": 1,
+   "lam": "1,52 – 0,88",
+   "xg": "1,48 – 0,90",
+   "ms": "60/23/17",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "1,5 Üst",
+     "o": "1,09",
+     "pr": 71,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Dep 1,5 Alt",
+     "o": "1,09",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY 1,5 Alt",
+     "o": "1,31",
+     "pr": 69,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,12",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "Handikaplı Maç Sonucu (-2,0) 2",
+     "o": "1,28",
+     "pr": 70,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev İki Yarıda da Gol Atamaz",
+     "o": "1,34",
+     "pr": 69,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "11,5 Korner Alt",
+     "o": "1,13",
+     "pr": 71,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 77
+  },
+  {
+   "code": 3373769,
+   "m": "Le Havre – Le Mans",
+   "t": "22:45",
+   "l": "Fransa Ligue 1",
+   "mbs": 1,
+   "lam": "1,42 – 1,36",
+   "xg": "1,23 – 1,45",
+   "ms": "34/28/38",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "1,5 Üst",
+     "o": "1,13",
+     "pr": 75,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "3,5 Alt",
+     "o": "1,17",
+     "pr": 71,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY ÇŞ X-2",
+     "o": "1,15",
+     "pr": 72,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,14",
+     "pr": 72,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,17",
+     "pr": 73,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev İki Yarıda da Gol Atamaz",
+     "o": "1,07",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "6,5 Korner Üst",
+     "o": "1,05",
+     "pr": 77,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 77
+  },
+  {
+   "code": 3373923,
+   "m": "Nice – RC Lens",
+   "t": "22:45",
+   "l": "Fransa Ligue 1",
+   "mbs": 1,
+   "lam": "1,51 – 1,66",
+   "xg": "1,32 – 1,48",
+   "ms": "41/26/33",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Dep 0,5 Üst",
+     "o": "1,09",
+     "pr": 78,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Ev 2,5 Alt",
+     "o": "1,09",
+     "pr": 81,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY KG Yok",
+     "o": "1,11",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,25",
+     "pr": 68,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,13",
+     "pr": 75,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev İki Yarıda da Gol Atamaz",
+     "o": "1,21",
+     "pr": 73,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "7,5 Korner Üst",
+     "o": "1,07",
+     "pr": 76,
+     "n": 1
+    }
+   ],
+   "sel": true,
+   "top": 81
+  },
+  {
+   "code": 3373982,
+   "m": "SK Beveren – Cercle Brugge",
+   "t": "22:45",
+   "l": "Belçika Pro Lig",
+   "mbs": 1,
+   "lam": "1,54 – 1,45",
+   "xg": "1,47 – 1,48",
+   "ms": "41/26/33",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "1,5 Üst",
+     "o": "1,05",
+     "pr": 79,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Ev 2,5 Alt",
+     "o": "1,06",
+     "pr": 80,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY KG Yok",
+     "o": "1,10",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,22",
+     "pr": 68,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,14",
+     "pr": 75,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Dep İki Yarıda da Gol Atamaz",
+     "o": "1,11",
+     "pr": 74,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "7,5 Korner Üst",
+     "o": "1,09",
+     "pr": 74,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 80
+  },
+  {
+   "code": 3374238,
+   "m": "Zulte Waregem – Standard Liege",
+   "t": "22:45",
+   "l": "Belçika Pro Lig",
+   "mbs": 1,
+   "lam": "1,51 – 1,27",
+   "xg": "1,38 – 1,23",
+   "ms": "37/27/36",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Ev 0,5 Üst",
+     "o": "1,10",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "3,5 Alt",
+     "o": "1,26",
+     "pr": 70,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY KG Yok",
+     "o": "1,09",
+     "pr": 79,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,20",
+     "pr": 71,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,14",
+     "pr": 74,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Dep İki Yarıda da Gol Atamaz",
+     "o": "1,13",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "7,5 Korner Üst",
+     "o": "1,07",
+     "pr": 75,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 79
+  },
+  {
+   "code": 3374799,
+   "m": "Las Palmas – Celta Vigo B",
+   "t": "23:00",
+   "l": "İspanya 2. Lig",
+   "mbs": 1,
+   "lam": "1,73 – 1,24",
+   "xg": "2,12 – 1,05",
+   "ms": "59/22/18",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "Dep 0,5 Üst",
+     "o": "1,30",
+     "pr": 67,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Dep 1,5 Alt",
+     "o": "1,16",
+     "pr": 69,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY KG Yok",
+     "o": "1,08",
+     "pr": 77,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,17",
+     "pr": 70,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "Handikaplı Maç Sonucu (-2,0) 2",
+     "o": "1,28",
+     "pr": 66,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Ev Herhangi Bir Yarıyı Kazanır Evet",
+     "o": "1,17",
+     "pr": 69,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "11,5 Korner Alt",
+     "o": "1,14",
+     "pr": 71,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 77
+  },
+  {
+   "code": 3375799,
+   "m": "Real Betis – Santander",
+   "t": "23:00",
+   "l": "İspanya La Liga",
+   "mbs": 1,
+   "lam": "2,24 – 1,51",
+   "xg": "2,88 – 1,27",
+   "ms": "65/18/17",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "2,5 Üst",
+     "o": "1,12",
+     "pr": 75,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "5,5 Alt",
+     "o": "1,05",
+     "pr": 79,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY 2,5 Alt",
+     "o": "1,13",
+     "pr": 74,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "KG Var",
+     "o": "1,24",
+     "pr": 68,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "Handikaplı Maç Sonucu (-3,0) 2",
+     "o": "1,17",
+     "pr": 73,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Dep İki Yarıda da Gol Atamaz",
+     "o": "1,08",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "8,5 Korner Üst",
+     "o": "1,11",
+     "pr": 73,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 79
+  },
+  {
+   "code": 3375888,
+   "m": "Real Madrid B – Zaragoza",
+   "t": "23:00",
+   "l": "İspanya Primera RFEF",
+   "mbs": 3,
+   "lam": "",
+   "xg": "2,43 – 0,69",
+   "ms": "34/29/38",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "1,5 Üst",
+     "o": "1,06",
+     "pr": 79,
+     "n": 2
+    },
+    {
+     "c": "Gol Alt",
+     "p": "3,5 Alt",
+     "o": "1,20",
+     "pr": 64,
+     "n": 2
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY KG Yok",
+     "o": "1,05",
+     "pr": 80,
+     "n": 2
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,16",
+     "pr": 73,
+     "n": 2
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,13",
+     "pr": 78,
+     "n": 2
+    },
+    {
+     "c": "Diğer",
+     "p": "Dep İki Yarıda da Gol Atamaz",
+     "o": "1,11",
+     "pr": 82,
+     "n": 2
+    }
+   ],
+   "sel": false,
+   "top": 82
+  },
+  {
+   "code": 3374158,
+   "m": "Zwolle – Excelsior",
+   "t": "23:00",
+   "l": "Hollanda Eredivisie",
+   "mbs": 1,
+   "lam": "1,42 – 1,31",
+   "xg": "1,54 – 1,41",
+   "ms": "41/27/32",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "1,5 Üst",
+     "o": "1,05",
+     "pr": 78,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Ev 2,5 Alt",
+     "o": "1,06",
+     "pr": 80,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY KG Yok",
+     "o": "1,10",
+     "pr": 78,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,22",
+     "pr": 70,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "ÇŞ 1-2",
+     "o": "1,15",
+     "pr": 74,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Dep İki Yarıda da Gol Atamaz",
+     "o": "1,11",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "7,5 Korner Üst",
+     "o": "1,11",
+     "pr": 73,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 80
+  },
+  {
+   "code": 3374075,
+   "m": "Gil Vicente – Sporting CP",
+   "t": "23:30",
+   "l": "Portekiz Premier Lig",
+   "mbs": 1,
+   "lam": "1,02 – 1,40",
+   "xg": "0,91 – 1,85",
+   "ms": "20/25/55",
+   "picks": [
+    {
+     "c": "Gol Üst",
+     "p": "1,5 Üst",
+     "o": "1,11",
+     "pr": 74,
+     "n": 3
+    },
+    {
+     "c": "Gol Alt",
+     "p": "Dep 2,5 Alt",
+     "o": "1,14",
+     "pr": 76,
+     "n": 3
+    },
+    {
+     "c": "İlk yarı",
+     "p": "İY 0,5 Üst",
+     "o": "1,19",
+     "pr": 69,
+     "n": 3
+    },
+    {
+     "c": "KG",
+     "p": "2. Yarı KG Yok",
+     "o": "1,12",
+     "pr": 75,
+     "n": 3
+    },
+    {
+     "c": "Sonuç / handikap",
+     "p": "Handikaplı Maç Sonucu (2,0) 1",
+     "o": "1,19",
+     "pr": 70,
+     "n": 3
+    },
+    {
+     "c": "Diğer",
+     "p": "Dep İki Yarıda da Gol Atamaz",
+     "o": "1,27",
+     "pr": 68,
+     "n": 3
+    },
+    {
+     "c": "Korner",
+     "p": "6,5 Korner Üst",
+     "o": "1,06",
+     "pr": 76,
+     "n": 1
+    }
+   ],
+   "sel": false,
+   "top": 76
   }
  ]
 }

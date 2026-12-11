@@ -85,6 +85,15 @@ details.it ol{margin:8px 0 4px;padding-left:1.3em;font-size:14px;display:grid;ga
 .warn{font-size:13px;color:var(--mute);margin-top:22px;border-top:1px solid var(--rule);padding-top:12px}
 .toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s}
 .toast.on{opacity:1}
+.pl{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:10px;background:var(--acc);color:var(--bg);font-size:11px;font-weight:700;vertical-align:middle}
+.allm{margin-top:20px;border:1px solid var(--rule);border-radius:16px;padding:10px 12px;background:var(--card)}
+.allm summary{cursor:pointer;font-weight:700;font-size:15px}.allm summary small{display:block;font-weight:400;color:var(--mute);font-size:12px;margin-top:2px}
+.amq{width:100%;margin:10px 0;padding:9px 12px;border-radius:10px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);font:15px system-ui,sans-serif}
+.amw{display:grid;gap:8px}.am{padding:8px 10px;border-radius:12px;border:1px solid var(--rule);background:var(--bg)}.am.on{border-color:var(--acc)}
+.amh b{font-size:14px}.amh small{display:block;color:var(--mute);font-size:12px}
+.amp{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.amp span{font-size:12px;padding:4px 8px;border-radius:9px;border:1px solid var(--rule)}
+.amp i{display:block;font-style:normal;font-size:10px;text-transform:uppercase;letter-spacing:.03em;color:var(--mute)}
+.amp .hi{border-color:var(--win);background:var(--winbg)}.amp .lo{opacity:.7}.amp sup{color:var(--mute)}
 </style>
 </head>
 <body>
@@ -146,13 +155,18 @@ function draw(){
  const info=!fb?"Oylama bu sayfada henüz açık değil.":!UID?"Oylama bağlanıyor…":!open?"Bu günün oylaması kapandı.":mine?"Oyunu verdin ✓ Değiştirmek için yeşil düğmeye dokunup geri al.":"Bir kupona dokunarak oyunu ver.";
  $("out").innerHTML=`<div class="head"><h2>${esc(r.n)}. basamak · ${esc(trDate(r.date))}</h2><span>${r.oddsAt?"Oranlar: "+esc(r.oddsAt)+" · ":""}🗳 ${tot} oy</span></div>${r.note?`<p class="note">${esc(r.note)}</p>`:""}<p class="note">${esc(info)}</p>
  <div class="lay"><div class="cps">${cps.map((c,k)=>{const cs=cpStatus(c),n=cnt(c.id),isMine=mine&&mine.c===c.id;
-  return `<article class="cp ${cs}"><header><strong><span class="rank">${k+1}</span>${esc(c.name)}</strong><em class="st ${cs}">${LBL[cs]}</em></header>
+  return `<article class="cp ${cs}"><header><strong><span class="rank">${k+1}</span>${esc(c.name)}${c.played?' <span class="pl">✓ Oynandı</span>':""}</strong><em class="st ${cs}">${LBL[cs]}</em></header>
   <div class="meta"><span>Oran <b>${esc(c.odd)}</b></span><span title="İki maçın tutma ihtimallerinin ortalaması">Ort. güven <b>%${Math.round(((c.items||[]).reduce((a,i)=>a+num(i.pr),0))/Math.max(1,(c.items||[]).length))}</b></span><span title="İki maçın birlikte tutma ihtimali">Kupon %${esc(c.conf)}</span></div>
   ${(c.items||[]).map(i=>{const key=c.id+"|"+i.id,on=SEL===key;return `<button type="button" class="it ${on?"sel":""}" data-sel="${esc(key)}"><span class="dot ${esc(i.res||"pending")}">${ICO[i.res]||"•"}</span><span>${esc(i.m)}<small>${esc(i.l)} · ${esc(i.t)} · ${esc(i.p)}${i.score?" · "+esc(i.score):""}</small><span class="go">🔍 Detaylı analiz için tıklayın</span></span><span class="o">${esc(i.o)}<small>%${esc(i.pr)}</small>${i.xo||i.xf?`<small class="xo" title="${i.xo?"Dış piyasa ortalama oranı (BetExplorer)":"Bu pazarın dış oranı yok; dış piyasa maç oranlarından hesaplanan tahmini oran"}">Dış ${i.xo?esc(i.xo):"~"+esc(i.xf)}</small>`:""}</span></button>`}).join("")}
   <button type="button" class="vote ${isMine?"mine":""}" data-c="${esc(c.id)}" ${!fb||!UID||!open||(mine&&!isMine)?"disabled":""}><span>${isMine?(open?"✓ Oyun burada · ↩ geri al":"✓ Oyun burada"):mine||!open||!fb?"Oy":"🗳 Bu kupona oy ver"}</span><b>${n}</b></button>
   <div class="vbar"><i style="width:${tot?Math.round(n*100/tot):0}%"></i></div></article>`}).join("")}</div>
- </div>`;
+ </div>${allM(r)}`;
 }
+const allM=r=>{const M=r.matches||[];if(!M.length)return"";
+ return `<details class="allm"><summary>📋 Bütün maçlar · ${M.length} maç, her pazar <small>Her maçta her pazar grubunun en iyi seçimi. Yüzde: üç kaynağın ortalaması (Nesine piyasası, iddaa·lab, football-charts). Korner sadece piyasa. ⭐ = kupondaki maç.</small></summary>
+ <input type="search" class="amq" placeholder="Takım ya da lig ara…" aria-label="Maç ara">
+ <div class="amw">${M.map(m=>`<div class="am${m.sel?" on":""}" data-q="${esc((m.m+" "+m.l).toLocaleLowerCase("tr"))}"><div class="amh"><b>${m.sel?"⭐ ":""}${esc(m.t)} ${esc(m.m)}</b><small>${esc(m.l)} · MBS ${esc(m.mbs)}${m.ms?" · MS % "+esc(m.ms):""}${m.lam?" · λ "+esc(m.lam):""}${m.xg?" · xG "+esc(m.xg):""}</small></div><div class="amp">${m.picks.map(p=>`<span class="${p.pr>=77&&p.n===3?"hi":p.pr>=72?"md":"lo"}"><i>${esc(p.c)}</i>${esc(p.p)} <b>${esc(p.o)}</b> %${esc(p.pr)}${p.n<3?"<sup>"+esc(p.n)+"k</sup>":""}</span>`).join("")}</div></div>`).join("")}</div></details>`};
+document.addEventListener("input",e=>{if(!e.target.classList.contains("amq"))return;const q=e.target.value.trim().toLocaleLowerCase("tr");document.querySelectorAll(".am").forEach(x=>{x.hidden=q&&!x.dataset.q.includes(q)})});
 const openAn=k=>{const cps=(CUR&&CUR.coupons)||[];let f=null;for(const c of cps)for(const i of c.items||[])if(c.id+"|"+i.id===k)f={c,i};if(!f)return;
  const d=$("anDlg");$("anBody").innerHTML=`<h3>${esc(f.i.m)}</h3><p class="sm">${esc(f.i.l)} · ${esc(f.i.t)} · ${esc(f.c.name)}${f.i.score?" · Skor: "+esc(f.i.score):""}</p>${analysis(f.i)}`;d.showModal();$("anBody").scrollTop=0};
 const findSel=cps=>{if(!SEL){const c=cps[0],i=c&&(c.items||[])[0];if(i&&matchMedia("(min-width:821px)").matches)SEL=c.id+"|"+i.id}
