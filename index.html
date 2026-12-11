@@ -31,6 +31,7 @@ h1{font-size:clamp(26px,6vw,36px);line-height:1.1;margin:0 0 4px}
 details.it{border-top:1px dashed var(--rule);padding:6px 2px}
 details.it summary{cursor:pointer;display:grid;grid-template-columns:1.2em minmax(0,1fr) auto;gap:2px 8px;list-style:none;font-size:14px}
 details.it summary::-webkit-details-marker{display:none}
+details.it summary .go{display:block;color:var(--acc);font-size:12px;font-weight:600}details.it[open] summary .go{display:none}
 details.it small{display:block;color:var(--mute);font-size:13px}
 .o{text-align:right;font-weight:600;white-space:nowrap}
 .dot{font-weight:800}.dot.won{color:var(--win)}.dot.lost{color:var(--lose)}.dot.pending{color:var(--wait)}
@@ -40,6 +41,18 @@ details.it ol{margin:8px 0 4px;padding-left:1.3em;font-size:14px;display:grid;ga
 .vote.mine{border-color:var(--win);background:var(--winbg);opacity:1}
 .vote b{font-size:18px}
 .vbar{height:6px;border-radius:3px;background:var(--rule);overflow:hidden}.vbar i{display:block;height:100%;background:var(--win)}
+.an{margin:8px 0 4px;padding:12px;border-radius:14px;background:light-dark(#f2f6fc,#121b26);border:1px solid light-dark(#d6e2f3,#22344a);display:grid;gap:10px}
+.an .pick{padding:10px 12px;border-radius:12px;background:var(--acc);color:#fff;font-weight:700;font-size:15px}
+.an .pick small{display:block;font-weight:500;opacity:.9;font-size:13px}
+.pb{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px}
+.pb div{padding:8px 10px;border-radius:10px;background:var(--bg);border:1px solid var(--rule);font-size:12px;color:var(--mute)}
+.pb b{display:block;font-size:18px;color:var(--ink)}
+.pb i{display:block;height:5px;border-radius:3px;background:var(--rule);margin-top:4px;overflow:hidden}.pb i s{display:block;height:100%;background:var(--acc)}
+.wc{display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px;align-items:start;padding:9px 10px;border-radius:12px;border-left:4px solid var(--c);background:var(--bg);font-size:14px;line-height:1.5}
+.wc em{font-style:normal;font-size:18px;line-height:1.2}
+.wc b{display:block;font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:var(--c)}
+.k-sec{--c:#1f5fbf}.k-mkt{--c:#7b4bc4}.k-mdl{--c:#0d8a8a}.k-frm{--c:#6b7480}.k-risk{--c:#d2551e}.k-conf{--c:#0a8a4a}.k-sq{--c:#b8860b}
+.alts{font-size:13px;color:var(--mute)}.alts b{color:var(--ink)}
 .empty{padding:16px;border:1px dashed var(--rule);border-radius:16px;color:var(--mute);margin-top:14px}
 .warn{font-size:13px;color:var(--mute);margin-top:22px;border-top:1px solid var(--rule);padding-top:12px}
 .toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s}
@@ -74,6 +87,11 @@ const trDate=s=>{const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s||"");return m?new Da
 const istToday=()=>new Date().toLocaleDateString("sv-SE",{timeZone:"Europe/Istanbul"});
 const cpStatus=c=>{const it=c.items||[];if(it.some(i=>i.res==="lost"))return"lost";if(it.length&&it.every(i=>i.res==="won"||i.res==="void"))return"won";return"pending"};
 
+const KIND=[[/^Seçim/i,"k-sec","🎯","Seçim"],[/^Piyasa|Nesine oran|marjsız/i,"k-mkt","💹","Piyasa"],[/iddaa·lab|football-charts|model/i,"k-mdl","🧮","Model"],[/^Risk|Dikkat/i,"k-risk","⚠️","Risk"],[/^Güven|kontrolü/i,"k-conf","✅","Güven"],[/Kadro|cezal|sakat/i,"k-sq","🩹","Kadro"]];
+const kind=w=>{for(const [re,c,e,t] of KIND)if(re.test(w))return {c,e,t};return {c:"k-frm",e:"📊",t:"Form ve istatistik"}};
+const strip=w=>{const t=w.replace(/^(Seçim|Piyasa|Risk|Güven|Dikkat)\s*:\s*/i,"");return t.charAt(0).toLocaleUpperCase("tr")+t.slice(1)};
+const pbar=(v,l)=>v==null||v===""?"":`<div><b>%${esc(String(v).replace(".",","))}</b>${esc(l)}<i><s style="width:${Math.max(0,Math.min(100,num(v)))}%"></s></i></div>`;
+const analysis=i=>`<div class="an"><div class="pick">${esc(i.p)} · oran ${esc(i.o)}<small>Tutma ihtimali ~%${esc(i.pr)}${i.score?" · Skor: "+esc(i.score):""}</small></div><div class="pb">${pbar(i.pm,"Nesine (marjsız)")}${pbar(i.pl,"iddaa·lab modeli")}${pbar(i.pf,"football-charts")}${pbar(i.px,"Dış piyasa")}</div>${(i.why||[]).map(w=>{const k=kind(w);return `<div class="wc ${k.c}"><em>${k.e}</em><span><b>${k.t}</b>${esc(strip(w))}</span></div>`}).join("")}${(i.alt||[]).length?`<p class="alts"><b>Alternatifler:</b> ${i.alt.map(esc).join(" · ")}</p>`:""}</div>`;
 let DATES=[],CUR=null,DAY=null,VOTES=[],UID=null,fb=null,unsub=null,busy=false;
 
 async function loadIndex(){
@@ -99,7 +117,7 @@ function draw(){
  <div class="cps">${cps.map((c,k)=>{const cs=cpStatus(c),n=cnt(c.id),isMine=mine&&mine.c===c.id;
   return `<article class="cp ${cs}"><header><strong><span class="rank">${k+1}</span>${esc(c.name)}</strong><em class="st ${cs}">${LBL[cs]}</em></header>
   <div class="meta"><span>Oran <b>${esc(c.odd)}</b></span><span>Güven <b>%${esc(c.conf)}</b></span></div>
-  ${(c.items||[]).map(i=>`<details class="it"><summary><span class="dot ${esc(i.res||"pending")}">${ICO[i.res]||"•"}</span><span>${esc(i.m)}<small>${esc(i.l)} · ${esc(i.t)} · ${esc(i.p)}${i.score?" · "+esc(i.score):""}</small></span><span class="o">${esc(i.o)}<small>%${esc(i.pr)}</small></span></summary><ol>${(i.why||[]).map(w=>`<li>${esc(w)}</li>`).join("")}</ol></details>`).join("")}
+  ${(c.items||[]).map(i=>`<details class="it"><summary><span class="dot ${esc(i.res||"pending")}">${ICO[i.res]||"•"}</span><span>${esc(i.m)}<small>${esc(i.l)} · ${esc(i.t)} · ${esc(i.p)}${i.score?" · "+esc(i.score):""}</small><span class="go">Analizi aç ›</span></span><span class="o">${esc(i.o)}<small>%${esc(i.pr)}</small></span></summary>${analysis(i)}</details>`).join("")}
   <button type="button" class="vote ${isMine?"mine":""}" data-c="${esc(c.id)}" ${!fb||!UID||!open||(mine&&!isMine)?"disabled":""}><span>${isMine?(open?"✓ Oyun burada · ↩ geri al":"✓ Oyun burada"):mine||!open||!fb?"Oy":"🗳 Bu kupona oy ver"}</span><b>${n}</b></button>
   <div class="vbar"><i style="width:${tot?Math.round(n*100/tot):0}%"></i></div></article>`}).join("")}</div>`;
 }
