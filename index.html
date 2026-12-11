@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Günün Kuponları</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1214);--ink:light-dark(#14161a,#e8eef0);--mute:light-dark(#5b6470,#9aa8ad);--rule:light-dark(#e3e6e9,#263033);--card:light-dark(#f5f7f8,#151c1f);--win:light-dark(#0a8a4a,#4fd38c);--winbg:light-dark(#e7f6ee,#12301f);--lose:light-dark(#c0392b,#ff7a6b);--losebg:light-dark(#fbeceb,#33181a);--wait:light-dark(#8a939c,#7d8a90);--acc:light-dark(#1f5fbf,#7fb0ff)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:20px 14px 60px}
+h1{font-size:clamp(26px,6vw,36px);line-height:1.1;margin:0 0 4px}
+.sub{color:var(--mute);margin:0 0 14px;font-size:15px}
+.bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:10px 0 4px}
+.bar button,.bar input{min-height:44px;padding:8px 12px;border-radius:12px;border:1px solid var(--rule);background:var(--card);color:var(--ink);font:600 15px system-ui,sans-serif}
+.bar button{cursor:pointer;min-width:44px}
+.bar button[disabled]{opacity:.4;cursor:default}
+.head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:baseline;margin-top:14px}
+.head h2{margin:0;font-size:20px}
+.head span{font-size:13px;color:var(--mute)}
+.note{font-size:13px;color:var(--mute);margin:8px 0 0}
+.cps{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin-top:12px}
+.cp{border:1.5px solid var(--rule);border-radius:16px;padding:12px;display:flex;flex-direction:column;gap:6px}
+.cp.won{background:var(--winbg)}.cp.lost{background:var(--losebg)}
+.cp header{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.rank{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--ink);color:var(--bg);font-size:13px;font-weight:700;margin-right:6px}
+.meta{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--mute)}
+.meta b{color:var(--ink);font-size:21px}
+.st{display:inline-block;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:700;color:#fff}
+.st.won{background:var(--win)}.st.lost{background:var(--lose)}.st.pending,.st.void,.st.skipped{background:var(--wait)}
+details.it{border-top:1px dashed var(--rule);padding:6px 2px}
+details.it summary{cursor:pointer;display:grid;grid-template-columns:1.2em minmax(0,1fr) auto;gap:2px 8px;list-style:none;font-size:14px}
+details.it summary::-webkit-details-marker{display:none}
+details.it small{display:block;color:var(--mute);font-size:13px}
+.o{text-align:right;font-weight:600;white-space:nowrap}
+.dot{font-weight:800}.dot.won{color:var(--win)}.dot.lost{color:var(--lose)}.dot.pending{color:var(--wait)}
+details.it ol{margin:8px 0 4px;padding-left:1.3em;font-size:14px;display:grid;gap:6px}
+.vote{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:44px;margin-top:auto;padding:8px 12px;border-radius:12px;border:1.5px solid var(--rule);background:var(--card);color:var(--ink);font:600 15px system-ui,sans-serif;cursor:pointer}
+.vote[disabled]{cursor:default;opacity:.75}
+.vote.mine{border-color:var(--win);background:var(--winbg);opacity:1}
+.vote b{font-size:18px}
+.vbar{height:6px;border-radius:3px;background:var(--rule);overflow:hidden}.vbar i{display:block;height:100%;background:var(--win)}
+.empty{padding:16px;border:1px dashed var(--rule);border-radius:16px;color:var(--mute);margin-top:14px}
+.warn{font-size:13px;color:var(--mute);margin-top:22px;border-top:1px solid var(--rule);padding-top:12px}
+.toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s}
+.toast.on{opacity:1}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>🎟 Günün kuponları</h1>
+<p class="sub">Her gün 5 kupon, her kuponda 2 maç. Maça dokun, analiz açılsın. Beğendiğin kupona oy ver: her gün için 1 oyun var.</p>
+<div class="bar">
+ <button type="button" id="prev" aria-label="Önceki gün">‹</button>
+ <input type="date" id="day" aria-label="Tarih seç">
+ <button type="button" id="next" aria-label="Sonraki gün">›</button>
+ <button type="button" id="today">Bugün</button>
+</div>
+<div id="out"><div class="empty">Yükleniyor…</div></div>
+<p class="warn">Oranlar Nesine'den, ihtimaller tahmindir; hiçbir kupon garanti değildir. 18 yaş altı oynayamaz. Kaybetmeyi göze alabileceğin kadarıyla oyna.</p>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script type="module">
+// Firebase ayarları (herkese açık web ayarlarıdır, gizli değildir). null ise oylama kapalı.
+const FB = null;
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const num=s=>parseFloat(String(s??"").replace(",","."))||0;
+const LBL={won:"Tuttu",lost:"Yattı",pending:"Bekliyor",void:"İptal",skipped:"Oynanmadı"};
+const ICO={won:"✓",lost:"✗",pending:"•",void:"–"};
+const toast=t=>{const e=$("toast");e.textContent=t;e.classList.add("on");clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove("on"),2600)};
+const trDate=s=>{const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s||"");return m?new Date(+m[1],+m[2]-1,+m[3]).toLocaleDateString("tr-TR",{day:"numeric",month:"long",weekday:"long"}):s};
+const istToday=()=>new Date().toLocaleDateString("sv-SE",{timeZone:"Europe/Istanbul"});
+const cpStatus=c=>{const it=c.items||[];if(it.some(i=>i.res==="lost"))return"lost";if(it.length&&it.every(i=>i.res==="won"||i.res==="void"))return"won";return"pending"};
+
+let DATES=[],CUR=null,DAY=null,VOTES=[],UID=null,fb=null,unsub=null,busy=false;
+
+async function loadIndex(){
+ try{const r=await fetch("data/index.json",{cache:"no-store"});DATES=((await r.json()).dates||[]).sort()}catch(e){DATES=[]}
+ const d=$("day");if(DATES.length){d.min=DATES[0];d.max=DATES[DATES.length-1]}
+}
+async function show(date){
+ DAY=date;$("day").value=date;history.replaceState(null,"","#"+date);
+ const i=DATES.indexOf(date);$("prev").disabled=!DATES.some(x=>x<date);$("next").disabled=!DATES.some(x=>x>date);
+ CUR=null;VOTES=[];draw();
+ if(i<0){$("out").innerHTML=`<div class="empty">${esc(trDate(date))} için kupon yok. Kupon olan günler: ${DATES.length?esc(trDate(DATES[0]))+" – "+esc(trDate(DATES[DATES.length-1])):"henüz yok"}.</div>`;watch(null);return}
+ try{const r=await fetch(`data/${date}.json`,{cache:"no-store"});CUR=await r.json()}catch(e){$("out").innerHTML=`<div class="empty">Kuponlar yüklenemedi, sayfayı yenile.</div>`;return}
+ if(DAY!==date)return;draw();watch(date);
+}
+function draw(){
+ if(!CUR){return}
+ const r=CUR,cps=[...(r.coupons||[])].sort((a,b)=>num(b.conf)-num(a.conf));
+ const V=VOTES,tot=V.length,mine=UID?V.find(v=>v.uid===UID):null;
+ const open=r.date>=istToday()&&cps.every(c=>cpStatus(c)==="pending");
+ const cnt=id=>V.filter(v=>v.c===id).length;
+ const info=!fb?"Oylama bu sayfada henüz açık değil.":!UID?"Oylama bağlanıyor…":!open?"Bu günün oylaması kapandı.":mine?"Oyunu verdin ✓ Değiştirmek için yeşil düğmeye dokunup geri al.":"Bir kupona dokunarak oyunu ver.";
+ $("out").innerHTML=`<div class="head"><h2>${esc(r.n)}. basamak · ${esc(trDate(r.date))}</h2><span>${r.oddsAt?"Oranlar: "+esc(r.oddsAt)+" · ":""}🗳 ${tot} oy</span></div>${r.note?`<p class="note">${esc(r.note)}</p>`:""}<p class="note">${esc(info)}</p>
+ <div class="cps">${cps.map((c,k)=>{const cs=cpStatus(c),n=cnt(c.id),isMine=mine&&mine.c===c.id;
+  return `<article class="cp ${cs}"><header><strong><span class="rank">${k+1}</span>${esc(c.name)}</strong><em class="st ${cs}">${LBL[cs]}</em></header>
+  <div class="meta"><span>Oran <b>${esc(c.odd)}</b></span><span>Güven <b>%${esc(c.conf)}</b></span></div>
+  ${(c.items||[]).map(i=>`<details class="it"><summary><span class="dot ${esc(i.res||"pending")}">${ICO[i.res]||"•"}</span><span>${esc(i.m)}<small>${esc(i.l)} · ${esc(i.t)} · ${esc(i.p)}${i.score?" · "+esc(i.score):""}</small></span><span class="o">${esc(i.o)}<small>%${esc(i.pr)}</small></span></summary><ol>${(i.why||[]).map(w=>`<li>${esc(w)}</li>`).join("")}</ol></details>`).join("")}
+  <button type="button" class="vote ${isMine?"mine":""}" data-c="${esc(c.id)}" ${!fb||!UID||!open||(mine&&!isMine)?"disabled":""}><span>${isMine?(open?"✓ Oyun burada · ↩ geri al":"✓ Oyun burada"):mine||!open||!fb?"Oy":"🗳 Bu kupona oy ver"}</span><b>${n}</b></button>
+  <div class="vbar"><i style="width:${tot?Math.round(n*100/tot):0}%"></i></div></article>`}).join("")}</div>`;
+}
+async function watch(date){
+ if(unsub){unsub();unsub=null}
+ if(!fb||!date)return;
+ const q=fb.query(fb.collection(fb.db,"votes"),fb.where("date","==",date));
+ unsub=fb.onSnapshot(q,s=>{VOTES=s.docs.map(d=>Object.assign({},d.data()));draw()},()=>{});
+}
+async function vote(c){
+ if(busy||!fb||!UID||!CUR)return;busy=true;
+ const ref=fb.doc(fb.db,"votes",CUR.date+"_"+UID);const mine=VOTES.find(v=>v.uid===UID);
+ try{
+  if(mine&&mine.c===c){await fb.deleteDoc(ref);toast("Oyun geri alındı.")}
+  else{await fb.setDoc(ref,{date:CUR.date,c,uid:UID,at:fb.serverTimestamp()});toast("Oyun kaydedildi ✓")}
+ }catch(e){toast("Oy kaydedilemedi, tekrar dene.")}
+ busy=false;
+}
+document.addEventListener("click",e=>{const b=e.target.closest(".vote");if(b&&!b.disabled)vote(b.dataset.c)});
+$("day").addEventListener("change",e=>{if(e.target.value)show(e.target.value)});
+$("prev").onclick=()=>{const p=DATES.filter(x=>x<DAY).pop();if(p)show(p)};
+$("next").onclick=()=>{const n=DATES.find(x=>x>DAY);if(n)show(n)};
+$("today").onclick=()=>show(pickDefault());
+const pickDefault=()=>{const t=istToday();return DATES.includes(t)?t:(DATES.filter(x=>x<=t).pop()||DATES[DATES.length-1]||t)};
+
+(async()=>{
+ await loadIndex();
+ const h=location.hash.slice(1);show(/^\d{4}-\d{2}-\d{2}$/.test(h)?h:pickDefault());
+ if(!FB)return;
+ try{
+  const V="10.12.2";
+  const app=await import(`https://www.gstatic.com/firebasejs/${V}/firebase-app.js`);
+  const au=await import(`https://www.gstatic.com/firebasejs/${V}/firebase-auth.js`);
+  const fs=await import(`https://www.gstatic.com/firebasejs/${V}/firebase-firestore.js`);
+  const a=app.initializeApp(FB);
+  fb={db:fs.getFirestore(a),...fs};
+  const auth=au.getAuth(a);
+  au.onAuthStateChanged(auth,u=>{UID=u?u.uid:null;draw()});
+  await au.signInAnonymously(auth);
+  watch(DAY);
+ }catch(e){fb=null;draw()}
+})();
+</script>
+</body>
+</html>

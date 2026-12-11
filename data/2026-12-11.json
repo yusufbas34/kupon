@@ -1,0 +1,456 @@
+{
+ "date": "2026-12-11",
+ "n": 1,
+ "attempt": 1,
+ "oddsAt": "Nesine 11 Ara 10.15",
+ "note": "Yeni düzen: 5 kupon, her kuponda 2 maç (10 farklı maç). İki maçlı kuponlarda her seçim %73–80 olunca kupon oranı 1,23–1,30'da kalıyor, güven %56–60. Art arda 5 basamak geçme ihtimali kabaca %5–6; yine de düşük. Bolton seçiminde oran 1,15'e çıktı.",
+ "status": "pending",
+ "coupons": [
+  {
+   "conf": 60,
+   "id": "r1k1",
+   "items": [
+    {
+     "alt": [
+      "1,5 Üst 1,12 (piyasa %74)",
+      "Nancy 2,5 Alt 1,18 (%70,4)"
+     ],
+     "code": 3368779,
+     "id": "nancy",
+     "l": "Fransa Ligue 2",
+     "m": "AS Nancy – Clermont",
+     "mbs": 1,
+     "o": "1,17",
+     "p": "3,5 Alt",
+     "pf": 81.2,
+     "pl": 85.2,
+     "pm": 71,
+     "pr": 77,
+     "px": 70.8,
+     "res": "pending",
+     "score": "",
+     "src": [
+      "Nesine bülteni (oranlar, 11 Ara 00:55)",
+      "iddaa·lab Dixon-Coles modeli",
+      "football-charts.com modeli (API)",
+      "ESPN form ve gol istatistikleri",
+      "BetExplorer dış piyasa (11 Ara 06.55, 2–4 şirket, pay ayıklanmış): %70.8 · ort. oran 1,31"
+     ],
+     "t": "22:00",
+     "why": [
+      "Seçim: maçta en fazla 3 gol olur.",
+      "Piyasa: 3,5 Alt 1,17 → %71. 2,5 Alt/Üst neredeyse eşit (1,67/1,65); düşük tempolu bir maç bekleniyor.",
+      "iddaa·lab: beklenen gol 1,29 – 0,75 (toplam 2,03) → 3,5 Alt %85.",
+      "football-charts: 1,36 – 0,88 → 3,5 Üst %18,8, yani 3,5 Alt %81.",
+      "Nancy ligin en iyi savunmalarından: 18 attı, sadece 9 yedi. Son lig maçları 0-0, 1-0, 1-0.",
+      "Clermont 13 attı 22 yedi; dış sahada gol üretimi düşük. Lig son 3: 0-3, 2-4, 1-0.",
+      "Model skor dağılımı: 1-0 %17, 0-0 %13, 1-1 %13, 2-0 %11. En olası skorların hepsi 3,5 Alt.",
+      "Risk: Clermont'un 2-4'lük açık maçı. Nancy erken atarsa ve Clermont açılırsa 4 gol olabilir.",
+      "Güven: ortalama %79, Ligue 2 belirsizliği için %77."
+     ],
+     "xf": "1,41",
+     "xo": "1,31"
+    },
+    {
+     "alt": [
+      "11,5 Korner Alt · 1,11 (piyasa %73)"
+     ],
+     "code": "3368484",
+     "id": "corame",
+     "l": "Türkiye 1. Lig",
+     "m": "Çorum FK – Amed Sportif",
+     "mbs": 1,
+     "o": "1,09",
+     "p": "1,5 Üst",
+     "pf": "",
+     "pl": 81,
+     "pm": 76.3,
+     "pr": 78,
+     "res": "pending",
+     "src": [
+      "Nesine bülteni (11 Ara 10.15)",
+      "iddaa·lab (gece taraması)"
+     ],
+     "t": "20:00",
+     "why": [
+      "Seçim: maçta toplam en az 2 gol olur (1,5 Üst). 0-0 ya da 1-0 / 0-1 biterse yatar.",
+      "Nesine oranı 1,09; marjsız piyasa ihtimali %76,3 (11 Ara 10.15).",
+      "iddaa·lab modeli bu seçim için yaklaşık %81 veriyor (gece taramasındaki değer).",
+      "football-charts bu lig için değer vermiyor; güven piyasa ve iddaa·lab ortalamasıyla hesaplandı: (76,3+81)/2 ≈ %78.",
+      "Kadro: Amedspor'da Dia Saba ve Furkan Soyalp cezalı; hücum gücünü azaltabilir, bu yüzden güven yukarı yuvarlanmadı.",
+      "Risk: 1. Lig maçları temkinli başlayabiliyor; ilk yarı 1,5 Alt piyasada %64. Erken gol olmazsa maç kilitlenebilir.",
+      "Bu maç gece listede yedekti; 5 kupon × 2 maç düzenine geçince onuncu maç olarak eklendi. Diğer maçlar kadar ayrıntılı form analizi yapılmadı."
+     ]
+    }
+   ],
+   "name": "Kupon 1",
+   "note": "",
+   "odd": "1,28",
+   "status": "pending"
+  },
+  {
+   "conf": 58,
+   "id": "r1k2",
+   "items": [
+    {
+     "alt": [
+      "İY 0,5 Üst 1,09 (piyasa %76)",
+      "8,5 Korner Üst 1,09 (piyasa %74)"
+     ],
+     "code": 3368594,
+     "id": "genk",
+     "l": "Belçika Pro Lig",
+     "m": "KRC Genk – OH Leuven",
+     "mbs": 1,
+     "o": "1,11",
+     "p": "4,5 Alt",
+     "pf": 87.2,
+     "pl": 87,
+     "pm": 75.4,
+     "pr": 80,
+     "px": 74.3,
+     "res": "pending",
+     "score": "",
+     "src": [
+      "Nesine bülteni (oranlar, 11 Ara 00:55)",
+      "iddaa·lab Dixon-Coles modeli",
+      "football-charts.com modeli (API)",
+      "ESPN form ve gol istatistikleri",
+      "BetExplorer dış piyasa (11 Ara 06.55, 2–4 şirket, pay ayıklanmış): %74.3 · ort. oran 1,25"
+     ],
+     "t": "22:45",
+     "why": [
+      "Seçim: maçta en fazla 4 gol olur (4,5 Alt). 5 ve üstü gol olursa yatar.",
+      "Piyasa: 4,5 Alt 1,11 → marjsız %75,4. 2,5 Üst 1,31 (%63) olduğu için piyasa gollü maç bekliyor, ama 5+ gol ihtimalini sadece %25 görüyor.",
+      "iddaa·lab modeli: beklenen gol Genk 1,71 – Leuven 0,94 (toplam 2,65). Poisson ile 4,5 Alt %87.",
+      "football-charts modeli: beklenen gol 1,79 – 0,85, 4,5 Üst sadece %12,8 → 4,5 Alt %87,2. İki bağımsız model aynı noktada.",
+      "Genk sezonda 24 attı 18 yedi; son 5: 3-3, 3-0, 1-3, 0-1, 0-1. Son 5 maçın yalnızca birinde (3-3) 5+ gol var.",
+      "Leuven 14 attı 20 yedi; son 5: 2-2, 0-1, 2-0, 2-1, 2-2. Hiçbirinde 5 gol yok.",
+      "MS 1 1,36: Genk net favori. Favorinin 2-0, 3-1 tipi galibiyetleri bu seçimi bozmaz.",
+      "Risk: Genk'in hücum gücü yüksek. Erken gol ve Leuven'in açılması 5+ golü getirebilir (3-3 örneği).",
+      "Güven: üç kaynağın ortalaması %83, form riski için %80'e çekildi."
+     ],
+     "xf": "1,35",
+     "xo": "1,25"
+    },
+    {
+     "alt": [
+      "Guingamp gol atar 1,05 (%79)",
+      "Dijon gol atar 1,15 (%72,6)"
+     ],
+     "code": 3368349,
+     "id": "guidij",
+     "l": "Fransa Ligue 2",
+     "m": "Guingamp – Dijon",
+     "mbs": 1,
+     "o": "1,17",
+     "p": "İY 0,5 Üst",
+     "pf": 72.3,
+     "pl": 76.2,
+     "pm": 71.3,
+     "pr": 73,
+     "px": 73.4,
+     "res": "pending",
+     "score": "",
+     "src": [
+      "Nesine bülteni (oranlar, 11 Ara 00:55)",
+      "iddaa·lab Dixon-Coles modeli",
+      "football-charts.com modeli (API)",
+      "ESPN form ve gol istatistikleri",
+      "BetExplorer dış piyasa (11 Ara 06.55, 2–4 şirket, pay ayıklanmış): %73.4 · İY/takım golü oranı yok, 1X2 ve alt/üst oranlarından Poisson ile tahmin"
+     ],
+     "t": "22:00",
+     "why": [
+      "Seçim: ilk yarıda en az 1 gol olur.",
+      "Piyasa: İY 0,5 Üst 1,17 → %71,3. 1,5 Üst 1,06 (%78), KG Var 1,41 (%59).",
+      "iddaa·lab: beklenen gol 1,81 – 1,39 (toplam 3,19), İY 0-0 ~%24 → %76.",
+      "football-charts: İY beklenen gol 1,30 → %72,3.",
+      "Guingamp 19 attı 22 yedi; son lig maçları 2-1, 1-3, 0-3, 3-0. Hepsinde 3 veya daha fazla gol.",
+      "Dijon 21 attı 20 yedi; son 2 maçı 0-0 ve 0-1, son dönemde tempo düşük.",
+      "Bu kupondaki en zayıf halka. Oranı (1,17) 1,50 hedefine yaklaşmak için seçildi.",
+      "Risk: Dijon'un son 2 maçtaki kapalı oyunu.",
+      "Güven: ortalama %73,3 → %73."
+     ],
+     "xf": "1,36"
+    }
+   ],
+   "name": "Kupon 2",
+   "note": "",
+   "odd": "1,30",
+   "status": "pending"
+  },
+  {
+   "conf": 57,
+   "id": "r1k3",
+   "items": [
+    {
+     "alt": [
+      "Udinese gol atar 1,08 (%76,9)",
+      "4,5 Alt 1,11 (%75,4)"
+     ],
+     "code": 3368665,
+     "id": "udifro",
+     "l": "İtalya Serie A",
+     "m": "Udinese – Frosinone",
+     "mbs": 1,
+     "o": "1,10",
+     "p": "İY 0,5 Üst",
+     "pf": 83.1,
+     "pl": 76.7,
+     "pm": 75.6,
+     "pr": 76,
+     "px": 77.1,
+     "res": "pending",
+     "score": "",
+     "src": [
+      "Nesine bülteni (oranlar, 11 Ara 00:55)",
+      "iddaa·lab Dixon-Coles modeli",
+      "football-charts.com modeli (API)",
+      "ESPN form ve gol istatistikleri",
+      "BetExplorer dış piyasa (11 Ara 06.55, 2–4 şirket, pay ayıklanmış): %77.1 · İY/takım golü oranı yok, 1X2 ve alt/üst oranlarından Poisson ile tahmin"
+     ],
+     "t": "22:45",
+     "why": [
+      "Seçim: ilk yarıda en az 1 gol olur.",
+      "Piyasa: İY 0,5 Üst 1,10 → %75,6. 2,5 Üst 1,32, KG Var 1,28: piyasa açık maç bekliyor.",
+      "iddaa·lab: beklenen gol 1,62 – 1,61 (toplam 3,23), İY 0-0 ~%23 → İY gol %77.",
+      "football-charts: İY beklenen gol 1,75 → İY 0,5 Üst %83.",
+      "Udinese 30 gol yedi; son 5'te 0-4, 1-0, 1-1, 1-2, 2-5.",
+      "Frosinone 32 gol attı (ligin üst sırası). Son maçları 4-4 Inter, 3-0 Parma, 1-5 Milan.",
+      "Scout: 4 bölüm bol gol yönünde, KG Var önerisi.",
+      "Risk: Serie A'da ilk yarılar temkinli geçebilir; Udinese–Fiorentina 1-0 tipi kapalı maç.",
+      "Güven: ortalama %78,5 → %76."
+     ],
+     "xf": "1,30"
+    },
+    {
+     "alt": [
+      "6,5 korner Üst 1,07 (%75,7)",
+      "3,5 Alt 1,17 (%71,1)"
+     ],
+     "code": 3374876,
+     "id": "elcsev",
+     "l": "İspanya La Liga",
+     "m": "Elche – Sevilla",
+     "mbs": 1,
+     "o": "1,12",
+     "p": "1,5 Üst",
+     "pf": 78.5,
+     "pl": 75.5,
+     "pm": 74,
+     "pr": 75,
+     "px": 73.8,
+     "res": "pending",
+     "score": "",
+     "src": [
+      "Nesine bülteni (oranlar, 11 Ara 00:55)",
+      "iddaa·lab Dixon-Coles modeli",
+      "football-charts.com modeli (API)",
+      "ESPN form ve gol istatistikleri",
+      "BetExplorer dış piyasa (11 Ara 06.55, 2–4 şirket, pay ayıklanmış): %73.8 · ort. oran 1,28"
+     ],
+     "t": "23:00",
+     "why": [
+      "Seçim: maçta en az 2 gol olur.",
+      "Piyasa: 1,5 Üst 1,12 → %74.",
+      "iddaa·lab: beklenen gol 1,40 – 1,32 (toplam 2,72) → %75,5.",
+      "football-charts: 1,52 – 1,35 → 1,5 Üst %78,5.",
+      "Elche'nin son 5 maçının hepsinde 2+ gol var: 0-2, 3-4, 2-3, 1-1, 0-2.",
+      "Sevilla hücumda patlamış: 6-1 Málaga, 8-1 (kupa), 4-2 Real Sociedad.",
+      "Elche 26 gol yedi; Sevilla 28 attı.",
+      "Risk: Sevilla'nın 0-0 Alavés gibi kapalı maçları. Model İY 0-0 ihtimalini ~%29 görüyor.",
+      "Güven: %75."
+     ],
+     "xf": "1,36",
+     "xo": "1,28"
+    }
+   ],
+   "name": "Kupon 3",
+   "note": "",
+   "odd": "1,23",
+   "status": "pending"
+  },
+  {
+   "conf": 57,
+   "id": "r1k4",
+   "items": [
+    {
+     "alt": [
+      "Lustenau gol atar 1,11 (%74,7)",
+      "4,5 Alt 1,06"
+     ],
+     "code": 3368580,
+     "id": "lust",
+     "l": "Avusturya Bundesliga",
+     "m": "Aus. Lustenau – Hartberg",
+     "mbs": 2,
+     "o": "1,12",
+     "p": "İY 0,5 Üst",
+     "pf": 75.6,
+     "pl": 80.1,
+     "pm": 74,
+     "pr": 76,
+     "px": 75.4,
+     "res": "pending",
+     "score": "",
+     "src": [
+      "Nesine bülteni (oranlar, 11 Ara 00:55)",
+      "iddaa·lab Dixon-Coles modeli",
+      "football-charts.com modeli (API)",
+      "ESPN form ve gol istatistikleri",
+      "BetExplorer dış piyasa (11 Ara 06.55, 2–4 şirket, pay ayıklanmış): %75.4 · İY/takım golü oranı yok, 1X2 ve alt/üst oranlarından Poisson ile tahmin"
+     ],
+     "t": "21:30",
+     "why": [
+      "Seçim: ilk yarıda en az 1 gol olur.",
+      "Piyasa: İY 0,5 Üst 1,12 → %74. Maç 2,5 Üst 1,39 (%60), KG Var 1,34 (%62): gollü maç bekleniyor.",
+      "iddaa·lab: beklenen gol 1,44 – 2,15 (toplam 3,59), İY 0-0 ihtimali ~%20 → İY gol %80.",
+      "football-charts: İY beklenen gol 1,44 → İY 0,5 Üst %75,6.",
+      "Lustenau ligin en çok gol yiyen takımı: 38 gol. Son 2 lig maçı 1-5 ve 2-3.",
+      "Hartberg dış sahada 25 attı; model Hartberg galibiyetini %54 görüyor.",
+      "Dikkat: Nesine'de MBS 2. Bu maç tek başına oynanamaz, kupondaki diğer iki maçla birlikte oynanır.",
+      "Risk: Hartberg'in son 2 maçı 0-0 ve 1-2; temkinli başlayan bir ilk yarı olabilir.",
+      "Güven: üç kaynağın ortalaması %76,6 → %76."
+     ],
+     "xf": "1,33"
+    },
+    {
+     "alt": [
+      "İY 0,5 Üst 1,09 (%76,5)",
+      "7,5 korner Üst 1,09 (%74,5)"
+     ],
+     "code": 3373373,
+     "id": "magnur",
+     "l": "Almanya 2. Bundesliga",
+     "m": "Magdeburg – Nürnberg",
+     "mbs": 1,
+     "o": "1,12",
+     "p": "Nürnberg gol atar (Dep. 0,5 Üst)",
+     "pf": 75.6,
+     "pl": 75.6,
+     "pm": 74.3,
+     "pr": 75,
+     "px": 74.8,
+     "res": "pending",
+     "score": "",
+     "src": [
+      "Nesine bülteni (oranlar, 11 Ara 00:55)",
+      "iddaa·lab Dixon-Coles modeli",
+      "football-charts.com modeli (API)",
+      "ESPN form ve gol istatistikleri",
+      "BetExplorer dış piyasa (11 Ara 06.55, 2–4 şirket, pay ayıklanmış): %74.8 · İY/takım golü oranı yok, 1X2 ve alt/üst oranlarından Poisson ile tahmin"
+     ],
+     "t": "20:30",
+     "why": [
+      "Seçim: Nürnberg en az 1 gol atar.",
+      "Piyasa: Dep. 0,5 Üst 1,12 → %74,3. KG Var 1,29 (%65).",
+      "iddaa·lab: Nürnberg beklenen gol 1,41 → gol atma %75,6.",
+      "football-charts: Nürnberg beklenen gol 1,41 → %75,6. İki model birebir aynı.",
+      "Nürnberg son 5 maçın hepsinde gol attı: 1-3, 1-3, 1-2, 2-0, 3-1. Sezon 29 gol.",
+      "Magdeburg güçlü (32 attı, 16 yedi; son 5: 4G 1B), ama son 5 maçın 4'ünde gol yedi.",
+      "Model Magdeburg galibiyeti bekliyor (%52); 2-1 en olası skor (%9).",
+      "Risk: Magdeburg'un iyi savunduğu bir maçta 2-0 veya 3-0 gibi 'Nürnberg atamaz' senaryosu (~%25).",
+      "Güven: %75."
+     ],
+     "xf": "1,34"
+    }
+   ],
+   "name": "Kupon 4",
+   "note": "",
+   "odd": "1,25",
+   "status": "pending"
+  },
+  {
+   "conf": 56,
+   "id": "r1k5",
+   "items": [
+    {
+     "alt": [
+      "1,5 Üst 1,07 (piyasa %77,8)",
+      "5,5 kart Alt 1,11 (%72,9)",
+      "11,5 korner Alt 1,11 (%72,8)"
+     ],
+     "code": 3368496,
+     "id": "auxtou",
+     "l": "Fransa Ligue 1",
+     "m": "Auxerre – Toulouse",
+     "mbs": 1,
+     "o": "1,13",
+     "p": "Toulouse 2,5 Alt (Dep. 2,5 Alt)",
+     "pf": 85.1,
+     "pl": 84.1,
+     "pm": 73.6,
+     "pr": 77,
+     "px": 74.1,
+     "res": "pending",
+     "score": "",
+     "src": [
+      "Nesine bülteni (oranlar, 11 Ara 00:55)",
+      "iddaa·lab Dixon-Coles modeli",
+      "football-charts.com modeli (API)",
+      "ESPN form ve gol istatistikleri",
+      "BetExplorer dış piyasa (11 Ara 06.55, 2–4 şirket, pay ayıklanmış): %74.1 · İY/takım golü oranı yok, 1X2 ve alt/üst oranlarından Poisson ile tahmin"
+     ],
+     "t": "22:45",
+     "why": [
+      "Seçim: Toulouse en fazla 2 gol atar. 3+ atarsa yatar.",
+      "Piyasa: Deplasman 2,5 Alt 1,13 → marjsız %73,6.",
+      "iddaa·lab: Toulouse beklenen golü 1,37 → 2 ve altı %84.",
+      "football-charts: Toulouse beklenen golü 1,32 → 2 ve altı yaklaşık %85.",
+      "Toulouse sezon: 19 attı 19 yedi; maç başı ortalama gol 1,3 civarı.",
+      "Toulouse son 5: 0-2 PSG, 3-2 Rennes, 1-1 Lens, 3-1 Strasbourg, 0-2 Marsilya. 5 maçın 2'sinde 3 gol atmış, en büyük risk bu.",
+      "Auxerre 28 gol yedi, savunması zayıf. Ama son 3 maçta 1-1, 0-2, 1-1 ile kapalı oynuyor.",
+      "Scout 'Pas' diyor: bol gol sinyali yok, karşılıklı geçmiş az gollü.",
+      "Güven: modeller %84–85, piyasa %74. Toulouse'un son formundaki 3'lük maçlar yüzünden %77'ye çekildi."
+     ],
+     "xf": "1,35"
+    },
+    {
+     "alt": [
+      "1,5 Üst 1,12 (%74,3)",
+      "7,5 korner Üst 1,11 (%72,9)"
+     ],
+     "code": 3368320,
+     "id": "bolwre",
+     "l": "İngiltere Championship",
+     "m": "Bolton – Wrexham",
+     "mbs": 1,
+     "o": "1,15",
+     "p": "Bolton gol atar (Ev 0,5 Üst)",
+     "pf": 80.9,
+     "pl": 76.8,
+     "pm": 72.5,
+     "pr": 73,
+     "px": 73.3,
+     "res": "pending",
+     "score": "",
+     "src": [
+      "Nesine bülteni (oranlar, 11 Ara 00:55)",
+      "iddaa·lab Dixon-Coles modeli",
+      "football-charts.com modeli (API)",
+      "ESPN form ve gol istatistikleri",
+      "BetExplorer dış piyasa (11 Ara 06.55, 2–4 şirket, pay ayıklanmış): %73.3 · İY/takım golü oranı yok, 1X2 ve alt/üst oranlarından Poisson ile tahmin"
+     ],
+     "t": "23:00",
+     "why": [
+      "Seçim: Bolton en az 1 gol atar.",
+      "Piyasa: Ev 0,5 Üst 1,14 → %73. Maç dengeli (2,35 / 2,96 / 2,29).",
+      "iddaa·lab: Bolton beklenen gol 1,46 → %76,8.",
+      "football-charts: Bolton beklenen gol 1,66 → %80,9.",
+      "Bolton hücumu formda: son 4 maçta 2-1, 3-1, 4-2, 1-3 ile her maçta gol. Sezonda 31 gol.",
+      "Wrexham savunması sağlam: 22 gol, son 5'te 3 gol yedi, 3 maçta gol yemedi. Seçimin ana riski bu.",
+      "Starting11'de bir 'Stephenson kas sakatlığı' notu var, detayı doğrulanamadı.",
+      "Risk: Wrexham'ın 1-0'lık kapalı deplasman galibiyetleri (Lincoln, Portsmouth).",
+      "Güven: ortalama %77, Wrexham'ın son savunma formu için %74.",
+      "11 Ara 10.15 kontrolü: Nesine oranı 1,14'ten 1,15'e çıktı (piyasa %72,5), güven 74'ten 73'e indirildi."
+     ],
+     "xf": "1,36"
+    }
+   ],
+   "name": "Kupon 5",
+   "note": "",
+   "odd": "1,30",
+   "status": "pending"
+  }
+ ]
+}
