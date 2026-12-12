@@ -3,7 +3,7 @@
  "n": 2,
  "attempt": 1,
  "oddsAt": "Nesine 11 Ara 21.00",
- "note": "12 Aralık (3. sürüm): her kupon en az 1,25. 117 maçın bütün pazarları üç kaynakla tarandı (gol alt/üst, İY, KG, MS, ÇŞ, İY/MS, handikap, 'iki yarıda gol', korner). Oranı yükseltmek için 1,10–1,17 aralığındaki seçimler alındı; bu yüzden güven bir önceki sürüme göre 1–2 puan düşük. Karışım: 5 Alt, 2 Üst, 1 ÇŞ, 1 İY KG Yok, 1 'iki yarıda gol'. Bu oran aralığında MS, İY/MS, İY 1,5 Üst ve KG Var hiçbir maçta %70'e çıkmıyor. Korner sadece piyasadan bakıldığı için alternatif olarak yazıldı.",
+ "note": "12 Aralık (3. sürüm): her kupon en az 1,25. 117 maçın bütün pazarları üç kaynakla tarandı (gol alt/üst, İY, KG, MS, ÇŞ, İY/MS, handikap, 'iki yarıda gol', korner). Oranı yükseltmek için 1,10–1,17 aralığındaki seçimler alındı; bu yüzden güven bir önceki sürüme göre 1–2 puan düşük. Karışım: 5 Alt, 2 Üst, 1 ÇŞ, 1 İY KG Yok, 1 'iki yarıda gol'. Bu oran aralığında MS, İY/MS, İY 1,5 Üst ve KG Var hiçbir maçta %70'e çıkmıyor. Korner sadece piyasadan bakıldığı için alternatif olarak yazıldı. Sabah kontrolü (12 Ara 06.40): basamak gece hazırlandığı için yenisi eklenmedi. Nesine bülteni ve iddaa·lab bu ortamdan açılamadı, oranlar yeniden doğrulanamadı; oynamadan önce Nesine'de bak. Haberlerde geçersizleşen seçim bulunmadı.",
  "status": "pending",
  "coupons": [
   {
@@ -11,20 +11,34 @@
    "id": "d12k1",
    "items": [
     {
-     "id": "kortrijk",
+     "alt": [
+      "4,5 Alt 1,05 (ortalama %86)",
+      "Handikaplı Maç Sonucu (-2,0) 2 1,06 (ortalama %84)",
+      "1. Yarı Karşılıklı Gol Yok 1,11 (ortalama %80)",
+      "12,5 Korner Alt/Üst Alt 1,12 (sadece piyasa %72)"
+     ],
      "code": 3373099,
-     "m": "Kortrijk – Lommel SK",
+     "id": "kortrijk",
      "l": "Belçika Pro Lig",
-     "t": "18:00",
+     "m": "Kortrijk – Lommel SK",
      "mbs": 1,
-     "p": "Kortrijk 2,5 Alt",
      "o": "1,11",
-     "pm": 75.1,
-     "pl": 87.0,
+     "p": "Kortrijk 2,5 Alt",
      "pf": 94.9,
+     "pl": 87,
+     "pm": 75.1,
      "pr": 83,
+     "px": 76.8,
      "res": "pending",
      "score": "",
+     "src": [
+      "Nesine bülteni (oranlar, 11 Ara 21.00)",
+      "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
+      "football-charts.com dc_base modeli (API)",
+      "Bütün pazar taraması: aynı λ değerleriyle İY/2Y ayrı Poisson (İY payı %44)",
+      "BetExplorer dış piyasa (12 Ara 06.55, 3 şirket, pay ayıklanmış): %76.8 · Kortrijk golü oranı yok; 1X2 ve 2,5 alt/üstten Poisson ile tahmin (λ 1,66–1,36)"
+     ],
+     "t": "18:00",
      "why": [
       "Seçim: Kortrijk en fazla 2 gol atar. 3 ve üstü atarsa kaybeder, diğer bütün skorlarda kazanır.",
       "Piyasa: Ev 2,5 Alt 1,11 → %75. MS oranları 1,93 / 3,21 / 2,70; Kortrijk hafif favori ama ezici değil.",
@@ -37,34 +51,37 @@
       "Alternatif kıyas: Lommel 0,5 Üst de %75 ama oran aynı. Ev 2,5 Alt üç modelin en uyumlu olduğu pazar.",
       "Güven: ortalama %85,7. Football-charts'ın uç değeri ve Kortrijk'in son H2H'deki 4 golü için %83'e çektim."
      ],
+     "xf": "1,30"
+    },
+    {
      "alt": [
-      "4,5 Alt 1,05 (ortalama %86)",
-      "Handikaplı Maç Sonucu (-2,0) 2 1,06 (ortalama %84)",
-      "1. Yarı Karşılıklı Gol Yok 1,11 (ortalama %80)",
-      "12,5 Korner Alt/Üst Alt 1,12 (sadece piyasa %72)"
+      "1. Yarı 2,5 Alt 1,07 (ortalama %82)",
+      "1. Yarı Karşılıklı Gol Yok 1,11 (ortalama %77)",
+      "4,5 Alt 1,17 (ortalama %77)",
+      "8,5 Korner Alt/Üst Üst 1,11 (sadece piyasa %73)"
      ],
+     "code": 3372903,
+     "id": "hertha",
+     "l": "Almanya Bundesliga 2",
+     "m": "Hertha Berlin – Darmstadt 98",
+     "mbs": 1,
+     "o": "1,14",
+     "p": "Hertha 3,5 Alt",
+     "pf": 85,
+     "pl": 84.8,
+     "pm": 73.2,
+     "pr": 79,
+     "px": 75.8,
+     "res": "pending",
+     "score": "",
      "src": [
       "Nesine bülteni (oranlar, 11 Ara 21.00)",
       "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
       "football-charts.com dc_base modeli (API)",
-      "Bütün pazar taraması: aynı λ değerleriyle İY/2Y ayrı Poisson (İY payı %44)"
-     ]
-    },
-    {
-     "id": "hertha",
-     "code": 3372903,
-     "m": "Hertha Berlin – Darmstadt 98",
-     "l": "Almanya Bundesliga 2",
+      "Bütün pazar taraması: aynı λ değerleriyle İY/2Y ayrı Poisson (İY payı %44)",
+      "BetExplorer dış piyasa (12 Ara 06.55, 3 şirket, pay ayıklanmış): %75.8 · Hertha golü oranı yok; 1X2 ve 2,5 alt/üstten Poisson ile tahmin (λ 2,5–0,96)"
+     ],
      "t": "15:00",
-     "mbs": 1,
-     "p": "Hertha 3,5 Alt",
-     "o": "1,14",
-     "pm": 73.2,
-     "pl": 84.8,
-     "pf": 85.0,
-     "pr": 79,
-     "res": "pending",
-     "score": "",
      "why": [
       "Seçim: Hertha en fazla 3 gol atar.",
       "Piyasa: Ev 3,5 Alt 1,14 → %73. Hertha MS 1,17 ile güçlü favori.",
@@ -77,18 +94,7 @@
       "Alternatif: İY 2,5 Alt 1,07 (%82), Toplam 4,5 Alt 1,17 (%77).",
       "Güven: ortalama %81. Piyasa farkı için %79."
      ],
-     "alt": [
-      "1. Yarı 2,5 Alt 1,07 (ortalama %82)",
-      "1. Yarı Karşılıklı Gol Yok 1,11 (ortalama %77)",
-      "4,5 Alt 1,17 (ortalama %77)",
-      "8,5 Korner Alt/Üst Üst 1,11 (sadece piyasa %73)"
-     ],
-     "src": [
-      "Nesine bülteni (oranlar, 11 Ara 21.00)",
-      "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
-      "football-charts.com dc_base modeli (API)",
-      "Bütün pazar taraması: aynı λ değerleriyle İY/2Y ayrı Poisson (İY payı %44)"
-     ]
+     "xf": "1,32"
     }
    ],
    "name": "Kupon 1",
@@ -102,20 +108,34 @@
    "id": "d12k2",
    "items": [
     {
-     "id": "eyup",
+     "alt": [
+      "4,5 Alt 1,21 (ortalama %76)",
+      "Deplasman 3,5 Alt 1,30 (ortalama %76)",
+      "2. Yarı Karşılıklı Gol Yok 1,11 (ortalama %74)",
+      "7,5 Korner Alt/Üst Üst 1,07 (sadece piyasa %75)"
+     ],
      "code": 3373294,
-     "m": "Eyüpspor – Galatasaray",
+     "id": "eyup",
      "l": "Türkiye Süper Ligi",
-     "t": "19:00",
+     "m": "Eyüpspor – Galatasaray",
      "mbs": 1,
-     "p": "İY 2,5 Alt",
      "o": "1,10",
-     "pm": 75.8,
-     "pl": 85.5,
+     "p": "İY 2,5 Alt",
      "pf": 83.4,
+     "pl": 85.5,
+     "pm": 75.8,
      "pr": 79,
+     "px": 78.3,
      "res": "pending",
      "score": "",
+     "src": [
+      "Nesine bülteni (oranlar, 11 Ara 21.00)",
+      "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
+      "football-charts.com dc_base modeli (API)",
+      "Bütün pazar taraması: aynı λ değerleriyle İY/2Y ayrı Poisson (İY payı %44)",
+      "BetExplorer dış piyasa (12 Ara 06.55, 3 şirket, pay ayıklanmış): %78.3 · İY oranı yok; 1X2 ve 2,5 alt/üstten Poisson ile tahmin (İY payı %44, λ 0,72–2,92)"
+     ],
+     "t": "19:00",
      "why": [
       "Seçim: ilk yarıda en fazla 2 gol olur.",
       "Piyasa: İY 2,5 Alt 1,10 → %76. Maç geneli 2,5 Üst 1,18, yani piyasa bol gol bekliyor; ama ilk yarıda 3 gol nadirdir.",
@@ -126,36 +146,39 @@
       "Karşılıklı geçmiş: Eyüp–GS maçları golcü geçti (örn. Ara 2024'te 2-2). Bu yüzden maç geneli pazarlarından uzak durup ilk yarıyı seçtim.",
       "Risk: GS erken 2 gol bulur ve Eyüp yarı sonuna doğru karşılık verirse 2-1 → 3 gol olabilir. Kadro haberleri (sakat/cezalı) maç sabahı kontrol edilmeli.",
       "Alternatif: 4,5 Alt 1,21 (%76), GS 3,5 Alt 1,30 (%76).",
-      "Güven: ortalama %81,1. GS'nin hücum gücü için %79."
+      "Güven: ortalama %81,1. GS'nin hücum gücü için %79.",
+      "Sabah kontrolü (12 Ara): Galatasaray'da Osimhen ve Leao sakat, Davinson Sanchez cezalı; hücumdaki eksikler ilk yarıda 3+ gol ihtimalini azaltır, seçim geçerli."
      ],
+     "xf": "1,28"
+    },
+    {
      "alt": [
-      "4,5 Alt 1,21 (ortalama %76)",
-      "Deplasman 3,5 Alt 1,30 (ortalama %76)",
-      "2. Yarı Karşılıklı Gol Yok 1,11 (ortalama %74)",
-      "7,5 Korner Alt/Üst Üst 1,07 (sadece piyasa %75)"
+      "Deplasman 2,5 Alt 1,09 (ortalama %84)",
+      "Handikaplı Maç Sonucu (2,0) 1 1,14 (ortalama %79)",
+      "2. Yarı Karşılıklı Gol Yok 1,10 (ortalama %78)"
      ],
+     "code": 3373019,
+     "id": "stevenage",
+     "l": "İngiltere 1. Lig",
+     "m": "Stevenage – Stockport",
+     "mbs": 2,
+     "o": "1,15",
+     "p": "3,5 Alt",
+     "pf": 84.4,
+     "pl": 82.5,
+     "pm": 69.7,
+     "pr": 78,
+     "px": 70.6,
+     "res": "pending",
+     "score": "",
      "src": [
       "Nesine bülteni (oranlar, 11 Ara 21.00)",
       "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
       "football-charts.com dc_base modeli (API)",
-      "Bütün pazar taraması: aynı λ değerleriyle İY/2Y ayrı Poisson (İY payı %44)"
-     ]
-    },
-    {
-     "id": "stevenage",
-     "code": 3373019,
-     "m": "Stevenage – Stockport",
-     "l": "İngiltere 1. Lig",
+      "Bütün pazar taraması: aynı λ değerleriyle İY/2Y ayrı Poisson (İY payı %44)",
+      "BetExplorer dış piyasa (12 Ara 06.55, 2 şirket, pay ayıklanmış): %70.6 · ort. oran 1,32"
+     ],
      "t": "15:30",
-     "mbs": 2,
-     "p": "3,5 Alt",
-     "o": "1,15",
-     "pm": 69.7,
-     "pl": 82.5,
-     "pf": 84.4,
-     "pr": 78,
-     "res": "pending",
-     "score": "",
      "why": [
       "Seçim: maçta en fazla 3 gol olur.",
       "Piyasa: 3,5 Alt 1,15 → %70. Toplam 2,5 Alt/Üst 1,61/1,59 ile dengede.",
@@ -167,21 +190,12 @@
       "Risk: MBS 2. Piyasa iki modelden temkinli (%70); bu farkı güvene yansıttım.",
       "Güven: ortalama %78,9 → %78."
      ],
-     "alt": [
-      "Deplasman 2,5 Alt 1,09 (ortalama %84)",
-      "Handikaplı Maç Sonucu (2,0) 1 1,14 (ortalama %79)",
-      "2. Yarı Karşılıklı Gol Yok 1,10 (ortalama %78)"
-     ],
-     "src": [
-      "Nesine bülteni (oranlar, 11 Ara 21.00)",
-      "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
-      "football-charts.com dc_base modeli (API)",
-      "Bütün pazar taraması: aynı λ değerleriyle İY/2Y ayrı Poisson (İY payı %44)"
-     ]
+     "xf": "1,42",
+     "xo": "1,32"
     }
    ],
    "name": "Kupon 2",
-   "note": "",
+   "note": "Sabah kontrolü: Galatasaray'da Osimhen ve Leao sakat, Davinson Sanchez cezalı (Milli Gazete). Hücum eksikleri ilk yarı gol beklentisini düşürür; seçim geçerli.",
    "odd": "1,26",
    "played": false,
    "status": "pending"
@@ -191,20 +205,34 @@
    "id": "d12k3",
    "items": [
     {
-     "id": "kiel",
+     "alt": [
+      "Deplasman İki Yarıda da Gol Atamaz 1,12 (ortalama %78)",
+      "Ev Sahibi 0,5 Üst 1,08 (ortalama %75)",
+      "Ev Sahibi İki Yarıda da Gol Atamaz 1,16 (ortalama %75)",
+      "1. Yarı 6,5 Korner Alt/Üst Alt 1,14 (sadece piyasa %71)"
+     ],
      "code": 3373337,
-     "m": "Holstein Kiel – Hannover 96",
+     "id": "kiel",
      "l": "Almanya Bundesliga 2",
-     "t": "15:00",
+     "m": "Holstein Kiel – Hannover 96",
      "mbs": 1,
-     "p": "İY KG Yok",
      "o": "1,10",
-     "pm": 76.0,
+     "p": "İY KG Yok",
+     "pf": 82,
      "pl": 81.1,
-     "pf": 82.0,
+     "pm": 76,
      "pr": 79,
+     "px": 77.6,
      "res": "pending",
      "score": "",
+     "src": [
+      "Nesine bülteni (oranlar, 11 Ara 21.00)",
+      "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
+      "football-charts.com dc_base modeli (API)",
+      "Bütün pazar taraması: aynı λ değerleriyle İY/2Y ayrı Poisson (İY payı %44)",
+      "BetExplorer dış piyasa (12 Ara 06.55, 3 şirket, pay ayıklanmış): %77.6 · İY KG oranı yok; 1X2 ve 2,5 alt/üstten Poisson ile tahmin (İY payı %44, λ 1,5–1,42)"
+     ],
+     "t": "15:00",
      "why": [
       "Seçim: ilk yarıda iki takım birden gol atmaz. İY 0-0, 1-0, 0-1, 2-0 hepsi kazandırır; İY 1-1, 2-1, 1-2 kaybettirir.",
       "Piyasa: 1,10 → %76. MS 2,16 / 3,11 / 2,40; çok dengeli bir 2. Bundesliga maçı.",
@@ -216,34 +244,37 @@
       "Risk: erken bir golden sonra maçın açılması ve yarı bitmeden karşılık gelmesi.",
       "Güven: ortalama %79,7 → %79."
      ],
+     "xf": "1,29"
+    },
+    {
      "alt": [
-      "Deplasman İki Yarıda da Gol Atamaz 1,12 (ortalama %78)",
-      "Ev Sahibi 0,5 Üst 1,08 (ortalama %75)",
-      "Ev Sahibi İki Yarıda da Gol Atamaz 1,16 (ortalama %75)",
-      "1. Yarı 6,5 Korner Alt/Üst Alt 1,14 (sadece piyasa %71)"
+      "Ev Sahibi 0,5 Üst 1,09 (ortalama %78)",
+      "Handikaplı Maç Sonucu (-2,0) 2 1,07 (ortalama %78)",
+      "Çifte Şans 1-2 1,16 (ortalama %74)",
+      "6,5 Korner Alt/Üst Üst 1,06 (sadece piyasa %76)"
      ],
+     "code": 3374100,
+     "id": "maritimo",
+     "l": "Portekiz Premier Lig",
+     "m": "Maritimo – Rio Ave",
+     "mbs": 1,
+     "o": "1,16",
+     "p": "1,5 Üst",
+     "pf": 78.5,
+     "pl": 80.1,
+     "pm": 71.8,
+     "pr": 76,
+     "px": 71.7,
+     "res": "pending",
+     "score": "",
      "src": [
       "Nesine bülteni (oranlar, 11 Ara 21.00)",
       "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
       "football-charts.com dc_base modeli (API)",
-      "Bütün pazar taraması: aynı λ değerleriyle İY/2Y ayrı Poisson (İY payı %44)"
-     ]
-    },
-    {
-     "id": "maritimo",
-     "code": 3374100,
-     "m": "Maritimo – Rio Ave",
-     "l": "Portekiz Premier Lig",
+      "Bütün pazar taraması: aynı λ değerleriyle İY/2Y ayrı Poisson (İY payı %44)",
+      "BetExplorer dış piyasa (12 Ara 06.55, 2 şirket, pay ayıklanmış): %71.7 · ort. oran 1,30"
+     ],
      "t": "21:00",
-     "mbs": 1,
-     "p": "1,5 Üst",
-     "o": "1,16",
-     "pm": 71.8,
-     "pl": 80.1,
-     "pf": 78.5,
-     "pr": 76,
-     "res": "pending",
-     "score": "",
      "why": [
       "Seçim: maçta en az 2 gol olur. 0-0, 1-0, 0-1 kaybettirir.",
       "Piyasa: 1,5 Üst 1,16 → %72. Maritimo MS 1,81 ile hafif favori.",
@@ -255,18 +286,8 @@
       "Risk: Portekiz'de alt-orta sıra maçları 1-0 kilitlenebiliyor.",
       "Güven: ortalama %76,8 → %76."
      ],
-     "alt": [
-      "Ev Sahibi 0,5 Üst 1,09 (ortalama %78)",
-      "Handikaplı Maç Sonucu (-2,0) 2 1,07 (ortalama %78)",
-      "Çifte Şans 1-2 1,16 (ortalama %74)",
-      "6,5 Korner Alt/Üst Üst 1,06 (sadece piyasa %76)"
-     ],
-     "src": [
-      "Nesine bülteni (oranlar, 11 Ara 21.00)",
-      "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
-      "football-charts.com dc_base modeli (API)",
-      "Bütün pazar taraması: aynı λ değerleriyle İY/2Y ayrı Poisson (İY payı %44)"
-     ]
+     "xf": "1,39",
+     "xo": "1,30"
     }
    ],
    "name": "Kupon 3",
@@ -280,20 +301,34 @@
    "id": "d12k4",
    "items": [
     {
-     "id": "rapid",
+     "alt": [
+      "1. Yarı 2,5 Alt 1,08 (ortalama %82)",
+      "1. Yarı Karşılıklı Gol Yok 1,09 (ortalama %78)",
+      "4,5 Alt 1,17 (ortalama %77)",
+      "En Çok Korner Ev. 1,08 (sadece piyasa %72)"
+     ],
      "code": 3373995,
-     "m": "Rapid Wien – SV Ried",
+     "id": "rapid",
      "l": "Avusturya Bundesliga",
-     "t": "21:30",
+     "m": "Rapid Wien – SV Ried",
      "mbs": 2,
-     "p": "Rapid 3,5 Alt",
      "o": "1,17",
-     "pm": 71.3,
-     "pl": 84.6,
+     "p": "Rapid 3,5 Alt",
      "pf": 84.6,
+     "pl": 84.6,
+     "pm": 71.3,
      "pr": 78,
+     "px": 74.5,
      "res": "pending",
      "score": "",
+     "src": [
+      "Nesine bülteni (oranlar, 11 Ara 21.00)",
+      "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
+      "football-charts.com dc_base modeli (API)",
+      "Bütün pazar taraması: aynı λ değerleriyle İY/2Y ayrı Poisson (İY payı %44)",
+      "BetExplorer dış piyasa (12 Ara 06.55, 2 şirket, pay ayıklanmış): %74.5 · Rapid golü oranı yok; 1X2 ve 2,5 alt/üstten Poisson ile tahmin (λ 2,56–0,9)"
+     ],
+     "t": "21:30",
      "why": [
       "Seçim: Rapid Wien en fazla 3 gol atar.",
       "Piyasa: Ev 3,5 Alt 1,17 → %71. Rapid MS 1,11 ile çok net favori; piyasa farklı bir galibiyeti de fiyatlıyor.",
@@ -306,34 +341,37 @@
       "Alternatif: İY 2,5 Alt 1,08 (%82) daha güvenli ama oran düşük. Ried 1,5 Alt 1,08 (%75).",
       "Güven: ortalama %80,2. Piyasa farkı ve MBS2 için %78."
      ],
+     "xf": "1,34"
+    },
+    {
      "alt": [
-      "1. Yarı 2,5 Alt 1,08 (ortalama %82)",
-      "1. Yarı Karşılıklı Gol Yok 1,09 (ortalama %78)",
-      "4,5 Alt 1,17 (ortalama %77)",
-      "En Çok Korner Ev. 1,08 (sadece piyasa %72)"
+      "1. Yarı 0,5 Üst 1,09 (ortalama %77)",
+      "1. Yarı Çifte Şans 1-X 1,09 (ortalama %77)",
+      "Deplasman İki Yarıda da Gol Atamaz 1,11 (ortalama %76)",
+      "8,5 Korner Alt/Üst Üst 1,11 (sadece piyasa %73)"
      ],
+     "code": 3373182,
+     "id": "dresden",
+     "l": "Almanya Bundesliga 2",
+     "m": "D. Dresden – E. Cottbus",
+     "mbs": 1,
+     "o": "1,10",
+     "p": "ÇŞ 1-2 (beraberlik olmaz)",
+     "pf": 79.3,
+     "pl": 77.1,
+     "pm": 75.6,
+     "pr": 77,
+     "px": 76.5,
+     "res": "pending",
+     "score": "",
      "src": [
       "Nesine bülteni (oranlar, 11 Ara 21.00)",
       "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
       "football-charts.com dc_base modeli (API)",
-      "Bütün pazar taraması: aynı λ değerleriyle İY/2Y ayrı Poisson (İY payı %44)"
-     ]
-    },
-    {
-     "id": "dresden",
-     "code": 3373182,
-     "m": "D. Dresden – E. Cottbus",
-     "l": "Almanya Bundesliga 2",
+      "Bütün pazar taraması: aynı λ değerleriyle İY/2Y ayrı Poisson (İY payı %44)",
+      "BetExplorer dış piyasa (12 Ara 06.55, 3 şirket, pay ayıklanmış): %76.5 · çifte şans oranı yok; 1X2 beraberlik ihtimalinden"
+     ],
      "t": "22:30",
-     "mbs": 1,
-     "p": "ÇŞ 1-2 (beraberlik olmaz)",
-     "o": "1,10",
-     "pm": 75.6,
-     "pl": 77.1,
-     "pf": 79.3,
-     "pr": 77,
-     "res": "pending",
-     "score": "",
      "why": [
       "Seçim: maç berabere bitmez.",
       "Piyasa: ÇŞ 1-2 1,10 → %76. 2,5 Üst 1,28, KG Var 1,29: gollü maç bekleniyor.",
@@ -345,18 +383,7 @@
       "Risk: 1-1'lik dengeli bir maç ya da geç beraberlik golü.",
       "Güven: ortalama %77,3 → %77."
      ],
-     "alt": [
-      "1. Yarı 0,5 Üst 1,09 (ortalama %77)",
-      "1. Yarı Çifte Şans 1-X 1,09 (ortalama %77)",
-      "Deplasman İki Yarıda da Gol Atamaz 1,11 (ortalama %76)",
-      "8,5 Korner Alt/Üst Üst 1,11 (sadece piyasa %73)"
-     ],
-     "src": [
-      "Nesine bülteni (oranlar, 11 Ara 21.00)",
-      "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
-      "football-charts.com dc_base modeli (API)",
-      "Bütün pazar taraması: aynı λ değerleriyle İY/2Y ayrı Poisson (İY payı %44)"
-     ]
+     "xf": "1,31"
     }
    ],
    "name": "Kupon 4",
@@ -370,20 +397,33 @@
    "id": "d12k5",
    "items": [
     {
-     "id": "pau",
+     "alt": [
+      "Çifte Şans X-2 1,06 (ortalama %76)",
+      "Çifte Şans 1-2 1,13 (ortalama %76)",
+      "Deplasman 2,5 Alt 1,13 (ortalama %74)"
+     ],
      "code": 3373320,
-     "m": "Pau – St Etienne",
+     "id": "pau",
      "l": "Fransa Ligue 2",
-     "t": "16:00",
+     "m": "Pau – St Etienne",
      "mbs": 1,
-     "p": "1,5 Üst",
      "o": "1,11",
-     "pm": 75.4,
-     "pl": 76.7,
+     "p": "1,5 Üst",
      "pf": 81.5,
+     "pl": 76.7,
+     "pm": 75.4,
      "pr": 77,
+     "px": 74.5,
      "res": "pending",
      "score": "",
+     "src": [
+      "Nesine bülteni (oranlar, 11 Ara 21.00)",
+      "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
+      "football-charts.com dc_base modeli (API)",
+      "Bütün pazar taraması: aynı λ değerleriyle İY/2Y ayrı Poisson (İY payı %44)",
+      "BetExplorer dış piyasa (12 Ara 06.55, 3 şirket, pay ayıklanmış): %74.5 · ort. oran 1,24"
+     ],
+     "t": "16:00",
      "why": [
       "Seçim: maçta en az 2 gol olur.",
       "Piyasa: 1,11 → %75. St Etienne MS 1,57 ile favori.",
@@ -395,33 +435,38 @@
       "Alternatif: ÇŞ X-2 1,06 (%76), ÇŞ 1-2 1,13 (%76).",
       "Güven: ortalama %77,9 → %77."
      ],
+     "xf": "1,34",
+     "xo": "1,24"
+    },
+    {
      "alt": [
-      "Çifte Şans X-2 1,06 (ortalama %76)",
-      "Çifte Şans 1-2 1,13 (ortalama %76)",
-      "Deplasman 2,5 Alt 1,13 (ortalama %74)"
+      "1. Yarı Karşılıklı Gol Yok 1,09 (ortalama %79)",
+      "Ev Sahibi 0,5 Üst 1,10 (ortalama %76)",
+      "1,5 Üst 1,07 (ortalama %76)",
+      "7,5 Korner Alt/Üst Üst 1,07 (sadece piyasa %75)"
      ],
+     "code": 3374238,
+     "id": "zulte",
+     "l": "Belçika Pro Lig",
+     "m": "Zulte Waregem – Standard Liege",
+     "mbs": 1,
+     "o": "1,13",
+     "p": "Standard iki yarıda da gol atamaz",
+     "pf": 79.2,
+     "pl": 78.1,
+     "pm": 73.7,
+     "pr": 77,
+     "px": 73.5,
+     "res": "pending",
+     "score": "",
      "src": [
       "Nesine bülteni (oranlar, 11 Ara 21.00)",
       "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
       "football-charts.com dc_base modeli (API)",
-      "Bütün pazar taraması: aynı λ değerleriyle İY/2Y ayrı Poisson (İY payı %44)"
-     ]
-    },
-    {
-     "id": "zulte",
-     "code": 3374238,
-     "m": "Zulte Waregem – Standard Liege",
-     "l": "Belçika Pro Lig",
+      "Bütün pazar taraması: aynı λ değerleriyle İY/2Y ayrı Poisson (İY payı %44)",
+      "BetExplorer dış piyasa (12 Ara 06.55, 3 şirket, pay ayıklanmış): %73.5 · Yarı golü oranı yok; 1X2 ve 2,5 alt/üstten Poisson ile tahmin (İY payı %44, Standard λ 1,46)"
+     ],
      "t": "22:45",
-     "mbs": 1,
-     "p": "Standard iki yarıda da gol atamaz",
-     "o": "1,13",
-     "pm": 73.7,
-     "pl": 78.1,
-     "pf": 79.2,
-     "pr": 77,
-     "res": "pending",
-     "score": "",
      "why": [
       "Seçim: Standard Liège iki yarının ikisinde birden gol atamaz.",
       "Piyasa: 1,13 → %74. Maç dengeli: 2,25 / 3,13 / 2,29.",
@@ -433,18 +478,7 @@
       "Risk: KG Var %58; maç açılırsa Standard iki yarıda da bulabilir.",
       "Güven: ortalama %77 → %77."
      ],
-     "alt": [
-      "1. Yarı Karşılıklı Gol Yok 1,09 (ortalama %79)",
-      "Ev Sahibi 0,5 Üst 1,10 (ortalama %76)",
-      "1,5 Üst 1,07 (ortalama %76)",
-      "7,5 Korner Alt/Üst Üst 1,07 (sadece piyasa %75)"
-     ],
-     "src": [
-      "Nesine bülteni (oranlar, 11 Ara 21.00)",
-      "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
-      "football-charts.com dc_base modeli (API)",
-      "Bütün pazar taraması: aynı λ değerleriyle İY/2Y ayrı Poisson (İY payı %44)"
-     ]
+     "xf": "1,36"
     }
    ],
    "name": "Kupon 5",
