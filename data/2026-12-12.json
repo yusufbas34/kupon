@@ -51,7 +51,91 @@
       "Alternatif kıyas: Lommel 0,5 Üst de %75 ama oran aynı. Ev 2,5 Alt üç modelin en uyumlu olduğu pazar.",
       "Güven: ortalama %85,7. Football-charts'ın uç değeri ve Kortrijk'in son H2H'deki 4 golü için %83'e çektim."
      ],
-     "xf": "1,30"
+     "xf": "1,30",
+     "form": {
+      "h": {
+       "team": "Kortrijk",
+       "side": "iç saha",
+       "last": [
+        {
+         "d": "2026-11-22",
+         "opp": "Royale Union SG",
+         "ft": "0-1",
+         "ht": "0-0",
+         "r": "M"
+        },
+        {
+         "d": "2026-11-04",
+         "opp": "KV Mechelen",
+         "ft": "1-3",
+         "ht": "0-0",
+         "r": "M"
+        },
+        {
+         "d": "2026-09-20",
+         "opp": "Beveren",
+         "ft": "1-0",
+         "ht": "0-0",
+         "r": "G"
+        },
+        {
+         "d": "2026-09-06",
+         "opp": "Waregem",
+         "ft": "0-2",
+         "ht": "0-0",
+         "r": "M"
+        },
+        {
+         "d": "2026-08-29",
+         "opp": "Charleroi",
+         "ft": "1-3",
+         "ht": "1-1",
+         "r": "M"
+        }
+       ]
+      },
+      "a": {
+       "team": "Lommel SK",
+       "side": "dış saha",
+       "last": [
+        {
+         "d": "2026-11-07",
+         "opp": "Antwerp",
+         "ft": "2-2",
+         "ht": "1-0",
+         "r": "B"
+        },
+        {
+         "d": "2026-10-24",
+         "opp": "Leuven",
+         "ft": "2-2",
+         "ht": "0-1",
+         "r": "B"
+        },
+        {
+         "d": "2026-10-18",
+         "opp": "St. Truiden",
+         "ft": "4-1",
+         "ht": "2-1",
+         "r": "M"
+        },
+        {
+         "d": "2026-10-09",
+         "opp": "Beveren",
+         "ft": "1-3",
+         "ht": "1-1",
+         "r": "G"
+        },
+        {
+         "d": "2026-09-26",
+         "opp": "Diksmuide Oostende",
+         "ft": "0-2",
+         "ht": "0-1",
+         "r": "G"
+        }
+       ]
+      }
+     }
     },
     {
      "alt": [
@@ -94,7 +178,91 @@
       "Alternatif: İY 2,5 Alt 1,07 (%82), Toplam 4,5 Alt 1,17 (%77).",
       "Güven: ortalama %81. Piyasa farkı için %79."
      ],
-     "xf": "1,32"
+     "xf": "1,32",
+     "form": {
+      "h": {
+       "team": "Hertha Berlin",
+       "side": "iç saha",
+       "last": [
+        {
+         "d": "2026-11-28",
+         "opp": "Karlsruher SC",
+         "ft": "4-0",
+         "ht": "1-0",
+         "r": "G"
+        },
+        {
+         "d": "2026-11-07",
+         "opp": "Wolfsburg",
+         "ft": "2-1",
+         "ht": "2-0",
+         "r": "G"
+        },
+        {
+         "d": "2026-10-24",
+         "opp": "Arminia Bielefeld",
+         "ft": "1-0",
+         "ht": "0-0",
+         "r": "G"
+        },
+        {
+         "d": "2026-10-11",
+         "opp": "Greuther Furth",
+         "ft": "2-1",
+         "ht": "0-0",
+         "r": "G"
+        },
+        {
+         "d": "2026-09-06",
+         "opp": "Magdeburg",
+         "ft": "2-1",
+         "ht": "1-1",
+         "r": "G"
+        }
+       ]
+      },
+      "a": {
+       "team": "Darmstadt",
+       "side": "dış saha",
+       "last": [
+        {
+         "d": "2026-12-01",
+         "opp": "B. Monchengladbach",
+         "ft": "1-2",
+         "ht": "0-0",
+         "r": "G"
+        },
+        {
+         "d": "2026-11-27",
+         "opp": "Bochum",
+         "ft": "2-0",
+         "ht": "0-0",
+         "r": "M"
+        },
+        {
+         "d": "2026-11-07",
+         "opp": "Nurnberg",
+         "ft": "2-0",
+         "ht": "0-0",
+         "r": "M"
+        },
+        {
+         "d": "2026-10-27",
+         "opp": "Elversberg",
+         "ft": "0-2",
+         "ht": "0-1",
+         "r": "G"
+        },
+        {
+         "d": "2026-10-18",
+         "opp": "Karlsruher SC",
+         "ft": "4-0",
+         "ht": "2-0",
+         "r": "M"
+        }
+       ]
+      }
+     }
     }
    ],
    "name": "Kupon 1",
@@ -149,7 +317,91 @@
       "Güven: ortalama %81,1. GS'nin hücum gücü için %79.",
       "Sabah kontrolü (12 Ara): Galatasaray'da Osimhen ve Leao sakat, Davinson Sanchez cezalı; hücumdaki eksikler ilk yarıda 3+ gol ihtimalini azaltır, seçim geçerli."
      ],
-     "xf": "1,28"
+     "xf": "1,28",
+     "form": {
+      "h": {
+       "team": "Eyupspor",
+       "side": "iç saha",
+       "last": [
+        {
+         "d": "2026-12-03",
+         "opp": "Musspor",
+         "ft": "1-2",
+         "ht": "0-2",
+         "r": "M"
+        },
+        {
+         "d": "2026-11-29",
+         "opp": "Basaksehir",
+         "ft": "1-5",
+         "ht": "1-3",
+         "r": "M"
+        },
+        {
+         "d": "2026-11-07",
+         "opp": "Kocaelispor",
+         "ft": "0-2",
+         "ht": "0-2",
+         "r": "M"
+        },
+        {
+         "d": "2026-10-24",
+         "opp": "Kasimpasa",
+         "ft": "0-1",
+         "ht": "0-1",
+         "r": "M"
+        },
+        {
+         "d": "2026-10-12",
+         "opp": "Goztepe",
+         "ft": "0-4",
+         "ht": "0-1",
+         "r": "M"
+        }
+       ]
+      },
+      "a": {
+       "team": "Galatasaray",
+       "side": "dış saha",
+       "last": [
+        {
+         "d": "2026-12-08",
+         "opp": "AEK Athens",
+         "ft": "3-3",
+         "ht": "1-1",
+         "r": "B"
+        },
+        {
+         "d": "2026-11-30",
+         "opp": "Besiktas",
+         "ft": "1-1",
+         "ht": "1-1",
+         "r": "B"
+        },
+        {
+         "d": "2026-10-30",
+         "opp": "Konyaspor",
+         "ft": "0-4",
+         "ht": "0-2",
+         "r": "G"
+        },
+        {
+         "d": "2026-10-21",
+         "opp": "Lille",
+         "ft": "2-4",
+         "ht": "2-2",
+         "r": "G"
+        },
+        {
+         "d": "2026-10-17",
+         "opp": "Genclerbirligi",
+         "ft": "0-1",
+         "ht": "0-0",
+         "r": "G"
+        }
+       ]
+      }
+     }
     },
     {
      "alt": [
@@ -191,7 +443,91 @@
       "Güven: ortalama %78,9 → %78."
      ],
      "xf": "1,42",
-     "xo": "1,32"
+     "xo": "1,32",
+     "form": {
+      "h": {
+       "team": "Stevenage",
+       "side": "iç saha",
+       "last": [
+        {
+         "d": "2026-12-08",
+         "opp": "Gillingham",
+         "ft": "4-2",
+         "ht": "1-1",
+         "r": "G"
+        },
+        {
+         "d": "2026-11-28",
+         "opp": "Blackpool",
+         "ft": "0-0",
+         "ht": "0-0",
+         "r": "B"
+        },
+        {
+         "d": "2026-11-24",
+         "opp": "Sheffield Wed",
+         "ft": "0-0",
+         "ht": "0-0",
+         "r": "B"
+        },
+        {
+         "d": "2026-10-24",
+         "opp": "MK Dons",
+         "ft": "0-1",
+         "ht": "0-0",
+         "r": "M"
+        },
+        {
+         "d": "2026-10-20",
+         "opp": "Plymouth",
+         "ft": "3-0",
+         "ht": "2-0",
+         "r": "G"
+        }
+       ]
+      },
+      "a": {
+       "team": "Stockport County",
+       "side": "dış saha",
+       "last": [
+        {
+         "d": "2026-12-05",
+         "opp": "Reading",
+         "ft": "2-1",
+         "ht": "1-0",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-01",
+         "opp": "Mansfield",
+         "ft": "0-2",
+         "ht": "0-0",
+         "r": "G"
+        },
+        {
+         "d": "2026-11-21",
+         "opp": "Cambridge Utd",
+         "ft": "0-3",
+         "ht": "0-0",
+         "r": "G"
+        },
+        {
+         "d": "2026-10-27",
+         "opp": "Oxford Utd",
+         "ft": "1-0",
+         "ht": "1-0",
+         "r": "M"
+        },
+        {
+         "d": "2026-10-24",
+         "opp": "Notts County",
+         "ft": "1-1",
+         "ht": "1-0",
+         "r": "B"
+        }
+       ]
+      }
+     }
     }
    ],
    "name": "Kupon 2",
@@ -244,7 +580,91 @@
       "Risk: erken bir golden sonra maçın açılması ve yarı bitmeden karşılık gelmesi.",
       "Güven: ortalama %79,7 → %79."
      ],
-     "xf": "1,29"
+     "xf": "1,29",
+     "form": {
+      "h": {
+       "team": "Holstein Kiel",
+       "side": "iç saha",
+       "last": [
+        {
+         "d": "2026-12-01",
+         "opp": "FC Koln",
+         "ft": "5-2",
+         "ht": "2-1",
+         "r": "G"
+        },
+        {
+         "d": "2026-11-28",
+         "opp": "Kaiserslautern",
+         "ft": "3-0",
+         "ht": "0-0",
+         "r": "G"
+        },
+        {
+         "d": "2026-11-12",
+         "opp": "Odense",
+         "ft": "4-0",
+         "ht": "2-0",
+         "r": "G"
+        },
+        {
+         "d": "2026-11-07",
+         "opp": "Arminia Bielefeld",
+         "ft": "1-2",
+         "ht": "0-1",
+         "r": "M"
+        },
+        {
+         "d": "2026-10-25",
+         "opp": "SG Dynamo Dresden",
+         "ft": "3-0",
+         "ht": "1-0",
+         "r": "G"
+        }
+       ]
+      },
+      "a": {
+       "team": "Hannover",
+       "side": "dış saha",
+       "last": [
+        {
+         "d": "2026-11-28",
+         "opp": "VfL Osnabruck",
+         "ft": "0-1",
+         "ht": "0-0",
+         "r": "G"
+        },
+        {
+         "d": "2026-11-08",
+         "opp": "Heidenheim",
+         "ft": "2-2",
+         "ht": "1-0",
+         "r": "B"
+        },
+        {
+         "d": "2026-10-25",
+         "opp": "Braunschweig",
+         "ft": "2-0",
+         "ht": "1-0",
+         "r": "M"
+        },
+        {
+         "d": "2026-10-10",
+         "opp": "Magdeburg",
+         "ft": "3-0",
+         "ht": "2-0",
+         "r": "M"
+        },
+        {
+         "d": "2026-09-11",
+         "opp": "Nurnberg",
+         "ft": "2-1",
+         "ht": "1-1",
+         "r": "M"
+        }
+       ]
+      }
+     }
     },
     {
      "alt": [
@@ -287,7 +707,91 @@
       "Güven: ortalama %76,8 → %76."
      ],
      "xf": "1,39",
-     "xo": "1,30"
+     "xo": "1,30",
+     "form": {
+      "h": {
+       "team": "Maritimo",
+       "side": "iç saha",
+       "last": [
+        {
+         "d": "2026-11-27",
+         "opp": "Nacional",
+         "ft": "1-2",
+         "ht": "0-1",
+         "r": "M"
+        },
+        {
+         "d": "2026-11-01",
+         "opp": "Santa Clara",
+         "ft": "0-2",
+         "ht": "0-1",
+         "r": "M"
+        },
+        {
+         "d": "2026-10-10",
+         "opp": "FC Porto",
+         "ft": "1-2",
+         "ht": "1-1",
+         "r": "M"
+        },
+        {
+         "d": "2026-09-05",
+         "opp": "Benfica",
+         "ft": "0-3",
+         "ht": "0-1",
+         "r": "M"
+        },
+        {
+         "d": "2026-08-22",
+         "opp": "Academico Viseu",
+         "ft": "2-2",
+         "ht": "0-2",
+         "r": "B"
+        }
+       ]
+      },
+      "a": {
+       "team": "Rio Ave",
+       "side": "dış saha",
+       "last": [
+        {
+         "d": "2026-11-28",
+         "opp": "Arouca",
+         "ft": "0-0",
+         "ht": "0-0",
+         "r": "B"
+        },
+        {
+         "d": "2026-11-22",
+         "opp": "SC Vianense",
+         "ft": "1-0",
+         "ht": "1-0",
+         "r": "M"
+        },
+        {
+         "d": "2026-11-01",
+         "opp": "Academico Viseu",
+         "ft": "2-1",
+         "ht": "0-1",
+         "r": "M"
+        },
+        {
+         "d": "2026-10-17",
+         "opp": "Louletano",
+         "ft": "0-1",
+         "ht": "0-0",
+         "r": "G"
+        },
+        {
+         "d": "2026-09-19",
+         "opp": "Alverca",
+         "ft": "1-0",
+         "ht": "1-0",
+         "r": "M"
+        }
+       ]
+      }
+     }
     }
    ],
    "name": "Kupon 3",
@@ -341,7 +845,91 @@
       "Alternatif: İY 2,5 Alt 1,08 (%82) daha güvenli ama oran düşük. Ried 1,5 Alt 1,08 (%75).",
       "Güven: ortalama %80,2. Piyasa farkı ve MBS2 için %78."
      ],
-     "xf": "1,34"
+     "xf": "1,34",
+     "form": {
+      "h": {
+       "team": "SK Rapid",
+       "side": "iç saha",
+       "last": [
+        {
+         "d": "2026-12-05",
+         "opp": "LASK",
+         "ft": "0-1",
+         "ht": "0-1",
+         "r": "M"
+        },
+        {
+         "d": "2026-11-12",
+         "opp": "Dun. Streda",
+         "ft": "3-0",
+         "ht": "1-0",
+         "r": "G"
+        },
+        {
+         "d": "2026-11-06",
+         "opp": "Wolfsberger AC",
+         "ft": "6-0",
+         "ht": "2-0",
+         "r": "G"
+        },
+        {
+         "d": "2026-10-24",
+         "opp": "A. Lustenau",
+         "ft": "5-1",
+         "ht": "3-0",
+         "r": "G"
+        },
+        {
+         "d": "2026-10-16",
+         "opp": "Hartberg",
+         "ft": "3-1",
+         "ht": "2-0",
+         "r": "G"
+        }
+       ]
+      },
+      "a": {
+       "team": "Ried",
+       "side": "dış saha",
+       "last": [
+        {
+         "d": "2026-11-22",
+         "opp": "Wolfsberger AC",
+         "ft": "1-2",
+         "ht": "0-0",
+         "r": "G"
+        },
+        {
+         "d": "2026-10-31",
+         "opp": "Altach",
+         "ft": "1-1",
+         "ht": "0-0",
+         "r": "B"
+        },
+        {
+         "d": "2026-10-25",
+         "opp": "Sturm Graz",
+         "ft": "2-2",
+         "ht": "1-1",
+         "r": "B"
+        },
+        {
+         "d": "2026-10-10",
+         "opp": "Tirol",
+         "ft": "1-2",
+         "ht": "1-2",
+         "r": "G"
+        },
+        {
+         "d": "2026-09-04",
+         "opp": "Wallern/St Marienkirchen",
+         "ft": "1-5",
+         "ht": "0-4",
+         "r": "G"
+        }
+       ]
+      }
+     }
     },
     {
      "alt": [
@@ -383,7 +971,91 @@
       "Risk: 1-1'lik dengeli bir maç ya da geç beraberlik golü.",
       "Güven: ortalama %77,3 → %77."
      ],
-     "xf": "1,31"
+     "xf": "1,31",
+     "form": {
+      "h": {
+       "team": "SG Dynamo Dresden",
+       "side": "iç saha",
+       "last": [
+        {
+         "d": "2026-11-28",
+         "opp": "St. Pauli",
+         "ft": "2-1",
+         "ht": "0-0",
+         "r": "G"
+        },
+        {
+         "d": "2026-11-13",
+         "opp": "Dukla Prague",
+         "ft": "2-0",
+         "ht": "0-0",
+         "r": "G"
+        },
+        {
+         "d": "2026-11-06",
+         "opp": "Greuther Furth",
+         "ft": "3-0",
+         "ht": "2-0",
+         "r": "G"
+        },
+        {
+         "d": "2026-10-28",
+         "opp": "Schalke",
+         "ft": "2-0",
+         "ht": "0-0",
+         "r": "G"
+        },
+        {
+         "d": "2026-10-18",
+         "opp": "Magdeburg",
+         "ft": "2-0",
+         "ht": "1-0",
+         "r": "G"
+        }
+       ]
+      },
+      "a": {
+       "team": "Cottbus",
+       "side": "dış saha",
+       "last": [
+        {
+         "d": "2026-11-29",
+         "opp": "Magdeburg",
+         "ft": "2-1",
+         "ht": "1-0",
+         "r": "M"
+        },
+        {
+         "d": "2026-11-06",
+         "opp": "Braunschweig",
+         "ft": "0-0",
+         "ht": "0-0",
+         "r": "B"
+        },
+        {
+         "d": "2026-10-24",
+         "opp": "Heidenheim",
+         "ft": "1-1",
+         "ht": "0-1",
+         "r": "B"
+        },
+        {
+         "d": "2026-10-10",
+         "opp": "Darmstadt",
+         "ft": "3-1",
+         "ht": "1-1",
+         "r": "M"
+        },
+        {
+         "d": "2026-10-03",
+         "opp": "Lech Poznan",
+         "ft": "2-2",
+         "ht": "1-1",
+         "r": "B"
+        }
+       ]
+      }
+     }
     }
    ],
    "name": "Kupon 4",
@@ -436,7 +1108,91 @@
       "Güven: ortalama %77,9 → %77."
      ],
      "xf": "1,34",
-     "xo": "1,24"
+     "xo": "1,24",
+     "form": {
+      "h": {
+       "team": "Pau FC",
+       "side": "iç saha",
+       "last": [
+        {
+         "d": "2026-11-07",
+         "opp": "Nantes",
+         "ft": "0-2",
+         "ht": "0-1",
+         "r": "M"
+        },
+        {
+         "d": "2026-10-23",
+         "opp": "Grenoble",
+         "ft": "2-1",
+         "ht": "0-1",
+         "r": "G"
+        },
+        {
+         "d": "2026-10-09",
+         "opp": "Laval",
+         "ft": "3-2",
+         "ht": "1-1",
+         "r": "G"
+        },
+        {
+         "d": "2026-09-18",
+         "opp": "Dunkerque",
+         "ft": "2-0",
+         "ht": "0-0",
+         "r": "G"
+        },
+        {
+         "d": "2026-09-04",
+         "opp": "Sochaux",
+         "ft": "1-1",
+         "ht": "1-0",
+         "r": "B"
+        }
+       ]
+      },
+      "a": {
+       "team": "St Etienne",
+       "side": "dış saha",
+       "last": [
+        {
+         "d": "2026-11-21",
+         "opp": "Reims",
+         "ft": "0-1",
+         "ht": "0-0",
+         "r": "G"
+        },
+        {
+         "d": "2026-11-15",
+         "opp": "GFA74",
+         "ft": "1-2",
+         "ht": "0-0",
+         "r": "G"
+        },
+        {
+         "d": "2026-10-31",
+         "opp": "Guingamp",
+         "ft": "3-0",
+         "ht": "1-0",
+         "r": "M"
+        },
+        {
+         "d": "2026-10-17",
+         "opp": "Red Star",
+         "ft": "0-1",
+         "ht": "0-1",
+         "r": "G"
+        },
+        {
+         "d": "2026-09-19",
+         "opp": "Metz",
+         "ft": "2-2",
+         "ht": "0-0",
+         "r": "B"
+        }
+       ]
+      }
+     }
     },
     {
      "alt": [
@@ -478,7 +1234,91 @@
       "Risk: KG Var %58; maç açılırsa Standard iki yarıda da bulabilir.",
       "Güven: ortalama %77 → %77."
      ],
-     "xf": "1,36"
+     "xf": "1,36",
+     "form": {
+      "h": {
+       "team": "Waregem",
+       "side": "iç saha",
+       "last": [
+        {
+         "d": "2026-12-05",
+         "opp": "Cercle Brugge KSV",
+         "ft": "3-0",
+         "ht": "1-0",
+         "r": "G"
+        },
+        {
+         "d": "2026-11-21",
+         "opp": "Antwerp",
+         "ft": "2-2",
+         "ht": "0-2",
+         "r": "B"
+        },
+        {
+         "d": "2026-10-30",
+         "opp": "Club Brugge KV",
+         "ft": "2-4",
+         "ht": "1-4",
+         "r": "M"
+        },
+        {
+         "d": "2026-10-17",
+         "opp": "Seraing",
+         "ft": "3-0",
+         "ht": "1-0",
+         "r": "G"
+        },
+        {
+         "d": "2026-10-10",
+         "opp": "Gent",
+         "ft": "0-2",
+         "ht": "0-1",
+         "r": "M"
+        }
+       ]
+      },
+      "a": {
+       "team": "St. Liege",
+       "side": "dış saha",
+       "last": [
+        {
+         "d": "2026-11-22",
+         "opp": "Lommel SK",
+         "ft": "1-2",
+         "ht": "0-1",
+         "r": "G"
+        },
+        {
+         "d": "2026-11-12",
+         "opp": "B. Monchengladbach",
+         "ft": "1-0",
+         "ht": "1-0",
+         "r": "M"
+        },
+        {
+         "d": "2026-10-25",
+         "opp": "Genk",
+         "ft": "2-1",
+         "ht": "1-0",
+         "r": "M"
+        },
+        {
+         "d": "2026-09-18",
+         "opp": "Gent",
+         "ft": "2-1",
+         "ht": "1-1",
+         "r": "M"
+        },
+        {
+         "d": "2026-09-12",
+         "opp": "Westerlo",
+         "ft": "4-2",
+         "ht": "1-0",
+         "r": "M"
+        }
+       ]
+      }
+     }
     }
    ],
    "name": "Kupon 5",
