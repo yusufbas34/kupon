@@ -7,7 +7,7 @@
  "status": "pending",
  "coupons": [
   {
-   "conf": 66,
+   "conf": 64,
    "id": "d12k1",
    "items": [
     {
@@ -139,9 +139,9 @@
     },
     {
      "alt": [
+      "Hertha 3,5 Alt 1,14 (önerilen, ortalama %79)",
       "1. Yarı 2,5 Alt 1,07 (ortalama %82)",
       "1. Yarı Karşılıklı Gol Yok 1,11 (ortalama %77)",
-      "4,5 Alt 1,17 (ortalama %77)",
       "8,5 Korner Alt/Üst Üst 1,11 (sadece piyasa %73)"
      ],
      "code": 3372903,
@@ -149,13 +149,10 @@
      "l": "Almanya Bundesliga 2",
      "m": "Hertha Berlin – Darmstadt 98",
      "mbs": 1,
-     "o": "1,14",
-     "p": "Hertha 3,5 Alt",
-     "pf": 85,
-     "pl": 84.8,
-     "pm": 73.2,
-     "pr": 79,
-     "px": 75.8,
+     "o": "1,17",
+     "p": "4,5 Alt",
+     "pr": 77,
+     "px": 70.5,
      "res": "pending",
      "score": "",
      "src": [
@@ -163,22 +160,17 @@
       "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
       "football-charts.com dc_base modeli (API)",
       "Bütün pazar taraması: aynı λ değerleriyle İY/2Y ayrı Poisson (İY payı %44)",
-      "BetExplorer dış piyasa (12 Ara 06.55, 3 şirket, pay ayıklanmış): %75.8 · Hertha golü oranı yok; 1X2 ve 2,5 alt/üstten Poisson ile tahmin (λ 2,5–0,96)"
+      "BetExplorer dış piyasa (12 Ara 06.55, 2 şirket, pay ayıklanmış): maç toplamı 4,5 Alt %70,5"
      ],
      "t": "15:00",
      "why": [
-      "Seçim: Hertha en fazla 3 gol atar.",
-      "Piyasa: Ev 3,5 Alt 1,14 → %73. Hertha MS 1,17 ile güçlü favori.",
-      "iddaa·lab: beklenen gol 2,05 – 1,03. Hertha'nın 4+ gol ihtimali %15. Scout: Hertha kazanır.",
-      "football-charts: 4+ gol %15, yani Alt %85.",
-      "2. Bundesliga'da favoriler genelde 1-2 farkla kazanır; 4 gollük ev skoru az görülür.",
-      "Senaryolar: 2-0, 2-1, 3-1, 1-0, 1-1 hepsi kazandırır. Sadece 4+ Hertha golü kaybettirir.",
-      "Olimpiyat Stadı büyük bir saha; Darmstadt muhtemelen derin savunacak, bu da Hertha'nın pozisyon sayısını sınırlar.",
-      "Risk: Darmstadt 1-0 gerideyken oyunu açarsa geç gollerle 4-1 olabilir.",
-      "Alternatif: İY 2,5 Alt 1,07 (%82), Toplam 4,5 Alt 1,17 (%77).",
-      "Güven: ortalama %81. Piyasa farkı için %79."
+      "Seçim: Oynanan seçim maçta toplam 4,5 Alt, yani en fazla 4 gol (Yusuf'un tercihi; önerilen Hertha 3,5 Alt yerine).",
+      "Piyasa: Nesine 4,5 Alt 1,17. Üç kaynağın ortalaması %77.",
+      "Dış piyasa (BetExplorer): 4,5 Alt 1,33 → %70,5. Beklenen toplam gol yaklaşık 3,5 olduğu için 5+ gol ihtimali azımsanmayacak düzeyde.",
+      "Form: Hertha son 5 iç saha maçının hepsini kazandı (4-0, 2-1, 1-0, 2-1, 2-1). Darmstadt'ın son 5 dış saha maçı: 1-2, 2-0, 2-0, 0-2, 4-0. İki tarafın bu 10 maçının hiçbirinde 5 gol çıkmadı, en fazla 4.",
+      "Risk: Hertha çok gol atarsa (4-1, 3-2 gibi) seçim yatar."
      ],
-     "xf": "1,32",
+     "xo": "1,33",
      "form": {
       "h": {
        "team": "Hertha Berlin",
@@ -266,9 +258,9 @@
     }
    ],
    "name": "Kupon 1",
-   "note": "",
-   "odd": "1,27",
-   "played": false,
+   "note": "Oynandı: Hertha seçimi 3,5 Alt yerine maç toplamı 4,5 Alt.",
+   "odd": "1,30",
+   "played": true,
    "status": "pending"
   },
   {
