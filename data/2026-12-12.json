@@ -3,8 +3,8 @@
  "n": 2,
  "attempt": 1,
  "oddsAt": "Nesine 11 Ara 21.00",
- "note": "12 Aralık (3. sürüm): her kupon en az 1,25. 117 maçın bütün pazarları üç kaynakla tarandı (gol alt/üst, İY, KG, MS, ÇŞ, İY/MS, handikap, 'iki yarıda gol', korner). Oranı yükseltmek için 1,10–1,17 aralığındaki seçimler alındı; bu yüzden güven bir önceki sürüme göre 1–2 puan düşük. Karışım: 5 Alt, 2 Üst, 1 ÇŞ, 1 İY KG Yok, 1 'iki yarıda gol'. Bu oran aralığında MS, İY/MS, İY 1,5 Üst ve KG Var hiçbir maçta %70'e çıkmıyor. Korner sadece piyasadan bakıldığı için alternatif olarak yazıldı. Sabah kontrolü (12 Ara 06.40): basamak gece hazırlandığı için yenisi eklenmedi. Nesine bülteni ve iddaa·lab bu ortamdan açılamadı, oranlar yeniden doğrulanamadı; oynamadan önce Nesine'de bak. Haberlerde geçersizleşen seçim bulunmadı.",
- "status": "pending",
+ "note": "12 Aralık (3. sürüm): her kupon en az 1,25. 117 maçın bütün pazarları üç kaynakla tarandı (gol alt/üst, İY, KG, MS, ÇŞ, İY/MS, handikap, 'iki yarıda gol', korner). Oranı yükseltmek için 1,10–1,17 aralığındaki seçimler alındı; bu yüzden güven bir önceki sürüme göre 1–2 puan düşük. Karışım: 5 Alt, 2 Üst, 1 ÇŞ, 1 İY KG Yok, 1 'iki yarıda gol'. Bu oran aralığında MS, İY/MS, İY 1,5 Üst ve KG Var hiçbir maçta %70'e çıkmıyor. Korner sadece piyasadan bakıldığı için alternatif olarak yazıldı. Sabah kontrolü (12 Ara 06.40): basamak gece hazırlandığı için yenisi eklenmedi. Nesine bülteni ve iddaa·lab bu ortamdan açılamadı, oranlar yeniden doğrulanamadı; oynamadan önce Nesine'de bak. Haberlerde geçersizleşen seçim bulunmadı. Sonuç (90 dk, BetExplorer): Kupon 1 oynandı ve tuttu (Kortrijk 1-1, Hertha 1-1): 2. basamak geçildi, sıradaki 3. basamak. Kupon 3 de tuttu; Kupon 2 (Eyüp İY 0-3), Kupon 4 (Rapid 4-0) ve Kupon 5 (Standard iki yarıda da gol attı, 4-2) yattı.",
+ "status": "won",
  "coupons": [
   {
    "conf": 64,
@@ -29,8 +29,8 @@
      "pm": 75.1,
      "pr": 83,
      "px": 76.8,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 0-1, MS 1-1",
      "src": [
       "Nesine bülteni (oranlar, 11 Ara 21.00)",
       "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
@@ -153,8 +153,8 @@
      "p": "4,5 Alt",
      "pr": 77,
      "px": 70.5,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 1-1, MS 1-1",
      "src": [
       "Nesine bülteni (oranlar, 11 Ara 21.00)",
       "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
@@ -261,7 +261,7 @@
    "note": "Oynandı: Hertha seçimi 3,5 Alt yerine maç toplamı 4,5 Alt.",
    "odd": "1,30",
    "played": true,
-   "status": "pending"
+   "status": "won"
   },
   {
    "conf": 62,
@@ -286,8 +286,8 @@
      "pm": 75.8,
      "pr": 79,
      "px": 78.3,
-     "res": "pending",
-     "score": "",
+     "res": "lost",
+     "score": "İY 0-3, MS 0-4",
      "src": [
       "Nesine bülteni (oranlar, 11 Ara 21.00)",
       "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
@@ -413,8 +413,8 @@
      "pm": 69.7,
      "pr": 78,
      "px": 70.6,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 0-1, MS 1-1",
      "src": [
       "Nesine bülteni (oranlar, 11 Ara 21.00)",
       "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
@@ -526,7 +526,7 @@
    "note": "Sabah kontrolü: Galatasaray'da Osimhen ve Leao sakat, Davinson Sanchez cezalı (Milli Gazete). Hücum eksikleri ilk yarı gol beklentisini düşürür; seçim geçerli.",
    "odd": "1,26",
    "played": false,
-   "status": "pending"
+   "status": "lost"
   },
   {
    "conf": 60,
@@ -551,8 +551,8 @@
      "pm": 76,
      "pr": 79,
      "px": 77.6,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 4-0, MS 4-0",
      "src": [
       "Nesine bülteni (oranlar, 11 Ara 21.00)",
       "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
@@ -677,8 +677,8 @@
      "pm": 71.8,
      "pr": 76,
      "px": 71.7,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 0-1, MS 1-2",
      "src": [
       "Nesine bülteni (oranlar, 11 Ara 21.00)",
       "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
@@ -790,7 +790,7 @@
    "note": "",
    "odd": "1,28",
    "played": false,
-   "status": "pending"
+   "status": "won"
   },
   {
    "conf": 60,
@@ -815,8 +815,8 @@
      "pm": 71.3,
      "pr": 78,
      "px": 74.5,
-     "res": "pending",
-     "score": "",
+     "res": "lost",
+     "score": "İY 2-0, MS 4-0",
      "src": [
       "Nesine bülteni (oranlar, 11 Ara 21.00)",
       "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
@@ -942,8 +942,8 @@
      "pm": 75.6,
      "pr": 77,
      "px": 76.5,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 2-0, MS 3-0",
      "src": [
       "Nesine bülteni (oranlar, 11 Ara 21.00)",
       "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
@@ -1054,7 +1054,7 @@
    "note": "",
    "odd": "1,29",
    "played": false,
-   "status": "pending"
+   "status": "lost"
   },
   {
    "conf": 59,
@@ -1078,8 +1078,8 @@
      "pm": 75.4,
      "pr": 77,
      "px": 74.5,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 1-2, MS 3-3",
      "src": [
       "Nesine bülteni (oranlar, 11 Ara 21.00)",
       "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
@@ -1205,8 +1205,8 @@
      "pm": 73.7,
      "pr": 77,
      "px": 73.5,
-     "res": "pending",
-     "score": "",
+     "res": "lost",
+     "score": "İY 3-1, MS 4-2",
      "src": [
       "Nesine bülteni (oranlar, 11 Ara 21.00)",
       "iddaa·lab Dixon-Coles modeli (λ, skor dağılımı, scout)",
@@ -1317,7 +1317,7 @@
    "note": "",
    "odd": "1,25",
    "played": false,
-   "status": "pending"
+   "status": "lost"
   }
  ],
  "matches": [
