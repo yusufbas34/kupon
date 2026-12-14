@@ -3,8 +3,8 @@
  "n": 3,
  "attempt": 1,
  "oddsAt": "Nesine 14 Ara 13.50",
- "note": "14 Aralık, 3. basamak (bu akşamın maçları). Sadece MBS 1–2 olan 19 maçın bütün pazarları tarandı; her kupon en az 1,25. Kaynaklar: Nesine piyasası (pay ayıklanmış), BetExplorer dış piyasası ve iki takımın son 5 iç/dış saha maçı (ilk yarı skorlarıyla). Güven = piyasa ortalaması ¾ + form ¼. iddaa·lab ve football-charts modelleri bu turda kullanılmadı. Karışım: 2 Üst, 1 Alt, 2 İY KG Yok, 1 İY Üst, 1 İY Alt, 1 ÇŞ, 1 İY ÇŞ, 1 'yarı kazanamaz'. Oynamadan önce oranları Nesine'de kontrol et.",
- "status": "pending",
+ "note": "14 Aralık, 3. basamak (bu akşamın maçları). Sadece MBS 1–2 olan 19 maçın bütün pazarları tarandı; her kupon en az 1,25. Kaynaklar: Nesine piyasası (pay ayıklanmış), BetExplorer dış piyasası ve iki takımın son 5 iç/dış saha maçı (ilk yarı skorlarıyla). Güven = piyasa ortalaması ¾ + form ¼. iddaa·lab ve football-charts modelleri bu turda kullanılmadı. Karışım: 2 Üst, 1 Alt, 2 İY KG Yok, 1 İY Üst, 1 İY Alt, 1 ÇŞ, 1 İY ÇŞ, 1 'yarı kazanamaz'. Oynamadan önce oranları Nesine'de kontrol et. Sonuç (90 dk; BetExplorer ve Nesine canlı skor): Kupon 1 oynandı ve tuttu (Eldense 1-2, Hull 2-0, Tottenham gol atamadı): 3. basamak geçildi, sıradaki 4. basamak. Kupon 4 de tuttu (Vanspor 0-2, Ferencvaros İY 1-0); Kupon 2 (Sochaux 0-0), Kupon 3 (Espanyol İY 1-0) ve Kupon 5 (Monza 2. yarıyı 0-2 kazandı) yattı.",
+ "status": "won",
  "coupons": [
   {
    "conf": 65,
@@ -26,8 +26,8 @@
      "pr": 79,
      "px": 72.0,
      "xf": "1,39",
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 1-1, MS 1-2",
      "src": [
       "Nesine bülteni (oranlar, 14 Ara 13.50)",
       "BetExplorer dış piyasa (14 Ara 14.40, 3 şirket, pay ayıklanmış): %72.0 · doğrudan pazar",
@@ -148,8 +148,8 @@
      "pr": 82,
      "px": 76.8,
      "xf": "1,30",
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 2-0, MS 2-0",
      "src": [
       "Nesine bülteni (oranlar, 14 Ara 13.50)",
       "BetExplorer dış piyasa (14 Ara 14.40, 4 şirket, pay ayıklanmış): %76.8 · 1X2 ve 2,5 alt/üstten Poisson ile tahmin (İY payı %44)",
@@ -255,7 +255,7 @@
    ],
    "note": "",
    "odd": "1,26",
-   "status": "pending",
+   "status": "won",
    "id": "d14k1",
    "name": "Kupon 1"
   },
@@ -279,8 +279,8 @@
      "pr": 76,
      "px": 71.8,
      "xf": "1,39",
-     "res": "pending",
-     "score": "",
+     "res": "lost",
+     "score": "İY 0-0, MS 0-0",
      "src": [
       "Nesine bülteni (oranlar, 14 Ara 13.50)",
       "BetExplorer dış piyasa (14 Ara 14.40, 3 şirket, pay ayıklanmış): %71.8 · doğrudan pazar",
@@ -400,8 +400,8 @@
      "pr": 83,
      "px": 77.9,
      "xf": "1,28",
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 1-0, MS 2-2 (maç sürüyordu)",
      "src": [
       "Nesine bülteni (oranlar, 14 Ara 13.50)",
       "BetExplorer dış piyasa (14 Ara 14.40, 3 şirket, pay ayıklanmış): %77.9 · 1X2 ve 2,5 alt/üstten Poisson ile tahmin (İY payı %44)",
@@ -507,7 +507,7 @@
    ],
    "note": "",
    "odd": "1,28",
-   "status": "pending",
+   "status": "lost",
    "id": "d14k2",
    "name": "Kupon 2"
   },
@@ -531,8 +531,8 @@
      "pr": 80,
      "px": 77.1,
      "xf": "1,30",
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 0-0, MS 1-3",
      "src": [
       "Nesine bülteni (oranlar, 14 Ara 13.50)",
       "BetExplorer dış piyasa (14 Ara 14.40, 3 şirket, pay ayıklanmış): %77.1 · 1X2 ve 2,5 alt/üstten Poisson ile tahmin (İY payı %44)",
@@ -652,8 +652,8 @@
      "pr": 76,
      "px": 71.6,
      "xf": "1,40",
-     "res": "pending",
-     "score": "",
+     "res": "lost",
+     "score": "İY 1-0, MS 1-1",
      "src": [
       "Nesine bülteni (oranlar, 14 Ara 13.50)",
       "BetExplorer dış piyasa (14 Ara 14.40, 4 şirket, pay ayıklanmış): %71.6 · 1X2 ve 2,5 alt/üstten Poisson ile tahmin (İY payı %44)",
@@ -759,7 +759,7 @@
    ],
    "note": "",
    "odd": "1,28",
-   "status": "pending",
+   "status": "lost",
    "id": "d14k3",
    "name": "Kupon 3"
   },
@@ -783,8 +783,8 @@
      "pr": 78,
      "px": 73.6,
      "xf": "1,36",
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 0-1, MS 0-2",
      "src": [
       "Nesine bülteni (oranlar, 14 Ara 13.50)",
       "BetExplorer dış piyasa (14 Ara 14.40, 3 şirket, pay ayıklanmış): %73.6 · doğrudan pazar",
@@ -905,8 +905,8 @@
      "pr": 75,
      "px": 73.8,
      "xf": "1,36",
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 1-0, MS 1-0",
      "src": [
       "Nesine bülteni (oranlar, 14 Ara 13.50)",
       "BetExplorer dış piyasa (14 Ara 14.40, 3 şirket, pay ayıklanmış): %73.8 · 1X2 ve 2,5 alt/üstten Poisson ile tahmin (İY payı %44)",
@@ -1012,7 +1012,7 @@
    ],
    "note": "",
    "odd": "1,30",
-   "status": "pending",
+   "status": "won",
    "id": "d14k4",
    "name": "Kupon 4"
   },
@@ -1036,8 +1036,8 @@
      "pr": 75,
      "px": 73.5,
      "xf": "1,36",
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 1-0, MS 3-0",
      "src": [
       "Nesine bülteni (oranlar, 14 Ara 13.50)",
       "BetExplorer dış piyasa (14 Ara 14.40, 4 şirket, pay ayıklanmış): %73.5 · 1X2 ve 2,5 alt/üstten Poisson ile tahmin (İY payı %44)",
@@ -1157,8 +1157,8 @@
      "pr": 78,
      "px": 75.1,
      "xf": "1,33",
-     "res": "pending",
-     "score": "",
+     "res": "lost",
+     "score": "İY 1-0, MS 1-2",
      "src": [
       "Nesine bülteni (oranlar, 14 Ara 13.50)",
       "BetExplorer dış piyasa (14 Ara 14.40, 4 şirket, pay ayıklanmış): %75.1 · 1X2 ve 2,5 alt/üstten Poisson ile tahmin (İY payı %44)",
@@ -1264,7 +1264,7 @@
    ],
    "note": "",
    "odd": "1,28",
-   "status": "pending",
+   "status": "lost",
    "id": "d14k5",
    "name": "Kupon 5"
   }
