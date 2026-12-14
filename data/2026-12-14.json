@@ -1,0 +1,1272 @@
+{
+ "date": "2026-12-14",
+ "n": 3,
+ "attempt": 1,
+ "oddsAt": "Nesine 14 Ara 13.50",
+ "note": "14 Aralık, 3. basamak (bu akşamın maçları). Sadece MBS 1–2 olan 19 maçın bütün pazarları tarandı; her kupon en az 1,25. Kaynaklar: Nesine piyasası (pay ayıklanmış), BetExplorer dış piyasası ve iki takımın son 5 iç/dış saha maçı (ilk yarı skorlarıyla). Güven = piyasa ortalaması ¾ + form ¼. iddaa·lab ve football-charts modelleri bu turda kullanılmadı. Karışım: 2 Üst, 1 Alt, 2 İY KG Yok, 1 İY Üst, 1 İY Alt, 1 ÇŞ, 1 İY ÇŞ, 1 'yarı kazanamaz'. Oynamadan önce oranları Nesine'de kontrol et.",
+ "status": "pending",
+ "coupons": [
+  {
+   "conf": 65,
+   "items": [
+    {
+     "alt": [
+      "Ev Sahibi İki Yarıda da Gol Atamaz 1,09 (piyasa %77)",
+      "2. Yarı Karşılıklı Gol Yok 1,13 (piyasa %74)",
+      "3,5 Alt 1,14 (piyasa %73)"
+     ],
+     "code": 3374689,
+     "id": "eldense",
+     "l": "İspanya 2. Lig",
+     "m": "C. Dep. Eldense – Andorra",
+     "mbs": 1,
+     "o": "1,15",
+     "p": "1,5 Üst",
+     "pm": 72.4,
+     "pr": 79,
+     "px": 72.0,
+     "xf": "1,39",
+     "res": "pending",
+     "score": "",
+     "src": [
+      "Nesine bülteni (oranlar, 14 Ara 13.50)",
+      "BetExplorer dış piyasa (14 Ara 14.40, 3 şirket, pay ayıklanmış): %72.0 · doğrudan pazar",
+      "BetExplorer son 5 iç/dış saha maçı, ilk yarı skorlarıyla",
+      "iddaa·lab ve football-charts bu turda kullanılmadı"
+     ],
+     "t": "22:30",
+     "why": [
+      "Seçim: Maçta en az 2 gol olur. 0-0, 1-0, 0-1 kaybettirir.",
+      "Piyasa: Nesine 1,15 → şirket payı ayıklanınca %72,4.",
+      "Dış piyasa (BetExplorer, 3 şirket): %72,0, ortalama oran 1,29. 1X2 ve 2,5 alt/üstten beklenen gol 1,30 – 1,24.",
+      "Form: Eldense son 5 iç saha: 1-2 (İY 0-1), 3-2 (İY 2-1), 2-0 (İY 2-0), 0-2 (İY 0-0), 2-1 (İY 0-1).",
+      "Form: Andorra son 5 dış saha: 4-1 (İY 0-1), 2-1 (İY 2-0), 2-2 (İY 2-0), 0-3 (İY 0-1), 2-0 (İY 2-0).",
+      "Bu seçim o 10 maçın 10'unda tutardı (%100).",
+      "Risk: Eldense–Andorra 1-0 biterse yatar; iki takım da gol yiyen savunmalara sahip, bu riski azaltıyor.",
+      "Güven: piyasa ortalaması %72,2, form %100 → %79 (piyasa ¾, form ¼)."
+     ],
+     "form": {
+      "h": {
+       "team": "Eldense",
+       "side": "iç saha",
+       "last": [
+        {
+         "d": "2026-12-02",
+         "opp": "Tenerife",
+         "ft": "1-2",
+         "ht": "0-1",
+         "r": "M"
+        },
+        {
+         "d": "2026-11-28",
+         "opp": "Girona",
+         "ft": "3-2",
+         "ht": "2-1",
+         "r": "G"
+        },
+        {
+         "d": "2026-11-15",
+         "opp": "Sabadell",
+         "ft": "2-0",
+         "ht": "2-0",
+         "r": "G"
+        },
+        {
+         "d": "2026-11-01",
+         "opp": "Granada CF",
+         "ft": "0-2",
+         "ht": "0-0",
+         "r": "M"
+        },
+        {
+         "d": "2026-10-10",
+         "opp": "Cordoba",
+         "ft": "2-1",
+         "ht": "0-1",
+         "r": "G"
+        }
+       ]
+      },
+      "a": {
+       "team": "Andorra",
+       "side": "dış saha",
+       "last": [
+        {
+         "d": "2026-11-28",
+         "opp": "Las Palmas",
+         "ft": "4-1",
+         "ht": "0-1",
+         "r": "M"
+        },
+        {
+         "d": "2026-11-14",
+         "opp": "Almeria",
+         "ft": "2-1",
+         "ht": "2-0",
+         "r": "M"
+        },
+        {
+         "d": "2026-11-02",
+         "opp": "Tenerife",
+         "ft": "2-2",
+         "ht": "2-0",
+         "r": "B"
+        },
+        {
+         "d": "2026-10-29",
+         "opp": "Varea",
+         "ft": "0-3",
+         "ht": "0-1",
+         "r": "G"
+        },
+        {
+         "d": "2026-10-18",
+         "opp": "Girona",
+         "ft": "2-0",
+         "ht": "2-0",
+         "r": "M"
+        }
+       ]
+      }
+     },
+     "xo": "1,29"
+    },
+    {
+     "alt": [
+      "7,5 Korner Alt/Üst Üst 1,09 (piyasa %74)",
+      "2. Yarı Karşılıklı Gol Yok 1,12 (piyasa %74)",
+      "1,5 Üst 1,12 (piyasa %74)"
+     ],
+     "code": 3377997,
+     "id": "hull",
+     "l": "İngiltere Premier Lig",
+     "m": "Hull City – Tottenham",
+     "mbs": 1,
+     "o": "1,10",
+     "p": "Tottenham 2,5 Alt",
+     "pm": 75.8,
+     "pr": 82,
+     "px": 76.8,
+     "xf": "1,30",
+     "res": "pending",
+     "score": "",
+     "src": [
+      "Nesine bülteni (oranlar, 14 Ara 13.50)",
+      "BetExplorer dış piyasa (14 Ara 14.40, 4 şirket, pay ayıklanmış): %76.8 · 1X2 ve 2,5 alt/üstten Poisson ile tahmin (İY payı %44)",
+      "BetExplorer son 5 iç/dış saha maçı, ilk yarı skorlarıyla",
+      "iddaa·lab ve football-charts bu turda kullanılmadı"
+     ],
+     "t": "23:00",
+     "why": [
+      "Seçim: Tottenham en fazla 2 gol atar. 3+ atarsa yatar.",
+      "Piyasa: Nesine 1,10 → şirket payı ayıklanınca %75,8.",
+      "Dış piyasa (BetExplorer, 4 şirket): %76,8. 1X2 ve 2,5 alt/üstten beklenen gol 0,97 – 1,66.",
+      "Form: Hull son 5 iç saha: 1-1 (İY 1-1), 2-0 (İY 0-0), 2-2 (İY 0-1), 1-1 (İY 1-0), 2-2 (İY 0-0).",
+      "Form: Tottenham son 5 dış saha: 0-2 (İY 0-1), 1-0 (İY 0-0), 0-2 (İY 0-0), 1-1 (İY 0-0), 3-1 (İY 1-0).",
+      "Bu seçim o 10 maçın 10'unda tutardı (%100).",
+      "Risk: Hull geride kalıp açılırsa Tottenham kontrataklarla üçüncü golü bulabilir.",
+      "Güven: piyasa ortalaması %76,3, form %100 → %82 (piyasa ¾, form ¼)."
+     ],
+     "form": {
+      "h": {
+       "team": "Hull",
+       "side": "iç saha",
+       "last": [
+        {
+         "d": "2026-12-02",
+         "opp": "Nottingham",
+         "ft": "1-1",
+         "ht": "1-1",
+         "r": "B"
+        },
+        {
+         "d": "2026-11-22",
+         "opp": "Brighton",
+         "ft": "2-0",
+         "ht": "0-0",
+         "r": "G"
+        },
+        {
+         "d": "2026-10-31",
+         "opp": "Ipswich",
+         "ft": "2-2",
+         "ht": "0-1",
+         "r": "B"
+        },
+        {
+         "d": "2026-10-25",
+         "opp": "Brentford",
+         "ft": "1-1",
+         "ht": "1-0",
+         "r": "B"
+        },
+        {
+         "d": "2026-10-11",
+         "opp": "Everton",
+         "ft": "2-2",
+         "ht": "0-0",
+         "r": "B"
+        }
+       ]
+      },
+      "a": {
+       "team": "Tottenham",
+       "side": "dış saha",
+       "last": [
+        {
+         "d": "2026-11-29",
+         "opp": "Sunderland",
+         "ft": "0-2",
+         "ht": "0-1",
+         "r": "G"
+        },
+        {
+         "d": "2026-11-07",
+         "opp": "Leeds",
+         "ft": "1-0",
+         "ht": "0-0",
+         "r": "M"
+        },
+        {
+         "d": "2026-10-24",
+         "opp": "Chelsea",
+         "ft": "0-2",
+         "ht": "0-0",
+         "r": "G"
+        },
+        {
+         "d": "2026-10-10",
+         "opp": "Manchester Utd",
+         "ft": "1-1",
+         "ht": "0-0",
+         "r": "B"
+        },
+        {
+         "d": "2026-09-15",
+         "opp": "Liverpool",
+         "ft": "3-1",
+         "ht": "1-0",
+         "r": "M"
+        }
+       ]
+      }
+     }
+    }
+   ],
+   "note": "",
+   "odd": "1,26",
+   "status": "pending",
+   "id": "d14k1",
+   "name": "Kupon 1"
+  },
+  {
+   "conf": 63,
+   "items": [
+    {
+     "alt": [
+      "Deplasman 0,5 Üst 1,08 (piyasa %77)",
+      "2. Yarı Karşılıklı Gol Yok 1,11 (piyasa %75)",
+      "Çifte Şans X-2 1,11 (piyasa %75)"
+     ],
+     "code": 3377998,
+     "id": "sochaux",
+     "l": "Fransa Ligue 2",
+     "m": "Sochaux – Montpellier",
+     "mbs": 1,
+     "o": "1,16",
+     "p": "ÇŞ 1-2 (beraberlik olmaz)",
+     "pm": 71.8,
+     "pr": 76,
+     "px": 71.8,
+     "xf": "1,39",
+     "res": "pending",
+     "score": "",
+     "src": [
+      "Nesine bülteni (oranlar, 14 Ara 13.50)",
+      "BetExplorer dış piyasa (14 Ara 14.40, 3 şirket, pay ayıklanmış): %71.8 · doğrudan pazar",
+      "BetExplorer son 5 iç/dış saha maçı, ilk yarı skorlarıyla",
+      "iddaa·lab ve football-charts bu turda kullanılmadı"
+     ],
+     "t": "22:45",
+     "why": [
+      "Seçim: Maç berabere bitmez.",
+      "Piyasa: Nesine 1,16 → şirket payı ayıklanınca %71,8.",
+      "Dış piyasa (BetExplorer, 3 şirket): %71,8. 1X2 ve 2,5 alt/üstten beklenen gol 1,03 – 1,48.",
+      "Form: Sochaux son 5 iç saha: 2-3 (İY 1-1), 1-3 (İY 0-1), 1-1 (İY 1-0), 2-1 (İY 1-1), 1-0 (İY 0-0).",
+      "Form: Montpellier son 5 dış saha: 1-2 (İY 0-1), 1-0 (İY 1-0), 0-5 (İY 0-1), 0-3 (İY 0-2), 0-3 (İY 0-0).",
+      "Bu seçim o 10 maçın 9'unda tutardı (%90).",
+      "Risk: Kaybettiren skorlar 0-0, 1-1, 2-2; Montpellier favori ama kapalı bir maçta beraberlik ana risk.",
+      "Güven: piyasa ortalaması %71,8, form %90 → %76 (piyasa ¾, form ¼)."
+     ],
+     "form": {
+      "h": {
+       "team": "Sochaux",
+       "side": "iç saha",
+       "last": [
+        {
+         "d": "2026-11-23",
+         "opp": "Dunkerque",
+         "ft": "2-3",
+         "ht": "1-1",
+         "r": "M"
+        },
+        {
+         "d": "2026-10-23",
+         "opp": "Annecy",
+         "ft": "1-3",
+         "ht": "0-1",
+         "r": "M"
+        },
+        {
+         "d": "2026-10-09",
+         "opp": "Boulogne",
+         "ft": "1-1",
+         "ht": "1-0",
+         "r": "B"
+        },
+        {
+         "d": "2026-10-02",
+         "opp": "Xamax",
+         "ft": "2-1",
+         "ht": "1-1",
+         "r": "G"
+        },
+        {
+         "d": "2026-09-12",
+         "opp": "Nantes",
+         "ft": "1-0",
+         "ht": "0-0",
+         "r": "G"
+        }
+       ]
+      },
+      "a": {
+       "team": "Montpellier",
+       "side": "dış saha",
+       "last": [
+        {
+         "d": "2026-11-28",
+         "opp": "Avenir Lozere",
+         "ft": "1-2",
+         "ht": "0-1",
+         "r": "G"
+        },
+        {
+         "d": "2026-11-21",
+         "opp": "Laval",
+         "ft": "1-0",
+         "ht": "1-0",
+         "r": "M"
+        },
+        {
+         "d": "2026-11-14",
+         "opp": "Balagne",
+         "ft": "0-5",
+         "ht": "0-1",
+         "r": "G"
+        },
+        {
+         "d": "2026-10-31",
+         "opp": "Annecy",
+         "ft": "0-3",
+         "ht": "0-2",
+         "r": "G"
+        },
+        {
+         "d": "2026-10-19",
+         "opp": "Rodez",
+         "ft": "0-3",
+         "ht": "0-0",
+         "r": "G"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "alt": [
+      "Ev Sahibi 3,5 Alt 1,08 (piyasa %77)",
+      "4,5 Alt 1,12 (piyasa %74)",
+      "Her İki Yarı da 0,0 Üst X 1,12 (piyasa %74)"
+     ],
+     "code": 3377961,
+     "id": "benfica",
+     "l": "Portekiz Premier Lig",
+     "m": "Benfica – Braga",
+     "mbs": 1,
+     "o": "1,10",
+     "p": "İY KG Yok",
+     "pm": 76.0,
+     "pr": 83,
+     "px": 77.9,
+     "xf": "1,28",
+     "res": "pending",
+     "score": "",
+     "src": [
+      "Nesine bülteni (oranlar, 14 Ara 13.50)",
+      "BetExplorer dış piyasa (14 Ara 14.40, 3 şirket, pay ayıklanmış): %77.9 · 1X2 ve 2,5 alt/üstten Poisson ile tahmin (İY payı %44)",
+      "BetExplorer son 5 iç/dış saha maçı, ilk yarı skorlarıyla",
+      "iddaa·lab ve football-charts bu turda kullanılmadı"
+     ],
+     "t": "23:15",
+     "why": [
+      "Seçim: Ilk yarıda iki takım birden gol atmaz.",
+      "Piyasa: Nesine 1,10 → şirket payı ayıklanınca %76,0.",
+      "Dış piyasa (BetExplorer, 3 şirket): %77,9. 1X2 ve 2,5 alt/üstten beklenen gol 2,29 – 0,97.",
+      "Form: Benfica son 5 iç saha: 6-1 (İY 3-0), 4-0 (İY 1-0), 3-1 (İY 1-0), 1-0 (İY 0-0), 4-1 (İY 2-0).",
+      "Form: Braga son 5 dış saha: 1-0 (İY 0-0), 1-1 (İY 1-0), 0-2 (İY 0-1), 0-1 (İY 0-0), 0-0 (İY 0-0).",
+      "Bu seçim o 10 maçın 10'unda tutardı (%100).",
+      "Risk: Braga deplasmanda ilk yarıda gol bulur ve Benfica da atarsa (1-1) yatar.",
+      "Güven: piyasa ortalaması %77,0, form %100 → %83 (piyasa ¾, form ¼)."
+     ],
+     "form": {
+      "h": {
+       "team": "Benfica",
+       "side": "iç saha",
+       "last": [
+        {
+         "d": "2026-12-10",
+         "opp": "OFI Crete",
+         "ft": "6-1",
+         "ht": "3-0",
+         "r": "G"
+        },
+        {
+         "d": "2026-11-30",
+         "opp": "Famalicao",
+         "ft": "4-0",
+         "ht": "1-0",
+         "r": "G"
+        },
+        {
+         "d": "2026-11-05",
+         "opp": "Lech Poznan",
+         "ft": "3-1",
+         "ht": "1-0",
+         "r": "G"
+        },
+        {
+         "d": "2026-11-02",
+         "opp": "Alverca",
+         "ft": "1-0",
+         "ht": "0-0",
+         "r": "G"
+        },
+        {
+         "d": "2026-10-29",
+         "opp": "Gil Vicente",
+         "ft": "4-1",
+         "ht": "2-0",
+         "r": "G"
+        }
+       ]
+      },
+      "a": {
+       "team": "Braga",
+       "side": "dış saha",
+       "last": [
+        {
+         "d": "2026-12-10",
+         "opp": "Brann",
+         "ft": "1-0",
+         "ht": "0-0",
+         "r": "M"
+        },
+        {
+         "d": "2026-11-30",
+         "opp": "Casa Pia",
+         "ft": "1-1",
+         "ht": "1-0",
+         "r": "B"
+        },
+        {
+         "d": "2026-11-21",
+         "opp": "Vitoria Guimaraes",
+         "ft": "0-2",
+         "ht": "0-1",
+         "r": "G"
+        },
+        {
+         "d": "2026-11-08",
+         "opp": "Rio Ave",
+         "ft": "0-1",
+         "ht": "0-0",
+         "r": "G"
+        },
+        {
+         "d": "2026-11-05",
+         "opp": "Aarhus",
+         "ft": "0-0",
+         "ht": "0-0",
+         "r": "B"
+        }
+       ]
+      }
+     }
+    }
+   ],
+   "note": "",
+   "odd": "1,28",
+   "status": "pending",
+   "id": "d14k2",
+   "name": "Kupon 2"
+  },
+  {
+   "conf": 61,
+   "items": [
+    {
+     "alt": [
+      "4,5 Alt 1,09 (piyasa %76)",
+      "1. Yarı 0,5 Üst 1,10 (piyasa %76)",
+      "Her İki Yarı da 0,0 Üst X 1,10 (piyasa %76)"
+     ],
+     "code": 3378001,
+     "id": "gaz",
+     "l": "Türkiye Süper Ligi",
+     "m": "Gaziantep FK – Beşiktaş",
+     "mbs": 1,
+     "o": "1,10",
+     "p": "İY KG Yok",
+     "pm": 76.0,
+     "pr": 80,
+     "px": 77.1,
+     "xf": "1,30",
+     "res": "pending",
+     "score": "",
+     "src": [
+      "Nesine bülteni (oranlar, 14 Ara 13.50)",
+      "BetExplorer dış piyasa (14 Ara 14.40, 3 şirket, pay ayıklanmış): %77.1 · 1X2 ve 2,5 alt/üstten Poisson ile tahmin (İY payı %44)",
+      "BetExplorer son 5 iç/dış saha maçı, ilk yarı skorlarıyla",
+      "iddaa·lab ve football-charts bu turda kullanılmadı"
+     ],
+     "t": "20:00",
+     "why": [
+      "Seçim: Ilk yarıda iki takım birden gol atmaz. İY 0-0, 1-0, 0-1, 0-2 kazandırır; İY 1-1, 2-1, 1-2 kaybettirir.",
+      "Piyasa: Nesine 1,10 → şirket payı ayıklanınca %76,0.",
+      "Dış piyasa (BetExplorer, 3 şirket): %77,1. 1X2 ve 2,5 alt/üstten beklenen gol 1,06 – 2,17.",
+      "Form: Gaziantep son 5 iç saha: 6-0 (İY 3-0), 1-2 (İY 0-0), 0-2 (İY 0-2), 1-3 (İY 0-0), 0-3 (İY 0-1).",
+      "Form: Besiktas son 5 dış saha: 4-0 (İY 1-0), 2-4 (İY 1-2), 3-2 (İY 0-0), 2-2 (İY 0-1), 2-0 (İY 1-0).",
+      "Bu seçim o 10 maçın 9'unda tutardı (%90).",
+      "Risk: Beşiktaş erken gol bulur ve Gaziantep evinde yarı bitmeden karşılık verirse yatar.",
+      "Güven: piyasa ortalaması %76,5, form %90 → %80 (piyasa ¾, form ¼)."
+     ],
+     "form": {
+      "h": {
+       "team": "Gaziantep",
+       "side": "iç saha",
+       "last": [
+        {
+         "d": "2026-12-01",
+         "opp": "Aliaga",
+         "ft": "6-0",
+         "ht": "3-0",
+         "r": "G"
+        },
+        {
+         "d": "2026-11-28",
+         "opp": "Amedspor",
+         "ft": "1-2",
+         "ht": "0-0",
+         "r": "M"
+        },
+        {
+         "d": "2026-11-06",
+         "opp": "Kasimpasa",
+         "ft": "0-2",
+         "ht": "0-2",
+         "r": "M"
+        },
+        {
+         "d": "2026-10-24",
+         "opp": "Erzurumspor",
+         "ft": "1-3",
+         "ht": "0-0",
+         "r": "M"
+        },
+        {
+         "d": "2026-10-11",
+         "opp": "Corum",
+         "ft": "0-3",
+         "ht": "0-1",
+         "r": "M"
+        }
+       ]
+      },
+      "a": {
+       "team": "Besiktas",
+       "side": "dış saha",
+       "last": [
+        {
+         "d": "2026-12-10",
+         "opp": "Bayer Leverkusen",
+         "ft": "4-0",
+         "ht": "1-0",
+         "r": "M"
+        },
+        {
+         "d": "2026-11-22",
+         "opp": "Konyaspor",
+         "ft": "2-4",
+         "ht": "1-2",
+         "r": "G"
+        },
+        {
+         "d": "2026-11-05",
+         "opp": "Celtic",
+         "ft": "3-2",
+         "ht": "0-0",
+         "r": "M"
+        },
+        {
+         "d": "2026-11-01",
+         "opp": "Kasimpasa",
+         "ft": "2-2",
+         "ht": "0-1",
+         "r": "B"
+        },
+        {
+         "d": "2026-10-19",
+         "opp": "Trabzonspor",
+         "ft": "2-0",
+         "ht": "1-0",
+         "r": "M"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "alt": [
+      "3,5 Alt 1,11 (piyasa %75)",
+      "2. Yarı Karşılıklı Gol Yok 1,11 (piyasa %75)",
+      "6,5 Korner Alt/Üst Üst 1,08 (piyasa %75)"
+     ],
+     "code": 3374313,
+     "id": "espanyol",
+     "l": "İspanya La Liga",
+     "m": "Espanyol – Celta Vigo",
+     "mbs": 1,
+     "o": "1,16",
+     "p": "İY ÇŞ X-2",
+     "pm": 71.8,
+     "pr": 76,
+     "px": 71.6,
+     "xf": "1,40",
+     "res": "pending",
+     "score": "",
+     "src": [
+      "Nesine bülteni (oranlar, 14 Ara 13.50)",
+      "BetExplorer dış piyasa (14 Ara 14.40, 4 şirket, pay ayıklanmış): %71.6 · 1X2 ve 2,5 alt/üstten Poisson ile tahmin (İY payı %44)",
+      "BetExplorer son 5 iç/dış saha maçı, ilk yarı skorlarıyla",
+      "iddaa·lab ve football-charts bu turda kullanılmadı"
+     ],
+     "t": "23:00",
+     "why": [
+      "Seçim: Espanyol ilk yarıyı önde kapatmaz (İY beraberlik ya da Celta önde).",
+      "Piyasa: Nesine 1,16 → şirket payı ayıklanınca %71,8.",
+      "Dış piyasa (BetExplorer, 4 şirket): %71,6. 1X2 ve 2,5 alt/üstten beklenen gol 1,24 – 1,18.",
+      "Form: Espanyol son 5 iç saha: 0-0 (İY 0-0), 0-0 (İY 0-0), 0-1 (İY 0-0), 1-3 (İY 0-2), 1-1 (İY 0-0).",
+      "Form: Celta Vigo son 5 dış saha: 1-1 (İY 0-0), 4-1 (İY 1-0), 1-0 (İY 0-0), 2-1 (İY 0-1), 0-5 (İY 0-3).",
+      "Bu seçim o 10 maçın 9'unda tutardı (%90).",
+      "Risk: Espanyol evinde ilk yarıda tek golle önde kapatırsa yatar; iki takım da az gollü oynuyor, 0-0 ve 1-1 kazandırır.",
+      "Güven: piyasa ortalaması %71,7, form %90 → %76 (piyasa ¾, form ¼)."
+     ],
+     "form": {
+      "h": {
+       "team": "Espanyol",
+       "side": "iç saha",
+       "last": [
+        {
+         "d": "2026-11-30",
+         "opp": "Getafe",
+         "ft": "0-0",
+         "ht": "0-0",
+         "r": "B"
+        },
+        {
+         "d": "2026-11-07",
+         "opp": "Dep. A Coruna",
+         "ft": "0-0",
+         "ht": "0-0",
+         "r": "B"
+        },
+        {
+         "d": "2026-10-17",
+         "opp": "Atl. Madrid",
+         "ft": "0-1",
+         "ht": "0-0",
+         "r": "M"
+        },
+        {
+         "d": "2026-09-18",
+         "opp": "Elche",
+         "ft": "1-3",
+         "ht": "0-2",
+         "r": "M"
+        },
+        {
+         "d": "2026-09-06",
+         "opp": "Sevilla",
+         "ft": "1-1",
+         "ht": "0-0",
+         "r": "B"
+        }
+       ]
+      },
+      "a": {
+       "team": "Celta Vigo",
+       "side": "dış saha",
+       "last": [
+        {
+         "d": "2026-12-10",
+         "opp": "Marseille",
+         "ft": "1-1",
+         "ht": "0-0",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-05",
+         "opp": "Barcelona",
+         "ft": "4-1",
+         "ht": "1-0",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-02",
+         "opp": "Arosa SC",
+         "ft": "1-0",
+         "ht": "0-0",
+         "r": "M"
+        },
+        {
+         "d": "2026-11-21",
+         "opp": "Real Madrid",
+         "ft": "2-1",
+         "ht": "0-1",
+         "r": "M"
+        },
+        {
+         "d": "2026-11-13",
+         "opp": "Salamanca",
+         "ft": "0-5",
+         "ht": "0-3",
+         "r": "G"
+        }
+       ]
+      }
+     }
+    }
+   ],
+   "note": "",
+   "odd": "1,28",
+   "status": "pending",
+   "id": "d14k3",
+   "name": "Kupon 3"
+  },
+  {
+   "conf": 58,
+   "items": [
+    {
+     "alt": [
+      "Çifte Şans 1-2 1,11 (piyasa %72)",
+      "Çifte Şans X-2 1,12 (piyasa %71)",
+      "2. Yarı Karşılıklı Gol Yok 1,12 (piyasa %71)"
+     ],
+     "code": 3374768,
+     "id": "vanspor",
+     "l": "Türkiye 1. Lig",
+     "m": "Vanspor FK – Esenler Erokspor",
+     "mbs": 1,
+     "o": "1,08",
+     "p": "1,5 Üst",
+     "pm": 74.0,
+     "pr": 78,
+     "px": 73.6,
+     "xf": "1,36",
+     "res": "pending",
+     "score": "",
+     "src": [
+      "Nesine bülteni (oranlar, 14 Ara 13.50)",
+      "BetExplorer dış piyasa (14 Ara 14.40, 3 şirket, pay ayıklanmış): %73.6 · doğrudan pazar",
+      "BetExplorer son 5 iç/dış saha maçı, ilk yarı skorlarıyla",
+      "iddaa·lab ve football-charts bu turda kullanılmadı"
+     ],
+     "t": "20:00",
+     "why": [
+      "Seçim: Maçta en az 2 gol olur. 0-0, 1-0, 0-1 kaybettirir.",
+      "Piyasa: Nesine 1,08 → şirket payı ayıklanınca %74,0.",
+      "Dış piyasa (BetExplorer, 3 şirket): %73,6, ortalama oran 1,27. 1X2 ve 2,5 alt/üstten beklenen gol 1,18 – 1,51.",
+      "Form: Vanspor FK son 5 iç saha: 1-1 (İY 1-1), 3-1 (İY 1-0), 1-0 (İY 0-0), 0-2 (İY 0-0), 0-2 (İY 0-0).",
+      "Form: Erokspor son 5 dış saha: 3-1 (İY 1-0), 0-2 (İY 0-1), 0-5 (İY 0-2), 3-2 (İY 0-0), 1-1 (İY 0-0).",
+      "Bu seçim o 10 maçın 9'unda tutardı (%90).",
+      "Risk: Vanspor evinde ve Erokspor deplasmanda gollü oynuyor; risk iki tarafın da temkinli başlayıp 1-0 kilitlenmesi.",
+      "Güven: piyasa ortalaması %73,8, form %90 → %78 (piyasa ¾, form ¼)."
+     ],
+     "form": {
+      "h": {
+       "team": "Vanspor FK",
+       "side": "iç saha",
+       "last": [
+        {
+         "d": "2026-11-28",
+         "opp": "Bursaspor",
+         "ft": "1-1",
+         "ht": "1-1",
+         "r": "B"
+        },
+        {
+         "d": "2026-11-07",
+         "opp": "Sivasspor",
+         "ft": "3-1",
+         "ht": "1-0",
+         "r": "G"
+        },
+        {
+         "d": "2026-10-31",
+         "opp": "Sariyer",
+         "ft": "1-0",
+         "ht": "0-0",
+         "r": "G"
+        },
+        {
+         "d": "2026-10-18",
+         "opp": "Umraniyespor",
+         "ft": "0-2",
+         "ht": "0-0",
+         "r": "M"
+        },
+        {
+         "d": "2026-10-09",
+         "opp": "Bandirmaspor",
+         "ft": "0-2",
+         "ht": "0-0",
+         "r": "M"
+        }
+       ]
+      },
+      "a": {
+       "team": "Erokspor",
+       "side": "dış saha",
+       "last": [
+        {
+         "d": "2026-12-02",
+         "opp": "Adana",
+         "ft": "3-1",
+         "ht": "1-0",
+         "r": "M"
+        },
+        {
+         "d": "2026-11-29",
+         "opp": "Boluspor",
+         "ft": "0-2",
+         "ht": "0-1",
+         "r": "G"
+        },
+        {
+         "d": "2026-11-07",
+         "opp": "Muglaspor",
+         "ft": "0-5",
+         "ht": "0-2",
+         "r": "G"
+        },
+        {
+         "d": "2026-10-25",
+         "opp": "Batman Petrolspor",
+         "ft": "3-2",
+         "ht": "0-0",
+         "r": "M"
+        },
+        {
+         "d": "2026-10-15",
+         "opp": "Manisa FK",
+         "ft": "1-1",
+         "ht": "0-0",
+         "r": "B"
+        }
+       ]
+      }
+     },
+     "xo": "1,27"
+    },
+    {
+     "alt": [
+      "Her İki Yarıda da 0,0 Alt X 1,11 (piyasa %72)",
+      "2. Yarı Karşılıklı Gol Yok 1,16 (piyasa %69)",
+      "Deplasman 1,5 Alt 1,20 (piyasa %67)"
+     ],
+     "code": 3377943,
+     "id": "ferenc",
+     "l": "Macaristan 1. Ligi",
+     "m": "Ferencvaros – Puskas A.",
+     "mbs": 2,
+     "o": "1,20",
+     "p": "Ferencvaros İY 1,5 Alt",
+     "pm": 66.7,
+     "pr": 75,
+     "px": 73.8,
+     "xf": "1,36",
+     "res": "pending",
+     "score": "",
+     "src": [
+      "Nesine bülteni (oranlar, 14 Ara 13.50)",
+      "BetExplorer dış piyasa (14 Ara 14.40, 3 şirket, pay ayıklanmış): %73.8 · 1X2 ve 2,5 alt/üstten Poisson ile tahmin (İY payı %44)",
+      "BetExplorer son 5 iç/dış saha maçı, ilk yarı skorlarıyla",
+      "iddaa·lab ve football-charts bu turda kullanılmadı"
+     ],
+     "t": "21:30",
+     "why": [
+      "Seçim: Ferencvaros ilk yarıda en fazla 1 gol atar. İlk yarıda Ferencvaros 2+ atarsa kaybeder; Puskas'ın golleri seçimi etkilemez.",
+      "Piyasa: Nesine 1,20 → şirket payı ayıklanınca %66,7.",
+      "Dış piyasa (BetExplorer, 3 şirket): %73,8. 1X2 ve 2,5 alt/üstten beklenen gol 2,26 – 1,00.",
+      "Form: Ferencvaros son 5 iç saha: 1-0 (İY 1-0), 1-0 (İY 0-0), 0-0 (İY 0-0), 1-3 (İY 0-1), 2-0 (İY 0-0).",
+      "Form: Puskas Academy son 5 dış saha: 3-3 (İY 2-1), 0-1 (İY 0-0), 1-2 (İY 0-0), 0-1 (İY 0-0), 0-1 (İY 0-1).",
+      "Bu seçim o 10 maçın 9'unda tutardı (%90).",
+      "Risk: Ferencvaros ligin en güçlü hücumu; erken bulduğu golden sonra ilk yarıda ikinciyi de atarsa seçim yatar.",
+      "Güven: piyasa ortalaması %70,2, form %90 → %75 (piyasa ¾, form ¼)."
+     ],
+     "form": {
+      "h": {
+       "team": "Ferencvaros",
+       "side": "iç saha",
+       "last": [
+        {
+         "d": "2026-12-03",
+         "opp": "Honved",
+         "ft": "1-0",
+         "ht": "1-0",
+         "r": "G"
+        },
+        {
+         "d": "2026-11-29",
+         "opp": "Zalaegerszegi",
+         "ft": "1-0",
+         "ht": "0-0",
+         "r": "G"
+        },
+        {
+         "d": "2026-11-26",
+         "opp": "Celje",
+         "ft": "0-0",
+         "ht": "0-0",
+         "r": "B"
+        },
+        {
+         "d": "2026-11-21",
+         "opp": "Gyor",
+         "ft": "1-3",
+         "ht": "0-1",
+         "r": "M"
+        },
+        {
+         "d": "2026-11-01",
+         "opp": "Paks",
+         "ft": "2-0",
+         "ht": "0-0",
+         "r": "G"
+        }
+       ]
+      },
+      "a": {
+       "team": "Puskas Academy",
+       "side": "dış saha",
+       "last": [
+        {
+         "d": "2026-11-29",
+         "opp": "Paks",
+         "ft": "3-3",
+         "ht": "2-1",
+         "r": "B"
+        },
+        {
+         "d": "2026-11-07",
+         "opp": "Kisvarda",
+         "ft": "0-1",
+         "ht": "0-0",
+         "r": "G"
+        },
+        {
+         "d": "2026-10-28",
+         "opp": "DVTK",
+         "ft": "1-2",
+         "ht": "0-0",
+         "r": "G"
+        },
+        {
+         "d": "2026-10-17",
+         "opp": "Ujpest",
+         "ft": "0-1",
+         "ht": "0-0",
+         "r": "G"
+        },
+        {
+         "d": "2026-10-11",
+         "opp": "Gyor",
+         "ft": "0-1",
+         "ht": "0-1",
+         "r": "G"
+        }
+       ]
+      }
+     }
+    }
+   ],
+   "note": "",
+   "odd": "1,30",
+   "status": "pending",
+   "id": "d14k4",
+   "name": "Kupon 4"
+  },
+  {
+   "conf": 58,
+   "items": [
+    {
+     "alt": [
+      "Çifte Şans 1-X 1,09 (piyasa %76)",
+      "1. Yarı Karşılıklı Gol Yok 1,10 (piyasa %76)",
+      "Çifte Şans 1-2 1,11 (piyasa %75)"
+     ],
+     "code": 3377956,
+     "id": "atalanta",
+     "l": "İtalya Serie A",
+     "m": "Atalanta – Genoa",
+     "mbs": 1,
+     "o": "1,14",
+     "p": "İY 0,5 Üst",
+     "pm": 73.2,
+     "pr": 75,
+     "px": 73.5,
+     "xf": "1,36",
+     "res": "pending",
+     "score": "",
+     "src": [
+      "Nesine bülteni (oranlar, 14 Ara 13.50)",
+      "BetExplorer dış piyasa (14 Ara 14.40, 4 şirket, pay ayıklanmış): %73.5 · 1X2 ve 2,5 alt/üstten Poisson ile tahmin (İY payı %44)",
+      "BetExplorer son 5 iç/dış saha maçı, ilk yarı skorlarıyla",
+      "iddaa·lab ve football-charts bu turda kullanılmadı"
+     ],
+     "t": "20:30",
+     "why": [
+      "Seçim: Ilk yarıda en az 1 gol olur. İlk yarı 0-0 biterse kaybeder.",
+      "Piyasa: Nesine 1,14 → şirket payı ayıklanınca %73,2.",
+      "Dış piyasa (BetExplorer, 4 şirket): %73,5. 1X2 ve 2,5 alt/üstten beklenen gol 1,84 – 1,18.",
+      "Form: Atalanta son 5 iç saha: 4-4 (İY 1-2), 1-1 (İY 0-0), 0-3 (İY 0-1), 4-4 (İY 3-2), 3-1 (İY 3-0).",
+      "Form: Genoa son 5 dış saha: 1-0 (İY 1-0), 4-0 (İY 3-0), 0-2 (İY 0-2), 1-2 (İY 1-2), 2-0 (İY 0-0).",
+      "Bu seçim o 10 maçın 8'inde tutardı (%80).",
+      "Risk: Atalanta–Genoa ilk yarısı 0-0 kilitlenirse yatar; Genoa deplasmanda derin savunabilir.",
+      "Güven: piyasa ortalaması %73,3, form %80 → %75 (piyasa ¾, form ¼)."
+     ],
+     "form": {
+      "h": {
+       "team": "Atalanta",
+       "side": "iç saha",
+       "last": [
+        {
+         "d": "2026-11-22",
+         "opp": "Inter",
+         "ft": "4-4",
+         "ht": "1-2",
+         "r": "B"
+        },
+        {
+         "d": "2026-11-05",
+         "opp": "Kairat Almaty",
+         "ft": "1-1",
+         "ht": "0-0",
+         "r": "B"
+        },
+        {
+         "d": "2026-11-02",
+         "opp": "Parma",
+         "ft": "0-3",
+         "ht": "0-1",
+         "r": "M"
+        },
+        {
+         "d": "2026-10-25",
+         "opp": "Frosinone",
+         "ft": "4-4",
+         "ht": "3-2",
+         "r": "B"
+        },
+        {
+         "d": "2026-10-15",
+         "opp": "Pafos",
+         "ft": "3-1",
+         "ht": "3-0",
+         "r": "G"
+        }
+       ]
+      },
+      "a": {
+       "team": "Genoa",
+       "side": "dış saha",
+       "last": [
+        {
+         "d": "2026-12-01",
+         "opp": "Inter",
+         "ft": "1-0",
+         "ht": "1-0",
+         "r": "M"
+        },
+        {
+         "d": "2026-11-28",
+         "opp": "Inter",
+         "ft": "4-0",
+         "ht": "3-0",
+         "r": "M"
+        },
+        {
+         "d": "2026-11-22",
+         "opp": "Sassuolo",
+         "ft": "0-2",
+         "ht": "0-2",
+         "r": "G"
+        },
+        {
+         "d": "2026-11-01",
+         "opp": "Lecce",
+         "ft": "1-2",
+         "ht": "1-2",
+         "r": "G"
+        },
+        {
+         "d": "2026-10-17",
+         "opp": "AS Roma",
+         "ft": "2-0",
+         "ht": "0-0",
+         "r": "M"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "alt": [
+      "2. Yarı Karşılıklı Gol Yok 1,10 (piyasa %76)",
+      "4,5 Kart Puanı Alt/Üst Alt 1,08 (piyasa %75)",
+      "1. Yarı 0,5 Üst 1,13 (piyasa %73)"
+     ],
+     "code": 3377957,
+     "id": "juve",
+     "l": "İtalya Serie A",
+     "m": "Juventus – AC Monza",
+     "mbs": 1,
+     "o": "1,12",
+     "p": "Monza hiçbir yarıyı kazanamaz",
+     "pm": 74.1,
+     "pr": 78,
+     "px": 75.1,
+     "xf": "1,33",
+     "res": "pending",
+     "score": "",
+     "src": [
+      "Nesine bülteni (oranlar, 14 Ara 13.50)",
+      "BetExplorer dış piyasa (14 Ara 14.40, 4 şirket, pay ayıklanmış): %75.1 · 1X2 ve 2,5 alt/üstten Poisson ile tahmin (İY payı %44)",
+      "BetExplorer son 5 iç/dış saha maçı, ilk yarı skorlarıyla",
+      "iddaa·lab ve football-charts bu turda kullanılmadı"
+     ],
+     "t": "22:45",
+     "why": [
+      "Seçim: Monza iki yarının hiçbirini kazanamaz (her yarıda Juventus önde ya da eşit biter).",
+      "Piyasa: Nesine 1,12 → şirket payı ayıklanınca %74,1.",
+      "Dış piyasa (BetExplorer, 4 şirket): %75,1. 1X2 ve 2,5 alt/üstten beklenen gol 2,17 – 0,79.",
+      "Form: Juventus son 5 iç saha: 4-0 (İY 1-0), 2-1 (İY 2-1), 4-1 (İY 2-1), 4-0 (İY 0-0), 2-0 (İY 0-0).",
+      "Form: Monza son 5 dış saha: 4-0 (İY 3-0), 2-1 (İY 1-1), 3-2 (İY 1-0), 3-1 (İY 2-0), 2-2 (İY 0-1).",
+      "Bu seçim o 10 maçın 9'unda tutardı (%90).",
+      "Risk: Juventus rotasyon yapar ve Monza bir yarıda önde biterse (ör. ilk yarı 0-1) seçim yatar.",
+      "Güven: piyasa ortalaması %74,6, form %90 → %78 (piyasa ¾, form ¼)."
+     ],
+     "form": {
+      "h": {
+       "team": "Juventus",
+       "side": "iç saha",
+       "last": [
+        {
+         "d": "2026-12-06",
+         "opp": "Udinese",
+         "ft": "4-0",
+         "ht": "1-0",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-03",
+         "opp": "Sassuolo",
+         "ft": "2-1",
+         "ht": "2-1",
+         "r": "G"
+        },
+        {
+         "d": "2026-11-26",
+         "opp": "Omonia",
+         "ft": "4-1",
+         "ht": "2-1",
+         "r": "G"
+        },
+        {
+         "d": "2026-11-22",
+         "opp": "Venezia",
+         "ft": "4-0",
+         "ht": "0-0",
+         "r": "G"
+        },
+        {
+         "d": "2026-11-01",
+         "opp": "Napoli",
+         "ft": "2-0",
+         "ht": "0-0",
+         "r": "G"
+        }
+       ]
+      },
+      "a": {
+       "team": "Monza",
+       "side": "dış saha",
+       "last": [
+        {
+         "d": "2026-11-29",
+         "opp": "AS Roma",
+         "ft": "4-0",
+         "ht": "3-0",
+         "r": "M"
+        },
+        {
+         "d": "2026-10-31",
+         "opp": "Bologna",
+         "ft": "2-1",
+         "ht": "1-1",
+         "r": "M"
+        },
+        {
+         "d": "2026-10-23",
+         "opp": "Torino",
+         "ft": "3-2",
+         "ht": "1-0",
+         "r": "M"
+        },
+        {
+         "d": "2026-10-11",
+         "opp": "Lazio",
+         "ft": "3-1",
+         "ht": "2-0",
+         "r": "M"
+        },
+        {
+         "d": "2026-10-03",
+         "opp": "Brest",
+         "ft": "2-2",
+         "ht": "0-1",
+         "r": "B"
+        }
+       ]
+      }
+     }
+    }
+   ],
+   "note": "",
+   "odd": "1,28",
+   "status": "pending",
+   "id": "d14k5",
+   "name": "Kupon 5"
+  }
+ ]
+}
