@@ -3,11 +3,12 @@
  "n": 4,
  "attempt": 1,
  "oddsAt": "Nesine 15 Ara 01.05",
- "note": "15 Aralık, 4. basamak. Sadece MBS 1–2 olan 16 maçın bütün pazarları tarandı; her kupon en az 1,25. Kaynaklar: Nesine piyasası (pay ayıklanmış), BetExplorer dış piyasası ve iki takımın son 5 iç/dış saha maçı (ilk yarı skorlarıyla). Güven = piyasa ortalaması ¾ + form ¼. Karışım: 1 Üst, 4 Alt (biri İY), 2 ÇŞ 1-2, 1 2. Yarı KG Yok, 2 'iki yarıda da gol atamaz'. İlk maç 11.30 (Adelaide), diğerleri akşam 20.30–23.00. Oynamadan önce oranları Nesine'de kontrol et.",
+ "note": "15 Aralık, 4. basamak. Sadece MBS 1–2 olan 16 maçın bütün pazarları tarandı; her kupon en az 1,25. Kaynaklar: Nesine piyasası (pay ayıklanmış), BetExplorer dış piyasası ve iki takımın son 5 iç/dış saha maçı (ilk yarı skorlarıyla). Güven = piyasa ortalaması ¾ + form ¼. Karışım: 1 Üst, 4 Alt (biri İY), 2 ÇŞ 1-2, 1 2. Yarı KG Yok, 2 'iki yarıda da gol atamaz'. İlk maç 11.30 (Adelaide), diğerleri akşam 20.30–23.00. Oynamadan önce oranları Nesine'de kontrol et. Sabah kontrolü (15 Ara): basamak gece hazırlandığı için yenisi eklenmedi, seçimler aynı. Nesine, iddaa·lab ve BetExplorer bu ortamdan açılamadı; oranlar ve oran hareketi yeniden doğrulanamadı. Barnsley, Doncaster, Adelaide ve Bologna maçlarının kadro haberlerine bakıldı, diğer altı maç için bakılamadı. Dürüst hatırlatma: kupon güveni %64 ise art arda 5 basamak geçme ihtimali yaklaşık %11. Dış piyasa (BetExplorer) oranları 15 Ara 06.55'te yenilendi; değişim en fazla 2 puan, seçimler aynı.",
  "status": "pending",
  "coupons": [
   {
-   "conf": 64,
+   "conf": 63,
+   "id": "d15k1",
    "items": [
     {
      "alt": [
@@ -24,13 +25,12 @@
      "p": "Brisbane iki yarıda da gol atamaz",
      "pm": 73.2,
      "pr": 80,
-     "px": 74.5,
-     "xf": "1,34",
+     "px": 73.8,
      "res": "pending",
      "score": "",
      "src": [
       "Nesine bülteni (oranlar, 15 Ara 01.05)",
-      "BetExplorer dış piyasa (15 Ara 01.15, 3 şirket, pay ayıklanmış): %74.5 · 1X2 ve 2,5 alt/üstten Poisson ile tahmin",
+      "BetExplorer dış piyasa (15 Ara 06.55, 3 şirket, pay ayıklanmış): %73.8 · 1X2 ve 2,5 alt/üstten Poisson ile tahmin",
       "BetExplorer son 5 iç/dış saha maçı, ilk yarı skorlarıyla",
       "iddaa·lab ve football-charts bu turda kullanılmadı"
      ],
@@ -38,13 +38,15 @@
      "why": [
       "Seçim: Brisbane iki yarının ikisinde birden gol atamaz.",
       "Piyasa: Nesine 1,14 → şirket payı ayıklanınca %73,2.",
-      "Dış piyasa (BetExplorer, 3 şirket): %74,5. 1X2 ve alt/üstten beklenen gol 1,69 – 1,42.",
+      "Dış piyasa (BetExplorer, 3 şirket, 15 Ara 06.55): %73,8. 1X2 ve alt/üstten beklenen gol 1,63 – 1,45.",
       "Form: Adelaide United son 5 iç saha: 0-1 (İY 0-1), 1-2 (İY 0-2), 2-2 (İY 1-0), 0-2 (İY 0-0), 3-0 (İY 1-0).",
       "Form: Brisbane Roar son 5 dış saha: 0-1 (İY 0-1), 1-2 (İY 0-0), 4-0 (İY 1-0), 4-0 (İY 2-0), 0-3 (İY 0-0).",
       "Bu seçim o 10 maçın 10'unda tutardı (%100).",
       "Risk: Brisbane her iki yarıda da gol atarsa yatar; Adelaide savunması son maçlarda gol yiyor.",
-      "Güven: piyasa ortalaması %73,8, form %100 → %80 (piyasa ¾, form ¼)."
+      "Güven: piyasa ortalaması %73,5, form %100 → %80 (piyasa ¾, form ¼).",
+      "Sabah kontrolü (15 Ara): Adelaide'de Najdovski ve White yok, Pieria dönüyor; Brisbane'de Valkanis sakat. Seçimi bozan bir eksik görünmüyor."
      ],
+     "xf": "1,36",
      "form": {
       "h": {
        "team": "Adelaide United",
@@ -144,14 +146,13 @@
      "o": "1,11",
      "p": "MK Dons 2,5 Alt",
      "pm": 72.2,
-     "pr": 80,
-     "px": 74.4,
-     "xf": "1,34",
+     "pr": 79,
+     "px": 72.8,
      "res": "pending",
      "score": "",
      "src": [
       "Nesine bülteni (oranlar, 15 Ara 01.05)",
-      "BetExplorer dış piyasa (15 Ara 01.15, 3 şirket, pay ayıklanmış): %74.4 · 1X2 ve 2,5 alt/üstten Poisson ile tahmin",
+      "BetExplorer dış piyasa (15 Ara 06.55, 3 şirket, pay ayıklanmış): %72.8 · 1X2 ve 2,5 alt/üstten Poisson ile tahmin",
       "BetExplorer son 5 iç/dış saha maçı, ilk yarı skorlarıyla",
       "iddaa·lab ve football-charts bu turda kullanılmadı"
      ],
@@ -159,13 +160,15 @@
      "why": [
       "Seçim: MK Dons en fazla 2 gol atar. 3 ve üzeri atarsa yatar.",
       "Piyasa: Nesine 1,11 → şirket payı ayıklanınca %72,2.",
-      "Dış piyasa (BetExplorer, 3 şirket): %74,4. 1X2 ve alt/üstten beklenen gol 1,51 – 1,75.",
+      "Dış piyasa (BetExplorer, 3 şirket, 15 Ara 06.55): %72,8. 1X2 ve alt/üstten beklenen gol 1,45 – 1,81.",
       "Form: Barnsley son 5 iç saha: 2-2 (İY 1-0), 1-2 (İY 1-2), 5-2 (İY 3-0), 7-2 (İY 4-0), 1-1 (İY 1-0).",
       "Form: MK Dons son 5 dış saha: 0-2 (İY 0-1), 1-1 (İY 1-1), 1-1 (İY 1-0), 1-2 (İY 1-1), 0-1 (İY 0-0).",
       "Bu seçim o 10 maçın 10'unda tutardı (%100).",
       "Risk: Barnsley evinde gol yiyebiliyor (2-2, 1-2); MK Dons 3. golü bulursa yatar.",
-      "Güven: piyasa ortalaması %73,3, form %100 → %80 (piyasa ¾, form ¼)."
+      "Güven: piyasa ortalaması %72,5, form %100 → %79 (piyasa ¾, form ¼).",
+      "Sabah kontrolü (15 Ara): Barnsley'de Kay cezalı, Shepherd ve Larkeche sakat, Connell belirsiz. Barnsley'nin eksikleri MK Dons'un gol ihtimalini biraz artırır; seçim korunuyor ama risk yükseldi."
      ],
+     "xf": "1,37",
      "form": {
       "h": {
        "team": "Barnsley",
@@ -252,15 +255,14 @@
      }
     }
    ],
-   "note": "",
+   "name": "Kupon 1",
+   "note": "Sabah kontrolü: Adelaide maçında sorun yok. Barnsley'de Kay cezalı, Shepherd ve Larkeche sakat; MK Dons 2,5 Alt seçiminin riski biraz arttı.",
    "odd": "1,27",
-   "played": false,
-   "status": "pending",
-   "id": "d15k1",
-   "name": "Kupon 1"
+   "status": "pending"
   },
   {
    "conf": 61,
+   "id": "d15k2",
    "items": [
     {
      "alt": [
@@ -274,15 +276,14 @@
      "mbs": 2,
      "o": "1,16",
      "p": "ÇŞ 1-2 (beraberlik olmaz)",
-     "pm": 69.0,
+     "pm": 69,
      "pr": 77,
-     "px": 69.5,
-     "xf": "1,44",
+     "px": 70.5,
      "res": "pending",
      "score": "",
      "src": [
       "Nesine bülteni (oranlar, 15 Ara 01.05)",
-      "BetExplorer dış piyasa (15 Ara 01.15, 2 şirket, pay ayıklanmış): %69.5 · doğrudan pazar",
+      "BetExplorer dış piyasa (15 Ara 06.55, 2 şirket, pay ayıklanmış): %70.5 · doğrudan pazar",
       "BetExplorer son 5 iç/dış saha maçı, ilk yarı skorlarıyla",
       "iddaa·lab ve football-charts bu turda kullanılmadı"
      ],
@@ -290,13 +291,14 @@
      "why": [
       "Seçim: Maç berabere bitmez.",
       "Piyasa: Nesine 1,16 → şirket payı ayıklanınca %69,0.",
-      "Dış piyasa (BetExplorer, 2 şirket): %69,5. 1X2 ve alt/üstten beklenen gol 1,30 – 0,88.",
+      "Dış piyasa (BetExplorer, 2 şirket, 15 Ara 06.55): %70,5. 1X2 ve alt/üstten beklenen gol 1,30 – 0,88.",
       "Form: Durban City son 5 iç saha: 0-1 (İY 0-0), 3-1 (İY 1-1), 0-2 (İY 0-0), 3-1 (İY 1-0), 1-2 (İY 0-2).",
       "Form: Marumo Gallants son 5 dış saha: 1-0 (İY 1-0), 2-1 (İY 1-0), 1-0 (İY 1-0), 2-0 (İY 1-0), 3-1 (İY 2-0).",
       "Bu seçim o 10 maçın 10'unda tutardı (%100).",
       "Risk: Kaybettiren skorlar 0-0, 1-1, 2-2; Marumo deplasmanda son 5 maçı kaybetti ama Güney Afrika liginde beraberlik sık.",
-      "Güven: piyasa ortalaması %69,2, form %100 → %77 (piyasa ¾, form ¼)."
+      "Güven: piyasa ortalaması %69,8, form %100 → %77 (piyasa ¾, form ¼)."
      ],
+     "xf": "1,42",
      "form": {
       "h": {
        "team": "Durban City",
@@ -397,13 +399,12 @@
      "p": "Doncaster iki yarıda da gol atamaz",
      "pm": 74.2,
      "pr": 79,
-     "px": 76.0,
-     "xf": "1,32",
+     "px": 76,
      "res": "pending",
      "score": "",
      "src": [
       "Nesine bülteni (oranlar, 15 Ara 01.05)",
-      "BetExplorer dış piyasa (15 Ara 01.15, 3 şirket, pay ayıklanmış): %76.0 · 1X2 ve 2,5 alt/üstten Poisson ile tahmin",
+      "BetExplorer dış piyasa (15 Ara 06.55, 3 şirket, pay ayıklanmış): %76.0 · 1X2 ve 2,5 alt/üstten Poisson ile tahmin",
       "BetExplorer son 5 iç/dış saha maçı, ilk yarı skorlarıyla",
       "iddaa·lab ve football-charts bu turda kullanılmadı"
      ],
@@ -411,13 +412,15 @@
      "why": [
       "Seçim: Doncaster iki yarının ikisinde birden gol atamaz (en az bir yarıda Doncaster golsüz kalır).",
       "Piyasa: Nesine 1,08 → şirket payı ayıklanınca %74,2.",
-      "Dış piyasa (BetExplorer, 3 şirket): %76,0. 1X2 ve alt/üstten beklenen gol 1,36 – 1,60.",
+      "Dış piyasa (BetExplorer, 3 şirket, 15 Ara 06.55): %76,0. 1X2 ve alt/üstten beklenen gol 1,36 – 1,60.",
       "Form: Doncaster son 5 iç saha: 1-1 (İY 1-1), 2-3 (İY 1-2), 2-0 (İY 2-0), 0-2 (İY 0-0), 1-0 (İY 1-0).",
       "Form: Oxford Utd son 5 dış saha: 1-1 (İY 0-1), 2-2 (İY 0-1), 1-1 (İY 1-0), 1-1 (İY 0-1), 1-2 (İY 0-1).",
       "Bu seçim o 10 maçın 9'unda tutardı (%90).",
       "Risk: Doncaster her iki yarıda da gol bulursa yatar; Oxford deplasmanda düzenli gol yiyor.",
-      "Güven: piyasa ortalaması %75,1, form %90 → %79 (piyasa ¾, form ¼)."
+      "Güven: piyasa ortalaması %75,1, form %90 → %79 (piyasa ¾, form ¼).",
+      "Sabah kontrolü (15 Ara): Doncaster'da Clifton ve Okoronkwo yok, Keane şüpheli; Oxford'da savunmacı Helik'in durumu belirsiz. Seçim geçerli."
      ],
+     "xf": "1,32",
      "form": {
       "h": {
        "team": "Doncaster",
@@ -504,15 +507,14 @@
      }
     }
    ],
+   "name": "Kupon 2",
    "note": "",
    "odd": "1,25",
-   "played": false,
-   "status": "pending",
-   "id": "d15k2",
-   "name": "Kupon 2"
+   "status": "pending"
   },
   {
-   "conf": 61,
+   "conf": 60,
+   "id": "d15k3",
    "items": [
     {
      "alt": [
@@ -528,14 +530,13 @@
      "o": "1,12",
      "p": "Alqana 1,5 Alt",
      "pm": 71.3,
-     "pr": 77,
-     "px": 73.6,
-     "xf": "1,36",
+     "pr": 76,
+     "px": 71.4,
      "res": "pending",
      "score": "",
      "src": [
       "Nesine bülteni (oranlar, 15 Ara 01.05)",
-      "BetExplorer dış piyasa (15 Ara 01.15, 1 şirket, pay ayıklanmış): %73.6 · 1X2 ve 1,5 alt/üstten Poisson ile tahmin",
+      "BetExplorer dış piyasa (15 Ara 06.55, 1 şirket, pay ayıklanmış): %71.4 · 1X2 ve 2,5 alt/üstten Poisson ile tahmin",
       "BetExplorer son 5 iç/dış saha maçı, ilk yarı skorlarıyla",
       "iddaa·lab ve football-charts bu turda kullanılmadı"
      ],
@@ -543,13 +544,14 @@
      "why": [
       "Seçim: Alqana en fazla 1 gol atar. 2 ve üzeri atarsa yatar.",
       "Piyasa: Nesine 1,12 → şirket payı ayıklanınca %71,3.",
-      "Dış piyasa (BetExplorer, 1 şirket): %73,6. 1X2 ve alt/üstten beklenen gol 1,00 – 1,06.",
+      "Dış piyasa (BetExplorer, 1 şirket, 15 Ara 06.55): %71,4. 1X2 ve alt/üstten beklenen gol 1,06 – 1,09.",
       "Form: Al Qanah son 5 iç saha: 1-0 (İY 0-0), 1-3 (İY 0-2), 1-1 (İY 1-0), 1-1 (İY 1-0), 1-1 (İY 1-1).",
       "Form: Al Ittihad son 5 dış saha: 1-1 (İY 0-1), 1-1 (İY 1-1), 1-2 (İY 0-0), 2-1 (İY 2-0), 0-2 (İY 0-0).",
       "Bu seçim o 10 maçın 9'unda tutardı (%90).",
       "Risk: Alqana evinde 2 gol bulursa yatar; Mısır liginde maçlar genelde az gollü.",
-      "Güven: piyasa ortalaması %72,4, form %90 → %77 (piyasa ¾, form ¼)."
+      "Güven: piyasa ortalaması %71,3, form %90 → %76 (piyasa ¾, form ¼)."
      ],
+     "xf": "1,40",
      "form": {
       "h": {
        "team": "Al Qanah",
@@ -650,13 +652,12 @@
      "p": "ÇŞ 1-2 (beraberlik olmaz)",
      "pm": 71.4,
      "pr": 79,
-     "px": 72.5,
-     "xf": "1,38",
+     "px": 72.6,
      "res": "pending",
      "score": "",
      "src": [
       "Nesine bülteni (oranlar, 15 Ara 01.05)",
-      "BetExplorer dış piyasa (15 Ara 01.15, 3 şirket, pay ayıklanmış): %72.5 · doğrudan pazar",
+      "BetExplorer dış piyasa (15 Ara 06.55, 3 şirket, pay ayıklanmış): %72.6 · doğrudan pazar",
       "BetExplorer son 5 iç/dış saha maçı, ilk yarı skorlarıyla",
       "iddaa·lab ve football-charts bu turda kullanılmadı"
      ],
@@ -664,13 +665,14 @@
      "why": [
       "Seçim: Maç berabere bitmez.",
       "Piyasa: Nesine 1,12 → şirket payı ayıklanınca %71,4.",
-      "Dış piyasa (BetExplorer, 3 şirket): %72,5. 1X2 ve alt/üstten beklenen gol 1,15 – 1,42.",
+      "Dış piyasa (BetExplorer, 3 şirket, 15 Ara 06.55): %72,6. 1X2 ve alt/üstten beklenen gol 1,15 – 1,42.",
       "Form: Colchester son 5 iç saha: 0-1 (İY 0-1), 2-1 (İY 2-1), 2-0 (İY 0-0), 1-0 (İY 1-0), 1-3 (İY 1-1).",
       "Form: Port Vale son 5 dış saha: 2-3 (İY 0-0), 4-1 (İY 0-1), 0-3 (İY 0-1), 2-1 (İY 1-1), 2-0 (İY 0-0).",
       "Bu seçim o 10 maçın 10'unda tutardı (%100).",
       "Risk: Kaybettiren skorlar 0-0, 1-1, 2-2; iki takım dengeli, beraberlik ana risk.",
       "Güven: piyasa ortalaması %72,0, form %100 → %79 (piyasa ¾, form ¼)."
      ],
+     "xf": "1,38",
      "form": {
       "h": {
        "team": "Colchester",
@@ -757,15 +759,14 @@
      }
     }
    ],
+   "name": "Kupon 3",
    "note": "",
    "odd": "1,25",
-   "played": false,
-   "status": "pending",
-   "id": "d15k3",
-   "name": "Kupon 3"
+   "status": "pending"
   },
   {
    "conf": 60,
+   "id": "d15k4",
    "items": [
     {
      "alt": [
@@ -782,13 +783,12 @@
      "p": "4,5 Alt",
      "pm": 70.2,
      "pr": 78,
-     "px": 70.3,
-     "xf": "1,42",
+     "px": 70.8,
      "res": "pending",
      "score": "",
      "src": [
       "Nesine bülteni (oranlar, 15 Ara 01.05)",
-      "BetExplorer dış piyasa (15 Ara 01.15, 1 şirket, pay ayıklanmış): %70.3 · 1X2 ve 3,5 alt/üstten Poisson ile tahmin",
+      "BetExplorer dış piyasa (15 Ara 06.55, 1 şirket, pay ayıklanmış): %70.8 · 1X2 ve 3,5 alt/üstten Poisson ile tahmin",
       "BetExplorer son 5 iç/dış saha maçı, ilk yarı skorlarıyla",
       "iddaa·lab ve football-charts bu turda kullanılmadı"
      ],
@@ -796,13 +796,14 @@
      "why": [
       "Seçim: Maçta en fazla 4 gol olur. 5 ve üzeri gol kaybettirir.",
       "Piyasa: Nesine 1,14 → şirket payı ayıklanınca %70,2.",
-      "Dış piyasa (BetExplorer, 1 şirket): %70,3. 1X2 ve alt/üstten beklenen gol 2,59 – 1,03.",
+      "Dış piyasa (BetExplorer, 1 şirket, 15 Ara 06.55): %70,8. 1X2 ve alt/üstten beklenen gol 2,53 – 1,06.",
       "Form: Al Ahli SC son 5 iç saha: 4-0 (İY 1-0), 2-1 (İY 2-0), 3-1 (İY 1-1), 3-1 (İY 1-1), 2-1 (İY 1-0).",
       "Form: Al Ettifaq son 5 dış saha: 1-2 (İY 0-2), 1-0 (İY 0-0), 1-2 (İY 1-1), 1-1 (İY 1-0), 0-3 (İY 0-1).",
       "Bu seçim o 10 maçın 10'unda tutardı (%100).",
       "Risk: Ahli evinde gollü oynuyor; 4-1 ya da 3-2 gibi bir skor yatırır.",
-      "Güven: piyasa ortalaması %70,2, form %100 → %78 (piyasa ¾, form ¼)."
+      "Güven: piyasa ortalaması %70,5, form %100 → %78 (piyasa ¾, form ¼)."
      ],
+     "xf": "1,41",
      "form": {
       "h": {
        "team": "Al Ahli SC",
@@ -902,13 +903,12 @@
      "p": "TS Galaxy İY 0,5 Alt",
      "pm": 72.5,
      "pr": 77,
-     "px": 72.5,
-     "xf": "1,38",
+     "px": 73.5,
      "res": "pending",
      "score": "",
      "src": [
       "Nesine bülteni (oranlar, 15 Ara 01.05)",
-      "BetExplorer dış piyasa (15 Ara 01.15, 2 şirket, pay ayıklanmış): %72.5 · 1X2 ve 2,5 alt/üstten Poisson ile tahmin",
+      "BetExplorer dış piyasa (15 Ara 06.55, 2 şirket, pay ayıklanmış): %73.5 · 1X2 ve 2,5 alt/üstten Poisson ile tahmin",
       "BetExplorer son 5 iç/dış saha maçı, ilk yarı skorlarıyla",
       "iddaa·lab ve football-charts bu turda kullanılmadı"
      ],
@@ -916,13 +916,14 @@
      "why": [
       "Seçim: TS Galaxy ilk yarıda gol atmaz.",
       "Piyasa: Nesine 1,11 → şirket payı ayıklanınca %72,5.",
-      "Dış piyasa (BetExplorer, 2 şirket): %72,5. 1X2 ve alt/üstten beklenen gol 1,63 – 0,73.",
+      "Dış piyasa (BetExplorer, 2 şirket, 15 Ara 06.55): %73,5. 1X2 ve alt/üstten beklenen gol 1,63 – 0,70.",
       "Form: Kaizer Chiefs son 5 iç saha: 2-1 (İY 1-1), 3-0 (İY 0-0), 1-1 (İY 0-0), 3-2 (İY 1-0), 1-1 (İY 0-0).",
       "Form: TS Galaxy son 5 dış saha: 1-0 (İY 0-0), 0-0 (İY 0-0), 3-0 (İY 0-0), 3-0 (İY 1-0), 0-0 (İY 0-0).",
       "Bu seçim o 10 maçın 9'unda tutardı (%90).",
       "Risk: TS Galaxy son 5 dış saha maçında ilk yarıda hiç gol atmadı; tek bir ilk yarı golü yatırır.",
-      "Güven: piyasa ortalaması %72,5, form %90 → %77 (piyasa ¾, form ¼)."
+      "Güven: piyasa ortalaması %73,0, form %90 → %77 (piyasa ¾, form ¼)."
      ],
+     "xf": "1,36",
      "form": {
       "h": {
        "team": "Kaizer Chiefs",
@@ -1009,15 +1010,14 @@
      }
     }
    ],
+   "name": "Kupon 4",
    "note": "",
    "odd": "1,27",
-   "played": false,
-   "status": "pending",
-   "id": "d15k4",
-   "name": "Kupon 4"
+   "status": "pending"
   },
   {
    "conf": 58,
+   "id": "d15k5",
    "items": [
     {
      "alt": [
@@ -1035,12 +1035,11 @@
      "pm": 70.8,
      "pr": 76,
      "px": 71.8,
-     "xf": "1,39",
      "res": "pending",
      "score": "",
      "src": [
       "Nesine bülteni (oranlar, 15 Ara 01.05)",
-      "BetExplorer dış piyasa (15 Ara 01.15, 3 şirket, pay ayıklanmış): %71.8 · 1X2 ve 2,5 alt/üstten Poisson ile tahmin",
+      "BetExplorer dış piyasa (15 Ara 06.55, 3 şirket, pay ayıklanmış): %71.8 · 1X2 ve 2,5 alt/üstten Poisson ile tahmin",
       "BetExplorer son 5 iç/dış saha maçı, ilk yarı skorlarıyla",
       "iddaa·lab ve football-charts bu turda kullanılmadı"
      ],
@@ -1048,13 +1047,14 @@
      "why": [
       "Seçim: İkinci yarıda iki takım birden gol atmaz (2. yarıda tek taraf atar ya da hiç gol olmaz).",
       "Piyasa: Nesine 1,13 → şirket payı ayıklanınca %70,8.",
-      "Dış piyasa (BetExplorer, 3 şirket): %71,8. 1X2 ve alt/üstten beklenen gol 1,48 – 1,24.",
+      "Dış piyasa (BetExplorer, 3 şirket, 15 Ara 06.55): %71,8. 1X2 ve alt/üstten beklenen gol 1,48 – 1,24.",
       "Form: Peterborough son 5 iç saha: 0-0 (İY 0-0), 1-1 (İY 0-1), 1-2 (İY 1-1), 0-5 (İY 0-3), 0-2 (İY 0-1).",
       "Form: Notts County son 5 dış saha: 2-4 (İY 0-3), 0-0 (İY 0-0), 0-3 (İY 0-1), 0-2 (İY 0-1), 2-0 (İY 1-0).",
       "Bu seçim o 10 maçın 9'unda tutardı (%90).",
       "Risk: Peterborough savunması çok gol yiyor; ikinci yarı açık geçip iki taraf da atarsa yatar.",
       "Güven: piyasa ortalaması %71,3, form %90 → %76 (piyasa ¾, form ¼)."
      ],
+     "xf": "1,39",
      "form": {
       "h": {
        "team": "Peterborough",
@@ -1155,13 +1155,12 @@
      "p": "1,5 Üst",
      "pm": 75.4,
      "pr": 76,
-     "px": 74.7,
-     "xf": "1,34",
+     "px": 74.9,
      "res": "pending",
      "score": "",
      "src": [
       "Nesine bülteni (oranlar, 15 Ara 01.05)",
-      "BetExplorer dış piyasa (15 Ara 01.15, 3 şirket, pay ayıklanmış): %74.7 · doğrudan pazar",
+      "BetExplorer dış piyasa (15 Ara 06.55, 3 şirket, pay ayıklanmış): %74.9 · doğrudan pazar",
       "BetExplorer son 5 iç/dış saha maçı, ilk yarı skorlarıyla",
       "iddaa·lab ve football-charts bu turda kullanılmadı"
      ],
@@ -1169,13 +1168,16 @@
      "why": [
       "Seçim: Maçta en az 2 gol olur. 0-0, 1-0, 0-1 kaybettirir.",
       "Piyasa: Nesine 1,11 → şirket payı ayıklanınca %75,4.",
-      "Dış piyasa (BetExplorer, 3 şirket): %74,7, ortalama oran 1,25. 1X2 ve alt/üstten beklenen gol 1,84 – 0,91.",
+      "Dış piyasa (BetExplorer, 3 şirket, 15 Ara 06.55): %74,9, ortalama oran 1,25. 1X2 ve alt/üstten beklenen gol 1,84 – 0,94.",
       "Form: Bologna son 5 iç saha: 1-0 (İY 1-0), 1-1 (İY 1-0), 2-1 (İY 1-1), 1-3 (İY 1-1), 1-1 (İY 1-0).",
       "Form: Palermo son 5 dış saha: 0-1 (İY 0-0), 2-2 (İY 0-1), 3-1 (İY 1-1), 1-1 (İY 1-0), 3-3 (İY 2-0).",
       "Bu seçim o 10 maçın 8'inde tutardı (%80).",
       "Risk: Kupa maçı; Bologna rotasyon yapar ve Palermo derin savunursa 1-0 kilitlenebilir.",
-      "Güven: piyasa ortalaması %75,1, form %80 → %76 (piyasa ¾, form ¼)."
+      "Güven: piyasa ortalaması %75,2, form %80 → %76 (piyasa ¾, form ¼).",
+      "Sabah kontrolü (15 Ara): İki takım da rotasyon düşünüyor. Bologna'da Ferguson ve Holm, Palermo'da Joronen, Bani ve Strefezza yok. Rotasyon 1,5 Üst için hem gol hem tempo riski demek; seçim korunuyor."
      ],
+     "xf": "1,34",
+     "xo": "1,25",
      "form": {
       "h": {
        "team": "Bologna",
@@ -1259,16 +1261,13 @@
         }
        ]
       }
-     },
-     "xo": "1,25"
+     }
     }
    ],
-   "note": "",
+   "name": "Kupon 5",
+   "note": "Sabah kontrolü: Bologna ve Palermo rotasyon düşünüyor; 1,5 Üst geçerli ama kadrolar açıklanınca bak.",
    "odd": "1,25",
-   "played": false,
-   "status": "pending",
-   "id": "d15k5",
-   "name": "Kupon 5"
+   "status": "pending"
   }
  ]
 }

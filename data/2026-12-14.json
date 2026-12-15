@@ -8,6 +8,7 @@
  "coupons": [
   {
    "conf": 65,
+   "id": "d14k1",
    "items": [
     {
      "alt": [
@@ -24,8 +25,7 @@
      "p": "1,5 Üst",
      "pm": 72.4,
      "pr": 79,
-     "px": 72.0,
-     "xf": "1,39",
+     "px": 72,
      "res": "won",
      "score": "İY 1-1, MS 1-2",
      "src": [
@@ -45,6 +45,8 @@
       "Risk: Eldense–Andorra 1-0 biterse yatar; iki takım da gol yiyen savunmalara sahip, bu riski azaltıyor.",
       "Güven: piyasa ortalaması %72,2, form %100 → %79 (piyasa ¾, form ¼)."
      ],
+     "xf": "1,39",
+     "xo": "1,29",
      "form": {
       "h": {
        "team": "Eldense",
@@ -128,8 +130,7 @@
         }
        ]
       }
-     },
-     "xo": "1,29"
+     }
     },
     {
      "alt": [
@@ -147,7 +148,6 @@
      "pm": 75.8,
      "pr": 82,
      "px": 76.8,
-     "xf": "1,30",
      "res": "won",
      "score": "İY 2-0, MS 2-0",
      "src": [
@@ -167,6 +167,7 @@
       "Risk: Hull geride kalıp açılırsa Tottenham kontrataklarla üçüncü golü bulabilir.",
       "Güven: piyasa ortalaması %76,3, form %100 → %82 (piyasa ¾, form ¼)."
      ],
+     "xf": "1,30",
      "form": {
       "h": {
        "team": "Hull",
@@ -253,14 +254,14 @@
      }
     }
    ],
+   "name": "Kupon 1",
    "note": "",
    "odd": "1,26",
-   "status": "won",
-   "id": "d14k1",
-   "name": "Kupon 1"
+   "status": "won"
   },
   {
    "conf": 63,
+   "id": "d14k2",
    "items": [
     {
      "alt": [
@@ -278,7 +279,6 @@
      "pm": 71.8,
      "pr": 76,
      "px": 71.8,
-     "xf": "1,39",
      "res": "lost",
      "score": "İY 0-0, MS 0-0",
      "src": [
@@ -298,6 +298,7 @@
       "Risk: Kaybettiren skorlar 0-0, 1-1, 2-2; Montpellier favori ama kapalı bir maçta beraberlik ana risk.",
       "Güven: piyasa ortalaması %71,8, form %90 → %76 (piyasa ¾, form ¼)."
      ],
+     "xf": "1,39",
      "form": {
       "h": {
        "team": "Sochaux",
@@ -396,12 +397,11 @@
      "mbs": 1,
      "o": "1,10",
      "p": "İY KG Yok",
-     "pm": 76.0,
+     "pm": 76,
      "pr": 83,
      "px": 77.9,
-     "xf": "1,28",
      "res": "won",
-     "score": "İY 1-0, MS 2-2 (maç sürüyordu)",
+     "score": "İY 1-0, MS 3-2",
      "src": [
       "Nesine bülteni (oranlar, 14 Ara 13.50)",
       "BetExplorer dış piyasa (14 Ara 14.40, 3 şirket, pay ayıklanmış): %77.9 · 1X2 ve 2,5 alt/üstten Poisson ile tahmin (İY payı %44)",
@@ -419,6 +419,7 @@
       "Risk: Braga deplasmanda ilk yarıda gol bulur ve Benfica da atarsa (1-1) yatar.",
       "Güven: piyasa ortalaması %77,0, form %100 → %83 (piyasa ¾, form ¼)."
      ],
+     "xf": "1,28",
      "form": {
       "h": {
        "team": "Benfica",
@@ -505,14 +506,14 @@
      }
     }
    ],
+   "name": "Kupon 2",
    "note": "",
    "odd": "1,28",
-   "status": "lost",
-   "id": "d14k2",
-   "name": "Kupon 2"
+   "status": "lost"
   },
   {
    "conf": 61,
+   "id": "d14k3",
    "items": [
     {
      "alt": [
@@ -527,10 +528,9 @@
      "mbs": 1,
      "o": "1,10",
      "p": "İY KG Yok",
-     "pm": 76.0,
+     "pm": 76,
      "pr": 80,
      "px": 77.1,
-     "xf": "1,30",
      "res": "won",
      "score": "İY 0-0, MS 1-3",
      "src": [
@@ -550,6 +550,7 @@
       "Risk: Beşiktaş erken gol bulur ve Gaziantep evinde yarı bitmeden karşılık verirse yatar.",
       "Güven: piyasa ortalaması %76,5, form %90 → %80 (piyasa ¾, form ¼)."
      ],
+     "xf": "1,30",
      "form": {
       "h": {
        "team": "Gaziantep",
@@ -651,7 +652,6 @@
      "pm": 71.8,
      "pr": 76,
      "px": 71.6,
-     "xf": "1,40",
      "res": "lost",
      "score": "İY 1-0, MS 1-1",
      "src": [
@@ -671,6 +671,7 @@
       "Risk: Espanyol evinde ilk yarıda tek golle önde kapatırsa yatar; iki takım da az gollü oynuyor, 0-0 ve 1-1 kazandırır.",
       "Güven: piyasa ortalaması %71,7, form %90 → %76 (piyasa ¾, form ¼)."
      ],
+     "xf": "1,40",
      "form": {
       "h": {
        "team": "Espanyol",
@@ -757,14 +758,14 @@
      }
     }
    ],
+   "name": "Kupon 3",
    "note": "",
    "odd": "1,28",
-   "status": "lost",
-   "id": "d14k3",
-   "name": "Kupon 3"
+   "status": "lost"
   },
   {
    "conf": 58,
+   "id": "d14k4",
    "items": [
     {
      "alt": [
@@ -779,10 +780,9 @@
      "mbs": 1,
      "o": "1,08",
      "p": "1,5 Üst",
-     "pm": 74.0,
+     "pm": 74,
      "pr": 78,
      "px": 73.6,
-     "xf": "1,36",
      "res": "won",
      "score": "İY 0-1, MS 0-2",
      "src": [
@@ -802,6 +802,8 @@
       "Risk: Vanspor evinde ve Erokspor deplasmanda gollü oynuyor; risk iki tarafın da temkinli başlayıp 1-0 kilitlenmesi.",
       "Güven: piyasa ortalaması %73,8, form %90 → %78 (piyasa ¾, form ¼)."
      ],
+     "xf": "1,36",
+     "xo": "1,27",
      "form": {
       "h": {
        "team": "Vanspor FK",
@@ -885,8 +887,7 @@
         }
        ]
       }
-     },
-     "xo": "1,27"
+     }
     },
     {
      "alt": [
@@ -904,7 +905,6 @@
      "pm": 66.7,
      "pr": 75,
      "px": 73.8,
-     "xf": "1,36",
      "res": "won",
      "score": "İY 1-0, MS 1-0",
      "src": [
@@ -924,6 +924,7 @@
       "Risk: Ferencvaros ligin en güçlü hücumu; erken bulduğu golden sonra ilk yarıda ikinciyi de atarsa seçim yatar.",
       "Güven: piyasa ortalaması %70,2, form %90 → %75 (piyasa ¾, form ¼)."
      ],
+     "xf": "1,36",
      "form": {
       "h": {
        "team": "Ferencvaros",
@@ -1010,14 +1011,14 @@
      }
     }
    ],
+   "name": "Kupon 4",
    "note": "",
    "odd": "1,30",
-   "status": "won",
-   "id": "d14k4",
-   "name": "Kupon 4"
+   "status": "won"
   },
   {
    "conf": 58,
+   "id": "d14k5",
    "items": [
     {
      "alt": [
@@ -1035,7 +1036,6 @@
      "pm": 73.2,
      "pr": 75,
      "px": 73.5,
-     "xf": "1,36",
      "res": "won",
      "score": "İY 1-0, MS 3-0",
      "src": [
@@ -1055,6 +1055,7 @@
       "Risk: Atalanta–Genoa ilk yarısı 0-0 kilitlenirse yatar; Genoa deplasmanda derin savunabilir.",
       "Güven: piyasa ortalaması %73,3, form %80 → %75 (piyasa ¾, form ¼)."
      ],
+     "xf": "1,36",
      "form": {
       "h": {
        "team": "Atalanta",
@@ -1156,7 +1157,6 @@
      "pm": 74.1,
      "pr": 78,
      "px": 75.1,
-     "xf": "1,33",
      "res": "lost",
      "score": "İY 1-0, MS 1-2",
      "src": [
@@ -1176,6 +1176,7 @@
       "Risk: Juventus rotasyon yapar ve Monza bir yarıda önde biterse (ör. ilk yarı 0-1) seçim yatar.",
       "Güven: piyasa ortalaması %74,6, form %90 → %78 (piyasa ¾, form ¼)."
      ],
+     "xf": "1,33",
      "form": {
       "h": {
        "team": "Juventus",
@@ -1262,11 +1263,10 @@
      }
     }
    ],
+   "name": "Kupon 5",
    "note": "",
    "odd": "1,28",
-   "status": "lost",
-   "id": "d14k5",
-   "name": "Kupon 5"
+   "status": "lost"
   }
  ]
 }

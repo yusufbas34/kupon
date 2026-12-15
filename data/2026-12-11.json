@@ -87,7 +87,6 @@
    "name": "Kupon 1",
    "note": "",
    "odd": "1,28",
-   "played": true,
    "status": "won"
   },
   {
@@ -179,7 +178,6 @@
    "name": "Kupon 2",
    "note": "",
    "odd": "1,30",
-   "played": false,
    "status": "lost"
   },
   {
@@ -271,7 +269,6 @@
    "name": "Kupon 3",
    "note": "",
    "odd": "1,23",
-   "played": false,
    "status": "lost"
   },
   {
@@ -362,7 +359,6 @@
    "name": "Kupon 4",
    "note": "",
    "odd": "1,25",
-   "played": false,
    "status": "won"
   },
   {
@@ -455,7 +451,6 @@
    "name": "Kupon 5",
    "note": "",
    "odd": "1,30",
-   "played": false,
    "status": "won"
   }
  ]

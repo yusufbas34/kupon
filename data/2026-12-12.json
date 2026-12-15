@@ -260,7 +260,6 @@
    "name": "Kupon 1",
    "note": "Oynandı: Hertha seçimi 3,5 Alt yerine maç toplamı 4,5 Alt.",
    "odd": "1,30",
-   "played": true,
    "status": "won"
   },
   {
@@ -525,7 +524,6 @@
    "name": "Kupon 2",
    "note": "Sabah kontrolü: Galatasaray'da Osimhen ve Leao sakat, Davinson Sanchez cezalı (Milli Gazete). Hücum eksikleri ilk yarı gol beklentisini düşürür; seçim geçerli.",
    "odd": "1,26",
-   "played": false,
    "status": "lost"
   },
   {
@@ -789,7 +787,6 @@
    "name": "Kupon 3",
    "note": "",
    "odd": "1,28",
-   "played": false,
    "status": "won"
   },
   {
@@ -1053,7 +1050,6 @@
    "name": "Kupon 4",
    "note": "",
    "odd": "1,29",
-   "played": false,
    "status": "lost"
   },
   {
@@ -1316,7 +1312,6 @@
    "name": "Kupon 5",
    "note": "",
    "odd": "1,25",
-   "played": false,
    "status": "lost"
   }
  ],
