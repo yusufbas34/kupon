@@ -3,7 +3,7 @@
  "n": 4,
  "attempt": 1,
  "oddsAt": "Nesine 15 Ara 01.05",
- "note": "15 Aralık, 4. basamak. Sadece MBS 1–2 olan 16 maçın bütün pazarları tarandı; her kupon en az 1,25. Kaynaklar: Nesine piyasası (pay ayıklanmış), BetExplorer dış piyasası ve iki takımın son 5 iç/dış saha maçı (ilk yarı skorlarıyla). Güven = piyasa ortalaması ¾ + form ¼. Karışım: 1 Üst, 4 Alt (biri İY), 2 ÇŞ 1-2, 1 2. Yarı KG Yok, 2 'iki yarıda da gol atamaz'. İlk maç 11.30 (Adelaide), diğerleri akşam 20.30–23.00. Oynamadan önce oranları Nesine'de kontrol et. Sabah kontrolü (15 Ara): basamak gece hazırlandığı için yenisi eklenmedi, seçimler aynı. Nesine, iddaa·lab ve BetExplorer bu ortamdan açılamadı; oranlar ve oran hareketi yeniden doğrulanamadı. Barnsley, Doncaster, Adelaide ve Bologna maçlarının kadro haberlerine bakıldı, diğer altı maç için bakılamadı. Dürüst hatırlatma: kupon güveni %64 ise art arda 5 basamak geçme ihtimali yaklaşık %11. Dış piyasa (BetExplorer) oranları 15 Ara 06.55'te yenilendi; değişim en fazla 2 puan, seçimler aynı.",
+ "note": "15 Aralık, 4. basamak. Sadece MBS 1–2 olan 16 maçın bütün pazarları tarandı; her kupon en az 1,25. Kaynaklar: Nesine piyasası (pay ayıklanmış), BetExplorer dış piyasası ve iki takımın son 5 iç/dış saha maçı (ilk yarı skorlarıyla). Güven = piyasa ortalaması ¾ + form ¼. Karışım: 1 Üst, 4 Alt (biri İY), 2 ÇŞ 1-2, 1 2. Yarı KG Yok, 2 'iki yarıda da gol atamaz'. İlk maç 11.30 (Adelaide), diğerleri akşam 20.30–23.00. Oynamadan önce oranları Nesine'de kontrol et. Sabah kontrolü (15 Ara): basamak gece hazırlandığı için yenisi eklenmedi, seçimler aynı. Nesine, iddaa·lab ve BetExplorer bu ortamdan açılamadı; oranlar ve oran hareketi yeniden doğrulanamadı. Barnsley, Doncaster, Adelaide ve Bologna maçlarının kadro haberlerine bakıldı, diğer altı maç için bakılamadı. Dürüst hatırlatma: kupon güveni %64 ise art arda 5 basamak geçme ihtimali yaklaşık %11. Dış piyasa (BetExplorer) oranları 15 Ara 06.55'te yenilendi; değişim en fazla 2 puan, seçimler aynı. Sonuç (90 dk, Nesine canlı skor): Kupon 1 (Adelaide 0-1, Barnsley 1-1), Kupon 2 (Durban 0-2, Doncaster 1-0), Kupon 3 (Alqana 0-2, Colchester 2-1) ve Kupon 4 (Ahli 3-1, Kaizer 1-1) tuttu. Kupon 5 yattı: Peterborough–Notts County 1-4, ikinci yarıda iki takım da gol attı. Hangi kuponun oynandığı henüz işaretlenmedi.",
  "status": "pending",
  "coupons": [
   {
@@ -26,8 +26,8 @@
      "pm": 73.2,
      "pr": 80,
      "px": 73.8,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 0-1, MS 0-1",
      "src": [
       "Nesine bülteni (oranlar, 15 Ara 01.05)",
       "BetExplorer dış piyasa (15 Ara 06.55, 3 şirket, pay ayıklanmış): %73.8 · 1X2 ve 2,5 alt/üstten Poisson ile tahmin",
@@ -148,8 +148,8 @@
      "pm": 72.2,
      "pr": 79,
      "px": 72.8,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 1-1, MS 1-1",
      "src": [
       "Nesine bülteni (oranlar, 15 Ara 01.05)",
       "BetExplorer dış piyasa (15 Ara 06.55, 3 şirket, pay ayıklanmış): %72.8 · 1X2 ve 2,5 alt/üstten Poisson ile tahmin",
@@ -258,7 +258,7 @@
    "name": "Kupon 1",
    "note": "Sabah kontrolü: Adelaide maçında sorun yok. Barnsley'de Kay cezalı, Shepherd ve Larkeche sakat; MK Dons 2,5 Alt seçiminin riski biraz arttı.",
    "odd": "1,27",
-   "status": "pending"
+   "status": "won"
   },
   {
    "conf": 61,
@@ -279,8 +279,8 @@
      "pm": 69,
      "pr": 77,
      "px": 70.5,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 0-1, MS 0-2",
      "src": [
       "Nesine bülteni (oranlar, 15 Ara 01.05)",
       "BetExplorer dış piyasa (15 Ara 06.55, 2 şirket, pay ayıklanmış): %70.5 · doğrudan pazar",
@@ -400,8 +400,8 @@
      "pm": 74.2,
      "pr": 79,
      "px": 76,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 0-0, MS 1-0",
      "src": [
       "Nesine bülteni (oranlar, 15 Ara 01.05)",
       "BetExplorer dış piyasa (15 Ara 06.55, 3 şirket, pay ayıklanmış): %76.0 · 1X2 ve 2,5 alt/üstten Poisson ile tahmin",
@@ -510,7 +510,7 @@
    "name": "Kupon 2",
    "note": "",
    "odd": "1,25",
-   "status": "pending"
+   "status": "won"
   },
   {
    "conf": 60,
@@ -532,8 +532,8 @@
      "pm": 71.3,
      "pr": 76,
      "px": 71.4,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 0-1, MS 0-2",
      "src": [
       "Nesine bülteni (oranlar, 15 Ara 01.05)",
       "BetExplorer dış piyasa (15 Ara 06.55, 1 şirket, pay ayıklanmış): %71.4 · 1X2 ve 2,5 alt/üstten Poisson ile tahmin",
@@ -653,8 +653,8 @@
      "pm": 71.4,
      "pr": 79,
      "px": 72.6,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 2-0, MS 2-1",
      "src": [
       "Nesine bülteni (oranlar, 15 Ara 01.05)",
       "BetExplorer dış piyasa (15 Ara 06.55, 3 şirket, pay ayıklanmış): %72.6 · doğrudan pazar",
@@ -762,7 +762,7 @@
    "name": "Kupon 3",
    "note": "",
    "odd": "1,25",
-   "status": "pending"
+   "status": "won"
   },
   {
    "conf": 60,
@@ -784,8 +784,8 @@
      "pm": 70.2,
      "pr": 78,
      "px": 70.8,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 2-1, MS 3-1",
      "src": [
       "Nesine bülteni (oranlar, 15 Ara 01.05)",
       "BetExplorer dış piyasa (15 Ara 06.55, 1 şirket, pay ayıklanmış): %70.8 · 1X2 ve 3,5 alt/üstten Poisson ile tahmin",
@@ -904,8 +904,8 @@
      "pm": 72.5,
      "pr": 77,
      "px": 73.5,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 0-0, MS 1-1",
      "src": [
       "Nesine bülteni (oranlar, 15 Ara 01.05)",
       "BetExplorer dış piyasa (15 Ara 06.55, 2 şirket, pay ayıklanmış): %73.5 · 1X2 ve 2,5 alt/üstten Poisson ile tahmin",
@@ -1013,7 +1013,7 @@
    "name": "Kupon 4",
    "note": "",
    "odd": "1,27",
-   "status": "pending"
+   "status": "won"
   },
   {
    "conf": 58,
@@ -1035,8 +1035,8 @@
      "pm": 70.8,
      "pr": 76,
      "px": 71.8,
-     "res": "pending",
-     "score": "",
+     "res": "lost",
+     "score": "İY 0-2, MS 1-4",
      "src": [
       "Nesine bülteni (oranlar, 15 Ara 01.05)",
       "BetExplorer dış piyasa (15 Ara 06.55, 3 şirket, pay ayıklanmış): %71.8 · 1X2 ve 2,5 alt/üstten Poisson ile tahmin",
@@ -1156,8 +1156,8 @@
      "pm": 75.4,
      "pr": 76,
      "px": 74.9,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 1-0, MS 1-1",
      "src": [
       "Nesine bülteni (oranlar, 15 Ara 01.05)",
       "BetExplorer dış piyasa (15 Ara 06.55, 3 şirket, pay ayıklanmış): %74.9 · doğrudan pazar",
@@ -1267,7 +1267,7 @@
    "name": "Kupon 5",
    "note": "Sabah kontrolü: Bologna ve Palermo rotasyon düşünüyor; 1,5 Üst geçerli ama kadrolar açıklanınca bak.",
    "odd": "1,25",
-   "status": "pending"
+   "status": "lost"
   }
  ]
 }
