@@ -3,7 +3,7 @@
  "n": 4,
  "attempt": 1,
  "oddsAt": "Nesine 16 Ara 01.58",
- "note": "16 Aralık, 4. basamak (15 Aralık'ta oynanan kupon işaretlenmediği için basamak numarası aynı kaldı; dünkü Kupon 1–4'ten birini oynadıysan işaretle, bu basamak 5 olur). Sadece MBS 1–2 olan 22 maçın bütün pazarları tarandı; her kupon en az 1,25. Kaynaklar: Nesine piyasası (pay ayıklanmış), BetExplorer dış piyasası ve iki takımın son 5 iç/dış saha maçı (ilk yarı skorlarıyla). Güven = piyasa ortalaması ¾ + form ¼. İlk maçlar 13.00 (Japonya), sonuncular 23.00. Liverpool–Bournemouth Lig Kupası maçı: seçim 90 dakikaya göre. İki maç Kadınlar Şampiyonlar Ligi'nden (Koege–Benfica, Roma–Real Madrid). Oynamadan önce oranları Nesine'de kontrol et. Sabah kontrolü (16 Ara 06.40): basamak gece hazırlandığı için yenisi eklenmedi, seçimler aynı. Nesine'nin güncel bülteni bu ortamdan açılamadı; oranlar ve oran hareketi yeniden doğrulanamadı. Liverpool, Kashima ve Al Nassr maçlarının kadro haberlerine bakıldı, diğer maçlarda kadro bilgisi bulunamadı. Al Fayha–Al Nassr'ın saati üç kaynaktan 20.30. Dürüst hatırlatma: kupon güveni %62 ise art arda 5 basamak geçme ihtimali yaklaşık %9. Dış piyasa (BetExplorer) oranları 16 Ara 06.53'te yenilendi; değişim en fazla 0,8 puan, seçimler aynı.",
+ "note": "16 Aralık, 4. basamak (15 Aralık'ta oynanan kupon işaretlenmediği için basamak numarası aynı kaldı; dünkü Kupon 1–4'ten birini oynadıysan işaretle, bu basamak 5 olur). Sadece MBS 1–2 olan 22 maçın bütün pazarları tarandı; her kupon en az 1,25. Kaynaklar: Nesine piyasası (pay ayıklanmış), BetExplorer dış piyasası ve iki takımın son 5 iç/dış saha maçı (ilk yarı skorlarıyla). Güven = piyasa ortalaması ¾ + form ¼. İlk maçlar 13.00 (Japonya), sonuncular 23.00. Liverpool–Bournemouth Lig Kupası maçı: seçim 90 dakikaya göre. İki maç Kadınlar Şampiyonlar Ligi'nden (Koege–Benfica, Roma–Real Madrid). Oynamadan önce oranları Nesine'de kontrol et. Sabah kontrolü (16 Ara 06.40): basamak gece hazırlandığı için yenisi eklenmedi, seçimler aynı. Nesine'nin güncel bülteni bu ortamdan açılamadı; oranlar ve oran hareketi yeniden doğrulanamadı. Liverpool, Kashima ve Al Nassr maçlarının kadro haberlerine bakıldı, diğer maçlarda kadro bilgisi bulunamadı. Al Fayha–Al Nassr 19.00'da oynandı (sabah yazılan 20.30 yanlıştı). Dürüst hatırlatma: kupon güveni %62 ise art arda 5 basamak geçme ihtimali yaklaşık %9. Dış piyasa (BetExplorer) oranları 16 Ara 06.53'te yenilendi; değişim en fazla 0,8 puan, seçimler aynı.",
  "status": "pending",
  "coupons": [
   {
@@ -26,8 +26,8 @@
      "pm": 73.4,
      "pr": 78,
      "px": 73.3,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 0-0, MS 1-0",
      "src": [
       "Nesine bülteni (oranlar, 16 Ara 01.58)",
       "BetExplorer dış piyasa (16 Ara 06.53, 3 şirket, pay ayıklanmış): %73.3 · 1X2 ve 2,5 alt/üstten Poisson ile tahmin",
@@ -46,91 +46,7 @@
       "Güven: piyasa ortalaması %73,3, form %90 → %78 (piyasa ¾, form ¼).",
       "Sabah kontrolü (16 Ara): Japon basınına göre Kashima'nın golcüsü Yuma Suzuki sakatlık nedeniyle oynamayabilir; kesinleşmedi. İlk 11 açıklanınca bak. Suzuki yoksa seçimin riski artar."
      ],
-     "xf": "1,36",
-     "form": {
-      "h": {
-       "team": "Kashima Antlers",
-       "side": "iç saha",
-       "last": [
-        {
-         "d": "2026-12-09",
-         "opp": "Cerezo Osaka",
-         "ft": "2-0",
-         "ht": "1-0",
-         "r": "G"
-        },
-        {
-         "d": "2026-11-28",
-         "opp": "Okayama",
-         "ft": "1-1",
-         "ht": "0-0",
-         "r": "B"
-        },
-        {
-         "d": "2026-11-25",
-         "opp": "Jeonbuk",
-         "ft": "3-0",
-         "ht": "1-0",
-         "r": "G"
-        },
-        {
-         "d": "2026-11-20",
-         "opp": "Shimizu S-Pulse",
-         "ft": "1-1",
-         "ht": "0-0",
-         "r": "B"
-        },
-        {
-         "d": "2026-11-15",
-         "opp": "Yokohama F. Marinos",
-         "ft": "3-2",
-         "ht": "1-0",
-         "r": "G"
-        }
-       ]
-      },
-      "a": {
-       "team": "Machida",
-       "side": "dış saha",
-       "last": [
-        {
-         "d": "2026-12-12",
-         "opp": "Cerezo Osaka",
-         "ft": "1-2",
-         "ht": "1-0",
-         "r": "G"
-        },
-        {
-         "d": "2026-11-26",
-         "opp": "Svay Rieng",
-         "ft": "2-0",
-         "ht": "0-0",
-         "r": "M"
-        },
-        {
-         "d": "2026-11-11",
-         "opp": "Vissel Kobe",
-         "ft": "0-1",
-         "ht": "0-0",
-         "r": "G"
-        },
-        {
-         "d": "2026-10-29",
-         "opp": "Shanghai Shenhua",
-         "ft": "0-1",
-         "ht": "0-1",
-         "r": "G"
-        },
-        {
-         "d": "2026-10-24",
-         "opp": "Vissel Kobe",
-         "ft": "0-0",
-         "ht": "0-0",
-         "r": "B"
-        }
-       ]
-      }
-     }
+     "xf": "1,36"
     },
     {
      "alt": [
@@ -168,91 +84,7 @@
       "Güven: piyasa ortalaması %75,3, form %90 → %79 (piyasa ¾, form ¼).",
       "Sabah kontrolü (16 Ara): Liverpool'da Gravenberch ve Ekitike sakat, Van Dijk'ın oynaması beklenmiyor, Isak'ın dinlendirileceği yazılıyor. Bournemouth'ta Toth, Juanlu Sanchez ve Araujo yok. Liverpool'un eksikleri maçı dengeleyip beraberlik riskini biraz artırır; seçim korunuyor."
      ],
-     "xf": "1,32",
-     "form": {
-      "h": {
-       "team": "Liverpool",
-       "side": "iç saha",
-       "last": [
-        {
-         "d": "2026-12-12",
-         "opp": "Leeds",
-         "ft": "0-0",
-         "ht": "0-0",
-         "r": "B"
-        },
-        {
-         "d": "2026-12-09",
-         "opp": "FC Porto",
-         "ft": "1-2",
-         "ht": "0-0",
-         "r": "M"
-        },
-        {
-         "d": "2026-12-02",
-         "opp": "Sunderland",
-         "ft": "2-1",
-         "ht": "1-1",
-         "r": "G"
-        },
-        {
-         "d": "2026-11-22",
-         "opp": "Manchester Utd",
-         "ft": "4-0",
-         "ht": "2-0",
-         "r": "G"
-        },
-        {
-         "d": "2026-11-01",
-         "opp": "Arsenal",
-         "ft": "0-1",
-         "ht": "0-1",
-         "r": "M"
-        }
-       ]
-      },
-      "a": {
-       "team": "Bournemouth",
-       "side": "dış saha",
-       "last": [
-        {
-         "d": "2026-12-13",
-         "opp": "Arsenal",
-         "ft": "4-1",
-         "ht": "1-1",
-         "r": "M"
-        },
-        {
-         "d": "2026-11-29",
-         "opp": "Fulham",
-         "ft": "1-2",
-         "ht": "1-1",
-         "r": "G"
-        },
-        {
-         "d": "2026-11-26",
-         "opp": "Celta Vigo",
-         "ft": "1-2",
-         "ht": "1-0",
-         "r": "G"
-        },
-        {
-         "d": "2026-11-08",
-         "opp": "Ipswich",
-         "ft": "1-2",
-         "ht": "0-1",
-         "r": "G"
-        },
-        {
-         "d": "2026-11-05",
-         "opp": "Sparta Prague",
-         "ft": "1-3",
-         "ht": "1-0",
-         "r": "G"
-        }
-       ]
-      }
-     }
+     "xf": "1,32"
     }
    ],
    "name": "Kupon 1",
@@ -299,91 +131,7 @@
       "Risk: İki takım da gollü oynuyor; ikinci yarı açık geçip iki taraf da atarsa yatar.",
       "Güven: piyasa ortalaması %68,8, form %100 → %77 (piyasa ¾, form ¼)."
      ],
-     "xf": "1,44",
-     "form": {
-      "h": {
-       "team": "Jagiellonia",
-       "side": "iç saha",
-       "last": [
-        {
-         "d": "2026-12-10",
-         "opp": "Crystal Palace",
-         "ft": "2-2",
-         "ht": "2-1",
-         "r": "B"
-        },
-        {
-         "d": "2026-11-29",
-         "opp": "Radomiak Radom",
-         "ft": "2-1",
-         "ht": "1-1",
-         "r": "G"
-        },
-        {
-         "d": "2026-11-08",
-         "opp": "GKS Katowice",
-         "ft": "1-0",
-         "ht": "0-0",
-         "r": "G"
-        },
-        {
-         "d": "2026-10-25",
-         "opp": "Wisla Plock",
-         "ft": "1-0",
-         "ht": "0-0",
-         "r": "G"
-        },
-        {
-         "d": "2026-10-22",
-         "opp": "Anderlecht",
-         "ft": "0-3",
-         "ht": "0-1",
-         "r": "M"
-        }
-       ]
-      },
-      "a": {
-       "team": "Pogon Szczecin",
-       "side": "dış saha",
-       "last": [
-        {
-         "d": "2026-12-11",
-         "opp": "Legia",
-         "ft": "1-1",
-         "ht": "0-1",
-         "r": "B"
-        },
-        {
-         "d": "2026-11-29",
-         "opp": "Lech Poznan",
-         "ft": "0-3",
-         "ht": "0-2",
-         "r": "G"
-        },
-        {
-         "d": "2026-11-07",
-         "opp": "Widzew Lodz",
-         "ft": "3-0",
-         "ht": "1-0",
-         "r": "M"
-        },
-        {
-         "d": "2026-11-02",
-         "opp": "Rakow",
-         "ft": "3-1",
-         "ht": "0-1",
-         "r": "M"
-        },
-        {
-         "d": "2026-10-17",
-         "opp": "GKS Katowice",
-         "ft": "0-1",
-         "ht": "0-0",
-         "r": "G"
-        }
-       ]
-      }
-     }
+     "xf": "1,44"
     },
     {
      "alt": [
@@ -420,91 +168,7 @@
       "Risk: Kadınlar Şampiyonlar Ligi; iki takımın gücü yakın (beklenen gol 1,69 – 1,63), beraberlik ana risk.",
       "Güven: piyasa ortalaması %74,7, form %100 → %81 (piyasa ¾, form ¼)."
      ],
-     "xf": "1,33",
-     "form": {
-      "h": {
-       "team": "Koge W",
-       "side": "iç saha",
-       "last": [
-        {
-         "d": "2026-12-09",
-         "opp": "FC Copenhagen W",
-         "ft": "2-0",
-         "ht": "1-0",
-         "r": "G"
-        },
-        {
-         "d": "2026-11-07",
-         "opp": "Aarhus W",
-         "ft": "6-0",
-         "ht": "1-0",
-         "r": "G"
-        },
-        {
-         "d": "2026-11-04",
-         "opp": "Nordsjaelland W",
-         "ft": "2-0",
-         "ht": "1-0",
-         "r": "G"
-        },
-        {
-         "d": "2026-11-01",
-         "opp": "Fortuna Hjorring W",
-         "ft": "2-1",
-         "ht": "1-0",
-         "r": "G"
-        },
-        {
-         "d": "2026-10-29",
-         "opp": "Barcelona W",
-         "ft": "0-8",
-         "ht": "0-2",
-         "r": "M"
-        }
-       ]
-      },
-      "a": {
-       "team": "SL Benfica W",
-       "side": "dış saha",
-       "last": [
-        {
-         "d": "2026-11-23",
-         "opp": "Braga W",
-         "ft": "1-2",
-         "ht": "1-1",
-         "r": "G"
-        },
-        {
-         "d": "2026-11-15",
-         "opp": "Aldeia Nova W",
-         "ft": "0-5",
-         "ht": "0-2",
-         "r": "G"
-        },
-        {
-         "d": "2026-11-03",
-         "opp": "Torreense W",
-         "ft": "0-1",
-         "ht": "0-0",
-         "r": "G"
-        },
-        {
-         "d": "2026-10-28",
-         "opp": "Arsenal W",
-         "ft": "3-0",
-         "ht": "1-0",
-         "r": "M"
-        },
-        {
-         "d": "2026-10-18",
-         "opp": "Maritimo W",
-         "ft": "0-4",
-         "ht": "0-1",
-         "r": "G"
-        }
-       ]
-      }
-     }
+     "xf": "1,33"
     }
    ],
    "name": "Kupon 2",
@@ -532,8 +196,8 @@
      "pm": 71.2,
      "pr": 76,
      "px": 70.7,
-     "res": "pending",
-     "score": "",
+     "res": "lost",
+     "score": "İY 1-0, MS 1-3",
      "src": [
       "Nesine bülteni (oranlar, 16 Ara 01.58)",
       "BetExplorer dış piyasa (16 Ara 06.53, 1 şirket, pay ayıklanmış): %70.7 · doğrudan pazar",
@@ -551,91 +215,7 @@
       "Risk: Modern Sport deplasmanda zayıf ama son maçında 0-2 kazandı; deplasman galibiyeti yatırır.",
       "Güven: piyasa ortalaması %71,0, form %90 → %76 (piyasa ¾, form ¼)."
      ],
-     "xf": "1,41",
-     "form": {
-      "h": {
-       "team": "Arab Contractors",
-       "side": "iç saha",
-       "last": [
-        {
-         "d": "2026-11-24",
-         "opp": "Al Qanah",
-         "ft": "2-1",
-         "ht": "0-1",
-         "r": "G"
-        },
-        {
-         "d": "2026-11-10",
-         "opp": "WE SC",
-         "ft": "1-0",
-         "ht": "0-0",
-         "r": "G"
-        },
-        {
-         "d": "2026-10-12",
-         "opp": "ZED",
-         "ft": "1-1",
-         "ht": "0-0",
-         "r": "B"
-        },
-        {
-         "d": "2026-10-08",
-         "opp": "El Gouna",
-         "ft": "2-0",
-         "ht": "0-0",
-         "r": "G"
-        },
-        {
-         "d": "2026-09-09",
-         "opp": "Al Ahly",
-         "ft": "1-1",
-         "ht": "1-0",
-         "r": "B"
-        }
-       ]
-      },
-      "a": {
-       "team": "Modern Sport",
-       "side": "dış saha",
-       "last": [
-        {
-         "d": "2026-12-01",
-         "opp": "Pyramids",
-         "ft": "4-2",
-         "ht": "2-0",
-         "r": "M"
-        },
-        {
-         "d": "2026-11-25",
-         "opp": "El Gaish",
-         "ft": "0-0",
-         "ht": "0-0",
-         "r": "B"
-        },
-        {
-         "d": "2026-11-03",
-         "opp": "Al Qanah",
-         "ft": "1-0",
-         "ht": "0-0",
-         "r": "M"
-        },
-        {
-         "d": "2026-10-20",
-         "opp": "ZED",
-         "ft": "3-2",
-         "ht": "2-1",
-         "r": "M"
-        },
-        {
-         "d": "2026-09-15",
-         "opp": "Asyut Petroleum",
-         "ft": "0-2",
-         "ht": "0-1",
-         "r": "G"
-        }
-       ]
-      }
-     }
+     "xf": "1,41"
     },
     {
      "alt": [
@@ -653,8 +233,8 @@
      "pm": 71.8,
      "pr": 79,
      "px": 72.7,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 0-0, MS 0-1",
      "src": [
       "Nesine bülteni (oranlar, 16 Ara 01.58)",
       "BetExplorer dış piyasa (16 Ara 06.53, 2 şirket, pay ayıklanmış): %72.7 · 1X2 ve 2,5 alt/üstten Poisson ile tahmin",
@@ -672,97 +252,13 @@
       "Risk: Polokwane evinde çok berabere oynuyor; ilk yarıda tek golle önde biterse yatar.",
       "Güven: piyasa ortalaması %72,2, form %100 → %79 (piyasa ¾, form ¼)."
      ],
-     "xf": "1,38",
-     "form": {
-      "h": {
-       "team": "Polokwane",
-       "side": "iç saha",
-       "last": [
-        {
-         "d": "2026-10-31",
-         "opp": "TS Galaxy",
-         "ft": "0-0",
-         "ht": "0-0",
-         "r": "B"
-        },
-        {
-         "d": "2026-09-19",
-         "opp": "AmaZulu",
-         "ft": "0-1",
-         "ht": "0-1",
-         "r": "M"
-        },
-        {
-         "d": "2026-09-12",
-         "opp": "Kaizer Chiefs",
-         "ft": "1-1",
-         "ht": "0-1",
-         "r": "B"
-        },
-        {
-         "d": "2026-08-26",
-         "opp": "Milford FC",
-         "ft": "0-0",
-         "ht": "0-0",
-         "r": "B"
-        },
-        {
-         "d": "2026-08-11",
-         "opp": "Stellenbosch",
-         "ft": "3-3",
-         "ht": "1-1",
-         "r": "B"
-        }
-       ]
-      },
-      "a": {
-       "team": "Golden Arrows",
-       "side": "dış saha",
-       "last": [
-        {
-         "d": "2026-11-24",
-         "opp": "Orlando Pirates",
-         "ft": "2-0",
-         "ht": "0-0",
-         "r": "M"
-        },
-        {
-         "d": "2026-11-03",
-         "opp": "Mamelodi Sundowns",
-         "ft": "1-0",
-         "ht": "0-0",
-         "r": "M"
-        },
-        {
-         "d": "2026-10-31",
-         "opp": "AmaZulu",
-         "ft": "1-0",
-         "ht": "0-0",
-         "r": "M"
-        },
-        {
-         "d": "2026-09-13",
-         "opp": "Siwelele",
-         "ft": "1-1",
-         "ht": "0-0",
-         "r": "B"
-        },
-        {
-         "d": "2026-08-23",
-         "opp": "Mamelodi Sundowns",
-         "ft": "0-1",
-         "ht": "0-1",
-         "r": "G"
-        }
-       ]
-      }
-     }
+     "xf": "1,38"
     }
    ],
    "name": "Kupon 3",
    "note": "",
    "odd": "1,25",
-   "status": "pending"
+   "status": "lost"
   },
   {
    "conf": 60,
@@ -784,8 +280,8 @@
      "pm": 70.7,
      "pr": 79,
      "px": 73.1,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 0-0, MS 1-0",
      "src": [
       "Nesine bülteni (oranlar, 16 Ara 01.58)",
       "BetExplorer dış piyasa (16 Ara 06.53, 3 şirket, pay ayıklanmış): %73.1 · 1X2 ve 2,5 alt/üstten Poisson ile tahmin",
@@ -803,91 +299,7 @@
       "Risk: Kashiwa deplasmanda güçlü; Kashiwa 2 ve üzeri farkla kazanırsa yatar.",
       "Güven: piyasa ortalaması %71,9, form %100 → %79 (piyasa ¾, form ¼)."
      ],
-     "xf": "1,37",
-     "form": {
-      "h": {
-       "team": "Gamba Osaka",
-       "side": "iç saha",
-       "last": [
-        {
-         "d": "2026-12-12",
-         "opp": "Verdy",
-         "ft": "1-0",
-         "ht": "1-0",
-         "r": "G"
-        },
-        {
-         "d": "2026-12-06",
-         "opp": "Yokohama F. Marinos",
-         "ft": "0-0",
-         "ht": "0-0",
-         "r": "B"
-        },
-        {
-         "d": "2026-11-25",
-         "opp": "Port FC",
-         "ft": "2-0",
-         "ht": "0-0",
-         "r": "G"
-        },
-        {
-         "d": "2026-11-21",
-         "opp": "Okayama",
-         "ft": "0-1",
-         "ht": "0-0",
-         "r": "M"
-        },
-        {
-         "d": "2026-11-08",
-         "opp": "Cerezo Osaka",
-         "ft": "2-3",
-         "ht": "0-1",
-         "r": "M"
-        }
-       ]
-      },
-      "a": {
-       "team": "Kashiwa Reysol",
-       "side": "dış saha",
-       "last": [
-        {
-         "d": "2026-12-13",
-         "opp": "Okayama",
-         "ft": "0-0",
-         "ht": "0-0",
-         "r": "B"
-        },
-        {
-         "d": "2026-11-24",
-         "opp": "Newcastle Jets",
-         "ft": "1-2",
-         "ht": "1-1",
-         "r": "G"
-        },
-        {
-         "d": "2026-11-11",
-         "opp": "Kawasaki Frontale",
-         "ft": "1-2",
-         "ht": "0-0",
-         "r": "G"
-        },
-        {
-         "d": "2026-10-27",
-         "opp": "Ratchaburi",
-         "ft": "0-0",
-         "ht": "0-0",
-         "r": "B"
-        },
-        {
-         "d": "2026-10-24",
-         "opp": "Kashima Antlers",
-         "ft": "2-3",
-         "ht": "1-2",
-         "r": "G"
-        }
-       ]
-      }
-     }
+     "xf": "1,37"
     },
     {
      "alt": [
@@ -925,91 +337,7 @@
       "Güven: piyasa ortalaması %71,3, form %90 → %76 (piyasa ¾, form ¼)."
      ],
      "xf": "1,40",
-     "xo": "1,31",
-     "form": {
-      "h": {
-       "team": "AS Roma W",
-       "side": "iç saha",
-       "last": [
-        {
-         "d": "2026-12-12",
-         "opp": "Inter W",
-         "ft": "0-4",
-         "ht": "0-2",
-         "r": "M"
-        },
-        {
-         "d": "2026-11-14",
-         "opp": "Parma W",
-         "ft": "6-5",
-         "ht": "2-3",
-         "r": "G"
-        },
-        {
-         "d": "2026-11-10",
-         "opp": "Servette Geneve FC W",
-         "ft": "2-1",
-         "ht": "2-0",
-         "r": "G"
-        },
-        {
-         "d": "2026-11-01",
-         "opp": "Napoli W",
-         "ft": "2-1",
-         "ht": "1-1",
-         "r": "G"
-        },
-        {
-         "d": "2026-10-18",
-         "opp": "AC Milan W",
-         "ft": "4-2",
-         "ht": "1-2",
-         "r": "G"
-        }
-       ]
-      },
-      "a": {
-       "team": "Real Madrid W",
-       "side": "dış saha",
-       "last": [
-        {
-         "d": "2026-12-12",
-         "opp": "Alaves W",
-         "ft": "2-3",
-         "ht": "2-1",
-         "r": "G"
-        },
-        {
-         "d": "2026-11-22",
-         "opp": "Granada CF W",
-         "ft": "1-5",
-         "ht": "1-2",
-         "r": "G"
-        },
-        {
-         "d": "2026-11-07",
-         "opp": "Athletic Bilbao W",
-         "ft": "1-1",
-         "ht": "0-0",
-         "r": "B"
-        },
-        {
-         "d": "2026-11-01",
-         "opp": "Sevilla FC W",
-         "ft": "1-3",
-         "ht": "1-1",
-         "r": "G"
-        },
-        {
-         "d": "2026-10-28",
-         "opp": "Bayern Munich W",
-         "ft": "2-2",
-         "ht": "1-2",
-         "r": "B"
-        }
-       ]
-      }
-     }
+     "xo": "1,31"
     }
    ],
    "name": "Kupon 4",
@@ -1037,8 +365,8 @@
      "pm": 70.2,
      "pr": 75,
      "px": 71.1,
-     "res": "pending",
-     "score": "",
+     "res": "lost",
+     "score": "İY 1-0, MS 1-2",
      "src": [
       "Nesine bülteni (oranlar, 16 Ara 01.58)",
       "BetExplorer dış piyasa (16 Ara 06.53, 1 şirket, pay ayıklanmış): %71.1 · 1X2 ve 2,5 alt/üstten Poisson ile tahmin",
@@ -1056,91 +384,7 @@
       "Risk: Al Fateh evinde ilk yarıda tek golle önde kapatırsa yatar; iki takımın son maçları gollü.",
       "Güven: piyasa ortalaması %70,7, form %90 → %75 (piyasa ¾, form ¼)."
      ],
-     "xf": "1,41",
-     "form": {
-      "h": {
-       "team": "Al Fateh",
-       "side": "iç saha",
-       "last": [
-        {
-         "d": "2026-11-26",
-         "opp": "Al Riyadh",
-         "ft": "1-0",
-         "ht": "0-0",
-         "r": "G"
-        },
-        {
-         "d": "2026-10-22",
-         "opp": "Al Shabab",
-         "ft": "1-3",
-         "ht": "1-2",
-         "r": "M"
-        },
-        {
-         "d": "2026-10-18",
-         "opp": "Al Khaleej",
-         "ft": "2-3",
-         "ht": "1-0",
-         "r": "M"
-        },
-        {
-         "d": "2026-10-09",
-         "opp": "Al Ahli SC",
-         "ft": "0-4",
-         "ht": "0-1",
-         "r": "M"
-        },
-        {
-         "d": "2026-09-09",
-         "opp": "Al Diriyah",
-         "ft": "1-2",
-         "ht": "1-2",
-         "r": "M"
-        }
-       ]
-      },
-      "a": {
-       "team": "Al Kholood",
-       "side": "dış saha",
-       "last": [
-        {
-         "d": "2026-12-07",
-         "opp": "Abha",
-         "ft": "1-1",
-         "ht": "0-0",
-         "r": "B"
-        },
-        {
-         "d": "2026-12-04",
-         "opp": "Neom SC",
-         "ft": "1-3",
-         "ht": "0-1",
-         "r": "G"
-        },
-        {
-         "d": "2026-10-29",
-         "opp": "Al Nassr",
-         "ft": "5-3",
-         "ht": "2-2",
-         "r": "M"
-        },
-        {
-         "d": "2026-10-15",
-         "opp": "Al Faisaly",
-         "ft": "3-2",
-         "ht": "2-2",
-         "r": "M"
-        },
-        {
-         "d": "2026-09-13",
-         "opp": "Al Riyadh",
-         "ft": "2-0",
-         "ht": "0-0",
-         "r": "M"
-        }
-       ]
-      }
-     }
+     "xf": "1,41"
     },
     {
      "alt": [
@@ -1158,15 +402,15 @@
      "pm": 72.2,
      "pr": 78,
      "px": 75.1,
-     "res": "pending",
-     "score": "",
+     "res": "lost",
+     "score": "İY 1-2, MS 2-4",
      "src": [
       "Nesine bülteni (oranlar, 16 Ara 01.58)",
       "BetExplorer dış piyasa (16 Ara 06.53, 1 şirket, pay ayıklanmış): %75.1 · 1X2 ve 2,5 alt/üstten Poisson ile tahmin",
       "BetExplorer son 5 iç/dış saha maçı, ilk yarı skorlarıyla",
       "iddaa·lab ve football-charts bu turda kullanılmadı"
      ],
-     "t": "20:30",
+     "t": "19:00",
      "why": [
       "Seçim: Al Nassr en fazla 3 gol atar. 4 ve üzeri atarsa yatar.",
       "Piyasa: Nesine 1,11 → şirket payı ayıklanınca %72,2.",
@@ -1176,99 +420,15 @@
       "Bu seçim o 10 maçın 9'unda tutardı (%90).",
       "Risk: Al Nassr ligin en güçlü hücumu; deplasmanda 6 gol attığı maç var (2-6). Fark açılırsa yatar.",
       "Güven: piyasa ortalaması %73,7, form %90 → %78 (piyasa ¾, form ¼).",
-      "Sabah kontrolü (16 Ara): Al Fayha tam kadro. Al Nassr'da Iñigo Martínez'in ilk 11'de olması beklenmiyor, Al-Ghannam ve Al-Amir yok; hücum hattı tam. Seçim geçerli. Maç saati 20.30."
+      "Sabah kontrolü (16 Ara): Al Fayha tam kadro. Al Nassr'da Iñigo Martínez'in ilk 11'de olması beklenmiyor, Al-Ghannam ve Al-Amir yok; hücum hattı tam. Seçim geçerli. Maç 19.00'da oynandı."
      ],
-     "xf": "1,33",
-     "form": {
-      "h": {
-       "team": "Al Fayha",
-       "side": "iç saha",
-       "last": [
-        {
-         "d": "2026-12-05",
-         "opp": "Al Fateh",
-         "ft": "3-1",
-         "ht": "0-1",
-         "r": "G"
-        },
-        {
-         "d": "2026-10-31",
-         "opp": "Al Faisaly",
-         "ft": "4-1",
-         "ht": "1-1",
-         "r": "G"
-        },
-        {
-         "d": "2026-10-19",
-         "opp": "Al Ahli SC",
-         "ft": "2-3",
-         "ht": "1-1",
-         "r": "M"
-        },
-        {
-         "d": "2026-10-11",
-         "opp": "Al Riyadh",
-         "ft": "1-1",
-         "ht": "1-0",
-         "r": "B"
-        },
-        {
-         "d": "2026-09-03",
-         "opp": "Al Kholood",
-         "ft": "2-2",
-         "ht": "1-1",
-         "r": "B"
-        }
-       ]
-      },
-      "a": {
-       "team": "Al Nassr",
-       "side": "dış saha",
-       "last": [
-        {
-         "d": "2026-12-08",
-         "opp": "Al Gharafa",
-         "ft": "1-3",
-         "ht": "0-0",
-         "r": "G"
-        },
-        {
-         "d": "2026-11-28",
-         "opp": "Al Hazem",
-         "ft": "0-1",
-         "ht": "0-1",
-         "r": "G"
-        },
-        {
-         "d": "2026-11-20",
-         "opp": "Al Ahli SC",
-         "ft": "3-1",
-         "ht": "1-1",
-         "r": "M"
-        },
-        {
-         "d": "2026-11-02",
-         "opp": "Pakhtakor",
-         "ft": "2-6",
-         "ht": "1-3",
-         "r": "G"
-        },
-        {
-         "d": "2026-10-23",
-         "opp": "Al Faisaly",
-         "ft": "1-3",
-         "ht": "0-1",
-         "r": "G"
-        }
-       ]
-      }
-     }
+     "xf": "1,33"
     }
    ],
    "name": "Kupon 5",
-   "note": "Sabah kontrolü: Al Fayha–Al Nassr'ın saati 19.00 değil 20.30.",
+   "note": "Düzeltme: Al Fayha–Al Nassr 19.00'da oynandı; sabahki \"20.30\" düzeltmesi yanlıştı, özür.",
    "odd": "1,27",
-   "status": "pending"
+   "status": "lost"
   },
   {
    "conf": 64,
@@ -1289,14 +449,14 @@
      "p": "Hnd (-7,5) 2: Reyer +7,5",
      "pm": 64.1,
      "pr": 64,
-     "res": "pending",
-     "score": "",
-     "t": "19:30",
+     "res": "won",
+     "score": "İY 48-55, MS 97-100",
      "src": [
       "Nesine bülteni (basketbol, 16 Ara 15.50)",
       "Aynı gece 154 basket maçında MS, handikap, alt/üst ve oyuncu pazarları tarandı; tek seçimde en yüksek payı ayıklanmış olasılık bu çıktı",
       "Dış piyasa ve form bu turda kontrol edilmedi"
      ],
+     "t": "19:30",
      "why": [
       "Seçim: Reyer Venezia +7,5 handikap. Reyer kazanırsa ya da Türk Telekom en fazla 7 farkla kazanırsa tutar.",
       "Piyasa: Nesine 1,25 → şirket payı ayıklanınca %64,1. Gecenin 1,25+ oranlı tekli seçimleri arasında en yükseği.",
@@ -1311,9 +471,8 @@
    "name": "Basket Kuponu",
    "note": "Her gün eklenen basket kuponu: en yüksek güvenli tek seçim ya da ikili.",
    "odd": "1,25",
-   "played": false,
-   "status": "pending",
-   "sport": "basketbol"
+   "sport": "basketbol",
+   "status": "won"
   }
  ]
 }
