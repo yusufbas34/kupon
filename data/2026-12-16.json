@@ -3,7 +3,7 @@
  "n": 4,
  "attempt": 1,
  "oddsAt": "Nesine 16 Ara 01.58",
- "note": "16 Aralık, 4. basamak (15 Aralık'ta oynanan kupon işaretlenmediği için basamak numarası aynı kaldı; dünkü Kupon 1–4'ten birini oynadıysan işaretle, bu basamak 5 olur). Sadece MBS 1–2 olan 22 maçın bütün pazarları tarandı; her kupon en az 1,25. Kaynaklar: Nesine piyasası (pay ayıklanmış), BetExplorer dış piyasası ve iki takımın son 5 iç/dış saha maçı (ilk yarı skorlarıyla). Güven = piyasa ortalaması ¾ + form ¼. İlk maçlar 13.00 (Japonya), sonuncular 23.00. Liverpool–Bournemouth Lig Kupası maçı: seçim 90 dakikaya göre. İki maç Kadınlar Şampiyonlar Ligi'nden (Koege–Benfica, Roma–Real Madrid). Oynamadan önce oranları Nesine'de kontrol et. Sabah kontrolü (16 Ara 06.40): basamak gece hazırlandığı için yenisi eklenmedi, seçimler aynı. Nesine'nin güncel bülteni bu ortamdan açılamadı; oranlar ve oran hareketi yeniden doğrulanamadı. Liverpool, Kashima ve Al Nassr maçlarının kadro haberlerine bakıldı, diğer maçlarda kadro bilgisi bulunamadı. Al Fayha–Al Nassr 19.00'da oynandı (sabah yazılan 20.30 yanlıştı). Dürüst hatırlatma: kupon güveni %62 ise art arda 5 basamak geçme ihtimali yaklaşık %9. Dış piyasa (BetExplorer) oranları 16 Ara 06.53'te yenilendi; değişim en fazla 0,8 puan, seçimler aynı.",
+ "note": "16 Aralık, 4. basamak (15 Aralık'ta oynanan kupon işaretlenmediği için basamak numarası aynı kaldı; dünkü Kupon 1–4'ten birini oynadıysan işaretle, bu basamak 5 olur). Sadece MBS 1–2 olan 22 maçın bütün pazarları tarandı; her kupon en az 1,25. Kaynaklar: Nesine piyasası (pay ayıklanmış), BetExplorer dış piyasası ve iki takımın son 5 iç/dış saha maçı (ilk yarı skorlarıyla). Güven = piyasa ortalaması ¾ + form ¼. İlk maçlar 13.00 (Japonya), sonuncular 23.00. Liverpool–Bournemouth Lig Kupası maçı: seçim 90 dakikaya göre. İki maç Kadınlar Şampiyonlar Ligi'nden (Koege–Benfica, Roma–Real Madrid). Oynamadan önce oranları Nesine'de kontrol et. Sabah kontrolü (16 Ara 06.40): basamak gece hazırlandığı için yenisi eklenmedi, seçimler aynı. Nesine'nin güncel bülteni bu ortamdan açılamadı; oranlar ve oran hareketi yeniden doğrulanamadı. Liverpool, Kashima ve Al Nassr maçlarının kadro haberlerine bakıldı, diğer maçlarda kadro bilgisi bulunamadı. Al Fayha–Al Nassr 19.00'da oynandı (sabah yazılan 20.30 yanlıştı). Dürüst hatırlatma: kupon güveni %62 ise art arda 5 basamak geçme ihtimali yaklaşık %9. Dış piyasa (BetExplorer) oranları 16 Ara 06.53'te yenilendi; değişim en fazla 0,8 puan, seçimler aynı. Sonuç (90 dk, Nesine canlı skor): Kupon 1 (Kashima 1-0, Liverpool 4-2) ve Kupon 4 (Gamba 1-0, Roma–Real Madrid 1-6) tuttu. Kupon 2 (Koege–Benfica 3-3), Kupon 3 (Mokawloon 1-3) ve Kupon 5 (Al Fateh İY 1-0, Al Nassr 4 gol attı) yattı. Basket kuponu da tuttu (Reyer 100-97).",
  "status": "pending",
  "coupons": [
   {
@@ -64,8 +64,8 @@
      "pm": 74.8,
      "pr": 79,
      "px": 75.9,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 2-0, MS 4-2",
      "src": [
       "Nesine bülteni (oranlar, 16 Ara 01.58)",
       "BetExplorer dış piyasa (16 Ara 06.53, 3 şirket, pay ayıklanmış): %75.9 · doğrudan pazar",
@@ -90,7 +90,7 @@
    "name": "Kupon 1",
    "note": "Sabah kontrolü: Kashima'da golcü Suzuki şüpheli, Liverpool'da Van Dijk ve Isak'ın oynamaması bekleniyor. Seçimler aynı; kadrolar açıklanınca bak.",
    "odd": "1,25",
-   "status": "pending"
+   "status": "won"
   },
   {
    "conf": 62,
@@ -112,8 +112,8 @@
      "pm": 68.1,
      "pr": 77,
      "px": 69.4,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 1-0, MS 1-0",
      "src": [
       "Nesine bülteni (oranlar, 16 Ara 01.58)",
       "BetExplorer dış piyasa (16 Ara 06.53, 3 şirket, pay ayıklanmış): %69.4 · 1X2 ve 2,5 alt/üstten Poisson ile tahmin",
@@ -149,8 +149,8 @@
      "pm": 74.2,
      "pr": 81,
      "px": 75.2,
-     "res": "pending",
-     "score": "",
+     "res": "lost",
+     "score": "İY 0-2, MS 3-3",
      "src": [
       "Nesine bülteni (oranlar, 16 Ara 01.58)",
       "BetExplorer dış piyasa (16 Ara 06.53, 3 şirket, pay ayıklanmış): %75.2 · doğrudan pazar",
@@ -174,7 +174,7 @@
    "name": "Kupon 2",
    "note": "",
    "odd": "1,26",
-   "status": "pending"
+   "status": "lost"
   },
   {
    "conf": 60,
@@ -317,8 +317,8 @@
      "pm": 71.4,
      "pr": 76,
      "px": 71.2,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 0-2, MS 1-6",
      "src": [
       "Nesine bülteni (oranlar, 16 Ara 01.58)",
       "BetExplorer dış piyasa (16 Ara 06.53, 3 şirket, pay ayıklanmış): %71.2 · doğrudan pazar",
@@ -343,7 +343,7 @@
    "name": "Kupon 4",
    "note": "",
    "odd": "1,25",
-   "status": "pending"
+   "status": "won"
   },
   {
    "conf": 58,
