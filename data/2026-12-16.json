@@ -1269,6 +1269,51 @@
    "note": "Sabah kontrolü: Al Fayha–Al Nassr'ın saati 19.00 değil 20.30.",
    "odd": "1,27",
    "status": "pending"
+  },
+  {
+   "conf": 64,
+   "id": "d16k6",
+   "items": [
+    {
+     "alt": [
+      "Reyer +6,5 Hnd 1,33 (piyasa %60)",
+      "Türk Telekom MS 1 1,32 (piyasa %60)",
+      "Toplam 165,5 Üst 1,39 (piyasa %58)"
+     ],
+     "code": 3382197,
+     "id": "ttreyer",
+     "l": "EuroCup (Basketbol)",
+     "m": "Türk Telekom – Reyer Venezia",
+     "mbs": 1,
+     "o": "1,25",
+     "p": "Hnd (-7,5) 2: Reyer +7,5",
+     "pm": 64.1,
+     "pr": 64,
+     "res": "pending",
+     "score": "",
+     "t": "19:30",
+     "src": [
+      "Nesine bülteni (basketbol, 16 Ara 15.50)",
+      "Aynı gece 154 basket maçında MS, handikap, alt/üst ve oyuncu pazarları tarandı; tek seçimde en yüksek payı ayıklanmış olasılık bu çıktı",
+      "Dış piyasa ve form bu turda kontrol edilmedi"
+     ],
+     "why": [
+      "Seçim: Reyer Venezia +7,5 handikap. Reyer kazanırsa ya da Türk Telekom en fazla 7 farkla kazanırsa tutar.",
+      "Piyasa: Nesine 1,25 → şirket payı ayıklanınca %64,1. Gecenin 1,25+ oranlı tekli seçimleri arasında en yükseği.",
+      "Türk Telekom MS 1,32 favori, ama ana handikap çizgisi -3,5 (1,57/1,63): piyasa 3-4 sayılık bir ev sahibi galibiyeti bekliyor.",
+      "Neden tek maç: İki düşük oranı birleştirmek (ör. 1,11 × 1,13) güveni %51'e indiriyor; tek seçim daha güvenli.",
+      "Oyuncu pazarları tek taraflı, şirket payı ayıklanamıyor; bugün seçilmedi.",
+      "Risk: Türk Telekom evinde 8+ farkla kazanırsa yatar. Uzatmalar dahil sayılır.",
+      "Güven: %64 (yalnızca piyasa)."
+     ]
+    }
+   ],
+   "name": "Basket Kuponu",
+   "note": "Her gün eklenen basket kuponu: en yüksek güvenli tek seçim ya da ikili.",
+   "odd": "1,25",
+   "played": false,
+   "status": "pending",
+   "sport": "basketbol"
   }
  ]
 }
