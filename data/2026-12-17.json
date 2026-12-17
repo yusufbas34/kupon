@@ -1,0 +1,480 @@
+{
+ "date": "2026-12-17",
+ "n": 4,
+ "attempt": 1,
+ "oddsAt": "Nesine 17 Ara 08.55",
+ "note": "17 Aralık, 4. basamak (16 Aralık'ta oynanan kupon işaretlenmediği için numara aynı kaldı). On maçın hepsi UEFA Konferans Ligi'nin son haftasından ve hepsi 23.00'te başlıyor. Oranlar 17 Aralık 08.55'te Nesine'nin güncel bülteninden yenilendi (sabah 16 Aralık 08.43 kayıtlı kopyası kullanılmıştı); dış piyasa değerleri sabahki kaynaktan. Oranlar maça kadar değişebilir, oynamadan önce Nesine'de bak. Güven = Nesine piyasası ile dış piyasanın ortalaması, eksi 1 puan. Son günlerde formu ¼ ağırlıkla ekliyorduk ve güven %58–65 çıkıyordu; bugün formu güveni yükseltmek için kullanmadım, bu yüzden rakamlar daha düşük. iddaa·lab, football-charts ve BetExplorer kullanılamadı, oran hareketi kontrol edilemedi. Son hafta olduğu için rotasyon riski yüksek; kadrolar açıklanınca bak. Dürüst hatırlatma: en güvenilir kuponun tutma ihtimali %57, yani on seferin dördünden fazlasında yatar. Bu güvenle art arda 5 basamak geçme ihtimali yaklaşık %6.",
+ "status": "pending",
+ "coupons": [
+  {
+   "conf": 57,
+   "id": "d17k1",
+   "items": [
+    {
+     "alt": [
+      "İY 0,5 Üst 1,11 (piyasa %75)",
+      "Lugano 2,5 Alt 1,14 (piyasa %73)",
+      "4,5 Alt 1,09 (piyasa %77)"
+     ],
+     "code": 3385099,
+     "id": "lugano",
+     "l": "UEFA Konferans Ligi",
+     "m": "Lugano – Sint-Truiden",
+     "mbs": 1,
+     "o": "1,08",
+     "p": "Sint-Truiden gol atar (Dep. 0,5 Üst)",
+     "pm": 76.9,
+     "pr": 76,
+     "px": 77,
+     "src": [
+      "Nesine bülteni (oranlar, 17 Ara 08.55 güncel; sabah 16 Ara 08.43 kayıtlı kopyası kullanılmıştı)",
+      "The Football Faithful (16 Ara): Betfred, William Hill ve Coral oranları, eksik listeleri",
+      "UEFA.com lig aşaması sonuçları (5'er maç)",
+      "iddaa·lab ve football-charts bu ortamdan açılamadı, model değeri yok"
+     ],
+     "t": "23:00",
+     "why": [
+      "Seçim: Sint-Truiden maçta en az 1 gol atar. Gol atamazsa yatar; maçın sonucu önemli değil.",
+      "Piyasa: Nesine oranı 1,10; iki yönlü orandan hesaplanan ihtimal %75,9.",
+      "Dış piyasa: %77,0 (Betfred, William Hill ve Coral'ın maç sonucu ve 2,5 alt/üst oranlarından Poisson ile tahmin, beklenen gol 1,80 – 1,47).",
+      "Form: Sint-Truiden'in lig aşaması maçları 2-0 Iberia, 1-0 Midtjylland, 1-1 Brann, 2-0 Hajduk, 2-0 Ajax. Beşinde de gol attı.",
+      "Form: Lugano'nun maçları 3-2 Kızılyıldız, 5-2 Getafe, 3-0 Žalgiris, 0-2 Jablonec, 1-1 Kopenhag. Beşinin dördünde gol yedi.",
+      "Bu seçim o 10 maçın 9'unda tutardı.",
+      "Kadro: Lugano'da Grgic, Delcroix, Parente, Behrens ve kaleci Von Ballmoos sakat listesinde (kaleci aynı sayfanın muhtemel 11'inde de görünüyor, kesin değil). Sint-Truiden'de sadece Soèllé Soèllé sakat.",
+      "Durum: Lugano 7., Sint-Truiden 2. sırada.",
+      "Risk: Sint-Truiden ilk 8'i büyük ölçüde garantilediyse rotasyon yapabilir; kapalı bir 1-0 Lugano galibiyeti yatırır.",
+      "Güven: Nesine %75,9 ile dış piyasa %77,0 ortalaması %76,5. Model değeri olmadığı için 1 puan kırpıldı → %75.",
+      "Güncelleme (17 Ara 08.55): Nesine oranı 1,10 → 1,08, şirket payı ayıklanmış ihtimal %75,9 → %76,9. Güven %75 → %76. Dış piyasa değeri sabahki kaynaktan (16 Ara), yenilenmedi."
+     ],
+     "xf": "1,30"
+    },
+    {
+     "alt": [
+      "Brighton 2,5 Alt 1,11 (piyasa %75)",
+      "ÇŞ 1-2 1,12 (piyasa %74)"
+     ],
+     "code": 3385093,
+     "id": "panabri",
+     "l": "UEFA Konferans Ligi",
+     "m": "Panathinaikos – Brighton",
+     "mbs": 1,
+     "o": "1,10",
+     "p": "ÇŞ X-2 (Brighton kaybetmez)",
+     "pm": 76.4,
+     "pr": 75,
+     "px": 76.6,
+     "src": [
+      "Nesine bülteni (oranlar, 17 Ara 08.55 güncel; sabah 16 Ara 08.43 kayıtlı kopyası kullanılmıştı)",
+      "The Football Faithful (16 Ara): Betfred, William Hill ve Coral oranları, eksik listeleri",
+      "UEFA.com lig aşaması sonuçları (5'er maç)",
+      "iddaa·lab ve football-charts bu ortamdan açılamadı, model değeri yok"
+     ],
+     "t": "23:00",
+     "why": [
+      "Seçim: Brighton kazanır ya da maç berabere biter. Panathinaikos kazanırsa yatar.",
+      "Piyasa: Nesine oranı 1,10; üç çifte şans oranından hesaplanan ihtimal %75,6.",
+      "Dış piyasa: %76,6 (Betfred, William Hill ve Coral'ın maç sonucu oranlarından).",
+      "Form: Brighton lig aşamasında yenilmedi: 4-0 Žalgiris, 0-0 Jablonec, 1-0 Getafe, 4-0 Craiova, 2-2 Monaco.",
+      "Form: Panathinaikos 2-1 Borac, 5-1 Kairat, 2-1 CSKA kazandı; son ikisini 2-3 Nordsjælland ve 1-2 Freiburg kaybetti.",
+      "Bu seçim o 10 maçın 7'sinde tutardı.",
+      "Kadro: Panathinaikos'ta 10 eksik yazılıyor; Ounahi, Ingason, Van Drongelen ve Andino sakat, Sissoko cezalı. Brighton'da Dunk ve Yalcouyé sakat.",
+      "Durum: Brighton 11 puanla 5., Panathinaikos 9 puanla 11. sırada. İkisi de ilk 8 için oynuyor.",
+      "Risk: Panathinaikos evinde üç puana oynayacak. Brighton lig yoğunluğunda rotasyon yaparsa ev galibiyeti ihtimali artar.",
+      "Güven: Nesine %75,6 ile dış piyasa %76,6 ortalaması %76,1. Model değeri olmadığı için 1 puan kırpıldı → %75.",
+      "Güncelleme (17 Ara 08.55): Nesine oranı 1,10 → 1,10, şirket payı ayıklanmış ihtimal %75,6 → %76,4. Güven %75 → %75. Dış piyasa değeri sabahki kaynaktan (16 Ara), yenilenmedi."
+     ],
+     "xf": "1,31"
+    }
+   ],
+   "name": "Kupon 1",
+   "note": "",
+   "odd": "1,19",
+   "status": "pending"
+  },
+  {
+   "conf": 53,
+   "id": "d17k2",
+   "items": [
+    {
+     "alt": [
+      "İY 0,5 Üst 1,10 (piyasa %76)",
+      "4,5 Alt 1,07 (piyasa %78)",
+      "2. Yarı KG Yok 1,17 (piyasa %71)"
+     ],
+     "code": 3385085,
+     "id": "zalfre",
+     "l": "UEFA Konferans Ligi",
+     "m": "Kauno Žalgiris – Freiburg",
+     "mbs": 1,
+     "o": "1,15",
+     "p": "Freiburg 3,5 Alt",
+     "pm": 72.6,
+     "pr": 73,
+     "px": 76,
+     "src": [
+      "Nesine bülteni (oranlar, 17 Ara 08.55 güncel; sabah 16 Ara 08.43 kayıtlı kopyası kullanılmıştı)",
+      "The Football Faithful (16 Ara): Betfred, William Hill ve Coral oranları, eksik listeleri",
+      "UEFA.com lig aşaması sonuçları (5'er maç)",
+      "iddaa·lab ve football-charts bu ortamdan açılamadı, model değeri yok"
+     ],
+     "t": "23:00",
+     "why": [
+      "Seçim: Freiburg en fazla 3 gol atar. 4 ve üzeri atarsa yatar.",
+      "Piyasa: Nesine oranı 1,12; iki yönlü orandan hesaplanan ihtimal %74,3.",
+      "Dış piyasa: %76,0 (üç şirketin maç sonucu ve 2,5 alt/üst oranlarından Poisson ile tahmin, beklenen gol 0,72 – 2,49).",
+      "Form: Freiburg lig aşamasında 3-2, 0-3, 1-0, 2-1, 2-1 oynadı; hiçbirinde 4 gol atmadı.",
+      "Form: Žalgiris 0-4 Brighton, 1-4 Brann, 0-3 Lugano, 2-0 Riga, 1-3 Egnatia oynadı; iki maçta 4 gol yedi.",
+      "Bu seçim o 10 maçın 8'inde tutardı.",
+      "Kadro: Žalgiris'te Ourega, Kastrati ve Ribeiro cezalı. Freiburg'da Scherhant sakat, Muslija cezalı.",
+      "Durum: Freiburg 12 puanla 4., Žalgiris 3 puanla 35. sırada.",
+      "Risk: Güç farkı büyük. Freiburg pazar günü Mainz'ı 4-1 yendi; erken gol bulursa 4'e çıkabilir.",
+      "Güven: Nesine %74,3 ile dış piyasa %76,0 ortalaması %75,2. Model değeri olmadığı için 1 puan kırpıldı → %74.",
+      "Güncelleme (17 Ara 08.55): Nesine oranı 1,12 → 1,15, şirket payı ayıklanmış ihtimal %74,3 → %72,6. Güven %74 → %73. Dış piyasa değeri sabahki kaynaktan (16 Ara), yenilenmedi."
+     ],
+     "xf": "1,32"
+    },
+    {
+     "alt": [
+      "1,5 Üst 1,14 (piyasa %73)",
+      "3,5 Alt 1,16 (piyasa %72)",
+      "Kopenhag gol atar 1,17 (piyasa %71)"
+     ],
+     "code": 3385100,
+     "id": "crakop",
+     "l": "UEFA Konferans Ligi",
+     "m": "Universitatea Craiova – Kopenhag",
+     "mbs": 1,
+     "o": "1,11",
+     "p": "Craiova gol atar (Ev 0,5 Üst)",
+     "pm": 74.6,
+     "pr": 73,
+     "px": 74.8,
+     "src": [
+      "Nesine bülteni (oranlar, 17 Ara 08.55 güncel; sabah 16 Ara 08.43 kayıtlı kopyası kullanılmıştı)",
+      "The Football Faithful (16 Ara): Betfred, William Hill ve Coral oranları, eksik listeleri",
+      "UEFA.com lig aşaması sonuçları (5'er maç)",
+      "iddaa·lab ve football-charts bu ortamdan açılamadı, model değeri yok"
+     ],
+     "t": "23:00",
+     "why": [
+      "Seçim: Craiova maçta en az 1 gol atar.",
+      "Piyasa: Nesine oranı 1,12; iki yönlü orandan hesaplanan ihtimal %74,1.",
+      "Dış piyasa: %74,8 (üç şirketin maç sonucu ve 2,5 alt/üst oranlarından Poisson ile tahmin, beklenen toplam gol yaklaşık 2,7).",
+      "Form: Craiova 1-1 Getafe, 3-1 Escaldes, 2-0 Egnatia, 0-4 Brighton, 3-0 Kairat oynadı; beş maçın dördünde gol attı.",
+      "Form: Kopenhag 3-0 Braga, 2-2 Kızılyıldız, 2-1 Iberia, 0-2 Escaldes, 1-1 Lugano oynadı; beş maçın dördünde gol yedi.",
+      "Bu seçim o 10 maçın 8'inde tutardı.",
+      "Kadro: Craiova'da kaleci Lung sakat; Iamandache, Rădulescu, Romanchuk ve Screciu cezalı. Kopenhag'da Sörensen ve Mattsson sakat, Markgráf cezalı.",
+      "Durum: Craiova 10 puanla 8. sırada ve ilk 8'i korumak istiyor; Kopenhag 15.",
+      "Risk: Piyasa az gollü maç bekliyor (2,5 alt ve üst neredeyse eşit). 0-0 ya da 0-1 biterse yatar.",
+      "Güven: Nesine %74,1 ile dış piyasa %74,8 ortalaması %74,4. Model değeri olmadığı için 1 puan kırpıldı → %73.",
+      "Güncelleme (17 Ara 08.55): Nesine oranı 1,12 → 1,11, şirket payı ayıklanmış ihtimal %74,1 → %74,6. Güven %73 → %73. Dış piyasa değeri sabahki kaynaktan (16 Ara), yenilenmedi."
+     ],
+     "xf": "1,34"
+    }
+   ],
+   "name": "Kupon 2",
+   "note": "",
+   "odd": "1,28",
+   "status": "pending"
+  },
+  {
+   "conf": 53,
+   "id": "d17k3",
+   "items": [
+    {
+     "alt": [
+      "İY 0,5 Üst 1,11 (piyasa %75)",
+      "4,5 Alt 1,06 (piyasa %78)",
+      "2. Yarı KG Yok 1,17 (piyasa %71)"
+     ],
+     "code": 3385092,
+     "id": "ajaget",
+     "l": "UEFA Konferans Ligi",
+     "m": "Ajax – Getafe",
+     "mbs": 1,
+     "o": "1,11",
+     "p": "Getafe 1,5 Alt",
+     "pm": 75,
+     "pr": 72,
+     "px": 73.9,
+     "src": [
+      "Nesine bülteni (oranlar, 17 Ara 08.55 güncel; sabah 16 Ara 08.43 kayıtlı kopyası kullanılmıştı)",
+      "The Football Faithful (16 Ara): Betfred, William Hill ve Coral oranları, eksik listeleri",
+      "UEFA.com lig aşaması sonuçları (5'er maç)",
+      "iddaa·lab ve football-charts bu ortamdan açılamadı, model değeri yok"
+     ],
+     "t": "23:00",
+     "why": [
+      "Seçim: Getafe en fazla 1 gol atar. 2 ve üzeri atarsa yatar.",
+      "Piyasa: Nesine oranı 1,11; iki yönlü orandan hesaplanan ihtimal %75,2.",
+      "Dış piyasa: %73,9 (üç şirketin maç sonucu ve 2,5 alt/üst oranlarından Poisson ile tahmin, beklenen gol 2,16 – 0,99).",
+      "Form: Getafe 1-1 Craiova, 2-5 Lugano, 0-1 Brighton, 0-1 Iberia, 4-1 Escaldes oynadı; ligde son maçını Real Sociedad'a 0-2 kaybetti.",
+      "Form: Ajax 1-2 Hajduk, 2-0 Atalanta, 6-1 Midtjylland, 4-0 Thun, 0-2 Sint-Truiden oynadı; evinde iki maçta gol yemedi.",
+      "Bu seçim o 10 maçın 6'sında tutardı; listedeki zayıf form verilerinden biri.",
+      "Kadro: Ajax'ta Dolberg, Adingra, Mokio, Wijndal ve Caio Henrique sakat, Bissouma cezalı. Getafe'de Uche ve Carvajal sakat.",
+      "Durum: Ajax 9 puanla 10., Getafe 4 puanla 25. sırada.",
+      "Risk: Getafe'nin ilk 24 için puana ihtiyacı var; maçın sonunda risk alıp 2 gol bulabilir.",
+      "Güven: Nesine %75,2 ile dış piyasa %73,9 ortalaması %74,6. Model değeri olmadığı için 1 puan kırpıldı, form zayıf olduğu için 1 puan daha düşürüldü → %72.",
+      "Güncelleme (17 Ara 08.55): Nesine oranı 1,11 → 1,11, şirket payı ayıklanmış ihtimal %75,2 → %75,0. Güven %72 → %72. Dış piyasa değeri sabahki kaynaktan (16 Ara), yenilenmedi."
+     ],
+     "xf": "1,35"
+    },
+    {
+     "alt": [
+      "4,5 Alt 1,07 (piyasa %78)",
+      "İY KG Yok 1,11 (piyasa %75)",
+      "2. Yarı KG Yok 1,17 (piyasa %71)"
+     ],
+     "code": 3385083,
+     "id": "cskthu",
+     "l": "UEFA Konferans Ligi",
+     "m": "CSKA Sofya – Thun",
+     "mbs": 1,
+     "o": "1,11",
+     "p": "İY 0,5 Üst",
+     "pm": 75.3,
+     "pr": 73,
+     "px": 75.3,
+     "src": [
+      "Nesine bülteni (oranlar, 17 Ara 08.55 güncel; sabah 16 Ara 08.43 kayıtlı kopyası kullanılmıştı)",
+      "The Football Faithful (16 Ara): Betfred, William Hill ve Coral oranları, eksik listeleri",
+      "UEFA.com lig aşaması sonuçları (5'er maç)",
+      "iddaa·lab ve football-charts bu ortamdan açılamadı, model değeri yok"
+     ],
+     "t": "23:00",
+     "why": [
+      "Seçim: İlk yarıda en az 1 gol olur. İlk yarı 0-0 biterse yatar.",
+      "Piyasa: Nesine oranı 1,11; iki yönlü orandan hesaplanan ihtimal %74,7.",
+      "Dış piyasa: %75,3 (üç şirketin maç sonucu ve 2,5 alt/üst oranlarından Poisson ile tahmin, ilk yarı payı %44, beklenen gol 1,98 – 1,20).",
+      "Form: CSKA'nın maçları 1-2 Monaco, 2-2 Nordsjælland, 1-2 Panathinaikos, 1-2 Trabzonspor, 1-0 KuPS. Beşte dördünde en az 3 gol var.",
+      "Form: Thun'un maçları 0-1 Twente, 0-1 Hajduk, 3-1 Hearts, 0-4 Ajax, 2-3 Gent. Son üçünde en az 4 gol var.",
+      "İlk yarı skorları bu kaynakta yok; form bilgisi maç sonu skorlarına dayanıyor.",
+      "Kadro: Thun'da 9 sakat yazılıyor (Roth muhtemel 11'de de görünüyor, kesin değil). CSKA'da Pereira sakat, Cotter cezalı.",
+      "Durum: CSKA 4 puanla 26. sırada; ilk 24 için kazanması gerekiyor, bu erken baskı demek.",
+      "Risk: CSKA'nın gerginliği ve Thun'un savunmaya çekilmesi 0-0'lık bir ilk yarı getirebilir.",
+      "Güven: Nesine %74,7 ile dış piyasa %75,3 ortalaması %75,0. Model değeri olmadığı için 1 puan kırpıldı, Thun'un eksikleri için 1 puan daha düşürüldü → %73.",
+      "Güncelleme (17 Ara 08.55): Nesine oranı 1,11 → 1,11, şirket payı ayıklanmış ihtimal %74,7 → %75,3. Güven %73 → %73. Dış piyasa değeri sabahki kaynaktan (16 Ara), yenilenmedi."
+     ],
+     "xf": "1,33"
+    }
+   ],
+   "name": "Kupon 3",
+   "note": "",
+   "odd": "1,23",
+   "status": "pending"
+  },
+  {
+   "conf": 53,
+   "id": "d17k4",
+   "items": [
+    {
+     "alt": [
+      "İY 0,5 Üst 1,14 (piyasa %73)",
+      "Riga gol atar 1,16 (piyasa %72)",
+      "İY KG Yok 1,11 (piyasa %75)"
+     ],
+     "code": 3385086,
+     "id": "borrig",
+     "l": "UEFA Konferans Ligi",
+     "m": "Borac Banja Luka – Riga",
+     "mbs": 1,
+     "o": "1,17",
+     "p": "Borac 2,5 Alt",
+     "pm": 71.2,
+     "pr": 72,
+     "px": 74.7,
+     "src": [
+      "Nesine bülteni (oranlar, 17 Ara 08.55 güncel; sabah 16 Ara 08.43 kayıtlı kopyası kullanılmıştı)",
+      "The Football Faithful (16 Ara): Betfred, William Hill ve Coral oranları, eksik listeleri",
+      "UEFA.com lig aşaması sonuçları (5'er maç)",
+      "iddaa·lab ve football-charts bu ortamdan açılamadı, model değeri yok"
+     ],
+     "t": "23:00",
+     "why": [
+      "Seçim: Borac en fazla 2 gol atar. 3 ve üzeri atarsa yatar.",
+      "Piyasa: Nesine oranı 1,13; iki yönlü orandan hesaplanan ihtimal %73,6.",
+      "Dış piyasa: %74,7 (üç şirketin maç sonucu ve 2,5 alt/üst oranlarından Poisson ile tahmin, beklenen gol 1,74 – 1,29).",
+      "Form: Borac 1-2 Panathinaikos, 2-0 KuPS, 0-2 Mjällby, 2-3 Atalanta, 0-1 Hearts oynadı; hiçbirinde 3 gol atmadı.",
+      "Form: Riga 1-1 Kairat, 1-1 Pafos, 1-1 Jablonec, 0-2 Žalgiris, 1-6 Atalanta oynadı.",
+      "Bu seçim o 10 maçın 9'unda tutardı.",
+      "Kadro: Borac'ta Savić sakat, Pascual ve Herrera cezalı. Riga'da Varslavans sakat; kaleci Pirić'in durumu belirsiz.",
+      "Durum: Borac 30., Riga 33. sırada. İki takımın da hedefi zayıf; kadrolar değişebilir.",
+      "Risk: Riga geçen hafta 6 gol yedi. Erken gol ve açık bir son bölüm Borac'ı 3'e taşıyabilir.",
+      "Güven: Nesine %73,6 ile dış piyasa %74,7 ortalaması %74,2. Model değeri olmadığı için 1 puan kırpıldı → %73.",
+      "Güncelleme (17 Ara 08.55): Nesine oranı 1,13 → 1,17, şirket payı ayıklanmış ihtimal %73,6 → %71,2. Güven %73 → %72. Dış piyasa değeri sabahki kaynaktan (16 Ara), yenilenmedi."
+     ],
+     "xf": "1,34"
+    },
+    {
+     "alt": [
+      "İY 0,5 Üst 1,14 (piyasa %73)",
+      "2. Yarı KG Yok 1,22 (piyasa %68)"
+     ],
+     "code": 3385095,
+     "id": "midhaj",
+     "l": "UEFA Konferans Ligi",
+     "m": "Midtjylland – Hajduk Split",
+     "mbs": 1,
+     "o": "1,11",
+     "p": "Hajduk Split 1,5 Alt",
+     "pm": 74.9,
+     "pr": 73,
+     "px": 72.8,
+     "src": [
+      "Nesine bülteni (oranlar, 17 Ara 08.55 güncel; sabah 16 Ara 08.43 kayıtlı kopyası kullanılmıştı)",
+      "The Football Faithful (16 Ara): Betfred, William Hill ve Coral oranları, eksik listeleri",
+      "UEFA.com lig aşaması sonuçları (5'er maç)",
+      "iddaa·lab ve football-charts bu ortamdan açılamadı, model değeri yok"
+     ],
+     "t": "23:00",
+     "why": [
+      "Seçim: Hajduk en fazla 1 gol atar. 2 ve üzeri atarsa yatar.",
+      "Piyasa: Nesine oranı 1,13; iki yönlü orandan hesaplanan ihtimal %73,4.",
+      "Dış piyasa: %72,8 (üç şirketin maç sonucu ve 2,5 alt/üst oranlarından Poisson ile tahmin, beklenen gol 1,95 – 1,02).",
+      "Form: Hajduk 2-1 Ajax, 1-0 Thun, 0-1 Lincoln, 0-2 Sint-Truiden, 0-4 Nordsjælland oynadı; son üç Avrupa maçında golü yok.",
+      "Form: Midtjylland 1-1 Egnatia, 0-1 Sint-Truiden, 1-6 Ajax, 2-0 Pafos, 4-0 Lincoln oynadı; son ikisinde gol yemedi.",
+      "Bu seçim o 10 maçın 8'inde tutardı.",
+      "Kadro: Hajduk'ta Ivušić, Sanyang, Šotiček ve Brajković sakat, Hadžikadunić cezalı. Midtjylland'da Brumado sakat.",
+      "Durum: Midtjylland 7 puanla 21. sırada, ilk 24'ü garantilemek istiyor.",
+      "Risk: Midtjylland evinde Ajax'tan 6 gol yedi. Maç açılırsa Hajduk iki gol bulabilir.",
+      "Güven: Nesine %73,4 ile dış piyasa %72,8 ortalaması %73,1. Model değeri olmadığı için 1 puan kırpıldı → %72.",
+      "Güncelleme (17 Ara 08.55): Nesine oranı 1,13 → 1,11, şirket payı ayıklanmış ihtimal %73,4 → %74,9. Güven %72 → %73. Dış piyasa değeri sabahki kaynaktan (16 Ara), yenilenmedi."
+     ],
+     "xf": "1,37"
+    }
+   ],
+   "name": "Kupon 4",
+   "note": "",
+   "odd": "1,30",
+   "status": "pending"
+  },
+  {
+   "conf": 50,
+   "id": "d17k5",
+   "items": [
+    {
+     "alt": [
+      "4,5 Alt 1,10 (piyasa %76)",
+      "İY 0,5 Üst 1,08 (piyasa %77)",
+      "2. Yarı KG Yok 1,15 (piyasa %72)"
+     ],
+     "code": 3385089,
+     "id": "braegn",
+     "l": "UEFA Konferans Ligi",
+     "m": "Braga – Egnatia",
+     "mbs": 1,
+     "o": "1,15",
+     "p": "Braga 3,5 Alt",
+     "pm": 72.6,
+     "pr": 72,
+     "px": 74.7,
+     "src": [
+      "Nesine bülteni (oranlar, 17 Ara 08.55 güncel; sabah 16 Ara 08.43 kayıtlı kopyası kullanılmıştı)",
+      "The Football Faithful (16 Ara): Betfred, William Hill ve Coral oranları, eksik listeleri",
+      "UEFA.com lig aşaması sonuçları (5'er maç)",
+      "iddaa·lab ve football-charts bu ortamdan açılamadı, model değeri yok"
+     ],
+     "t": "23:00",
+     "why": [
+      "Seçim: Braga en fazla 3 gol atar. 4 ve üzeri atarsa yatar.",
+      "Piyasa: Nesine oranı 1,14; iki yönlü orandan hesaplanan ihtimal %73,0.",
+      "Dış piyasa: %74,7 (üç şirketin maç sonucu ve 2,5 alt/üst oranlarından Poisson ile tahmin, beklenen gol 2,55 – 0,75).",
+      "Form: Braga 0-3 Kopenhag, 2-0 Gent, 0-0 Aarhus, 4-0 KuPS, 0-1 Brann oynadı; sadece birinde 4 gol attı.",
+      "Form: Egnatia 1-1 Midtjylland, 1-1 Aarhus, 0-2 Craiova, 2-1 Lincoln, 3-1 Žalgiris oynadı; en fazla 2 gol yedi.",
+      "Bu seçim o 10 maçın 9'unda tutardı.",
+      "Kadro: Braga'da Niakaté sakat. Egnatia'da Sota ve Bakayoko sakat.",
+      "Durum: Braga 7 puanla 19. sırada; Egnatia iki basamak üstünde.",
+      "Risk: Braga evinde zayıf rakibe (KuPS) 4 gol attı; benzer bir tablo yatırır.",
+      "Güven: Nesine %73,0 ile dış piyasa %74,7 ortalaması %73,8. Model değeri olmadığı için 1 puan kırpıldı ve aşağı yuvarlandı → %72.",
+      "Güncelleme (17 Ara 08.55): Nesine oranı 1,14 → 1,15, şirket payı ayıklanmış ihtimal %73,0 → %72,6. Güven %72 → %72. Dış piyasa değeri sabahki kaynaktan (16 Ara), yenilenmedi."
+     ],
+     "xf": "1,34"
+    },
+    {
+     "alt": [
+      "KuPS ilk yarıda gol atamaz 1,12 (piyasa %74)",
+      "4,5 Alt 1,23 (piyasa %68)"
+     ],
+     "code": 3385088,
+     "id": "norkup",
+     "l": "UEFA Konferans Ligi",
+     "m": "Nordsjælland – KuPS",
+     "mbs": 1,
+     "o": "1,16",
+     "p": "2,5 Üst",
+     "pm": 71.8,
+     "pr": 70,
+     "px": 72.9,
+     "src": [
+      "Nesine bülteni (oranlar, 17 Ara 08.55 güncel; sabah 16 Ara 08.43 kayıtlı kopyası kullanılmıştı)",
+      "The Football Faithful (16 Ara): Betfred, William Hill ve Coral oranları, eksik listeleri",
+      "UEFA.com lig aşaması sonuçları (5'er maç)",
+      "iddaa·lab ve football-charts bu ortamdan açılamadı, model değeri yok"
+     ],
+     "t": "23:00",
+     "why": [
+      "Seçim: Maçta en az 3 gol olur. 0, 1 ya da 2 gol kaybettirir.",
+      "Piyasa: Nesine oranı 1,17; iki yönlü orandan hesaplanan ihtimal %71,2.",
+      "Dış piyasa: %72,9 (William Hill 2,5 alt 3,50 ve diğer şirketlerin 2,5 üst 1,30 oranından).",
+      "Form: Nordsjælland 1-1 Hearts, 2-2 CSKA, 0-2 Monaco, 3-2 Panathinaikos, 4-0 Hajduk oynadı; beş maçın üçünde 3+ gol var.",
+      "Form: KuPS 2-4 Trabzonspor, 0-2 Borac, 0-0 Gent, 0-4 Braga, 0-1 CSKA oynadı; beş maçın ikisinde 3+ gol var.",
+      "Bu seçim o 10 maçın sadece 5'inde tutardı. Günün en zayıf seçimi bu.",
+      "Kadro: KuPS'ta Toivonen, Kabuye, Tanninen, Voutilainen, Silen ve Pennanen cezalı. Nordsjælland'da Alio sakat.",
+      "Durum: Nordsjælland 8 puanla 13., KuPS 1 puanla 36. ve son sırada.",
+      "Risk: Nordsjælland 2-0 öne geçip tempoyu düşürürse yatar. KuPS gol atmakta zorlanıyor.",
+      "Güven: Nesine %71,2 ile dış piyasa %72,9 ortalaması %72,1. Model değeri olmadığı için 1 puan kırpıldı, form zayıf olduğu için 1 puan daha düşürüldü → %70.",
+      "Güncelleme (17 Ara 08.55): Nesine oranı 1,17 → 1,16, şirket payı ayıklanmış ihtimal %71,2 → %71,8. Güven %70 → %70. Dış piyasa değeri sabahki kaynaktan (16 Ara), yenilenmedi."
+     ],
+     "xf": "1,37"
+    }
+   ],
+   "name": "Kupon 5",
+   "note": "Günün en riskli kuponu: Nordsjælland–KuPS seçiminin form desteği zayıf.",
+   "odd": "1,33",
+   "status": "pending"
+  },
+  {
+   "conf": 63,
+   "id": "d17k6",
+   "items": [
+    {
+     "alt": [
+      "MS 1 Real Madrid 1,16 (piyasa %69, oran 1,25'in altında)",
+      "Hnd (-8,5) 2: Valencia +8,5 1,34 (piyasa %59,8)",
+      "Valencia 88,5 Üst 1,34 (piyasa %59,5)"
+     ],
+     "code": 3385149,
+     "id": "rmval",
+     "l": "EuroLeague",
+     "m": "Real Madrid – Valencia",
+     "mbs": 1,
+     "o": "1,27",
+     "p": "Hnd (-9,5) 2: Valencia +9,5",
+     "pm": 63.2,
+     "pr": 63,
+     "res": "pending",
+     "score": "",
+     "src": [
+      "Nesine basket bülteni (oranlar, 17 Ara 06.52)",
+      "ESPN maç kayıtları ve sakatlık listesi: kontrol edilmedi (EuroLeague, NBA değil)",
+      "Dış piyasa: kontrol edilmedi"
+     ],
+     "t": "22:45",
+     "why": [
+      "Seçim: Valencia kazanırsa ya da en fazla 9 farkla yenilirse tutar; Real Madrid 10 ve üzeri farkla kazanırsa yatar. Uzatmalar sayılır.",
+      "Piyasa: Nesine 1,27 → şirket payı ayıklanınca %63,2. Nesine'nin dengeli handikap çizgisi Real Madrid -6/-6,5 civarında (−6,5'te 1,66/1,55), yani piyasa ortalama 6 sayılık bir Real galibiyeti bekliyor; seçim bu çizgiden 3,5 sayı daha geniş.",
+      "MS: Real Madrid 1,16 / Valencia 2,58 → Real galibiyeti piyasada %69.",
+      "Toplam sayı çizgisi 187,5 (1,60/1,60): orta tempolu bir maç bekleniyor; düşük toplamlı maçlarda 10+ fark daha zor açılır.",
+      "Risk: Real Madrid evinde çok güçlü; 15–20 sayılık farklar EuroLeague'de görülüyor. Valencia'nın kadro durumu kontrol edilmedi.",
+      "Güven: piyasa %63,2 → %63. Tekli seçim; iki maçlı kombinasyonlar (ör. BC Dubai MS 1,12 × Real Madrid MS 1,16) %49 güvende kaldı."
+     ]
+    }
+   ],
+   "name": "Basket Kuponu",
+   "note": "Tek maç: EuroLeague, Real Madrid – Valencia, Valencia +9,5 handikap. Uzatmalar dahil skor geçerli.",
+   "odd": "1,27",
+   "sport": "basketbol",
+   "status": "pending"
+  }
+ ]
+}
