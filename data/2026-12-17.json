@@ -3,7 +3,7 @@
  "n": 4,
  "attempt": 1,
  "oddsAt": "Nesine 17 Ara 08.55",
- "note": "17 Aralık, 4. basamak (16 Aralık'ta oynanan kupon işaretlenmediği için numara aynı kaldı). On maçın hepsi UEFA Konferans Ligi'nin son haftasından ve hepsi 23.00'te başlıyor. Oranlar 17 Aralık 08.55'te Nesine'nin güncel bülteninden yenilendi (sabah 16 Aralık 08.43 kayıtlı kopyası kullanılmıştı); dış piyasa değerleri sabahki kaynaktan. Oranlar maça kadar değişebilir, oynamadan önce Nesine'de bak. Güven = Nesine piyasası ile dış piyasanın ortalaması, eksi 1 puan. Son günlerde formu ¼ ağırlıkla ekliyorduk ve güven %58–65 çıkıyordu; bugün formu güveni yükseltmek için kullanmadım, bu yüzden rakamlar daha düşük. iddaa·lab, football-charts ve BetExplorer kullanılamadı, oran hareketi kontrol edilemedi. Son hafta olduğu için rotasyon riski yüksek; kadrolar açıklanınca bak. Dürüst hatırlatma: en güvenilir kuponun tutma ihtimali %57, yani on seferin dördünden fazlasında yatar. Bu güvenle art arda 5 basamak geçme ihtimali yaklaşık %6.",
+ "note": "17 Aralık, 4. basamak (16 Aralık'ta oynanan kupon işaretlenmediği için numara aynı kaldı). On maçın hepsi UEFA Konferans Ligi'nin son haftasından ve hepsi 23.00'te başlıyor. Oranlar 17 Aralık 08.55'te Nesine'nin güncel bülteninden yenilendi (sabah 16 Aralık 08.43 kayıtlı kopyası kullanılmıştı); dış piyasa değerleri sabahki kaynaktan. Oranlar maça kadar değişebilir, oynamadan önce Nesine'de bak. Güven = Nesine piyasası ile dış piyasanın ortalaması, eksi 1 puan. Son günlerde formu ¼ ağırlıkla ekliyorduk ve güven %58–65 çıkıyordu; bugün formu güveni yükseltmek için kullanmadım, bu yüzden rakamlar daha düşük. iddaa·lab, football-charts ve BetExplorer kullanılamadı, oran hareketi kontrol edilemedi. Son hafta olduğu için rotasyon riski yüksek; kadrolar açıklanınca bak. Dürüst hatırlatma: en güvenilir kuponun tutma ihtimali %57, yani on seferin dördünden fazlasında yatar. Bu güvenle art arda 5 basamak geçme ihtimali yaklaşık %6. Sonuç (90 dk, Nesine canlı skor): Kupon 4 tuttu (Borac 0-6, Midtjylland–Hajduk 0-0). Kupon 1 (Sint-Truiden gol atamadı, 2-0), Kupon 2 (Craiova 0-3), Kupon 3 (Getafe 2 gol attı, 1-2) ve Kupon 5 (Braga 4 gol attı, 4-2) yattı.",
  "status": "pending",
  "coupons": [
   {
@@ -46,7 +46,9 @@
       "Güven: Nesine %75,9 ile dış piyasa %77,0 ortalaması %76,5. Model değeri olmadığı için 1 puan kırpıldı → %75.",
       "Güncelleme (17 Ara 08.55): Nesine oranı 1,10 → 1,08, şirket payı ayıklanmış ihtimal %75,9 → %76,9. Güven %75 → %76. Dış piyasa değeri sabahki kaynaktan (16 Ara), yenilenmedi."
      ],
-     "xf": "1,30"
+     "xf": "1,30",
+     "res": "lost",
+     "score": "İY 2-0, MS 2-0"
     },
     {
      "alt": [
@@ -83,13 +85,15 @@
       "Güven: Nesine %75,6 ile dış piyasa %76,6 ortalaması %76,1. Model değeri olmadığı için 1 puan kırpıldı → %75.",
       "Güncelleme (17 Ara 08.55): Nesine oranı 1,10 → 1,10, şirket payı ayıklanmış ihtimal %75,6 → %76,4. Güven %75 → %75. Dış piyasa değeri sabahki kaynaktan (16 Ara), yenilenmedi."
      ],
-     "xf": "1,31"
+     "xf": "1,31",
+     "res": "won",
+     "score": "İY 0-1, MS 1-1"
     }
    ],
    "name": "Kupon 1",
    "note": "",
    "odd": "1,19",
-   "status": "pending"
+   "status": "lost"
   },
   {
    "conf": 53,
@@ -131,7 +135,9 @@
       "Güven: Nesine %74,3 ile dış piyasa %76,0 ortalaması %75,2. Model değeri olmadığı için 1 puan kırpıldı → %74.",
       "Güncelleme (17 Ara 08.55): Nesine oranı 1,12 → 1,15, şirket payı ayıklanmış ihtimal %74,3 → %72,6. Güven %74 → %73. Dış piyasa değeri sabahki kaynaktan (16 Ara), yenilenmedi."
      ],
-     "xf": "1,32"
+     "xf": "1,32",
+     "res": "pending",
+     "score": ""
     },
     {
      "alt": [
@@ -169,13 +175,15 @@
       "Güven: Nesine %74,1 ile dış piyasa %74,8 ortalaması %74,4. Model değeri olmadığı için 1 puan kırpıldı → %73.",
       "Güncelleme (17 Ara 08.55): Nesine oranı 1,12 → 1,11, şirket payı ayıklanmış ihtimal %74,1 → %74,6. Güven %73 → %73. Dış piyasa değeri sabahki kaynaktan (16 Ara), yenilenmedi."
      ],
-     "xf": "1,34"
+     "xf": "1,34",
+     "res": "lost",
+     "score": "İY 0-1, MS 0-3"
     }
    ],
    "name": "Kupon 2",
    "note": "",
    "odd": "1,28",
-   "status": "pending"
+   "status": "lost"
   },
   {
    "conf": 53,
@@ -217,7 +225,9 @@
       "Güven: Nesine %75,2 ile dış piyasa %73,9 ortalaması %74,6. Model değeri olmadığı için 1 puan kırpıldı, form zayıf olduğu için 1 puan daha düşürüldü → %72.",
       "Güncelleme (17 Ara 08.55): Nesine oranı 1,11 → 1,11, şirket payı ayıklanmış ihtimal %75,2 → %75,0. Güven %72 → %72. Dış piyasa değeri sabahki kaynaktan (16 Ara), yenilenmedi."
      ],
-     "xf": "1,35"
+     "xf": "1,35",
+     "res": "lost",
+     "score": "İY 1-0, MS 1-2"
     },
     {
      "alt": [
@@ -255,13 +265,15 @@
       "Güven: Nesine %74,7 ile dış piyasa %75,3 ortalaması %75,0. Model değeri olmadığı için 1 puan kırpıldı, Thun'un eksikleri için 1 puan daha düşürüldü → %73.",
       "Güncelleme (17 Ara 08.55): Nesine oranı 1,11 → 1,11, şirket payı ayıklanmış ihtimal %74,7 → %75,3. Güven %73 → %73. Dış piyasa değeri sabahki kaynaktan (16 Ara), yenilenmedi."
      ],
-     "xf": "1,33"
+     "xf": "1,33",
+     "res": "won",
+     "score": "İY 1-0, MS 4-1"
     }
    ],
    "name": "Kupon 3",
    "note": "",
    "odd": "1,23",
-   "status": "pending"
+   "status": "lost"
   },
   {
    "conf": 53,
@@ -303,7 +315,9 @@
       "Güven: Nesine %73,6 ile dış piyasa %74,7 ortalaması %74,2. Model değeri olmadığı için 1 puan kırpıldı → %73.",
       "Güncelleme (17 Ara 08.55): Nesine oranı 1,13 → 1,17, şirket payı ayıklanmış ihtimal %73,6 → %71,2. Güven %73 → %72. Dış piyasa değeri sabahki kaynaktan (16 Ara), yenilenmedi."
      ],
-     "xf": "1,34"
+     "xf": "1,34",
+     "res": "won",
+     "score": "İY 0-1, MS 0-6"
     },
     {
      "alt": [
@@ -340,13 +354,15 @@
       "Güven: Nesine %73,4 ile dış piyasa %72,8 ortalaması %73,1. Model değeri olmadığı için 1 puan kırpıldı → %72.",
       "Güncelleme (17 Ara 08.55): Nesine oranı 1,13 → 1,11, şirket payı ayıklanmış ihtimal %73,4 → %74,9. Güven %72 → %73. Dış piyasa değeri sabahki kaynaktan (16 Ara), yenilenmedi."
      ],
-     "xf": "1,37"
+     "xf": "1,37",
+     "res": "won",
+     "score": "İY 0-0, MS 0-0"
     }
    ],
    "name": "Kupon 4",
    "note": "",
    "odd": "1,30",
-   "status": "pending"
+   "status": "won"
   },
   {
    "conf": 50,
@@ -388,7 +404,9 @@
       "Güven: Nesine %73,0 ile dış piyasa %74,7 ortalaması %73,8. Model değeri olmadığı için 1 puan kırpıldı ve aşağı yuvarlandı → %72.",
       "Güncelleme (17 Ara 08.55): Nesine oranı 1,14 → 1,15, şirket payı ayıklanmış ihtimal %73,0 → %72,6. Güven %72 → %72. Dış piyasa değeri sabahki kaynaktan (16 Ara), yenilenmedi."
      ],
-     "xf": "1,34"
+     "xf": "1,34",
+     "res": "lost",
+     "score": "İY 2-2, MS 4-2"
     },
     {
      "alt": [
@@ -425,13 +443,15 @@
       "Güven: Nesine %71,2 ile dış piyasa %72,9 ortalaması %72,1. Model değeri olmadığı için 1 puan kırpıldı, form zayıf olduğu için 1 puan daha düşürüldü → %70.",
       "Güncelleme (17 Ara 08.55): Nesine oranı 1,17 → 1,16, şirket payı ayıklanmış ihtimal %71,2 → %71,8. Güven %70 → %70. Dış piyasa değeri sabahki kaynaktan (16 Ara), yenilenmedi."
      ],
-     "xf": "1,37"
+     "xf": "1,37",
+     "res": "won",
+     "score": "İY 2-0, MS 5-1"
     }
    ],
    "name": "Kupon 5",
    "note": "Günün en riskli kuponu: Nordsjælland–KuPS seçiminin form desteği zayıf.",
    "odd": "1,33",
-   "status": "pending"
+   "status": "lost"
   },
   {
    "conf": 63,
