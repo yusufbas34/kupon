@@ -1,0 +1,476 @@
+{
+ "date": "2026-12-18",
+ "n": 4,
+ "attempt": 1,
+ "oddsAt": "Nesine 18 Ara 06.54",
+ "note": "18 Aralık, 4. basamak (17 Aralık'ta kupon işaretlenmediği için numara aynı kaldı). On maç; MBS 1 (Waalwijk–Jong Ajax MBS 2, iki maçlı kuponda oynanabilir). Oranlar 18 Aralık 06.54 Nesine bülteninden yenilendi; dış piyasa BetExplorer'dan (2-3 şirket, pay ayıklanmış). Fenerbahçe 0,5 Alt/Üst pazarı bu saatte Nesine bülteninde görünmüyor, Kupon 1'i oynamadan önce Nesine'de kontrol et. Güven = Nesine ve BetExplorer ihtimallerinin ortalaması eksi 1 puan; Verona maçında ikinci görüş (Sports Mole) piyasadan düşük olduğu için 2 puan daha kırpıldı. Dürüst hatırlatma: en güvenilir kuponun tutma ihtimali %56; bu güvenle art arda 5 basamak geçme ihtimali yaklaşık %6.",
+ "status": "pending",
+ "coupons": [
+  {
+   "conf": 56,
+   "id": "d18k1",
+   "items": [
+    {
+     "alt": [
+      "3,5 Alt 1,12 (piyasa %74)",
+      "Sheffield Utd 1,5 Alt 1,12 (piyasa %74)",
+      "1,5 Üst 1,17 (piyasa %71)"
+     ],
+     "code": 3387099,
+     "id": "wba",
+     "l": "İngiltere Championship",
+     "m": "W. Bromwich – Sheffield Utd",
+     "mbs": 1,
+     "o": "1,11",
+     "p": "ÇŞ 1-X (West Brom kaybetmez)",
+     "pf": null,
+     "pl": null,
+     "pm": 75.4,
+     "pr": 74,
+     "px": 75.5,
+     "res": "",
+     "score": "",
+     "src": [
+      "Nesine bülteni (oranlar, 18 Ara 06.54 güncel)",
+      "BetExplorer dış piyasa (18 Ara 06.54, 2 şirket, pay ayıklanmış): %75,5 · 1X2 pazarından",
+      "iddaa·lab ve football-charts bu ortamdan açılamadı, model değeri yok"
+     ],
+     "t": "23:00",
+     "why": [
+      "Seçim: West Brom kazanır ya da maç berabere biter. Sheffield United kazanırsa yatar.",
+      "Piyasa: MS oranları 1,69 / 3,02 / 3,61; çifte şans 1,09 / 1,16 / 1,62. Şirket payı ayıklanınca 1-X ihtimali %76,6.",
+      "Aynı maçta 3,5 Alt (1,12) ve Sheffield 1,5 Alt (1,12) da piyasada %74 civarında: piyasa az gollü, ev sahibi lehine bir maç bekliyor.",
+      "Kadro ve form bu turda bağımsız kaynaktan kontrol edilemedi; maç saatinde kadroya bak.",
+      "Risk: Sheffield'ın erken golü ve deplasman galibiyeti. Championship'te sürpriz oranı yüksektir.",
+      "Sabah güncellemesi (18 Ara 06.54): Nesine oranı 1,09 → 1,11, ihtimal %76,6 → %75,4.",
+      "Dış piyasa (BetExplorer, 2 şirket, 18 Ara 06.54): %75,5, adil oran 1,32.",
+      "Güven: Nesine %75,4 ile BetExplorer %75,5 ortalaması eksi 1 puan → %74."
+     ],
+     "xf": "1,32"
+    },
+    {
+     "alt": [
+      "4,5 Alt 1,09 (piyasa %76,5)",
+      "Kasımpaşa 1,5 Alt 1,14 (piyasa %73)"
+     ],
+     "code": 3387114,
+     "id": "kasfb",
+     "l": "Türkiye Süper Lig",
+     "m": "Kasımpaşa – Fenerbahçe",
+     "mbs": 1,
+     "o": "1,10",
+     "p": "Fenerbahçe gol atar (Dep. 0,5 Üst)",
+     "pf": null,
+     "pl": null,
+     "pm": 75.9,
+     "pr": 75,
+     "px": 88.6,
+     "res": "",
+     "score": "",
+     "src": [
+      "Nesine bülteni (18 Ara 06.54): bu pazar şu an bültende yok; oran 17 Ara 10.22 kopyasından",
+      "BetExplorer dış piyasa (18 Ara 06.54, 2 şirket, pay ayıklanmış): %88,6 · 1X2 ve 2,5 alt/üstten Poisson ile tahmin (beklenen gol 1,0 – 2,2)",
+      "iddaa·lab ve football-charts bu ortamdan açılamadı, model değeri yok",
+      "Akşam (18 Ara): Fenerbahçe eksikleri"
+     ],
+     "t": "20:00",
+     "why": [
+      "Seçim: Fenerbahçe maçta en az 1 gol atar. Fenerbahçe gol atamazsa yatar; sonuç önemli değil.",
+      "Piyasa: Fenerbahçe 0,5 Alt/Üst 3,46 / 1,10 → ayıklanmış ihtimal %75,9. MS 5,27 / 4,22 / 1,29.",
+      "Fenerbahçe 1,5 Üst 1,29 (ihtimal %65), yani piyasa Fenerbahçe'den çoğunlukla 2 gol bekliyor.",
+      "Kadro: Akşam'ın haberine göre Fenerbahçe'de Asensio ve Mert Hakan yok; Skriniar, Semedo ve Greenwood kart sınırında. Hücumda Asensio eksikliği riski biraz artırıyor.",
+      "Risk: Kasımpaşa'nın kapanıp 0-0 ya da 1-0'a oynaması.",
+      "Sabah güncellemesi (18 Ara 06.54): Fenerbahçe 0,5 Alt/Üst pazarı Nesine bülteninde şu an görünmüyor; oynamadan önce Nesine'de açık mı bak. Açık değilse bu kupon bu haliyle oynanamaz.",
+      "Dış piyasa (BetExplorer, 2 şirket, 18 Ara 06.54): %88,6, adil oran 1,13. Tahmin: 1X2 ve 2,5 alt/üstten Poisson ile tahmin (beklenen gol 1,0 – 2,2).",
+      "Güven: Nesine pazarı kapalı olduğu ve dış değer Poisson tahmini olduğu için güven değiştirilmedi → %75."
+     ],
+     "xf": "1,13"
+    }
+   ],
+   "name": "Kupon 1",
+   "note": "",
+   "odd": "1,22",
+   "status": "pending"
+  },
+  {
+   "conf": 56,
+   "id": "d18k2",
+   "items": [
+    {
+     "alt": [
+      "ÇŞ 1-2 1,14 (piyasa %73)"
+     ],
+     "code": 3387115,
+     "id": "amed",
+     "l": "Türkiye Süper Lig",
+     "m": "Amed Sportif – Göztepe",
+     "mbs": 1,
+     "o": "1,11",
+     "p": "1,5 Üst (maçta en az 2 gol)",
+     "pf": null,
+     "pl": null,
+     "pm": 75.3,
+     "pr": 74,
+     "px": 74.9,
+     "res": "",
+     "score": "",
+     "src": [
+      "Nesine bülteni (oranlar, 18 Ara 06.54 güncel)",
+      "BetExplorer dış piyasa (18 Ara 06.54, 2 şirket, pay ayıklanmış): %74,9 · doğrudan pazar",
+      "iddaa·lab ve football-charts bu ortamdan açılamadı, model değeri yok"
+     ],
+     "t": "20:00",
+     "why": [
+      "Seçim: Maçta toplam en az 2 gol olur. 0-0 ya da tek gollü biterse yatar.",
+      "Piyasa: 1,5 Alt/Üst 3,52 / 1,09 → ayıklanmış ihtimal %76,4. 2,5 Üst 1,56, KG Var 1,47.",
+      "MS 1,93 / 3,17 / 2,73: dengeli, iki tarafın da gol aradığı bir maç bekleniyor.",
+      "Kadro ve form bu turda bağımsız kaynaktan kontrol edilemedi.",
+      "Risk: Kış şartlarında temkinli, tek gollü bir maç.",
+      "Sabah güncellemesi (18 Ara 06.54): Nesine oranı 1,09 → 1,11, ihtimal %76,4 → %75,3.",
+      "Dış piyasa (BetExplorer, 2 şirket, 18 Ara 06.54): %74,9, ortalama dış oran 1,25, adil oran 1,34.",
+      "Güven: Nesine %75,3 ile BetExplorer %74,9 ortalaması eksi 1 puan → %74."
+     ],
+     "xf": "1,34",
+     "xo": "1,25"
+    },
+    {
+     "alt": [
+      "Willem II gol atar 1,14 (piyasa %73)"
+     ],
+     "code": 3386935,
+     "id": "telstar",
+     "l": "Hollanda Eredivisie",
+     "m": "Telstar – Willem II",
+     "mbs": 1,
+     "o": "1,11",
+     "p": "ÇŞ 1-2 (beraberlik olmaz)",
+     "pf": null,
+     "pl": null,
+     "pm": 75.8,
+     "pr": 75,
+     "px": 75.8,
+     "res": "",
+     "score": "",
+     "src": [
+      "Nesine bülteni (oranlar, 18 Ara 06.54 güncel)",
+      "BetExplorer dış piyasa (18 Ara 06.54, 2 şirket, pay ayıklanmış): %75,8 · 1X2 pazarından",
+      "iddaa·lab ve football-charts bu ortamdan açılamadı, model değeri yok",
+      "Sports Mole maç analizi (18 Ara)"
+     ],
+     "t": "22:00",
+     "why": [
+      "Seçim: Maçın bir galibi olur. Beraberlik biterse yatar.",
+      "Piyasa: MS 1,53 / 3,51 / 3,80; çifte şans 1-2 1,10 → ayıklanmış ihtimal %75,7.",
+      "İkinci görüş (Sports Mole): Telstar %54, beraberlik %23, Willem II %23 → 1-2 yaklaşık %77. Piyasayla uyumlu.",
+      "Form: Telstar son maçında Groningen ile 1-1; Willem II son ligde Feyenoord'u 1-0 yendi.",
+      "Risk: En olası tekil skor 1-1 (Sports Mole %10). Beraberlik bu seçimin tek düşmanı.",
+      "Sabah güncellemesi (18 Ara 06.54): Nesine oranı 1,10 → 1,11, ihtimal %75,7 → %75,8.",
+      "Dış piyasa (BetExplorer, 2 şirket, 18 Ara 06.54): %75,8, adil oran 1,32.",
+      "Güven: Nesine %75,8 ile BetExplorer %75,8 ortalaması eksi 1 puan → %75."
+     ],
+     "xf": "1,32"
+    }
+   ],
+   "name": "Kupon 2",
+   "note": "",
+   "odd": "1,23",
+   "status": "pending"
+  },
+  {
+   "conf": 55,
+   "id": "d18k3",
+   "items": [
+    {
+     "alt": [
+      "Bayern MS 1,16 (piyasa %72)",
+      "Werder 1,5 Alt 1,23 (piyasa %68)"
+     ],
+     "code": 3386933,
+     "id": "bayern",
+     "l": "Almanya Bundesliga",
+     "m": "Bayern München – Werder Bremen",
+     "mbs": 1,
+     "o": "1,11",
+     "p": "2,5 Üst (maçta en az 3 gol)",
+     "pf": null,
+     "pl": null,
+     "pm": 74.8,
+     "pr": 73,
+     "px": 73.9,
+     "res": "",
+     "score": "",
+     "src": [
+      "Nesine bülteni (oranlar, 18 Ara 06.54 güncel)",
+      "BetExplorer dış piyasa (18 Ara 06.54, 2 şirket, pay ayıklanmış): %73,9 · doğrudan pazar",
+      "iddaa·lab ve football-charts bu ortamdan açılamadı, model değeri yok"
+     ],
+     "t": "22:30",
+     "why": [
+      "Seçim: Maçta toplam en az 3 gol olur. 2 ve altı gol olursa yatar.",
+      "Piyasa: 2,5 Alt/Üst 3,39 / 1,11 → ayıklanmış ihtimal %75,3. 3,5 Üst 1,47; 1,5 Üst kapalı (çok düşük oran).",
+      "MS 1,16 / 5,49 / 6,41: Bayern çok net favori.",
+      "Kadro ve form bu turda bağımsız kaynaktan kontrol edilemedi.",
+      "Risk: Bayern'in 2-0 ya da 1-0 gibi kontrollü bir galibiyetle yetinmesi.",
+      "Sabah güncellemesi (18 Ara 06.54): Nesine oranı aynı (1,11), ihtimal %74,8.",
+      "Dış piyasa (BetExplorer, 2 şirket, 18 Ara 06.54): %73,9, ortalama dış oran 1,28, adil oran 1,35.",
+      "Güven: Nesine %74,8 ile BetExplorer %73,9 ortalaması eksi 1 puan → %73."
+     ],
+     "xf": "1,35",
+     "xo": "1,28"
+    },
+    {
+     "alt": [
+      "KG Var 1,18 (piyasa %70)"
+     ],
+     "code": 3386993,
+     "id": "frolaz",
+     "l": "İtalya Serie A",
+     "m": "Frosinone – Lazio",
+     "mbs": 1,
+     "o": "1,10",
+     "p": "ÇŞ 1-2 (beraberlik olmaz)",
+     "pf": null,
+     "pl": null,
+     "pm": 76.3,
+     "pr": 75,
+     "px": 76.2,
+     "res": "",
+     "score": "",
+     "src": [
+      "Nesine bülteni (oranlar, 18 Ara 06.54 güncel)",
+      "BetExplorer dış piyasa (18 Ara 06.54, 3 şirket, pay ayıklanmış): %76,2 · 1X2 pazarından",
+      "iddaa·lab ve football-charts bu ortamdan açılamadı, model değeri yok"
+     ],
+     "t": "20:30",
+     "why": [
+      "Seçim: Maçın bir galibi olur. Beraberlik biterse yatar.",
+      "Piyasa: MS 2,51 / 3,46 / 1,94; çifte şans 1-2 1,11 → ayıklanmış ihtimal %75,1.",
+      "Gol beklentisi yüksek: 2,5 Üst 1,19, KG Var 1,18. Gollü maçlarda beraberlik ihtimali azalır.",
+      "Kadro ve form bu turda bağımsız kaynaktan kontrol edilemedi.",
+      "Risk: 1-1 ya da 2-2 gibi gollü bir beraberlik.",
+      "Sabah güncellemesi (18 Ara 06.54): Nesine oranı 1,11 → 1,10, ihtimal %75,1 → %76,3.",
+      "Dış piyasa (BetExplorer, 3 şirket, 18 Ara 06.54): %76,2, adil oran 1,31.",
+      "Güven: Nesine %76,3 ile BetExplorer %76,2 ortalaması eksi 1 puan → %75."
+     ],
+     "xf": "1,31"
+    }
+   ],
+   "name": "Kupon 3",
+   "note": "",
+   "odd": "1,22",
+   "status": "pending"
+  },
+  {
+   "conf": 53,
+   "id": "d18k4",
+   "items": [
+    {
+     "alt": [
+      "1,5 Üst 1,11 (piyasa %75)",
+      "3,5 Alt 1,18 (piyasa %70)",
+      "Cremonese 1,5 Alt 1,17 (piyasa %71)"
+     ],
+     "code": 3386992,
+     "id": "verona",
+     "l": "İtalya Serie B",
+     "m": "Hellas Verona – Cremonese",
+     "mbs": 1,
+     "o": "1,10",
+     "p": "ÇŞ 1-X (Verona kaybetmez)",
+     "pf": null,
+     "pl": null,
+     "pm": 76.4,
+     "pr": 73,
+     "px": 76.2,
+     "res": "",
+     "score": "",
+     "src": [
+      "Nesine bülteni (oranlar, 18 Ara 06.54 güncel)",
+      "BetExplorer dış piyasa (18 Ara 06.54, 2 şirket, pay ayıklanmış): %76,2 · 1X2 pazarından",
+      "iddaa·lab ve football-charts bu ortamdan açılamadı, model değeri yok",
+      "Sports Mole maç analizi (18 Ara)"
+     ],
+     "t": "22:30",
+     "why": [
+      "Seçim: Verona kazanır ya da maç berabere biter. Cremonese kazanırsa yatar.",
+      "Piyasa: MS 1,70 / 3,04 / 3,54; çifte şans 1-X 1,10 → ayıklanmış ihtimal %75,7.",
+      "İkinci görüş (Sports Mole veri analizi): Verona %45, beraberlik %24,7 → 1-X yaklaşık %69,8. Piyasadan 6 puan düşük.",
+      "Not: bazı siteler maçı 19 Aralık'a yazıyor; Nesine bülteninde 18 Aralık 22.30. Oynamadan önce saati kontrol et.",
+      "Risk: Cremonese'nin deplasman galibiyeti (ikinci görüşte %30).",
+      "Sabah güncellemesi (18 Ara 06.54): Nesine oranı aynı (1,10), ihtimal %76,4.",
+      "Dış piyasa (BetExplorer, 2 şirket, 18 Ara 06.54): %76,2, adil oran 1,31.",
+      "Güven: Nesine %76,4 ile BetExplorer %76,2 ortalaması eksi 1 puan, Sports Mole'un düşük görüşü için 2 puan daha kırpıldı → %73."
+     ],
+     "xf": "1,31"
+    },
+    {
+     "alt": [
+      "Lecce 1,5 Alt 1,09 (piyasa %76,5)",
+      "4,5 Alt 1,17 (piyasa %71)"
+     ],
+     "code": 3386994,
+     "id": "lecint",
+     "l": "İtalya Serie A",
+     "m": "Lecce – Inter",
+     "mbs": 1,
+     "o": "1,12",
+     "p": "Inter kazanır (MS 2)",
+     "pf": null,
+     "pl": null,
+     "pm": 74,
+     "pr": 73,
+     "px": 73.6,
+     "res": "",
+     "score": "",
+     "src": [
+      "Nesine bülteni (oranlar, 18 Ara 06.54 güncel)",
+      "BetExplorer dış piyasa (18 Ara 06.54, 3 şirket, pay ayıklanmış): %73,6 · 1X2 pazarından",
+      "iddaa·lab ve football-charts bu ortamdan açılamadı, model değeri yok"
+     ],
+     "t": "22:45",
+     "why": [
+      "Seçim: Inter maçı kazanır. Beraberlik ya da Lecce galibiyeti yatırır.",
+      "Piyasa: MS 7,78 / 5,49 / 1,12 → Inter galibiyeti ayıklanmış ihtimal %74,2.",
+      "Inter gol atar kapalı (çok düşük oran); 2,5 Üst 1,22.",
+      "Kadro ve form bu turda bağımsız kaynaktan kontrol edilemedi; rotasyona bak.",
+      "Risk: Lecce'nin evinde kapanıp beraberliğe oynaması.",
+      "Sabah güncellemesi (18 Ara 06.54): Nesine oranı aynı (1,12), ihtimal %74,0.",
+      "Dış piyasa (BetExplorer, 3 şirket, 18 Ara 06.54): %73,6, adil oran 1,36.",
+      "Güven: Nesine %74,0 ile BetExplorer %73,6 ortalaması eksi 1 puan → %73."
+     ],
+     "xf": "1,36"
+    }
+   ],
+   "name": "Kupon 4",
+   "note": "",
+   "odd": "1,23",
+   "status": "pending"
+  },
+  {
+   "conf": 52,
+   "id": "d18k5",
+   "items": [
+    {
+     "alt": [
+      "OH Leuven gol atar 1,16 (piyasa %72)"
+     ],
+     "code": 3386909,
+     "id": "antohl",
+     "l": "Belçika Pro Lig",
+     "m": "Antwerp – OH Leuven",
+     "mbs": 1,
+     "o": "1,14",
+     "p": "ÇŞ 1-2 (beraberlik olmaz)",
+     "pf": null,
+     "pl": null,
+     "pm": 73.5,
+     "pr": 72,
+     "px": 73.4,
+     "res": "",
+     "score": "",
+     "src": [
+      "Nesine bülteni (oranlar, 18 Ara 06.54 güncel)",
+      "BetExplorer dış piyasa (18 Ara 06.54, 2 şirket, pay ayıklanmış): %73,4 · 1X2 pazarından",
+      "iddaa·lab ve football-charts bu ortamdan açılamadı, model değeri yok"
+     ],
+     "t": "22:45",
+     "why": [
+      "Seçim: Maçın bir galibi olur. Beraberlik biterse yatar.",
+      "Piyasa: MS 2,14 / 3,18 / 2,38; çifte şans 1-2 1,14 → ayıklanmış ihtimal %73,1.",
+      "Dengeli maç: en olası tekil skor 1-1 (oran 5,69). Bu seçimin ana riski bu.",
+      "Kadro ve form bu turda bağımsız kaynaktan kontrol edilemedi.",
+      "Risk: Dengeli güçler beraberliği olası kılıyor.",
+      "Sabah güncellemesi (18 Ara 06.54): Nesine oranı aynı (1,14), ihtimal %73,5.",
+      "Dış piyasa (BetExplorer, 2 şirket, 18 Ara 06.54): %73,4, adil oran 1,36.",
+      "Güven: Nesine %73,5 ile BetExplorer %73,4 ortalaması eksi 1 puan → %72."
+     ],
+     "xf": "1,36"
+    },
+    {
+     "alt": [
+      "KG Var 1,20 (piyasa %67)"
+     ],
+     "code": 3386939,
+     "id": "rkc",
+     "l": "Hollanda 1. Lig",
+     "m": "Waalwijk – Jong Ajax",
+     "mbs": 2,
+     "o": "1,11",
+     "p": "2,5 Üst (maçta en az 3 gol)",
+     "pf": null,
+     "pl": null,
+     "pm": 72.5,
+     "pr": 72,
+     "px": 73.2,
+     "res": "",
+     "score": "",
+     "src": [
+      "Nesine bülteni (oranlar, 18 Ara 06.54 güncel)",
+      "BetExplorer dış piyasa (18 Ara 06.54, 2 şirket, pay ayıklanmış): %73,2 · doğrudan pazar",
+      "iddaa·lab ve football-charts bu ortamdan açılamadı, model değeri yok"
+     ],
+     "t": "22:00",
+     "why": [
+      "Seçim: Maçta toplam en az 3 gol olur. 2 ve altı gol olursa yatar.",
+      "Piyasa: 2,5 Alt/Üst 2,92 / 1,11 → ayıklanmış ihtimal %72,5. 3,5 Üst 1,48.",
+      "Hollanda 2. liginde genç takım maçları genelde gollü geçer.",
+      "MBS 2: bu maç ancak iki maçlı kuponda oynanabilir (bu kupon iki maçlı).",
+      "Risk: 2-0 ya da 1-1 gibi düşük skor.",
+      "Sabah güncellemesi (18 Ara 06.54): Nesine oranı aynı (1,11), ihtimal %72,5.",
+      "Dış piyasa (BetExplorer, 2 şirket, 18 Ara 06.54): %73,2, ortalama dış oran 1,28, adil oran 1,37.",
+      "Güven: Nesine %72,5 ile BetExplorer %73,2 ortalaması eksi 1 puan → %72."
+     ],
+     "xf": "1,37",
+     "xo": "1,28"
+    }
+   ],
+   "name": "Kupon 5",
+   "note": "",
+   "odd": "1,27",
+   "status": "pending"
+  },
+  {
+   "conf": 64,
+   "id": "d18k6",
+   "name": "Basket Kuponu",
+   "sport": "basketbol",
+   "odd": "1,26",
+   "status": "pending",
+   "note": "Tek maç: EuroLeague, Anadolu Efes – Olimpia Milano, Milano +7,5 handikap. Uzatmalar dahil skor geçerli.",
+   "items": [
+    {
+     "id": "efemil",
+     "m": "Anadolu Efes – Olimpia Milano",
+     "l": "EuroLeague",
+     "t": "20:30",
+     "p": "Hnd (-7,5) 2: Olimpia Milano +7,5",
+     "o": "1,26",
+     "pm": 63.6,
+     "pr": 64,
+     "mbs": 1,
+     "code": 3387172,
+     "res": "pending",
+     "score": "",
+     "alt": [
+      "Hnd (-6,5) 2: Milano +6,5 1,34 (piyasa %59,9)",
+      "MS 1 Anadolu Efes 1,31 (piyasa %61,0)",
+      "Milano 83,5 Alt 1,35 (piyasa %59,1)"
+     ],
+     "src": [
+      "Nesine basket bülteni (oranlar, 18 Ara 06.54)",
+      "ESPN maç kayıtları ve sakatlık listesi: kontrol edilmedi (EuroLeague, NBA değil)",
+      "Dış piyasa: kontrol edilmedi"
+     ],
+     "why": [
+      "Seçim: Milano kazanırsa ya da en fazla 7 farkla yenilirse tutar; Anadolu Efes 8 ve üzeri farkla kazanırsa yatar. Uzatmalar sayılır.",
+      "Piyasa: Nesine 1,26 → şirket payı ayıklanınca %63,6. Nesine'nin dengeli handikap çizgisi Efes -3,5/-4,5 civarında (−3,5'te 1,55/1,65), yani piyasa yaklaşık 4 sayılık bir Efes galibiyeti bekliyor; seçim bu çizgiden 3-4 sayı daha geniş.",
+      "MS: Anadolu Efes 1,31 / Milano 2,05 → Efes galibiyeti piyasada %61.",
+      "Toplam sayı çizgisi 165,5 (1,60/1,60): düşük tempolu bir maç bekleniyor; düşük toplamlı maçlarda 8+ fark daha zor açılır.",
+      "Risk: Efes evinde seyircisiyle farkı açabilir; iki takımın kadro durumu kontrol edilmedi.",
+      "Güven: piyasa %63,6 → %64. Tekli seçim; %64,1 ile en yüksek aday (Wolmirstedt MS 1,25) MBS 2 olduğu için tek oynanamaz, iki maçlı kombinasyonlar (ör. Shandong MS 1,07 × Blois MS 1,08) %55 güvende kaldı."
+     ]
+    }
+   ]
+  }
+ ]
+}
