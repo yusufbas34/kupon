@@ -3,7 +3,7 @@
  "n": 4,
  "attempt": 1,
  "oddsAt": "Nesine 18 Ara 06.54",
- "note": "18 Aralık, 4. basamak (17 Aralık'ta kupon işaretlenmediği için numara aynı kaldı). On maç; MBS 1 (Waalwijk–Jong Ajax MBS 2, iki maçlı kuponda oynanabilir). Oranlar 18 Aralık 06.54 Nesine bülteninden yenilendi; dış piyasa BetExplorer'dan (2-3 şirket, pay ayıklanmış). Fenerbahçe 0,5 Alt/Üst pazarı bu saatte Nesine bülteninde görünmüyor, Kupon 1'i oynamadan önce Nesine'de kontrol et. Güven = Nesine ve BetExplorer ihtimallerinin ortalaması eksi 1 puan; Verona maçında ikinci görüş (Sports Mole) piyasadan düşük olduğu için 2 puan daha kırpıldı. Dürüst hatırlatma: en güvenilir kuponun tutma ihtimali %56; bu güvenle art arda 5 basamak geçme ihtimali yaklaşık %6.",
+ "note": "18 Aralık, 4. basamak (17 Aralık'ta kupon işaretlenmediği için numara aynı kaldı). On maç; MBS 1 (Waalwijk–Jong Ajax MBS 2, iki maçlı kuponda oynanabilir). Oranlar 18 Aralık 06.54 Nesine bülteninden yenilendi; dış piyasa BetExplorer'dan (2-3 şirket, pay ayıklanmış). Fenerbahçe 0,5 Alt/Üst pazarı bu saatte Nesine bülteninde görünmüyor, Kupon 1'i oynamadan önce Nesine'de kontrol et. Güven = Nesine ve BetExplorer ihtimallerinin ortalaması eksi 1 puan; Verona maçında ikinci görüş (Sports Mole) piyasadan düşük olduğu için 2 puan daha kırpıldı. Dürüst hatırlatma: en güvenilir kuponun tutma ihtimali %56; bu güvenle art arda 5 basamak geçme ihtimali yaklaşık %6. Sonuçlar (18 Ara): Kupon 2, 4 ve 5 tuttu; Kupon 1 (Fenerbahçe gol atamadı, 0-0) ve Kupon 3 (Bayern 2-0, 2,5 Üst olmadı) yattı. Basket kuponu da tuttu (Efes 72-77 Milano, Milano +7,5).",
  "status": "pending",
  "coupons": [
   {
@@ -28,8 +28,8 @@
      "pm": 75.4,
      "pr": 74,
      "px": 75.5,
-     "res": "",
-     "score": "",
+     "res": "pending",
+     "score": "İY 1-0, 90+ dk 2-0 (sonuç henüz onaylanmadı)",
      "src": [
       "Nesine bülteni (oranlar, 18 Ara 06.54 güncel)",
       "BetExplorer dış piyasa (18 Ara 06.54, 2 şirket, pay ayıklanmış): %75,5 · 1X2 pazarından",
@@ -65,8 +65,8 @@
      "pm": 75.9,
      "pr": 75,
      "px": 88.6,
-     "res": "",
-     "score": "",
+     "res": "lost",
+     "score": "İY 0-0, MS 0-0",
      "src": [
       "Nesine bülteni (18 Ara 06.54): bu pazar şu an bültende yok; oran 17 Ara 10.22 kopyasından",
       "BetExplorer dış piyasa (18 Ara 06.54, 2 şirket, pay ayıklanmış): %88,6 · 1X2 ve 2,5 alt/üstten Poisson ile tahmin (beklenen gol 1,0 – 2,2)",
@@ -90,7 +90,7 @@
    "name": "Kupon 1",
    "note": "",
    "odd": "1,22",
-   "status": "pending"
+   "status": "lost"
   },
   {
    "conf": 56,
@@ -112,8 +112,8 @@
      "pm": 75.3,
      "pr": 74,
      "px": 74.9,
-     "res": "",
-     "score": "",
+     "res": "won",
+     "score": "İY 3-0, MS 3-0",
      "src": [
       "Nesine bülteni (oranlar, 18 Ara 06.54 güncel)",
       "BetExplorer dış piyasa (18 Ara 06.54, 2 şirket, pay ayıklanmış): %74,9 · doğrudan pazar",
@@ -149,8 +149,8 @@
      "pm": 75.8,
      "pr": 75,
      "px": 75.8,
-     "res": "",
-     "score": "",
+     "res": "won",
+     "score": "İY 2-0, MS 2-0",
      "src": [
       "Nesine bülteni (oranlar, 18 Ara 06.54 güncel)",
       "BetExplorer dış piyasa (18 Ara 06.54, 2 şirket, pay ayıklanmış): %75,8 · 1X2 pazarından",
@@ -174,7 +174,7 @@
    "name": "Kupon 2",
    "note": "",
    "odd": "1,23",
-   "status": "pending"
+   "status": "won"
   },
   {
    "conf": 55,
@@ -197,8 +197,8 @@
      "pm": 74.8,
      "pr": 73,
      "px": 73.9,
-     "res": "",
-     "score": "",
+     "res": "lost",
+     "score": "İY 1-0, MS 2-0",
      "src": [
       "Nesine bülteni (oranlar, 18 Ara 06.54 güncel)",
       "BetExplorer dış piyasa (18 Ara 06.54, 2 şirket, pay ayıklanmış): %73,9 · doğrudan pazar",
@@ -234,8 +234,8 @@
      "pm": 76.3,
      "pr": 75,
      "px": 76.2,
-     "res": "",
-     "score": "",
+     "res": "won",
+     "score": "İY 0-2, MS 2-6",
      "src": [
       "Nesine bülteni (oranlar, 18 Ara 06.54 güncel)",
       "BetExplorer dış piyasa (18 Ara 06.54, 3 şirket, pay ayıklanmış): %76,2 · 1X2 pazarından",
@@ -258,7 +258,7 @@
    "name": "Kupon 3",
    "note": "",
    "odd": "1,22",
-   "status": "pending"
+   "status": "lost"
   },
   {
    "conf": 53,
@@ -282,8 +282,8 @@
      "pm": 76.4,
      "pr": 73,
      "px": 76.2,
-     "res": "",
-     "score": "",
+     "res": "won",
+     "score": "İY 0-1, MS 2-2",
      "src": [
       "Nesine bülteni (oranlar, 18 Ara 06.54 güncel)",
       "BetExplorer dış piyasa (18 Ara 06.54, 2 şirket, pay ayıklanmış): %76,2 · 1X2 pazarından",
@@ -320,8 +320,8 @@
      "pm": 74,
      "pr": 73,
      "px": 73.6,
-     "res": "",
-     "score": "",
+     "res": "won",
+     "score": "İY 0-3, MS 1-5",
      "src": [
       "Nesine bülteni (oranlar, 18 Ara 06.54 güncel)",
       "BetExplorer dış piyasa (18 Ara 06.54, 3 şirket, pay ayıklanmış): %73,6 · 1X2 pazarından",
@@ -344,7 +344,7 @@
    "name": "Kupon 4",
    "note": "",
    "odd": "1,23",
-   "status": "pending"
+   "status": "won"
   },
   {
    "conf": 52,
@@ -366,8 +366,8 @@
      "pm": 73.5,
      "pr": 72,
      "px": 73.4,
-     "res": "",
-     "score": "",
+     "res": "won",
+     "score": "İY 1-0, MS 1-0",
      "src": [
       "Nesine bülteni (oranlar, 18 Ara 06.54 güncel)",
       "BetExplorer dış piyasa (18 Ara 06.54, 2 şirket, pay ayıklanmış): %73,4 · 1X2 pazarından",
@@ -402,8 +402,8 @@
      "pm": 72.5,
      "pr": 72,
      "px": 73.2,
-     "res": "",
-     "score": "",
+     "res": "won",
+     "score": "İY 3-0, MS 6-1",
      "src": [
       "Nesine bülteni (oranlar, 18 Ara 06.54 güncel)",
       "BetExplorer dış piyasa (18 Ara 06.54, 2 şirket, pay ayıklanmış): %73,2 · doğrudan pazar",
@@ -427,40 +427,35 @@
    "name": "Kupon 5",
    "note": "",
    "odd": "1,27",
-   "status": "pending"
+   "status": "won"
   },
   {
    "conf": 64,
    "id": "d18k6",
-   "name": "Basket Kuponu",
-   "sport": "basketbol",
-   "odd": "1,26",
-   "status": "pending",
-   "note": "Tek maç: EuroLeague, Anadolu Efes – Olimpia Milano, Milano +7,5 handikap. Uzatmalar dahil skor geçerli.",
    "items": [
     {
-     "id": "efemil",
-     "m": "Anadolu Efes – Olimpia Milano",
-     "l": "EuroLeague",
-     "t": "20:30",
-     "p": "Hnd (-7,5) 2: Olimpia Milano +7,5",
-     "o": "1,26",
-     "pm": 63.6,
-     "pr": 64,
-     "mbs": 1,
-     "code": 3387172,
-     "res": "pending",
-     "score": "",
      "alt": [
       "Hnd (-6,5) 2: Milano +6,5 1,34 (piyasa %59,9)",
       "MS 1 Anadolu Efes 1,31 (piyasa %61,0)",
       "Milano 83,5 Alt 1,35 (piyasa %59,1)"
      ],
+     "code": 3387172,
+     "id": "efemil",
+     "l": "EuroLeague",
+     "m": "Anadolu Efes – Olimpia Milano",
+     "mbs": 1,
+     "o": "1,26",
+     "p": "Hnd (-7,5) 2: Olimpia Milano +7,5",
+     "pm": 63.6,
+     "pr": 64,
+     "res": "won",
+     "score": "İY 38-45, MS 72-77",
      "src": [
       "Nesine basket bülteni (oranlar, 18 Ara 06.54)",
       "ESPN maç kayıtları ve sakatlık listesi: kontrol edilmedi (EuroLeague, NBA değil)",
       "Dış piyasa: kontrol edilmedi"
      ],
+     "t": "20:30",
      "why": [
       "Seçim: Milano kazanırsa ya da en fazla 7 farkla yenilirse tutar; Anadolu Efes 8 ve üzeri farkla kazanırsa yatar. Uzatmalar sayılır.",
       "Piyasa: Nesine 1,26 → şirket payı ayıklanınca %63,6. Nesine'nin dengeli handikap çizgisi Efes -3,5/-4,5 civarında (−3,5'te 1,55/1,65), yani piyasa yaklaşık 4 sayılık bir Efes galibiyeti bekliyor; seçim bu çizgiden 3-4 sayı daha geniş.",
@@ -470,7 +465,12 @@
       "Güven: piyasa %63,6 → %64. Tekli seçim; %64,1 ile en yüksek aday (Wolmirstedt MS 1,25) MBS 2 olduğu için tek oynanamaz, iki maçlı kombinasyonlar (ör. Shandong MS 1,07 × Blois MS 1,08) %55 güvende kaldı."
      ]
     }
-   ]
+   ],
+   "name": "Basket Kuponu",
+   "note": "Tek maç: EuroLeague, Anadolu Efes – Olimpia Milano, Milano +7,5 handikap. Uzatmalar dahil skor geçerli.",
+   "odd": "1,26",
+   "sport": "basketbol",
+   "status": "won"
   }
  ]
 }
