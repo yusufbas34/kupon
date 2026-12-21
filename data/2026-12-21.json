@@ -2,7 +2,7 @@
  "date": "2026-12-21",
  "n": 1,
  "attempt": 2,
- "oddsAt": "Nesine 21 Ara 13.10",
+ "oddsAt": "Nesine 21 Ara 13.10 · derin analiz",
  "note": "21 Aralık, 2. deneme 1. basamak (Yusuf 18 Aralık'ta sıfırdan başlamak istedi; 19–20 Aralık atlandı). On maç, hepsi MBS 1–2, her kupon iki maçlı oynanabilir. Oranlar 21 Aralık 13.10 Nesine bülteninden; dış piyasa BetExplorer (1-3 şirket, pay ayıklanmış). Katar ve Suudi maçlarında dış oran yok, güven sadece Nesine'den. Güven = Nesine ve dış piyasa ortalaması eksi 1 puan. Geçmiş kontrol: 11-18 Aralık bültenlerindeki %75-80 aralığındaki seçimlerin %80'i tuttu (111 seçim), %70-75 aralığındakilerin %74'ü. Dürüst hatırlatma: en güvenilir kuponun tutma ihtimali %56.",
  "status": "pending",
  "coupons": [
@@ -20,109 +20,34 @@
      "p": "İY KG Yok (ilk yarıda iki takım birden gol atmaz)",
      "pm": 75.1,
      "px": 77.2,
+     "pl": 78.8,
      "pr": 75,
      "xf": "1,30",
      "alt": [
-      "4,5 Alt 1,05 (piyasa %79,0, dış %81,2)",
-      "ÇŞ 1-2 1,11 (piyasa %75,0, dış %76,7)",
-      "İY 0,5 Üst 1,13 (piyasa %73,6, dış %73,5)"
+      "4,5 Alt 1,05 (güven %79; N %79,0, model %83,5, dış %81,2)",
+      "ÇŞ 1-2 1,11 (güven %75; N %75,0, model %76,2, dış %76,7)",
+      "Ath Bilbao 2,5 Alt 1,15 (güven %72; N %72,3, model %75,1, dış %73,6)"
      ],
      "why": [
       "Seçim: ilk yarıda iki takım birden gol atmaz. Olmazsa yatar.",
-      "Piyasa: MS oranları 1,72 / 3,33 / 3,13 (ayıklanmış %48,4 / %25,0 / %26,6).",
-      "Nesine 1,11 → şirket payı ayıklanınca %75,1.",
-      "Dış piyasa (BetExplorer, 3 şirket, pay ayıklanmış; 1X2 ve 2,5 alt/üstten Poisson, beklenen gol 1,78 – 1,24): %77,2, adil oran 1,30.",
-      "Kadro ve sakat listesi bu turda güvenilir bir kaynaktan doğrulanamadı; maç saatinde ilk 11'e bak.",
-      "Güven: Nesine ve dış piyasa ortalaması eksi 1 puan → %75."
+      "Üç kaynak: Nesine 1,11 → %75,1; iddaa·lab modeli %78,8; BetExplorer dış piyasa %77,2 (3 şirket).",
+      "Model: beklenen gol 1,72 – 1,16; en olası skorlar 1-1 (%11,5), 2-1 (%9,9), 1-0 (%9,2), 2-0 (%8,3).",
+      "Form: Athletic Club daha formda: 4G 2B 0M, 2.33 puan/maç; Real Betis 3G 2B 1M, 1.83. Athletic Club 6 maçtır yenilmiyor (4 galibiyet, 2 beraberlik). Real Betis 5 maçtır yenilmiyor (3 galibiyet, 2 beraberlik).",
+      "Lig konumu: Tabloda Real Betis 4. sırada 31 puanla, Athletic Club 8. sırada 24 puanla; aradaki fark 7 puan, 20 takımlı grupta. Averaj: Athletic Club +9 (26-17), Real Betis +5 (28-23). Lig maçlarında Athletic Club maçlarında ortalama 2.7, Real Betis maçlarında 3.2 gol çıkıyor.",
+      "Karşılıklı geçmiş: Son 5 karşılaşmada Athletic Club 2, Real Betis 1 galibiyet aldı, 2 maç berabere bitti. Son karşılaşma (22.03.2026, İspanya · LaLiga): Athletic Club 2-1 Real Betis. Bu eşleşmede maç başına 3.2 gol; 5/5 maçta iki taraf da gol buldu.",
+      "Geçmiş benzer oranlı 1824 maç (football-data + iddaa arşivi): ev %50,6, beraberlik %27,6, deplasman %21,8; 2,5 Üst %56,9, KG Var %61,5, maç başı 2,99 gol.",
+      "Korner modeli: Ath Bilbao 6,5, Real Betis 3,8 korner bekleniyor; 9,5 Üst %54,8, 11,5 Alt %66,0.",
+      "Risk (iddaa·lab): Öne çıkan ek risk yok.",
+      "Güven: kaynakların ortalamasından aralarındaki farkın yarısı düşüldü → %75."
      ],
      "src": [
-      "Nesine bülteni (oranlar, 21 Ara 13.10)",
-      "BetExplorer dış piyasa (21 Ara 13.10)"
+      "Nesine bülteni (21 Ara 13.10)",
+      "iddaa·lab modeli ve maç sayfası (21 Ara 12.09 güncel)",
+      "BetExplorer (21 Ara 13.10)"
      ],
      "res": "pending",
      "score": "",
-     "pf": null,
-     "pl": null
-    },
-    {
-     "id": "famal",
-     "code": 3392028,
-     "l": "Portekiz Premier Lig",
-     "m": "Famalicao – Porto",
-     "t": "23:45",
-     "mbs": 1,
-     "o": "1,10",
-     "p": "1,5 Üst (maçta en az 2 gol olur)",
-     "pm": 75.7,
-     "px": 75.5,
-     "pr": 75,
-     "xf": "1,32",
-     "alt": [
-      "2Y KG Yok 1,05 (piyasa %79,0, dış %78,6)",
-      "İY Famalicao 0,5 Alt 1,12 (piyasa %74,0, dış %74,5)",
-      "Korner 7,5 Üst 1,14 (piyasa %70,8)"
-     ],
-     "why": [
-      "Seçim: maçta en az 2 gol olur. Olmazsa yatar.",
-      "Piyasa: MS oranları 7,87 / 4,41 / 1,18 (ayıklanmış %10,6 / %18,9 / %70,5).",
-      "Nesine 1,10 → şirket payı ayıklanınca %75,7.",
-      "Dış piyasa (BetExplorer, 2 şirket, pay ayıklanmış; 1X2 ve 2,5 alt/üstten Poisson, beklenen gol 0,67 – 2,05): %75,5, adil oran 1,32.",
-      "Kadro ve sakat listesi bu turda güvenilir bir kaynaktan doğrulanamadı; maç saatinde ilk 11'e bak.",
-      "Güven: Nesine ve dış piyasa ortalaması eksi 1 puan → %75."
-     ],
-     "src": [
-      "Nesine bülteni (oranlar, 21 Ara 13.10)",
-      "BetExplorer dış piyasa (21 Ara 13.10)"
-     ],
-     "res": "pending",
-     "score": "",
-     "pf": null,
-     "pl": null
-    }
-   ],
-   "odd": "1,22",
-   "conf": 56,
-   "status": "pending",
-   "note": "",
-   "name": "Kupon 1"
-  },
-  {
-   "id": "d21k2",
-   "items": [
-    {
-     "id": "celta",
-     "code": 3392159,
-     "l": "İspanya 2. Lig",
-     "m": "Celta Vigo B – C. Dep. Eldense",
-     "t": "22:30",
-     "mbs": 1,
-     "o": "1,11",
-     "p": "1,5 Üst (maçta en az 2 gol olur)",
-     "pm": 75.3,
-     "px": 75.0,
-     "pr": 74,
-     "xf": "1,33",
-     "alt": [
-      "İY KG Yok 1,06 (piyasa %78,3, dış %80,1)",
-      "C. Dep. Eldense 0,5 Üst 1,11 (piyasa %74,7, dış %74,3)",
-      "Celta Vigo B 0,5 Üst 1,13 (piyasa %73,6, dış %73,6)"
-     ],
-     "why": [
-      "Seçim: maçta en az 2 gol olur. Olmazsa yatar.",
-      "Piyasa: MS oranları 2,38 / 2,95 / 2,26 (ayıklanmış %35,0 / %28,2 / %36,8).",
-      "Nesine 1,11 → şirket payı ayıklanınca %75,3.",
-      "Dış piyasa (BetExplorer, 2 şirket, pay ayıklanmış; 1X2 ve 2,5 alt/üstten Poisson, beklenen gol 1,33 – 1,36): %75,0, adil oran 1,33.",
-      "Kadro ve sakat listesi bu turda güvenilir bir kaynaktan doğrulanamadı; maç saatinde ilk 11'e bak.",
-      "Güven: Nesine ve dış piyasa ortalaması eksi 1 puan → %74."
-     ],
-     "src": [
-      "Nesine bülteni (oranlar, 21 Ara 13.10)",
-      "BetExplorer dış piyasa (21 Ara 13.10)"
-     ],
-     "res": "pending",
-     "score": "",
-     "pf": null,
-     "pl": null
+     "pf": null
     },
     {
      "id": "chelsea",
@@ -135,39 +60,44 @@
      "p": "ÇŞ 1-2 (maç berabere bitmez)",
      "pm": 74.8,
      "px": 76.6,
+     "pl": 76.9,
      "pr": 75,
      "xf": "1,31",
      "alt": [
-      "4,5 Alt 1,07 (piyasa %77,9, dış %80,7)",
-      "İY KG Yok 1,12 (piyasa %74,3, dış %76,6)",
-      "İY 0,5 Üst 1,12 (piyasa %74,2, dış %73,9)"
+      "4,5 Alt 1,07 (güven %77; N %77,9, model %78,3, dış %80,7)",
+      "İY KG Yok 1,12 (güven %74; N %74,3, model %74,9, dış %76,6)",
+      "İY 0,5 Üst 1,12 (güven %73; N %74,2, model %75,4, dış %73,9)"
      ],
      "why": [
       "Seçim: maç berabere bitmez. Olmazsa yatar.",
-      "Piyasa: MS oranları 1,77 / 3,30 / 3,01 (ayıklanmış %47,1 / %25,2 / %27,7).",
-      "Nesine 1,12 → şirket payı ayıklanınca %74,8.",
-      "Dış piyasa (BetExplorer, 3 şirket, pay ayıklanmış; 1X2 ve 2,5 alt/üstten Poisson, beklenen gol 1,75 – 1,30): %76,6, adil oran 1,31.",
-      "Kadro ve sakat listesi bu turda güvenilir bir kaynaktan doğrulanamadı; maç saatinde ilk 11'e bak.",
-      "Güven: Nesine ve dış piyasa ortalaması eksi 1 puan → %75."
+      "Üç kaynak: Nesine 1,12 → %74,8; iddaa·lab modeli %76,9; BetExplorer dış piyasa %76,6 (3 şirket).",
+      "Model: beklenen gol 1,76 – 1,43; en olası skorlar 1-1 (%10,6), 2-1 (%9,3), 1-2 (%7,5), 1-0 (%6,8).",
+      "Form: Son 6 maçta formlar yakın: Chelsea 2G 1B 3M (1.17), Aston Villa 2G 3B 1M (1.50). Chelsea iç sahadaki son 3 maçında 2.00 puan/maç (2G 0B 1M), Aston Villa deplasmandaki 3 maçında 1.33. Aston Villa 5 maçtır yenilmiyor (2 galibiyet, 3 beraberlik).",
+      "Lig konumu: Tabloda yakınlar: Chelsea 9. (23 puan), Aston Villa 11. (22 puan). Averaj: Chelsea +3 (30-27), Aston Villa +4 (27-23). Lig maçlarında Chelsea maçlarında ortalama 3.8, Aston Villa maçlarında 3.3 gol çıkıyor.",
+      "Karşılıklı geçmiş: Son 5 karşılaşmada Chelsea 2, Aston Villa 2 galibiyet aldı, 1 maç berabere bitti. Son karşılaşma (04.03.2026, İngiltere · Premier League): Aston Villa 1-4 Chelsea. Bu eşleşmede maç başına 3.6 gol; 4/5 maçta iki taraf da gol buldu.",
+      "Geçmiş benzer oranlı 1735 maç (football-data + iddaa arşivi): ev %46,5, beraberlik %28,0, deplasman %25,5; 2,5 Üst %57,6, KG Var %61,8, maç başı 3,01 gol.",
+      "Korner modeli: Chelsea 5,7, Aston Villa 4,4 korner bekleniyor; 9,5 Üst %52,7, 11,5 Alt %68,0.",
+      "Risk (iddaa·lab): Öne çıkan ek risk yok.",
+      "Güven: kaynakların ortalamasından aralarındaki farkın yarısı düşüldü → %75."
      ],
      "src": [
-      "Nesine bülteni (oranlar, 21 Ara 13.10)",
-      "BetExplorer dış piyasa (21 Ara 13.10)"
+      "Nesine bülteni (21 Ara 13.10)",
+      "iddaa·lab modeli ve maç sayfası (21 Ara 12.09 güncel)",
+      "BetExplorer (21 Ara 13.10)"
      ],
      "res": "pending",
      "score": "",
-     "pf": null,
-     "pl": null
+     "pf": null
     }
    ],
    "odd": "1,24",
-   "conf": 55,
+   "conf": 56,
    "status": "pending",
    "note": "",
-   "name": "Kupon 2"
+   "name": "Kupon 1"
   },
   {
-   "id": "d21k3",
+   "id": "d21k2",
    "items": [
     {
      "id": "hamkam",
@@ -180,29 +110,118 @@
      "p": "4,5 Alt (maçta en fazla 4 gol olur)",
      "pm": 74.9,
      "px": 75.9,
+     "pl": null,
      "pr": 74,
      "xf": "1,32",
      "alt": [
-      "ÇŞ 1-X 1,05 (piyasa %79,5, dış %79,7)",
-      "İY 0,5 Üst 1,09 (piyasa %76,4, dış %76,8)",
-      "İY KG Yok 1,12 (piyasa %74,0, dış %75,3)"
+      "ÇŞ 1-X 1,05 (güven %79; N %79,5, dış %79,7)",
+      "İY 0,5 Üst 1,09 (güven %76; N %76,4, dış %76,8)",
+      "İY KG Yok 1,12 (güven %74; N %74,0, dış %75,3)"
      ],
      "why": [
       "Seçim: maçta en fazla 4 gol olur. Olmazsa yatar.",
-      "Piyasa: MS oranları 1,44 / 3,82 / 4,06 (ayıklanmış %57,7 / %21,8 / %20,5).",
-      "Nesine 1,11 → şirket payı ayıklanınca %74,9.",
-      "Dış piyasa (BetExplorer, 1 şirket, pay ayıklanmış; 1X2 ve 2,5 alt/üstten Poisson, beklenen gol 2,14 – 1,18): %75,9, adil oran 1,32.",
-      "Kadro ve sakat listesi bu turda güvenilir bir kaynaktan doğrulanamadı; maç saatinde ilk 11'e bak.",
-      "Güven: Nesine ve dış piyasa ortalaması eksi 1 puan → %74."
+      "Üç kaynak: Nesine 1,11 → %74,9; iddaa·lab modeli —; BetExplorer dış piyasa %75,9 (1 şirket).",
+      "MS oranları 1,44 / 3,82 / 4,06.",
+      "Bu maç iddaa·lab modelinde yok; form ve geçmiş için güvenilir bir açık kaynak bu ortamdan açılmadı (Forebet, FootyStats, SoccerStats ve TotalCorner erişimi engelliyor). Güven sadece piyasa oranlarından.",
+      "Güven: kaynakların ortalamasından aralarındaki farkın yarısı düşüldü → %74."
      ],
      "src": [
-      "Nesine bülteni (oranlar, 21 Ara 13.10)",
-      "BetExplorer dış piyasa (21 Ara 13.10)"
+      "Nesine bülteni (21 Ara 13.10)",
+      "BetExplorer (21 Ara 13.10)"
      ],
      "res": "pending",
      "score": "",
-     "pf": null,
-     "pl": null
+     "pf": null
+    },
+    {
+     "id": "celta",
+     "code": 3392159,
+     "l": "İspanya 2. Lig",
+     "m": "Celta Vigo B – C. Dep. Eldense",
+     "t": "22:30",
+     "mbs": 1,
+     "o": "1,11",
+     "p": "1,5 Üst (maçta en az 2 gol olur)",
+     "pm": 75.3,
+     "px": 75.0,
+     "pl": 80.2,
+     "pr": 74,
+     "xf": "1,33",
+     "alt": [
+      "İY KG Yok 1,06 (güven %76; N %78,3, model %76,7, dış %80,1)",
+      "C. Dep. Eldense 0,5 Üst 1,11 (güven %74; N %74,7, model %75,0, dış %74,3)",
+      "Celta Vigo B 0,5 Üst 1,13 (güven %72; N %73,6, model %80,2, dış %73,6)"
+     ],
+     "why": [
+      "Seçim: maçta en az 2 gol olur. Olmazsa yatar.",
+      "Üç kaynak: Nesine 1,11 → %75,3; iddaa·lab modeli %80,2; BetExplorer dış piyasa %75,0 (2 şirket).",
+      "Model: beklenen gol 1,62 – 1,39; en olası skorlar 1-1 (%11,4), 2-1 (%9,2), 1-2 (%7,8), 1-0 (%7,5).",
+      "Form: Eldense daha formda: 2G 1B 3M, 1.17 puan/maç; RC Celta Fortuna 0G 3B 3M, 0.50. RC Celta Fortuna iç sahadaki son 2 maçında 0.50 puan/maç (0G 1B 1M), Eldense deplasmandaki 2 maçında 0.50. RC Celta Fortuna 6 maçtır kazanamıyor.",
+      "Lig konumu: Tabloda yakınlar: RC Celta Fortuna 20. (16 puan), Eldense 16. (21 puan). Averaj: RC Celta Fortuna -8 (23-31), Eldense -6 (20-26). Lig maçlarında RC Celta Fortuna maçlarında ortalama 3.0, Eldense maçlarında 2.6 gol çıkıyor.",
+      "Karşılıklı geçmiş: ",
+      "Geçmiş benzer oranlı 3362 maç (football-data + iddaa arşivi): ev %34,8, beraberlik %29,1, deplasman %36,1; 2,5 Üst %49,8, KG Var %57,1, maç başı 2,64 gol.",
+      "Korner modeli: Celta Vigo B 4,7, C. Dep. Eldense 5,2 korner bekleniyor; 9,5 Üst %51,6, 11,5 Alt %69,0.",
+      "Risk (iddaa·lab): Öne çıkan ek risk yok.",
+      "Güven: kaynakların ortalamasından aralarındaki farkın yarısı düşüldü → %74."
+     ],
+     "src": [
+      "Nesine bülteni (21 Ara 13.10)",
+      "iddaa·lab modeli ve maç sayfası (21 Ara 12.09 güncel)",
+      "BetExplorer (21 Ara 13.10)"
+     ],
+     "res": "pending",
+     "score": "",
+     "pf": null
+    }
+   ],
+   "odd": "1,23",
+   "conf": 55,
+   "status": "pending",
+   "note": "",
+   "name": "Kupon 2"
+  },
+  {
+   "id": "d21k3",
+   "items": [
+    {
+     "id": "trabzon",
+     "code": 3397017,
+     "l": "Türkiye Süper Ligi",
+     "m": "Trabzonspor – Kocaelispor",
+     "t": "20:00",
+     "mbs": 1,
+     "o": "1,12",
+     "p": "2Y KG Yok (ikinci yarıda iki takım birden gol atmaz)",
+     "pm": 74.1,
+     "px": 73.6,
+     "pl": 76.2,
+     "pr": 73,
+     "xf": "1,36",
+     "alt": [
+      "Kocaelispor 1,5 Alt 1,09 (güven %75; N %76,7, model %75,2, dış %76,9)",
+      "Korner 11,5 Alt 1,11 (güven %73; N %73,3, model %75,8)",
+      "1,5 Üst 1,07 (güven %71; N %77,7, model %70,8, dış %77,6)"
+     ],
+     "why": [
+      "Seçim: ikinci yarıda iki takım birden gol atmaz. Olmazsa yatar.",
+      "Üç kaynak: Nesine 1,12 → %74,1; iddaa·lab modeli %76,2; BetExplorer dış piyasa %73,6 (2 şirket).",
+      "Model: beklenen gol 1,52 – 0,96; en olası skorlar 1-1 (%12,6), 1-0 (%12,4), 2-0 (%9,8), 2-1 (%9,6).",
+      "Form: Son 6 maçta formlar yakın: Trabzonspor 4G 0B 2M (2.00), Kocaelispor 3G 3B 0M (2.00). Trabzonspor iç sahadaki son 2 maçında 3.00 puan/maç (2G 0B 0M), Kocaelispor deplasmandaki 3 maçında 2.33. Kocaelispor 6 maçtır yenilmiyor (3 galibiyet, 3 beraberlik).",
+      "Lig konumu: Tabloda Trabzonspor 3. sırada 34 puanla, Kocaelispor 7. sırada 27 puanla; aradaki fark 7 puan, 18 takımlı grupta. Averaj: Trabzonspor +21 (32-11), Kocaelispor +6 (20-14). Lig maçlarında Trabzonspor maçlarında ortalama 2.9, Kocaelispor maçlarında 2.3 gol çıkıyor.",
+      "Karşılıklı geçmiş: Son 2 karşılaşmada Trabzonspor 2, Kocaelispor 0 galibiyet aldı, beraberlik çıkmadı. Son karşılaşma (18.01.2026, Türkiye · Süper Lig): Kocaelispor 1-2 Trabzonspor. Bu eşleşmede maç başına 2.0 gol; 1/2 maçta iki taraf da gol buldu.",
+      "Geçmiş benzer oranlı 1026 maç (football-data + iddaa arşivi): ev %64,2, beraberlik %21,2, deplasman %14,5; 2,5 Üst %62,4, KG Var %58,5, maç başı 3,17 gol.",
+      "Korner modeli: Trabzonspor 5,4, Kocaelispor 3,8 korner bekleniyor; 9,5 Üst %43,9, 11,5 Alt %75,8.",
+      "Risk (iddaa·lab): Model ile piyasa favori olasılığında %12 ayrışıyor: piyasa modelin görmediği bir bilgiyi (sakatlık, rotasyon) fiyatlıyor olabilir.",
+      "Güven: kaynakların ortalamasından aralarındaki farkın yarısı düşüldü → %73."
+     ],
+     "src": [
+      "Nesine bülteni (21 Ara 13.10)",
+      "iddaa·lab modeli ve maç sayfası (21 Ara 12.09 güncel)",
+      "BetExplorer (21 Ara 13.10)"
+     ],
+     "res": "pending",
+     "score": "",
+     "pf": null
     },
     {
      "id": "rioave",
@@ -212,36 +231,41 @@
      "t": "21:45",
      "mbs": 1,
      "o": "1,11",
-     "p": "2,5 Üst (maçta en az 3 gol olur)",
-     "pm": 74.9,
-     "px": 75.4,
-     "pr": 74,
-     "xf": "1,33",
+     "p": "Benfica 4,5 Alt (Benfica maçta en fazla 4 gol atar)",
+     "pm": 74.8,
+     "px": 77.2,
+     "pl": 90.5,
+     "pr": 73,
+     "xf": "1,30",
      "alt": [
-      "5,5 Alt 1,06 (piyasa %78,3, dış %79,3)",
-      "Benfica 4,5 Alt 1,11 (piyasa %74,8, dış %77,2)",
-      "İY Rio Ave 0,5 Alt 1,11 (piyasa %75,2, dış %73,5)"
+      "5,5 Alt 1,06 (güven %77; N %78,3, model %87,3, dış %79,3)",
+      "İY 2,5 Alt 1,15 (güven %71; N %72,4, model %81,2, dış %74,7)",
+      "Korner 12,5 Alt 1,15 (güven %70; N %70,4, model %77,4)"
      ],
      "why": [
-      "Seçim: maçta en az 3 gol olur. Olmazsa yatar.",
-      "Piyasa: Nesine bu maçta MS pazarını şu an açmıyor.",
-      "Nesine 1,11 → şirket payı ayıklanınca %74,9.",
-      "Dış piyasa (BetExplorer, 2 şirket, pay ayıklanmış; 1X2 ve 2,5 alt/üstten Poisson, beklenen gol 0,70 – 3,25): %75,4, adil oran 1,33.",
-      "Kadro ve sakat listesi bu turda güvenilir bir kaynaktan doğrulanamadı; maç saatinde ilk 11'e bak.",
-      "Güven: Nesine ve dış piyasa ortalaması eksi 1 puan → %74."
+      "Seçim: Benfica maçta en fazla 4 gol atar. Olmazsa yatar.",
+      "Üç kaynak: Nesine 1,11 → %74,8; iddaa·lab modeli %90,5; BetExplorer dış piyasa %77,2 (2 şirket).",
+      "Model: beklenen gol 0,99 – 2,39; en olası skorlar 1-2 (%9,8), 0-2 (%9,6), 1-1 (%8,1), 1-3 (%7,9).",
+      "Form: Form farkı belirgin: Benfica son 6 maçta 5G 0B 1M (2.50 puan/maç), Rio Ave ise 1G 2B 3M (0.83). Rio Ave iç sahadaki son 3 maçında 0.33 puan/maç (0G 1B 2M), Benfica deplasmandaki 3 maçında 2.00. Benfica üst üste 4 maçtır kazanıyor.",
+      "Lig konumu: Tabloda Benfica 2. sırada 37 puanla, Rio Ave 15. sırada 12 puanla; aradaki fark 25 puan, 18 takımlı grupta. Averaj: Rio Ave -14 (13-27), Benfica +29 (41-12). Lig maçlarında Rio Ave maçlarında ortalama 2.9, Benfica maçlarında 3.8 gol çıkıyor.",
+      "Karşılıklı geçmiş: Son 5 karşılaşmada Rio Ave 0, Benfica 3 galibiyet aldı, 2 maç berabere bitti; eşleşmede üstünlük Benfica tarafında. Son karşılaşma (17.01.2026, Portekiz · Primeira Liga): Rio Ave 0-2 Benfica. Bu eşleşmede maç başına 3.2 gol; 3/5 maçta iki taraf da gol buldu.",
+      "Geçmiş benzer oranlı 96 maç (football-data + iddaa arşivi): ev %13,5, beraberlik %14,6, deplasman %71,9; 2,5 Üst %65,6, KG Var %51,0, maç başı 3,48 gol.",
+      "Korner modeli: Rio Ave 3,2, Benfica 6,7 korner bekleniyor; 9,5 Üst %51,5, 11,5 Alt %69,1.",
+      "Risk (iddaa·lab): Müsaitliği belirsiz kilit oyuncular: Jhon Durán; ilk 11 açıklanınca tablo değişebilir.",
+      "Güven: kaynakların ortalamasından aralarındaki farkın yarısı düşüldü → %73."
      ],
      "src": [
-      "Nesine bülteni (oranlar, 21 Ara 13.10)",
-      "BetExplorer dış piyasa (21 Ara 13.10)"
+      "Nesine bülteni (21 Ara 13.10)",
+      "iddaa·lab modeli ve maç sayfası (21 Ara 12.09 güncel)",
+      "BetExplorer (21 Ara 13.10)"
      ],
      "res": "pending",
      "score": "",
-     "pf": null,
-     "pl": null
+     "pf": null
     }
    ],
-   "odd": "1,23",
-   "conf": 55,
+   "odd": "1,24",
+   "conf": 53,
    "status": "pending",
    "note": "",
    "name": "Kupon 3"
@@ -260,68 +284,72 @@
      "p": "ÇŞ 1-2 (maç berabere bitmez)",
      "pm": 73.2,
      "px": 74.6,
+     "pl": null,
      "pr": 73,
      "xf": "1,34",
      "alt": [
-      "1,5 Üst 1,10 (piyasa %73,0, dış %73,8)",
-      "2Y KG Yok 1,11 (piyasa %72,4, dış %73,6)",
-      "3,5 Alt 1,14 (piyasa %70,2, dış %72,9)"
+      "1,5 Üst 1,10 (güven %73; N %73,0, dış %73,8)",
+      "2Y KG Yok 1,11 (güven %72; N %72,4, dış %73,6)",
+      "3,5 Alt 1,14 (güven %70; N %70,2, dış %72,9)"
      ],
      "why": [
       "Seçim: maç berabere bitmez. Olmazsa yatar.",
-      "Piyasa: MS oranları 1,70 / 2,99 / 3,09 (ayıklanmış %47,2 / %26,8 / %26,0).",
-      "Nesine 1,11 → şirket payı ayıklanınca %73,2.",
-      "Dış piyasa (BetExplorer, 2 şirket, pay ayıklanmış; 1X2 ve 2,5 alt/üstten Poisson, beklenen gol 1,54 – 1,09): %74,6, adil oran 1,34.",
-      "Kadro ve sakat listesi bu turda güvenilir bir kaynaktan doğrulanamadı; maç saatinde ilk 11'e bak.",
-      "Güven: Nesine ve dış piyasa ortalaması eksi 1 puan → %73."
+      "Üç kaynak: Nesine 1,11 → %73,2; iddaa·lab modeli —; BetExplorer dış piyasa %74,6 (2 şirket).",
+      "MS oranları 1,70 / 2,99 / 3,09.",
+      "Bu maç iddaa·lab modelinde yok; form ve geçmiş için güvenilir bir açık kaynak bu ortamdan açılmadı (Forebet, FootyStats, SoccerStats ve TotalCorner erişimi engelliyor). Güven sadece piyasa oranlarından.",
+      "Güven: kaynakların ortalamasından aralarındaki farkın yarısı düşüldü → %73."
      ],
      "src": [
-      "Nesine bülteni (oranlar, 21 Ara 13.10)",
-      "BetExplorer dış piyasa (21 Ara 13.10)"
+      "Nesine bülteni (21 Ara 13.10)",
+      "BetExplorer (21 Ara 13.10)"
      ],
      "res": "pending",
      "score": "",
-     "pf": null,
-     "pl": null
+     "pf": null
     },
     {
-     "id": "trabzon",
-     "code": 3397017,
-     "l": "Türkiye Süper Ligi",
-     "m": "Trabzonspor – Kocaelispor",
-     "t": "20:00",
+     "id": "famal",
+     "code": 3392028,
+     "l": "Portekiz Premier Lig",
+     "m": "Famalicao – Porto",
+     "t": "23:45",
      "mbs": 1,
-     "o": "1,12",
-     "p": "2Y KG Yok (ikinci yarıda iki takım birden gol atmaz)",
-     "pm": 74.1,
-     "px": 73.6,
-     "pr": 73,
-     "xf": "1,36",
+     "o": "1,10",
+     "p": "1,5 Üst (maçta en az 2 gol olur)",
+     "pm": 75.7,
+     "px": 75.5,
+     "pl": 70.2,
+     "pr": 71,
+     "xf": "1,32",
      "alt": [
-      "1,5 Üst 1,07 (piyasa %77,7, dış %77,6)",
-      "Kocaelispor 1,5 Alt 1,09 (piyasa %76,7, dış %76,9)",
-      "Korner 11,5 Alt 1,11 (piyasa %73,3)"
+      "2Y KG Yok 1,05 (güven %76; N %79,0, model %76,1, dış %78,6)",
+      "Korner 11,5 Alt 1,15 (güven %70; N %70,5, model %74,2)",
+      "Korner 7,5 Üst 1,14 (güven %68; N %70,8, model %68,6)"
      ],
      "why": [
-      "Seçim: ikinci yarıda iki takım birden gol atmaz. Olmazsa yatar.",
-      "Piyasa: MS oranları 1,33 / 3,93 / 5,21 (ayıklanmış %62,7 / %21,2 / %16,0).",
-      "Nesine 1,12 → şirket payı ayıklanınca %74,1.",
-      "Dış piyasa (BetExplorer, 2 şirket, pay ayıklanmış; 1X2 ve 2,5 alt/üstten Poisson, beklenen gol 1,93 – 0,91): %73,6, adil oran 1,36.",
-      "Kadro ve sakat listesi bu turda güvenilir bir kaynaktan doğrulanamadı; maç saatinde ilk 11'e bak.",
-      "Güven: Nesine ve dış piyasa ortalaması eksi 1 puan → %73."
+      "Seçim: maçta en az 2 gol olur. Olmazsa yatar.",
+      "Üç kaynak: Nesine 1,10 → %75,7; iddaa·lab modeli %70,2; BetExplorer dış piyasa %75,5 (2 şirket).",
+      "Model: beklenen gol 1,00 – 1,45; en olası skorlar 1-1 (%13,0), 0-1 (%12,1), 1-2 (%9,3), 0-2 (%9,0).",
+      "Form: FC Porto daha formda: 5G 1B 0M, 2.67 puan/maç; FC Famalicao 3G 1B 2M, 1.67. FC Famalicao iç sahadaki son 2 maçında 3.00 puan/maç (2G 0B 0M), FC Porto deplasmandaki 4 maçında 2.50. FC Porto 6 maçtır yenilmiyor (5 galibiyet, 1 beraberlik).",
+      "Lig konumu: Tabloda FC Porto 1. sırada 40 puanla, FC Famalicao 10. sırada 17 puanla; aradaki fark 23 puan, 18 takımlı grupta. Averaj: FC Famalicao -1 (20-21), FC Porto +25 (34-9). Lig maçlarında FC Famalicao maçlarında ortalama 2.9, FC Porto maçlarında 3.1 gol çıkıyor.",
+      "Karşılıklı geçmiş: Son 5 karşılaşmada FC Famalicao 0, FC Porto 2 galibiyet aldı, 3 maç berabere bitti; eşleşmede üstünlük FC Porto tarafında. Son karşılaşma (04.04.2026, Portekiz · Primeira Liga): FC Porto 2-2 FC Famalicao. Bu eşleşmede maç başına 2.8 gol; 4/5 maçta iki taraf da gol buldu.",
+      "Geçmiş benzer oranlı 178 maç (football-data + iddaa arşivi): ev %10,1, beraberlik %16,9, deplasman %73,0; 2,5 Üst %57,3, KG Var %51,7, maç başı 2,91 gol.",
+      "Korner modeli: Famalicao 4,5, Porto 4,9 korner bekleniyor; 9,5 Üst %45,7, 11,5 Alt %74,2.",
+      "Risk (iddaa·lab): Model ile piyasa favori olasılığında %21 ayrışıyor: piyasa modelin görmediği bir bilgiyi (sakatlık, rotasyon) fiyatlıyor olabilir.",
+      "Güven: kaynakların ortalamasından aralarındaki farkın yarısı düşüldü → %71."
      ],
      "src": [
-      "Nesine bülteni (oranlar, 21 Ara 13.10)",
-      "BetExplorer dış piyasa (21 Ara 13.10)"
+      "Nesine bülteni (21 Ara 13.10)",
+      "iddaa·lab modeli ve maç sayfası (21 Ara 12.09 güncel)",
+      "BetExplorer (21 Ara 13.10)"
      ],
      "res": "pending",
      "score": "",
-     "pf": null,
-     "pl": null
+     "pf": null
     }
    ],
-   "odd": "1,24",
-   "conf": 53,
+   "odd": "1,22",
+   "conf": 52,
    "status": "pending",
    "note": "",
    "name": "Kupon 4"
@@ -340,86 +368,88 @@
      "p": "ÇŞ X-2 (Arabi Doha kaybetmez)",
      "pm": 73.7,
      "px": null,
-     "pr": 73,
-     "xf": null,
-     "alt": [
-      "İY 0,5 Üst 1,06 (piyasa %75,3)",
-      "Al Mesaimeer 0,5 Üst 1,10 (piyasa %73,1)",
-      "4,5 Alt 1,10 (piyasa %73,1)"
-     ],
-     "why": [
-      "Seçim: Arabi Doha kaybetmez. Olmazsa yatar.",
-      "Piyasa: MS oranları 3,04 / 3,40 / 1,60 (ayıklanmış %26,4 / %23,6 / %50,1).",
-      "Nesine 1,10 → şirket payı ayıklanınca %73,7.",
-      "Dış piyasa: BetExplorer bu maç için oran vermedi, kontrol edilmedi.",
-      "Kadro ve sakat listesi bu turda güvenilir bir kaynaktan doğrulanamadı; maç saatinde ilk 11'e bak.",
-      "Güven: sadece Nesine, eksi 1 puan → %73."
-     ],
-     "src": [
-      "Nesine bülteni (oranlar, 21 Ara 13.10)",
-      "BetExplorer: bu maç için oran yok"
-     ],
-     "res": "pending",
-     "score": "",
-     "pf": null,
-     "pl": null
-    },
-    {
-     "id": "lusail",
-     "code": 3448825,
-     "l": "Katar QSL Kupası",
-     "m": "Lusail SC – AL Gharrafa",
-     "t": "18:30",
-     "mbs": 2,
-     "o": "1,10",
-     "p": "2Y KG Yok (ikinci yarıda iki takım birden gol atmaz)",
-     "pm": 73.0,
-     "px": null,
+     "pl": null,
      "pr": 72,
      "xf": null,
      "alt": [
-      "İY 2,5 Alt 1,08 (piyasa %74,3)",
-      "İY AL Gharrafa 0,5 Alt 1,11 (piyasa %72,0)",
-      "2,5 Üst 1,14 (piyasa %70,2)"
+      "İY 0,5 Üst 1,06 (güven %73; N %75,3)",
+      "Al Mesaimeer 0,5 Üst 1,10 (güven %71; N %73,1)",
+      "4,5 Alt 1,10 (güven %71; N %73,1)"
      ],
      "why": [
-      "Seçim: ikinci yarıda iki takım birden gol atmaz. Olmazsa yatar.",
-      "Piyasa: Nesine bu maçta MS pazarını şu an açmıyor.",
-      "Nesine 1,10 → şirket payı ayıklanınca %73,0.",
-      "Dış piyasa: BetExplorer bu maç için oran vermedi, kontrol edilmedi.",
-      "Kadro ve sakat listesi bu turda güvenilir bir kaynaktan doğrulanamadı; maç saatinde ilk 11'e bak.",
-      "Güven: sadece Nesine, eksi 1 puan → %72."
+      "Seçim: Arabi Doha kaybetmez. Olmazsa yatar.",
+      "Üç kaynak: Nesine 1,10 → %73,7; iddaa·lab modeli —; BetExplorer dış piyasa —.",
+      "MS oranları 3,04 / 3,40 / 1,60.",
+      "Bu maç iddaa·lab modelinde yok; form ve geçmiş için güvenilir bir açık kaynak bu ortamdan açılmadı (Forebet, FootyStats, SoccerStats ve TotalCorner erişimi engelliyor). Güven sadece piyasa oranlarından.",
+      "Güven: kaynakların ortalamasından aralarındaki farkın yarısı düşüldü, tek kaynak olduğu için 1,5 puan daha → %72."
      ],
      "src": [
-      "Nesine bülteni (oranlar, 21 Ara 13.10)",
-      "BetExplorer: bu maç için oran yok"
+      "Nesine bülteni (21 Ara 13.10)"
      ],
      "res": "pending",
      "score": "",
-     "pf": null,
-     "pl": null
+     "pf": null
+    },
+    {
+     "id": "ittihad",
+     "code": 3392096,
+     "l": "Suudi Arabistan Pro Lig",
+     "m": "AL Ittihad – AL Shabab (Sar)",
+     "t": "20:00",
+     "mbs": 2,
+     "o": "1,12",
+     "p": "İY KG Yok (ilk yarıda iki takım birden gol atmaz)",
+     "pm": 71.5,
+     "px": null,
+     "pl": 74.3,
+     "pr": 71,
+     "xf": null,
+     "alt": [
+      "AL Shabab (Sar) 0,5 Üst 1,06 (güven %75; N %75,2, model %78,2)",
+      "ÇŞ 1-2 1,08 (güven %75; N %75,1, model %76,7)",
+      "İY 0,5 Üst 1,07 (güven %74; N %74,7, model %75,7)"
+     ],
+     "why": [
+      "Seçim: ilk yarıda iki takım birden gol atmaz. Olmazsa yatar.",
+      "Üç kaynak: Nesine 1,12 → %71,5; iddaa·lab modeli %74,3; BetExplorer dış piyasa —.",
+      "Model: beklenen gol 1,69 – 1,52; en olası skorlar 1-1 (%10,5), 2-1 (%8,9), 1-2 (%8,0), 2-2 (%6,9).",
+      "Form: Al Shabab daha formda: 5G 0B 1M, 2.50 puan/maç; Al Ittihad 3G 3B 0M, 2.00. Al Ittihad iç sahadaki son 3 maçında 2.33 puan/maç (2G 1B 0M), Al Shabab deplasmandaki 3 maçında 2.00. Al Ittihad 6 maçtır yenilmiyor (3 galibiyet, 3 beraberlik).",
+      "Lig konumu: Tabloda Al Ittihad 5. sırada 32 puanla, Al Shabab 6. sırada 23 puanla; aradaki fark 9 puan, 18 takımlı grupta. Averaj: Al Ittihad +13 (27-14), Al Shabab +8 (27-19). Lig maçlarında Al Ittihad maçlarında ortalama 2.7, Al Shabab maçlarında 3.1 gol çıkıyor.",
+      "Karşılıklı geçmiş: Son 5 karşılaşmada Al Ittihad 4, Al Shabab 1 galibiyet aldı, beraberlik çıkmadı; eşleşmede üstünlük Al Ittihad tarafında. Son karşılaşma (17.05.2026, Suudi Arabistan · Pro League): Al Shabab 3-2 Al Ittihad. Bu eşleşmede maç başına 4.0 gol; 4/5 maçta iki taraf da gol buldu.",
+      "Geçmiş benzer oranlı 1301 maç (football-data + iddaa arşivi): ev %44,4, beraberlik %25,5, deplasman %30,1; 2,5 Üst %63,7, KG Var %63,6, maç başı 3,12 gol.",
+      "Korner modeli: AL Ittihad 5,9, AL Shabab (Sar) 4,6 korner bekleniyor; 9,5 Üst %57,9, 11,5 Alt %62,9.",
+      "Risk (iddaa·lab): Öne çıkan ek risk yok.",
+      "Güven: kaynakların ortalamasından aralarındaki farkın yarısı düşüldü → %71."
+     ],
+     "src": [
+      "Nesine bülteni (21 Ara 13.10)",
+      "iddaa·lab modeli ve maç sayfası (21 Ara 12.09 güncel)"
+     ],
+     "res": "pending",
+     "score": "",
+     "pf": null
     }
    ],
-   "odd": "1,21",
-   "conf": 53,
+   "odd": "1,23",
+   "conf": 51,
    "status": "pending",
    "note": "",
    "name": "Kupon 5"
   },
   {
-   "id": "d21k6",
-   "name": "Basket Kuponu",
-   "status": "pending",
-   "odd": "1,28",
    "conf": 63,
-   "note": "",
+   "id": "d21k6",
    "items": [
     {
-     "id": "clenyk",
+     "alt": [
+      "MS 1 Minnesota 1,08 × MS 2 Denver 1,09 (ikili 1,18, güven %54)",
+      "Charlotte +6,5 (Hnd 6,5 1) 1,29 (piyasa %62,3)",
+      "MS 1 Miami 1,11 (piyasa %72,0)"
+     ],
      "code": 3401186,
+     "id": "clenyk",
      "l": "NBA",
      "m": "Cleveland – New York",
-     "t": "03:00",
      "mbs": 1,
      "o": "1,28",
      "p": "Hnd (-6,5) 2: New York +6,5",
@@ -427,25 +457,25 @@
      "pr": 63,
      "res": "pending",
      "score": "",
-     "alt": [
-      "MS 1 Minnesota 1,08 × MS 2 Denver 1,09 (ikili 1,18, güven %54)",
-      "Charlotte +6,5 (Hnd 6,5 1) 1,29 (piyasa %62,3)",
-      "MS 1 Miami 1,11 (piyasa %72,0)"
+     "src": [
+      "Nesine basket bülteni (21 Ara 13.10)",
+      "Sakatlık: güncel rapor bulunamadı",
+      "Dış piyasa: kontrol edilmedi"
      ],
+     "t": "03:00",
      "why": [
       "Seçim: New York kazanırsa ya da en fazla 6 farkla yenilirse tutar; Cleveland 7 ve üzeri farkla kazanırsa yatar. Uzatmalar sayılır.",
       "Piyasa: Nesine 1,28 → şirket payı ayıklanınca %62,6.",
       "Maç gece 03.00 (22 Aralık sabahı) oynanıyor.",
       "Sakat listesi: bu maç için güncel rapor bulunamadı; Kasım'daki raporda Karl-Anthony Towns gün gün takipteydi. Oynamadan önce NBA sakatlık raporuna bak.",
       "Güven: piyasa %62,6 → %63. Tekli, MBS 1."
-     ],
-     "src": [
-      "Nesine basket bülteni (21 Ara 13.10)",
-      "Sakatlık: güncel rapor bulunamadı",
-      "Dış piyasa: kontrol edilmedi"
      ]
     }
-   ]
+   ],
+   "name": "Basket Kuponu",
+   "note": "",
+   "odd": "1,28",
+   "status": "pending"
   }
  ]
 }
