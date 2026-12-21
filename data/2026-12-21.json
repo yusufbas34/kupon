@@ -1,0 +1,451 @@
+{
+ "date": "2026-12-21",
+ "n": 1,
+ "attempt": 2,
+ "oddsAt": "Nesine 21 Ara 13.10",
+ "note": "21 Aralık, 2. deneme 1. basamak (Yusuf 18 Aralık'ta sıfırdan başlamak istedi; 19–20 Aralık atlandı). On maç, hepsi MBS 1–2, her kupon iki maçlı oynanabilir. Oranlar 21 Aralık 13.10 Nesine bülteninden; dış piyasa BetExplorer (1-3 şirket, pay ayıklanmış). Katar ve Suudi maçlarında dış oran yok, güven sadece Nesine'den. Güven = Nesine ve dış piyasa ortalaması eksi 1 puan. Geçmiş kontrol: 11-18 Aralık bültenlerindeki %75-80 aralığındaki seçimlerin %80'i tuttu (111 seçim), %70-75 aralığındakilerin %74'ü. Dürüst hatırlatma: en güvenilir kuponun tutma ihtimali %56.",
+ "status": "pending",
+ "coupons": [
+  {
+   "id": "d21k1",
+   "items": [
+    {
+     "id": "bilbao",
+     "code": 3392288,
+     "l": "İspanya La Liga",
+     "m": "Ath Bilbao – Real Betis",
+     "t": "23:00",
+     "mbs": 1,
+     "o": "1,11",
+     "p": "İY KG Yok (ilk yarıda iki takım birden gol atmaz)",
+     "pm": 75.1,
+     "px": 77.2,
+     "pr": 75,
+     "xf": "1,30",
+     "alt": [
+      "4,5 Alt 1,05 (piyasa %79,0, dış %81,2)",
+      "ÇŞ 1-2 1,11 (piyasa %75,0, dış %76,7)",
+      "İY 0,5 Üst 1,13 (piyasa %73,6, dış %73,5)"
+     ],
+     "why": [
+      "Seçim: ilk yarıda iki takım birden gol atmaz. Olmazsa yatar.",
+      "Piyasa: MS oranları 1,72 / 3,33 / 3,13 (ayıklanmış %48,4 / %25,0 / %26,6).",
+      "Nesine 1,11 → şirket payı ayıklanınca %75,1.",
+      "Dış piyasa (BetExplorer, 3 şirket, pay ayıklanmış; 1X2 ve 2,5 alt/üstten Poisson, beklenen gol 1,78 – 1,24): %77,2, adil oran 1,30.",
+      "Kadro ve sakat listesi bu turda güvenilir bir kaynaktan doğrulanamadı; maç saatinde ilk 11'e bak.",
+      "Güven: Nesine ve dış piyasa ortalaması eksi 1 puan → %75."
+     ],
+     "src": [
+      "Nesine bülteni (oranlar, 21 Ara 13.10)",
+      "BetExplorer dış piyasa (21 Ara 13.10)"
+     ],
+     "res": "pending",
+     "score": "",
+     "pf": null,
+     "pl": null
+    },
+    {
+     "id": "famal",
+     "code": 3392028,
+     "l": "Portekiz Premier Lig",
+     "m": "Famalicao – Porto",
+     "t": "23:45",
+     "mbs": 1,
+     "o": "1,10",
+     "p": "1,5 Üst (maçta en az 2 gol olur)",
+     "pm": 75.7,
+     "px": 75.5,
+     "pr": 75,
+     "xf": "1,32",
+     "alt": [
+      "2Y KG Yok 1,05 (piyasa %79,0, dış %78,6)",
+      "İY Famalicao 0,5 Alt 1,12 (piyasa %74,0, dış %74,5)",
+      "Korner 7,5 Üst 1,14 (piyasa %70,8)"
+     ],
+     "why": [
+      "Seçim: maçta en az 2 gol olur. Olmazsa yatar.",
+      "Piyasa: MS oranları 7,87 / 4,41 / 1,18 (ayıklanmış %10,6 / %18,9 / %70,5).",
+      "Nesine 1,10 → şirket payı ayıklanınca %75,7.",
+      "Dış piyasa (BetExplorer, 2 şirket, pay ayıklanmış; 1X2 ve 2,5 alt/üstten Poisson, beklenen gol 0,67 – 2,05): %75,5, adil oran 1,32.",
+      "Kadro ve sakat listesi bu turda güvenilir bir kaynaktan doğrulanamadı; maç saatinde ilk 11'e bak.",
+      "Güven: Nesine ve dış piyasa ortalaması eksi 1 puan → %75."
+     ],
+     "src": [
+      "Nesine bülteni (oranlar, 21 Ara 13.10)",
+      "BetExplorer dış piyasa (21 Ara 13.10)"
+     ],
+     "res": "pending",
+     "score": "",
+     "pf": null,
+     "pl": null
+    }
+   ],
+   "odd": "1,22",
+   "conf": 56,
+   "status": "pending",
+   "note": "",
+   "name": "Kupon 1"
+  },
+  {
+   "id": "d21k2",
+   "items": [
+    {
+     "id": "celta",
+     "code": 3392159,
+     "l": "İspanya 2. Lig",
+     "m": "Celta Vigo B – C. Dep. Eldense",
+     "t": "22:30",
+     "mbs": 1,
+     "o": "1,11",
+     "p": "1,5 Üst (maçta en az 2 gol olur)",
+     "pm": 75.3,
+     "px": 75.0,
+     "pr": 74,
+     "xf": "1,33",
+     "alt": [
+      "İY KG Yok 1,06 (piyasa %78,3, dış %80,1)",
+      "C. Dep. Eldense 0,5 Üst 1,11 (piyasa %74,7, dış %74,3)",
+      "Celta Vigo B 0,5 Üst 1,13 (piyasa %73,6, dış %73,6)"
+     ],
+     "why": [
+      "Seçim: maçta en az 2 gol olur. Olmazsa yatar.",
+      "Piyasa: MS oranları 2,38 / 2,95 / 2,26 (ayıklanmış %35,0 / %28,2 / %36,8).",
+      "Nesine 1,11 → şirket payı ayıklanınca %75,3.",
+      "Dış piyasa (BetExplorer, 2 şirket, pay ayıklanmış; 1X2 ve 2,5 alt/üstten Poisson, beklenen gol 1,33 – 1,36): %75,0, adil oran 1,33.",
+      "Kadro ve sakat listesi bu turda güvenilir bir kaynaktan doğrulanamadı; maç saatinde ilk 11'e bak.",
+      "Güven: Nesine ve dış piyasa ortalaması eksi 1 puan → %74."
+     ],
+     "src": [
+      "Nesine bülteni (oranlar, 21 Ara 13.10)",
+      "BetExplorer dış piyasa (21 Ara 13.10)"
+     ],
+     "res": "pending",
+     "score": "",
+     "pf": null,
+     "pl": null
+    },
+    {
+     "id": "chelsea",
+     "code": 3397016,
+     "l": "İngiltere Premier Lig",
+     "m": "Chelsea – Aston Villa",
+     "t": "23:00",
+     "mbs": 1,
+     "o": "1,12",
+     "p": "ÇŞ 1-2 (maç berabere bitmez)",
+     "pm": 74.8,
+     "px": 76.6,
+     "pr": 75,
+     "xf": "1,31",
+     "alt": [
+      "4,5 Alt 1,07 (piyasa %77,9, dış %80,7)",
+      "İY KG Yok 1,12 (piyasa %74,3, dış %76,6)",
+      "İY 0,5 Üst 1,12 (piyasa %74,2, dış %73,9)"
+     ],
+     "why": [
+      "Seçim: maç berabere bitmez. Olmazsa yatar.",
+      "Piyasa: MS oranları 1,77 / 3,30 / 3,01 (ayıklanmış %47,1 / %25,2 / %27,7).",
+      "Nesine 1,12 → şirket payı ayıklanınca %74,8.",
+      "Dış piyasa (BetExplorer, 3 şirket, pay ayıklanmış; 1X2 ve 2,5 alt/üstten Poisson, beklenen gol 1,75 – 1,30): %76,6, adil oran 1,31.",
+      "Kadro ve sakat listesi bu turda güvenilir bir kaynaktan doğrulanamadı; maç saatinde ilk 11'e bak.",
+      "Güven: Nesine ve dış piyasa ortalaması eksi 1 puan → %75."
+     ],
+     "src": [
+      "Nesine bülteni (oranlar, 21 Ara 13.10)",
+      "BetExplorer dış piyasa (21 Ara 13.10)"
+     ],
+     "res": "pending",
+     "score": "",
+     "pf": null,
+     "pl": null
+    }
+   ],
+   "odd": "1,24",
+   "conf": 55,
+   "status": "pending",
+   "note": "",
+   "name": "Kupon 2"
+  },
+  {
+   "id": "d21k3",
+   "items": [
+    {
+     "id": "hamkam",
+     "code": 3472012,
+     "l": "Norveç Eliteserien, Düş./Yük.",
+     "m": "Hamkam – Kongsvinger",
+     "t": "20:00",
+     "mbs": 2,
+     "o": "1,11",
+     "p": "4,5 Alt (maçta en fazla 4 gol olur)",
+     "pm": 74.9,
+     "px": 75.9,
+     "pr": 74,
+     "xf": "1,32",
+     "alt": [
+      "ÇŞ 1-X 1,05 (piyasa %79,5, dış %79,7)",
+      "İY 0,5 Üst 1,09 (piyasa %76,4, dış %76,8)",
+      "İY KG Yok 1,12 (piyasa %74,0, dış %75,3)"
+     ],
+     "why": [
+      "Seçim: maçta en fazla 4 gol olur. Olmazsa yatar.",
+      "Piyasa: MS oranları 1,44 / 3,82 / 4,06 (ayıklanmış %57,7 / %21,8 / %20,5).",
+      "Nesine 1,11 → şirket payı ayıklanınca %74,9.",
+      "Dış piyasa (BetExplorer, 1 şirket, pay ayıklanmış; 1X2 ve 2,5 alt/üstten Poisson, beklenen gol 2,14 – 1,18): %75,9, adil oran 1,32.",
+      "Kadro ve sakat listesi bu turda güvenilir bir kaynaktan doğrulanamadı; maç saatinde ilk 11'e bak.",
+      "Güven: Nesine ve dış piyasa ortalaması eksi 1 puan → %74."
+     ],
+     "src": [
+      "Nesine bülteni (oranlar, 21 Ara 13.10)",
+      "BetExplorer dış piyasa (21 Ara 13.10)"
+     ],
+     "res": "pending",
+     "score": "",
+     "pf": null,
+     "pl": null
+    },
+    {
+     "id": "rioave",
+     "code": 3392024,
+     "l": "Portekiz Premier Lig",
+     "m": "Rio Ave – Benfica",
+     "t": "21:45",
+     "mbs": 1,
+     "o": "1,11",
+     "p": "2,5 Üst (maçta en az 3 gol olur)",
+     "pm": 74.9,
+     "px": 75.4,
+     "pr": 74,
+     "xf": "1,33",
+     "alt": [
+      "5,5 Alt 1,06 (piyasa %78,3, dış %79,3)",
+      "Benfica 4,5 Alt 1,11 (piyasa %74,8, dış %77,2)",
+      "İY Rio Ave 0,5 Alt 1,11 (piyasa %75,2, dış %73,5)"
+     ],
+     "why": [
+      "Seçim: maçta en az 3 gol olur. Olmazsa yatar.",
+      "Piyasa: Nesine bu maçta MS pazarını şu an açmıyor.",
+      "Nesine 1,11 → şirket payı ayıklanınca %74,9.",
+      "Dış piyasa (BetExplorer, 2 şirket, pay ayıklanmış; 1X2 ve 2,5 alt/üstten Poisson, beklenen gol 0,70 – 3,25): %75,4, adil oran 1,33.",
+      "Kadro ve sakat listesi bu turda güvenilir bir kaynaktan doğrulanamadı; maç saatinde ilk 11'e bak.",
+      "Güven: Nesine ve dış piyasa ortalaması eksi 1 puan → %74."
+     ],
+     "src": [
+      "Nesine bülteni (oranlar, 21 Ara 13.10)",
+      "BetExplorer dış piyasa (21 Ara 13.10)"
+     ],
+     "res": "pending",
+     "score": "",
+     "pf": null,
+     "pl": null
+    }
+   ],
+   "odd": "1,23",
+   "conf": 55,
+   "status": "pending",
+   "note": "",
+   "name": "Kupon 3"
+  },
+  {
+   "id": "d21k4",
+   "items": [
+    {
+     "id": "manisa",
+     "code": 3392710,
+     "l": "Türkiye 1. Lig",
+     "m": "Manisa FK – Sarıyer",
+     "t": "20:00",
+     "mbs": 1,
+     "o": "1,11",
+     "p": "ÇŞ 1-2 (maç berabere bitmez)",
+     "pm": 73.2,
+     "px": 74.6,
+     "pr": 73,
+     "xf": "1,34",
+     "alt": [
+      "1,5 Üst 1,10 (piyasa %73,0, dış %73,8)",
+      "2Y KG Yok 1,11 (piyasa %72,4, dış %73,6)",
+      "3,5 Alt 1,14 (piyasa %70,2, dış %72,9)"
+     ],
+     "why": [
+      "Seçim: maç berabere bitmez. Olmazsa yatar.",
+      "Piyasa: MS oranları 1,70 / 2,99 / 3,09 (ayıklanmış %47,2 / %26,8 / %26,0).",
+      "Nesine 1,11 → şirket payı ayıklanınca %73,2.",
+      "Dış piyasa (BetExplorer, 2 şirket, pay ayıklanmış; 1X2 ve 2,5 alt/üstten Poisson, beklenen gol 1,54 – 1,09): %74,6, adil oran 1,34.",
+      "Kadro ve sakat listesi bu turda güvenilir bir kaynaktan doğrulanamadı; maç saatinde ilk 11'e bak.",
+      "Güven: Nesine ve dış piyasa ortalaması eksi 1 puan → %73."
+     ],
+     "src": [
+      "Nesine bülteni (oranlar, 21 Ara 13.10)",
+      "BetExplorer dış piyasa (21 Ara 13.10)"
+     ],
+     "res": "pending",
+     "score": "",
+     "pf": null,
+     "pl": null
+    },
+    {
+     "id": "trabzon",
+     "code": 3397017,
+     "l": "Türkiye Süper Ligi",
+     "m": "Trabzonspor – Kocaelispor",
+     "t": "20:00",
+     "mbs": 1,
+     "o": "1,12",
+     "p": "2Y KG Yok (ikinci yarıda iki takım birden gol atmaz)",
+     "pm": 74.1,
+     "px": 73.6,
+     "pr": 73,
+     "xf": "1,36",
+     "alt": [
+      "1,5 Üst 1,07 (piyasa %77,7, dış %77,6)",
+      "Kocaelispor 1,5 Alt 1,09 (piyasa %76,7, dış %76,9)",
+      "Korner 11,5 Alt 1,11 (piyasa %73,3)"
+     ],
+     "why": [
+      "Seçim: ikinci yarıda iki takım birden gol atmaz. Olmazsa yatar.",
+      "Piyasa: MS oranları 1,33 / 3,93 / 5,21 (ayıklanmış %62,7 / %21,2 / %16,0).",
+      "Nesine 1,12 → şirket payı ayıklanınca %74,1.",
+      "Dış piyasa (BetExplorer, 2 şirket, pay ayıklanmış; 1X2 ve 2,5 alt/üstten Poisson, beklenen gol 1,93 – 0,91): %73,6, adil oran 1,36.",
+      "Kadro ve sakat listesi bu turda güvenilir bir kaynaktan doğrulanamadı; maç saatinde ilk 11'e bak.",
+      "Güven: Nesine ve dış piyasa ortalaması eksi 1 puan → %73."
+     ],
+     "src": [
+      "Nesine bülteni (oranlar, 21 Ara 13.10)",
+      "BetExplorer dış piyasa (21 Ara 13.10)"
+     ],
+     "res": "pending",
+     "score": "",
+     "pf": null,
+     "pl": null
+    }
+   ],
+   "odd": "1,24",
+   "conf": 53,
+   "status": "pending",
+   "note": "",
+   "name": "Kupon 4"
+  },
+  {
+   "id": "d21k5",
+   "items": [
+    {
+     "id": "mesa",
+     "code": 3448829,
+     "l": "Katar QSL Kupası",
+     "m": "Al Mesaimeer – Arabi Doha",
+     "t": "18:30",
+     "mbs": 2,
+     "o": "1,10",
+     "p": "ÇŞ X-2 (Arabi Doha kaybetmez)",
+     "pm": 73.7,
+     "px": null,
+     "pr": 73,
+     "xf": null,
+     "alt": [
+      "İY 0,5 Üst 1,06 (piyasa %75,3)",
+      "Al Mesaimeer 0,5 Üst 1,10 (piyasa %73,1)",
+      "4,5 Alt 1,10 (piyasa %73,1)"
+     ],
+     "why": [
+      "Seçim: Arabi Doha kaybetmez. Olmazsa yatar.",
+      "Piyasa: MS oranları 3,04 / 3,40 / 1,60 (ayıklanmış %26,4 / %23,6 / %50,1).",
+      "Nesine 1,10 → şirket payı ayıklanınca %73,7.",
+      "Dış piyasa: BetExplorer bu maç için oran vermedi, kontrol edilmedi.",
+      "Kadro ve sakat listesi bu turda güvenilir bir kaynaktan doğrulanamadı; maç saatinde ilk 11'e bak.",
+      "Güven: sadece Nesine, eksi 1 puan → %73."
+     ],
+     "src": [
+      "Nesine bülteni (oranlar, 21 Ara 13.10)",
+      "BetExplorer: bu maç için oran yok"
+     ],
+     "res": "pending",
+     "score": "",
+     "pf": null,
+     "pl": null
+    },
+    {
+     "id": "lusail",
+     "code": 3448825,
+     "l": "Katar QSL Kupası",
+     "m": "Lusail SC – AL Gharrafa",
+     "t": "18:30",
+     "mbs": 2,
+     "o": "1,10",
+     "p": "2Y KG Yok (ikinci yarıda iki takım birden gol atmaz)",
+     "pm": 73.0,
+     "px": null,
+     "pr": 72,
+     "xf": null,
+     "alt": [
+      "İY 2,5 Alt 1,08 (piyasa %74,3)",
+      "İY AL Gharrafa 0,5 Alt 1,11 (piyasa %72,0)",
+      "2,5 Üst 1,14 (piyasa %70,2)"
+     ],
+     "why": [
+      "Seçim: ikinci yarıda iki takım birden gol atmaz. Olmazsa yatar.",
+      "Piyasa: Nesine bu maçta MS pazarını şu an açmıyor.",
+      "Nesine 1,10 → şirket payı ayıklanınca %73,0.",
+      "Dış piyasa: BetExplorer bu maç için oran vermedi, kontrol edilmedi.",
+      "Kadro ve sakat listesi bu turda güvenilir bir kaynaktan doğrulanamadı; maç saatinde ilk 11'e bak.",
+      "Güven: sadece Nesine, eksi 1 puan → %72."
+     ],
+     "src": [
+      "Nesine bülteni (oranlar, 21 Ara 13.10)",
+      "BetExplorer: bu maç için oran yok"
+     ],
+     "res": "pending",
+     "score": "",
+     "pf": null,
+     "pl": null
+    }
+   ],
+   "odd": "1,21",
+   "conf": 53,
+   "status": "pending",
+   "note": "",
+   "name": "Kupon 5"
+  },
+  {
+   "id": "d21k6",
+   "name": "Basket Kuponu",
+   "status": "pending",
+   "odd": "1,28",
+   "conf": 63,
+   "note": "",
+   "items": [
+    {
+     "id": "clenyk",
+     "code": 3401186,
+     "l": "NBA",
+     "m": "Cleveland – New York",
+     "t": "03:00",
+     "mbs": 1,
+     "o": "1,28",
+     "p": "Hnd (-6,5) 2: New York +6,5",
+     "pm": 62.6,
+     "pr": 63,
+     "res": "pending",
+     "score": "",
+     "alt": [
+      "MS 1 Minnesota 1,08 × MS 2 Denver 1,09 (ikili 1,18, güven %54)",
+      "Charlotte +6,5 (Hnd 6,5 1) 1,29 (piyasa %62,3)",
+      "MS 1 Miami 1,11 (piyasa %72,0)"
+     ],
+     "why": [
+      "Seçim: New York kazanırsa ya da en fazla 6 farkla yenilirse tutar; Cleveland 7 ve üzeri farkla kazanırsa yatar. Uzatmalar sayılır.",
+      "Piyasa: Nesine 1,28 → şirket payı ayıklanınca %62,6.",
+      "Maç gece 03.00 (22 Aralık sabahı) oynanıyor.",
+      "Sakat listesi: bu maç için güncel rapor bulunamadı; Kasım'daki raporda Karl-Anthony Towns gün gün takipteydi. Oynamadan önce NBA sakatlık raporuna bak.",
+      "Güven: piyasa %62,6 → %63. Tekli, MBS 1."
+     ],
+     "src": [
+      "Nesine basket bülteni (21 Ara 13.10)",
+      "Sakatlık: güncel rapor bulunamadı",
+      "Dış piyasa: kontrol edilmedi"
+     ]
+    }
+   ]
+  }
+ ]
+}
