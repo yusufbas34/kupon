@@ -25,7 +25,14 @@ else:
     report["calls"]["leagues"] = st
     report["leagues"] = [{"id": l.get("id"), "name": l.get("name")} for l in (leagues.get("data") or [])] or leagues.get("error")
     for d in (today, today + datetime.timedelta(days=1)):
-        st, fx = get(f"/football/fixtures/date/{d.isoformat()}", {"include": "participants;league;scores;statistics;xGFixture;predictions", "per_page": 50})
+        inc = ["participants", "league", "scores", "statistics", "predictions", "odds", "xGFixture"]
+        while True:
+            st, fx = get(f"/football/fixtures/date/{d.isoformat()}", {"include": ";".join(inc), "per_page": 50})
+            msg = str(fx.get("error", ""))
+            bad = [i for i in inc if st == 403 and f"'{i.lower()}'" in msg.lower()]
+            if not bad: break
+            inc = [i for i in inc if i not in bad]
+            report.setdefault("dropped_includes", []).extend(bad)
         report["calls"][f"fixtures_{d}"] = st
         json.dump(fx, open(f"{out_dir}/fixtures_{d}.json", "w"), ensure_ascii=False)
         report[f"fixtures_{d}_count"] = len(fx.get("data") or []) if isinstance(fx.get("data"), list) else fx.get("error")
