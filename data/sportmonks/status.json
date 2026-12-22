@@ -1,0 +1,37 @@
+{
+ "generated": "2026-12-23T00:29:26.656485+03:00",
+ "token_present": true,
+ "calls": {
+  "leagues": 200,
+  "fixtures_2026-12-23": 403,
+  "fixtures_2026-12-24": 403
+ },
+ "leagues": [
+  {
+   "id": 8,
+   "name": "Premier League"
+  },
+  {
+   "id": 82,
+   "name": "Bundesliga"
+  },
+  {
+   "id": 271,
+   "name": "Superliga"
+  },
+  {
+   "id": 501,
+   "name": "Premiership"
+  },
+  {
+   "id": 513,
+   "name": "Premiership Play-Offs"
+  },
+  {
+   "id": 1659,
+   "name": "Superliga Play-offs"
+  }
+ ],
+ "fixtures_2026-12-23_count": "You do not have access to the 'xgfixture' include",
+ "fixtures_2026-12-24_count": "You do not have access to the 'xgfixture' include"
+}
