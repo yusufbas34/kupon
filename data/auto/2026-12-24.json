@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "oddsAt": "24 Ara 00.40 (Nesine)",
+ "oddsAt": "24 Ara 00.48 (Nesine)",
  "note": "En güvenilir kupon %54,8; art arda 5 basamak ≈ %4,9. Bugün 5 yerine 4 kupon var: kalan maçlar güven ya da MBS kuralına takıldı.",
  "coupons": [
   {
@@ -40,7 +40,7 @@
       "Güven: %75,2 piyasa − 1 puan (model yok) → %74."
      ],
      "src": [
-      "Nesine bülteni (24 Ara 00.40)",
+      "Nesine bülteni (24 Ara 00.48)",
       "iddaa·lab: bu maç yok",
       "Kendi maç arşivimiz (Nesine skorları): 0 + 0 maç",
       "Dış piyasa ve kadro: kontrol edilmedi"
@@ -102,7 +102,7 @@
       "Güven: %75,1 piyasa − 1 puan (model yok) → %74."
      ],
      "src": [
-      "Nesine bülteni (24 Ara 00.40)",
+      "Nesine bülteni (24 Ara 00.48)",
       "iddaa·lab: bu maç yok",
       "Kendi maç arşivimiz (Nesine skorları): 0 + 0 maç",
       "Dış piyasa ve kadro: kontrol edilmedi"
@@ -166,7 +166,7 @@
       "Güven: %75,2 piyasa − 1 puan (model yok) → %74."
      ],
      "src": [
-      "Nesine bülteni (24 Ara 00.40)",
+      "Nesine bülteni (24 Ara 00.48)",
       "iddaa·lab: bu maç yok",
       "Kendi maç arşivimiz (Nesine skorları): 0 + 0 maç",
       "Dış piyasa ve kadro: kontrol edilmedi"
@@ -231,7 +231,7 @@
       "Güven: %75,5 piyasa − 1 puan (model yok) → %74."
      ],
      "src": [
-      "Nesine bülteni (24 Ara 00.40)",
+      "Nesine bülteni (24 Ara 00.48)",
       "iddaa·lab: bu maç yok",
       "Kendi maç arşivimiz (Nesine skorları): 0 + 0 maç",
       "Dış piyasa ve kadro: kontrol edilmedi"
@@ -317,7 +317,7 @@
       "Güven: %74,7 piyasa − 1 puan (model yok) → %73."
      ],
      "src": [
-      "Nesine bülteni (24 Ara 00.40)",
+      "Nesine bülteni (24 Ara 00.48)",
       "iddaa·lab: bu maç yok",
       "Kendi maç arşivimiz (Nesine skorları): 0 + 0 maç",
       "Dış piyasa ve kadro: kontrol edilmedi"
@@ -402,13 +402,32 @@
       "Güven: %74,3 piyasa − 1 puan (model yok) → %73."
      ],
      "src": [
-      "Nesine bülteni (24 Ara 00.40)",
+      "Nesine bülteni (24 Ara 00.48)",
       "iddaa·lab: bu maç yok",
-      "Kendi maç arşivimiz (Nesine skorları): 0 + 0 maç",
+      "Kendi maç arşivimiz (Nesine skorları): 2 + 0 maç",
       "Dış piyasa ve kadro: kontrol edilmedi"
      ],
      "form": {
-      "h": null,
+      "h": {
+       "team": "AL Ittihad",
+       "side": "maç",
+       "last": [
+        {
+         "r": "B",
+         "d": "2026-12-21",
+         "opp": "AL Shabab (Sar) (İ)",
+         "ft": "4-4",
+         "ht": "2-3"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-15",
+         "opp": "Alqana (D)",
+         "ft": "2-0",
+         "ht": "1-0"
+        }
+       ]
+      },
       "a": null
      },
      "_s": [
@@ -484,14 +503,26 @@
       "Güven: %72,3 piyasa − 1 puan (model yok) → %71."
      ],
      "src": [
-      "Nesine bülteni (24 Ara 00.40)",
+      "Nesine bülteni (24 Ara 00.48)",
       "iddaa·lab: bu maç yok",
-      "Kendi maç arşivimiz (Nesine skorları): 0 + 0 maç",
+      "Kendi maç arşivimiz (Nesine skorları): 0 + 1 maç",
       "Dış piyasa ve kadro: kontrol edilmedi"
      ],
      "form": {
       "h": null,
-      "a": null
+      "a": {
+       "team": "Modern Sport Club",
+       "side": "maç",
+       "last": [
+        {
+         "r": "G",
+         "d": "2026-12-16",
+         "opp": "Al Mokawloon (D)",
+         "ft": "3-1",
+         "ht": "0-1"
+        }
+       ]
+      }
      },
      "_s": [
       {
@@ -536,7 +567,7 @@
       "Güven: %72,1 piyasa − 1 puan (model yok) → %71."
      ],
      "src": [
-      "Nesine bülteni (24 Ara 00.40)",
+      "Nesine bülteni (24 Ara 00.48)",
       "iddaa·lab: bu maç yok",
       "Kendi maç arşivimiz (Nesine skorları): 0 + 0 maç",
       "Dış piyasa ve kadro: kontrol edilmedi"
@@ -593,7 +624,7 @@
       "LA Lakers – Denver: Hnd (-7,5) 2: Denver +7,5 1,29 (%61)"
      ],
      "src": [
-      "Nesine basket bülteni (24 Ara 00.40)",
+      "Nesine basket bülteni (24 Ara 00.48)",
       "Sakatlık listesi: kontrol edilmedi"
      ],
      "why": [
