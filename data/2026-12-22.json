@@ -1,0 +1,434 @@
+{
+ "date": "2026-12-22",
+ "n": 1,
+ "attempt": 2,
+ "oddsAt": "Nesine 22 Ara 14.48 · istatistik.nesine.com",
+ "note": "22 Aralık, 2. deneme 1. basamak (21 Aralık oynanmadı). Oranlar Nesine bülteninden (22 Ara 14.48), pay ayıklanmış. Form, rekabet ve sakat listeleri Nesine İstatistik (Sportradar/Broadage) sayfalarından: Inter–Lazio, Sporting–Estoril, Kasımpaşa, Başakşehir ve Mansfield için alındı; diğer 5 maçta güven sadece piyasaya dayalı. xG/PPDA: Understat, FotMob ve iddaa·lab bu ortamdan açılmadı, bu yüzden yazılmadı. Dürüst hatırlatma: en güvenilir kuponun tutma ihtimali ~%55. SONUÇ (23 Ara sabahı; Nesine canlı skor servisine bu ortamdan erişilemedi, skorlar Sky Sport Italia/DAZN, EFL/BBC ve Flashscore'dan): Kupon 2, 3 ve 5 tuttu; Kupon 1 (Inter 1-2 Lazio) ve Kupon 4 (Mansfield 1-1 Leyton Orient) yattı. Sporting–Estoril 3-1 bitti, 2,5 Üst tuttu. Hiçbir kupon oynanmadığı için basamak geçildi (skipped); merdiven 1. basamakta kalıyor.",
+ "status": "skipped",
+ "coupons": [
+  {
+   "conf": 55,
+   "id": "d22k1",
+   "items": [
+    {
+     "alt": [
+      "ÇŞ 1-2 1,09 (piyasa %77,1)",
+      "KG Var 1,32 (%63,1)",
+      "2,5 Üst 1,29 (%64,5)"
+     ],
+     "code": 3400700,
+     "id": "interlazio",
+     "l": "İtalya Süper Kupası",
+     "m": "Inter – Lazio",
+     "mbs": 1,
+     "o": "1,08",
+     "p": "ÇŞ 1-X (Lazio kazanamaz)",
+     "pf": null,
+     "pl": null,
+     "pm": 77.7,
+     "pr": 75,
+     "px": null,
+     "res": "lost",
+     "score": "İY 0-1, MS 1-2 (Lazio kazandı)",
+     "src": [
+      "Nesine bülteni (22 Ara 14.48)",
+      "Nesine İstatistik (Sportradar) maç sayfası (son 6 maç, rekabet, sakat listesi)"
+     ],
+     "t": "23:00",
+     "why": [
+      "Seçim: Lazio 90 dakikada kazanamaz. 90 dakika berabere biterse de tutar (uzatma/penaltı sayılmaz).",
+      "Piyasa: MS 1,52 / 3,64 / 3,73 → pay ayıklanınca Inter %54,8, beraberlik %22,9, Lazio %22,3 → 1-X %77,7.",
+      "Inter son 6: Lecce 1-5 G · Torino 3-3 B · Dortmund 2-1 M (ŞL) · Frosinone 4-4 B · Genoa 1-0 G (kupa) · Genoa 4-0 G. Hücum çok güçlü (6 maçta 18 gol) ama savunma son 4 maçta 10 gol yedi.",
+      "Lazio son 6: Frosinone 2-6 G · Roma 2-1 G · Atalanta 2-2 B · Torino 1-2 G · Lecce 3-0 G · Napoli 1-1 B → 6 maçtır yenilmiyor, 16 gol attı.",
+      "Rekabet: son 6 karşılaşmada Inter 5 galibiyet 1 beraberlik, Lazio hiç kazanamadı; Lazio bu maçlarda toplam 2 gol attı.",
+      "Sakat/cezalı: Inter'de Carlos Augusto yok; Zielinski, Çalhanoğlu ve Diouf şüpheli. Lazio'da kaleci Furlanetto ve Sutalo yok; Doekhi, Pedraza, Dele-Bashiru şüpheli.",
+      "Risk: Lazio formda ve Inter savunması gol yiyor; Inter'in orta saha eksikleri oynarsa tablo değişebilir. Tek maçlık final, temkinli başlayabilir.",
+      "xG/PPDA: bu oturumda Understat/FotMob verisi çekilemedi; değerlendirme skor ve form verisine dayalı.",
+      "Güven: piyasa %77,7, form Lazio lehine olduğu için 2,5 puan düşüldü → %75."
+     ],
+     "xf": null
+    },
+    {
+     "alt": [
+      "3,5 Alt 1,19 (%67,2)",
+      "KG Var 1,43"
+     ],
+     "code": 3430248,
+     "id": "nottsblack",
+     "l": "İngiltere Trophy Kupası",
+     "m": "Notts County – Blackpool",
+     "mbs": 3,
+     "o": "1,06",
+     "p": "1,5 Üst (maçta en az 2 gol)",
+     "pf": null,
+     "pl": null,
+     "pm": 75.4,
+     "pr": 73,
+     "px": null,
+     "res": "won",
+     "score": "90 dk 2-2, penaltılar",
+     "src": [
+      "Nesine bülteni (22 Ara 14.48)"
+     ],
+     "t": "22:00",
+     "why": [
+      "Seçim: maçta en az 2 gol olur.",
+      "Piyasa: 1,5 Alt 3,25 / Üst 1,06 → %75,4. 3,5 Alt 1,19 (%67,2), KG Var 1,43.",
+      "Trophy son 32 turu, iki takım da kadro rotasyonuna gidebilir; kupada maçlar genelde açık oynanıyor.",
+      "Form/xG: bu maç için son 5 maç verisi bu oturumda çekilemedi (Nesine İstatistik sayfası bütçe nedeniyle açılmadı). Güven piyasaya dayalı.",
+      "Risk: rotasyonlu kadrolarla kilitli bir 1-0/0-0.",
+      "Güven: tek kaynak (piyasa) → %73."
+     ],
+     "xf": null
+    }
+   ],
+   "name": "Kupon 1",
+   "note": "",
+   "odd": "1,14",
+   "status": "lost"
+  },
+  {
+   "conf": 53,
+   "id": "d22k2",
+   "items": [
+    {
+     "alt": [
+      "2,5 Üst 1,35 (%59,3)",
+      "KG Var 1,38"
+     ],
+     "code": 3430252,
+     "id": "barnetleic",
+     "l": "İngiltere Trophy Kupası",
+     "m": "Barnet – Leicester City",
+     "mbs": 3,
+     "o": "1,05",
+     "p": "ÇŞ 1-2 (maç berabere bitmez)",
+     "pf": null,
+     "pl": null,
+     "pm": 76.4,
+     "pr": 73,
+     "px": null,
+     "res": "won",
+     "score": "1-5",
+     "src": [
+      "Nesine bülteni (22 Ara 14.48)"
+     ],
+     "t": "22:00",
+     "why": [
+      "Seçim: 90 dakika berabere bitmez. 90'da beraberlikte maç penaltıya gider ve seçim yatar.",
+      "Piyasa: MS 4,08 / 3,40 / 1,41 → Leicester %56,8, beraberlik %23,6 → 1-2 %76,4.",
+      "Form verisi bu maç için çekilemedi; güven piyasaya dayalı. Trophy'de beraberliğin penaltıya gitmesi takımları 90'da risk almaya da itebiliyor.",
+      "Risk: Leicester'ın genç/rotasyonlu kadroyla gelmesi.",
+      "Güven: tek kaynak → %73."
+     ],
+     "xf": null
+    },
+    {
+     "alt": [
+      "2,5 Üst 1,35 (%59,6)",
+      "KG Var 1,36 (%58,9)"
+     ],
+     "code": 3452267,
+     "id": "bskbursa",
+     "l": "Türkiye Kupası",
+     "m": "Başakşehir – Bursaspor",
+     "mbs": 1,
+     "o": "1,06",
+     "p": "ÇŞ 1-2 (maç berabere bitmez)",
+     "pf": null,
+     "pl": null,
+     "pm": 76.5,
+     "pr": 72,
+     "px": null,
+     "res": "won",
+     "score": "2-0",
+     "src": [
+      "Nesine bülteni (22 Ara 14.48)",
+      "Nesine İstatistik (Sportradar) maç sayfası (son 6 maç)"
+     ],
+     "t": "18:30",
+     "why": [
+      "Seçim: 90 dakika berabere bitmez.",
+      "Piyasa: MS 1,47 / 3,42 / 3,67 → Başakşehir %54,6, X %23,5, Bursa %21,9 → 1-2 %76,5.",
+      "Başakşehir son 6: Erzurum 1-1 B · Rizespor 2-0 M · Fenerbahçe 2-2 B · Eyüp 1-5 G · Çorum 4-2 G · Göztepe 1-2 G. Son 3 maçta galibiyet yok.",
+      "Bursaspor (1. Lig) son 6: Ümraniye 2-0 G · Sarıyer 0-2 G · Boluspor 4-1 G · Silivri 2-7 G (kupa) · Vanspor 1-1 B · Sivas 2-0 G → 6 maçtır yenilmiyor, 17 gol attı 4 yedi.",
+      "Gol tablosu: iki takımın son 12 maçında maç başı 3,3 gol; beraberlikler 1-1/2-2 gibi gollü geldi. 1,5 Üst bültende kapalı (oran çok düşük).",
+      "Risk: formdaki Bursaspor beraberliği zorlayabilir; Başakşehir son 2 beraberliği evinde aldı.",
+      "Güven: piyasa %76,5, form riski için 4,5 puan düşüldü → %72."
+     ],
+     "xf": null
+    }
+   ],
+   "name": "Kupon 2",
+   "note": "",
+   "odd": "1,11",
+   "status": "won"
+  },
+  {
+   "conf": 51,
+   "id": "d22k3",
+   "items": [
+    {
+     "alt": [
+      "KG Yok 1,22 (%65,8)"
+     ],
+     "code": 3468363,
+     "id": "espzarzis",
+     "l": "Tunus 1. Lig",
+     "m": "Esperance – ES Zarzis",
+     "mbs": 3,
+     "o": "1,09",
+     "p": "MS 1 (Esperance kazanır)",
+     "pf": null,
+     "pl": null,
+     "pm": 73.7,
+     "pr": 72,
+     "px": null,
+     "res": "won",
+     "score": "3-0",
+     "src": [
+      "Nesine bülteni (22 Ara 14.48)"
+     ],
+     "t": "16:00",
+     "why": [
+      "Seçim: Esperance kazanır.",
+      "Piyasa: MS 1,09 / 4,46 / 9,65 → %73,7. Handikap (0:2) 2,85 — yani 2+ farkla kazanma ihtimali %35 civarı.",
+      "Esperance ligin en güçlü kadrosu; Zarzis alt sıraların takımı. 2,5 Alt 1,52 ve KG Yok 1,22 → piyasa az gollü, tek taraflı bir maç bekliyor.",
+      "Form verisi bu oturumda çekilemedi; güven piyasaya dayalı.",
+      "Risk: düşük tempolu 0-0 / 1-1.",
+      "Güven: %72."
+     ],
+     "xf": null
+    },
+    {
+     "alt": [
+      "Handikap (0:2) 1 — 2,35",
+      "KG Var 1,59"
+     ],
+     "code": 3452282,
+     "id": "kasmalatya",
+     "l": "Türkiye Kupası",
+     "m": "Kasımpaşa – Malatya Yeşilyurt",
+     "mbs": 1,
+     "o": "1,09",
+     "p": "MS 1 (Kasımpaşa kazanır)",
+     "pf": null,
+     "pl": null,
+     "pm": 73.6,
+     "pr": 71,
+     "px": null,
+     "res": "won",
+     "score": "5-3",
+     "src": [
+      "Nesine bülteni (22 Ara 14.48)",
+      "Nesine İstatistik (Sportradar) maç sayfası (son 6 maç)"
+     ],
+     "t": "16:30",
+     "why": [
+      "Seçim: Kasımpaşa 90 dakikada kazanır.",
+      "Piyasa: MS 1,09 / 4,93 / 7,87 → %73,6.",
+      "Kasımpaşa son 6: Fenerbahçe 0-0 B · Erzurum 0-1 G · Göztepe 1-1 B · Bitlis 0-3 G (kupa) · Rizespor 3-2 M · Alanyaspor 2-1 G. Süper Lig'de son 3 maçta yenilgi yok ama 3 maçta 2 gol attı.",
+      "Malatya Yeşilyurt (3. Lig) son 6: Yeni Mersin 1-0 G · Erciyes 2-2 B · Mazıdağı 1-0 M · Batman 1-2 G (kupa) · Ağrı 4-3 G · Karaköprü 0-3 G → formda, 6 maçta 11 gol attı.",
+      "Risk: kupada rotasyon ve Kasımpaşa'nın son haftalardaki düşük gol üretimi; 90'da beraberlik seçim için kayıp.",
+      "Güven: %73,6, rotasyon riski için düşüldü → %71."
+     ],
+     "xf": null
+    }
+   ],
+   "name": "Kupon 3",
+   "note": "",
+   "odd": "1,19",
+   "status": "won"
+  },
+  {
+   "conf": 50,
+   "id": "d22k4",
+   "items": [
+    {
+     "alt": [
+      "KG Var 1,32 (%60,7)",
+      "ÇŞ 1-X 1,11"
+     ],
+     "code": 3464391,
+     "id": "mansorient",
+     "l": "İngiltere 1. Lig",
+     "m": "Mansfield – Leyton Orient",
+     "mbs": 2,
+     "o": "1,10",
+     "p": "ÇŞ 1-2 (maç berabere bitmez)",
+     "pf": null,
+     "pl": null,
+     "pm": 73.9,
+     "pr": 71,
+     "px": null,
+     "res": "lost",
+     "score": "İY 1-0, MS 1-1",
+     "src": [
+      "Nesine bülteni (22 Ara 14.48)",
+      "Nesine İstatistik (Broadage) rekabet analizi"
+     ],
+     "t": "22:45",
+     "why": [
+      "Seçim: maç berabere bitmez.",
+      "Piyasa: MS 1,73 / 3,07 / 2,90 → X %26,1 → 1-2 %73,9.",
+      "Rekabet (son 5): Orient 0-0 Mansfield (Nis 2026) · Mansfield 4-1 Orient (Ağu 2025) · Mansfield 2-3 Orient · Orient 3-0 Mansfield · Mansfield 1-2 Orient → 5 maçta 1 beraberlik.",
+      "Aralarındaki maçlarda ilk golü atan Orient 10 maçın 9'unu kazandı; ikinci yarıda daha çok gol var (21'e 29).",
+      "Risk: 2,5 Alt 1,93 ve 3,5 Alt 1,30 → piyasa sıkı bir maç bekliyor; 1-1 en büyük tehlike.",
+      "Güven: %71."
+     ],
+     "xf": null
+    },
+    {
+     "alt": [
+      "Handikap (0:2) 1 — 1,96",
+      "3,5 Alt/Üst 1,66 / 1,66"
+     ],
+     "code": 3392022,
+     "id": "sporting",
+     "l": "Portekiz Premier Lig",
+     "m": "Sporting CP – Estoril",
+     "mbs": 1,
+     "o": "1,18",
+     "p": "2,5 Üst (maçta en az 3 gol)",
+     "pf": null,
+     "pl": null,
+     "pm": 70.5,
+     "pr": 71,
+     "px": null,
+     "res": "won",
+     "score": "İY 0-1, MS 3-1 (4 gol)",
+     "src": [
+      "Nesine bülteni (22 Ara 14.48)",
+      "Nesine İstatistik (Sportradar) maç sayfası (son 6 maç, rekabet, puan tablosu, sakat listesi)"
+     ],
+     "t": "23:45",
+     "why": [
+      "Seçim: maçta en az 3 gol.",
+      "Piyasa: 2,5 Alt 2,82 / Üst 1,18 → %70,5. MS 1 kapalı (oran çok düşük), 1,5 Üst kapalı.",
+      "Sporting son 6: Atletico 7-1 G (kupa) · Gil Vicente 0-4 G · Roma 0-0 B (ŞL) · Maritimo 3-2 G · Porto 2-0 M · Man Utd 2-2 B → 6 maçın 4'ünde 3+ gol.",
+      "Estoril ligin sonuncusu: 13 maçta 1 galibiyet, 8 attı 23 yedi; deplasmanda 6'da 6 yenilgi, 3 attı 15 yedi.",
+      "Rekabet son 6: Sporting 6'da 6 kazandı (3-0, 1-0, 3-1, 3-0, 1-0, 5-1) → 4/6 maçta 3+ gol, ama Estoril sahasındaki 1-0'lar risk.",
+      "Sporting iç saha: 7 maçta 15 attı 9 yedi. Maxi Araujo cezalı.",
+      "Risk: Sporting erken 2-0 yapıp tempoyu düşürürse maç 2-0'da kalabilir.",
+      "Güven: piyasa %70,5 + form desteği → %71."
+     ],
+     "xf": null
+    }
+   ],
+   "name": "Kupon 4",
+   "note": "",
+   "odd": "1,30",
+   "status": "lost"
+  },
+  {
+   "conf": 49,
+   "id": "d22k5",
+   "items": [
+    {
+     "alt": [
+      "KG Var 1,24",
+      "3,5 Üst 1,51"
+     ],
+     "code": 3430256,
+     "id": "wycombe",
+     "l": "İngiltere Trophy Kupası",
+     "m": "Wycombe – Arsenal U21",
+     "mbs": 3,
+     "o": "1,11",
+     "p": "2,5 Üst (maçta en az 3 gol)",
+     "pf": null,
+     "pl": null,
+     "pm": 71.8,
+     "pr": 70,
+     "px": null,
+     "res": "won",
+     "score": "3-1",
+     "src": [
+      "Nesine bülteni (22 Ara 14.48)"
+     ],
+     "t": "22:00",
+     "why": [
+      "Seçim: maçta en az 3 gol.",
+      "Piyasa: 2,5 Alt 2,83 / Üst 1,11 → %71,8. MS 1,23 (Wycombe %65), KG Var 1,24.",
+      "U21 takımlarının Trophy maçları genelde gollü geçer: genç savunma + açık oyun. Piyasa da KG Var'ı 1,24'ten veriyor.",
+      "Form verisi bu oturumda çekilemedi; güven piyasaya dayalı.",
+      "Güven: %70."
+     ],
+     "xf": null
+    },
+    {
+     "alt": [],
+     "code": 3400680,
+     "id": "boltonu21",
+     "l": "İngiltere Profesyonel Gelişim Ligi",
+     "m": "Bolton U21 – Wigan U21",
+     "mbs": 3,
+     "o": "1,10",
+     "p": "ÇŞ 1-X (Wigan kazanamaz)",
+     "pf": null,
+     "pl": null,
+     "pm": 73.5,
+     "pr": 70,
+     "px": null,
+     "res": "won",
+     "score": "6-5",
+     "src": [
+      "Nesine bülteni (22 Ara 14.48)"
+     ],
+     "t": "16:00",
+     "why": [
+      "Seçim: Wigan U21 kazanamaz.",
+      "Piyasa: MS 1,49 / 4,08 / 3,02 → 1-X %73,5.",
+      "U21 maçları sürprize açık; form verisi çekilemedi, güven piyasaya dayalı.",
+      "Güven: belirsizlik için 3,5 puan düşüldü → %70."
+     ],
+     "xf": null
+    }
+   ],
+   "name": "Kupon 5",
+   "note": "",
+   "odd": "1,22",
+   "status": "won"
+  },
+  {
+   "conf": 64,
+   "id": "d22k6",
+   "items": [
+    {
+     "alt": [
+      "Slask Wroclaw – Niners Chemnitz, Slask +8,5 1,25 (güven %64)",
+      "Sokol Pisek – BK NH Ostrava MS 1 1,25 (güven %63)"
+     ],
+     "code": "3400937",
+     "id": "virtus-real",
+     "l": "EuroLeague",
+     "m": "Virtus Bologna – Real Madrid",
+     "mbs": 1,
+     "o": "1,25",
+     "p": "MS 2 (Real Madrid kazanır, uzatmalar dahil)",
+     "pm": 64.1,
+     "pr": 64,
+     "res": "lost",
+     "score": "MS 113-105 Virtus Bologna (Real Madrid kaybetti)",
+     "src": [
+      "Nesine basket bülteni (22 Ara 06.52)",
+      "ESPN maç kayıtları: kontrol edilmedi",
+      "Sakatlık listesi: NBA maçı değil, kontrol edilmedi"
+     ],
+     "t": "22:30",
+     "why": [
+      "Seçim: Real Madrid deplasmanda kazanır; uzatmaya giderse uzatma sonucu sayılır.",
+      "Piyasa: Nesine 1,25 → pay ayıklanmış ihtimal %64,1. Günün 1,25 ve üstü tekli adayları arasında en yüksek güven.",
+      "Risk: deplasman maçı; Nesine'nin bu pazardaki payı yüksek, dış piyasa ile karşılaştırılmadı.",
+      "Güven: %64. İkili kombinasyonlar (ör. %74 × %74 ≈ %55) teklinin altında kaldığı için tek maç."
+     ]
+    }
+   ],
+   "name": "Basket Kuponu",
+   "note": "Tek maç: EuroLeague, Virtus Bologna – Real Madrid, Real Madrid kazanır. Uzatmalar dahil.",
+   "odd": "1,25",
+   "sport": "basketbol",
+   "status": "lost"
+  }
+ ]
+}

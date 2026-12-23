@@ -1,0 +1,474 @@
+{
+ "date": "2026-12-23",
+ "n": 1,
+ "attempt": 2,
+ "oddsAt": "23 Ara 00.30 (Nesine)",
+ "note": "Merdivenin 1. basamağı (2. deneme). En güvenilir kupon %58.5: tutma ihtimali yarıdan biraz fazla, art arda 5 basamak ≈ %6.9. Korner pazarları istendi ama Nesine bu maçlarda korner açmamış; Sportmonks planı bu ligleri kapsamıyor (EPL, Bundesliga, Danimarka, İskoç Premiership). Form verisi: Nesine İstatistik (Sportradar). Türkiye Kupası maçları bültende yok. Kaybetmeyi göze alabileceğin kadarıyla oyna kral. · 23 Ara 06.40 kontrolü: Nesine bülteni, iddaa·lab ve football-charts bu ortamdan açılmadı; oranlar ve kadrolar yeniden doğrulanamadı, kuponlar değiştirilmeden korundu. Oynamadan önce oranları Nesine'de kontrol et.",
+ "status": "pending",
+ "coupons": [
+  {
+   "conf": 58.5,
+   "id": "d23k1",
+   "items": [
+    {
+     "alt": [
+      "2,5 Alt 1,45 (%55)",
+      "KG Yok 1,21 (%66)"
+     ],
+     "code": 3478535,
+     "id": "fesmog",
+     "l": "Fas Botola Pro",
+     "m": "Maghreb Fes – Moghreb Tetouan",
+     "mbs": 3,
+     "o": "1,07",
+     "p": "3,5 Alt",
+     "pf": null,
+     "pl": null,
+     "pm": 75.1,
+     "pr": 77,
+     "px": null,
+     "res": "pending",
+     "score": "",
+     "src": [
+      "Nesine bülteni (23 Ara 00.30, TG-KG-Alt/Üst ve maç detay pazarları)",
+      "Nesine İstatistik / Sportradar (son 6 maç, 26/27 iç-dış saha bahis istatistikleri)",
+      "Korner: Nesine'de bu maçta korner pazarı açılmamış; Sportmonks bu ligleri kapsamıyor; xG/PPDA kaynağı yok",
+      "BetExplorer dış piyasa (23 Ara 06.55): bu maç BetExplorer günlük listesinde yok, dış oran alınamadı"
+     ],
+     "t": "21:00",
+     "why": [
+      "Seçim: maçta en fazla 3 gol olursa tutar; 4 ve üstü gol olursa yatar.",
+      "Piyasa: 3,5 Alt 1,07 / Üst 3,22 → pay ayıklanınca %75.1.",
+      "Fes son 6: Horoya 4-0 G (CAF) · W Casablanca 0-0 B · Al Hilal 2-2 B (CAF) · Pyramids 0-2 M (CAF) · Fus Rabat 1-0 G · Wydad Temara 0-1 M.",
+      "Moghreb son 6: K. Marrakech 0-1 M · Touarga 1-0 G · Amal 1-1 B · Meknes 0-1 M · W Casablanca 0-1 M · Wydad Temara 0-3 M → 6 maçta 3 gol attı.",
+      "Lig istatistiği: Fes iç sahada 2,5 Alt %75 (4 maçta 3), KG Yok %75; Moghreb deplasmanda 2,5 Alt %80 (5 maçta 4).",
+      "Son 12 maçın yalnızca 2'sinde (4-0 ve 2-2) 4+ gol var; ikisi de CAF maçı, lig maçlarında hiç yok.",
+      "En olası skorlar: 1-0, 2-0, 0-0, 1-1.",
+      "Risk: Fes formda hücumda patlarsa (4-0 gibi) yatabilir; Moghreb'in savunması deplasmanda dağılabilir.",
+      "Güven: piyasa %75.1; form verisi 3,5 Alt'ı güçlü destekliyor (+2) → %77."
+     ],
+     "xf": null
+    },
+    {
+     "alt": [
+      "1,5 Üst 1,09 (%73,6)",
+      "ÇŞ 1-2 1,10 (%73,6)"
+     ],
+     "code": 3452279,
+     "id": "olyaek",
+     "l": "Yunanistan Süper Lig",
+     "m": "Olympiakos – AEK",
+     "mbs": 3,
+     "o": "1,06",
+     "p": "ÇŞ 1-X (AEK kazanamaz)",
+     "pf": null,
+     "pl": null,
+     "pm": 76.2,
+     "pr": 76,
+     "px": 76.7,
+     "res": "pending",
+     "score": "",
+     "src": [
+      "Nesine bülteni (23 Ara 00.30, TG-KG-Alt/Üst ve maç detay pazarları)",
+      "Nesine İstatistik / Sportradar (son 6 maç, 26/27 iç-dış saha bahis istatistikleri)",
+      "Korner: Nesine'de bu maç için korner pazarı yok (sekmeler: Genel/Yeni/Taraf/Alt-Üst/Goller/Skor)",
+      "BetExplorer dış piyasa (23 Ara 06.55, 1X2 (2 şirket), ÇŞ 1-X = ev + beraberlik, pay ayıklanmış: %76,7)"
+     ],
+     "t": "21:00",
+     "why": [
+      "Seçim: Olympiakos kazanır ya da 90 dakika berabere biterse tutar; AEK kazanırsa yatar.",
+      "Piyasa: MS 1,61 / 3,04 / 3,36 → Olympiakos %49.8, X %26.4, AEK %23.9 → 1-X %76.2.",
+      "Olympiakos son 6: Panetolikos 4-0 G · Atromitos 2-1 G (D) · Celje 1-1 B (Konf.) · Panathinaikos 3-0 G (kupa) · Aris 2-0 G (D) · AC Milan 2-4 M.",
+      "AEK son 6: Aris 0-0 B · Atromitos 3-0 G · Volos 4-0 G · Galatasaray 3-3 B · Asteras 1-0 G · PAOK 3-2 G → yenilmiyor.",
+      "Lig istatistiği: Olympiakos iç sahada %71 galibiyet (7 maçta 5G 1B 1M); AEK deplasmanda sadece %14 galibiyet (7'de 1G 3B 3M), 2,5 Alt %71.",
+      "Derbi: temkinli, düşük skorlu maç beklentisi; beraberlik bu seçimde lehimize.",
+      "Risk: AEK formda ve yenilmiyor; Olympiakos son Avrupa maçında 4 gol yedi. 22 Aralık'ta Inter–Lazio 1-X'i deplasman galibiyetiyle yattı, bu yüzden 1 puan kırpıldı.",
+      "Güven: piyasa %76.2; AEK'nın deplasman zaafı +1, derbi riski -1 → %76."
+     ],
+     "xf": "1,30"
+    }
+   ],
+   "name": "Kupon 1",
+   "note": "",
+   "odd": "1,13",
+   "status": "pending"
+  },
+  {
+   "conf": 58.5,
+   "id": "d23k2",
+   "items": [
+    {
+     "alt": [
+      "2,5 Alt 1,46 (%55)",
+      "KG Yok 1,64 (%49)"
+     ],
+     "code": 3392031,
+     "id": "portlus",
+     "l": "Portekiz 2. Lig",
+     "m": "Portimonense – Lusitania",
+     "mbs": 3,
+     "o": "1,09",
+     "p": "3,5 Alt",
+     "pf": null,
+     "pl": null,
+     "pm": 73.8,
+     "pr": 76,
+     "px": 74.7,
+     "res": "pending",
+     "score": "",
+     "src": [
+      "Nesine bülteni (23 Ara 00.30, TG-KG-Alt/Üst ve maç detay pazarları)",
+      "Nesine İstatistik / Sportradar (son 6 maç, 26/27 iç-dış saha bahis istatistikleri)",
+      "Korner: Nesine'de bu maçta korner pazarı açılmamış; Sportmonks bu ligleri kapsamıyor; xG/PPDA kaynağı yok",
+      "BetExplorer dış piyasa (23 Ara 06.55, Alt/Üst 3,5 (2 şirket), pay ayıklanmış: %74,7)"
+     ],
+     "t": "21:00",
+     "why": [
+      "Seçim: en fazla 3 gol → tutar; 4+ gol → yatar.",
+      "Piyasa: 3,5 Alt 1,09 / Üst 3,07 → %73.8.",
+      "Portimonense son 6: Avs 0-1 M · Felgueiras 0-0 B · Feirense 2-1 G · Estrela 0-1 M (kupa) · Academica 0-0 B · Porto B 1-0 G → 6 maçta toplam 6 gol.",
+      "Lusitania son 6: Maritimo 1-4 M (kupa) · Tondela 4-0 G · Benfica B 2-2 B · Vizela 2-1 G · Vitoria 1-0 G (kupa) · Penafiel 2-1 G.",
+      "Lig istatistiği: Portimonense iç sahada 6 maçın 6'sında 2,5 Alt ve KG Yok (%100); Lusitania deplasmanda 2,5 Üst %57.",
+      "En olası skorlar: 0-0, 1-0, 0-1, 1-1.",
+      "Risk: Lusitania formda ve gol buluyor (son 6'da 12 gol); iki maçında 4+ gol oldu.",
+      "Güven: piyasa %73.8; ev sahibinin aşırı düşük skorlu iç saha profili +2 → %76."
+     ],
+     "xf": "1,34",
+     "xo": "1,25"
+    },
+    {
+     "alt": [
+      "KG Var 1,50 (%53)",
+      "2,5 Üst 1,54 (%52)"
+     ],
+     "code": 3400722,
+     "id": "arbinv",
+     "l": "İskoçya Championship",
+     "m": "Arbroath – Inverness",
+     "mbs": 3,
+     "o": "1,07",
+     "p": "1,5 Üst",
+     "pf": null,
+     "pl": null,
+     "pm": 74.6,
+     "pr": 77,
+     "px": 74.9,
+     "res": "pending",
+     "score": "",
+     "src": [
+      "Nesine bülteni (23 Ara 00.30, TG-KG-Alt/Üst ve maç detay pazarları)",
+      "Nesine İstatistik / Sportradar (son 6 maç, 26/27 iç-dış saha bahis istatistikleri)",
+      "Korner: Nesine'de bu maçta korner pazarı açılmamış; Sportmonks bu ligleri kapsamıyor; xG/PPDA kaynağı yok",
+      "BetExplorer dış piyasa (23 Ara 06.55, Alt/Üst 1,5 (2 şirket), pay ayıklanmış: %74,9)"
+     ],
+     "t": "22:30",
+     "why": [
+      "Seçim: maçta en az 2 gol olursa tutar; 0-0 ya da 1-0/0-1 biterse yatar.",
+      "Piyasa: 1,5 Alt 3,14 / Üst 1,07 → %74.6.",
+      "Arbroath son 6: Morton 1-0 G (D) · P. Thistle 1-4 M · Queens Park 3-1 G (D) · Dunfermline 0-1 M (D) · Cumnock 3-1 G (D) · Airdrie 1-3 M → 6 maçın 4'ünde 2+ gol.",
+      "Inverness son 6: Stenhousemuir 1-2 M · Queens Park 3-0 G · Morton 2-1 G (D) · Cove 5-0 G · Ayr 1-2 M · Ayr 0-0 B → 6 maçın 5'inde 2+ gol.",
+      "Lig istatistiği: Arbroath iç sahada 2,5 Üst %86 ve KG Var %86 (7 maçta 6); Inverness deplasmanda 2,5 Üst %88 ve KG Var %88 (8 maçta 7).",
+      "En olası skorlar: 1-1, 2-1, 1-2, 2-2.",
+      "Risk: Arbroath'un son iki maçında 1 gol vardı (1-0, 0-1); İskoç kışında saha koşulları.",
+      "Güven: piyasa %74.6; iki takımın 2,5 Üst oranı çok yüksek (+2) → %77."
+     ],
+     "xf": "1,34",
+     "xo": "1,25"
+    }
+   ],
+   "name": "Kupon 2",
+   "note": "",
+   "odd": "1,17",
+   "status": "pending"
+  },
+  {
+   "conf": 54,
+   "id": "d23k3",
+   "items": [
+    {
+     "alt": [
+      "KG Var 1,41 (%57)",
+      "İY 0,5 Üst"
+     ],
+     "code": 3466178,
+     "id": "yokyok",
+     "l": "Japonya İmparator Kupası",
+     "m": "Yokohama FC – Yokohama F. Marinos",
+     "mbs": 1,
+     "o": "1,06",
+     "p": "1,5 Üst",
+     "pf": null,
+     "pl": null,
+     "pm": 75.2,
+     "pr": 74,
+     "px": 76.4,
+     "res": "pending",
+     "score": "",
+     "src": [
+      "Nesine bülteni (23 Ara 00.30, TG-KG-Alt/Üst ve maç detay pazarları)",
+      "Korner: Nesine'de bu maçta korner pazarı açılmamış; Sportmonks bu ligleri kapsamıyor; xG/PPDA kaynağı yok",
+      "BetExplorer dış piyasa (23 Ara 06.55, Alt/Üst 1,5 (2 şirket), pay ayıklanmış: %76,4)"
+     ],
+     "t": "13:00",
+     "why": [
+      "Seçim: en az 2 gol → tutar (90 dakika; uzatma sayılmaz).",
+      "Piyasa: 1,5 Alt 3,22 / Üst 1,06 → %75.2.",
+      "Yokohama derbisi, kupa eleme maçı (MBS 1: tek başına oynanabilir).",
+      "Form sayfası bu turda açılmadı; değerlendirme piyasa ağırlıklı.",
+      "Risk: kupa maçlarında temkin, uzatmaya gidecek 0-0/1-1 tablo; 90 dakikada 1-1 tutar, 1-0 yatar.",
+      "Güven: piyasa %75.2, tek kaynak → 1 puan kırpıldı → %74."
+     ],
+     "xf": "1,31",
+     "xo": "1,22"
+    },
+    {
+     "alt": [
+      "KG Var 1,57 (%51)",
+      "2,5 Üst 1,57 (%51)"
+     ],
+     "code": 3400723,
+     "id": "ayrmor",
+     "l": "İskoçya Championship",
+     "m": "Ayr – Morton",
+     "mbs": 3,
+     "o": "1,08",
+     "p": "1,5 Üst",
+     "pf": null,
+     "pl": null,
+     "pm": 74,
+     "pr": 73,
+     "px": 74.6,
+     "res": "pending",
+     "score": "",
+     "src": [
+      "Nesine bülteni (23 Ara 00.30, TG-KG-Alt/Üst ve maç detay pazarları)",
+      "Nesine İstatistik (dolaylı: rakiplerin sayfası)",
+      "Korner: Nesine'de bu maçta korner pazarı açılmamış; Sportmonks bu ligleri kapsamıyor; xG/PPDA kaynağı yok",
+      "BetExplorer dış piyasa (23 Ara 06.55, Alt/Üst 1,5 (2 şirket), pay ayıklanmış: %74,6)"
+     ],
+     "t": "22:45",
+     "why": [
+      "Seçim: en az 2 gol → tutar.",
+      "Piyasa: 1,5 Alt 3,07 / Üst 1,08 → %74.0.",
+      "Ayr: Inverness'e karşı 2-1 (kupa) ve 0-0 (lig) oynadı (Inverness sayfasından).",
+      "Morton: Arbroath'a 0-1 ve Inverness'e 1-2 kaybetti (son iki ev maçı).",
+      "Bu maçın kendi son 6 maç sayfası bu turda açılmadı; değerlendirme piyasa ağırlıklı.",
+      "Risk: Morton'ın son iç saha maçı 0-1 bitti; düşük skorlu bir tablo mümkün.",
+      "Güven: piyasa %74.0, tek kaynak olduğu için 1 puan kırpıldı → %73."
+     ],
+     "xf": "1,34",
+     "xo": "1,25"
+    }
+   ],
+   "name": "Kupon 3",
+   "note": "",
+   "odd": "1,14",
+   "status": "pending"
+  },
+  {
+   "conf": 51.8,
+   "id": "d23k4",
+   "items": [
+    {
+     "alt": [
+      "KG Var 1,47 (%55)",
+      "2,5 Üst 1,54 (%52)"
+     ],
+     "code": 3392030,
+     "id": "tonben",
+     "l": "Portekiz 2. Lig",
+     "m": "Tondela – Benfica B",
+     "mbs": 3,
+     "o": "1,08",
+     "p": "1,5 Üst",
+     "pf": null,
+     "pl": null,
+     "pm": 74.4,
+     "pr": 73,
+     "px": 75,
+     "res": "pending",
+     "score": "",
+     "src": [
+      "Nesine bülteni (23 Ara 00.30, TG-KG-Alt/Üst ve maç detay pazarları)",
+      "Nesine İstatistik (dolaylı)",
+      "Korner: Nesine'de bu maçta korner pazarı açılmamış; Sportmonks bu ligleri kapsamıyor; xG/PPDA kaynağı yok",
+      "BetExplorer dış piyasa (23 Ara 06.55, Alt/Üst 1,5 (2 şirket), pay ayıklanmış: %75,0)"
+     ],
+     "t": "23:15",
+     "why": [
+      "Seçim: en az 2 gol → tutar.",
+      "Piyasa: 1,5 Alt 3,14 / Üst 1,08 → %74.4.",
+      "Tondela, 12 Aralık'ta Lusitania'ya 0-4 kaybetti (Lusitania sayfasından); Benfica B, Lusitania ile 2-2 berabere kaldı.",
+      "Benfica B genç takım: açık oyun, iki tarafta da gol eğilimi (son bilinen maçında 4 gol).",
+      "Bu maçın kendi son 6 maç sayfası bu turda açılmadı.",
+      "Güven: piyasa %74.4, tek kaynak → 1 puan kırpıldı → %73."
+     ],
+     "xf": "1,33",
+     "xo": "1,24"
+    },
+    {
+     "alt": [
+      "3,5 Alt 1,13 (%71)",
+      "KG Var 1,49 (%54)"
+     ],
+     "code": 3466183,
+     "id": "macksh",
+     "l": "Japonya İmparator Kupası",
+     "m": "Machida Zelvia – Kashiwa Reysol",
+     "mbs": 1,
+     "o": "1,11",
+     "p": "1,5 Üst",
+     "pf": null,
+     "pl": null,
+     "pm": 72.2,
+     "pr": 71,
+     "px": 72.2,
+     "res": "pending",
+     "score": "",
+     "src": [
+      "Nesine bülteni (23 Ara 00.30, TG-KG-Alt/Üst ve maç detay pazarları)",
+      "Korner: Nesine'de bu maçta korner pazarı açılmamış; Sportmonks bu ligleri kapsamıyor; xG/PPDA kaynağı yok",
+      "BetExplorer dış piyasa (23 Ara 06.55, Alt/Üst 1,5 (2 şirket), pay ayıklanmış: %72,2)"
+     ],
+     "t": "12:30",
+     "why": [
+      "Seçim: en az 2 gol → tutar.",
+      "Piyasa: 1,5 Alt 2,89 / Üst 1,11 → %72.2.",
+      "Kupa eleme maçı; form sayfası bu turda açılmadı.",
+      "Risk: Machida savunma ağırlıklı oynar, 1-0 tipi maç ihtimali var.",
+      "Güven: piyasa %72.2, tek kaynak → 1 puan kırpıldı → %71."
+     ],
+     "xf": "1,39",
+     "xo": "1,29"
+    }
+   ],
+   "name": "Kupon 4",
+   "note": "",
+   "odd": "1,20",
+   "status": "pending"
+  },
+  {
+   "conf": 50.4,
+   "id": "d23k5",
+   "items": [
+    {
+     "alt": [
+      "1,5 Üst (oran kapalı, çok düşük)",
+      "İY 0,5 Üst"
+     ],
+     "code": 3400724,
+     "id": "rosmon",
+     "l": "İskoçya 1. Lig",
+     "m": "Ross County – Montrose",
+     "mbs": 3,
+     "o": "1,09",
+     "p": "2,5 Üst",
+     "pf": null,
+     "pl": null,
+     "pm": 73.6,
+     "pr": 71,
+     "px": null,
+     "res": "pending",
+     "score": "",
+     "src": [
+      "Nesine bülteni (23 Ara 00.30, TG-KG-Alt/Üst ve maç detay pazarları)",
+      "Nesine İstatistik / Sportradar (son 6 maç, 26/27 iç-dış saha bahis istatistikleri)",
+      "Korner: Nesine'de bu maçta korner pazarı açılmamış; Sportmonks bu ligleri kapsamıyor; xG/PPDA kaynağı yok",
+      "BetExplorer dış piyasa (23 Ara 06.55): bu maç BetExplorer günlük listesinde yok, dış oran alınamadı"
+     ],
+     "t": "22:45",
+     "why": [
+      "Seçim: en az 3 gol olursa tutar; 2 ya da daha az gol olursa yatar.",
+      "Piyasa: 2,5 Alt 3,04 / Üst 1,09 → %73.6.",
+      "Ross County son 6: Airdrie 1-0 G (D) · Alloa 4-2 G (D) · East Fife 2-0 G · Brora 3-1 G (kupa) · Stenhousemuir 1-1 B · Cove 5-1 G.",
+      "Montrose son 6: East Kilbride 0-6 M · Airdrie 0-1 M · Queen of South 1-1 B (D) · Hamilton 2-3 M · Alloa 1-1 B · Cove 0-3 M (D).",
+      "Lig istatistiği: Ross County iç sahada %86 galibiyet, 2,5 Üst %71 (7 maçta 5), İY önde %86; Montrose deplasmanda 2,5 Üst %43.",
+      "En olası skorlar: 3-0, 2-0, 3-1, 4-0.",
+      "Risk: 2-0 ya da 1-0 biterse yatar; Ross County'nin son iki maçından biri 1-0.",
+      "Güven: piyasa %73.6; Montrose deplasman profili 2,5 Alt'a yakın (-3) → %71. Kuponların en riskli seçimi."
+     ],
+     "xf": null
+    },
+    {
+     "alt": [
+      "2,5 Alt 1,30 (%62)",
+      "3,5 Alt (oran kapalı)"
+     ],
+     "code": 3400679,
+     "id": "zamtal",
+     "l": "Mısır Premier Lig",
+     "m": "Zamalek – Talaea El Gaish",
+     "mbs": 2,
+     "o": "1,11",
+     "p": "İY 1,5 Alt",
+     "pf": null,
+     "pl": null,
+     "pm": 72.1,
+     "pr": 71,
+     "px": null,
+     "res": "pending",
+     "score": "",
+     "src": [
+      "Nesine bülteni (23 Ara 00.30, TG-KG-Alt/Üst ve maç detay pazarları)",
+      "Korner: Nesine'de bu maçta korner pazarı açılmamış; Sportmonks bu ligleri kapsamıyor; xG/PPDA kaynağı yok",
+      "BetExplorer dış piyasa (23 Ara 06.55): bu maç BetExplorer günlük listesinde yok, dış oran alınamadı"
+     ],
+     "t": "21:00",
+     "why": [
+      "Seçim: ilk yarıda en fazla 1 gol olursa tutar; ilk yarıda 2+ gol yatar.",
+      "Piyasa: İY 1,5 Alt 1,11 / Üst 2,90 → %72.1.",
+      "Mısır ligi Afrika'nın en düşük skorlu liglerinden; 3,5 Alt oranı kapatılmış (çok düşük).",
+      "Form sayfası bu turda açılmadı; değerlendirme piyasa ağırlıklı.",
+      "Risk: Zamalek erken gol bulursa ilk yarı açılabilir.",
+      "Güven: piyasa %72.1, tek kaynak → 1 puan kırpıldı → %71."
+     ],
+     "xf": null
+    }
+   ],
+   "name": "Kupon 5",
+   "note": "",
+   "odd": "1,21",
+   "status": "pending"
+  },
+  {
+   "id": "d23k6",
+   "name": "Basket Kuponu",
+   "sport": "basketbol",
+   "odd": "1,25",
+   "conf": 64,
+   "status": "pending",
+   "note": "Tek maç: EuroCup, London Lions – Cluj Napoca, Cluj Napoca +7,5 handikap. Uzatmalar dahil.",
+   "items": [
+    {
+     "id": "lions-cluj",
+     "m": "London Lions – Cluj Napoca",
+     "l": "EuroCup",
+     "t": "22:30",
+     "p": "Hnd (-7,5) 2: Cluj Napoca +7,5 (Cluj 8 sayı ya da daha fazla farkla kaybetmez, uzatmalar dahil)",
+     "o": "1,25",
+     "pm": 64.1,
+     "pr": 64,
+     "mbs": 1,
+     "code": "3400923",
+     "res": "pending",
+     "score": "",
+     "alt": [
+      "Goyang Orions – Daegu Pegasus MS 2 1,25 (güven %64)",
+      "Reyer Venezia – Maxima Roma, Roma +7,5 1,26 (güven %63)"
+     ],
+     "src": [
+      "Nesine basket bülteni (23 Ara 06.56)",
+      "ESPN maç kayıtları: kontrol edilmedi",
+      "Sakatlık listesi: NBA maçı değil, kontrol edilmedi"
+     ],
+     "why": [
+      "Seçim: Ev sahibi London Lions favori (MS 1 1,30); Cluj +7,5 ile maçı 8 ya da daha fazla sayı farkla kaybetmediği sürece tutar. Uzatma sonucu sayılır.",
+      "Piyasa: Nesine 1,25 → pay ayıklanmış ihtimal %64,1. Günün 1,25 ve üstü tekli adayları arasında en yüksek güven.",
+      "Risk: Handikap çizgisine yakın bitişler (7–8 fark) belirleyici; dış piyasa ile karşılaştırılmadı.",
+      "Güven: %64. En güvenli iki tekli (%75 × %75 ≈ %56) teklinin altında kaldığı için tek maç."
+     ]
+    }
+   ]
+  }
+ ]
+}
