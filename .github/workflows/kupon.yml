@@ -1,0 +1,34 @@
+name: Kupon motoru
+on:
+  workflow_dispatch:
+    inputs:
+      is: {description: 'sabah ya da sonuc', default: sabah}
+  push:
+    branches: ['claude/**']
+    paths: ['engine/**', '.github/workflows/kupon.yml']
+  schedule:   # UTC. GitHub zamanlamayı saatlerce geciktirebildiği için sabah işi birkaç kez kurulu.
+    - cron: '7 22 * * *'
+    - cron: '37 0 * * *'
+    - cron: '7 2 * * *'
+    - cron: '7 3 * * *'
+    - cron: '23 12-21/2 * * *'
+permissions:
+  contents: write
+concurrency: kupon-motoru
+jobs:
+  calis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 engine/test_kupon.py
+      - run: python3 engine/kupon.py sonuc
+      - if: github.event_name == 'push' || inputs.is == 'sabah' || (github.event_name == 'schedule' && github.event.schedule != '23 12-21/2 * * *')
+        run: python3 engine/kupon.py sabah
+      - if: always()
+        run: |
+          git config user.name "kupon-bot"; git config user.email "kupon-bot@users.noreply.github.com"
+          git add data/auto
+          git diff --cached --quiet && exit 0
+          git commit -qm "Kupon verisi $(TZ=Europe/Istanbul date '+%F %H.%M')"
+          for i in 1 2 3; do git push && exit 0; git pull --rebase; done; exit 1

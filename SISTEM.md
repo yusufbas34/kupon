@@ -1,0 +1,32 @@
+# Kupon sistemi
+
+GitHub Actions veriyi toplar, kuralları uygular ve taslağı hazırlar; bu kısım yapay zekâ kullanmaz. Claude yalnızca kısa özeti okuyup yorum ekler.
+
+| Dosya | İçerik |
+|---|---|
+| `data/auto/ozet.md` | Bugünün taslağı, tek ekranlık özet. **Claude'un okuyacağı tek dosya.** |
+| `data/auto/<gün>.json` | Taslağın tamamı (analiz maddeleriyle) |
+| `data/auto/sonuc.json` | Biten maçların skorları ve tuttu/yattı sonucu |
+| `data/auto/kaynaklar.json` | Kaynakların durumu (`kaynaklar.html` gösterir) |
+
+Elle çalıştırma: `gh api -X POST repos/yusufbas34/kupon/actions/workflows/kupon.yml/dispatches -f ref=main -f 'inputs[is]=sabah'` (ya da `sonuc`).
+
+## Claude'un günlük işi
+1. `git pull`, `data/auto/ozet.md` oku. Tarih bugün değilse yukarıdaki komutla `sabah` çalıştır.
+2. Şüpheli maçlarda kadro ve form kontrol et. Kararı `yorum.json` olarak yaz (hepsi isteğe bağlı):
+   `{"not":"…","mac":{"<kod>":{"why":["Kadro: …"],"alt":"3,5 Alt","yedek":<yedek maç kodu>,"neden":"…"}}}`
+   `alt`, o maçın özetteki alternatiflerinden biri; `yedek`, özetin Yedek bölümündeki bir maç olmalı.
+3. `ladder/current` belgesini `db_get` + `as_file:true` ile dosyaya al (içeriğini okuma).
+4. `python3 engine/kupon.py yayinla <ladder dosyası> yorum.json <geçici klasör>`
+5. `<geçici klasör>/ladder.json` dosyasını `db_write_files` ile `update`, `ifVersion` = çıktıda yazan sürüm. Çakışırsa 3. adımdan yeniden başla.
+6. `<geçici klasör>/snap.txt` satırını Kupon Takibi sayfasındaki SNAP satırının yerine koy.
+7. `data/` değişikliklerini commit edip push et.
+
+"Kupon kontrol": `sonuc.json` son günü oku, 3–7. adımları `yorum.json` olmadan çalıştır. `elle` yazan seçimi elle sonuçlandır.
+
+## Değişmez kurallar
+- Bahis oynanmaz, siteye giriş yapılmaz, para tutarı yazılmaz. `played` alanı ve oylar değiştirilmez.
+- 403/429 veren sitenin etrafından dolanılmaz.
+- 2 maçlık kupona MBS 3 maç konmaz. Seçim güveni en az %70. Yeterli maç yoksa kupon sayısı düşer, kural esnemez.
+
+Test: `python3 engine/test_kupon.py`

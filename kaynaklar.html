@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kaynaklar · Günün kuponları</title>
+<style>
+:root{color-scheme:light dark;--bg:#f6f7f5;--card:#fff;--ink:#1c211e;--soft:#5b655f;--line:#dde2de;--ok:#18794e;--no:#b42318;--off:#6b7280}
+@media(prefers-color-scheme:dark){:root{--bg:#131714;--card:#1c221e;--ink:#eaf0ec;--soft:#a3aea7;--line:#313a34;--ok:#5fd39b;--no:#ff9b8f;--off:#a1a8b3}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{max-width:860px;margin:auto;padding:24px 16px 48px}h1{font-size:1.6rem;margin:.4em 0 .2em}h2{font-size:1.15rem;margin:2em 0 .6em}
+p{margin:.4em 0;max-width:65ch}a{color:inherit}.soft{color:var(--soft)}
+article{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:10px 0}
+article header{display:flex;flex-wrap:wrap;gap:4px 12px;justify-content:space-between;align-items:baseline}h3{margin:0;font-size:1.02rem}
+.d{font-weight:600;font-size:.9rem}.ok{color:var(--ok)}.no{color:var(--no)}.off{color:var(--off)}
+dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:10px 0 0;font-size:.94rem}dt{color:var(--soft)}dd{margin:0;overflow-wrap:anywhere}
+ol{padding-left:1.3em;max-width:65ch}li{margin:.35em 0}
+</style></head><body><main>
+<a href="./">← Kuponlara dön</a>
+<h1>Bilgiler nereden geliyor?</h1>
+<p class="soft">Her kaynaktan ne alındığı, nerede kullanıldığı ve son çekimin durumu. Saatler Türkiye saati.</p>
+<div id="liste"></div>
+<h2>Bir seçimin yüzdesi nasıl hesaplanıyor?</h2>
+<ol><li>Nesine oranından şirket payı ayıklanır ve piyasa yüzdesi bulunur.</li>
+<li>iddaa·lab maçı kapsıyorsa iki yüzdenin ortalaması alınır. Kapsamıyorsa piyasadan 1 puan düşülür.</li>
+<li>%70'in altındaki seçimler ve 2 maçlık kuponda oynanamayan MBS 3 maçlar elenir.</li>
+<li>Kuponun yüzdesi, iki maçın yüzdelerinin çarpımıdır.</li></ol>
+<p class="soft">23 Aralık 2026 ve öncesindeki kuponlar elle hazırlandı. O maçların kaynakları kendi analiz sayfasında yazıyor. Yüzdeler tahmindir; kaybetmeyi göze alabileceğin kadarıyla oyna.</p>
+</main><script>
+const K=[
+["nesine_bulten","Nesine bülteni","https://www.nesine.com/iddaa","Futbol ve basketbol maçları, saatler, oranlar, MBS","Kupon seçimi, piyasa yüzdesi, basket kuponu"],
+["iddaa_lab","iddaa·lab","https://batuhanlgn.github.io/iddaa-lab/","Beklenen gol, maç sonucu, 2,5 alt/üst ve KG olasılıkları","Model yüzdesi, olası skorlar"],
+["nesine_skor","Nesine canlı skor","https://www.nesine.com/iddaa/canli-skor/futbol","İlk yarı ve maç sonu skorları (futbolda 90 dakika, basketbolda uzatma dahil)","Kuponların tuttu/yattı durumu"],
+["sportmonks","Sportmonks","https://www.sportmonks.com","Planın kapsadığı liglerin maç ve istatistikleri","Şimdilik yalnızca arşivleniyor, yüzdeye girmiyor"],
+["firebase","Firebase","","Arkadaşların oyları","Oy sayıları"]];
+const X=[["BetExplorer","https://www.betexplorer.com","Dış piyasa oranları","Otomatik istekleri sınırlıyor (HTTP 429)"],
+["football-charts","https://football-charts.com","İkinci model","Anahtar bu sisteme tanımlı değil"],
+["Kadro, sakatlık, ceza","","Eksik oyuncu bilgisi","Otomatik kaynak yok; yorumda kontrol edilmediyse öyle yazar"]];
+const e=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const z=s=>s?new Date(s).toLocaleString("tr-TR",{timeZone:"Europe/Istanbul",day:"numeric",month:"long",hour:"2-digit",minute:"2-digit"}):"henüz yok";
+const ad=(a,u)=>`<h3>${u?`<a href="${u}" rel="noopener">${e(a)}</a>`:e(a)}</h3>`;
+const j=u=>fetch(u,{cache:"no-store"}).then(r=>r.ok?r.json():{}).catch(()=>({}));
+Promise.all([j("data/auto/kaynaklar.json"),j("data/sportmonks/status.json")]).then(([S,M])=>{
+ if(M.generated){const n=Object.entries(M).filter(([k])=>k.endsWith("_count")).reduce((a,[,v])=>a+(+v||0),0),ok=Object.values(M.calls||{}).every(c=>c===200);
+  S.sportmonks={ok,adet:n,denendi:M.generated,basarili:ok?M.generated:null,durum:ok?"":"hata"}}
+ document.getElementById("liste").innerHTML=K.map(([k,a,u,ne,ner])=>{const s=S[k];
+  const d=k==="firebase"?["ok","Sayfada canlı"]:!s?["off","Henüz çekilmedi"]:s.ok?["ok",`Çalışıyor · ${s.adet} ${k==="nesine_skor"?"sonuç":"maç"}`]:["no",`Alınamadı · ${s.durum}`];
+  return `<article><header>${ad(a,u)}<span class="d ${d[0]}">${e(d[1])}</span></header><dl><dt>Alınan</dt><dd>${e(ne)}</dd><dt>Kullanıldığı yer</dt><dd>${e(ner)}</dd>${k==="firebase"?"":`<dt>Son başarılı çekim</dt><dd>${e(z(s&&s.basarili))}</dd>`}</dl></article>`}).join("")
+ +"<h2>Şu an kullanılmayanlar</h2>"+X.map(([a,u,ne,n])=>`<article><header>${ad(a,u)}<span class="d off">Kullanılmıyor</span></header><dl><dt>Ne verirdi</dt><dd>${e(ne)}</dd><dt>Neden</dt><dd>${e(n)}</dd></dl></article>`).join("")});
+</script></body></html>
