@@ -5,7 +5,7 @@
   python3 engine/kupon.py yayinla LADDER [YORUM] CIKTI_KLASORU
                                               yorumlanmış taslak -> site dosyası + ladder/current yazımı + SNAP satırı
 Kurallar: sadece okuma, bahis yok, para yok. Reddeden siteye (403/429) aynı çalışmada tekrar gidilmez."""
-import csv, datetime as dt, glob, gzip, json, math, os, re, sys, urllib.error, urllib.request
+import csv, datetime as dt, glob, gzip, json, math, os, re, sys, time, urllib.error, urllib.request
 
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 VERI = os.path.join(KOK, "data"); AUTO = os.path.join(VERI, "auto"); ARSIV = os.path.join(VERI, "arsiv")
@@ -15,6 +15,7 @@ KURAL = dict(kupon=5, mac=2, pr_min=70, oran_min=1.06, kupon_oran=(1.10, 1.40), 
 NESINE = {"Origin": "https://www.nesine.com", "Referer": "https://www.nesine.com/"}
 U_BULTEN = "https://bulten.nesine.com/api/bulten/getprebultenfull"
 U_SKOR = "https://ls.nesine.com/api/v2/LiveScore/GetMatchDetailByCodeList"
+U_GECMIS = "https://statisticsv2.iddaa.com/statistics/soccer/recent-matches/{}?matchHistoryType={}&isOnlyCurrentTournament=false"
 U_LAB = "https://batuhanlgn.github.io/iddaa-lab/"
 
 simdi = lambda: dt.datetime.now(TSI)
@@ -74,6 +75,30 @@ def lab():
         kaynak("iddaa_lab", ok=True, durum="HTTP 200", adet=len(d["items"])); return d["items"]
     except (ValueError, KeyError) as e:
         kaynak("iddaa_lab", ok=False, durum="sayfa biçimi değişmiş", adet=0); print("iddaa_lab:", e); return []
+
+def gecmis_al(fut, gun):
+    """iddaa.com'dan takımların son 20 maçı (0 ev sahibi, 1 deplasman, 2 aralarındaki). Günde bir kez çekilir, önbellekte durur."""
+    y = os.path.join(AUTO, "gecmis.json"); O = oku(y, {}); O = O if O.get("gun") == str(gun) else {"gun": str(gun), "mac": {}}
+    for e in fut[:60]:
+        k = str(e["C"])
+        if k in O["mac"]: continue
+        R = {}; bitti = False
+        for tip in (0, 1, 2):
+            b = cek("iddaa_gecmis", U_GECMIS.format(k, tip)); time.sleep(.4)
+            if b is None: bitti = True; break
+            d = json.loads(b).get("data") or {}
+            if not d.get("m"): continue
+            ad = {d["h"]["n"]: e["HN"], d["a"]["n"]: e["AN"]}
+            for m in d["m"]:
+                h, a = m["h"], m["a"]
+                if None in (h.get("rs"), a.get("rs"), h.get("fhs"), a.get("fhs")): continue
+                g = str(dt.datetime.fromtimestamp(m["t"], TSI).date())
+                R[m["mid"]] = [g, ad.get(h["n"], h["n"]), ad.get(a["n"], a["n"]), h["fhs"], a["fhs"], h["rs"], a["rs"]]
+        if bitti: break          # site reddettiyse ya da düştüyse ısrar yok
+        O["mac"][k] = sorted(R.values())
+    else: kaynak("iddaa_gecmis", ok=True, durum="HTTP 200", adet=sum(bool(v) for v in O["mac"].values()))
+    yaz(y, O)
+    return {k: [dict(zip(("tarih", "ev", "dep", "iy_ev", "iy_dep", "ms_ev", "ms_dep"), m), ist="", kod="") for m in v] for k, v in O["mac"].items()}
 
 # ---------- model ----------
 def sade(s):
@@ -166,12 +191,13 @@ def seri(A, ad, alan, saha=None):
         if len(V) == 5: break
     return V
 
-def birlestir(A, e):
+def birlestir(A, e, G=None):
     """İki takımın son 5 genel, ev sahibinin iç saha ve deplasmanın dış saha ortalamalarını birleştirir.
     Beklenen değer = takımın kendi ortalaması ile rakibinin izin verdiği ortalamanın ortası."""
     B = {}
     for alan, C in CIZGI.items():
-        H, D = [seri(A, e["HN"], alan), seri(A, e["HN"], alan, "ev")], [seri(A, e["AN"], alan), seri(A, e["AN"], alan, "dep")]
+        X = G if alan == "gol" and G else A      # goller için iddaa.com geçmişi, korner ve kart için kendi arşivimiz
+        H, D = [seri(X, e["HN"], alan), seri(X, e["HN"], alan, "ev")], [seri(X, e["AN"], alan), seri(X, e["AN"], alan, "dep")]
         if min(len(H[0]), len(D[0])) < 3: continue
         o = lambda T, i: [sum(v[i] for v in t) / len(t) for t in T if len(t) >= 3]   # 3 maçtan az saha verisi sayılmaz
         m = lambda L: sum(L) / len(L)
@@ -249,8 +275,8 @@ def secenekler(e, x, g=None):
                 ekle(f"{on}{tr(c,1)} {y}", f"{kim} {ne} gol {'atarsa' if tur in ('ev','dep') else 'olursa'}", tur, c, y, o, p, m["MBS"])
     return sorted(S, key=lambda s: (-s["pr"], -s["o"]))
 
-def futbol_item(e, x, S, t, A, B):
-    F = [(takim(A, e[k])[-5:], e[k]) for k in ("HN", "AN")]
+def futbol_item(e, x, S, t, A, B, G):
+    F = [(takim(G or A, e[k])[-5:], e[k]) for k in ("HN", "AN")]
     s = S[0]; ad = f"{e['HN']} – {e['AN']}"; fark = abs(s["pm"] - s["pl"]) if x else 0
     why = [f"Seçim: {s['anlam']} tutar, aksi halde yatar.",
            f"Piyasa: Nesine oranı {tr(s['o'])} → pay ayıklanınca %{tr(s['pm'],1)}."]
@@ -259,17 +285,17 @@ def futbol_item(e, x, S, t, A, B):
                 f"En olası skorlar (model): {skorlar(x)}."]
     else: why.append("Model: iddaa·lab bu maçı kapsamıyor, ikinci görüş yok.")
     why += [form_satiri(T, ad_) for T, ad_ in F if len(T) >= 3]
-    why += birlesik_satirlar(B, e) + xg_satiri(A, e)
-    if s["pa"] is not None: why.append(f"Arşiv istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %{tr(s['pa'],1)}.")
+    why += birlesik_satirlar(B, e) + aralarinda(G, e) + xg_satiri(A, e)
+    if s["pa"] is not None: why.append(f"Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %{tr(s['pa'],1)}.")
     why += [f"Risk: Seçimin yatma ihtimali %{100-s['pr']}." + (f" Piyasa ile model arasında {tr(fark,0)} puan fark var." if fark > KURAL["fark"] else ""),
             "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
             f"Güven: " + (f"(%{tr(s['pm'],1)} piyasa + %{tr(s['pl'],1)} model) / 2" if x else f"%{tr(s['pm'],1)} piyasa − 1 puan (model yok)") +
-            (", arşiv istatistiği daha düşük olduğu için aşağı çekildi" if s["pa"] is not None and s["pa"] < s["pr"] else "") + f" → %{s['pr']}."]
+            (", geçmiş maç istatistiği daha düşük olduğu için aşağı çekildi" if s["pa"] is not None and s["pa"] < s["pr"] else "") + f" → %{s['pr']}."]
     return dict(id=str(e["C"]), code=e["C"], m=ad, l=e["_l"], t=e["T"], mbs=s["mbs"], p=s["p"], o=tr(s["o"]), pm=s["pm"], pl=s["pl"],
                 pf=None, px=None, xf=None, pr=s["pr"], res="pending", score="",
                 alt=[f"{q['p']} {tr(q['o'])} (%{q['pr']})" for q in S[1:4]], why=why,
                 src=[f"Nesine bülteni ({damga(t)})", f"iddaa·lab modeli ({damga(t)})" if x else "iddaa·lab: bu maç yok",
-                     f"Kendi maç arşivimiz (Nesine skorları): {len(F[0][0])} + {len(F[1][0])} maç", "Dış piyasa ve kadro: kontrol edilmedi"],
+                     "iddaa.com takım geçmişi (son 20 maç)" if G else "Takım geçmişi: iddaa.com'da yok", "Korner ve kart: kendi arşivimiz (Nesine skorları)" if "korner" in B else "Korner ve kart: arşivde yeterli maç yok", "Dış piyasa ve kadro: kontrol edilmedi"],
                 form=dict(h=form_kutu(*F[0]), a=form_kutu(*F[1])), _b={k: v["toplam"] for k, v in B.items()} | {"ust": {k: v["ust"] for k, v in B.items()}}, _s=S[:4], _uyari=[w for w, v in (("model yok", not x), (f"piyasa-model farkı {tr(fark,0)}", fark > KURAL["fark"])) if v])
 
 def kupon_kur(its, gun):
@@ -312,15 +338,17 @@ def sabah():
     if ev is None: sys.exit("Nesine bülteni alınamadı; taslak değiştirilmedi.")
     ev = [e for e in ev if t < e["_t"] < son]; L = lab(); its = []; elenen = {"pr düşük": 0, "MBS": 0}
     fut = [e for e in ev if e["GT"] == 1]; arsiv_kuyruk(fut); A = arsiv_oku()
-    M = []
+    M = []; X = {e["C"]: lab_bul(e, L) for e in fut}
+    sira = sorted(((min(s["mbs"] for s in S) > KURAL["mac"], -S[0]["pr"], e["C"], e) for e in fut if (S := secenekler(e, X[e["C"]])) and S[0]["pr"] >= 60), key=lambda q: q[:3])
+    GM = gecmis_al([q[3] for q in sira], gun)
     for e in fut:
-        x = lab_bul(e, L); B = birlestir(A, e)
+        x = X[e["C"]]; G = GM.get(str(e["C"])); B = birlestir(A, e, G)
         M.append(dict(t=e["T"], m=f"{e['HN']} – {e['AN']}", l=e["_l"], **{k: {q: v[q] for q in ("ev", "dep", "toplam", "ust", "n")} for k, v in B.items()}))
         S = [s for s in secenekler(e, x, arsiv_gorus(B)) if s["pr"] >= KURAL["pr_min"]]
         if not S: elenen["pr düşük"] += 1; continue
         S = [s for s in S if s["mbs"] <= KURAL["mac"]]
         if not S: elenen["MBS"] += 1; continue
-        its.append(futbol_item(e, x, S, t, A, B))
+        its.append(futbol_item(e, x, S, t, A, B, G))
     C, yedek = kupon_kur(its, gun); bk = basket([e for e in ev if e["GT"] == 2], gun, t)
     en = C[0]["conf"] if C else 0
     note = (f"En güvenilir kupon %{tr(en,1)}; art arda 5 basamak ≈ %{tr(100*(en/100)**5,1)}." if C else "Kurallara uyan kupon çıkmadı.") + \
@@ -342,7 +370,7 @@ def tanimsiz(fut):
 
 def ozet(d):
     """Yorum için kısa özet: uzun analizler yok, yalnızca karar için gerekenler."""
-    s = lambda i: f"{i['code']} | {i['t']} {i['m']} | {i['l']} | {i['p']} {i['o']} | piyasa {i['pm']} model {i.get('pl') or '-'} arşiv {(i.get('_s') or [{}])[0].get('pa') or '-'} → %{i['pr']} | alt: {'; '.join(i['alt']) or '-'}" + (f" | ⚠ {', '.join(i['_uyari'])}" if i.get("_uyari") else "")
+    s = lambda i: f"{i['code']} | {i['t']} {i['m']} | {i['l']} | {i['p']} {i['o']} | piyasa {i['pm']} model {i.get('pl') or '-'} geçmiş {(i.get('_s') or [{}])[0].get('pa') or '-'} → %{i['pr']} | alt: {'; '.join(i['alt']) or '-'}" + (f" | ⚠ {', '.join(i['_uyari'])}" if i.get("_uyari") else "")
     def bs(i):
         b = i.get("_b") or {}
         return [f"  birleşik: " + " | ".join(f"{k} {tr(b[k],1)} (" + ", ".join(f"{c}Ü %{p}" for c, p in b["ust"][k].items()) + ")" for k in CIZGI if k in b)] if b.get("ust") else []
@@ -386,6 +414,10 @@ IST = {"korner": "1", "sari": "3", "isabet": "6", "faul": "13", "top": "11", "su
 
 def ist(r, ad):
     m = re.search(rf"(?:^| ){IST[ad]}:([\d.]+)/([\d.]+)", r["ist"] or ""); return (float(m[1]), float(m[2])) if m else None
+
+def aralarinda(G, e):
+    M = [r for r in G or [] if {r["ev"], r["dep"]} == {e["HN"], e["AN"]}][-5:]
+    return [f"Aralarındaki son {len(M)} maç istatistiği: " + " · ".join(f"{r['ev']} {r['ms_ev']}-{r['ms_dep']} {r['dep']}" for r in reversed(M)) + f"; 2,5 üst {sum(r['ms_ev']+r['ms_dep'] > 2 for r in M)}/{len(M)}."] if len(M) >= 2 else []
 
 def xg_satiri(A, e):
     P = []
