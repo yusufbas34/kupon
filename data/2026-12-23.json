@@ -4,7 +4,7 @@
  "attempt": 2,
  "oddsAt": "23 Ara 00.30 (Nesine)",
  "note": "Merdivenin 1. basamağı (2. deneme). En güvenilir kupon %58.5: tutma ihtimali yarıdan biraz fazla, art arda 5 basamak ≈ %6.9. Korner pazarları istendi ama Nesine bu maçlarda korner açmamış; Sportmonks planı bu ligleri kapsamıyor (EPL, Bundesliga, Danimarka, İskoç Premiership). Form verisi: Nesine İstatistik (Sportradar). Türkiye Kupası maçları bültende yok. Kaybetmeyi göze alabileceğin kadarıyla oyna kral. · 23 Ara 06.40 kontrolü: Nesine bülteni, iddaa·lab ve football-charts bu ortamdan açılmadı; oranlar ve kadrolar yeniden doğrulanamadı, kuponlar değiştirilmeden korundu. Oynamadan önce oranları Nesine'de kontrol et.",
- "status": "pending",
+ "status": "skipped",
  "coupons": [
   {
    "conf": 58.5,
@@ -27,8 +27,8 @@
      "pm": 75.1,
      "pr": 77,
      "px": null,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 1-0, MS 1-0",
      "src": [
       "Nesine bülteni (23 Ara 00.30, TG-KG-Alt/Üst ve maç detay pazarları)",
       "Nesine İstatistik / Sportradar (son 6 maç, 26/27 iç-dış saha bahis istatistikleri)",
@@ -66,8 +66,8 @@
      "pm": 76.2,
      "pr": 76,
      "px": 76.7,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 1-0, MS 1-1 (AEK kazanamadı)",
      "src": [
       "Nesine bülteni (23 Ara 00.30, TG-KG-Alt/Üst ve maç detay pazarları)",
       "Nesine İstatistik / Sportradar (son 6 maç, 26/27 iç-dış saha bahis istatistikleri)",
@@ -91,7 +91,7 @@
    "name": "Kupon 1",
    "note": "",
    "odd": "1,13",
-   "status": "pending"
+   "status": "won"
   },
   {
    "conf": 58.5,
@@ -114,8 +114,8 @@
      "pm": 73.8,
      "pr": 76,
      "px": 74.7,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 0-0, MS 1-0 (1 gol)",
      "src": [
       "Nesine bülteni (23 Ara 00.30, TG-KG-Alt/Üst ve maç detay pazarları)",
       "Nesine İstatistik / Sportradar (son 6 maç, 26/27 iç-dış saha bahis istatistikleri)",
@@ -153,8 +153,8 @@
      "pm": 74.6,
      "pr": 77,
      "px": 74.9,
-     "res": "pending",
-     "score": "",
+     "res": "lost",
+     "score": "İY 0-0, MS 0-1",
      "src": [
       "Nesine bülteni (23 Ara 00.30, TG-KG-Alt/Üst ve maç detay pazarları)",
       "Nesine İstatistik / Sportradar (son 6 maç, 26/27 iç-dış saha bahis istatistikleri)",
@@ -179,7 +179,7 @@
    "name": "Kupon 2",
    "note": "",
    "odd": "1,17",
-   "status": "pending"
+   "status": "lost"
   },
   {
    "conf": 54,
@@ -202,8 +202,8 @@
      "pm": 75.2,
      "pr": 74,
      "px": 76.4,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 0-0, MS 2-1 (3 gol)",
      "src": [
       "Nesine bülteni (23 Ara 00.30, TG-KG-Alt/Üst ve maç detay pazarları)",
       "Korner: Nesine'de bu maçta korner pazarı açılmamış; Sportmonks bu ligleri kapsamıyor; xG/PPDA kaynağı yok",
@@ -238,8 +238,8 @@
      "pm": 74,
      "pr": 73,
      "px": 74.6,
-     "res": "pending",
-     "score": "",
+     "res": "lost",
+     "score": "İY 0-0, MS 1-0",
      "src": [
       "Nesine bülteni (23 Ara 00.30, TG-KG-Alt/Üst ve maç detay pazarları)",
       "Nesine İstatistik (dolaylı: rakiplerin sayfası)",
@@ -263,7 +263,7 @@
    "name": "Kupon 3",
    "note": "",
    "odd": "1,14",
-   "status": "pending"
+   "status": "lost"
   },
   {
    "conf": 51.8,
@@ -286,8 +286,8 @@
      "pm": 74.4,
      "pr": 73,
      "px": 75,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 1-1, MS 2-2",
      "src": [
       "Nesine bülteni (23 Ara 00.30, TG-KG-Alt/Üst ve maç detay pazarları)",
       "Nesine İstatistik (dolaylı)",
@@ -323,8 +323,8 @@
      "pm": 72.2,
      "pr": 71,
      "px": 72.2,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 1-3, MS 1-4 (5 gol)",
      "src": [
       "Nesine bülteni (23 Ara 00.30, TG-KG-Alt/Üst ve maç detay pazarları)",
       "Korner: Nesine'de bu maçta korner pazarı açılmamış; Sportmonks bu ligleri kapsamıyor; xG/PPDA kaynağı yok",
@@ -345,7 +345,7 @@
    "name": "Kupon 4",
    "note": "",
    "odd": "1,20",
-   "status": "pending"
+   "status": "won"
   },
   {
    "conf": 50.4,
@@ -368,8 +368,8 @@
      "pm": 73.6,
      "pr": 71,
      "px": null,
-     "res": "pending",
-     "score": "",
+     "res": "lost",
+     "score": "İY 0-0, MS 0-0",
      "src": [
       "Nesine bülteni (23 Ara 00.30, TG-KG-Alt/Üst ve maç detay pazarları)",
       "Nesine İstatistik / Sportradar (son 6 maç, 26/27 iç-dış saha bahis istatistikleri)",
@@ -406,8 +406,8 @@
      "pm": 72.1,
      "pr": 71,
      "px": null,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 1-0, MS 1-0",
      "src": [
       "Nesine bülteni (23 Ara 00.30, TG-KG-Alt/Üst ve maç detay pazarları)",
       "Korner: Nesine'de bu maçta korner pazarı açılmamış; Sportmonks bu ligleri kapsamıyor; xG/PPDA kaynağı yok",
@@ -428,39 +428,34 @@
    "name": "Kupon 5",
    "note": "",
    "odd": "1,21",
-   "status": "pending"
+   "status": "lost"
   },
   {
-   "id": "d23k6",
-   "name": "Basket Kuponu",
-   "sport": "basketbol",
-   "odd": "1,25",
    "conf": 64,
-   "status": "pending",
-   "note": "Tek maç: EuroCup, London Lions – Cluj Napoca, Cluj Napoca +7,5 handikap. Uzatmalar dahil.",
+   "id": "d23k6",
    "items": [
     {
-     "id": "lions-cluj",
-     "m": "London Lions – Cluj Napoca",
-     "l": "EuroCup",
-     "t": "22:30",
-     "p": "Hnd (-7,5) 2: Cluj Napoca +7,5 (Cluj 8 sayı ya da daha fazla farkla kaybetmez, uzatmalar dahil)",
-     "o": "1,25",
-     "pm": 64.1,
-     "pr": 64,
-     "mbs": 1,
-     "code": "3400923",
-     "res": "pending",
-     "score": "",
      "alt": [
       "Goyang Orions – Daegu Pegasus MS 2 1,25 (güven %64)",
       "Reyer Venezia – Maxima Roma, Roma +7,5 1,26 (güven %63)"
      ],
+     "code": "3400923",
+     "id": "lions-cluj",
+     "l": "EuroCup",
+     "m": "London Lions – Cluj Napoca",
+     "mbs": 1,
+     "o": "1,25",
+     "p": "Hnd (-7,5) 2: Cluj Napoca +7,5 (Cluj 8 sayı ya da daha fazla farkla kaybetmez, uzatmalar dahil)",
+     "pm": 64.1,
+     "pr": 64,
+     "res": "won",
+     "score": "İY 37-37, MS 81-79",
      "src": [
       "Nesine basket bülteni (23 Ara 06.56)",
       "ESPN maç kayıtları: kontrol edilmedi",
       "Sakatlık listesi: NBA maçı değil, kontrol edilmedi"
      ],
+     "t": "22:30",
      "why": [
       "Seçim: Ev sahibi London Lions favori (MS 1 1,30); Cluj +7,5 ile maçı 8 ya da daha fazla sayı farkla kaybetmediği sürece tutar. Uzatma sonucu sayılır.",
       "Piyasa: Nesine 1,25 → pay ayıklanmış ihtimal %64,1. Günün 1,25 ve üstü tekli adayları arasında en yüksek güven.",
@@ -468,7 +463,12 @@
       "Güven: %64. En güvenli iki tekli (%75 × %75 ≈ %56) teklinin altında kaldığı için tek maç."
      ]
     }
-   ]
+   ],
+   "name": "Basket Kuponu",
+   "note": "Tek maç: EuroCup, London Lions – Cluj Napoca, Cluj Napoca +7,5 handikap. Uzatmalar dahil.",
+   "odd": "1,25",
+   "sport": "basketbol",
+   "status": "won"
   }
  ]
 }
