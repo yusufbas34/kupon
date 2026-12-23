@@ -1,0 +1,27 @@
+name: Kaynak testi
+on:
+  workflow_dispatch:
+  push:
+    branches: ['claude/**']
+    paths: ['.github/workflows/probe.yml']
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          mkdir out; cd out
+          D=$(TZ=Europe/Istanbul date +%F)
+          N='-H Origin:https://www.nesine.com -H Referer:https://www.nesine.com/'
+          g(){ f=$1; shift; curl -sL --compressed -m 60 -o "$f" -w "$f %{http_code} %{size_download}\n" "$@" || echo "$f hata"; }
+          g bulten.json $N https://bulten.nesine.com/api/bulten/getprebultenfull
+          g cdn.json $N https://cdnbulten.nesine.com/api/bulten/getprebultenfull
+          g ls.json $N -H 'Content-Type: application/json' -d '[3478535,3452279,3400923]' https://ls.nesine.com/api/v2/LiveScore/GetMatchDetailByCodeList
+          g be.html "https://www.betexplorer.com/?year=${D:0:4}&month=${D:5:2}&day=${D:8:2}"
+          g lab.html https://batuhanlgn.github.io/iddaa-lab/
+          g labmac.html https://batuhanlgn.github.io/iddaa-lab/mac/3452279/
+          g espn.html "https://www.espn.com/soccer/scoreboard/_/date/${D//-/}"
+          gzip -9 *
+      - uses: actions/upload-artifact@v4
+        with: {name: ornek, path: out, retention-days: 3}
