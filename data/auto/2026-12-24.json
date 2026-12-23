@@ -1,0 +1,561 @@
+{
+ "date": "2026-12-24",
+ "oddsAt": "24 Ara 00.34 (Nesine)",
+ "note": "En güvenilir kupon %54,8; art arda 5 basamak ≈ %4,9. Bugün 5 yerine 4 kupon var: kalan maçlar güven ya da MBS kuralına takıldı.",
+ "coupons": [
+  {
+   "id": "d24k1",
+   "name": "Kupon 1",
+   "odd": "1,14",
+   "conf": 54.8,
+   "status": "pending",
+   "note": "",
+   "items": [
+    {
+     "id": "3402740",
+     "code": 3402740,
+     "m": "Paykan – M. Sepahan",
+     "l": "İran Pro Ligi",
+     "t": "16:00",
+     "mbs": 2,
+     "p": "ÇŞ 1-2",
+     "o": "1,07",
+     "pm": 75.2,
+     "pl": null,
+     "pf": null,
+     "px": null,
+     "xf": null,
+     "pr": 74,
+     "res": "pending",
+     "score": "",
+     "alt": [
+      "3,5 Alt 1,07 (%73)"
+     ],
+     "why": [
+      "Seçim: maç berabere bitmezse tutar, aksi halde yatar.",
+      "Piyasa: Nesine oranı 1,07 → pay ayıklanınca %75,2.",
+      "Model: iddaa·lab bu maçı kapsamıyor, ikinci görüş yok.",
+      "Risk: Seçimin yatma ihtimali %26.",
+      "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
+      "Güven: %75,2 piyasa − 1 puan (model yok) → %74."
+     ],
+     "src": [
+      "Nesine bülteni (24 Ara 00.34)",
+      "iddaa·lab: bu maç yok",
+      "Dış piyasa ve kadro: kontrol edilmedi"
+     ],
+     "_s": [
+      {
+       "p": "ÇŞ 1-2",
+       "anlam": "maç berabere bitmezse",
+       "o": 1.07,
+       "pm": 75.2,
+       "pl": null,
+       "pr": 74,
+       "mbs": 2
+      },
+      {
+       "p": "3,5 Alt",
+       "anlam": "maçta en fazla 3 gol olursa",
+       "o": 1.07,
+       "pm": 74.6,
+       "pl": null,
+       "pr": 73,
+       "mbs": 2
+      }
+     ],
+     "_uyari": [
+      "model yok"
+     ]
+    },
+    {
+     "id": "3402741",
+     "code": 3402741,
+     "m": "Fajr Sepasi – Shams Azar Qazvin",
+     "l": "İran Pro Ligi",
+     "t": "14:30",
+     "mbs": 2,
+     "p": "ÇŞ 1-2",
+     "o": "1,07",
+     "pm": 75.1,
+     "pl": null,
+     "pf": null,
+     "px": null,
+     "xf": null,
+     "pr": 74,
+     "res": "pending",
+     "score": "",
+     "alt": [],
+     "why": [
+      "Seçim: maç berabere bitmezse tutar, aksi halde yatar.",
+      "Piyasa: Nesine oranı 1,07 → pay ayıklanınca %75,1.",
+      "Model: iddaa·lab bu maçı kapsamıyor, ikinci görüş yok.",
+      "Risk: Seçimin yatma ihtimali %26.",
+      "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
+      "Güven: %75,1 piyasa − 1 puan (model yok) → %74."
+     ],
+     "src": [
+      "Nesine bülteni (24 Ara 00.34)",
+      "iddaa·lab: bu maç yok",
+      "Dış piyasa ve kadro: kontrol edilmedi"
+     ],
+     "_s": [
+      {
+       "p": "ÇŞ 1-2",
+       "anlam": "maç berabere bitmezse",
+       "o": 1.07,
+       "pm": 75.1,
+       "pl": null,
+       "pr": 74,
+       "mbs": 2
+      }
+     ],
+     "_uyari": [
+      "model yok"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d24k2",
+   "name": "Kupon 2",
+   "odd": "1,14",
+   "conf": 54.8,
+   "status": "pending",
+   "note": "",
+   "items": [
+    {
+     "id": "3402750",
+     "code": 3402750,
+     "m": "Al Nasr Dubai – Khor Fakkan",
+     "l": "BAE - Arap Körfez Ligi",
+     "t": "15:50",
+     "mbs": 2,
+     "p": "İY 0,5 Üst",
+     "o": "1,07",
+     "pm": 75.0,
+     "pl": null,
+     "pf": null,
+     "px": null,
+     "xf": null,
+     "pr": 74,
+     "res": "pending",
+     "score": "",
+     "alt": [
+      "4,5 Alt 1,07 (%73)"
+     ],
+     "why": [
+      "Seçim: ilk yarıda en az 1 gol olursa tutar, aksi halde yatar.",
+      "Piyasa: Nesine oranı 1,07 → pay ayıklanınca %75,0.",
+      "Model: iddaa·lab bu maçı kapsamıyor, ikinci görüş yok.",
+      "Risk: Seçimin yatma ihtimali %26.",
+      "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
+      "Güven: %75,0 piyasa − 1 puan (model yok) → %74."
+     ],
+     "src": [
+      "Nesine bülteni (24 Ara 00.34)",
+      "iddaa·lab: bu maç yok",
+      "Dış piyasa ve kadro: kontrol edilmedi"
+     ],
+     "_s": [
+      {
+       "p": "İY 0,5 Üst",
+       "anlam": "ilk yarıda en az 1 gol olursa",
+       "o": 1.07,
+       "pm": 75.0,
+       "pl": null,
+       "pr": 74,
+       "mbs": 2
+      },
+      {
+       "p": "4,5 Alt",
+       "anlam": "maçta en fazla 4 gol olursa",
+       "o": 1.07,
+       "pm": 74.7,
+       "pl": null,
+       "pr": 73,
+       "mbs": 2
+      }
+     ],
+     "_uyari": [
+      "model yok"
+     ]
+    },
+    {
+     "id": "3407190",
+     "code": 3407190,
+     "m": "Sharjah – AL Ain",
+     "l": "BAE - Arap Körfez Ligi",
+     "t": "18:35",
+     "mbs": 2,
+     "p": "ÇŞ X-2",
+     "o": "1,07",
+     "pm": 75.5,
+     "pl": null,
+     "pf": null,
+     "px": null,
+     "xf": null,
+     "pr": 74,
+     "res": "pending",
+     "score": "",
+     "alt": [
+      "ÇŞ 1-2 1,08 (%73)",
+      "İY 0,5 Üst 1,11 (%71)"
+     ],
+     "why": [
+      "Seçim: ev sahibi kazanmazsa tutar, aksi halde yatar.",
+      "Piyasa: Nesine oranı 1,07 → pay ayıklanınca %75,5.",
+      "Model: iddaa·lab bu maçı kapsamıyor, ikinci görüş yok.",
+      "Risk: Seçimin yatma ihtimali %26.",
+      "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
+      "Güven: %75,5 piyasa − 1 puan (model yok) → %74."
+     ],
+     "src": [
+      "Nesine bülteni (24 Ara 00.34)",
+      "iddaa·lab: bu maç yok",
+      "Dış piyasa ve kadro: kontrol edilmedi"
+     ],
+     "_s": [
+      {
+       "p": "ÇŞ X-2",
+       "anlam": "ev sahibi kazanmazsa",
+       "o": 1.07,
+       "pm": 75.5,
+       "pl": null,
+       "pr": 74,
+       "mbs": 2
+      },
+      {
+       "p": "ÇŞ 1-2",
+       "anlam": "maç berabere bitmezse",
+       "o": 1.08,
+       "pm": 75.0,
+       "pl": null,
+       "pr": 73,
+       "mbs": 2
+      },
+      {
+       "p": "İY 0,5 Üst",
+       "anlam": "ilk yarıda en az 1 gol olursa",
+       "o": 1.11,
+       "pm": 72.0,
+       "pl": null,
+       "pr": 71,
+       "mbs": 2
+      }
+     ],
+     "_uyari": [
+      "model yok"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d24k3",
+   "name": "Kupon 3",
+   "odd": "1,16",
+   "conf": 53.3,
+   "status": "pending",
+   "note": "",
+   "items": [
+    {
+     "id": "3402737",
+     "code": 3402737,
+     "m": "Cer. Cleopatra – El Ahly (Mıs)",
+     "l": "Mısır Premier Lig",
+     "t": "21:00",
+     "mbs": 2,
+     "p": "Ev 1,5 Alt",
+     "o": "1,07",
+     "pm": 74.7,
+     "pl": null,
+     "pf": null,
+     "px": null,
+     "xf": null,
+     "pr": 73,
+     "res": "pending",
+     "score": "",
+     "alt": [
+      "Dep 2,5 Alt 1,07 (%73)",
+      "ÇŞ 1-2 1,10 (%72)",
+      "3,5 Alt 1,11 (%71)"
+     ],
+     "why": [
+      "Seçim: Cer. Cleopatra en fazla 1 gol atarsa tutar, aksi halde yatar.",
+      "Piyasa: Nesine oranı 1,07 → pay ayıklanınca %74,7.",
+      "Model: iddaa·lab bu maçı kapsamıyor, ikinci görüş yok.",
+      "Risk: Seçimin yatma ihtimali %27.",
+      "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
+      "Güven: %74,7 piyasa − 1 puan (model yok) → %73."
+     ],
+     "src": [
+      "Nesine bülteni (24 Ara 00.34)",
+      "iddaa·lab: bu maç yok",
+      "Dış piyasa ve kadro: kontrol edilmedi"
+     ],
+     "_s": [
+      {
+       "p": "Ev 1,5 Alt",
+       "anlam": "Cer. Cleopatra en fazla 1 gol atarsa",
+       "o": 1.07,
+       "pm": 74.7,
+       "pl": null,
+       "pr": 73,
+       "mbs": 2
+      },
+      {
+       "p": "Dep 2,5 Alt",
+       "anlam": "El Ahly (Mıs) en fazla 2 gol atarsa",
+       "o": 1.07,
+       "pm": 74.9,
+       "pl": null,
+       "pr": 73,
+       "mbs": 2
+      },
+      {
+       "p": "ÇŞ 1-2",
+       "anlam": "maç berabere bitmezse",
+       "o": 1.1,
+       "pm": 73.8,
+       "pl": null,
+       "pr": 72,
+       "mbs": 2
+      },
+      {
+       "p": "3,5 Alt",
+       "anlam": "maçta en fazla 3 gol olursa",
+       "o": 1.11,
+       "pm": 72.1,
+       "pl": null,
+       "pr": 71,
+       "mbs": 2
+      }
+     ],
+     "_uyari": [
+      "model yok"
+     ]
+    },
+    {
+     "id": "3402738",
+     "code": 3402738,
+     "m": "AL Ittihad – ZED",
+     "l": "Mısır Premier Lig",
+     "t": "18:00",
+     "mbs": 2,
+     "p": "Ev 1,5 Alt",
+     "o": "1,08",
+     "pm": 74.3,
+     "pl": null,
+     "pf": null,
+     "px": null,
+     "xf": null,
+     "pr": 73,
+     "res": "pending",
+     "score": "",
+     "alt": [
+      "İY 1,5 Alt 1,08 (%73)",
+      "ÇŞ X-2 1,11 (%71)"
+     ],
+     "why": [
+      "Seçim: AL Ittihad en fazla 1 gol atarsa tutar, aksi halde yatar.",
+      "Piyasa: Nesine oranı 1,08 → pay ayıklanınca %74,3.",
+      "Model: iddaa·lab bu maçı kapsamıyor, ikinci görüş yok.",
+      "Risk: Seçimin yatma ihtimali %27.",
+      "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
+      "Güven: %74,3 piyasa − 1 puan (model yok) → %73."
+     ],
+     "src": [
+      "Nesine bülteni (24 Ara 00.34)",
+      "iddaa·lab: bu maç yok",
+      "Dış piyasa ve kadro: kontrol edilmedi"
+     ],
+     "_s": [
+      {
+       "p": "Ev 1,5 Alt",
+       "anlam": "AL Ittihad en fazla 1 gol atarsa",
+       "o": 1.08,
+       "pm": 74.3,
+       "pl": null,
+       "pr": 73,
+       "mbs": 2
+      },
+      {
+       "p": "İY 1,5 Alt",
+       "anlam": "ilk yarıda en fazla 1 gol olursa",
+       "o": 1.08,
+       "pm": 74.2,
+       "pl": null,
+       "pr": 73,
+       "mbs": 2
+      },
+      {
+       "p": "ÇŞ X-2",
+       "anlam": "ev sahibi kazanmazsa",
+       "o": 1.11,
+       "pm": 72.3,
+       "pl": null,
+       "pr": 71,
+       "mbs": 2
+      }
+     ],
+     "_uyari": [
+      "model yok"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d24k4",
+   "name": "Kupon 4",
+   "odd": "1,24",
+   "conf": 50.4,
+   "status": "pending",
+   "note": "",
+   "items": [
+    {
+     "id": "3402736",
+     "code": 3402736,
+     "m": "Petrojet – Modern Sport Club",
+     "l": "Mısır Premier Lig",
+     "t": "21:00",
+     "mbs": 2,
+     "p": "İY 1,5 Alt",
+     "o": "1,11",
+     "pm": 72.3,
+     "pl": null,
+     "pf": null,
+     "px": null,
+     "xf": null,
+     "pr": 71,
+     "res": "pending",
+     "score": "",
+     "alt": [],
+     "why": [
+      "Seçim: ilk yarıda en fazla 1 gol olursa tutar, aksi halde yatar.",
+      "Piyasa: Nesine oranı 1,11 → pay ayıklanınca %72,3.",
+      "Model: iddaa·lab bu maçı kapsamıyor, ikinci görüş yok.",
+      "Risk: Seçimin yatma ihtimali %29.",
+      "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
+      "Güven: %72,3 piyasa − 1 puan (model yok) → %71."
+     ],
+     "src": [
+      "Nesine bülteni (24 Ara 00.34)",
+      "iddaa·lab: bu maç yok",
+      "Dış piyasa ve kadro: kontrol edilmedi"
+     ],
+     "_s": [
+      {
+       "p": "İY 1,5 Alt",
+       "anlam": "ilk yarıda en fazla 1 gol olursa",
+       "o": 1.11,
+       "pm": 72.3,
+       "pl": null,
+       "pr": 71,
+       "mbs": 2
+      }
+     ],
+     "_uyari": [
+      "model yok"
+     ]
+    },
+    {
+     "id": "3402739",
+     "code": 3402739,
+     "m": "ZOB Ahan I. – Kheybar Khorramabad",
+     "l": "İran Pro Ligi",
+     "t": "14:30",
+     "mbs": 2,
+     "p": "ÇŞ 1-X",
+     "o": "1,12",
+     "pm": 72.1,
+     "pl": null,
+     "pf": null,
+     "px": null,
+     "xf": null,
+     "pr": 71,
+     "res": "pending",
+     "score": "",
+     "alt": [],
+     "why": [
+      "Seçim: deplasman kazanmazsa tutar, aksi halde yatar.",
+      "Piyasa: Nesine oranı 1,12 → pay ayıklanınca %72,1.",
+      "Model: iddaa·lab bu maçı kapsamıyor, ikinci görüş yok.",
+      "Risk: Seçimin yatma ihtimali %29.",
+      "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
+      "Güven: %72,1 piyasa − 1 puan (model yok) → %71."
+     ],
+     "src": [
+      "Nesine bülteni (24 Ara 00.34)",
+      "iddaa·lab: bu maç yok",
+      "Dış piyasa ve kadro: kontrol edilmedi"
+     ],
+     "_s": [
+      {
+       "p": "ÇŞ 1-X",
+       "anlam": "deplasman kazanmazsa",
+       "o": 1.12,
+       "pm": 72.1,
+       "pl": null,
+       "pr": 71,
+       "mbs": 2
+      }
+     ],
+     "_uyari": [
+      "model yok"
+     ]
+    }
+   ]
+  }
+ ],
+ "basket": [
+  {
+   "id": "d24k6",
+   "name": "Basket Kuponu",
+   "sport": "basketbol",
+   "odd": "1,26",
+   "conf": 63,
+   "status": "pending",
+   "note": "Tek maç. Uzatmalar dahil.",
+   "items": [
+    {
+     "id": "3402781",
+     "code": 3402781,
+     "m": "New Orleans – Oklahoma",
+     "l": "NBA",
+     "t": "04:00",
+     "p": "Hnd (6,5) 1: New Orleans +6,5",
+     "o": "1,26",
+     "pm": 63.4,
+     "pr": 63,
+     "mbs": 1,
+     "res": "pending",
+     "score": "",
+     "alt": [
+      "Phoenix – Indiana: Hnd (-6,5) 2: Indiana +6,5 1,28 (%62)",
+      "Atlanta – Detroit: Hnd (-6,5) 2: Detroit +6,5 1,29 (%61)",
+      "LA Lakers – Denver: Hnd (-7,5) 2: Denver +7,5 1,29 (%61)"
+     ],
+     "src": [
+      "Nesine basket bülteni (24 Ara 00.34)",
+      "Sakatlık listesi: kontrol edilmedi"
+     ],
+     "why": [
+      "Seçim: Hnd (6,5) 1: New Orleans +6,5; uzatmalar dahil sonuca göre.",
+      "Piyasa: Nesine oranı 1,26 → pay ayıklanınca %63,4. 1,25 ve üstü tekli adayların en yükseği.",
+      "Risk: Yatma ihtimali %37; ikinci görüş ve sakatlık bilgisi yok.",
+      "Güven: sadece piyasa → %63."
+     ]
+    }
+   ]
+  }
+ ],
+ "yedek": [],
+ "tarama": {
+  "futbol": 37,
+  "aday": 8,
+  "elenen": {
+   "pr düşük": 15,
+   "MBS": 14
+  }
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "2026-12-21": {
+  "3392288|İY KG Yok (ilk yarıda iki takım birden gol atmaz)": {
+   "m": "Ath Bilbao – Real Betis",
+   "p": "İY KG Yok (ilk yarıda iki takım birden gol atmaz)",
+   "pr": 75,
+   "res": "won",
+   "score": "İY 0-1, MS 2-1"
+  },
+  "3397016|ÇŞ 1-2 (maç berabere bitmez)": {
+   "m": "Chelsea – Aston Villa",
+   "p": "ÇŞ 1-2 (maç berabere bitmez)",
+   "pr": 75,
+   "res": "won",
+   "score": "İY 0-2, MS 0-2"
+  },
+  "3472012|4,5 Alt (maçta en fazla 4 gol olur)": {
+   "m": "Hamkam – Kongsvinger",
+   "p": "4,5 Alt (maçta en fazla 4 gol olur)",
+   "pr": 74,
+   "res": "won",
+   "score": "İY 1-0, MS 1-0"
+  },
+  "3392159|1,5 Üst (maçta en az 2 gol olur)": {
+   "m": "Celta Vigo B – C. Dep. Eldense",
+   "p": "1,5 Üst (maçta en az 2 gol olur)",
+   "pr": 74,
+   "res": "won",
+   "score": "İY 1-2, MS 1-3"
+  },
+  "3397017|2Y KG Yok (ikinci yarıda iki takım birden gol atmaz)": {
+   "m": "Trabzonspor – Kocaelispor",
+   "p": "2Y KG Yok (ikinci yarıda iki takım birden gol atmaz)",
+   "pr": 73,
+   "res": "won",
+   "score": "İY 0-0, MS 0-1"
+  },
+  "3392024|Benfica 4,5 Alt (Benfica maçta en fazla 4 gol atar)": {
+   "m": "Rio Ave – Benfica",
+   "p": "Benfica 4,5 Alt (Benfica maçta en fazla 4 gol atar)",
+   "pr": 73,
+   "res": "lost",
+   "score": "İY 1-2, MS 2-5"
+  },
+  "3392710|ÇŞ 1-2 (maç berabere bitmez)": {
+   "m": "Manisa FK – Sarıyer",
+   "p": "ÇŞ 1-2 (maç berabere bitmez)",
+   "pr": 73,
+   "res": "won",
+   "score": "İY 3-0, MS 6-2"
+  },
+  "3392028|1,5 Üst (maçta en az 2 gol olur)": {
+   "m": "Famalicao – Porto",
+   "p": "1,5 Üst (maçta en az 2 gol olur)",
+   "pr": 71,
+   "res": "won",
+   "score": "İY 1-3, MS 3-4"
+  },
+  "3448829|ÇŞ X-2 (Arabi Doha kaybetmez)": {
+   "m": "Al Mesaimeer – Arabi Doha",
+   "p": "ÇŞ X-2 (Arabi Doha kaybetmez)",
+   "pr": 72,
+   "res": "won",
+   "score": "İY 0-2, MS 2-3"
+  },
+  "3392096|İY KG Yok (ilk yarıda iki takım birden gol atmaz)": {
+   "m": "AL Ittihad – AL Shabab (Sar)",
+   "p": "İY KG Yok (ilk yarıda iki takım birden gol atmaz)",
+   "pr": 71,
+   "res": "lost",
+   "score": "İY 2-3, MS 4-4"
+  },
+  "3401186|Hnd (-6,5) 2: New York +6,5": {
+   "m": "Cleveland – New York",
+   "p": "Hnd (-6,5) 2: New York +6,5",
+   "pr": 63,
+   "res": "lost",
+   "score": "İY 53-47, MS 107-100"
+  }
+ },
+ "2026-12-22": {
+  "3400700|ÇŞ 1-X (Lazio kazanamaz)": {
+   "m": "Inter – Lazio",
+   "p": "ÇŞ 1-X (Lazio kazanamaz)",
+   "pr": 75,
+   "res": "lost",
+   "score": "İY 0-1, MS 1-2"
+  },
+  "3430248|1,5 Üst (maçta en az 2 gol)": {
+   "m": "Notts County – Blackpool",
+   "p": "1,5 Üst (maçta en az 2 gol)",
+   "pr": 73,
+   "res": "won",
+   "score": "İY 1-0, MS 2-2"
+  },
+  "3430252|ÇŞ 1-2 (maç berabere bitmez)": {
+   "m": "Barnet – Leicester City",
+   "p": "ÇŞ 1-2 (maç berabere bitmez)",
+   "pr": 73,
+   "res": "won",
+   "score": "İY 0-2, MS 1-5"
+  },
+  "3452267|ÇŞ 1-2 (maç berabere bitmez)": {
+   "m": "Başakşehir – Bursaspor",
+   "p": "ÇŞ 1-2 (maç berabere bitmez)",
+   "pr": 72,
+   "res": "won",
+   "score": "İY 1-0, MS 2-0"
+  },
+  "3468363|MS 1 (Esperance kazanır)": {
+   "m": "Esperance – ES Zarzis",
+   "p": "MS 1 (Esperance kazanır)",
+   "pr": 72,
+   "res": "won",
+   "score": "İY 2-0, MS 3-0"
+  },
+  "3452282|MS 1 (Kasımpaşa kazanır)": {
+   "m": "Kasımpaşa – Malatya Yeşilyurt",
+   "p": "MS 1 (Kasımpaşa kazanır)",
+   "pr": 71,
+   "res": "won",
+   "score": "İY 1-0, MS 5-3"
+  },
+  "3464391|ÇŞ 1-2 (maç berabere bitmez)": {
+   "m": "Mansfield – Leyton Orient",
+   "p": "ÇŞ 1-2 (maç berabere bitmez)",
+   "pr": 71,
+   "res": "lost",
+   "score": "İY 1-0, MS 1-1"
+  },
+  "3392022|2,5 Üst (maçta en az 3 gol)": {
+   "m": "Sporting CP – Estoril",
+   "p": "2,5 Üst (maçta en az 3 gol)",
+   "pr": 71,
+   "res": "won",
+   "score": "İY 0-1, MS 3-1"
+  },
+  "3430256|2,5 Üst (maçta en az 3 gol)": {
+   "m": "Wycombe – Arsenal U21",
+   "p": "2,5 Üst (maçta en az 3 gol)",
+   "pr": 70,
+   "res": "won",
+   "score": "İY 3-0, MS 3-1"
+  },
+  "3400680|ÇŞ 1-X (Wigan kazanamaz)": {
+   "m": "Bolton U21 – Wigan U21",
+   "p": "ÇŞ 1-X (Wigan kazanamaz)",
+   "pr": 70,
+   "res": "won",
+   "score": "İY 2-2, MS 6-5"
+  },
+  "3400937|MS 2 (Real Madrid kazanır, uzatmalar dahil)": {
+   "m": "Virtus Bologna – Real Madrid",
+   "p": "MS 2 (Real Madrid kazanır, uzatmalar dahil)",
+   "pr": 64,
+   "res": "lost",
+   "score": "İY 55-55, MS 113-105"
+  }
+ },
+ "2026-12-23": {
+  "3478535|3,5 Alt": {
+   "m": "Maghreb Fes – Moghreb Tetouan",
+   "p": "3,5 Alt",
+   "pr": 77,
+   "res": "won",
+   "score": "İY 1-0, MS 1-0"
+  },
+  "3452279|ÇŞ 1-X (AEK kazanamaz)": {
+   "m": "Olympiakos – AEK",
+   "p": "ÇŞ 1-X (AEK kazanamaz)",
+   "pr": 76,
+   "res": "won",
+   "score": "İY 1-0, MS 1-1"
+  },
+  "3392031|3,5 Alt": {
+   "m": "Portimonense – Lusitania",
+   "p": "3,5 Alt",
+   "pr": 76,
+   "res": "won",
+   "score": "İY 0-0, MS 1-0"
+  },
+  "3400722|1,5 Üst": {
+   "m": "Arbroath – Inverness",
+   "p": "1,5 Üst",
+   "pr": 77,
+   "res": "lost",
+   "score": "İY 0-0, MS 0-1"
+  },
+  "3466178|1,5 Üst": {
+   "m": "Yokohama FC – Yokohama F. Marinos",
+   "p": "1,5 Üst",
+   "pr": 74,
+   "res": "won",
+   "score": "İY 0-0, MS 2-1"
+  },
+  "3466183|1,5 Üst": {
+   "m": "Machida Zelvia – Kashiwa Reysol",
+   "p": "1,5 Üst",
+   "pr": 71,
+   "res": "won",
+   "score": "İY 1-3, MS 1-4"
+  },
+  "3400679|İY 1,5 Alt": {
+   "m": "Zamalek – Talaea El Gaish",
+   "p": "İY 1,5 Alt",
+   "pr": 71,
+   "res": "won",
+   "score": "İY 1-0, MS 1-0"
+  }
+ }
+}
