@@ -14,7 +14,12 @@ Elle çalıştırma: `gh api -X POST repos/yusufbas34/kupon/actions/workflows/ku
 
 ## Claude'un günlük işi
 1. `git pull`, `data/auto/ozet.md` oku. Tarih bugün değilse yukarıdaki komutla `sabah` çalıştır.
-2. Şüpheli maçlarda kadro ve form kontrol et. Kararı `yorum.json` olarak yaz (hepsi isteğe bağlı):
+2. Yorumla. Özetteki `birleşik` satırı iki takımın son 5 genel + iç/dış saha ortalamalarını birleştirir (gol, korner, sarı kart).
+   - Seçim bu tabloyla çelişiyorsa `alt` ya da `yedek` ile değiştir; destekliyorsa bunu `why` satırında sayılarla yaz.
+   - Beklenen değer çizgiye yakınsa (ör. 9 korner beklentisinde 8,5 üst ≈ %54) güvenli sayma. En az %70 kuralı burada da geçerli.
+   - Birleşik satırı yoksa arşivde yeterli maç yok demektir; uydurma, "istatistik yetersiz" yaz.
+   - Korner seçimi ancak Nesine'de pazar açıksa ve adı doğrulandıysa konur ("Tanınmayan yüksek çizgili pazarlar" bölümü ipucu verir).
+   Şüpheli maçlarda kadro ve form kontrol et. Kararı `yorum.json` olarak yaz (hepsi isteğe bağlı):
    `{"not":"…","mac":{"<kod>":{"why":["Kadro: …"],"alt":"3,5 Alt","yedek":<yedek maç kodu>,"neden":"…"}}}`
    `alt`, o maçın özetteki alternatiflerinden biri; `yedek`, özetin Yedek bölümündeki bir maç olmalı.
 3. `ladder/current` belgesini `db_get` + `as_file:true` ile dosyaya al (içeriğini okuma).

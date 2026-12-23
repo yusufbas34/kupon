@@ -15,7 +15,7 @@ th button{all:unset;cursor:pointer;font-weight:600;font-size:.88rem}th button:fo
 <a href="./">← Kuponlara dön</a> · <a href="kaynaklar.html">Kaynaklar</a>
 <h1>Takım istatistikleri</h1>
 <p class="soft" id="bilgi">Yükleniyor…</p>
-<div class="f"><button type="button" data-g="gol" aria-pressed="true">Gol</button><button type="button" data-g="ist" aria-pressed="false">Korner, kart, xG</button><button type="button" data-g="hakem" aria-pressed="false">Hakem</button>
+<div class="f"><button type="button" data-g="bugun" aria-pressed="false">Bugünün maçları</button><button type="button" data-g="gol" aria-pressed="true">Gol</button><button type="button" data-g="ist" aria-pressed="false">Korner, kart, xG</button><button type="button" data-g="hakem" aria-pressed="false">Hakem</button>
 <input id="q" type="search" placeholder="Takım ya da hakem ara" aria-label="Takım ya da hakem ara"><select id="lig" aria-label="Lig"><option value="">Bütün ligler</option></select></div>
 <div class="t"><table><thead id="bas"></thead><tbody id="govde"></tbody></table></div>
 </main><script>
@@ -24,11 +24,12 @@ const csv=t=>t.trim().split(/\r?\n/).map(l=>[...l.matchAll(/(?:^|,)(?:"((?:[^"]|
 const say=(r,k)=>{const m=(" "+(r.ist||"")).match(new RegExp(" "+k+":([\\d.]+)/([\\d.]+)"));return m?[+m[1],+m[2]]:null};
 const ort=a=>a.length?a.reduce((x,y)=>x+y,0)/a.length:null,yuz=a=>a.length?100*a.filter(Boolean).length/a.length:null;
 const S1=v=>v==null?"–":v.toLocaleString("tr-TR",{minimumFractionDigits:1,maximumFractionDigits:1}),S2=v=>v==null?"–":"%"+Math.round(v);
-let M=[],G="gol",SIRA=1,YON=-1;
-const K={gol:[["Takım"],["Maç"],["Attı",S1],["Yedi",S1],["1,5 üst",S2],["2,5 üst",S2],["3,5 üst",S2],["KG var",S2],["İY gol",S2]],
+let M=[],BG=[],G="gol",SIRA=1,YON=-1;
+const K={bugun:[["Maç"],["Saat"],["Beklenen gol",S1],["1,5 üst",S2],["2,5 üst",S2],["3,5 üst",S2],["Beklenen korner",S1],["7,5 üst",S2],["8,5 üst",S2],["9,5 üst",S2],["Beklenen sarı kart",S1],["3,5 üst",S2]],
+ gol:[["Takım"],["Maç"],["Attı",S1],["Yedi",S1],["1,5 üst",S2],["2,5 üst",S2],["3,5 üst",S2],["KG var",S2],["İY gol",S2]],
  ist:[["Takım"],["Maç"],["Korner",S1],["Rakip korner",S1],["Toplam korner",S1],["Sarı kart",S1],["Toplam kart",S1],["Şut",S1],["İsabetli",S1],["xG",S1]],
  hakem:[["Hakem"],["Maç"],["Sarı kart",S1],["Faul",S1],["Gol",S1]]};
-const satirlar=()=>{const L=$("lig").value,D=new Map(),ek=(k,l,v)=>{if(!k)return;if(!D.has(k))D.set(k,{l,v:[]});D.get(k).v.push(v)};
+const satirlar=()=>{const L=$("lig").value;if(G==="bugun")return BG.filter(m=>!L||m.l===L).map(m=>{const g=(a,c)=>m[a]?(c?m[a].ust[c]:m[a].toplam):null;return [m.m,m.t,g("gol"),g("gol","1,5"),g("gol","2,5"),g("gol","3,5"),g("korner"),g("korner","7,5"),g("korner","8,5"),g("korner","9,5"),g("sari"),g("sari","3,5"),m.l]});const D=new Map(),ek=(k,l,v)=>{if(!k)return;if(!D.has(k))D.set(k,{l,v:[]});D.get(k).v.push(v)};
  for(const r of M){if(L&&r.lig!==L)continue;if(G==="hakem")ek(r.hakem,r.lig,r);else{ek(r.ev,r.lig,[r,0]);ek(r.dep,r.lig,[r,1])}}
  return [...D].map(([k,{l,v}])=>{
   if(G==="hakem"){const t=x=>ort(v.map(r=>say(r,x)).filter(Boolean).map(a=>a[0]+a[1]));return [k,v.length,t(3),t(13),ort(v.map(r=>r.ms_ev+r.ms_dep)),l]}
@@ -37,16 +38,17 @@ const satirlar=()=>{const L=$("lig").value,D=new Map(),ek=(k,l,v)=>{if(!k)return
   const t=(x,f)=>ort(v.map(([r,d])=>{const a=say(r,x);return a&&f(a[d],a[1-d])}).filter(z=>z!=null)),b=a=>a,y=(a,c)=>c,h=(a,c)=>a+c;
   return [k,v.length,t(1,b),t(1,y),t(1,h),t(3,b),t(3,h),t(119,b),t(6,b),t(121,b),l]})};
 function ciz(){const C=K[G],q=$("q").value.trim().toLocaleLowerCase("tr");
- const R=satirlar().filter(r=>!q||r[0].toLocaleLowerCase("tr").includes(q)).sort((a,b)=>SIRA===0?-YON*a[0].localeCompare(b[0],"tr"):YON*((a[SIRA]??-1)-(b[SIRA]??-1))||b[1]-a[1]||a[0].localeCompare(b[0],"tr"));
+ const R=satirlar().filter(r=>!q||r[0].toLocaleLowerCase("tr").includes(q)).sort((a,b)=>SIRA===0?-YON*a[0].localeCompare(b[0],"tr"):(typeof (a[SIRA]??b[SIRA])==="string"?YON*String(a[SIRA]).localeCompare(b[SIRA]):YON*((a[SIRA]??-1)-(b[SIRA]??-1)))||(G==="bugun"?0:b[1]-a[1])||a[0].localeCompare(b[0],"tr"));
  $("bas").innerHTML="<tr>"+C.map((c,i)=>`<th scope="col"${i===SIRA?` aria-sort="${YON<0?"descending":"ascending"}"`:""}><button type="button" data-s="${i}">${c[0]}${i===SIRA?(YON<0?" ↓":" ↑"):""}</button></th>`).join("")+"</tr>";
  $("govde").innerHTML=R.slice(0,300).map(r=>"<tr>"+C.map((c,i)=>`<td>${i?(c[1]?c[1](r[i]):r[i]):e(r[0])+`<small>${e(r[r.length-1])}</small>`}</td>`).join("")+"</tr>").join("")||`<tr><td colspan="${C.length}">Eşleşen kayıt yok.</td></tr>`}
 document.addEventListener("click",x=>{const g=x.target.closest("[data-g]"),s=x.target.closest("[data-s]");
- if(g){G=g.dataset.g;SIRA=1;YON=-1;document.querySelectorAll("[data-g]").forEach(b=>b.setAttribute("aria-pressed",b===g));ciz()}
+ if(g){G=g.dataset.g;SIRA=1;YON=G==="bugun"?1:-1;document.querySelectorAll("[data-g]").forEach(b=>b.setAttribute("aria-pressed",b===g));ciz()}
  if(s){const n=+s.dataset.s;YON=n===SIRA?-YON:-1;SIRA=n;ciz()}});
 $("q").oninput=$("lig").onchange=ciz;
 (async()=>{const now=new Date(),A=[];for(let i=0;i<8;i++){const d=new Date(Date.UTC(now.getUTCFullYear(),now.getUTCMonth()+1-i,1));A.push(d.toISOString().slice(0,7))}
  const P=await Promise.all(A.map(a=>fetch(`data/arsiv/${a}.csv`,{cache:"no-store"}).then(r=>r.ok?r.text():"").catch(()=>"")));
  for(const t of P){if(!t)continue;const [b,...s]=csv(t);for(const r of s){const o={};b.forEach((k,i)=>o[k]=i>4&&i<9?+r[i]:r[i]);M.push(o)}}
- const L=[...new Set(M.map(r=>r.lig))].sort((a,b)=>a.localeCompare(b,"tr"));$("lig").innerHTML+=L.map(l=>`<option>${e(l)}</option>`).join("");
- $("bilgi").textContent=M.length?`Arşivde ${L.length} ligden ${M.length} maç var ve her gün büyüyor. Maç sayısı az olan takımın ortalaması yanıltabilir. Sıralamak için sütun başlığına dokun.`:"Arşivde henüz maç yok.";ciz()})();
+ const gun=now.toLocaleDateString("sv-SE",{timeZone:"Europe/Istanbul"});BG=await fetch(`data/auto/${gun}.json`,{cache:"no-store"}).then(r=>r.ok?r.json():{}).then(d=>d.maclar||[]).catch(()=>[]);
+ const L=[...new Set([...M.map(r=>r.lig),...BG.map(m=>m.l)])].sort((a,b)=>a.localeCompare(b,"tr"));$("lig").innerHTML+=L.map(l=>`<option>${e(l)}</option>`).join("");
+ $("bilgi").textContent=M.length?`Arşivde ${new Set(M.map(r=>r.lig)).size} ligden ${M.length} maç var ve her gün büyüyor. Maç sayısı az olan takımın ortalaması yanıltabilir. Bugünün maçlarında beklenen değer, iki takımın son 5 genel ve iç/dış saha ortalamalarından çıkar; bir takımın 3 maçı yoksa boş kalır. Sıralamak için sütun başlığına dokun.`:"Arşivde henüz maç yok.";ciz()})();
 </script></body></html>
