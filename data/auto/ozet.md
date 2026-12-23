@@ -1,4 +1,4 @@
-# 2026-12-24 taslak · oranlar 24 Ara 01.36 (Nesine)
+# 2026-12-24 taslak · oranlar 24 Ara 01.42 (Nesine)
 37 futbol maçı tarandı, 7 aday; güven yüzünden 17, MBS yüzünden 13 maç elendi.
 En güvenilir kupon %54,8; art arda 5 basamak ≈ %4,9. Bugün 5 yerine 3 kupon var: kalan maçlar güven ya da MBS kuralına takıldı.
 
