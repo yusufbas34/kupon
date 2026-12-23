@@ -109,7 +109,7 @@ def skorlar(x):
 
 # ---------- kendi istatistik arşivimiz ----------
 # Bültendeki her futbol maçı kuyruğa girer, bitince Nesine skoruyla data/arsiv/<yıl-ay>.csv dosyasına yazılır.
-ALAN = ["tarih", "kod", "lig", "ev", "dep", "iy_ev", "iy_dep", "ms_ev", "ms_dep"]; ARSIV_MIN = 6
+ALAN = ["tarih", "kod", "lig", "ev", "dep", "iy_ev", "iy_dep", "ms_ev", "ms_dep", "hakem", "goller", "ist"]; ARSIV_MIN = 6
 
 def arsiv_kuyruk(fut):
     y = os.path.join(ARSIV, "bekleyen.json"); q = oku(y, {})
@@ -118,16 +118,21 @@ def arsiv_kuyruk(fut):
 
 def arsiv_isle():
     y = os.path.join(ARSIV, "bekleyen.json"); q = oku(y, {}); t = simdi()
+    if not glob.glob(ARSIV + "/20*.csv"):      # ilk çalışma: eski kupon maçlarını da dene
+        for f in glob.glob(VERI + "/20*.json"):
+            d = oku(f)
+            for i in [i for c in d["coupons"] if c.get("sport") != "basketbol" for i in c["items"] if " – " in i["m"] and i.get("code")]:
+                z = re.search(r"\d\d[:.]\d\d", i["t"]); q.setdefault(str(i["code"]), [f"{d['date']}T{z[0].replace('.', ':') if z else '12:00'}+03:00", i["l"], *i["m"].split(" – ", 1)])
     yas = {k: (t - dt.datetime.fromisoformat(v[0])).total_seconds() / 3600 for k, v in q.items()}
     kod = sorted(int(k) for k, s in yas.items() if s > 2); yeni = 0
     for n in range(0, len(kod), 50):
-        for c, (ft, iy) in skor_al(kod[n:n+50]).items():
+        for c, (ft, iy, ek) in skor_al(kod[n:n+50]).items():
             if str(c) not in q or not iy: continue
             z, lig, ev, dep = q.pop(str(c)); f = os.path.join(ARSIV, z[:7] + ".csv"); var = os.path.exists(f)
             with open(f, "a", encoding="utf8", newline="") as h:
                 w = csv.writer(h, lineterminator="\n")
                 if not var: w.writerow(ALAN)
-                w.writerow([z[:10], c, lig, ev, dep, *iy, *ft]); yeni += 1
+                w.writerow([z[:10], c, lig, ev, dep, *iy, *ft, *ek]); yeni += 1
     kalan = {k: v for k, v in q.items() if yas.get(k, 0) < 96}
     if yeni or len(kalan) != len(yas): yaz(y, kalan)
     if yeni: kaynak("arsiv", ok=True, durum="", adet=len(arsiv_oku()))
@@ -138,7 +143,7 @@ def arsiv_oku():
     for f in sorted(glob.glob(ARSIV + "/20*.csv")):
         with open(f, encoding="utf8", newline="") as h:
             for r in csv.DictReader(h):
-                for k in ALAN[5:]: r[k] = int(r[k])
+                for k in ALAN[5:9]: r[k] = int(r[k])
                 M[r["kod"]] = r
     return sorted(M.values(), key=lambda r: r["tarih"])
 
@@ -319,6 +324,12 @@ def sonucla(p, m, ft, iy):
         if ev.startswith(tk) != dep.startswith(tk): return ust(h if ev.startswith(tk) else a, k[3], k[4])
     return None
 
+def ekstra(d):
+    """Hakem, gol dakikaları ve ham istatistikler ('kod:ev/dep' biçiminde; kodların anlamı IST sözlüğünde)."""
+    gol = [str(m.get("M") or "").strip("'") for m in d.get("ME") or [] if m.get("T") == 1 and not m.get("isDeleted")]
+    return [(d.get("RI") or {}).get("RN") or "", " ".join(gol),
+            " ".join(f"{s['ET']}:{s['H']}/{s['A']}" for s in sorted(d.get("SE") or [], key=lambda s: s["ET"]))]
+
 def skor_al(kodlar):
     b = cek("nesine_skor", U_SKOR, NESINE, kodlar)
     if b is None: return {}
@@ -326,7 +337,7 @@ def skor_al(kodlar):
     for d in json.loads(b).get("d") or []:
         E = {s["T"]: (s["H"], s["A"]) for s in d.get("ES") or []}; bask = d.get("BTIP") == 2
         ft = E.get(1) if bask else E.get(3)      # futbolda yalnızca 90 dk skoru; basketbolda uzatma dahil
-        if ft and str(d.get("ST", "")).upper() in ("MS", "UZ", "UZS", "PEN", "AET"): R[int(d["C"])] = (ft, E.get(2))
+        if ft and str(d.get("ST", "")).upper() in ("MS", "UZ", "UZS", "PEN", "AET"): R[int(d["C"])] = (ft, E.get(2), ekstra(d))
     kaynak("nesine_skor", ok=True, durum="HTTP 200", adet=len(R)); return R
 
 def sonuc():
@@ -340,7 +351,7 @@ def sonuc():
     R = skor_al(sorted({int(i["code"]) for _, _, i in bek})); n = 0
     for g, k, i in bek:
         if int(i["code"]) not in R: continue
-        ft, iy = R[int(i["code"])]; v = sonucla(i["p"], i["m"], ft, iy); n += 1
+        ft, iy, _ = R[int(i["code"])]; v = sonucla(i["p"], i["m"], ft, iy); n += 1
         S.setdefault(g, {})[k] = dict(m=i["m"], p=i["p"], pr=i["pr"], res="elle" if v is None else "won" if v else "lost",
                                       score=(f"İY {iy[0]}-{iy[1]}, " if iy else "") + f"MS {ft[0]}-{ft[1]}")
     if n: yaz(y, {g: S[g] for g in sorted(S)[-30:]})
