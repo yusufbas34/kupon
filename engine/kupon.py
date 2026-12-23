@@ -222,6 +222,7 @@ def futbol_item(e, x, S, t, A):
                 f"En olası skorlar (model): {skorlar(x)}."]
     else: why.append("Model: iddaa·lab bu maçı kapsamıyor, ikinci görüş yok.")
     why += [form_satiri(T, ad_) for T, ad_ in F if len(T) >= 3]
+    why += ist_satiri(A, e)
     if s["pa"] is not None: why.append(f"Arşiv istatistiği: takımların gol ortalamalarına göre bu seçim %{tr(s['pa'],1)}.")
     why += [f"Risk: Seçimin yatma ihtimali %{100-s['pr']}." + (f" Piyasa ile model arasında {tr(fark,0)} puan fark var." if fark > KURAL["fark"] else ""),
             "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
@@ -324,11 +325,30 @@ def sonucla(p, m, ft, iy):
         if ev.startswith(tk) != dep.startswith(tk): return ust(h if ev.startswith(tk) else a, k[3], k[4])
     return None
 
+# Kodlar bilinen maçların yayımlanmış istatistikleriyle eşleştirildi (Chelsea–Villa, Bilbao–Betis, 21 Ara 2026).
+# Emin olunmayan kodlar arşivde ham durur, burada kullanılmaz.
+IST = {"korner": "1", "sari": "3", "isabet": "6", "faul": "13", "top": "11", "sut": "119", "xg": "121"}
+
+def ist(r, ad):
+    m = re.search(rf"(?:^| ){IST[ad]}:([\d.]+)/([\d.]+)", r["ist"] or ""); return (float(m[1]), float(m[2])) if m else None
+
+def ist_satiri(A, e):
+    """Korner, kart ve xG ortalamaları; takım başına en az 3 maç varsa."""
+    P = []
+    for k in ("HN", "AN"):
+        T = [r for r in A if e[k] in (r["ev"], r["dep"])][-10:]; B = []
+        for ad, et in (("korner", "korner"), ("sari", "sarı kart"), ("xg", "xG")):
+            V = [(v if r["ev"] == e[k] else v[::-1]) for r in T if (v := ist(r, ad))]
+            if len(V) >= 3: B.append(f"{et} {tr(sum(v[0] for v in V)/len(V),1)} (rakip {tr(sum(v[1] for v in V)/len(V),1)})")
+        if B: P.append(f"{e[k]} maç başı istatistik (son {len(T)}): " + ", ".join(B) + ".")
+    return P
+
 def ekstra(d):
     """Hakem, gol dakikaları ve ham istatistikler ('kod:ev/dep' biçiminde; kodların anlamı IST sözlüğünde)."""
     gol = [str(m.get("M") or "").strip("'") for m in d.get("ME") or [] if m.get("T") == 1 and not m.get("isDeleted")]
-    return [(d.get("RI") or {}).get("RN") or "", " ".join(gol),
-            " ".join(f"{s['ET']}:{s['H']}/{s['A']}" for s in sorted(d.get("SE") or [], key=lambda s: s["ET"]))]
+    st = {s["ET"]: f"{s['H']}/{s['A']}" for s in d.get("SE") or []}
+    if 1 in st and 3 not in st and not any(m.get("T") == 5 for m in d.get("ME") or []): st[3] = "0/0"   # kartsız maçta kod hiç gelmiyor
+    return [(d.get("RI") or {}).get("RN") or "", " ".join(gol), " ".join(f"{k}:{v}" for k, v in sorted(st.items()))]
 
 def skor_al(kodlar):
     b = cek("nesine_skor", U_SKOR, NESINE, kodlar)

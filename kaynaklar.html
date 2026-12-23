@@ -13,7 +13,7 @@ article header{display:flex;flex-wrap:wrap;gap:4px 12px;justify-content:space-be
 dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:10px 0 0;font-size:.94rem}dt{color:var(--soft)}dd{margin:0;overflow-wrap:anywhere}
 ol{padding-left:1.3em;max-width:65ch}li{margin:.35em 0}
 </style></head><body><main>
-<a href="./">← Kuponlara dön</a>
+<a href="./">← Kuponlara dön</a> · <a href="istatistik.html">İstatistikler</a>
 <h1>Bilgiler nereden geliyor?</h1>
 <p class="soft">Her kaynaktan ne alındığı, nerede kullanıldığı ve son çekimin durumu. Saatler Türkiye saati.</p>
 <div id="liste"></div>
@@ -29,7 +29,7 @@ const K=[
 ["nesine_bulten","Nesine bülteni","https://www.nesine.com/iddaa","Futbol ve basketbol maçları, saatler, oranlar, MBS","Kupon seçimi, piyasa yüzdesi, basket kuponu"],
 ["iddaa_lab","iddaa·lab","https://batuhanlgn.github.io/iddaa-lab/","Beklenen gol, maç sonucu, 2,5 alt/üst ve KG olasılıkları","Model yüzdesi, olası skorlar"],
 ["nesine_skor","Nesine canlı skor","https://www.nesine.com/iddaa/canli-skor/futbol","İlk yarı ve maç sonu skorları (futbolda 90 dakika, basketbolda uzatma dahil)","Kuponların tuttu/yattı durumu"],
-["arsiv","Kendi maç arşivimiz","","Bültendeki her futbol maçının ilk yarı ve maç sonu skoru (Nesine canlı skordan)","Takım formu, gol ortalamaları, 2,5 üst ve KG oranları; güveni düşürebilir, yükseltemez"],
+["arsiv","Kendi maç arşivimiz","","Bültendeki her futbol maçının skoru, gol dakikaları, korner, kart, şut, faul, xG ve hakem bilgisi (Nesine canlı skordan)","Takım formu ve ortalamalar; güveni düşürebilir, yükseltemez. İstatistikler sayfası da buradan çıkar"],
 ["sportmonks","Sportmonks","https://www.sportmonks.com","Planın kapsadığı liglerin maç ve istatistikleri","Şimdilik yalnızca arşivleniyor, yüzdeye girmiyor"],
 ["firebase","Firebase","","Arkadaşların oyları","Oy sayıları"]];
 const X=[["BetExplorer","https://www.betexplorer.com","Dış piyasa oranları","Otomatik istekleri sınırlıyor (HTTP 429)"],

@@ -7,7 +7,7 @@ GitHub Actions veriyi toplar, kuralları uygular ve taslağı hazırlar; bu kıs
 | `data/auto/ozet.md` | Bugünün taslağı, tek ekranlık özet. **Claude'un okuyacağı tek dosya.** |
 | `data/auto/<gün>.json` | Taslağın tamamı (analiz maddeleriyle) |
 | `data/auto/sonuc.json` | Biten maçların skorları ve tuttu/yattı sonucu |
-| `data/arsiv/<yıl-ay>.csv` | Bültendeki bütün futbol maçlarının İY/MS skorları; form ve gol ortalaması buradan çıkar |
+| `data/arsiv/<yıl-ay>.csv` | Bültendeki bütün futbol maçlarının skoru, hakemi, gol dakikaları ve ham istatistikleri (kodlar: `engine/kupon.py` içindeki `IST`). `istatistik.html` bunu gösterir |
 | `data/auto/kaynaklar.json` | Kaynakların durumu (`kaynaklar.html` gösterir) |
 
 Elle çalıştırma: `gh api -X POST repos/yusufbas34/kupon/actions/workflows/kupon.yml/dispatches -f ref=main -f 'inputs[is]=sabah'` (ya da `sonuc`).
