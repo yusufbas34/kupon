@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "oddsAt": "24 Ara 00.49 (Nesine)",
+ "oddsAt": "24 Ara 01.00 (Nesine)",
  "note": "En güvenilir kupon %54,8; art arda 5 basamak ≈ %4,9. Bugün 5 yerine 4 kupon var: kalan maçlar güven ya da MBS kuralına takıldı.",
  "coupons": [
   {
@@ -40,7 +40,7 @@
       "Güven: %75,2 piyasa − 1 puan (model yok) → %74."
      ],
      "src": [
-      "Nesine bülteni (24 Ara 00.49)",
+      "Nesine bülteni (24 Ara 01.00)",
       "iddaa·lab: bu maç yok",
       "Kendi maç arşivimiz (Nesine skorları): 0 + 0 maç",
       "Dış piyasa ve kadro: kontrol edilmedi"
@@ -48,6 +48,9 @@
      "form": {
       "h": null,
       "a": null
+     },
+     "_b": {
+      "ust": {}
      },
      "_s": [
       {
@@ -102,7 +105,7 @@
       "Güven: %75,1 piyasa − 1 puan (model yok) → %74."
      ],
      "src": [
-      "Nesine bülteni (24 Ara 00.49)",
+      "Nesine bülteni (24 Ara 01.00)",
       "iddaa·lab: bu maç yok",
       "Kendi maç arşivimiz (Nesine skorları): 0 + 0 maç",
       "Dış piyasa ve kadro: kontrol edilmedi"
@@ -110,6 +113,9 @@
      "form": {
       "h": null,
       "a": null
+     },
+     "_b": {
+      "ust": {}
      },
      "_s": [
       {
@@ -166,7 +172,7 @@
       "Güven: %75,2 piyasa − 1 puan (model yok) → %74."
      ],
      "src": [
-      "Nesine bülteni (24 Ara 00.49)",
+      "Nesine bülteni (24 Ara 01.00)",
       "iddaa·lab: bu maç yok",
       "Kendi maç arşivimiz (Nesine skorları): 0 + 0 maç",
       "Dış piyasa ve kadro: kontrol edilmedi"
@@ -174,6 +180,9 @@
      "form": {
       "h": null,
       "a": null
+     },
+     "_b": {
+      "ust": {}
      },
      "_s": [
       {
@@ -231,7 +240,7 @@
       "Güven: %75,5 piyasa − 1 puan (model yok) → %74."
      ],
      "src": [
-      "Nesine bülteni (24 Ara 00.49)",
+      "Nesine bülteni (24 Ara 01.00)",
       "iddaa·lab: bu maç yok",
       "Kendi maç arşivimiz (Nesine skorları): 0 + 0 maç",
       "Dış piyasa ve kadro: kontrol edilmedi"
@@ -239,6 +248,9 @@
      "form": {
       "h": null,
       "a": null
+     },
+     "_b": {
+      "ust": {}
      },
      "_s": [
       {
@@ -317,7 +329,7 @@
       "Güven: %74,7 piyasa − 1 puan (model yok) → %73."
      ],
      "src": [
-      "Nesine bülteni (24 Ara 00.49)",
+      "Nesine bülteni (24 Ara 01.00)",
       "iddaa·lab: bu maç yok",
       "Kendi maç arşivimiz (Nesine skorları): 0 + 0 maç",
       "Dış piyasa ve kadro: kontrol edilmedi"
@@ -325,6 +337,9 @@
      "form": {
       "h": null,
       "a": null
+     },
+     "_b": {
+      "ust": {}
      },
      "_s": [
       {
@@ -402,7 +417,7 @@
       "Güven: %74,3 piyasa − 1 puan (model yok) → %73."
      ],
      "src": [
-      "Nesine bülteni (24 Ara 00.49)",
+      "Nesine bülteni (24 Ara 01.00)",
       "iddaa·lab: bu maç yok",
       "Kendi maç arşivimiz (Nesine skorları): 2 + 0 maç",
       "Dış piyasa ve kadro: kontrol edilmedi"
@@ -429,6 +444,9 @@
        ]
       },
       "a": null
+     },
+     "_b": {
+      "ust": {}
      },
      "_s": [
       {
@@ -503,7 +521,7 @@
       "Güven: %72,3 piyasa − 1 puan (model yok) → %71."
      ],
      "src": [
-      "Nesine bülteni (24 Ara 00.49)",
+      "Nesine bülteni (24 Ara 01.00)",
       "iddaa·lab: bu maç yok",
       "Kendi maç arşivimiz (Nesine skorları): 0 + 1 maç",
       "Dış piyasa ve kadro: kontrol edilmedi"
@@ -523,6 +541,9 @@
         }
        ]
       }
+     },
+     "_b": {
+      "ust": {}
      },
      "_s": [
       {
@@ -567,7 +588,7 @@
       "Güven: %72,1 piyasa − 1 puan (model yok) → %71."
      ],
      "src": [
-      "Nesine bülteni (24 Ara 00.49)",
+      "Nesine bülteni (24 Ara 01.00)",
       "iddaa·lab: bu maç yok",
       "Kendi maç arşivimiz (Nesine skorları): 0 + 0 maç",
       "Dış piyasa ve kadro: kontrol edilmedi"
@@ -575,6 +596,9 @@
      "form": {
       "h": null,
       "a": null
+     },
+     "_b": {
+      "ust": {}
      },
      "_s": [
       {
@@ -624,7 +648,7 @@
       "LA Lakers – Denver: Hnd (-7,5) 2: Denver +7,5 1,29 (%61)"
      ],
      "src": [
-      "Nesine basket bülteni (24 Ara 00.49)",
+      "Nesine basket bülteni (24 Ara 01.00)",
       "Sakatlık listesi: kontrol edilmedi"
      ],
      "why": [
@@ -638,6 +662,194 @@
   }
  ],
  "yedek": [],
+ "maclar": [
+  {
+   "t": "03:00",
+   "m": "Waterhouse – Humble Lions",
+   "l": "Jamaika Premier Lig"
+  },
+  {
+   "t": "05:00",
+   "m": "Alajuelense – CS Cartagines",
+   "l": "K. Rika Prmr Division, Apertura"
+  },
+  {
+   "t": "11:30",
+   "m": "Pusamania Borneo – Arema",
+   "l": "Endonezya 1. Lig"
+  },
+  {
+   "t": "14:00",
+   "m": "Pattani – Chonburi",
+   "l": "Tayland 1.Lig"
+  },
+  {
+   "t": "14:30",
+   "m": "ZOB Ahan I. – Kheybar Khorramabad",
+   "l": "İran Pro Ligi"
+  },
+  {
+   "t": "14:30",
+   "m": "Fajr Sepasi – Shams Azar Qazvin",
+   "l": "İran Pro Ligi"
+  },
+  {
+   "t": "14:55",
+   "m": "AL Taraji Club – AL Rayan",
+   "l": "Suudi Arabistan 2. Lig, 1. Grup"
+  },
+  {
+   "t": "15:00",
+   "m": "Lamphun Warrior – Ratchaburi",
+   "l": "Tayland 1.Lig"
+  },
+  {
+   "t": "15:00",
+   "m": "Al Jazeera – AL Arabi",
+   "l": "Ürdün Pro Ligi"
+  },
+  {
+   "t": "15:30",
+   "m": "Haras Hodood – Maleyat Kafr El Z.",
+   "l": "Mısır 2. Lig"
+  },
+  {
+   "t": "15:30",
+   "m": "Entag Harby – Masar",
+   "l": "Mısır 2. Lig"
+  },
+  {
+   "t": "15:30",
+   "m": "Ismaily Sc – Team Cairo",
+   "l": "Mısır 2. Lig"
+  },
+  {
+   "t": "15:30",
+   "m": "Tanta – Kahrabaa Ismailia",
+   "l": "Mısır 2. Lig"
+  },
+  {
+   "t": "15:30",
+   "m": "La Viena – Baladiyyat AL M.",
+   "l": "Mısır 2. Lig"
+  },
+  {
+   "t": "15:30",
+   "m": "AL Nasr Cairo – Telecom Egypt",
+   "l": "Mısır 2. Lig"
+  },
+  {
+   "t": "15:45",
+   "m": "S Sazi Qeshm – Ario Eslamshahr",
+   "l": "İran Azadegan Ligi"
+  },
+  {
+   "t": "15:50",
+   "m": "Al Nasr Dubai – Khor Fakkan",
+   "l": "BAE - Arap Körfez Ligi"
+  },
+  {
+   "t": "16:00",
+   "m": "Paykan – M. Sepahan",
+   "l": "İran Pro Ligi"
+  },
+  {
+   "t": "16:00",
+   "m": "Olympique B. – Club Sportif Sfaxien",
+   "l": "Tunus 1. Lig"
+  },
+  {
+   "t": "16:00",
+   "m": "AL Kahraba – AL Mosul SC",
+   "l": "Irak Ligi"
+  },
+  {
+   "t": "17:25",
+   "m": "Khaitan SC – AL Tadhamon",
+   "l": "Kuveyt Emir Kupası"
+  },
+  {
+   "t": "18:00",
+   "m": "AL Ittihad – ZED",
+   "l": "Mısır Premier Lig"
+  },
+  {
+   "t": "18:30",
+   "m": "AL Talaba – Erbil SC",
+   "l": "Irak Ligi"
+  },
+  {
+   "t": "18:30",
+   "m": "Karbalaa – Diyala",
+   "l": "Irak Ligi"
+  },
+  {
+   "t": "18:35",
+   "m": "Sharjah – AL Ain",
+   "l": "BAE - Arap Körfez Ligi"
+  },
+  {
+   "t": "19:00",
+   "m": "Bouri – AL Bahrain",
+   "l": "Bahreyn 2. Lig"
+  },
+  {
+   "t": "19:30",
+   "m": "Qalali Club – AL Budaiya",
+   "l": "Bahreyn 2. Lig"
+  },
+  {
+   "t": "19:45",
+   "m": "Al Kuveyt SC – Al Fehaheel",
+   "l": "Kuveyt Emir Kupası"
+  },
+  {
+   "t": "20:30",
+   "m": "Teuta – KF Egnatia R.",
+   "l": "Arnavutluk Süper Ligi"
+  },
+  {
+   "t": "20:30",
+   "m": "D. Tirana – KF Tirana",
+   "l": "Arnavutluk Süper Ligi"
+  },
+  {
+   "t": "20:30",
+   "m": "Dodoma – Young Africans SC",
+   "l": "Tanzanya Premier Lig"
+  },
+  {
+   "t": "21:00",
+   "m": "Petrojet – Modern Sport Club",
+   "l": "Mısır Premier Lig"
+  },
+  {
+   "t": "21:00",
+   "m": "Cer. Cleopatra – El Ahly (Mıs)",
+   "l": "Mısır Premier Lig"
+  },
+  {
+   "t": "21:00",
+   "m": "R. Casablanca – Wydad",
+   "l": "Fas Premier Ligi"
+  },
+  {
+   "t": "23:00",
+   "m": "Tru Juice – Montego Bay Utd",
+   "l": "Jamaika Premier Lig"
+  },
+  {
+   "t": "23:00",
+   "m": "Dunbeholden – Arnett Gardens",
+   "l": "Jamaika Premier Lig"
+  },
+  {
+   "t": "23:00",
+   "m": "Racing Utd – Mount Pleasant",
+   "l": "Jamaika Premier Lig"
+  }
+ ],
+ "pazar": {},
  "tarama": {
   "futbol": 37,
   "aday": 8,

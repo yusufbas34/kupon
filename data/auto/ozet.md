@@ -1,4 +1,4 @@
-# 2026-12-24 taslak · oranlar 24 Ara 00.49 (Nesine)
+# 2026-12-24 taslak · oranlar 24 Ara 01.00 (Nesine)
 37 futbol maçı tarandı, 8 aday; güven yüzünden 15, MBS yüzünden 14 maç elendi.
 En güvenilir kupon %54,8; art arda 5 basamak ≈ %4,9. Bugün 5 yerine 4 kupon var: kalan maçlar güven ya da MBS kuralına takıldı.
 
@@ -20,3 +20,5 @@ En güvenilir kupon %54,8; art arda 5 basamak ≈ %4,9. Bugün 5 yerine 4 kupon 
 
 ## Basket Kuponu · oran 1,26 · güven %63
 3402781 | 04:00 New Orleans – Oklahoma | NBA | Hnd (6,5) 1: New Orleans +6,5 1,26 | piyasa 63.4 model - arşiv - → %63 | alt: Phoenix – Indiana: Hnd (-6,5) 2: Indiana +6,5 1,28 (%62); Atlanta – Detroit: Hnd (-6,5) 2: Detroit +6,5 1,29 (%61); LA Lakers – Denver: Hnd (-7,5) 2: Denver +7,5 1,29 (%61)
+
+Birleşik istatistiği olan maç: 0/37
