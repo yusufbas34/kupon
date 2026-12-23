@@ -1,12 +1,12 @@
 {
  "date": "2026-12-24",
- "oddsAt": "24 Ara 01.00 (Nesine)",
- "note": "En güvenilir kupon %54,8; art arda 5 basamak ≈ %4,9. Bugün 5 yerine 4 kupon var: kalan maçlar güven ya da MBS kuralına takıldı.",
+ "oddsAt": "24 Ara 01.36 (Nesine)",
+ "note": "En güvenilir kupon %54,8; art arda 5 basamak ≈ %4,9. Bugün 5 yerine 3 kupon var: kalan maçlar güven ya da MBS kuralına takıldı.",
  "coupons": [
   {
    "id": "d24k1",
    "name": "Kupon 1",
-   "odd": "1,14",
+   "odd": "1,13",
    "conf": 54.8,
    "status": "pending",
    "note": "",
@@ -35,26 +35,120 @@
       "Seçim: maç berabere bitmezse tutar, aksi halde yatar.",
       "Piyasa: Nesine oranı 1,07 → pay ayıklanınca %75,2.",
       "Model: iddaa·lab bu maçı kapsamıyor, ikinci görüş yok.",
+      "Paykan son 5 maç: Chador Malu Yazd 2-2 (D) · Aluminium Arak 1-1 (D) · F Khuzestan 0-0 (İ) · Persepolis 0-3 (D) · Nassaji Ma 1-1 (İ) → maç başı 0,8 attı, 1,4 yedi; 2,5 üst 2/5, KG var 3/5.",
+      "M. Sepahan son 5 maç: Aluminium Arak 0-1 (İ) · Persepolis 1-3 (D) · Nassaji Ma 5-1 (İ) · F Khuzestan 2-2 (D) · Malavan Bandar Anzali FC 4-0 (İ) → maç başı 2,4 attı, 1,4 yedi; 2,5 üst 4/5, KG var 3/5.",
+      "Gol istatistiği: Paykan maç başı genelde 0,8 attı / 1,4 rakip (son 5), iç sahada 1,0 attı / 0,6 rakip (son 5); M. Sepahan maç başı genelde 2,4 attı / 1,4 rakip (son 5), dış sahada 1,4 attı / 1,4 rakip (son 5).",
+      "Gol birleşik: beklenen toplam 2,6 (1,1 + 1,4) → 1,5 üst %73, 2,5 üst %48, 3,5 üst %26.",
+      "Aralarındaki son 2 maç istatistiği: Paykan 0-0 M. Sepahan · M. Sepahan 2-1 Paykan; 2,5 üst 1/2.",
+      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %74,0.",
       "Risk: Seçimin yatma ihtimali %26.",
       "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
       "Güven: %75,2 piyasa − 1 puan (model yok) → %74."
      ],
      "src": [
-      "Nesine bülteni (24 Ara 01.00)",
+      "Nesine bülteni (24 Ara 01.36)",
       "iddaa·lab: bu maç yok",
-      "Kendi maç arşivimiz (Nesine skorları): 0 + 0 maç",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner ve kart: arşivde yeterli maç yok",
       "Dış piyasa ve kadro: kontrol edilmedi"
      ],
      "form": {
-      "h": null,
-      "a": null
+      "h": {
+       "team": "Paykan",
+       "side": "maç",
+       "last": [
+        {
+         "r": "B",
+         "d": "2026-12-18",
+         "opp": "Chador Malu Yazd (D)",
+         "ft": "2-2",
+         "ht": "1-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-04",
+         "opp": "Aluminium Arak (D)",
+         "ft": "1-1",
+         "ht": "0-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-11-27",
+         "opp": "F Khuzestan (İ)",
+         "ft": "0-0",
+         "ht": "0-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-11-20",
+         "opp": "Persepolis (D)",
+         "ft": "0-3",
+         "ht": "0-1"
+        },
+        {
+         "r": "B",
+         "d": "2026-11-07",
+         "opp": "Nassaji Ma (İ)",
+         "ft": "1-1",
+         "ht": "0-1"
+        }
+       ]
+      },
+      "a": {
+       "team": "M. Sepahan",
+       "side": "maç",
+       "last": [
+        {
+         "r": "M",
+         "d": "2026-12-17",
+         "opp": "Aluminium Arak (İ)",
+         "ft": "0-1",
+         "ht": "0-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-04",
+         "opp": "Persepolis (D)",
+         "ft": "1-3",
+         "ht": "0-1"
+        },
+        {
+         "r": "G",
+         "d": "2026-11-28",
+         "opp": "Nassaji Ma (İ)",
+         "ft": "5-1",
+         "ht": "3-1"
+        },
+        {
+         "r": "B",
+         "d": "2026-11-21",
+         "opp": "F Khuzestan (D)",
+         "ft": "2-2",
+         "ht": "2-2"
+        },
+        {
+         "r": "G",
+         "d": "2026-11-06",
+         "opp": "Malavan Bandar Anzali FC (İ)",
+         "ft": "4-0",
+         "ht": "2-0"
+        }
+       ]
+      }
      },
      "_b": {
-      "ust": {}
+      "gol": 2.6,
+      "ust": {
+       "gol": {
+        "1,5": 73,
+        "2,5": 48,
+        "3,5": 26
+       }
+      }
      },
      "_s": [
       {
-       "pa": null,
+       "pa": 74.0,
        "p": "ÇŞ 1-2",
        "anlam": "maç berabere bitmezse",
        "o": 1.07,
@@ -64,7 +158,7 @@
        "mbs": 2
       },
       {
-       "pa": null,
+       "pa": 73.6,
        "p": "3,5 Alt",
        "anlam": "maçta en fazla 3 gol olursa",
        "o": 1.07,
@@ -78,71 +172,6 @@
       "model yok"
      ]
     },
-    {
-     "id": "3402741",
-     "code": 3402741,
-     "m": "Fajr Sepasi – Shams Azar Qazvin",
-     "l": "İran Pro Ligi",
-     "t": "14:30",
-     "mbs": 2,
-     "p": "ÇŞ 1-2",
-     "o": "1,07",
-     "pm": 75.1,
-     "pl": null,
-     "pf": null,
-     "px": null,
-     "xf": null,
-     "pr": 74,
-     "res": "pending",
-     "score": "",
-     "alt": [],
-     "why": [
-      "Seçim: maç berabere bitmezse tutar, aksi halde yatar.",
-      "Piyasa: Nesine oranı 1,07 → pay ayıklanınca %75,1.",
-      "Model: iddaa·lab bu maçı kapsamıyor, ikinci görüş yok.",
-      "Risk: Seçimin yatma ihtimali %26.",
-      "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
-      "Güven: %75,1 piyasa − 1 puan (model yok) → %74."
-     ],
-     "src": [
-      "Nesine bülteni (24 Ara 01.00)",
-      "iddaa·lab: bu maç yok",
-      "Kendi maç arşivimiz (Nesine skorları): 0 + 0 maç",
-      "Dış piyasa ve kadro: kontrol edilmedi"
-     ],
-     "form": {
-      "h": null,
-      "a": null
-     },
-     "_b": {
-      "ust": {}
-     },
-     "_s": [
-      {
-       "pa": null,
-       "p": "ÇŞ 1-2",
-       "anlam": "maç berabere bitmezse",
-       "o": 1.07,
-       "pm": 75.1,
-       "pl": null,
-       "pr": 74,
-       "mbs": 2
-      }
-     ],
-     "_uyari": [
-      "model yok"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "d24k2",
-   "name": "Kupon 2",
-   "odd": "1,13",
-   "conf": 54.8,
-   "status": "pending",
-   "note": "",
-   "items": [
     {
      "id": "3402750",
      "code": 3402750,
@@ -167,26 +196,120 @@
       "Seçim: ilk yarıda en az 1 gol olursa tutar, aksi halde yatar.",
       "Piyasa: Nesine oranı 1,06 → pay ayıklanınca %75,2.",
       "Model: iddaa·lab bu maçı kapsamıyor, ikinci görüş yok.",
+      "Al Nasr Dubai son 5 maç: AL Dhafra Scc 0-1 (D) · Shabab AL Ahli Dubai Club 0-1 (İ) · FC Baniyas 1-2 (D) · Al-Wasl FC 0-2 (D) · Dubai United 4-1 (İ) → maç başı 1,0 attı, 1,4 yedi; 2,5 üst 2/5, KG var 2/5.",
+      "Khor Fakkan son 5 maç: Ajman Club 4-5 (İ) · Sharjah FC 2-2 (D) · AL Jazira (UAE) 1-1 (İ) · AL Wahda FC 1-3 (D) · Hatta SC 2-1 (D) → maç başı 2,0 attı, 2,4 yedi; 2,5 üst 4/5, KG var 5/5.",
+      "Gol istatistiği: Al Nasr Dubai maç başı genelde 1,0 attı / 1,4 rakip (son 5), iç sahada 2,0 attı / 0,8 rakip (son 5); Khor Fakkan maç başı genelde 2,0 attı / 2,4 rakip (son 5), dış sahada 1,6 attı / 2,6 rakip (son 5).",
+      "Gol birleşik: beklenen toplam 3,5 (2,0 + 1,4) → 1,5 üst %86, 2,5 üst %67, 3,5 üst %45.",
+      "Aralarındaki son 4 maç istatistiği: Al Nasr Dubai 2-2 Khor Fakkan · Khor Fakkan 0-0 Al Nasr Dubai · Khor Fakkan 3-3 Al Nasr Dubai · Al Nasr Dubai 3-1 Khor Fakkan; 2,5 üst 3/4.",
+      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %78,8.",
       "Risk: Seçimin yatma ihtimali %26.",
       "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
       "Güven: %75,2 piyasa − 1 puan (model yok) → %74."
      ],
      "src": [
-      "Nesine bülteni (24 Ara 01.00)",
+      "Nesine bülteni (24 Ara 01.36)",
       "iddaa·lab: bu maç yok",
-      "Kendi maç arşivimiz (Nesine skorları): 0 + 0 maç",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner ve kart: arşivde yeterli maç yok",
       "Dış piyasa ve kadro: kontrol edilmedi"
      ],
      "form": {
-      "h": null,
-      "a": null
+      "h": {
+       "team": "Al Nasr Dubai",
+       "side": "maç",
+       "last": [
+        {
+         "r": "M",
+         "d": "2026-12-13",
+         "opp": "AL Dhafra Scc (D)",
+         "ft": "0-1",
+         "ht": "0-1"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-04",
+         "opp": "Shabab AL Ahli Dubai Club (İ)",
+         "ft": "0-1",
+         "ht": "0-1"
+        },
+        {
+         "r": "M",
+         "d": "2026-11-21",
+         "opp": "FC Baniyas (D)",
+         "ft": "1-2",
+         "ht": "1-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-11-14",
+         "opp": "Al-Wasl FC (D)",
+         "ft": "0-2",
+         "ht": "0-2"
+        },
+        {
+         "r": "G",
+         "d": "2026-11-08",
+         "opp": "Dubai United (İ)",
+         "ft": "4-1",
+         "ht": "1-1"
+        }
+       ]
+      },
+      "a": {
+       "team": "Khor Fakkan",
+       "side": "maç",
+       "last": [
+        {
+         "r": "M",
+         "d": "2026-12-13",
+         "opp": "Ajman Club (İ)",
+         "ft": "4-5",
+         "ht": "1-1"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-05",
+         "opp": "Sharjah FC (D)",
+         "ft": "2-2",
+         "ht": "0-2"
+        },
+        {
+         "r": "B",
+         "d": "2026-11-21",
+         "opp": "AL Jazira (UAE) (İ)",
+         "ft": "1-1",
+         "ht": "0-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-11-15",
+         "opp": "AL Wahda FC (D)",
+         "ft": "1-3",
+         "ht": "0-2"
+        },
+        {
+         "r": "G",
+         "d": "2026-11-07",
+         "opp": "Hatta SC (D)",
+         "ft": "2-1",
+         "ht": "1-0"
+        }
+       ]
+      }
      },
      "_b": {
-      "ust": {}
+      "gol": 3.45,
+      "ust": {
+       "gol": {
+        "1,5": 86,
+        "2,5": 67,
+        "3,5": 45
+       }
+      }
      },
      "_s": [
       {
-       "pa": null,
+       "pa": 78.8,
        "p": "İY 0,5 Üst",
        "anlam": "ilk yarıda en az 1 gol olursa",
        "o": 1.06,
@@ -196,7 +319,7 @@
        "mbs": 2
       },
       {
-       "pa": null,
+       "pa": 73.5,
        "p": "4,5 Alt",
        "anlam": "maçta en fazla 4 gol olursa",
        "o": 1.07,
@@ -209,91 +332,13 @@
      "_uyari": [
       "model yok"
      ]
-    },
-    {
-     "id": "3407190",
-     "code": 3407190,
-     "m": "Sharjah – AL Ain",
-     "l": "BAE - Arap Körfez Ligi",
-     "t": "18:35",
-     "mbs": 2,
-     "p": "ÇŞ X-2",
-     "o": "1,07",
-     "pm": 75.5,
-     "pl": null,
-     "pf": null,
-     "px": null,
-     "xf": null,
-     "pr": 74,
-     "res": "pending",
-     "score": "",
-     "alt": [
-      "ÇŞ 1-2 1,08 (%73)",
-      "İY 0,5 Üst 1,11 (%71)"
-     ],
-     "why": [
-      "Seçim: ev sahibi kazanmazsa tutar, aksi halde yatar.",
-      "Piyasa: Nesine oranı 1,07 → pay ayıklanınca %75,5.",
-      "Model: iddaa·lab bu maçı kapsamıyor, ikinci görüş yok.",
-      "Risk: Seçimin yatma ihtimali %26.",
-      "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
-      "Güven: %75,5 piyasa − 1 puan (model yok) → %74."
-     ],
-     "src": [
-      "Nesine bülteni (24 Ara 01.00)",
-      "iddaa·lab: bu maç yok",
-      "Kendi maç arşivimiz (Nesine skorları): 0 + 0 maç",
-      "Dış piyasa ve kadro: kontrol edilmedi"
-     ],
-     "form": {
-      "h": null,
-      "a": null
-     },
-     "_b": {
-      "ust": {}
-     },
-     "_s": [
-      {
-       "pa": null,
-       "p": "ÇŞ X-2",
-       "anlam": "ev sahibi kazanmazsa",
-       "o": 1.07,
-       "pm": 75.5,
-       "pl": null,
-       "pr": 74,
-       "mbs": 2
-      },
-      {
-       "pa": null,
-       "p": "ÇŞ 1-2",
-       "anlam": "maç berabere bitmezse",
-       "o": 1.08,
-       "pm": 75.0,
-       "pl": null,
-       "pr": 73,
-       "mbs": 2
-      },
-      {
-       "pa": null,
-       "p": "İY 0,5 Üst",
-       "anlam": "ilk yarıda en az 1 gol olursa",
-       "o": 1.11,
-       "pm": 72.0,
-       "pl": null,
-       "pr": 71,
-       "mbs": 2
-      }
-     ],
-     "_uyari": [
-      "model yok"
-     ]
     }
    ]
   },
   {
-   "id": "d24k3",
-   "name": "Kupon 3",
-   "odd": "1,16",
+   "id": "d24k2",
+   "name": "Kupon 2",
+   "odd": "1,14",
    "conf": 53.3,
    "status": "pending",
    "note": "",
@@ -305,9 +350,9 @@
      "l": "Mısır Premier Lig",
      "t": "21:00",
      "mbs": 2,
-     "p": "Ev 1,5 Alt",
+     "p": "Dep 2,5 Alt",
      "o": "1,07",
-     "pm": 74.7,
+     "pm": 74.9,
      "pl": null,
      "pf": null,
      "px": null,
@@ -316,44 +361,128 @@
      "res": "pending",
      "score": "",
      "alt": [
-      "Dep 2,5 Alt 1,07 (%73)",
       "ÇŞ 1-2 1,10 (%72)",
+      "Ev 1,5 Alt 1,07 (%72)",
       "3,5 Alt 1,11 (%71)"
      ],
      "why": [
-      "Seçim: Cer. Cleopatra en fazla 1 gol atarsa tutar, aksi halde yatar.",
-      "Piyasa: Nesine oranı 1,07 → pay ayıklanınca %74,7.",
+      "Seçim: El Ahly (Mıs) en fazla 2 gol atarsa tutar, aksi halde yatar.",
+      "Piyasa: Nesine oranı 1,07 → pay ayıklanınca %74,9.",
       "Model: iddaa·lab bu maçı kapsamıyor, ikinci görüş yok.",
+      "Cer. Cleopatra son 5 maç: Wadi Degla 1-1 (D) · Al Mokawloon 0-0 (İ) · Enppi Club 0-1 (D) · Kahrabaa Ismailia 3-2 (D) · ABO Qair Semads 3-2 (İ) → maç başı 1,4 attı, 1,2 yedi; 2,5 üst 2/5, KG var 3/5.",
+      "El Ahly (Mıs) son 5 maç: R Casablanca 3-1 (İ) · Asyut Petroleum 4-1 (İ) · Ghazl El Mahallah 2-1 (D) · Asko 2-0 (D) · CD Primeiro De Agosto 4-0 (İ) → maç başı 3,0 attı, 0,6 yedi; 2,5 üst 4/5, KG var 3/5.",
+      "Gol istatistiği: Cer. Cleopatra maç başı genelde 1,4 attı / 1,2 rakip (son 5), iç sahada 1,8 attı / 0,6 rakip (son 5); El Ahly (Mıs) maç başı genelde 3,0 attı / 0,6 rakip (son 5), dış sahada 1,6 attı / 0,4 rakip (son 5).",
+      "Gol birleşik: beklenen toplam 2,6 (1,1 + 1,6) → 1,5 üst %74, 2,5 üst %49, 3,5 üst %27.",
+      "Aralarındaki son 4 maç istatistiği: Cer. Cleopatra 1-1 El Ahly (Mıs) · El Ahly (Mıs) 1-0 Cer. Cleopatra · Cer. Cleopatra 0-1 El Ahly (Mıs) · El Ahly (Mıs) 5-2 Cer. Cleopatra; 2,5 üst 1/4.",
+      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %78,3.",
       "Risk: Seçimin yatma ihtimali %27.",
       "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
-      "Güven: %74,7 piyasa − 1 puan (model yok) → %73."
+      "Güven: %74,9 piyasa − 1 puan (model yok) → %73."
      ],
      "src": [
-      "Nesine bülteni (24 Ara 01.00)",
+      "Nesine bülteni (24 Ara 01.36)",
       "iddaa·lab: bu maç yok",
-      "Kendi maç arşivimiz (Nesine skorları): 0 + 0 maç",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner ve kart: arşivde yeterli maç yok",
       "Dış piyasa ve kadro: kontrol edilmedi"
      ],
      "form": {
-      "h": null,
-      "a": null
+      "h": {
+       "team": "Cer. Cleopatra",
+       "side": "maç",
+       "last": [
+        {
+         "r": "B",
+         "d": "2026-12-15",
+         "opp": "Wadi Degla (D)",
+         "ft": "1-1",
+         "ht": "0-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-08",
+         "opp": "Al Mokawloon (İ)",
+         "ft": "0-0",
+         "ht": "0-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-11-25",
+         "opp": "Enppi Club (D)",
+         "ft": "0-1",
+         "ht": "0-1"
+        },
+        {
+         "r": "G",
+         "d": "2026-11-20",
+         "opp": "Kahrabaa Ismailia (D)",
+         "ft": "3-2",
+         "ht": "2-1"
+        },
+        {
+         "r": "G",
+         "d": "2026-11-07",
+         "opp": "ABO Qair Semads (İ)",
+         "ft": "3-2",
+         "ht": "1-0"
+        }
+       ]
+      },
+      "a": {
+       "team": "El Ahly (Mıs)",
+       "side": "maç",
+       "last": [
+        {
+         "r": "G",
+         "d": "2026-12-20",
+         "opp": "R Casablanca (İ)",
+         "ft": "3-1",
+         "ht": "0-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-14",
+         "opp": "Asyut Petroleum (İ)",
+         "ft": "4-1",
+         "ht": "1-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-10",
+         "opp": "Ghazl El Mahallah (D)",
+         "ft": "2-1",
+         "ht": "1-1"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-06",
+         "opp": "Asko (D)",
+         "ft": "2-0",
+         "ht": "0-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-11-29",
+         "opp": "CD Primeiro De Agosto (İ)",
+         "ft": "4-0",
+         "ht": "2-0"
+        }
+       ]
+      }
      },
      "_b": {
-      "ust": {}
+      "gol": 2.65,
+      "ust": {
+       "gol": {
+        "1,5": 74,
+        "2,5": 49,
+        "3,5": 27
+       }
+      }
      },
      "_s": [
       {
-       "pa": null,
-       "p": "Ev 1,5 Alt",
-       "anlam": "Cer. Cleopatra en fazla 1 gol atarsa",
-       "o": 1.07,
-       "pm": 74.7,
-       "pl": null,
-       "pr": 73,
-       "mbs": 2
-      },
-      {
-       "pa": null,
+       "pa": 78.3,
        "p": "Dep 2,5 Alt",
        "anlam": "El Ahly (Mıs) en fazla 2 gol atarsa",
        "o": 1.07,
@@ -363,7 +492,7 @@
        "mbs": 2
       },
       {
-       "pa": null,
+       "pa": 75.0,
        "p": "ÇŞ 1-2",
        "anlam": "maç berabere bitmezse",
        "o": 1.1,
@@ -373,7 +502,17 @@
        "mbs": 2
       },
       {
-       "pa": null,
+       "pa": 71.7,
+       "p": "Ev 1,5 Alt",
+       "anlam": "Cer. Cleopatra en fazla 1 gol atarsa",
+       "o": 1.07,
+       "pm": 74.7,
+       "pl": null,
+       "pr": 72,
+       "mbs": 2
+      },
+      {
+       "pa": 72.5,
        "p": "3,5 Alt",
        "anlam": "maçta en fazla 3 gol olursa",
        "o": 1.11,
@@ -388,15 +527,15 @@
      ]
     },
     {
-     "id": "3402738",
-     "code": 3402738,
-     "m": "AL Ittihad – ZED",
-     "l": "Mısır Premier Lig",
-     "t": "18:00",
+     "id": "3402741",
+     "code": 3402741,
+     "m": "Fajr Sepasi – Shams Azar Qazvin",
+     "l": "İran Pro Ligi",
+     "t": "14:30",
      "mbs": 2,
-     "p": "Ev 1,5 Alt",
-     "o": "1,08",
-     "pm": 74.3,
+     "p": "ÇŞ 1-2",
+     "o": "1,07",
+     "pm": 75.1,
      "pl": null,
      "pf": null,
      "px": null,
@@ -404,79 +543,131 @@
      "pr": 73,
      "res": "pending",
      "score": "",
-     "alt": [
-      "İY 1,5 Alt 1,08 (%73)",
-      "ÇŞ X-2 1,11 (%71)"
-     ],
+     "alt": [],
      "why": [
-      "Seçim: AL Ittihad en fazla 1 gol atarsa tutar, aksi halde yatar.",
-      "Piyasa: Nesine oranı 1,08 → pay ayıklanınca %74,3.",
+      "Seçim: maç berabere bitmezse tutar, aksi halde yatar.",
+      "Piyasa: Nesine oranı 1,07 → pay ayıklanınca %75,1.",
       "Model: iddaa·lab bu maçı kapsamıyor, ikinci görüş yok.",
+      "Fajr Sepasi son 5 maç: Esteghlal FC 0-0 (D) · TS Tabriz 0-0 (İ) · Esteghlal K. 2-2 (İ) · GOL Gohar Sirjan FC 1-1 (D) · Chador Malu Yazd 1-1 (İ) → maç başı 0,8 attı, 0,8 yedi; 2,5 üst 1/5, KG var 3/5.",
+      "Shams Azar Qazvin son 5 maç: Mes Shahr-e Babak 1-1 (İ) · Esteghlal FC 0-2 (D) · Malavan Bandar Anzali FC 2-1 (D) · Kheybar Khorramabad FC 0-1 (İ) · ZOB Ahan Isfahan FC 0-3 (D) → maç başı 0,6 attı, 1,6 yedi; 2,5 üst 2/5, KG var 2/5.",
+      "Gol istatistiği: Fajr Sepasi maç başı genelde 0,8 attı / 0,8 rakip (son 5), iç sahada 1,4 attı / 0,8 rakip (son 5); Shams Azar Qazvin maç başı genelde 0,6 attı / 1,6 rakip (son 5), dış sahada 0,6 attı / 1,8 rakip (son 5).",
+      "Gol birleşik: beklenen toplam 2,1 (1,4 + 0,7) → 1,5 üst %62, 2,5 üst %35, 3,5 üst %16.",
+      "Aralarındaki son 2 maç istatistiği: Fajr Sepasi 1-0 Shams Azar Qazvin · Shams Azar Qazvin 0-1 Fajr Sepasi; 2,5 üst 0/2.",
+      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %72,5.",
       "Risk: Seçimin yatma ihtimali %27.",
       "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
-      "Güven: %74,3 piyasa − 1 puan (model yok) → %73."
+      "Güven: %75,1 piyasa − 1 puan (model yok), geçmiş maç istatistiği daha düşük olduğu için aşağı çekildi → %73."
      ],
      "src": [
-      "Nesine bülteni (24 Ara 01.00)",
+      "Nesine bülteni (24 Ara 01.36)",
       "iddaa·lab: bu maç yok",
-      "Kendi maç arşivimiz (Nesine skorları): 2 + 0 maç",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner ve kart: arşivde yeterli maç yok",
       "Dış piyasa ve kadro: kontrol edilmedi"
      ],
      "form": {
       "h": {
-       "team": "AL Ittihad",
+       "team": "Fajr Sepasi",
        "side": "maç",
        "last": [
         {
          "r": "B",
-         "d": "2026-12-21",
-         "opp": "AL Shabab (Sar) (İ)",
-         "ft": "4-4",
-         "ht": "2-3"
+         "d": "2026-12-18",
+         "opp": "Esteghlal FC (D)",
+         "ft": "0-0",
+         "ht": "0-0"
         },
         {
-         "r": "G",
-         "d": "2026-12-15",
-         "opp": "Alqana (D)",
-         "ft": "2-0",
+         "r": "B",
+         "d": "2026-12-12",
+         "opp": "TS Tabriz (İ)",
+         "ft": "0-0",
+         "ht": "0-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-06",
+         "opp": "Esteghlal K. (İ)",
+         "ft": "2-2",
+         "ht": "1-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-11-30",
+         "opp": "GOL Gohar Sirjan FC (D)",
+         "ft": "1-1",
+         "ht": "0-1"
+        },
+        {
+         "r": "B",
+         "d": "2026-11-20",
+         "opp": "Chador Malu Yazd (İ)",
+         "ft": "1-1",
          "ht": "1-0"
         }
        ]
       },
-      "a": null
+      "a": {
+       "team": "Shams Azar Qazvin",
+       "side": "maç",
+       "last": [
+        {
+         "r": "B",
+         "d": "2026-12-17",
+         "opp": "Mes Shahr-e Babak (İ)",
+         "ft": "1-1",
+         "ht": "0-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-12",
+         "opp": "Esteghlal FC (D)",
+         "ft": "0-2",
+         "ht": "0-1"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-05",
+         "opp": "Malavan Bandar Anzali FC (D)",
+         "ft": "2-1",
+         "ht": "0-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-11-27",
+         "opp": "Kheybar Khorramabad FC (İ)",
+         "ft": "0-1",
+         "ht": "0-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-11-20",
+         "opp": "ZOB Ahan Isfahan FC (D)",
+         "ft": "0-3",
+         "ht": "0-0"
+        }
+       ]
+      }
      },
      "_b": {
-      "ust": {}
+      "gol": 2.1,
+      "ust": {
+       "gol": {
+        "1,5": 62,
+        "2,5": 35,
+        "3,5": 16
+       }
+      }
      },
      "_s": [
       {
-       "pa": null,
-       "p": "Ev 1,5 Alt",
-       "anlam": "AL Ittihad en fazla 1 gol atarsa",
-       "o": 1.08,
-       "pm": 74.3,
+       "pa": 72.5,
+       "p": "ÇŞ 1-2",
+       "anlam": "maç berabere bitmezse",
+       "o": 1.07,
+       "pm": 75.1,
        "pl": null,
        "pr": 73,
-       "mbs": 2
-      },
-      {
-       "pa": null,
-       "p": "İY 1,5 Alt",
-       "anlam": "ilk yarıda en fazla 1 gol olursa",
-       "o": 1.08,
-       "pm": 74.2,
-       "pl": null,
-       "pr": 73,
-       "mbs": 2
-      },
-      {
-       "pa": null,
-       "p": "ÇŞ X-2",
-       "anlam": "ev sahibi kazanmazsa",
-       "o": 1.11,
-       "pm": 72.3,
-       "pl": null,
-       "pr": 71,
        "mbs": 2
       }
      ],
@@ -487,21 +678,170 @@
    ]
   },
   {
-   "id": "d24k4",
-   "name": "Kupon 4",
-   "odd": "1,24",
-   "conf": 50.4,
+   "id": "d24k3",
+   "name": "Kupon 3",
+   "odd": "1,20",
+   "conf": 51.1,
    "status": "pending",
    "note": "",
    "items": [
     {
-     "id": "3402736",
-     "code": 3402736,
-     "m": "Petrojet – Modern Sport Club",
-     "l": "Mısır Premier Lig",
-     "t": "21:00",
+     "id": "3407190",
+     "code": 3407190,
+     "m": "Sharjah – AL Ain",
+     "l": "BAE - Arap Körfez Ligi",
+     "t": "18:35",
      "mbs": 2,
-     "p": "İY 1,5 Alt",
+     "p": "ÇŞ 1-2",
+     "o": "1,08",
+     "pm": 75.0,
+     "pl": null,
+     "pf": null,
+     "px": null,
+     "xf": null,
+     "pr": 72,
+     "res": "pending",
+     "score": "",
+     "alt": [],
+     "why": [
+      "Seçim: maç berabere bitmezse tutar, aksi halde yatar.",
+      "Piyasa: Nesine oranı 1,08 → pay ayıklanınca %75,0.",
+      "Model: iddaa·lab bu maçı kapsamıyor, ikinci görüş yok.",
+      "Sharjah son 5 maç: Al-Wasl FC 1-1 (D) · AL Khaleej Khor Fakkan 2-2 (İ) · AL Ittihad Kalba 3-0 (D) · Dubai United 1-1 (D) · Shabab AL Ahli Dubai Club 2-0 (İ) → maç başı 1,8 attı, 0,8 yedi; 2,5 üst 2/5, KG var 3/5.",
+      "AL Ain son 5 maç: Al-Sadd 1-1 (İ) · Hatta SC 4-0 (İ) · Al-Hilal Riyadh 0-1 (D) · AL Jazira (UAE) 1-2 (D) · Shabab AL Ahli Dubai Club 2-1 (İ) → maç başı 1,6 attı, 1,0 yedi; 2,5 üst 3/5, KG var 3/5.",
+      "Gol istatistiği: Sharjah maç başı genelde 1,8 attı / 0,8 rakip (son 5), iç sahada 1,4 attı / 0,6 rakip (son 5); AL Ain maç başı genelde 1,6 attı / 1,0 rakip (son 5), dış sahada 1,2 attı / 0,8 rakip (son 5).",
+      "Gol birleşik: beklenen toplam 2,3 (1,2 + 1,1) → 1,5 üst %67, 2,5 üst %40, 3,5 üst %20.",
+      "Aralarındaki son 5 maç istatistiği: Sharjah 0-5 AL Ain · AL Ain 1-0 Sharjah · AL Ain 4-1 Sharjah · Sharjah 1-3 AL Ain · Sharjah 0-3 AL Ain; 2,5 üst 4/5.",
+      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %71,8.",
+      "Risk: Seçimin yatma ihtimali %28.",
+      "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
+      "Güven: %75,0 piyasa − 1 puan (model yok), geçmiş maç istatistiği daha düşük olduğu için aşağı çekildi → %72."
+     ],
+     "src": [
+      "Nesine bülteni (24 Ara 01.36)",
+      "iddaa·lab: bu maç yok",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner ve kart: arşivde yeterli maç yok",
+      "Dış piyasa ve kadro: kontrol edilmedi"
+     ],
+     "form": {
+      "h": {
+       "team": "Sharjah",
+       "side": "maç",
+       "last": [
+        {
+         "r": "B",
+         "d": "2026-12-12",
+         "opp": "Al-Wasl FC (D)",
+         "ft": "1-1",
+         "ht": "1-1"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-05",
+         "opp": "AL Khaleej Khor Fakkan (İ)",
+         "ft": "2-2",
+         "ht": "2-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-11-20",
+         "opp": "AL Ittihad Kalba (D)",
+         "ft": "3-0",
+         "ht": "1-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-11-15",
+         "opp": "Dubai United (D)",
+         "ft": "1-1",
+         "ht": "1-1"
+        },
+        {
+         "r": "G",
+         "d": "2026-11-07",
+         "opp": "Shabab AL Ahli Dubai Club (İ)",
+         "ft": "2-0",
+         "ht": "0-0"
+        }
+       ]
+      },
+      "a": {
+       "team": "AL Ain",
+       "side": "maç",
+       "last": [
+        {
+         "r": "B",
+         "d": "2026-12-18",
+         "opp": "Al-Sadd (İ)",
+         "ft": "1-1",
+         "ht": "1-1"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-12",
+         "opp": "Hatta SC (İ)",
+         "ft": "4-0",
+         "ht": "3-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-07",
+         "opp": "Al-Hilal Riyadh (D)",
+         "ft": "0-1",
+         "ht": "0-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-03",
+         "opp": "AL Jazira (UAE) (D)",
+         "ft": "1-2",
+         "ht": "0-2"
+        },
+        {
+         "r": "G",
+         "d": "2026-11-29",
+         "opp": "Shabab AL Ahli Dubai Club (İ)",
+         "ft": "2-1",
+         "ht": "1-1"
+        }
+       ]
+      }
+     },
+     "_b": {
+      "gol": 2.3,
+      "ust": {
+       "gol": {
+        "1,5": 67,
+        "2,5": 40,
+        "3,5": 20
+       }
+      }
+     },
+     "_s": [
+      {
+       "pa": 71.8,
+       "p": "ÇŞ 1-2",
+       "anlam": "maç berabere bitmezse",
+       "o": 1.08,
+       "pm": 75.0,
+       "pl": null,
+       "pr": 72,
+       "mbs": 2
+      }
+     ],
+     "_uyari": [
+      "model yok"
+     ]
+    },
+    {
+     "id": "3402738",
+     "code": 3402738,
+     "m": "AL Ittihad – ZED",
+     "l": "Mısır Premier Lig",
+     "t": "18:00",
+     "mbs": 2,
+     "p": "ÇŞ X-2",
      "o": "1,11",
      "pm": 72.3,
      "pl": null,
@@ -511,104 +851,154 @@
      "pr": 71,
      "res": "pending",
      "score": "",
-     "alt": [],
+     "alt": [
+      "Ev 1,5 Alt 1,08 (%71)",
+      "İY 1,5 Alt 1,08 (%70)"
+     ],
      "why": [
-      "Seçim: ilk yarıda en fazla 1 gol olursa tutar, aksi halde yatar.",
+      "Seçim: ev sahibi kazanmazsa tutar, aksi halde yatar.",
       "Piyasa: Nesine oranı 1,11 → pay ayıklanınca %72,3.",
       "Model: iddaa·lab bu maçı kapsamıyor, ikinci görüş yok.",
+      "AL Ittihad son 5 maç: Alqana 2-0 (D) · Enppi Club 2-2 (İ) · Wadi Degla 1-1 (D) · El Gouna Fc 1-0 (D) · Ghazl El Mahallah 2-1 (D) → maç başı 1,6 attı, 0,8 yedi; 2,5 üst 2/5, KG var 3/5.",
+      "ZED son 5 maç: Petrojet Fc 5-2 (İ) · Asyut Petroleum 2-0 (D) · ABO Qair Semads 0-0 (İ) · Smouha SC 1-0 (İ) · Samanoud SC 5-1 (İ) → maç başı 2,6 attı, 0,6 yedi; 2,5 üst 2/5, KG var 2/5.",
+      "Gol istatistiği: AL Ittihad maç başı genelde 1,6 attı / 0,8 rakip (son 5), iç sahada 1,2 attı / 1,2 rakip (son 5); ZED maç başı genelde 2,6 attı / 0,6 rakip (son 5), dış sahada 1,2 attı / 1,0 rakip (son 5).",
+      "Gol birleşik: beklenen toplam 2,5 (1,1 + 1,4) → 1,5 üst %72, 2,5 üst %47, 3,5 üst %25.",
+      "Aralarındaki son 4 maç istatistiği: AL Ittihad 2-1 ZED · ZED 1-0 AL Ittihad · ZED 0-0 AL Ittihad · AL Ittihad 0-1 ZED; 2,5 üst 1/4.",
+      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %71,3.",
       "Risk: Seçimin yatma ihtimali %29.",
       "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
       "Güven: %72,3 piyasa − 1 puan (model yok) → %71."
      ],
      "src": [
-      "Nesine bülteni (24 Ara 01.00)",
+      "Nesine bülteni (24 Ara 01.36)",
       "iddaa·lab: bu maç yok",
-      "Kendi maç arşivimiz (Nesine skorları): 0 + 1 maç",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner ve kart: arşivde yeterli maç yok",
       "Dış piyasa ve kadro: kontrol edilmedi"
      ],
      "form": {
-      "h": null,
-      "a": {
-       "team": "Modern Sport Club",
+      "h": {
+       "team": "AL Ittihad",
        "side": "maç",
        "last": [
         {
          "r": "G",
-         "d": "2026-12-16",
-         "opp": "Al Mokawloon (D)",
-         "ft": "3-1",
-         "ht": "0-1"
+         "d": "2026-12-15",
+         "opp": "Alqana (D)",
+         "ft": "2-0",
+         "ht": "1-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-08",
+         "opp": "Enppi Club (İ)",
+         "ft": "2-2",
+         "ht": "1-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-11-23",
+         "opp": "Wadi Degla (D)",
+         "ft": "1-1",
+         "ht": "1-1"
+        },
+        {
+         "r": "G",
+         "d": "2026-11-18",
+         "opp": "El Gouna Fc (D)",
+         "ft": "1-0",
+         "ht": "0-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-11-04",
+         "opp": "Ghazl El Mahallah (D)",
+         "ft": "2-1",
+         "ht": "0-0"
+        }
+       ]
+      },
+      "a": {
+       "team": "ZED",
+       "side": "maç",
+       "last": [
+        {
+         "r": "G",
+         "d": "2026-12-14",
+         "opp": "Petrojet Fc (İ)",
+         "ft": "5-2",
+         "ht": "1-1"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-10",
+         "opp": "Asyut Petroleum (D)",
+         "ft": "2-0",
+         "ht": "1-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-11-24",
+         "opp": "ABO Qair Semads (İ)",
+         "ft": "0-0",
+         "ht": "0-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-11-19",
+         "opp": "Smouha SC (İ)",
+         "ft": "1-0",
+         "ht": "0-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-11-09",
+         "opp": "Samanoud SC (İ)",
+         "ft": "5-1",
+         "ht": "4-0"
         }
        ]
       }
      },
      "_b": {
-      "ust": {}
+      "gol": 2.55,
+      "ust": {
+       "gol": {
+        "1,5": 72,
+        "2,5": 47,
+        "3,5": 25
+       }
+      }
      },
      "_s": [
       {
-       "pa": null,
-       "p": "İY 1,5 Alt",
-       "anlam": "ilk yarıda en fazla 1 gol olursa",
+       "pa": 71.3,
+       "p": "ÇŞ X-2",
+       "anlam": "ev sahibi kazanmazsa",
        "o": 1.11,
        "pm": 72.3,
        "pl": null,
        "pr": 71,
        "mbs": 2
-      }
-     ],
-     "_uyari": [
-      "model yok"
-     ]
-    },
-    {
-     "id": "3402739",
-     "code": 3402739,
-     "m": "ZOB Ahan I. – Kheybar Khorramabad",
-     "l": "İran Pro Ligi",
-     "t": "14:30",
-     "mbs": 2,
-     "p": "ÇŞ 1-X",
-     "o": "1,12",
-     "pm": 72.1,
-     "pl": null,
-     "pf": null,
-     "px": null,
-     "xf": null,
-     "pr": 71,
-     "res": "pending",
-     "score": "",
-     "alt": [],
-     "why": [
-      "Seçim: deplasman kazanmazsa tutar, aksi halde yatar.",
-      "Piyasa: Nesine oranı 1,12 → pay ayıklanınca %72,1.",
-      "Model: iddaa·lab bu maçı kapsamıyor, ikinci görüş yok.",
-      "Risk: Seçimin yatma ihtimali %29.",
-      "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
-      "Güven: %72,1 piyasa − 1 puan (model yok) → %71."
-     ],
-     "src": [
-      "Nesine bülteni (24 Ara 01.00)",
-      "iddaa·lab: bu maç yok",
-      "Kendi maç arşivimiz (Nesine skorları): 0 + 0 maç",
-      "Dış piyasa ve kadro: kontrol edilmedi"
-     ],
-     "form": {
-      "h": null,
-      "a": null
-     },
-     "_b": {
-      "ust": {}
-     },
-     "_s": [
+      },
       {
-       "pa": null,
-       "p": "ÇŞ 1-X",
-       "anlam": "deplasman kazanmazsa",
-       "o": 1.12,
-       "pm": 72.1,
+       "pa": 69.9,
+       "p": "Ev 1,5 Alt",
+       "anlam": "AL Ittihad en fazla 1 gol atarsa",
+       "o": 1.08,
+       "pm": 74.3,
        "pl": null,
        "pr": 71,
+       "mbs": 2
+      },
+      {
+       "pa": 68.2,
+       "p": "İY 1,5 Alt",
+       "anlam": "ilk yarıda en fazla 1 gol olursa",
+       "o": 1.08,
+       "pm": 74.2,
+       "pl": null,
+       "pr": 70,
        "mbs": 2
       }
      ],
@@ -648,7 +1038,7 @@
       "LA Lakers – Denver: Hnd (-7,5) 2: Denver +7,5 1,29 (%61)"
      ],
      "src": [
-      "Nesine basket bülteni (24 Ara 01.00)",
+      "Nesine basket bülteni (24 Ara 01.36)",
       "Sakatlık listesi: kontrol edilmedi"
      ],
      "why": [
@@ -661,7 +1051,157 @@
    ]
   }
  ],
- "yedek": [],
+ "yedek": [
+  {
+   "id": "3402739",
+   "code": 3402739,
+   "m": "ZOB Ahan I. – Kheybar Khorramabad",
+   "l": "İran Pro Ligi",
+   "t": "14:30",
+   "mbs": 2,
+   "p": "ÇŞ 1-X",
+   "o": "1,12",
+   "pm": 72.1,
+   "pl": null,
+   "pf": null,
+   "px": null,
+   "xf": null,
+   "pr": 71,
+   "res": "pending",
+   "score": "",
+   "alt": [],
+   "why": [
+    "Seçim: deplasman kazanmazsa tutar, aksi halde yatar.",
+    "Piyasa: Nesine oranı 1,12 → pay ayıklanınca %72,1.",
+    "Model: iddaa·lab bu maçı kapsamıyor, ikinci görüş yok.",
+    "ZOB Ahan I. son 5 maç: SN Abadan  1-1 (D) · Esteghlal FC 1-2 (İ) · TS Tabriz 2-0 (D) · Shams Azar Qazvin 3-0 (İ) · GOL Gohar Sirjan FC 0-0 (D) → maç başı 1,4 attı, 0,6 yedi; 2,5 üst 2/5, KG var 2/5.",
+    "Kheybar Khorramabad son 5 maç: Malavan Bandar Anzali FC 3-2 (İ) · SN Abadan  0-0 (D) · Shams Azar Qazvin 1-0 (D) · TS Tabriz 0-2 (D) · Mobarake Sep 1-2 (İ) → maç başı 1,0 attı, 1,2 yedi; 2,5 üst 2/5, KG var 2/5.",
+    "Gol istatistiği: ZOB Ahan I. maç başı genelde 1,4 attı / 0,6 rakip (son 5), iç sahada 1,2 attı / 1,2 rakip (son 5); Kheybar Khorramabad maç başı genelde 1,0 attı / 1,2 rakip (son 5), dış sahada 0,8 attı / 0,8 rakip (son 5).",
+    "Gol birleşik: beklenen toplam 2,0 (1,1 + 0,9) → 1,5 üst %61, 2,5 üst %34, 3,5 üst %15.",
+    "Aralarındaki son 3 maç istatistiği: ZOB Ahan I. 1-1 Kheybar Khorramabad · ZOB Ahan I. 2-2 Kheybar Khorramabad · Kheybar Khorramabad 1-1 ZOB Ahan I.; 2,5 üst 1/3.",
+    "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %71,5.",
+    "Risk: Seçimin yatma ihtimali %29.",
+    "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
+    "Güven: %72,1 piyasa − 1 puan (model yok) → %71."
+   ],
+   "src": [
+    "Nesine bülteni (24 Ara 01.36)",
+    "iddaa·lab: bu maç yok",
+    "iddaa.com takım geçmişi (son 20 maç)",
+    "Korner ve kart: arşivde yeterli maç yok",
+    "Dış piyasa ve kadro: kontrol edilmedi"
+   ],
+   "form": {
+    "h": {
+     "team": "ZOB Ahan I.",
+     "side": "maç",
+     "last": [
+      {
+       "r": "B",
+       "d": "2026-12-19",
+       "opp": "SN Abadan  (D)",
+       "ft": "1-1",
+       "ht": "0-0"
+      },
+      {
+       "r": "M",
+       "d": "2026-12-03",
+       "opp": "Esteghlal FC (İ)",
+       "ft": "1-2",
+       "ht": "0-1"
+      },
+      {
+       "r": "G",
+       "d": "2026-11-28",
+       "opp": "TS Tabriz (D)",
+       "ft": "2-0",
+       "ht": "0-0"
+      },
+      {
+       "r": "G",
+       "d": "2026-11-20",
+       "opp": "Shams Azar Qazvin (İ)",
+       "ft": "3-0",
+       "ht": "0-0"
+      },
+      {
+       "r": "B",
+       "d": "2026-11-08",
+       "opp": "GOL Gohar Sirjan FC (D)",
+       "ft": "0-0",
+       "ht": "0-0"
+      }
+     ]
+    },
+    "a": {
+     "team": "Kheybar Khorramabad",
+     "side": "maç",
+     "last": [
+      {
+       "r": "G",
+       "d": "2026-12-18",
+       "opp": "Malavan Bandar Anzali FC (İ)",
+       "ft": "3-2",
+       "ht": "1-1"
+      },
+      {
+       "r": "B",
+       "d": "2026-12-05",
+       "opp": "SN Abadan  (D)",
+       "ft": "0-0",
+       "ht": "0-0"
+      },
+      {
+       "r": "G",
+       "d": "2026-11-27",
+       "opp": "Shams Azar Qazvin (D)",
+       "ft": "1-0",
+       "ht": "0-0"
+      },
+      {
+       "r": "M",
+       "d": "2026-11-07",
+       "opp": "TS Tabriz (D)",
+       "ft": "0-2",
+       "ht": "0-1"
+      },
+      {
+       "r": "M",
+       "d": "2026-10-30",
+       "opp": "Mobarake Sep (İ)",
+       "ft": "1-2",
+       "ht": "0-2"
+      }
+     ]
+    }
+   },
+   "_b": {
+    "gol": 2.05,
+    "ust": {
+     "gol": {
+      "1,5": 61,
+      "2,5": 34,
+      "3,5": 15
+     }
+    }
+   },
+   "_s": [
+    {
+     "pa": 71.5,
+     "p": "ÇŞ 1-X",
+     "anlam": "deplasman kazanmazsa",
+     "o": 1.12,
+     "pm": 72.1,
+     "pl": null,
+     "pr": 71,
+     "mbs": 2
+    }
+   ],
+   "_uyari": [
+    "model yok"
+   ]
+  }
+ ],
  "maclar": [
   {
    "t": "03:00",
@@ -671,27 +1211,107 @@
   {
    "t": "05:00",
    "m": "Alajuelense – CS Cartagines",
-   "l": "K. Rika Prmr Division, Apertura"
+   "l": "K. Rika Prmr Division, Apertura",
+   "gol": {
+    "ev": 1.2,
+    "dep": 0.8,
+    "toplam": 2.0,
+    "ust": {
+     "1,5": 59,
+     "2,5": 32,
+     "3,5": 14
+    },
+    "n": [
+     5,
+     5,
+     5,
+     5
+    ]
+   }
   },
   {
    "t": "11:30",
    "m": "Pusamania Borneo – Arema",
-   "l": "Endonezya 1. Lig"
+   "l": "Endonezya 1. Lig",
+   "gol": {
+    "ev": 1.6,
+    "dep": 1.65,
+    "toplam": 3.25,
+    "ust": {
+     "1,5": 84,
+     "2,5": 63,
+     "3,5": 41
+    },
+    "n": [
+     5,
+     5,
+     5,
+     5
+    ]
+   }
   },
   {
    "t": "14:00",
    "m": "Pattani – Chonburi",
-   "l": "Tayland 1.Lig"
+   "l": "Tayland 1.Lig",
+   "gol": {
+    "ev": 1.25,
+    "dep": 2.3,
+    "toplam": 3.55,
+    "ust": {
+     "1,5": 87,
+     "2,5": 69,
+     "3,5": 47
+    },
+    "n": [
+     5,
+     5,
+     5,
+     5
+    ]
+   }
   },
   {
    "t": "14:30",
    "m": "ZOB Ahan I. – Kheybar Khorramabad",
-   "l": "İran Pro Ligi"
+   "l": "İran Pro Ligi",
+   "gol": {
+    "ev": 1.15,
+    "dep": 0.9,
+    "toplam": 2.05,
+    "ust": {
+     "1,5": 61,
+     "2,5": 34,
+     "3,5": 15
+    },
+    "n": [
+     5,
+     5,
+     5,
+     5
+    ]
+   }
   },
   {
    "t": "14:30",
    "m": "Fajr Sepasi – Shams Azar Qazvin",
-   "l": "İran Pro Ligi"
+   "l": "İran Pro Ligi",
+   "gol": {
+    "ev": 1.4,
+    "dep": 0.7,
+    "toplam": 2.1,
+    "ust": {
+     "1,5": 62,
+     "2,5": 35,
+     "3,5": 16
+    },
+    "n": [
+     5,
+     5,
+     5,
+     5
+    ]
+   }
   },
   {
    "t": "14:55",
@@ -701,97 +1321,401 @@
   {
    "t": "15:00",
    "m": "Lamphun Warrior – Ratchaburi",
-   "l": "Tayland 1.Lig"
+   "l": "Tayland 1.Lig",
+   "gol": {
+    "ev": 1.45,
+    "dep": 1.85,
+    "toplam": 3.3,
+    "ust": {
+     "1,5": 84,
+     "2,5": 64,
+     "3,5": 42
+    },
+    "n": [
+     5,
+     5,
+     5,
+     5
+    ]
+   }
   },
   {
    "t": "15:00",
    "m": "Al Jazeera – AL Arabi",
-   "l": "Ürdün Pro Ligi"
+   "l": "Ürdün Pro Ligi",
+   "gol": {
+    "ev": 1.15,
+    "dep": 1.35,
+    "toplam": 2.5,
+    "ust": {
+     "1,5": 71,
+     "2,5": 46,
+     "3,5": 24
+    },
+    "n": [
+     5,
+     5,
+     5,
+     5
+    ]
+   }
   },
   {
    "t": "15:30",
    "m": "Haras Hodood – Maleyat Kafr El Z.",
-   "l": "Mısır 2. Lig"
+   "l": "Mısır 2. Lig",
+   "gol": {
+    "ev": 0.92,
+    "dep": 1.35,
+    "toplam": 2.27,
+    "ust": {
+     "1,5": 66,
+     "2,5": 40,
+     "3,5": 19
+    },
+    "n": [
+     5,
+     2,
+     5,
+     3
+    ]
+   }
   },
   {
    "t": "15:30",
    "m": "Entag Harby – Masar",
-   "l": "Mısır 2. Lig"
+   "l": "Mısır 2. Lig",
+   "gol": {
+    "ev": 1.22,
+    "dep": 1.67,
+    "toplam": 2.88,
+    "ust": {
+     "1,5": 78,
+     "2,5": 55,
+     "3,5": 33
+    },
+    "n": [
+     5,
+     3,
+     5,
+     2
+    ]
+   }
   },
   {
    "t": "15:30",
    "m": "Ismaily Sc – Team Cairo",
-   "l": "Mısır 2. Lig"
+   "l": "Mısır 2. Lig",
+   "gol": {
+    "ev": 1.17,
+    "dep": 1.56,
+    "toplam": 2.73,
+    "ust": {
+     "1,5": 76,
+     "2,5": 51,
+     "3,5": 29
+    },
+    "n": [
+     5,
+     3,
+     4,
+     3
+    ]
+   }
   },
   {
    "t": "15:30",
    "m": "Tanta – Kahrabaa Ismailia",
-   "l": "Mısır 2. Lig"
+   "l": "Mısır 2. Lig",
+   "gol": {
+    "ev": 1.28,
+    "dep": 1.1,
+    "toplam": 2.38,
+    "ust": {
+     "1,5": 69,
+     "2,5": 43,
+     "3,5": 22
+    },
+    "n": [
+     5,
+     3,
+     5,
+     3
+    ]
+   }
   },
   {
    "t": "15:30",
    "m": "La Viena – Baladiyyat AL M.",
-   "l": "Mısır 2. Lig"
+   "l": "Mısır 2. Lig",
+   "gol": {
+    "ev": 0.9,
+    "dep": 0.9,
+    "toplam": 1.8,
+    "ust": {
+     "1,5": 54,
+     "2,5": 27,
+     "3,5": 11
+    },
+    "n": [
+     5,
+     2,
+     5,
+     2
+    ]
+   }
   },
   {
    "t": "15:30",
    "m": "AL Nasr Cairo – Telecom Egypt",
-   "l": "Mısır 2. Lig"
+   "l": "Mısır 2. Lig",
+   "gol": {
+    "ev": 1.02,
+    "dep": 0.93,
+    "toplam": 1.95,
+    "ust": {
+     "1,5": 58,
+     "2,5": 31,
+     "3,5": 13
+    },
+    "n": [
+     3,
+     1,
+     5,
+     3
+    ]
+   }
   },
   {
    "t": "15:45",
    "m": "S Sazi Qeshm – Ario Eslamshahr",
-   "l": "İran Azadegan Ligi"
+   "l": "İran Azadegan Ligi",
+   "gol": {
+    "ev": 1.4,
+    "dep": 1.21,
+    "toplam": 2.61,
+    "ust": {
+     "1,5": 74,
+     "2,5": 48,
+     "3,5": 27
+    },
+    "n": [
+     5,
+     4,
+     5,
+     3
+    ]
+   }
   },
   {
    "t": "15:50",
    "m": "Al Nasr Dubai – Khor Fakkan",
-   "l": "BAE - Arap Körfez Ligi"
+   "l": "BAE - Arap Körfez Ligi",
+   "gol": {
+    "ev": 2.0,
+    "dep": 1.45,
+    "toplam": 3.45,
+    "ust": {
+     "1,5": 86,
+     "2,5": 67,
+     "3,5": 45
+    },
+    "n": [
+     5,
+     5,
+     5,
+     5
+    ]
+   }
   },
   {
    "t": "16:00",
    "m": "Paykan – M. Sepahan",
-   "l": "İran Pro Ligi"
+   "l": "İran Pro Ligi",
+   "gol": {
+    "ev": 1.15,
+    "dep": 1.45,
+    "toplam": 2.6,
+    "ust": {
+     "1,5": 73,
+     "2,5": 48,
+     "3,5": 26
+    },
+    "n": [
+     5,
+     5,
+     5,
+     5
+    ]
+   }
   },
   {
    "t": "16:00",
    "m": "Olympique B. – Club Sportif Sfaxien",
-   "l": "Tunus 1. Lig"
+   "l": "Tunus 1. Lig",
+   "gol": {
+    "ev": 0.85,
+    "dep": 1.5,
+    "toplam": 2.35,
+    "ust": {
+     "1,5": 68,
+     "2,5": 42,
+     "3,5": 21
+    },
+    "n": [
+     5,
+     5,
+     5,
+     5
+    ]
+   }
   },
   {
    "t": "16:00",
    "m": "AL Kahraba – AL Mosul SC",
-   "l": "Irak Ligi"
+   "l": "Irak Ligi",
+   "gol": {
+    "ev": 0.85,
+    "dep": 1.0,
+    "toplam": 1.85,
+    "ust": {
+     "1,5": 55,
+     "2,5": 28,
+     "3,5": 12
+    },
+    "n": [
+     5,
+     5,
+     5,
+     5
+    ]
+   }
   },
   {
    "t": "17:25",
    "m": "Khaitan SC – AL Tadhamon",
-   "l": "Kuveyt Emir Kupası"
+   "l": "Kuveyt Emir Kupası",
+   "gol": {
+    "ev": 0.95,
+    "dep": 1.55,
+    "toplam": 2.5,
+    "ust": {
+     "1,5": 71,
+     "2,5": 46,
+     "3,5": 24
+    },
+    "n": [
+     5,
+     5,
+     5,
+     5
+    ]
+   }
   },
   {
    "t": "18:00",
    "m": "AL Ittihad – ZED",
-   "l": "Mısır Premier Lig"
+   "l": "Mısır Premier Lig",
+   "gol": {
+    "ev": 1.1,
+    "dep": 1.45,
+    "toplam": 2.55,
+    "ust": {
+     "1,5": 72,
+     "2,5": 47,
+     "3,5": 25
+    },
+    "n": [
+     5,
+     5,
+     5,
+     5
+    ]
+   }
   },
   {
    "t": "18:30",
    "m": "AL Talaba – Erbil SC",
-   "l": "Irak Ligi"
+   "l": "Irak Ligi",
+   "gol": {
+    "ev": 0.95,
+    "dep": 1.2,
+    "toplam": 2.15,
+    "ust": {
+     "1,5": 63,
+     "2,5": 36,
+     "3,5": 17
+    },
+    "n": [
+     5,
+     5,
+     5,
+     5
+    ]
+   }
   },
   {
    "t": "18:30",
    "m": "Karbalaa – Diyala",
-   "l": "Irak Ligi"
+   "l": "Irak Ligi",
+   "gol": {
+    "ev": 1.4,
+    "dep": 1.45,
+    "toplam": 2.85,
+    "ust": {
+     "1,5": 78,
+     "2,5": 54,
+     "3,5": 32
+    },
+    "n": [
+     5,
+     5,
+     5,
+     5
+    ]
+   }
   },
   {
    "t": "18:35",
    "m": "Sharjah – AL Ain",
-   "l": "BAE - Arap Körfez Ligi"
+   "l": "BAE - Arap Körfez Ligi",
+   "gol": {
+    "ev": 1.25,
+    "dep": 1.05,
+    "toplam": 2.3,
+    "ust": {
+     "1,5": 67,
+     "2,5": 40,
+     "3,5": 20
+    },
+    "n": [
+     5,
+     5,
+     5,
+     5
+    ]
+   }
   },
   {
    "t": "19:00",
    "m": "Bouri – AL Bahrain",
-   "l": "Bahreyn 2. Lig"
+   "l": "Bahreyn 2. Lig",
+   "gol": {
+    "ev": 2.3,
+    "dep": 0.5,
+    "toplam": 2.8,
+    "ust": {
+     "1,5": 77,
+     "2,5": 53,
+     "3,5": 31
+    },
+    "n": [
+     3,
+     2,
+     5,
+     4
+    ]
+   }
   },
   {
    "t": "19:30",
@@ -801,61 +1725,221 @@
   {
    "t": "19:45",
    "m": "Al Kuveyt SC – Al Fehaheel",
-   "l": "Kuveyt Emir Kupası"
+   "l": "Kuveyt Emir Kupası",
+   "gol": {
+    "ev": 2.5,
+    "dep": 1.1,
+    "toplam": 3.6,
+    "ust": {
+     "1,5": 87,
+     "2,5": 70,
+     "3,5": 48
+    },
+    "n": [
+     5,
+     5,
+     5,
+     5
+    ]
+   }
   },
   {
    "t": "20:30",
    "m": "Teuta – KF Egnatia R.",
-   "l": "Arnavutluk Süper Ligi"
+   "l": "Arnavutluk Süper Ligi",
+   "gol": {
+    "ev": 1.5,
+    "dep": 1.0,
+    "toplam": 2.5,
+    "ust": {
+     "1,5": 71,
+     "2,5": 46,
+     "3,5": 24
+    },
+    "n": [
+     5,
+     5,
+     5,
+     5
+    ]
+   }
   },
   {
    "t": "20:30",
    "m": "D. Tirana – KF Tirana",
-   "l": "Arnavutluk Süper Ligi"
+   "l": "Arnavutluk Süper Ligi",
+   "gol": {
+    "ev": 1.1,
+    "dep": 1.35,
+    "toplam": 2.45,
+    "ust": {
+     "1,5": 70,
+     "2,5": 44,
+     "3,5": 23
+    },
+    "n": [
+     5,
+     5,
+     5,
+     5
+    ]
+   }
   },
   {
    "t": "20:30",
    "m": "Dodoma – Young Africans SC",
-   "l": "Tanzanya Premier Lig"
+   "l": "Tanzanya Premier Lig",
+   "gol": {
+    "ev": 0.6,
+    "dep": 1.35,
+    "toplam": 1.95,
+    "ust": {
+     "1,5": 58,
+     "2,5": 31,
+     "3,5": 13
+    },
+    "n": [
+     5,
+     5,
+     5,
+     5
+    ]
+   }
   },
   {
    "t": "21:00",
    "m": "Petrojet – Modern Sport Club",
-   "l": "Mısır Premier Lig"
+   "l": "Mısır Premier Lig",
+   "gol": {
+    "ev": 1.3,
+    "dep": 1.5,
+    "toplam": 2.8,
+    "ust": {
+     "1,5": 77,
+     "2,5": 53,
+     "3,5": 31
+    },
+    "n": [
+     5,
+     5,
+     5,
+     5
+    ]
+   }
   },
   {
    "t": "21:00",
    "m": "Cer. Cleopatra – El Ahly (Mıs)",
-   "l": "Mısır Premier Lig"
+   "l": "Mısır Premier Lig",
+   "gol": {
+    "ev": 1.05,
+    "dep": 1.6,
+    "toplam": 2.65,
+    "ust": {
+     "1,5": 74,
+     "2,5": 49,
+     "3,5": 27
+    },
+    "n": [
+     5,
+     5,
+     5,
+     5
+    ]
+   }
   },
   {
    "t": "21:00",
    "m": "R. Casablanca – Wydad",
-   "l": "Fas Premier Ligi"
+   "l": "Fas Premier Ligi",
+   "gol": {
+    "ev": 1.0,
+    "dep": 1.1,
+    "toplam": 2.1,
+    "ust": {
+     "1,5": 62,
+     "2,5": 35,
+     "3,5": 16
+    },
+    "n": [
+     5,
+     5,
+     5,
+     5
+    ]
+   }
   },
   {
    "t": "23:00",
    "m": "Tru Juice – Montego Bay Utd",
-   "l": "Jamaika Premier Lig"
+   "l": "Jamaika Premier Lig",
+   "gol": {
+    "ev": 1.5,
+    "dep": 1.95,
+    "toplam": 3.45,
+    "ust": {
+     "1,5": 86,
+     "2,5": 67,
+     "3,5": 45
+    },
+    "n": [
+     5,
+     5,
+     5,
+     5
+    ]
+   }
   },
   {
    "t": "23:00",
    "m": "Dunbeholden – Arnett Gardens",
-   "l": "Jamaika Premier Lig"
+   "l": "Jamaika Premier Lig",
+   "gol": {
+    "ev": 1.3,
+    "dep": 1.4,
+    "toplam": 2.7,
+    "ust": {
+     "1,5": 75,
+     "2,5": 51,
+     "3,5": 29
+    },
+    "n": [
+     5,
+     5,
+     5,
+     5
+    ]
+   }
   },
   {
    "t": "23:00",
    "m": "Racing Utd – Mount Pleasant",
-   "l": "Jamaika Premier Lig"
+   "l": "Jamaika Premier Lig",
+   "gol": {
+    "ev": 0.65,
+    "dep": 2.2,
+    "toplam": 2.85,
+    "ust": {
+     "1,5": 78,
+     "2,5": 54,
+     "3,5": 32
+    },
+    "n": [
+     5,
+     5,
+     5,
+     5
+    ]
+   }
   }
  ],
  "pazar": {},
  "tarama": {
   "futbol": 37,
-  "aday": 8,
+  "aday": 7,
   "elenen": {
-   "pr düşük": 15,
-   "MBS": 14
+   "pr düşük": 17,
+   "MBS": 13
   }
  }
 }
