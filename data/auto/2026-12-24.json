@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "oddsAt": "24 Ara 00.34 (Nesine)",
+ "oddsAt": "24 Ara 00.40 (Nesine)",
  "note": "En güvenilir kupon %54,8; art arda 5 basamak ≈ %4,9. Bugün 5 yerine 4 kupon var: kalan maçlar güven ya da MBS kuralına takıldı.",
  "coupons": [
   {
@@ -40,12 +40,18 @@
       "Güven: %75,2 piyasa − 1 puan (model yok) → %74."
      ],
      "src": [
-      "Nesine bülteni (24 Ara 00.34)",
+      "Nesine bülteni (24 Ara 00.40)",
       "iddaa·lab: bu maç yok",
+      "Kendi maç arşivimiz (Nesine skorları): 0 + 0 maç",
       "Dış piyasa ve kadro: kontrol edilmedi"
      ],
+     "form": {
+      "h": null,
+      "a": null
+     },
      "_s": [
       {
+       "pa": null,
        "p": "ÇŞ 1-2",
        "anlam": "maç berabere bitmezse",
        "o": 1.07,
@@ -55,6 +61,7 @@
        "mbs": 2
       },
       {
+       "pa": null,
        "p": "3,5 Alt",
        "anlam": "maçta en fazla 3 gol olursa",
        "o": 1.07,
@@ -95,12 +102,18 @@
       "Güven: %75,1 piyasa − 1 puan (model yok) → %74."
      ],
      "src": [
-      "Nesine bülteni (24 Ara 00.34)",
+      "Nesine bülteni (24 Ara 00.40)",
       "iddaa·lab: bu maç yok",
+      "Kendi maç arşivimiz (Nesine skorları): 0 + 0 maç",
       "Dış piyasa ve kadro: kontrol edilmedi"
      ],
+     "form": {
+      "h": null,
+      "a": null
+     },
      "_s": [
       {
+       "pa": null,
        "p": "ÇŞ 1-2",
        "anlam": "maç berabere bitmezse",
        "o": 1.07,
@@ -119,7 +132,7 @@
   {
    "id": "d24k2",
    "name": "Kupon 2",
-   "odd": "1,14",
+   "odd": "1,13",
    "conf": 54.8,
    "status": "pending",
    "note": "",
@@ -132,8 +145,8 @@
      "t": "15:50",
      "mbs": 2,
      "p": "İY 0,5 Üst",
-     "o": "1,07",
-     "pm": 75.0,
+     "o": "1,06",
+     "pm": 75.2,
      "pl": null,
      "pf": null,
      "px": null,
@@ -146,28 +159,35 @@
      ],
      "why": [
       "Seçim: ilk yarıda en az 1 gol olursa tutar, aksi halde yatar.",
-      "Piyasa: Nesine oranı 1,07 → pay ayıklanınca %75,0.",
+      "Piyasa: Nesine oranı 1,06 → pay ayıklanınca %75,2.",
       "Model: iddaa·lab bu maçı kapsamıyor, ikinci görüş yok.",
       "Risk: Seçimin yatma ihtimali %26.",
       "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
-      "Güven: %75,0 piyasa − 1 puan (model yok) → %74."
+      "Güven: %75,2 piyasa − 1 puan (model yok) → %74."
      ],
      "src": [
-      "Nesine bülteni (24 Ara 00.34)",
+      "Nesine bülteni (24 Ara 00.40)",
       "iddaa·lab: bu maç yok",
+      "Kendi maç arşivimiz (Nesine skorları): 0 + 0 maç",
       "Dış piyasa ve kadro: kontrol edilmedi"
      ],
+     "form": {
+      "h": null,
+      "a": null
+     },
      "_s": [
       {
+       "pa": null,
        "p": "İY 0,5 Üst",
        "anlam": "ilk yarıda en az 1 gol olursa",
-       "o": 1.07,
-       "pm": 75.0,
+       "o": 1.06,
+       "pm": 75.2,
        "pl": null,
        "pr": 74,
        "mbs": 2
       },
       {
+       "pa": null,
        "p": "4,5 Alt",
        "anlam": "maçta en fazla 4 gol olursa",
        "o": 1.07,
@@ -211,12 +231,18 @@
       "Güven: %75,5 piyasa − 1 puan (model yok) → %74."
      ],
      "src": [
-      "Nesine bülteni (24 Ara 00.34)",
+      "Nesine bülteni (24 Ara 00.40)",
       "iddaa·lab: bu maç yok",
+      "Kendi maç arşivimiz (Nesine skorları): 0 + 0 maç",
       "Dış piyasa ve kadro: kontrol edilmedi"
      ],
+     "form": {
+      "h": null,
+      "a": null
+     },
      "_s": [
       {
+       "pa": null,
        "p": "ÇŞ X-2",
        "anlam": "ev sahibi kazanmazsa",
        "o": 1.07,
@@ -226,6 +252,7 @@
        "mbs": 2
       },
       {
+       "pa": null,
        "p": "ÇŞ 1-2",
        "anlam": "maç berabere bitmezse",
        "o": 1.08,
@@ -235,6 +262,7 @@
        "mbs": 2
       },
       {
+       "pa": null,
        "p": "İY 0,5 Üst",
        "anlam": "ilk yarıda en az 1 gol olursa",
        "o": 1.11,
@@ -289,12 +317,18 @@
       "Güven: %74,7 piyasa − 1 puan (model yok) → %73."
      ],
      "src": [
-      "Nesine bülteni (24 Ara 00.34)",
+      "Nesine bülteni (24 Ara 00.40)",
       "iddaa·lab: bu maç yok",
+      "Kendi maç arşivimiz (Nesine skorları): 0 + 0 maç",
       "Dış piyasa ve kadro: kontrol edilmedi"
      ],
+     "form": {
+      "h": null,
+      "a": null
+     },
      "_s": [
       {
+       "pa": null,
        "p": "Ev 1,5 Alt",
        "anlam": "Cer. Cleopatra en fazla 1 gol atarsa",
        "o": 1.07,
@@ -304,6 +338,7 @@
        "mbs": 2
       },
       {
+       "pa": null,
        "p": "Dep 2,5 Alt",
        "anlam": "El Ahly (Mıs) en fazla 2 gol atarsa",
        "o": 1.07,
@@ -313,6 +348,7 @@
        "mbs": 2
       },
       {
+       "pa": null,
        "p": "ÇŞ 1-2",
        "anlam": "maç berabere bitmezse",
        "o": 1.1,
@@ -322,6 +358,7 @@
        "mbs": 2
       },
       {
+       "pa": null,
        "p": "3,5 Alt",
        "anlam": "maçta en fazla 3 gol olursa",
        "o": 1.11,
@@ -365,12 +402,18 @@
       "Güven: %74,3 piyasa − 1 puan (model yok) → %73."
      ],
      "src": [
-      "Nesine bülteni (24 Ara 00.34)",
+      "Nesine bülteni (24 Ara 00.40)",
       "iddaa·lab: bu maç yok",
+      "Kendi maç arşivimiz (Nesine skorları): 0 + 0 maç",
       "Dış piyasa ve kadro: kontrol edilmedi"
      ],
+     "form": {
+      "h": null,
+      "a": null
+     },
      "_s": [
       {
+       "pa": null,
        "p": "Ev 1,5 Alt",
        "anlam": "AL Ittihad en fazla 1 gol atarsa",
        "o": 1.08,
@@ -380,6 +423,7 @@
        "mbs": 2
       },
       {
+       "pa": null,
        "p": "İY 1,5 Alt",
        "anlam": "ilk yarıda en fazla 1 gol olursa",
        "o": 1.08,
@@ -389,6 +433,7 @@
        "mbs": 2
       },
       {
+       "pa": null,
        "p": "ÇŞ X-2",
        "anlam": "ev sahibi kazanmazsa",
        "o": 1.11,
@@ -439,12 +484,18 @@
       "Güven: %72,3 piyasa − 1 puan (model yok) → %71."
      ],
      "src": [
-      "Nesine bülteni (24 Ara 00.34)",
+      "Nesine bülteni (24 Ara 00.40)",
       "iddaa·lab: bu maç yok",
+      "Kendi maç arşivimiz (Nesine skorları): 0 + 0 maç",
       "Dış piyasa ve kadro: kontrol edilmedi"
      ],
+     "form": {
+      "h": null,
+      "a": null
+     },
      "_s": [
       {
+       "pa": null,
        "p": "İY 1,5 Alt",
        "anlam": "ilk yarıda en fazla 1 gol olursa",
        "o": 1.11,
@@ -485,12 +536,18 @@
       "Güven: %72,1 piyasa − 1 puan (model yok) → %71."
      ],
      "src": [
-      "Nesine bülteni (24 Ara 00.34)",
+      "Nesine bülteni (24 Ara 00.40)",
       "iddaa·lab: bu maç yok",
+      "Kendi maç arşivimiz (Nesine skorları): 0 + 0 maç",
       "Dış piyasa ve kadro: kontrol edilmedi"
      ],
+     "form": {
+      "h": null,
+      "a": null
+     },
      "_s": [
       {
+       "pa": null,
        "p": "ÇŞ 1-X",
        "anlam": "deplasman kazanmazsa",
        "o": 1.12,
@@ -536,7 +593,7 @@
       "LA Lakers – Denver: Hnd (-7,5) 2: Denver +7,5 1,29 (%61)"
      ],
      "src": [
-      "Nesine basket bülteni (24 Ara 00.34)",
+      "Nesine basket bülteni (24 Ara 00.40)",
       "Sakatlık listesi: kontrol edilmedi"
      ],
      "why": [
