@@ -5,10 +5,10 @@
   python3 engine/kupon.py yayinla LADDER [YORUM] CIKTI_KLASORU
                                               yorumlanmış taslak -> site dosyası + ladder/current yazımı + SNAP satırı
 Kurallar: sadece okuma, bahis yok, para yok. Reddeden siteye (403/429) aynı çalışmada tekrar gidilmez."""
-import datetime as dt, glob, gzip, json, math, os, re, sys, urllib.error, urllib.request
+import csv, datetime as dt, glob, gzip, json, math, os, re, sys, urllib.error, urllib.request
 
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-VERI = os.path.join(KOK, "data"); AUTO = os.path.join(VERI, "auto")
+VERI = os.path.join(KOK, "data"); AUTO = os.path.join(VERI, "auto"); ARSIV = os.path.join(VERI, "arsiv")
 TSI = dt.timezone(dt.timedelta(hours=3))
 AY = ["Oca", "Şub", "Mar", "Nis", "May", "Haz", "Tem", "Ağu", "Eyl", "Eki", "Kas", "Ara"]
 KURAL = dict(kupon=5, mac=2, pr_min=70, oran_min=1.06, kupon_oran=(1.10, 1.40), basket_oran=1.25, fark=8)
@@ -107,6 +107,66 @@ def skorlar(x):
     p = {(i, j): pois(i, x["lambda_home"]) * pois(j, x["lambda_away"]) for i in range(6) for j in range(6)}
     return ", ".join(f"{i}-{j} (%{tr(100*v,0)})" for (i, j), v in sorted(p.items(), key=lambda q: -q[1])[:4])
 
+# ---------- kendi istatistik arşivimiz ----------
+# Bültendeki her futbol maçı kuyruğa girer, bitince Nesine skoruyla data/arsiv/<yıl-ay>.csv dosyasına yazılır.
+ALAN = ["tarih", "kod", "lig", "ev", "dep", "iy_ev", "iy_dep", "ms_ev", "ms_dep"]; ARSIV_MIN = 6
+
+def arsiv_kuyruk(fut):
+    y = os.path.join(ARSIV, "bekleyen.json"); q = oku(y, {})
+    for e in fut: q[str(e["C"])] = [e["_t"].isoformat(timespec="minutes"), e["_l"], e["HN"], e["AN"]]
+    yaz(y, q)
+
+def arsiv_isle():
+    y = os.path.join(ARSIV, "bekleyen.json"); q = oku(y, {}); t = simdi()
+    yas = {k: (t - dt.datetime.fromisoformat(v[0])).total_seconds() / 3600 for k, v in q.items()}
+    kod = sorted(int(k) for k, s in yas.items() if s > 2); yeni = 0
+    for n in range(0, len(kod), 50):
+        for c, (ft, iy) in skor_al(kod[n:n+50]).items():
+            if str(c) not in q or not iy: continue
+            z, lig, ev, dep = q.pop(str(c)); f = os.path.join(ARSIV, z[:7] + ".csv"); var = os.path.exists(f)
+            with open(f, "a", encoding="utf8", newline="") as h:
+                w = csv.writer(h, lineterminator="\n")
+                if not var: w.writerow(ALAN)
+                w.writerow([z[:10], c, lig, ev, dep, *iy, *ft]); yeni += 1
+    kalan = {k: v for k, v in q.items() if yas.get(k, 0) < 96}
+    if yeni or len(kalan) != len(yas): yaz(y, kalan)
+    if yeni: kaynak("arsiv", ok=True, durum="", adet=len(arsiv_oku()))
+    print(f"arşiv: {yeni} yeni maç, {len(kalan)} bekliyor")
+
+def arsiv_oku():
+    M = {}
+    for f in sorted(glob.glob(ARSIV + "/20*.csv")):
+        with open(f, encoding="utf8", newline="") as h:
+            for r in csv.DictReader(h):
+                for k in ALAN[5:]: r[k] = int(r[k])
+                M[r["kod"]] = r
+    return sorted(M.values(), key=lambda r: r["tarih"])
+
+def takim(A, ad, lig=None):
+    """Takımın arşivdeki maçları, kendi açısından: (tarih, rakip, saha, attı, yedi, iy attı, iy yedi)."""
+    return [(r["tarih"], r["dep"], "İ", r["ms_ev"], r["ms_dep"], r["iy_ev"], r["iy_dep"]) if r["ev"] == ad else
+            (r["tarih"], r["ev"], "D", r["ms_dep"], r["ms_ev"], r["iy_dep"], r["iy_ev"]) for r in A if ad in (r["ev"], r["dep"])]
+
+def arsiv_gorus(A, e):
+    """İki takımın da en az ARSIV_MIN maçı varsa gol ortalamalarından Poisson görüşü üretir."""
+    H, D = (takim(A, e[k])[-10:] for k in ("HN", "AN"))
+    if min(len(H), len(D)) < ARSIV_MIN: return None
+    ort = lambda T, i: sum(m[i] for m in T) / len(T)
+    h, a = (ort(H, 3) + ort(D, 4)) / 2, (ort(D, 3) + ort(H, 4)) / 2
+    p = [(i, j, pois(i, h) * pois(j, a)) for i in range(11) for j in range(11)]; T = lambda f: sum(v for i, j, v in p if f(i, j))
+    alt = T(lambda i, j: i + j < 3); var = T(lambda i, j: i and j)
+    return dict(lambda_home=h, lambda_away=a, ms={"0": T(lambda i, j: i > j), "1": T(lambda i, j: i == j), "2": T(lambda i, j: i < j)},
+                au25={"Alt": alt, "Üst": 1 - alt}, kg={"Var": var, "Yok": 1 - var})
+
+def form_satiri(T, ad):
+    n = len(T); g = [m[3] + m[4] for m in T]
+    return (f"{ad} son {n} maç: " + " · ".join(f"{m[1]} {m[3]}-{m[4]} ({m[2]})" for m in reversed(T)) +
+            f" → maç başı {tr(sum(m[3] for m in T)/n,1)} attı, {tr(sum(m[4] for m in T)/n,1)} yedi; 2,5 üst {sum(x > 2 for x in g)}/{n}, KG var {sum(m[3] > 0 and m[4] > 0 for m in T)}/{n}.")
+
+def form_kutu(T, ad):
+    if not T: return None
+    return dict(team=ad, side="maç", last=[dict(r="G" if m[3] > m[4] else "B" if m[3] == m[4] else "M", d=m[0], opp=f"{m[1]} ({m[2]})", ft=f"{m[3]}-{m[4]}", ht=f"{m[5]}-{m[6]}") for m in reversed(T)])
+
 # ---------- futbol adayları ----------
 GOL = {101: ("ust", ""), 60: ("iy", "İY "), 603: ("ev", "Ev "), 604: ("dep", "Dep ")}   # MST grubu -> tür
 
@@ -117,13 +177,15 @@ def pay_ayikla(m):
     s = sum(1 / v for _, v in o)
     return [(n, v, 100 / v / s) for n, v in o]
 
-def secenekler(e, x):
+def secenekler(e, x, g=None):
     pazar = {(m["MTID"]): m for m in e["MA"]}; S = []
     def ekle(p, anlam, tur, cizgi, yon, o, pm, mbs):
         if o < KURAL["oran_min"]: return
         pl = model_p(x, tur, cizgi, yon) if x else None
         pr = (pm + pl) / 2 if x else pm - 1
-        S.append(dict(p=p, anlam=anlam, o=o, pm=round(pm, 1), pl=round(pl, 1) if x else None, pr=int(pr), mbs=mbs))
+        pa = model_p(g, tur, cizgi, yon) if g else None
+        if pa is not None and pa < pr: pr = (pr + pa) / 2      # arşiv güveni düşürebilir, yükseltemez
+        S.append(dict(pa=round(pa, 1) if g else None, p=p, anlam=anlam, o=o, pm=round(pm, 1), pl=round(pl, 1) if x else None, pr=int(pr), mbs=mbs))
     ms = pay_ayikla(pazar[1]) if 1 in pazar else []
     if ms:
         q = {n: p for n, _, p in ms}
@@ -145,7 +207,8 @@ def secenekler(e, x):
                 ekle(f"{on}{tr(c,1)} {y}", f"{kim} {ne} gol {'atarsa' if tur in ('ev','dep') else 'olursa'}", tur, c, y, o, p, m["MBS"])
     return sorted(S, key=lambda s: (-s["pr"], -s["o"]))
 
-def futbol_item(e, x, S, t):
+def futbol_item(e, x, S, t, A):
+    F = [(takim(A, e[k])[-5:], e[k]) for k in ("HN", "AN")]
     s = S[0]; ad = f"{e['HN']} – {e['AN']}"; fark = abs(s["pm"] - s["pl"]) if x else 0
     why = [f"Seçim: {s['anlam']} tutar, aksi halde yatar.",
            f"Piyasa: Nesine oranı {tr(s['o'])} → pay ayıklanınca %{tr(s['pm'],1)}."]
@@ -153,14 +216,18 @@ def futbol_item(e, x, S, t):
         why += [f"iddaa·lab modeli: beklenen gol {tr(x['lambda_home'])} – {tr(x['lambda_away'])}, bu seçim %{tr(s['pl'],1)}.",
                 f"En olası skorlar (model): {skorlar(x)}."]
     else: why.append("Model: iddaa·lab bu maçı kapsamıyor, ikinci görüş yok.")
+    why += [form_satiri(T, ad_) for T, ad_ in F if len(T) >= 3]
+    if s["pa"] is not None: why.append(f"Arşiv istatistiği: takımların gol ortalamalarına göre bu seçim %{tr(s['pa'],1)}.")
     why += [f"Risk: Seçimin yatma ihtimali %{100-s['pr']}." + (f" Piyasa ile model arasında {tr(fark,0)} puan fark var." if fark > KURAL["fark"] else ""),
             "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
-            f"Güven: " + (f"(%{tr(s['pm'],1)} piyasa + %{tr(s['pl'],1)} model) / 2" if x else f"%{tr(s['pm'],1)} piyasa − 1 puan (model yok)") + f" → %{s['pr']}."]
+            f"Güven: " + (f"(%{tr(s['pm'],1)} piyasa + %{tr(s['pl'],1)} model) / 2" if x else f"%{tr(s['pm'],1)} piyasa − 1 puan (model yok)") +
+            (", arşiv istatistiği daha düşük olduğu için aşağı çekildi" if s["pa"] is not None and s["pa"] < s["pr"] else "") + f" → %{s['pr']}."]
     return dict(id=str(e["C"]), code=e["C"], m=ad, l=e["_l"], t=e["T"], mbs=s["mbs"], p=s["p"], o=tr(s["o"]), pm=s["pm"], pl=s["pl"],
                 pf=None, px=None, xf=None, pr=s["pr"], res="pending", score="",
                 alt=[f"{q['p']} {tr(q['o'])} (%{q['pr']})" for q in S[1:4]], why=why,
-                src=[f"Nesine bülteni ({damga(t)})", f"iddaa·lab modeli ({damga(t)})" if x else "iddaa·lab: bu maç yok", "Dış piyasa ve kadro: kontrol edilmedi"],
-                _s=S[:4], _uyari=[w for w, v in (("model yok", not x), (f"piyasa-model farkı {tr(fark,0)}", fark > KURAL["fark"])) if v])
+                src=[f"Nesine bülteni ({damga(t)})", f"iddaa·lab modeli ({damga(t)})" if x else "iddaa·lab: bu maç yok",
+                     f"Kendi maç arşivimiz (Nesine skorları): {len(F[0][0])} + {len(F[1][0])} maç", "Dış piyasa ve kadro: kontrol edilmedi"],
+                form=dict(h=form_kutu(*F[0]), a=form_kutu(*F[1])), _s=S[:4], _uyari=[w for w, v in (("model yok", not x), (f"piyasa-model farkı {tr(fark,0)}", fark > KURAL["fark"])) if v])
 
 def kupon_kur(its, gun):
     """En güvenilir maçları ikişer eşler; toplam oran bandı dışında kalan çifti kurmaz."""
@@ -201,13 +268,13 @@ def sabah():
     ev = bulten()
     if ev is None: sys.exit("Nesine bülteni alınamadı; taslak değiştirilmedi.")
     ev = [e for e in ev if t < e["_t"] < son]; L = lab(); its = []; elenen = {"pr düşük": 0, "MBS": 0}
-    fut = [e for e in ev if e["GT"] == 1]
+    fut = [e for e in ev if e["GT"] == 1]; arsiv_kuyruk(fut); A = arsiv_oku()
     for e in fut:
-        x = lab_bul(e, L); S = [s for s in secenekler(e, x) if s["pr"] >= KURAL["pr_min"]]
+        x = lab_bul(e, L); S = [s for s in secenekler(e, x, arsiv_gorus(A, e)) if s["pr"] >= KURAL["pr_min"]]
         if not S: elenen["pr düşük"] += 1; continue
         S = [s for s in S if s["mbs"] <= KURAL["mac"]]
         if not S: elenen["MBS"] += 1; continue
-        its.append(futbol_item(e, x, S, t))
+        its.append(futbol_item(e, x, S, t, A))
     C, yedek = kupon_kur(its, gun); bk = basket([e for e in ev if e["GT"] == 2], gun, t)
     en = C[0]["conf"] if C else 0
     note = (f"En güvenilir kupon %{tr(en,1)}; art arda 5 basamak ≈ %{tr(100*(en/100)**5,1)}." if C else "Kurallara uyan kupon çıkmadı.") + \
@@ -220,7 +287,7 @@ def sabah():
 
 def ozet(d):
     """Yorum için kısa özet: uzun analizler yok, yalnızca karar için gerekenler."""
-    s = lambda i: f"{i['code']} | {i['t']} {i['m']} | {i['l']} | {i['p']} {i['o']} | piyasa {i['pm']} model {i.get('pl') or '-'} → %{i['pr']} | alt: {'; '.join(i['alt']) or '-'}" + (f" | ⚠ {', '.join(i['_uyari'])}" if i.get("_uyari") else "")
+    s = lambda i: f"{i['code']} | {i['t']} {i['m']} | {i['l']} | {i['p']} {i['o']} | piyasa {i['pm']} model {i.get('pl') or '-'} arşiv {(i.get('_s') or [{}])[0].get('pa') or '-'} → %{i['pr']} | alt: {'; '.join(i['alt']) or '-'}" + (f" | ⚠ {', '.join(i['_uyari'])}" if i.get("_uyari") else "")
     T = d["tarama"]
     o = [f"# {d['date']} taslak · oranlar {d['oddsAt']}", f"{T['futbol']} futbol maçı tarandı, {T['aday']} aday; güven yüzünden {T['elenen']['pr düşük']}, MBS yüzünden {T['elenen']['MBS']} maç elendi.", d["note"]]
     for c in d["coupons"] + d["basket"]: o += [f"\n## {c['name']} · oran {c['odd']} · güven %{c['conf']}"] + [s(i) for i in c["items"]]
@@ -346,6 +413,6 @@ def alt_uygula(i, p):
 if __name__ == "__main__":
     a = sys.argv[1:]
     if a == ["sabah"]: sabah()
-    elif a == ["sonuc"]: sonuc()
+    elif a == ["sonuc"]: sonuc(); arsiv_isle()
     elif a[:1] == ["yayinla"] and len(a) in (3, 4): yayinla(a[1], a[2] if len(a) == 4 else None, a[-1])
     else: sys.exit(__doc__)

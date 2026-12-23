@@ -20,6 +20,7 @@ ol{padding-left:1.3em;max-width:65ch}li{margin:.35em 0}
 <h2>Bir seçimin yüzdesi nasıl hesaplanıyor?</h2>
 <ol><li>Nesine oranından şirket payı ayıklanır ve piyasa yüzdesi bulunur.</li>
 <li>iddaa·lab maçı kapsıyorsa iki yüzdenin ortalaması alınır. Kapsamıyorsa piyasadan 1 puan düşülür.</li>
+<li>Arşivimizde iki takımın da en az 6 maçı varsa gol ortalamalarına bakılır. Daha düşük çıkarsa yüzde aşağı çekilir.</li>
 <li>%70'in altındaki seçimler ve 2 maçlık kuponda oynanamayan MBS 3 maçlar elenir.</li>
 <li>Kuponun yüzdesi, iki maçın yüzdelerinin çarpımıdır.</li></ol>
 <p class="soft">23 Aralık 2026 ve öncesindeki kuponlar elle hazırlandı. O maçların kaynakları kendi analiz sayfasında yazıyor. Yüzdeler tahmindir; kaybetmeyi göze alabileceğin kadarıyla oyna.</p>
@@ -28,6 +29,7 @@ const K=[
 ["nesine_bulten","Nesine bülteni","https://www.nesine.com/iddaa","Futbol ve basketbol maçları, saatler, oranlar, MBS","Kupon seçimi, piyasa yüzdesi, basket kuponu"],
 ["iddaa_lab","iddaa·lab","https://batuhanlgn.github.io/iddaa-lab/","Beklenen gol, maç sonucu, 2,5 alt/üst ve KG olasılıkları","Model yüzdesi, olası skorlar"],
 ["nesine_skor","Nesine canlı skor","https://www.nesine.com/iddaa/canli-skor/futbol","İlk yarı ve maç sonu skorları (futbolda 90 dakika, basketbolda uzatma dahil)","Kuponların tuttu/yattı durumu"],
+["arsiv","Kendi maç arşivimiz","","Bültendeki her futbol maçının ilk yarı ve maç sonu skoru (Nesine canlı skordan)","Takım formu, gol ortalamaları, 2,5 üst ve KG oranları; güveni düşürebilir, yükseltemez"],
 ["sportmonks","Sportmonks","https://www.sportmonks.com","Planın kapsadığı liglerin maç ve istatistikleri","Şimdilik yalnızca arşivleniyor, yüzdeye girmiyor"],
 ["firebase","Firebase","","Arkadaşların oyları","Oy sayıları"]];
 const X=[["BetExplorer","https://www.betexplorer.com","Dış piyasa oranları","Otomatik istekleri sınırlıyor (HTTP 429)"],
