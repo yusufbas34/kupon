@@ -235,5 +235,21 @@
    "res": "won",
    "score": "İY 1-1, MS 2-2"
   }
+ },
+ "2026-12-24": {
+  "3402781|Hnd (6,5) 1: New Orleans +6,5": {
+   "m": "New Orleans – Oklahoma",
+   "p": "Hnd (6,5) 1: New Orleans +6,5",
+   "pr": 63,
+   "res": "lost",
+   "score": "İY 53-60, MS 98-108"
+  },
+  "3402770|Hnd (-7,5) 2: Denver +7,5": {
+   "m": "LA Lakers – Denver",
+   "p": "Hnd (-7,5) 2: Denver +7,5",
+   "pr": 62,
+   "res": "won",
+   "score": "İY 58-71, MS 110-132"
+  }
  }
 }
