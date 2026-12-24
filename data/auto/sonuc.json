@@ -313,6 +313,20 @@
    "pr": 71,
    "res": "lost",
    "score": "İY 0-0, MS 2-0"
+  },
+  "3402737|Dep 2,5 Alt": {
+   "m": "Cer. Cleopatra – El Ahly (Mıs)",
+   "p": "Dep 2,5 Alt",
+   "pr": 73,
+   "res": "won",
+   "score": "İY 2-0, MS 2-2"
+  },
+  "3402737|ÇŞ X-2": {
+   "m": "Cer. Cleopatra – El Ahly (Mıs)",
+   "p": "ÇŞ X-2",
+   "pr": 74,
+   "res": "won",
+   "score": "İY 2-0, MS 2-2"
   }
  }
 }
