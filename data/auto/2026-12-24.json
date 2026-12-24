@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "oddsAt": "24 Ara 09.40 (Nesine)",
+ "oddsAt": "24 Ara 11.42 (Nesine)",
  "note": "En güvenilir kupon %54,8; art arda 5 basamak ≈ %4,9. Bugün 5 yerine 4 kupon var: kalan maçlar güven ya da MBS kuralına takıldı.",
  "coupons": [
   {
@@ -20,7 +20,7 @@
      "mbs": 2,
      "p": "Dep 2,5 Alt",
      "o": "1,06",
-     "pm": 75.6,
+     "pm": 75.3,
      "pl": null,
      "pf": null,
      "px": null,
@@ -29,13 +29,13 @@
      "res": "pending",
      "score": "",
      "alt": [
-      "ÇŞ 1-2 1,11 (%72)",
-      "Ev 1,5 Alt 1,09 (%72)",
+      "ÇŞ 1-2 1,10 (%72)",
+      "Ev 1,5 Alt 1,08 (%72)",
       "3,5 Alt 1,11 (%71)"
      ],
      "why": [
       "Seçim: El Ahly (Mıs) en fazla 2 gol atarsa tutar, aksi halde yatar.",
-      "Piyasa: Nesine oranı 1,06 → pay ayıklanınca %75,6.",
+      "Piyasa: Nesine oranı 1,06 → pay ayıklanınca %75,3.",
       "Model: iddaa·lab bu maçı kapsamıyor, ikinci görüş yok.",
       "Cer. Cleopatra son 5 maç: Wadi Degla 1-1 (D) · Al Mokawloon 0-0 (İ) · Enppi Club 0-1 (D) · Kahrabaa Ismailia 3-2 (D) · ABO Qair Semads 3-2 (İ) → maç başı 1,4 attı, 1,2 yedi; 2,5 üst 2/5, KG var 3/5.",
       "El Ahly (Mıs) son 5 maç: R Casablanca 3-1 (İ) · Asyut Petroleum 4-1 (İ) · Ghazl El Mahallah 2-1 (D) · Asko 2-0 (D) · CD Primeiro De Agosto 4-0 (İ) → maç başı 3,0 attı, 0,6 yedi; 2,5 üst 4/5, KG var 3/5.",
@@ -45,10 +45,10 @@
       "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %78,3.",
       "Risk: Seçimin yatma ihtimali %26.",
       "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
-      "Güven: %75,6 piyasa − 1 puan (model yok) → %74."
+      "Güven: %75,3 piyasa − 1 puan (model yok) → %74."
      ],
      "src": [
-      "Nesine bülteni (24 Ara 09.40)",
+      "Nesine bülteni (24 Ara 11.42)",
       "iddaa·lab: bu maç yok",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
@@ -154,7 +154,7 @@
        "p": "Dep 2,5 Alt",
        "anlam": "El Ahly (Mıs) en fazla 2 gol atarsa",
        "o": 1.06,
-       "pm": 75.6,
+       "pm": 75.3,
        "pl": null,
        "pr": 74,
        "mbs": 2
@@ -163,8 +163,8 @@
        "pa": 75.0,
        "p": "ÇŞ 1-2",
        "anlam": "maç berabere bitmezse",
-       "o": 1.11,
-       "pm": 73.1,
+       "o": 1.1,
+       "pm": 73.4,
        "pl": null,
        "pr": 72,
        "mbs": 2
@@ -173,8 +173,8 @@
        "pa": 71.7,
        "p": "Ev 1,5 Alt",
        "anlam": "Cer. Cleopatra en fazla 1 gol atarsa",
-       "o": 1.09,
-       "pm": 73.6,
+       "o": 1.08,
+       "pm": 74.2,
        "pl": null,
        "pr": 72,
        "mbs": 2
@@ -229,7 +229,7 @@
       "Güven: %75,0 piyasa − 1 puan (model yok) → %74."
      ],
      "src": [
-      "Nesine bülteni (24 Ara 09.40)",
+      "Nesine bülteni (24 Ara 11.42)",
       "iddaa·lab: bu maç yok",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
@@ -360,8 +360,8 @@
   {
    "id": "d24k2",
    "name": "Kupon 2",
-   "odd": "1,12",
-   "conf": 54.8,
+   "odd": "1,14",
+   "conf": 54.0,
    "status": "pending",
    "note": "",
    "items": [
@@ -374,7 +374,7 @@
      "mbs": 1,
      "p": "ÇŞ 1-2",
      "o": "1,06",
-     "pm": 76.2,
+     "pm": 76.4,
      "pl": null,
      "pf": null,
      "px": null,
@@ -387,7 +387,7 @@
      ],
      "why": [
       "Seçim: maç berabere bitmezse tutar, aksi halde yatar.",
-      "Piyasa: Nesine oranı 1,06 → pay ayıklanınca %76,2.",
+      "Piyasa: Nesine oranı 1,06 → pay ayıklanınca %76,4.",
       "Model: iddaa·lab bu maçı kapsamıyor, ikinci görüş yok.",
       "A. Keçiörengücü son 5 maç: Muğlaspor Kulübü 3-1 (D) · Mardin 1969 Spor 1-0 (İ) · Batman Petrolspor 0-2 (D) · Mardin 1969 Spor 4-1 (İ) · Kayserispor 1-1 (İ) → maç başı 1,8 attı, 1,0 yedi; 2,5 üst 2/5, KG var 3/5.",
       "Kocaelispor son 5 maç: Trabzonspor 1-0 (D) · Gençlerbirliği 2-1 (İ) · Erzurumspor FK 2-2 (D) · Serik Spor 5-0 (İ) · Çorum FK 1-0 (D) → maç başı 2,2 attı, 0,6 yedi; 2,5 üst 3/5, KG var 2/5.",
@@ -397,10 +397,10 @@
       "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %74,5.",
       "Risk: Seçimin yatma ihtimali %26.",
       "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
-      "Güven: %76,2 piyasa − 1 puan (model yok) → %74."
+      "Güven: %76,4 piyasa − 1 puan (model yok) → %74."
      ],
      "src": [
-      "Nesine bülteni (24 Ara 09.40)",
+      "Nesine bülteni (24 Ara 11.42)",
       "iddaa·lab: bu maç yok",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
@@ -506,7 +506,7 @@
        "p": "ÇŞ 1-2",
        "anlam": "maç berabere bitmezse",
        "o": 1.06,
-       "pm": 76.2,
+       "pm": 76.4,
        "pl": null,
        "pr": 74,
        "mbs": 1
@@ -516,7 +516,7 @@
        "p": "İY 0,5 Üst",
        "anlam": "ilk yarıda en az 1 gol olursa",
        "o": 1.11,
-       "pm": 72.2,
+       "pm": 72.5,
        "pl": null,
        "pr": 70,
        "mbs": 1
@@ -526,176 +526,6 @@
       "model yok"
      ]
     },
-    {
-     "id": "3484268",
-     "code": 3484268,
-     "m": "Göztepe – Çorum FK",
-     "l": "Türkiye Kupası",
-     "t": "17:00",
-     "mbs": 1,
-     "p": "4,5 Alt",
-     "o": "1,06",
-     "pm": 75.4,
-     "pl": null,
-     "pf": null,
-     "px": null,
-     "xf": null,
-     "pr": 74,
-     "res": "pending",
-     "score": "",
-     "alt": [
-      "İY 0,5 Üst 1,06 (%74)"
-     ],
-     "why": [
-      "Seçim: maçta en fazla 4 gol olursa tutar, aksi halde yatar.",
-      "Piyasa: Nesine oranı 1,06 → pay ayıklanınca %75,4.",
-      "Model: iddaa·lab bu maçı kapsamıyor, ikinci görüş yok.",
-      "Göztepe son 5 maç: Amed Sportif Faaliyetler 0-3 (D) · Konyaspor 3-1 (İ) · Kasımpaşa 1-1 (D) · Erciyes 38 Futbol SK 3-2 (İ) · Trabzonspor 0-1 (İ) → maç başı 1,4 attı, 1,6 yedi; 2,5 üst 3/5, KG var 3/5.",
-      "Çorum FK son 5 maç: Gençlerbirliği 1-2 (D) · Amed Sportif Faaliyetler 0-4 (İ) · Trabzonspor 0-3 (D) · Karacabey Belediye Spor 3-0 (D) · Kocaelispor 0-1 (İ) → maç başı 0,8 attı, 2,0 yedi; 2,5 üst 4/5, KG var 1/5.",
-      "Gol istatistiği: Göztepe maç başı genelde 1,4 attı / 1,6 rakip (son 5), iç sahada 1,8 attı / 1,2 rakip (son 5); Çorum FK maç başı genelde 0,8 attı / 2,0 rakip (son 5), dış sahada 1,8 attı / 2,0 rakip (son 5).",
-      "Gol birleşik: beklenen toplam 3,1 (1,8 + 1,4) → 1,5 üst %82, 2,5 üst %61, 3,5 üst %39.",
-      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %78,9.",
-      "Risk: Seçimin yatma ihtimali %26.",
-      "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
-      "Güven: %75,4 piyasa − 1 puan (model yok) → %74."
-     ],
-     "src": [
-      "Nesine bülteni (24 Ara 09.40)",
-      "iddaa·lab: bu maç yok",
-      "iddaa.com takım geçmişi (son 20 maç)",
-      "Korner ve kart: arşivde yeterli maç yok",
-      "Dış piyasa ve kadro: kontrol edilmedi"
-     ],
-     "form": {
-      "h": {
-       "team": "Göztepe",
-       "side": "maç",
-       "last": [
-        {
-         "r": "M",
-         "d": "2026-12-18",
-         "opp": "Amed Sportif Faaliyetler (D)",
-         "ft": "0-3",
-         "ht": "0-3"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-13",
-         "opp": "Konyaspor (İ)",
-         "ft": "3-1",
-         "ht": "1-0"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-07",
-         "opp": "Kasımpaşa (D)",
-         "ft": "1-1",
-         "ht": "0-0"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-03",
-         "opp": "Erciyes 38 Futbol SK (İ)",
-         "ft": "3-2",
-         "ht": "2-0"
-        },
-        {
-         "r": "M",
-         "d": "2026-11-30",
-         "opp": "Trabzonspor (İ)",
-         "ft": "0-1",
-         "ht": "0-0"
-        }
-       ]
-      },
-      "a": {
-       "team": "Çorum FK",
-       "side": "maç",
-       "last": [
-        {
-         "r": "M",
-         "d": "2026-12-20",
-         "opp": "Gençlerbirliği (D)",
-         "ft": "1-2",
-         "ht": "1-1"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-11",
-         "opp": "Amed Sportif Faaliyetler (İ)",
-         "ft": "0-4",
-         "ht": "0-2"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-06",
-         "opp": "Trabzonspor (D)",
-         "ft": "0-3",
-         "ht": "0-2"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-02",
-         "opp": "Karacabey Belediye Spor (D)",
-         "ft": "3-0",
-         "ht": "2-0"
-        },
-        {
-         "r": "M",
-         "d": "2026-11-29",
-         "opp": "Kocaelispor (İ)",
-         "ft": "0-1",
-         "ht": "0-1"
-        }
-       ]
-      }
-     },
-     "_b": {
-      "gol": 3.15,
-      "ust": {
-       "gol": {
-        "1,5": 82,
-        "2,5": 61,
-        "3,5": 39
-       }
-      }
-     },
-     "_s": [
-      {
-       "pa": 78.9,
-       "p": "4,5 Alt",
-       "anlam": "maçta en fazla 4 gol olursa",
-       "o": 1.06,
-       "pm": 75.4,
-       "pl": null,
-       "pr": 74,
-       "mbs": 1
-      },
-      {
-       "pa": 75.8,
-       "p": "İY 0,5 Üst",
-       "anlam": "ilk yarıda en az 1 gol olursa",
-       "o": 1.06,
-       "pm": 75.2,
-       "pl": null,
-       "pr": 74,
-       "mbs": 1
-      }
-     ],
-     "_uyari": [
-      "model yok"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "d24k3",
-   "name": "Kupon 3",
-   "odd": "1,16",
-   "conf": 53.3,
-   "status": "pending",
-   "note": "",
-   "items": [
     {
      "id": "3402740",
      "code": 3402740,
@@ -731,7 +561,7 @@
       "Güven: %74,3 piyasa − 1 puan (model yok) → %73."
      ],
      "src": [
-      "Nesine bülteni (24 Ara 09.40)",
+      "Nesine bülteni (24 Ara 11.42)",
       "iddaa·lab: bu maç yok",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
@@ -856,7 +686,17 @@
      "_uyari": [
       "model yok"
      ]
-    },
+    }
+   ]
+  },
+  {
+   "id": "d24k3",
+   "name": "Kupon 3",
+   "odd": "1,16",
+   "conf": 53.3,
+   "status": "pending",
+   "note": "",
+   "items": [
     {
      "id": "3402741",
      "code": 3402741,
@@ -890,7 +730,7 @@
       "Güven: %74,6 piyasa − 1 puan (model yok), geçmiş maç istatistiği daha düşük olduğu için aşağı çekildi → %73."
      ],
      "src": [
-      "Nesine bülteni (24 Ara 09.40)",
+      "Nesine bülteni (24 Ara 11.42)",
       "iddaa·lab: bu maç yok",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
@@ -1005,13 +845,161 @@
      "_uyari": [
       "model yok"
      ]
+    },
+    {
+     "id": "3484268",
+     "code": 3484268,
+     "m": "Göztepe – Çorum FK",
+     "l": "Türkiye Kupası",
+     "t": "17:00",
+     "mbs": 1,
+     "p": "İY 0,5 Üst",
+     "o": "1,08",
+     "pm": 74.2,
+     "pl": null,
+     "pf": null,
+     "px": null,
+     "xf": null,
+     "pr": 73,
+     "res": "pending",
+     "score": "",
+     "alt": [],
+     "why": [
+      "Seçim: ilk yarıda en az 1 gol olursa tutar, aksi halde yatar.",
+      "Piyasa: Nesine oranı 1,08 → pay ayıklanınca %74,2.",
+      "Model: iddaa·lab bu maçı kapsamıyor, ikinci görüş yok.",
+      "Göztepe son 5 maç: Amed Sportif Faaliyetler 0-3 (D) · Konyaspor 3-1 (İ) · Kasımpaşa 1-1 (D) · Erciyes 38 Futbol SK 3-2 (İ) · Trabzonspor 0-1 (İ) → maç başı 1,4 attı, 1,6 yedi; 2,5 üst 3/5, KG var 3/5.",
+      "Çorum FK son 5 maç: Gençlerbirliği 1-2 (D) · Amed Sportif Faaliyetler 0-4 (İ) · Trabzonspor 0-3 (D) · Karacabey Belediye Spor 3-0 (D) · Kocaelispor 0-1 (İ) → maç başı 0,8 attı, 2,0 yedi; 2,5 üst 4/5, KG var 1/5.",
+      "Gol istatistiği: Göztepe maç başı genelde 1,4 attı / 1,6 rakip (son 5), iç sahada 1,8 attı / 1,2 rakip (son 5); Çorum FK maç başı genelde 0,8 attı / 2,0 rakip (son 5), dış sahada 1,8 attı / 2,0 rakip (son 5).",
+      "Gol birleşik: beklenen toplam 3,1 (1,8 + 1,4) → 1,5 üst %82, 2,5 üst %61, 3,5 üst %39.",
+      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %75,8.",
+      "Risk: Seçimin yatma ihtimali %27.",
+      "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
+      "Güven: %74,2 piyasa − 1 puan (model yok) → %73."
+     ],
+     "src": [
+      "Nesine bülteni (24 Ara 11.42)",
+      "iddaa·lab: bu maç yok",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner ve kart: arşivde yeterli maç yok",
+      "Dış piyasa ve kadro: kontrol edilmedi"
+     ],
+     "form": {
+      "h": {
+       "team": "Göztepe",
+       "side": "maç",
+       "last": [
+        {
+         "r": "M",
+         "d": "2026-12-18",
+         "opp": "Amed Sportif Faaliyetler (D)",
+         "ft": "0-3",
+         "ht": "0-3"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-13",
+         "opp": "Konyaspor (İ)",
+         "ft": "3-1",
+         "ht": "1-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-07",
+         "opp": "Kasımpaşa (D)",
+         "ft": "1-1",
+         "ht": "0-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-03",
+         "opp": "Erciyes 38 Futbol SK (İ)",
+         "ft": "3-2",
+         "ht": "2-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-11-30",
+         "opp": "Trabzonspor (İ)",
+         "ft": "0-1",
+         "ht": "0-0"
+        }
+       ]
+      },
+      "a": {
+       "team": "Çorum FK",
+       "side": "maç",
+       "last": [
+        {
+         "r": "M",
+         "d": "2026-12-20",
+         "opp": "Gençlerbirliği (D)",
+         "ft": "1-2",
+         "ht": "1-1"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-11",
+         "opp": "Amed Sportif Faaliyetler (İ)",
+         "ft": "0-4",
+         "ht": "0-2"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-06",
+         "opp": "Trabzonspor (D)",
+         "ft": "0-3",
+         "ht": "0-2"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-02",
+         "opp": "Karacabey Belediye Spor (D)",
+         "ft": "3-0",
+         "ht": "2-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-11-29",
+         "opp": "Kocaelispor (İ)",
+         "ft": "0-1",
+         "ht": "0-1"
+        }
+       ]
+      }
+     },
+     "_b": {
+      "gol": 3.15,
+      "ust": {
+       "gol": {
+        "1,5": 82,
+        "2,5": 61,
+        "3,5": 39
+       }
+      }
+     },
+     "_s": [
+      {
+       "pa": 75.8,
+       "p": "İY 0,5 Üst",
+       "anlam": "ilk yarıda en az 1 gol olursa",
+       "o": 1.08,
+       "pm": 74.2,
+       "pl": null,
+       "pr": 73,
+       "mbs": 1
+      }
+     ],
+     "_uyari": [
+      "model yok"
+     ]
     }
    ]
   },
   {
    "id": "d24k4",
    "name": "Kupon 4",
-   "odd": "1,17",
+   "odd": "1,18",
    "conf": 51.1,
    "status": "pending",
    "note": "",
@@ -1051,7 +1039,7 @@
       "Güven: %74,8 piyasa − 1 puan (model yok), geçmiş maç istatistiği daha düşük olduğu için aşağı çekildi → %72."
      ],
      "src": [
-      "Nesine bülteni (24 Ara 09.40)",
+      "Nesine bülteni (24 Ara 11.42)",
       "iddaa·lab: bu maç yok",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
@@ -1185,8 +1173,8 @@
      "t": "18:00",
      "mbs": 2,
      "p": "Ev 1,5 Alt",
-     "o": "1,08",
-     "pm": 74.2,
+     "o": "1,09",
+     "pm": 73.6,
      "pl": null,
      "pf": null,
      "px": null,
@@ -1195,12 +1183,12 @@
      "res": "pending",
      "score": "",
      "alt": [
-      "ÇŞ X-2 1,12 (%70)",
+      "ÇŞ X-2 1,13 (%70)",
       "İY 1,5 Alt 1,08 (%70)"
      ],
      "why": [
       "Seçim: AL Ittihad en fazla 1 gol atarsa tutar, aksi halde yatar.",
-      "Piyasa: Nesine oranı 1,08 → pay ayıklanınca %74,2.",
+      "Piyasa: Nesine oranı 1,09 → pay ayıklanınca %73,6.",
       "Model: iddaa·lab bu maçı kapsamıyor, ikinci görüş yok.",
       "AL Ittihad son 5 maç: Alqana 2-0 (D) · Enppi Club 2-2 (İ) · Wadi Degla 1-1 (D) · El Gouna Fc 1-0 (D) · Ghazl El Mahallah 2-1 (D) → maç başı 1,6 attı, 0,8 yedi; 2,5 üst 2/5, KG var 3/5.",
       "ZED son 5 maç: Petrojet Fc 5-2 (İ) · Asyut Petroleum 2-0 (D) · ABO Qair Semads 0-0 (İ) · Smouha SC 1-0 (İ) · Samanoud SC 5-1 (İ) → maç başı 2,6 attı, 0,6 yedi; 2,5 üst 2/5, KG var 2/5.",
@@ -1210,10 +1198,10 @@
       "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %69,9.",
       "Risk: Seçimin yatma ihtimali %29.",
       "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
-      "Güven: %74,2 piyasa − 1 puan (model yok), geçmiş maç istatistiği daha düşük olduğu için aşağı çekildi → %71."
+      "Güven: %73,6 piyasa − 1 puan (model yok), geçmiş maç istatistiği daha düşük olduğu için aşağı çekildi → %71."
      ],
      "src": [
-      "Nesine bülteni (24 Ara 09.40)",
+      "Nesine bülteni (24 Ara 11.42)",
       "iddaa·lab: bu maç yok",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
@@ -1318,8 +1306,8 @@
        "pa": 69.9,
        "p": "Ev 1,5 Alt",
        "anlam": "AL Ittihad en fazla 1 gol atarsa",
-       "o": 1.08,
-       "pm": 74.2,
+       "o": 1.09,
+       "pm": 73.6,
        "pl": null,
        "pr": 71,
        "mbs": 2
@@ -1328,8 +1316,8 @@
        "pa": 71.3,
        "p": "ÇŞ X-2",
        "anlam": "ev sahibi kazanmazsa",
-       "o": 1.12,
-       "pm": 71.8,
+       "o": 1.13,
+       "pm": 71.2,
        "pl": null,
        "pr": 70,
        "mbs": 2
@@ -1387,7 +1375,7 @@
     "Güven: %72,1 piyasa − 1 puan (model yok) → %71."
    ],
    "src": [
-    "Nesine bülteni (24 Ara 09.40)",
+    "Nesine bülteni (24 Ara 11.42)",
     "iddaa·lab: bu maç yok",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner ve kart: arşivde yeterli maç yok",
@@ -1505,27 +1493,6 @@
   }
  ],
  "maclar": [
-  {
-   "t": "11:30",
-   "m": "Pusamania Borneo – Arema",
-   "l": "Endonezya 1. Lig",
-   "gol": {
-    "ev": 1.6,
-    "dep": 1.65,
-    "toplam": 3.25,
-    "ust": {
-     "1,5": 84,
-     "2,5": 63,
-     "3,5": 41
-    },
-    "n": [
-     5,
-     5,
-     5,
-     5
-    ]
-   }
-  },
   {
    "t": "13:00",
    "m": "Gaziantep FK – Balıkesirspor",
@@ -2300,11 +2267,11 @@
  ],
  "pazar": {},
  "tarama": {
-  "futbol": 40,
+  "futbol": 39,
   "aday": 9,
   "elenen": {
-   "pr düşük": 18,
-   "MBS": 13
+   "pr düşük": 16,
+   "MBS": 14
   }
  }
 }
