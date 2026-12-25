@@ -1,4 +1,4 @@
-# 2026-12-25 taslak · oranlar 25 Ara 12.40 (Nesine)
+# 2026-12-25 taslak · oranlar 25 Ara 12.41 (Nesine)
 Seçili liglerde 0 futbol maçı var (bültende 49); 0 aday; güven yüzünden 0, MBS yüzünden 0 maç elendi.
 Seçili liglerde bugün futbol maçı yok; bugün pas.
 
