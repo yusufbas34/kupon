@@ -152,9 +152,19 @@ def skorlar(x):
 # Bültendeki her futbol maçı kuyruğa girer, bitince Nesine skoruyla data/arsiv/<yıl-ay>.csv dosyasına yazılır.
 ALAN = ["tarih", "kod", "lig", "ev", "dep", "iy_ev", "iy_dep", "ms_ev", "ms_dep", "hakem", "goller", "ist"]; ARSIV_MIN = 5
 
+ORAN_ALAN = ["kod", "ms1", "msx", "ms2", "alt25", "ust25", "kg_var", "kg_yok"]
+
+def oran_satiri(e):
+    """Ana pazarların maç öncesi oranı (ORAN_ALAN sırasıyla, kod hariç); sunulmayan yer boş."""
+    R = {}
+    for m in e["MA"]:
+        k = "ms" if m["MTID"] == 1 else "kg" if m["MTID"] == 38 else "ust" if m.get("MST") == 101 and m.get("SOV") == 2.5 and len(m["OCA"]) == 2 else None
+        if k: R[k] = [c["O"] if c["O"] > 1 else "" for c in sorted(m["OCA"], key=lambda c: c["N"])]
+    return R.get("ms", [""] * 3) + R.get("ust", [""] * 2) + R.get("kg", [""] * 2)
+
 def arsiv_kuyruk(fut):
     y = os.path.join(ARSIV, "bekleyen.json"); q = oku(y, {})
-    for e in fut: q[str(e["C"])] = [e["_t"].isoformat(timespec="minutes"), e["_l"], e["HN"], e["AN"]]
+    for e in fut: q[str(e["C"])] = [e["_t"].isoformat(timespec="minutes"), e["_l"], e["HN"], e["AN"], oran_satiri(e)]
     yaz(y, q)
 
 def arsiv_isle():
@@ -169,11 +179,17 @@ def arsiv_isle():
     for n in range(0, len(kod), 50):
         for c, (ft, iy, ek) in skor_al(kod[n:n+50]).items():
             if str(c) not in q or not iy: continue
-            z, lig, ev, dep = q.pop(str(c)); f = os.path.join(ARSIV, z[:7] + ".csv"); var = os.path.exists(f)
+            z, lig, ev, dep, *oranlar = q.pop(str(c)); f = os.path.join(ARSIV, z[:7] + ".csv"); var = os.path.exists(f)
             with open(f, "a", encoding="utf8", newline="") as h:
                 w = csv.writer(h, lineterminator="\n")
                 if not var: w.writerow(ALAN)
                 w.writerow([z[:10], c, lig, ev, dep, *iy, *ft, *ek]); yeni += 1
+            if oranlar and any(oranlar[0]):
+                f = os.path.join(ARSIV, "oran-" + z[:7] + ".csv"); var = os.path.exists(f)
+                with open(f, "a", encoding="utf8", newline="") as h:
+                    w = csv.writer(h, lineterminator="\n")
+                    if not var: w.writerow(ORAN_ALAN)
+                    w.writerow([c, *oranlar[0]])
     kalan = {k: v for k, v in q.items() if yas.get(k, 0) < 96}
     if yeni or len(kalan) != len(yas): yaz(y, kalan)
     if yeni: kaynak("arsiv", ok=True, durum="", adet=len(arsiv_oku()))
@@ -187,6 +203,51 @@ def arsiv_oku():
                 for k in ALAN[5:9]: r[k] = int(r[k])
                 M[r["kod"]] = r
     return sorted(M.values(), key=lambda r: r["tarih"])
+
+def pay_oransal(q): s = sum(q); return [v / s for v in q]
+
+def kok(f, a, b):
+    """f(a) ile f(b) ters işaretliyken ikiye bölerek kök."""
+    s = f(a) > 0
+    for _ in range(60):
+        m = (a + b) / 2
+        if (f(m) > 0) == s: a = m
+        else: b = m
+    return (a + b) / 2
+
+def pay_us(q): k = kok(lambda k: sum(v ** k for v in q) - 1, .5, 5); return [v ** k for v in q]
+
+def pay_shin(q):
+    s = sum(q); g = lambda z: [((z * z + 4 * (1 - z) * v * v / s) ** .5 - z) / (2 - 2 * z) for v in q]
+    return g(kok(lambda z: sum(g(z)) - 1, 0, .9))
+
+PAY = {"oransal": pay_oransal, "üs": pay_us, "shin": pay_shin}      # yöntemler: penaltyblog (MIT) ile aynı
+
+def pay_olc(A):
+    """Bültendeki her maçta üç pay ayıklama yönteminin log kaybı. Kuponu etkilemez; 'oransal' kullanımda.
+    pay = şu ankine göre farkın %95 hata payı; aynı maçın pazarları bağımsız olmadığından fark maç başına toplanır."""
+    S = {r["kod"]: r for r in A}; K = {y: [] for y in PAY}
+    for f in sorted(glob.glob(ARSIV + "/oran-*.csv")):
+        with open(f, encoding="utf8", newline="") as h:
+            for o in csv.DictReader(h):
+                r = S.get(o["kod"])
+                if not r: continue
+                h_, a_ = r["ms_ev"], r["ms_dep"]; t = {y: 0 for y in PAY}; n = 0
+                for kol, i in ((("ms1", "msx", "ms2"), 0 if h_ > a_ else 1 if h_ == a_ else 2), (("alt25", "ust25"), int(h_ + a_ > 2)), (("kg_var", "kg_yok"), int(not (h_ and a_)))):
+                    if not all(o[k] for k in kol): continue
+                    q = [1 / float(o[k]) for k in kol]
+                    if sum(q) <= 1: continue
+                    n += 1
+                    for y, g in PAY.items(): t[y] -= math.log(max(g(q)[i], 1e-6))
+                if n:
+                    for y in PAY: K[y].append(t[y] / n)
+    n = len(K["oransal"])
+    if n < 50: return dict(n=n)
+    R = dict(n=n, kayip={y: round(sum(v) / n, 4) for y, v in K.items()}, fark={})
+    for y in ("üs", "shin"):
+        F = [a - b for a, b in zip(K[y], K["oransal"])]; m = sum(F) / n
+        R["fark"][y] = [round(m, 4), round(1.96 * (sum((x - m) ** 2 for x in F) / (n - 1) / n) ** .5, 4)]
+    return R
 
 def takim(A, ad, lig=None):
     """Takımın arşivdeki maçları, kendi açısından: (tarih, rakip, saha, attı, yedi, iy attı, iy yedi)."""
@@ -237,6 +298,25 @@ def birlestir(A, e, G=None):
         B[alan] = dict(ev=round(h, 2), dep=round(d, 2), toplam=round(h + d, 2), ust={tr(c, 1): round(ust_p(h + d, c)) for c in C},
                        n=[len(H[0]), len(H[1]), len(D[0]), len(D[1])], _o=[[(sum(v[0] for v in t)/len(t), sum(v[1] for v in t)/len(t)) if t else None for t in T] for T in (H, D)])
     return B
+
+def skor_p(h, a):
+    """Poisson skor tablosundan (ev kazanır, deplasman kazanır, 2,5 üst)."""
+    p, q = [pois(i, h) for i in range(11)], [pois(i, a) for i in range(11)]
+    return (sum(p[i] * q[j] for i in range(11) for j in range(i)), sum(p[i] * q[j] for j in range(11) for i in range(j)), 1 - sum(p[i] * q[j] for i in range(3) for j in range(3 - i)))
+
+def piyasa_beklenti(e):
+    """Nesine'nin MS ve 2,5 oranlarına en iyi uyan gol beklentisi (Gauss-Newton). Oranların diliyle aynı bilgi: yeni görüş değildir, yüzdeye girmez."""
+    P = {m["MTID"]: m for m in e["MA"]}; ms = pay_ayikla(P[1]) if 1 in P else []
+    if not ms: return None
+    ust = next((x[1][2] / 100 for m in e["MA"] if m.get("MST") == 101 and m.get("SOV") == 2.5 and len(m["OCA"]) == 2 and (x := pay_ayikla(m))), None)
+    H = [ms[0][2] / 100, ms[2][2] / 100] + ([ust] if ust else []); x = [math.log(1.5), math.log(1.2)]
+    for _ in range(12):
+        f = skor_p(*map(math.exp, x)); r = [b - a for a, b in zip(f, H)]
+        J = [[(b - a) / 1e-4 for a, b in zip(f, skor_p(*(math.exp(v + 1e-4 * (i == k)) for i, v in enumerate(x))))][:len(H)] for k in (0, 1)]
+        aa, bb, ab = (sum(u * v for u, v in zip(p, q)) for p, q in ((J[0], J[0]), (J[1], J[1]), (J[0], J[1]))); aa += 1e-6; bb += 1e-6
+        ga, gb = (sum(u * v for u, v in zip(j, r)) for j in J); d = aa * bb - ab * ab
+        x = [min(max(v + min(max(s, -.4), .4), -2), 1.6) for v, s in zip(x, ((bb * ga - ab * gb) / d, (aa * gb - ab * ga) / d))]
+    return [round(math.exp(v), 2) for v in x]
 
 def arsiv_gorus(B):
     """Birleşik gol beklentisinden Poisson görüşü; iki takımın da en az ARSIV_MIN maçı gerekir."""
@@ -387,8 +467,8 @@ def sabah():
     DG = dis.topla(ev, gun, cek, kaynak, oku, yaz, os.path.join(AUTO, "dis.json"))
     for e in fut:
         x = X[e["C"]]; G = GM.get(str(e["C"])); B = birlestir(A, e, G)
-        z = x or arsiv_gorus(B)      # canlı maç ajanı (ofis.html) maç öncesi gol beklentisini buradan alır
-        M.append(dict(c=e["C"], dis=sorted(DG.get(str(e["C"]), {})), bek=[round(z["lambda_home"], 2), round(z["lambda_away"], 2)] if z else None, t=e["T"], m=f"{e['HN']} – {e['AN']}", l=e["_l"], **{k: {q: v[q] for q in ("ev", "dep", "toplam", "ust", "n")} for k, v in B.items()}))
+        z = x or arsiv_gorus(B); pb = None if x else piyasa_beklenti(e)      # canlı maç ajanı maç öncesi gol beklentisini buradan alır: model, yoksa piyasa, o da yoksa geçmiş
+        M.append(dict(c=e["C"], dis=sorted(DG.get(str(e["C"]), {})), bek=pb or ([round(z["lambda_home"], 2), round(z["lambda_away"], 2)] if z else None), t=e["T"], m=f"{e['HN']} – {e['AN']}", l=e["_l"], **{k: {q: v[q] for q in ("ev", "dep", "toplam", "ust", "n")} for k, v in B.items()}))
         S = [s for s in secenekler(e, x, arsiv_gorus(B), DG.get(str(e["C"]))) if s["pr"] >= KURAL["pr_min"]]
         if not S: elenen["pr düşük"] += 1; continue
         S = [s for s in S if s["mbs"] <= KURAL["mac"]]
@@ -466,6 +546,7 @@ def karne():
     if len(MP) >= 5:      # aynı seçimlerde piyasa ile modelin log kaybı; ortalama fark ve %95 payı. Pay farktan büyükse karar verilemez
         lk = lambda p, w: -math.log(max(min(p if w else 1 - p, 1), 1e-6)); F = [lk(l, w) - lk(m, w) for m, l, w in MP]; n = len(F); f = sum(F) / n
         K["yaris"] = dict(n=n, piyasa=round(sum(lk(m, w) for m, _, w in MP) / n, 4), model=round(sum(lk(l, w) for _, l, w in MP) / n, 4), fark=round(f, 4), pay=round(1.96 * (sum((x - f) ** 2 for x in F) / (n - 1) / n) ** .5, 4))
+    K["pay"] = pay_olc(arsiv_oku())
     yaz(os.path.join(AUTO, "karne.json"), K)
 
 def wilson(k, n, z=1.96):
@@ -481,6 +562,7 @@ def karne_satiri():
     m = K.get("olcum"); ol = [f"Ölçüm: Brier {tr(m['brier'],3)} (hep ortalama yazsak {tr(m['temel'],3)}; düşük iyi)" + (f" · kapanışta oranı düşen {m['dusen']}/{m['kapanis_n']}, ortalama fark %{tr(m['kapanis_ort'],1)}" if m["kapanis_n"] else "")] if m else []
     if m and m.get("aralik"): ol.append(f"Seçimler: beklenen %{tr(m['beklenen'],1)}, gerçekte %95 aralık %{tr(m['aralik'][0],0)}–%{tr(m['aralik'][1],0)}")
     if (r := K.get("yaris")): ol.append(f"Piyasa mı model mi ({r['n']} seçim, log kaybı düşük iyi): piyasa {tr(r['piyasa'],3)}, model {tr(r['model'],3)} → {yaris_yorum(r)}")
+    if (r := K.get("pay") or {}).get("fark"): ol.append(f"Pay ayıklama ({r['n']} maç): " + ", ".join(f"{y} {tr(v,4)}" for y, v in r["kayip"].items()) + "".join(f" · {y} {'daha iyi, geçiş düşünülmeli' if v[0] < -v[1] and r['n'] >= 1000 else 'için karar erken' if v[0] < 0 else 'daha iyi değil'}" for y, v in r["fark"].items()))
     return "\n".join(["## Karne"] + ol + [f"{b}: " + " · ".join(y(g, a) for a in K[g]) for g, b in (("kupon", "Kuponlar"), ("kupon_7gun", "Son 7 gün"), ("tur", "Seçim türü"), ("oran", "Oran"), ("model", "Model")) if g in K])
 
 def kasa(ladder):
