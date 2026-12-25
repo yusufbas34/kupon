@@ -1,4 +1,4 @@
-# 2026-12-25 taslak · oranlar 25 Ara 09.54 (Nesine)
+# 2026-12-25 taslak · oranlar 25 Ara 10.57 (Nesine)
 Seçili liglerde 0 futbol maçı var (bültende 49); 0 aday; güven yüzünden 0, MBS yüzünden 0 maç elendi.
 Seçili liglerde bugün futbol maçı yok; bugün pas.
 
@@ -9,7 +9,7 @@ Seçili liglerde bugün futbol maçı yok; bugün pas.
 Kuponlar: Futbol 25/53 (beklenen 30,0, 1 birimlik oyunda 53 → 31,1) · Basket 4/7 (beklenen 4,5, 1 birimlik oyunda 7 → 5,0)
 Son 7 gün: Futbol 11/23 (beklenen 12,3, 1 birimlik oyunda 23 → 13,3) · Basket 2/5 (beklenen 3,2, 1 birimlik oyunda 5 → 2,5)
 Seçim türü: Alt 20/26 (beklenen 19,8, 1 birimlik oyunda 26 → 22,5) · Üst 25/34 (beklenen 25,2, 1 birimlik oyunda 34 → 27,8) · Diğer 12/16 (beklenen 12,2, 1 birimlik oyunda 16 → 13,3) · Çifte şans 20/30 (beklenen 22,4, 1 birimlik oyunda 30 → 22,1)
-Oran: 1,10–1,19 60/82 (beklenen 61,7, 1 birimlik oyunda 82 → 67,3) · 1,10 altı 16/23 (beklenen 17,2, 1 birimlik oyunda 23 → 17,2) · 1,20 ve üstü 1/1 (beklenen 0,8, 1 birimlik oyunda 1 → 1,2)
+Oran: 1,10–1,19 60/82 (beklenen 61,7, 1 birimlik oyunda 82 → 67,3) · 1,10 altı 16/23 (beklenen 17,2, 1 birimlik oyunda 23 → 17,2) · 1,20–1,29 1/1 (beklenen 0,8, 1 birimlik oyunda 1 → 1,2)
 Model: Model görüşü var 19/26 (beklenen 19,8, 1 birimlik oyunda 26 → 21,3) · Model yok 58/80 (beklenen 59,9, 1 birimlik oyunda 80 → 64,4)
 
 Birleşik istatistiği olan maç: 0/0
