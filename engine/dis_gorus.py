@@ -6,23 +6,22 @@ import csv, datetime as dt, io, json, math, os, re, unicodedata
 from collections import defaultdict
 
 U_FA = "https://footballanalytics.pro/data/all.csv"          # CC BY 4.0, "may be fetched by scripts"
-U_ELO = "http://api.clubelo.com/Fixtures"
 U_ODDS = "https://api.the-odds-api.com/v4/sports/{}/odds?regions=eu&markets=h2h,totals&oddsFormat=decimal&apiKey={}"
 ODDS_LIG = 8     # günde en çok 8 lig x 2 kredi = 16; ücretsiz plan ayda 500
 
-# Nesine lig adının başı -> (Football Analytics dosyası, ClubElo ülkesi, The Odds API anahtarı)
-LIG = [("Türkiye Süper", "super-lig", "TUR", "soccer_turkey_super_league"), ("İngiltere Premier", "premier-league", "ENG", "soccer_epl"),
-       ("İngiltere Championship", "championship", "ENG", "soccer_efl_champ"), ("İspanya La Liga", "la-liga", "ESP", "soccer_spain_la_liga"),
-       ("İtalya Serie A", "serie-a", "ITA", "soccer_italy_serie_a"), ("Almanya 2. Bundesliga", None, "GER", "soccer_germany_bundesliga2"),
-       ("Almanya Bundesliga 2", None, "GER", "soccer_germany_bundesliga2"), ("Almanya Bundesliga", "bundesliga", "GER", "soccer_germany_bundesliga"),
-       ("Fransa Ligue 1", "ligue-1", "FRA", "soccer_france_ligue_one"), ("Fransa Ligue 2", None, "FRA", "soccer_france_ligue_two"),
-       ("Portekiz", "liga-portugal", "POR", "soccer_portugal_primeira_liga"), ("Belçika", None, "BEL", "soccer_belgium_first_div"),
-       ("Hollanda", "eredivisie", "NED", "soccer_netherlands_eredivisie"), ("İskoçya", None, "SCO", "soccer_spl"),
-       ("Danimarka", "superligaen", "DEN", "soccer_denmark_superliga"), ("İsveç", None, "SWE", "soccer_sweden_allsvenskan"),
-       ("Suudi", None, None, "soccer_saudi_arabia_pro_league"), ("UEFA Şamp", "champions-league", "EU", "soccer_uefa_champs_league"),
-       ("UEFA Avrupa Konferans", "conference-league", "EU", "soccer_uefa_europa_conference_league"), ("UEFA Konferans", "conference-league", "EU", "soccer_uefa_europa_conference_league"),
-       ("UEFA Avrupa", "europa-league", "EU", "soccer_uefa_europa_league"), ("NBA", None, None, "basketball_nba"), ("EuroLeague", None, None, "basketball_euroleague")]
-def lig(ad): return next((x[1:] for x in LIG if ad.startswith(x[0])), (None, None, None))
+# Nesine lig adının başı -> (Football Analytics dosyası, The Odds API anahtarı)
+LIG = [("Türkiye Süper", "super-lig", "soccer_turkey_super_league"), ("İngiltere Premier", "premier-league", "soccer_epl"),
+       ("İngiltere Championship", "championship", "soccer_efl_champ"), ("İspanya La Liga", "la-liga", "soccer_spain_la_liga"),
+       ("İtalya Serie A", "serie-a", "soccer_italy_serie_a"), ("Almanya 2. Bundesliga", None, "soccer_germany_bundesliga2"),
+       ("Almanya Bundesliga 2", None, "soccer_germany_bundesliga2"), ("Almanya Bundesliga", "bundesliga", "soccer_germany_bundesliga"),
+       ("Fransa Ligue 1", "ligue-1", "soccer_france_ligue_one"), ("Fransa Ligue 2", None, "soccer_france_ligue_two"),
+       ("Portekiz", "liga-portugal", "soccer_portugal_primeira_liga"), ("Belçika", None, "soccer_belgium_first_div"),
+       ("Hollanda", "eredivisie", "soccer_netherlands_eredivisie"), ("İskoçya", None, "soccer_spl"),
+       ("Danimarka", "superligaen", "soccer_denmark_superliga"), ("İsveç", None, "soccer_sweden_allsvenskan"),
+       ("Suudi", None, "soccer_saudi_arabia_pro_league"), ("UEFA Şamp", "champions-league", "soccer_uefa_champs_league"),
+       ("UEFA Avrupa Konferans", "conference-league", "soccer_uefa_europa_conference_league"), ("UEFA Konferans", "conference-league", "soccer_uefa_europa_conference_league"),
+       ("UEFA Avrupa", "europa-league", "soccer_uefa_europa_league"), ("NBA", None, "basketball_nba"), ("EuroLeague", None, "basketball_euroleague")]
+def lig(ad): return next((x[1:] for x in LIG if ad.startswith(x[0])), (None, None))
 
 # ---------- takım adı eşleme ----------
 KISA = {"utd": "united", "man": "manchester", "nottm": "nottingham", "st": "saint"}
@@ -80,31 +79,13 @@ def fa(cek, fut, gun):
         O[str(e["C"])] = {"lam": [round(k * math.exp(mh + A[h] + D[a]), 3), round(k * math.exp(ma + A[a] + D[h]), 3)]}
     return O
 
-# ---------- ClubElo: gol farkı dağılımından maç sonucu ----------
-def elo(cek, fut, gun):
-    b = cek("clubelo", U_ELO)
-    if b is None: return None
-    R = list(csv.DictReader(io.StringIO(b.decode("utf8", "replace")))); O = {}
-    if not R or "HomeTeam" not in R[0]: raise ValueError("biçim")
-    for e in fut:
-        M = [r for r in R if r["Date"] == str(e["_t"].date()) and r["Country"] == lig(e["_l"])[1]]
-        h, a = esle(e["HN"], {r["HomeTeam"] for r in M}), esle(e["AN"], {r["AwayTeam"] for r in M})
-        r = next((r for r in M if r["HomeTeam"] == h and r["AwayTeam"] == a), None)
-        if not r: continue
-        p = {"0": 0, "1": 0, "2": 0}
-        for k, v in r.items():
-            m = re.fullmatch(r"GD([<=>])(-?\d+)", k or "")
-            if m: g = int(m[2]) + {"<": -1, "=": 0, ">": 1}[m[1]]; p["0" if g > 0 else "1" if g == 0 else "2"] += float(v)
-        if .97 < sum(p.values()) < 1.03: O[str(e["C"])] = {"ms": {k: round(v, 4) for k, v in p.items()}}
-    return O
-
 # ---------- The Odds API: Avrupa bahis şirketlerinin ortalaması, payı ayıklanmış ----------
 def odds(cek, fut, gun):
     K = os.environ.get("ODDS_API_KEY", "").strip()
     if not K: raise ValueError("anahtar bekliyor")
     N = defaultdict(list)
     for e in fut:
-        if lig(e["_l"])[2]: N[lig(e["_l"])[2]].append(e)
+        if lig(e["_l"])[1]: N[lig(e["_l"])[1]].append(e)
     O = {}; oldu = not N
     for s, E in sorted(N.items(), key=lambda q: -len(q[1]))[:ODDS_LIG]:
         b = cek("odds_api", U_ODDS.format(s, K))
@@ -130,7 +111,28 @@ def odds(cek, fut, gun):
             if x: x["n"] = len(m["bookmakers"]); O[str(e["C"])] = x
     return O if oldu else None
 
-KAYNAK = {"football_analytics": ("Football Analytics", fa), "clubelo": ("ClubElo", elo), "odds_api": ("Avrupa piyasası", odds)}
+# ---------- API-Football: eksik oyuncular (görüş değil bilgi; yüzdeye girmez, Araştırmacı ajan okur) ----------
+def eksik(cek, fut, gun):
+    K = os.environ.get("API_FOOTBALL_KEY", "").strip()
+    if not K: raise ValueError("anahtar bekliyor")
+    b = cek("api_football", f"https://v3.football.api-sports.io/injuries?date={gun}", {"x-apisports-key": K})
+    if b is None: return None
+    d = json.loads(b)
+    if d.get("errors"): raise ValueError("plan ya da anahtar hatası")
+    F = defaultdict(lambda: defaultdict(dict))
+    for x in d["response"]:
+        F[x["fixture"]["id"], x["fixture"]["date"]][x["team"]["name"]][x["player"]["name"]] = (x["player"].get("type") or "", x["player"].get("reason") or "")
+    O = {}
+    for e in fut:
+        Y = [t for (_, z), t in F.items() if abs((dt.datetime.fromisoformat(z.replace("Z", "+00:00")) - e["_t"]).total_seconds()) <= 900]
+        ad = {n for t in Y for n in t}; R = {}
+        for k in ("HN", "AN"):
+            n = esle(e[k], ad)
+            if n: R[e[k]] = [f"{o} ({'şüpheli' if 'Question' in t else 'yok'}{', ' + s if s else ''})" for q in Y if n in q for o, (t, s) in q[n].items()]
+        if R: O[str(e["C"])] = {"eksik": R}
+    return O
+
+KAYNAK = {"api_football": ("API-Football", eksik), "football_analytics": ("Football Analytics", fa), "odds_api": ("Avrupa piyasası", odds)}
 
 def topla(ev, gun, cek, kaynak, oku, yaz, yol):
     """{maç kodu: {kaynak adı: görüş}}. Başarılı kaynak aynı gün yeniden okunmaz."""
@@ -140,7 +142,7 @@ def topla(ev, gun, cek, kaynak, oku, yaz, yol):
         E = ev if k == "odds_api" else [e for e in ev if e["GT"] == 1]
         try: O = f(cek, E, gun)
         except (ValueError, KeyError, TypeError) as h:
-            print(f"{k}: {h}"); kaynak(k, ok=False, durum=str(h) if str(h) in ("anahtar bekliyor", "biçim") else "veri biçimi değişmiş", adet=0); continue
+            print(f"{k}: {h}"); kaynak(k, ok=False, durum=str(h) if str(h) in ("anahtar bekliyor", "plan ya da anahtar hatası") else "veri biçimi değişmiş", adet=0); continue
         if O is None: continue      # cek hatayı zaten kaydetti
         D["kaynak"][k] = O; kaynak(k, ok=True, durum="HTTP 200", adet=len(O))
     yaz(yol, D); R = defaultdict(dict)

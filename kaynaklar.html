@@ -13,7 +13,7 @@ article header{display:flex;flex-wrap:wrap;gap:4px 12px;justify-content:space-be
 dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:10px 0 0;font-size:.94rem}dt{color:var(--soft)}dd{margin:0;overflow-wrap:anywhere}
 ol{padding-left:1.3em;max-width:65ch}li{margin:.35em 0}
 </style></head><body><main>
-<a href="./">← Kuponlara dön</a> · <a href="istatistik.html">İstatistikler</a> · <a href="ofis.html">Ajan ofisi</a>
+<a href="./">Ajan ofisi</a> · <a href="kuponlar.html">Kuponlar</a> · <a href="istatistik.html">İstatistikler</a>
 <h1>Bilgiler nereden geliyor?</h1>
 <p class="soft">Her kaynaktan ne alındığı, nerede kullanıldığı ve son çekimin durumu. Saatler Türkiye saati.</p>
 <div id="liste"></div>
@@ -23,8 +23,8 @@ ol{padding-left:1.3em;max-width:65ch}li{margin:.35em 0}
 <li>İki takımın da en az 5 maçı varsa son 5 genel, iç saha ve dış saha gol ortalamaları birleştirilir. Daha düşük çıkarsa yüzde aşağı çekilir.</li>
 <li>%60'ın altındaki seçimler ve 2 maçlık kuponda oynanamayan MBS 3 maçlar elenir.</li>
 <li>Kuponun yüzdesi, iki maçın yüzdelerinin çarpımıdır.</li></ol>
-<p><a href="ofis.html#canli">Canlı maç ajanı</a> dokununca iddaa.com'un canlı skor, dakika, korner, kart ve oranlarını okur. Kendiliğinden çalışmaz.</p>
-<p>Kadro, sakatlık ve ceza haberlerini her sabah <a href="ofis.html#arastirmaci">Araştırmacı ajan</a> webde arar; bulamazsa öyle yazar.</p>
+<p><a href="./#canli">Canlı maç ajanı</a> dokununca iddaa.com'un canlı skor, dakika, korner, kart ve oranlarını okur. Kendiliğinden çalışmaz.</p>
+<p>Kadro, sakatlık ve ceza haberlerini her sabah <a href="./#arastirmaci">Araştırmacı ajan</a> webde arar; bulamazsa öyle yazar.</p>
 <p class="soft">23 Aralık 2026 ve öncesindeki kuponlar elle hazırlandı. O maçların kaynakları kendi analiz sayfasında yazıyor. Yüzdeler tahmindir; kaybetmeyi göze alabileceğin kadarıyla oyna.</p>
 </main><script>
 const K=[
@@ -32,11 +32,17 @@ const K=[
 ["iddaa_lab","iddaa·lab","https://batuhanlgn.github.io/iddaa-lab/","Beklenen gol, maç sonucu, 2,5 alt/üst ve KG olasılıkları","Model yüzdesi, olası skorlar"],
 ["nesine_skor","Nesine canlı skor","https://www.nesine.com/iddaa/canli-skor/futbol","İlk yarı ve maç sonu skorları (futbolda 90 dakika, basketbolda uzatma dahil)","Kuponların tuttu/yattı durumu"],
 ["iddaa_gecmis","iddaa.com takım geçmişi","https://www.iddaa.com","İki takımın son 20 maçı ve aralarındaki maçlar (ilk yarı ve maç sonu)","Son 5 genel, iç saha, dış saha ve birleşik gol analizi"],
+["football_analytics","Football Analytics","https://footballanalytics.pro/data","12 ligimizde 2.147 biten maçın model beklentileri (açık veri, CC BY 4.0); takım gücünü bundan hesaplıyoruz","İkinci görüş: güveni düşürebilir, yükseltemez"],
+["odds_api","The Odds API","https://the-odds-api.com","Avrupa'daki bahis şirketlerinin ortalama oranı, futbol ve basketbol","İkinci görüş: dış piyasa"],
+["api_football","API-Football","https://www.api-football.com","Sakat, cezalı ve şüpheli oyuncular","Araştırmacı ajanın kadro kontrolü"],
 ["arsiv","Kendi maç arşivimiz","","Bültendeki her futbol maçının skoru, gol dakikaları, korner, kart, şut, faul, xG ve hakem bilgisi (Nesine canlı skordan)","Takım formu ve ortalamalar; güveni düşürebilir, yükseltemez. İstatistikler sayfası da buradan çıkar"],
 ["sportmonks","Sportmonks","https://www.sportmonks.com","Planın kapsadığı liglerin maç ve istatistikleri","Şimdilik yalnızca arşivleniyor, yüzdeye girmiyor"],
 ["firebase","Firebase","","Arkadaşların oyları","Oy sayıları"]];
 const X=[["BetExplorer","https://www.betexplorer.com","Dış piyasa oranları","Otomatik istekleri sınırlıyor (HTTP 429)"],
-["football-charts","https://football-charts.com","İkinci model","Anahtar bu sisteme tanımlı değil"]];
+["football-charts","https://football-charts.com","İkinci model","Ücretsiz planı, başkalarının da gördüğü sayfalara izin vermiyor"],
+["ClubElo","http://clubelo.com","Takım güç puanları","Sunucusu yanıt vermedi"],
+["FBref","https://fbref.com","İleri takım istatistikleri","İleri verisini Ocak 2026'da kaldırdı; veriden araç yapmak için izin istiyor"],
+["football-data.co.uk","https://football-data.co.uk/data.php","Eski maçlar, oranlar, korner ve kart","Bot ve yapay zekâ ile otomatik çekmeyi yasaklıyor"]];
 const e=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const z=s=>s?new Date(s).toLocaleString("tr-TR",{timeZone:"Europe/Istanbul",day:"numeric",month:"long",hour:"2-digit",minute:"2-digit"}):"henüz yok";
 const ad=(a,u)=>`<h3>${u?`<a href="${u}" rel="noopener">${e(a)}</a>`:e(a)}</h3>`;
@@ -45,7 +51,7 @@ Promise.all([j("data/auto/kaynaklar.json"),j("data/sportmonks/status.json")]).th
  if(M.generated){const n=Object.entries(M).filter(([k])=>k.endsWith("_count")).reduce((a,[,v])=>a+(+v||0),0),ok=Object.values(M.calls||{}).every(c=>c===200);
   S.sportmonks={ok,adet:n,denendi:M.generated,basarili:ok?M.generated:null,durum:ok?"":"hata"}}
  document.getElementById("liste").innerHTML=K.map(([k,a,u,ne,ner])=>{const s=S[k];
-  const d=k==="firebase"?["ok","Sayfada canlı"]:!s?["off","Henüz çekilmedi"]:s.ok?["ok",`Çalışıyor · ${s.adet} ${k==="nesine_skor"?"sonuç":"maç"}`]:["no",`Alınamadı · ${s.durum}`];
+  const d=k==="firebase"?["ok","Sayfada canlı"]:!s?["off","Henüz çekilmedi"]:s.ok?["ok",`Çalışıyor · ${s.adet} ${k==="nesine_skor"?"sonuç":"maç"}`]:[/bekliyor/.test(s.durum)?"off":"no",/bekliyor/.test(s.durum)?"Anahtar bekliyor":`Alınamadı · ${s.durum}`];
   return `<article><header>${ad(a,u)}<span class="d ${d[0]}">${e(d[1])}</span></header><dl><dt>Alınan</dt><dd>${e(ne)}</dd><dt>Kullanıldığı yer</dt><dd>${e(ner)}</dd>${k==="firebase"?"":`<dt>Son başarılı çekim</dt><dd>${e(z(s&&s.basarili))}</dd>`}</dl></article>`}).join("")
  +"<h2>Şu an kullanılmayanlar</h2>"+X.map(([a,u,ne,n])=>`<article><header>${ad(a,u)}<span class="d off">Kullanılmıyor</span></header><dl><dt>Ne verirdi</dt><dd>${e(ne)}</dd><dt>Neden</dt><dd>${e(n)}</dd></dl></article>`).join("")});
 </script></body></html>

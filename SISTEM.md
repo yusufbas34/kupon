@@ -6,14 +6,20 @@ GitHub Actions veriyi toplar, kuralları uygular ve taslağı hazırlar; bu kıs
 |---|---|
 | `data/auto/ozet.md` | Bugünün taslağı, tek ekranlık özet. **Claude'un okuyacağı tek dosya.** |
 | `data/auto/<gün>.json` | Taslağın tamamı (analiz maddeleriyle) |
-| `data/auto/ajan.json` | Üç ajanın son işi. `yayinla`, `yorum.json` ile aynı klasördeki `arastirma.md` dosyasından üretir; `ofis.html` gösterir |
+| `data/auto/ajan.json` | Üç ajanın son işi. `yayinla`, `yorum.json` ile aynı klasördeki `arastirma.md` dosyasından üretir; `index.html` gösterir |
 | `data/auto/durum.json` | O an çalışan ajan (`engine/durum.sh` yazar) |
 | `data/auto/karne.json` | Tür, lig ve oran aralığına göre tutan/beklenen/dönüş (`kupon.py karne`) |
+| `data/auto/oran.json` | Kupondaki seçimlerin ilk ve maç öncesi son oranı (kapanış karşılaştırması için) |
 | `data/auto/sonuc.json` | Biten maçların skorları ve tuttu/yattı sonucu |
 | `data/arsiv/<yıl-ay>.csv` | Bültendeki bütün futbol maçlarının skoru, hakemi, gol dakikaları ve ham istatistikleri (kodlar: `engine/kupon.py` içindeki `IST`). `istatistik.html` bunu gösterir |
 | `data/auto/kaynaklar.json` | Kaynakların durumu (`kaynaklar.html` gösterir) |
 
 Elle çalıştırma: `gh api -X POST repos/yusufbas34/kupon/actions/workflows/kupon.yml/dispatches -f ref=main -f 'inputs[is]=sabah'` (ya da `sonuc`).
+
+Sayfalar: `index.html` ajan ofisi (ilk sayfa), `kuponlar.html` kuponlar ve oylar, `istatistik.html`, `kaynaklar.html`.
+
+## Dış görüşler (`engine/dis_gorus.py`)
+Football Analytics (açık veri, CC BY 4.0) ve The Odds API (GitHub Secrets: `ODDS_API_KEY`). API-Football (`API_FOOTBALL_KEY`) eksik oyuncuları verir; yüzdeye girmez, özette `eksik` satırında durur. Günde bir kez okunur, `data/auto/dis.json` içinde durur. Güveni düşürebilir, yükseltemez.
 
 ## Ligler
 Yalnızca `engine/kupon.py` içindeki `LIG` listesi: Türkiye Süper Lig ve 1. Lig; İngiltere Premier Lig ve Championship; La Liga, Serie A, Bundesliga, 2. Bundesliga, Ligue 1, Ligue 2; Portekiz, Belçika, Hollanda, İskoçya Premiership, Danimarka, İsveç, Suudi Arabistan; UEFA'nın üç kupası. Basket: NBA, EuroLeague, EuroCup, FIBA kupaları. Uygun maç yoksa o gün kupon olmaz; başka ligden doldurulmaz.
@@ -27,7 +33,7 @@ Yalnızca `engine/kupon.py` içindeki `LIG` listesi: Türkiye Süper Lig ve 1. L
 
 Ajanlar sırayla, birer kez çalışır; dosyaların tam yolu istemde verilir. Ajan türü listede yoksa genel ajana ilgili `.claude/agents/*.md` dosyasını okutup uygulat.
 
-**Canlı maç ajanı** (`ofis.html`): yapay zekâ değil, tarayıcıda çalışan program. Yalnızca ofiste dokununca iddaa.com canlı verisini okur; önerisi kupona ve karneye yazılmaz.
+**Canlı maç ajanı** (`index.html`): yapay zekâ değil, tarayıcıda çalışan program. Yalnızca ofiste dokununca iddaa.com canlı verisini okur; önerisi kupona ve karneye yazılmaz.
 
 ## Claude'un günlük işi
 1. `git pull`, `data/auto/ozet.md` oku. Tarih bugün değilse yukarıdaki komutla `sabah` çalıştır. Kupon ve basket yoksa ajanları çalıştırma: sonuçları işle (3–7), "bugün pas" de.

@@ -1,224 +1,237 @@
-<!DOCTYPE html>
-<html lang="tr">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Günün Kuponları</title>
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ajan ofisi · Günün kuponları</title>
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1214);--ink:light-dark(#14161a,#e8eef0);--mute:light-dark(#5b6470,#9aa8ad);--rule:light-dark(#e3e6e9,#263033);--card:light-dark(#f5f7f8,#151c1f);--win:light-dark(#0a8a4a,#4fd38c);--winbg:light-dark(#e7f6ee,#12301f);--lose:light-dark(#c0392b,#ff7a6b);--losebg:light-dark(#fbeceb,#33181a);--wait:light-dark(#8a939c,#7d8a90);--acc:light-dark(#1f5fbf,#7fb0ff)}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
-.wrap{max-width:1240px;margin:0 auto;padding:20px 14px 60px}
-h1{font-size:clamp(26px,6vw,36px);line-height:1.1;margin:0 0 4px}
-.sub{color:var(--mute);margin:0 0 14px;font-size:15px}
-.bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:10px 0 4px}
-.bar button,.bar input{min-height:44px;padding:8px 12px;border-radius:12px;border:1px solid var(--rule);background:var(--card);color:var(--ink);font:600 15px system-ui,sans-serif}
-.bar button{cursor:pointer;min-width:44px}
-.bar button[disabled]{opacity:.4;cursor:default}
-.head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:baseline;margin-top:14px}
-.head h2{margin:0;font-size:20px}
-.head span{font-size:13px;color:var(--mute)}
-.note{font-size:13px;color:var(--mute);margin:8px 0 0}
-.lay{display:block;gap:18px;margin-top:12px;align-items:start}
-.cps{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
-.side{position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto;border-radius:16px}
-.side{padding-top:4px}.side h3{margin:0 0 2px;font-size:16px;line-height:1.3}.side .an{padding:10px;gap:8px}.side .an .pick{font-size:14px;padding:8px 10px}.side .pb b{font-size:15px}.side .pb div{padding:6px 8px;font-size:11px}.side .wc{font-size:13px;padding:7px 9px;grid-template-columns:22px minmax(0,1fr);line-height:1.45}.side .wc em{font-size:15px}.side .wc b{font-size:10px}.side .an .pick{display:flex;justify-content:space-between;align-items:center;gap:10px}
-.an .pick b{font-size:20px;text-align:right;line-height:1}.an .pick b small,.an .pick span small{display:block;font-size:12px;font-weight:500;opacity:.9}
-.pb{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:6px!important}
-.pb div{padding:6px 8px!important;font-size:11px!important}.pb b{font-size:15px!important}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-.grp{padding:8px 10px;border-radius:12px;background:var(--bg);border-top:3px solid var(--c)}
-.grp h4{margin:0 0 4px;font-size:12px;color:var(--c);text-transform:uppercase;letter-spacing:.03em}
-.grp ul{margin:0;padding-left:1.05em;display:grid;gap:2px;font-size:12.5px;line-height:1.4}
-.grp.k-mkt,.grp.k-frm,.grp.k-risk,.grp.k-sq{grid-column:1/-1}
-.side{scrollbar-width:thin}
-@media(max-width:820px){.grid{grid-template-columns:1fr}.pb{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
-dialog#anDlg{width:min(760px,94vw);max-height:88vh;padding:0;border:1px solid var(--rule);border-radius:18px;background:var(--bg);color:var(--ink);overflow:hidden}
-dialog#anDlg::backdrop{background:rgba(0,0,0,.6)}
-#anDlg .dh{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;border-bottom:1px solid var(--rule)}
-#anX{min-width:40px;min-height:40px;border-radius:10px;border:1px solid var(--rule);background:var(--card);color:var(--ink);font-size:16px;cursor:pointer}
-#anBody{padding:12px 16px 18px;overflow:auto;max-height:calc(88vh - 62px)}
-#anBody .an .pick{display:flex!important;flex-direction:row;justify-content:space-between;align-items:center}#anBody h3{margin:0;font-size:19px}#anBody .sm{margin:2px 0 10px;color:var(--mute);font-size:13px}
-button.it .go{display:block;color:var(--acc);font-size:12px;font-weight:600}
-button.it small.xo{color:light-dark(#7b4bc4,#b99af0);font-weight:600}
-.alts{font-size:12px}.side .sm{margin:0 0 8px;color:var(--mute);font-size:13px}
-.inl{display:none}
-button.it{display:grid;grid-template-columns:1.2em minmax(0,1fr) auto;gap:2px 8px;width:100%;padding:8px 6px;border:0;border-top:1px dashed var(--rule);background:none;color:inherit;font:inherit;font-size:14px;text-align:left;cursor:pointer;border-radius:10px}
-button.it:hover{background:var(--card)}button.it.sel{background:light-dark(#e6effc,#16263a);box-shadow:inset 3px 0 0 var(--acc)}
-button.it small{display:block;color:var(--mute);font-size:13px}button.it .go{display:block;color:var(--acc);font-size:12px;font-weight:600}
-.lay .cps{gap:8px}.lay .cp{padding:8px 10px;gap:3px;border-radius:12px}.lay .cp header strong{font-size:14px}.lay .st{font-size:11px;padding:1px 8px}.lay .meta{font-size:12px}.lay .meta b{font-size:15px}.lay button.it{padding:5px 4px;font-size:12.5px;grid-template-columns:1em minmax(0,1fr) auto}.lay button.it small{font-size:11.5px}.lay .vote{min-height:34px;padding:4px 10px;font-size:13px;border-radius:10px}.lay .vote b{font-size:15px}.lay .vbar{height:4px}.lay .rank{width:20px;height:20px;font-size:11px}
-@media(max-width:820px){.lay{grid-template-columns:1fr}.side{display:none}.inl{display:block}}
-.cp{border:1.5px solid var(--rule);border-radius:16px;padding:12px;display:flex;flex-direction:column;gap:6px}
-.cp.won{background:var(--winbg)}.cp.lost{background:var(--losebg)}
-.cp header{display:flex;justify-content:space-between;align-items:center;gap:8px}
-.rank{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--ink);color:var(--bg);font-size:13px;font-weight:700;margin-right:6px}
-.meta{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--mute)}
-.meta b{color:var(--ink);font-size:21px}
-.st{display:inline-block;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:700;color:#fff}
-.st.won{background:var(--win)}.st.lost{background:var(--lose)}.st.pending,.st.void,.st.skipped{background:var(--wait)}
-details.it{border-top:1px dashed var(--rule);padding:6px 2px}
-details.it summary{cursor:pointer;display:grid;grid-template-columns:1.2em minmax(0,1fr) auto;gap:2px 8px;list-style:none;font-size:14px}
-details.it summary::-webkit-details-marker{display:none}
-details.it summary .go{display:block;color:var(--acc);font-size:12px;font-weight:600}details.it[open] summary .go{display:none}
-details.it small{display:block;color:var(--mute);font-size:13px}
-.o{text-align:right;font-weight:600;white-space:nowrap}
-.dot{font-weight:800}.dot.won{color:var(--win)}.dot.lost{color:var(--lose)}.dot.pending{color:var(--wait)}
-details.it ol{margin:8px 0 4px;padding-left:1.3em;font-size:14px;display:grid;gap:6px}
-.vote{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:44px;margin-top:auto;padding:8px 12px;border-radius:12px;border:1.5px solid var(--rule);background:var(--card);color:var(--ink);font:600 15px system-ui,sans-serif;cursor:pointer}
-.vote[disabled]{cursor:default;opacity:.75}
-.vote.mine{border-color:var(--win);background:var(--winbg);opacity:1}
-.vote b{font-size:18px}
-.vbar{height:6px;border-radius:3px;background:var(--rule);overflow:hidden}.vbar i{display:block;height:100%;background:var(--win)}
-.fms{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}.fms .fmt{grid-column:1/-1;margin:0;font-size:14px}.fm{padding:8px 10px;border-radius:12px;background:light-dark(#fff,#0d141d);border:1px solid light-dark(#d6e2f3,#22344a)}.fm h4{margin:0 0 6px;font-size:13px}.fm ul{list-style:none;margin:0;padding:0;display:grid;gap:3px}.fm li{display:grid;grid-template-columns:20px 40px minmax(0,1fr) auto 52px;gap:6px;align-items:center;font-size:12.5px}.fm li span:nth-child(3){overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.fm li small{color:var(--mute);text-align:right}.fm em{font-style:normal;font-weight:700;text-align:center;border-radius:5px;color:#fff;font-size:11px;padding:1px 0}.fm .rG{background:#1f8a4c}.fm .rB{background:#8a7a1f}.fm .rM{background:#b33a3a}.fm p{margin:6px 0 0;font-size:11.5px;color:var(--mute)}
-.an{margin:8px 0 4px;padding:12px;border-radius:14px;background:light-dark(#f2f6fc,#121b26);border:1px solid light-dark(#d6e2f3,#22344a);display:grid;gap:10px}
-.an .pick{padding:10px 12px;border-radius:12px;background:#1f5fbf;color:#fff;font-weight:700;font-size:15px}
-.an .pick small{display:block;font-weight:500;opacity:.9;font-size:13px}
-.pb{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px}
-.pb div{padding:8px 10px;border-radius:10px;background:var(--bg);border:1px solid var(--rule);font-size:12px;color:var(--mute)}
-.pb b{display:block;font-size:18px;color:var(--ink)}
-.pb i{display:block;height:5px;border-radius:3px;background:var(--rule);margin-top:4px;overflow:hidden}.pb i s{display:block;height:100%;background:var(--acc)}
-.wc{display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px;align-items:start;padding:9px 10px;border-radius:12px;border-left:4px solid var(--c);background:var(--bg);font-size:14px;line-height:1.5}
-.wc em{font-style:normal;font-size:18px;line-height:1.2}
-.wc b{display:block;font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:var(--c)}
-.k-sec{--c:#1f5fbf}.k-mkt{--c:#7b4bc4}.k-mdl{--c:#0d8a8a}.k-frm{--c:#6b7480}.k-risk{--c:#d2551e}.k-conf{--c:#0a8a4a}.k-sq{--c:#b8860b}
-.alts{font-size:13px;color:var(--mute)}.alts b{color:var(--ink)}
-.empty{padding:16px;border:1px dashed var(--rule);border-radius:16px;color:var(--mute);margin-top:14px}
-.warn{font-size:13px;color:var(--mute);margin-top:22px;border-top:1px solid var(--rule);padding-top:12px}
-.toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s}
-.toast.on{opacity:1}
-.pl{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:10px;background:var(--acc);color:var(--bg);font-size:11px;font-weight:700;vertical-align:middle}
-.allm{margin-top:20px;border:1px solid var(--rule);border-radius:16px;padding:10px 12px;background:var(--card)}
-.allm summary{cursor:pointer;font-weight:700;font-size:15px}.allm summary small{display:block;font-weight:400;color:var(--mute);font-size:12px;margin-top:2px}
-.amq{width:100%;margin:10px 0;padding:9px 12px;border-radius:10px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);font:15px system-ui,sans-serif}
-.amw{display:grid;gap:8px}.am{padding:8px 10px;border-radius:12px;border:1px solid var(--rule);background:var(--bg)}.am.on{border-color:var(--acc)}
-.amh b{font-size:14px}.amh small{display:block;color:var(--mute);font-size:12px}
-.amp{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.amp span{font-size:12px;padding:4px 8px;border-radius:9px;border:1px solid var(--rule)}
-.amp i{display:block;font-style:normal;font-size:10px;text-transform:uppercase;letter-spacing:.03em;color:var(--mute)}
-.amp .hi{border-color:var(--win);background:var(--winbg)}.amp .lo{opacity:.7}.amp sup{color:var(--mute)}
-</style>
-</head>
-<body>
-<div class="wrap">
-<h1>🎟 Günün kuponları</h1>
-<p class="sub">Her gün 5 kupon, her kuponda 2 maç. Maça dokun, analiz açılsın. Beğendiğin kupona oy ver: her gün için 1 oyun var.</p>
-<a href="ofis.html" style="display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:52px;margin:0 0 14px;padding:10px 16px;border-radius:12px;background:#16423c;color:#fff;text-decoration:none;font-weight:650"><span>Ajan ofisine gir<br><span style="font-weight:400;font-size:.88em">Ekip bugün kaç maç buldu, neye karar verdi?</span></span><span aria-hidden="true">→</span></a>
-<div class="bar">
- <button type="button" id="prev" aria-label="Önceki gün">‹</button>
- <input type="date" id="day" aria-label="Tarih seç">
- <button type="button" id="next" aria-label="Sonraki gün">›</button>
- <button type="button" id="today">Bugün</button>
-</div>
-<div id="out"><div class="empty">Yükleniyor…</div></div>
-<p class="warn">Oranlar Nesine'den, ihtimaller tahmindir; hiçbir kupon garanti değildir. 18 yaş altı oynayamaz. Kaybetmeyi göze alabileceğin kadarıyla oyna.</p>
-<p class="sub"><a href="istatistik.html" style="color:inherit">Takım istatistikleri</a> · <a href="kaynaklar.html" style="color:inherit">Bilgiler nereden geliyor?</a></p>
-</div>
-<dialog id="anDlg" aria-label="Detaylı analiz"><div class="dh"><b>Detaylı analiz</b><button type="button" id="anX" aria-label="Kapat">✕</button></div><div id="anBody"></div></dialog>
-<div class="toast" id="toast" role="status"></div>
-<script type="module">
-// Firebase ayarları (herkese açık web ayarlarıdır, gizli değildir). null ise oylama kapalı.
-const FB = {apiKey:"AIzaSyCBu0_SbPSo1EPJfO3tkBVC0p6rENiD4i0",authDomain:"kupon-c4d96.firebaseapp.com",projectId:"kupon-c4d96",storageBucket:"kupon-c4d96.firebasestorage.app",messagingSenderId:"543728161859",appId:"1:543728161859:web:b47dedd14c202953baf0f6"};
-
-const $=id=>document.getElementById(id);
-const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const num=s=>parseFloat(String(s??"").replace(",","."))||0;
-const LBL={won:"Tuttu",lost:"Yattı",pending:"Bekliyor",void:"İptal",skipped:"Oynanmadı"};
-const ICO={won:"✓",lost:"✗",pending:"•",void:"–"};
-const toast=t=>{const e=$("toast");e.textContent=t;e.classList.add("on");clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove("on"),2600)};
-const trDate=s=>{const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s||"");return m?new Date(+m[1],+m[2]-1,+m[3]).toLocaleDateString("tr-TR",{day:"numeric",month:"long",weekday:"long"}):s};
-const istToday=()=>new Date().toLocaleDateString("sv-SE",{timeZone:"Europe/Istanbul"});
-const cpStatus=c=>{const it=c.items||[];if(it.some(i=>i.res==="lost"))return"lost";if(it.length&&it.every(i=>i.res==="won"||i.res==="void"))return"won";return"pending"};
-
-const KIND=[[/^Seçim/i,"k-sec","🎯","Seçim"],[/^Piyasa|Nesine oran|marjsız/i,"k-mkt","💹","Piyasa"],[/iddaa·lab|football-charts|model/i,"k-mdl","🧮","Model"],[/^Risk|Dikkat/i,"k-risk","⚠️","Risk"],[/^Güven|kontrolü/i,"k-conf","✅","Güven"],[/Kadro|cezal|sakat/i,"k-sq","🩹","Kadro"]];
-const kind=w=>{for(const [re,c,e,t] of KIND)if(re.test(w))return {c,e,t};return {c:"k-frm",e:"📊",t:"Form ve istatistik"}};
-const strip=w=>{const t=w.replace(/^(Seçim|Piyasa|Risk|Güven|Dikkat)\s*:\s*/i,"");return t===w?w:t.charAt(0).toLocaleUpperCase("tr")+t.slice(1)};
-const pbar=(v,l)=>v==null||v===""?"":`<div><b>%${esc(String(v).replace(".",","))}</b>${esc(l)}<i><s style="width:${Math.max(0,Math.min(100,num(v)))}%"></s></i></div>`;
-const GRP=[["k-sec","🎯","Seçim"],["k-conf","✅","Güven"],["k-mkt","📈","Oranlar ve modeller"],["k-frm","📊","Form ve istatistik"],["k-sq","🩹","Kadro"],["k-risk","⚠️","Riskler"]];
-const formSide=f=>{if(!f||!(f.last||[]).length)return"";const L=f.last,g=x=>x.split("-").map(Number),n=L.length;
- const ht=L.reduce((a,x)=>a+g(x.ht)[0]+g(x.ht)[1],0),ft=L.reduce((a,x)=>a+g(x.ft)[0]+g(x.ft)[1],0);
- const o25=L.filter(x=>g(x.ft)[0]+g(x.ft)[1]>2).length,kg=L.filter(x=>g(x.ft)[0]>0&&g(x.ft)[1]>0).length,i05=L.filter(x=>g(x.ht)[0]+g(x.ht)[1]>0).length;
- return `<section class="fm"><h4>${esc(f.team)} · son ${n} ${esc(f.side)}</h4><ul>${L.map(x=>`<li><em class="r${esc(x.r)}">${esc(x.r)}</em><span>${esc(x.d.slice(8,10)+"."+x.d.slice(5,7))}</span><span>${esc(x.opp)}</span><b>${esc(x.ft)}</b><small>İY ${esc(x.ht)}</small></li>`).join("")}</ul><p>Maç ort. ${(ft/n).toFixed(1).replace(".",",")} gol · İY ort. ${(ht/n).toFixed(1).replace(".",",")} · 2,5 üst ${o25}/${n} · KG var ${kg}/${n} · İY gol ${i05}/${n}</p></section>`};
-const formBox=i=>i.form&&(i.form.h||i.form.a)?`<div class="fms"><h4 class="fmt">📅 Son 5 maç (iç / dış saha, ilk yarı skorlarıyla)</h4>${formSide(i.form.h)}${formSide(i.form.a)}</div>`:"";
-const analysis=i=>{const g={};(i.why||[]).forEach(w=>{let c=kind(w).c;if(c==="k-mdl")c="k-mkt";(g[c]=g[c]||[]).push(strip(w))});
- return `<div class="an"><div class="pick"><span>${esc(i.p)}<small>Nesine oranı ${esc(i.o)}${i.xo?" · Dış "+esc(i.xo):i.xf?" · Dış ~"+esc(i.xf):""}${i.score?" · Skor: "+esc(i.score):""}</small></span><b>%${esc(i.pr)}<small>tutma ihtimali</small></b></div><div class="pb">${pbar(i.pm,"Nesine")}${pbar(i.pl,"iddaa·lab")}${pbar(i.pf,"football-charts")}${pbar(i.px,"Dış piyasa")}</div><div class="grid">${GRP.filter(([c])=>g[c]).map(([c,e,t])=>`<section class="grp ${c}"><h4>${e} ${t}</h4><ul>${g[c].map(x=>`<li>${esc(x)}</li>`).join("")}</ul></section>`).join("")}</div>${formBox(i)}${(i.alt||[]).length?`<p class="alts"><b>Alternatifler:</b> ${i.alt.map(esc).join(" · ")}</p>`:""}</div>`};
-let SEL=null;let DATES=[],CUR=null,DAY=null,VOTES=[],UID=null,fb=null,unsub=null,busy=false;
-
-async function loadIndex(){
- try{const r=await fetch("data/index.json",{cache:"no-store"});DATES=((await r.json()).dates||[]).sort()}catch(e){DATES=[]}
- const d=$("day");if(DATES.length){d.min=DATES[0];d.max=DATES[DATES.length-1]}
-}
-async function show(date){
- DAY=date;$("day").value=date;history.replaceState(null,"","#"+date);
- const i=DATES.indexOf(date);$("prev").disabled=!DATES.some(x=>x<date);$("next").disabled=!DATES.some(x=>x>date);
- CUR=null;VOTES=[];SEL=null;draw();
- if(i<0){$("out").innerHTML=`<div class="empty">${esc(trDate(date))} için kupon yok. Kupon olan günler: ${DATES.length?esc(trDate(DATES[0]))+" – "+esc(trDate(DATES[DATES.length-1])):"henüz yok"}.</div>`;watch(null);return}
- try{const r=await fetch(`data/${date}.json`,{cache:"no-store"});CUR=await r.json()}catch(e){$("out").innerHTML=`<div class="empty">Kuponlar yüklenemedi, sayfayı yenile.</div>`;return}
- if(DAY!==date)return;draw();watch(date);
-}
-function draw(){
- if(!CUR){return}
- const r=CUR,cps=[...(r.coupons||[])].sort((a,b)=>num(b.conf)-num(a.conf));
- const V=VOTES,tot=V.length,mine=UID?V.find(v=>v.uid===UID):null;
- const open=r.date>=istToday()&&cps.every(c=>cpStatus(c)==="pending");
- const cnt=id=>V.filter(v=>v.c===id).length;
- const info=!fb?"Oylama bu sayfada henüz açık değil.":!UID?"Oylama bağlanıyor…":!open?"Bu günün oylaması kapandı.":mine?"Oyunu verdin ✓ Değiştirmek için yeşil düğmeye dokunup geri al.":"Bir kupona dokunarak oyunu ver.";
- $("out").innerHTML=`<div class="head"><h2>${esc(r.n)}. basamak · ${esc(trDate(r.date))}</h2><span>${r.oddsAt?"Oranlar: "+esc(r.oddsAt)+" · ":""}🗳 ${tot} oy</span></div>${r.note?`<p class="note">${esc(r.note)}</p>`:""}<p class="note">${esc(info)}</p>
- <div class="lay"><div class="cps">${cps.map((c,k)=>{const cs=cpStatus(c),n=cnt(c.id),isMine=mine&&mine.c===c.id;
-  return `<article class="cp ${cs}"><header><strong><span class="rank">${k+1}</span>${esc(c.name)}${c.played?' <span class="pl">✓ Oynandı</span>':""}</strong><em class="st ${cs}">${LBL[cs]}</em></header>
-  <div class="meta"><span>Oran <b>${esc(c.odd)}</b></span><span title="İki maçın tutma ihtimallerinin ortalaması">Ort. güven <b>%${Math.round(((c.items||[]).reduce((a,i)=>a+num(i.pr),0))/Math.max(1,(c.items||[]).length))}</b></span><span title="İki maçın birlikte tutma ihtimali">Kupon %${esc(c.conf)}</span></div>
-  ${(c.items||[]).map(i=>{const key=c.id+"|"+i.id,on=SEL===key;return `<button type="button" class="it ${on?"sel":""}" data-sel="${esc(key)}"><span class="dot ${esc(i.res||"pending")}">${ICO[i.res]||"•"}</span><span>${esc(i.m)}<small>${esc(i.l)} · ${esc(i.t)} · ${esc(i.p)}${i.score?" · "+esc(i.score):""}</small><span class="go">🔍 Detaylı analiz için tıklayın</span></span><span class="o">${esc(i.o)}<small>%${esc(i.pr)}</small>${i.xo||i.xf?`<small class="xo" title="${i.xo?"Dış piyasa ortalama oranı (BetExplorer)":"Bu pazarın dış oranı yok; dış piyasa maç oranlarından hesaplanan tahmini oran"}">Dış ${i.xo?esc(i.xo):"~"+esc(i.xf)}</small>`:""}</span></button>`}).join("")}
-  <button type="button" class="vote ${isMine?"mine":""}" data-c="${esc(c.id)}" ${!fb||!UID||!open||(mine&&!isMine)?"disabled":""}><span>${isMine?(open?"✓ Oyun burada · ↩ geri al":"✓ Oyun burada"):mine||!open||!fb?"Oy":"🗳 Bu kupona oy ver"}</span><b>${n}</b></button>
-  <div class="vbar"><i style="width:${tot?Math.round(n*100/tot):0}%"></i></div></article>`}).join("")}</div>
- </div>${allM(r)}`;
-}
-const allM=r=>{const M=r.matches||[];if(!M.length)return"";
- return `<details class="allm"><summary>📋 Bütün maçlar · ${M.length} maç, her pazar <small>Her maçta her pazar grubunun en iyi seçimi. Yüzde: üç kaynağın ortalaması (Nesine piyasası, iddaa·lab, football-charts). Korner sadece piyasa. ⭐ = kupondaki maç.</small></summary>
- <input type="search" class="amq" placeholder="Takım ya da lig ara…" aria-label="Maç ara">
- <div class="amw">${M.map(m=>`<div class="am${m.sel?" on":""}" data-q="${esc((m.m+" "+m.l).toLocaleLowerCase("tr"))}"><div class="amh"><b>${m.sel?"⭐ ":""}${esc(m.t)} ${esc(m.m)}</b><small>${esc(m.l)} · MBS ${esc(m.mbs)}${m.ms?" · MS % "+esc(m.ms):""}${m.lam?" · λ "+esc(m.lam):""}${m.xg?" · xG "+esc(m.xg):""}</small></div><div class="amp">${m.picks.map(p=>`<span class="${p.pr>=77&&p.n===3?"hi":p.pr>=72?"md":"lo"}"><i>${esc(p.c)}</i>${esc(p.p)} <b>${esc(p.o)}</b> %${esc(p.pr)}${p.n<3?"<sup>"+esc(p.n)+"k</sup>":""}</span>`).join("")}</div></div>`).join("")}</div></details>`};
-document.addEventListener("input",e=>{if(!e.target.classList.contains("amq"))return;const q=e.target.value.trim().toLocaleLowerCase("tr");document.querySelectorAll(".am").forEach(x=>{x.hidden=q&&!x.dataset.q.includes(q)})});
-const openAn=k=>{const cps=(CUR&&CUR.coupons)||[];let f=null;for(const c of cps)for(const i of c.items||[])if(c.id+"|"+i.id===k)f={c,i};if(!f)return;
- const d=$("anDlg");$("anBody").innerHTML=`<h3>${esc(f.i.m)}</h3><p class="sm">${esc(f.i.l)} · ${esc(f.i.t)} · ${esc(f.c.name)}${f.i.score?" · Skor: "+esc(f.i.score):""}</p>${analysis(f.i)}`;d.showModal();$("anBody").scrollTop=0};
-const findSel=cps=>{if(!SEL){const c=cps[0],i=c&&(c.items||[])[0];if(i&&matchMedia("(min-width:821px)").matches)SEL=c.id+"|"+i.id}
- for(const c of cps)for(const i of c.items||[])if(c.id+"|"+i.id===SEL)return {c,i};return null};
-async function watch(date){
- if(unsub){unsub();unsub=null}
- if(!fb||!date)return;
- const q=fb.query(fb.collection(fb.db,"votes"),fb.where("date","==",date));
- unsub=fb.onSnapshot(q,s=>{VOTES=s.docs.map(d=>Object.assign({},d.data()));draw()},()=>{});
-}
-async function vote(c){
- if(busy||!fb||!UID||!CUR)return;busy=true;
- const ref=fb.doc(fb.db,"votes",CUR.date+"_"+UID);const mine=VOTES.find(v=>v.uid===UID);
- try{
-  if(mine&&mine.c===c){await fb.deleteDoc(ref);toast("Oyun geri alındı.")}
-  else{await fb.setDoc(ref,{date:CUR.date,c,uid:UID,at:fb.serverTimestamp()});toast("Oyun kaydedildi ✓")}
- }catch(e){toast("Oy kaydedilemedi, tekrar dene.")}
- busy=false;
-}
-$("anX").onclick=()=>$("anDlg").close();$("anDlg").addEventListener("click",e=>{if(e.target.id==="anDlg")e.target.close()});
-document.addEventListener("click",e=>{const it=e.target.closest("[data-sel]");if(it){const k=it.dataset.sel;openAn(k);return}const b=e.target.closest(".vote");if(b&&!b.disabled)vote(b.dataset.c)});
-$("day").addEventListener("change",e=>{if(e.target.value)show(e.target.value)});
-$("prev").onclick=()=>{const p=DATES.filter(x=>x<DAY).pop();if(p)show(p)};
-$("next").onclick=()=>{const n=DATES.find(x=>x>DAY);if(n)show(n)};
-$("today").onclick=()=>show(pickDefault());
-const pickDefault=()=>{const t=istToday();return DATES.includes(t)?t:(DATES.filter(x=>x<=t).pop()||DATES[DATES.length-1]||t)};
-
-(async()=>{
- await loadIndex();
- const h=location.hash.slice(1);show(/^\d{4}-\d{2}-\d{2}$/.test(h)?h:pickDefault());
- if(!FB)return;
- try{
-  const V="10.12.2";
-  const app=await import(`https://www.gstatic.com/firebasejs/${V}/firebase-app.js`);
-  const au=await import(`https://www.gstatic.com/firebasejs/${V}/firebase-auth.js`);
-  const fs=await import(`https://www.gstatic.com/firebasejs/${V}/firebase-firestore.js`);
-  const a=app.initializeApp(FB);
-  fb={db:fs.getFirestore(a),...fs};
-  const auth=au.getAuth(a);
-  au.onAuthStateChanged(auth,u=>{UID=u?u.uid:null;draw()});
-  await au.signInAnonymously(auth);
-  watch(DAY);
- }catch(e){fb=null;draw()}
-})();
-</script>
-</body>
-</html>
+:root{color-scheme:light dark;--bg:#f6f7f5;--card:#fff;--ink:#1c211e;--soft:#5b655f;--line:#dde2de;--ok:#18794e;--no:#b42318;--off:#6b7280;--wait:#8a5a00;
+--wall:#e4ebe6;--wall2:#dfe5ec;--floor:#c9b08c;--floor2:#aab4bf;--desk:#8a5f3c;--desk2:#6f4a2d;--steel:#6d7884;--steel2:#535d68;--screen:#17231d;--glow:#7ff0b5;--dim:#7d8a83;--body:#33403a}
+@media(prefers-color-scheme:dark){:root{--bg:#131714;--card:#1c221e;--ink:#eaf0ec;--soft:#a3aea7;--line:#313a34;--ok:#5fd39b;--no:#ff9b8f;--off:#a1a8b3;--wait:#f0c069;
+--wall:#26302a;--wall2:#242b34;--floor:#5a4a36;--floor2:#3b444e;--desk:#7a5434;--desk2:#5a3c25;--steel:#66717d;--steel2:#474f59;--screen:#0c130f;--body:#4b5a52}.plan{--duvar:#0c1713!important;--kor:#4a4336!important}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{max-width:1080px;margin:auto;padding:24px 16px 48px}h1{font-size:1.6rem;margin:.4em 0 .2em}p{margin:.4em 0;max-width:65ch}a{color:inherit}.soft{color:var(--soft)}
+.yer{display:grid;grid-template-columns:minmax(0,680px) minmax(240px,1fr);gap:28px;align-items:start;margin:14px 0}
+.plan{--duvar:#33463f;--kor:#d9cdb8;position:relative;border:6px solid var(--duvar);border-radius:10px;background:var(--kor)}
+.tabela{background:var(--duvar);color:#ffd166;font-weight:650;font-size:.92rem;line-height:1.3;padding:4px 8px 9px}
+.odalar{display:grid;grid-template-columns:1fr 1fr;gap:10px 30px;position:relative;padding:0}
+.oda{font:inherit;color:var(--ink);text-align:left;padding:0;margin:0;border:0;cursor:pointer;background:var(--card);display:flex;flex-direction:column;min-width:0;position:relative;box-shadow:0 0 0 4px var(--duvar)}
+.oda::after{content:"";position:absolute;top:10px;width:6px;height:40px;background:#c98f4a;border:1px solid #7b5226}.oda.sol::after{right:-6px}.oda.sag::after{left:-6px}
+.oda svg{display:block;width:100%;height:auto}
+.oda.canli{grid-column:1/-1;flex-direction:row;flex-wrap:wrap}.oda.canli::after{top:auto;bottom:-6px;left:50%;width:44px;height:6px;margin-left:-22px}.canli .kapi{width:100%}.oda.canli svg{width:42%}.canli .bilgi{width:58%;font-size:.95rem;align-self:center}
+@media(min-width:821px){.oda{flex-direction:row;flex-wrap:wrap}.oda .kapi{width:100%;min-height:0}.oda svg,.oda.canli svg{width:46%}.oda .bilgi,.oda.canli .bilgi{width:54%;align-self:center}.oda.canli svg{width:23%}.oda.canli .bilgi{width:77%}}
+.oda:focus-visible{outline:3px solid var(--ok);outline-offset:5px;z-index:2}.oda:hover .kapi b{text-decoration:underline}
+.kapi{display:block;padding:8px 10px 7px;background:#f3ead7;color:#2b2419;border-bottom:3px solid #b98d4b;min-height:4.1rem}.canli .kapi{min-height:0}
+.kapi b{display:block;color:#2b2419;font-size:.95rem;line-height:1.2}.kapi i{display:block;font-style:normal;font-size:.82rem;line-height:1.25;margin-top:2px;color:#5c4f3b}
+.kapi b::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;background:#9a917f}.kapi.ok b::before{background:#1d9a5b}.kapi.no b::before{background:#c43c2c}.kapi.wait b::before{background:#d99a1c}
+.bilgi{display:block;padding:8px 10px 10px;font-size:.84rem;line-height:1.3;color:var(--soft)}.bilgi span{display:block;padding:2px 0}.bilgi b{color:var(--ink);font-size:1rem;font-variant-numeric:tabular-nums}
+.oda.su{box-shadow:0 0 0 4px #e0a21b}.su .kapi{background:#ffd976}
+.kurye{position:absolute;left:50%;width:20px;height:26px;margin-left:-10px;background:#fff;border:1px solid #8b7a5c;border-radius:2px;box-shadow:0 2px 5px #0004;transition:top 1.6s cubic-bezier(.4,0,.2,1)}.kurye::after{content:"";position:absolute;left:3px;right:3px;top:5px;height:12px;background:repeating-linear-gradient(#5c6b63 0 2px,transparent 2px 5px)}
+.an{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:12px 14px;margin:0 0 24px}.an p{margin:.2em 0}.an .dur{margin-top:8px}
+.ana{font:inherit;font-weight:650;min-height:48px;padding:0 18px;border:0;border-radius:8px;background:#16423c;color:#fff;cursor:pointer}.ana:disabled{opacity:.6}
+.on{font-size:1.1rem;font-weight:650}nav{display:flex;flex-wrap:wrap;gap:8px}nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:8px;text-decoration:none;background:var(--card)}nav .bir{background:#16423c;border-color:#16423c;color:#fff;font-weight:650}
+.say{display:grid;grid-template-columns:1fr 1fr;gap:8px 12px;margin-top:10px}.say span{display:block;font-size:.88rem;line-height:1.25;color:var(--soft)}.say b{display:block;font-size:1.3rem;line-height:1.15;color:var(--ink);font-variant-numeric:tabular-nums}
+.yan h2{font-size:1.1rem;margin:0 0 6px}.yan h2+*{margin-top:0}.akt{list-style:none;padding:0;margin:0 0 24px}.akt li{display:grid;grid-template-columns:5.6em 1fr;gap:10px;padding:8px 0;border-top:1px solid var(--line);font-size:.94rem}.akt time{color:var(--soft);font-variant-numeric:tabular-nums}
+.dur{font:inherit;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:inherit;cursor:pointer}
+.ok{color:var(--ok)}.no{color:var(--no)}.off{color:var(--off)}.wait{color:var(--wait)}
+dialog{border:0;padding:0;background:var(--card);color:var(--ink);width:min(520px,100vw);max-width:none;height:100dvh;max-height:none;margin:0 0 0 auto;box-shadow:0 0 40px #0006}
+dialog::backdrop{background:#0008}.ust{position:sticky;top:0;background:var(--card);border-bottom:1px solid var(--line);display:flex;gap:12px;align-items:center;justify-content:space-between;padding:12px 16px}
+.ust h2{margin:0;font-size:1.2rem;line-height:1.2}.ust button{font:inherit;min-width:44px;min-height:44px;border:1px solid var(--line);border-radius:8px;background:none;color:inherit;cursor:pointer}
+.ic{padding:4px 16px 32px}.ic h3{font-size:1rem;margin:1.5em 0 .4em}.ic ul{padding-left:1.2em;margin:.3em 0}.ic li{margin:.3em 0}
+.k{border-top:1px solid var(--line);padding:10px 0;overflow-wrap:anywhere}.k .s{display:flex;flex-wrap:wrap;gap:2px 12px;justify-content:space-between;align-items:baseline}.k .s span{font-size:.86rem;font-weight:600}.k p{margin:.2em 0;font-size:.94rem}
+.uyari{border:1px solid var(--wait);border-radius:8px;padding:8px 12px;font-size:.92rem}
+.t{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.92rem;font-variant-numeric:tabular-nums}th,td{padding:6px 8px 6px 0;border-bottom:1px solid var(--line);text-align:right}th:first-child,td:first-child{text-align:left}
+@media(max-width:820px){.yer{grid-template-columns:minmax(0,1fr)}dialog{width:100vw;height:auto;max-height:88dvh;margin:auto 0 0;border-radius:16px 16px 0 0}}
+@media(prefers-reduced-motion:no-preference){.oynat .isik{animation:y 2.4s ease-in-out infinite}.oynat .kafa{animation:n 3.6s ease-in-out infinite}
+@keyframes y{50%{opacity:.35}}@keyframes n{50%{transform:translateY(1.5px)}}
+dialog[open]{animation:g .2s ease-out}@keyframes g{from{transform:translateY(24px);opacity:0}}}
+</style></head><body><main>
+<nav><a class="bir" href="kuponlar.html">Günün kuponları</a><a href="istatistik.html">İstatistikler</a><a href="kaynaklar.html">Kaynaklar</a></nav>
+<h1>Ajan ofisi</h1>
+<p class="soft">Bir odaya dokun: içeridekinin ne yaptığını, veriyi nereden aldığını ve son işini gör.</p>
+<div class="yer oynat" id="yer"><div class="plan" id="ofis"></div><aside class="yan"><h2>Anlık durum</h2><div class="an" aria-live="polite"><p id="an">Bakılıyor…</p><p class="soft" id="ans" style="font-size:.88rem"></p><button class="dur" id="kontrol">Şimdi kontrol et</button></div><h2>Günün akışı</h2><ol class="akt" id="akt"></ol><button class="dur" id="dur" aria-pressed="false">Hareketi durdur</button>
+<p class="soft">Odalardaki sayılar son biten işten gelir. Anlık durum sayfa açıkken iki dakikada bir kendiliğinden yenilenir. Yüzdeler tahmindir, kaybetmeyi göze alabileceğin kadarıyla oyna.</p></aside></div>
+</main>
+<dialog id="d" aria-labelledby="dt"><div class="ust"><h2 id="dt"></h2><button id="kapat" aria-label="Kapat">✕</button></div><div class="ic" id="di"></div></dialog>
+<script>
+if(/^#\d{4}-\d{2}-\d{2}$/.test(location.hash))location.replace("kuponlar.html"+location.hash); // eski kupon bağlantıları
+const e=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const j=u=>fetch(u,{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null);
+const TR=o=>new Intl.DateTimeFormat("tr-TR",{timeZone:"Europe/Istanbul",...o});
+const gunu=t=>new Date(t).toLocaleDateString("sv-SE",{timeZone:"Europe/Istanbul"}),BUGUN=gunu(Date.now());
+const saat=t=>TR({hour:"2-digit",minute:"2-digit"}).format(new Date(t)),tarih=g=>TR({day:"numeric",month:"long"}).format(new Date(g+"T12:00:00+03:00"));
+const zaman=t=>t?(gunu(t)===BUGUN?"bugün "+saat(t):tarih(gunu(t))+" "+saat(t)):"henüz yok";
+const say=n=>String(n).replace(".",",");
+// Kaynak: [kaynaklar.json anahtarı, ad, adres, ne alıyor]
+const M={
+canli:{ad:"Canlı maç ajanı",tip:"kisi",rol:"Dokununca o an oynanan maçların skoruna, dakikasına ve canlı oranlarına bakar, maç başına en çok bir öneri çıkarır. Yapay zekâ değil, telefonunda çalışan bir programdır; token harcamaz.",vakit:"Yalnızca sen dokununca.",verir:"Sana. Kupona ve karneye yazılmaz.",
+ k:[["","iddaa.com canlı","https://www.iddaa.com","Skor, dakika, korner, kart ve canlı oranlar"],[null,"Veri toplayıcının özeti","","Maç öncesi gol beklentisi"]],
+ kural:["Yalnızca seçili ligler. Canlı maç yoksa öneri de yok.","Güven en az %60. 85. dakikadan sonra, uzatmada ve kırmızı kart çıkan maçta modele güvenmez ya da öneri vermez.","Oran, güvene göre düşükse pas der."]},
+veri:{ad:"Veri toplayıcı",tip:"robot",oda:0,rol:"Oranları, model tahminlerini ve takım geçmişini toplar, seçili ligleri süzer, güveni hesaplar ve taslak kuponu çıkarır. Yapay zekâ kullanmaz, GitHub'da çalışan bir programdır.",vakit:"Her gece ve sabah, 01.07 ile 06.07 arasında dört kez kurulu. GitHub gecikirse kalan turlar yedek olur.",verir:"Araştırmacı ve Analizci",
+ k:[["nesine_bulten","Nesine bülteni","https://www.nesine.com/iddaa","Maçlar, saatler, oranlar, MBS"],["iddaa_lab","iddaa·lab","https://batuhanlgn.github.io/iddaa-lab/","Beklenen gol, maç sonucu, 2,5 alt/üst ve KG olasılıkları"],["iddaa_gecmis","iddaa.com takım geçmişi","https://www.iddaa.com","İki takımın son 20 maçı ve aralarındaki maçlar"],["football_analytics","Football Analytics","https://footballanalytics.pro/data","12 ligimizde model beklentisi; takım gücünü bundan hesaplar (açık veri, CC BY 4.0)"],["odds_api","The Odds API","https://the-odds-api.com","Avrupa bahis şirketlerinin ortalama oranı"],["api_football","API-Football","https://www.api-football.com","Sakat, cezalı ve şüpheli oyuncular"],["arsiv","Kendi maç arşivimiz","istatistik.html","Korner, kart, şut, faul, xG ve hakem (Nesine canlı skordan birikir)"]],
+ kural:["Seçim güveni en az %60, hedef %60–69. Kupon oranı 1,10–1,80.","2 maçlık kupona MBS 3 maç girmez.","Uygun maç yoksa kupon çıkmaz, başka ligden doldurulmaz.","Reddeden sitenin etrafından dolanmaz."]},
+skor:{ad:"Skor ve karne",tip:"robot",oda:0,rol:"Biten maçların skorunu bulur, seçimleri tuttu ya da yattı diye işler, tutma karnesini hesaplar. Yapay zekâ kullanmaz.",vakit:"Öğleden sonra ve gece iki saatte bir, ayrıca her veri turunda.",verir:"Analizci (karne) ve Koordinatör (sonuçlar)",
+ k:[["nesine_skor","Nesine canlı skor","https://www.nesine.com/iddaa/canli-skor/futbol","İlk yarı ve maç sonu skorları"],[null,"Yayınlanan kuponlar","./","Seçim, oran ve güven yüzdesi"]],
+ kural:["Futbol 90 dakika skoruna göre, basketbolda uzatma sayılır.","Emin olamadığı seçimi elle bakılmak üzere ayırır."]},
+sef:{ad:"Koordinatör",tip:"sef",oda:1,rol:"Üç ajanı sırayla çalıştırır, çıkan kararı kontrol eder, kuponu siteye yazar ve günün özetini gönderir. Seçimi kendi yapmaz.",vakit:"Her sabah 06.11.",verir:"Kupon sayfası",
+ k:[["nesine_bulten","Veri toplayıcının özeti","","Taslak kuponlar ve karne"],[null,"Üç ajanın dosyaları","","Araştırma, seçim ve risk kararı"]],
+ kural:["Günde tek basamak kurar, kurulmuş basamağı değiştirmez.","Oylara ve oynadım işaretlerine dokunmaz.","Bahis oynamaz, siteye giriş yapmaz."]},
+arastirmaci:{ad:"Araştırmacı",tip:"ara",oda:1,rol:"Kupondaki maçlar için sakat, cezalı, rotasyon ve maçın önemi haberlerini arar. Seçim yapmaz, yalnızca bulduğunu yazar.",vakit:"Her sabah 06.11'den sonra, ilk sırada.",verir:"Analizci ve Risk uzmanı",
+ k:[["nesine_bulten","Veri toplayıcının özeti","","Hangi maçlara bakacağı"],[null,"Web araması","","Spor haber siteleri ve kulüp haberleri; hangi siteye baktığı aşağıda, maçların altında yazar"]],
+ kural:["Maç başına en çok 1 arama, toplam 12.","4 günden eski habere eski yazar, bulamazsa bulunamadı der.","Tahmin ve uydurma yok."]},
+analizci:{ad:"Analizci",tip:"ana",oda:1,rol:"Piyasa, model, geçmiş maçlar ve haberleri birlikte okur. Zayıf seçimi değiştirir ya da çıkarır, gerekçesini yazar.",vakit:"Araştırmacı bitince.",verir:"Risk uzmanı",
+ k:[["nesine_bulten","Veri toplayıcının özeti","","Oran, piyasa ve model yüzdesi, birleşik gol, korner ve kart beklentisi"],[null,"Araştırmacının dosyası","","Kadro ve motivasyon haberleri"],[null,"Karne","","Hangi seçim türü beklendiği kadar tutuyor"]],
+ kural:["Güven yüzdesini kendisi yükseltemez.","Benzer güvende iki seçimden başa başa yakın olanı seçer.","Kupon sayısını doldurmaya çalışmaz."]},
+risk:{ad:"Risk uzmanı",tip:"risk",oda:1,rol:"Kasayı korur. Her kupon için kasanın en çok yüzde kaçı ya da pas der, gerekirse kuponu veto eder.",vakit:"Analizci bitince, yayından önce.",verir:"Koordinatör",
+ k:[["nesine_bulten","Risk hesabı","","Oran ve güvene göre üst sınır"],[null,"Analizcinin kararı","","Seçimler ve gerekçeleri"],[null,"Araştırmacının dosyası","","Doğrulanmış eksik oyuncu haberi"],[null,"Oynandı işaretli kuponlar","","Son 7 gün ve üst üste kayıp sayısı, tutar olmadan"]],
+ kural:["Para tutarı yazmaz, sormaz, saklamaz.","Kupon başına en çok kasanın %1'i, günde en çok %2.","Üst üste 5 kayıpta ara ver der.","Pas yazan kupon sayfada takip için durur, oynama önerisi değildir."]}};
+let S={};
+const kisi=(sac,ten,ust,ek="")=>`<g class="kafa"><path d="M66 122c0-24 14-33 34-33s34 9 34 33z" fill="${ust}"/><rect x="93" y="78" width="14" height="14" fill="${ten}"/><circle cx="100" cy="66" r="18" fill="${ten}"/>${sac}<circle cx="93" cy="67" r="1.8" fill="#222"/><circle cx="107" cy="67" r="1.8" fill="#222"/><path d="M95 75q5 3.5 10 0" fill="none" stroke="#222" stroke-width="1.5" stroke-linecap="round"/>${ek}</g>`;
+const robot=(renk)=>`<g class="kafa"><rect x="70" y="92" width="60" height="32" rx="7" fill="${renk}"/><rect x="95" y="84" width="10" height="9" fill="var(--steel2)"/><rect x="78" y="50" width="44" height="35" rx="8" fill="${renk}"/><path d="M100 50v-9" stroke="var(--steel2)" stroke-width="3"/><circle class="isik" cx="100" cy="39" r="4" fill="var(--glow)"/><rect x="84" y="60" width="32" height="13" rx="6" fill="var(--screen)"/><circle class="isik" cx="92" cy="66.500" r="3" fill="var(--glow)"/><circle class="isik" cx="108" cy="66.500" r="3" fill="var(--glow)"/></g>`;
+const FIG={
+canli:()=>kisi(`<path d="M80 68c-4-30 44-30 40 0-3-10-10-15-20-15s-17 5-20 15z" fill="#4a2f1b"/>`,"#e3b28c","#b3372c",`<path d="M94 90l6 7 6-7" fill="none" stroke="#fff" stroke-width="3"/><path d="M82 66q-2 14 10 15" fill="none" stroke="#222" stroke-width="2"/><circle cx="93" cy="81" r="2.500" fill="#222"/><rect x="78" y="60" width="6" height="11" rx="3" fill="#222"/>`)+`<path d="M160 124V98" stroke="#333" stroke-width="4"/><rect x="153" y="80" width="14" height="22" rx="7" fill="#222"/><path d="M155 87h10M155 92h10" stroke="#777"/>`,
+veri:()=>robot("#8fa3b5")+`<g><rect x="150" y="62" width="36" height="62" rx="3" fill="var(--steel2)"/>${[70,82,94,106].map(y=>`<rect x="154" y="${y}" width="28" height="8" rx="1.500" fill="var(--screen)"/><circle class="isik" cx="159" cy="${y+4}" r="1.800" fill="var(--glow)"/>`).join("")}</g>`,
+skor:()=>robot("#c08a5c")+`<g transform="translate(24 100)"><circle r="13" cy="11" cx="14" fill="#fff" stroke="#333"/><path d="M14 5l6 4-2 7h-8l-2-7z" fill="#333"/></g>`,
+sef:()=>kisi(`<path d="M81 66c-3-26 41-26 38 0-4-9-10-12-19-12s-15 3-19 12z" fill="#3a2a20"/>`,"#e0ac83","#2f4858",`<path d="M100 92l-5 6 5 17 5-17z" fill="#d9a441"/><path d="M81 62a19 19 0 0 1 38 0" fill="none" stroke="#222" stroke-width="3"/><rect x="77" y="61" width="7" height="12" rx="3" fill="#222"/>`),
+arastirmaci:()=>kisi(`<path d="M80 74c-6-34 46-34 40 0l-3 10c2-22-6-26-17-26s-19 4-17 26z" fill="#8c4a2f"/>`,"#f0c6a4","#7a4b78",`<g fill="none" stroke="#222" stroke-width="1.800"><circle cx="93" cy="67" r="5.500"/><circle cx="107" cy="67" r="5.500"/><path d="M98.500 67h3"/></g>`)+`<g><rect x="18" y="116" width="40" height="7" fill="#f3efe3" stroke="#999" stroke-width=".7"/><rect x="21" y="109" width="36" height="7" fill="#e5dfcf" stroke="#999" stroke-width=".7"/><rect x="17" y="102" width="38" height="7" fill="#f3efe3" stroke="#999" stroke-width=".7"/></g><g stroke="#555" stroke-width="4" fill="none"><circle cx="157" cy="106" r="10" fill="#cfe6ee" stroke-width="3"/><path d="M164 113l9 9"/></g>`,
+analizci:()=>kisi(`<path d="M82 60c2-18 34-18 36 0-7-5-29-5-36 0z" fill="#1d1d1f"/><path d="M88 78q12 12 24 0v5q-12 9-24 0z" fill="#1d1d1f"/>`,"#b97f56","#2c6e63")+`<g><rect x="146" y="88" width="42" height="28" rx="3" fill="var(--screen)"/><path d="M151 110l8-8 7 4 8-11 9 5" fill="none" stroke="var(--glow)" stroke-width="2"/><path d="M167 116v7" stroke="var(--steel2)" stroke-width="5"/></g><g fill="#e8e3d6"><rect x="24" y="108" width="30" height="15" rx="2" stroke="#888" stroke-width=".7"/><path d="M29 112h20M29 116h20M29 120h12" stroke="#888"/></g>`,
+risk:()=>kisi(`<path d="M81 64c-1-22 39-24 38-1-8-2-14-6-20-6s-12 4-18 7z" fill="#a9adb0"/>`,"#d59f78","#26364f",`<path d="M92 91l8 9 8-9 4 4-12 18-12-18z" fill="#f2f2f2"/>`)+`<path d="M166 86l17 6c0 17-6 27-17 32-11-5-17-15-17-32z" fill="#38618a" stroke="#fff" stroke-opacity=".5" stroke-width="1.500"/><path d="M158 104l6 7 11-14" fill="none" stroke="#fff" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"/><g><rect x="22" y="94" width="34" height="29" rx="3" fill="var(--steel)"/><circle cx="39" cy="108" r="7" fill="none" stroke="var(--screen)" stroke-width="2.500"/><path d="M39 108l4-4" stroke="var(--screen)" stroke-width="2"/></g>`};
+const ARKA={
+canli:`<rect width="360" height="170" fill="#3b1f3d"/><rect x="190" y="12" width="104" height="60" rx="4" fill="#1d6b3d"/><path d="M242 12v60M190 42h0M190 28h14v28h-14M294 28h-14v28h14" fill="none" stroke="#e9f5ec" stroke-width="2"/><circle cx="242" cy="42" r="10" fill="none" stroke="#e9f5ec" stroke-width="2"/><rect x="304" y="14" width="48" height="22" rx="4" fill="#d3322a"/><text x="328" y="30" text-anchor="middle" font-size="13" font-weight="750" font-family="system-ui,sans-serif" fill="#fff">CANLI</text><path d="M312 60l28 14-28 14z" fill="#54305a"/><path d="M326 88v30" stroke="#54305a" stroke-width="5"/>`,
+sef:`<rect width="360" height="170" fill="#35506b"/><rect x="186" y="10" width="164" height="92" rx="4" fill="var(--gokk)"/><path d="M186 86l14-5v-9q9-13 18 0v9l10 2V64l3-14 3 14v20l12-7h9V60h14v25l9 3v-6q10-12 20 0v5l8-2V56l2.500-11 2.500 11v28l17-6h10v24H186z" fill="#12263a"/><path d="M268 10v92M186 56h164" stroke="#22374c" stroke-width="3"/>`,
+risk:`<rect width="360" height="170" fill="#8d4a45"/><path d="M0 0h360v12H0z" fill="#6f3733"/><circle cx="222" cy="66" r="42" fill="#8b959e" stroke="#4d565e" stroke-width="6"/><circle cx="222" cy="66" r="27" fill="none" stroke="#4d565e" stroke-width="3"/>${[0,60,120].map(a=>`<path d="M222 36v60" stroke="#4d565e" stroke-width="5" stroke-linecap="round" transform="rotate(${a} 222 66)"/>`).join("")}<rect x="326" y="18" width="22" height="58" rx="6" fill="#1c1f22"/>`,
+analizci:`<rect width="360" height="170" fill="#e0a93f"/>${[0,1,2,3,4,5].map(i=>`<path d="M180 ${14+i*18}h180M${188+i*32} 8v110" stroke="#b9842a" stroke-width="1"/>`).join("")}<path d="M184 96l28-22 24 9 30-38 28 14 30-32 28-9" fill="none" stroke="#7a3d12" stroke-width="4" stroke-linejoin="round"/>`,
+arastirmaci:`<rect width="360" height="170" fill="#4f7f77"/><rect x="186" y="8" width="164" height="86" rx="3" fill="#b98b57" stroke="#6d4a28" stroke-width="4"/><path d="M204 28l44 40 74-44 16 48-60 8" fill="none" stroke="#c0392b" stroke-width="2"/>${[[196,18,-5],[238,56,4],[312,14,6],[322,62,-4],[208,60,3],[268,14,-3]].map(([x,y,a])=>`<g transform="rotate(${a} ${x+12} ${y+9})"><rect x="${x}" y="${y}" width="26" height="20" fill="#f6f1e2"/><path d="M${x+4} ${y+7}h17M${x+4} ${y+12}h12" stroke="#777" stroke-width="1.500"/><circle cx="${x+13}" cy="${y+1}" r="2" fill="#c0392b"/></g>`).join("")}`,
+veri:`<rect width="360" height="170" fill="#26334d"/>${[186,226,306].map(x=>`<rect x="${x}" y="10" width="34" height="116" rx="3" fill="#121a29"/>${[0,1,2,3,4,5,6].map(i=>`<rect x="${x+4}" y="${16+i*15}" width="26" height="9" rx="1.500" fill="#2b3a55"/><circle class="isik" style="animation-delay:-${(x+i*7)%24/10}s" cx="${x+9}" cy="${20.5+i*15}" r="2" fill="${i%3?"#7ff0b5":"#ffd166"}"/>`).join("")}`).join("")}<path d="M204 10q28-22 40-2t78 0" fill="none" stroke="#e0a93f" stroke-width="3"/>`,
+skor:`<rect width="360" height="170" fill="var(--gokk)"/><path d="M0 92q30-14 60 0t60 0 60 0 60 0 60 0 60 0v78H0z" fill="#1f5130"/>${[0,1,2,3,4,5].map(i=>`<path d="M${i*60} 108h60v62h-60z" fill="${i%2?"#3f9a55":"#358649"}"/>`).join("")}<path d="M344 20v96" stroke="#59646d" stroke-width="5"/><rect x="322" y="8" width="36" height="20" rx="3" fill="#59646d"/>${[328,340,352].map(x=>`<circle class="isik" cx="${x}" cy="18" r="4" fill="#fff6cf"/>`).join("")}<path d="M196 118V62h70v56" fill="none" stroke="#fff" stroke-width="4"/>${[0,1,2,3,4].map(i=>`<path d="M${206+i*12} 64v54M198 ${72+i*10}h66" stroke="#fff" stroke-opacity=".4"/>`).join("")}`};
+function sahne(k,acik){const r=M[k].tip==="robot",sk=k==="skor";
+ return `<svg viewBox="158 4 202 146" aria-hidden="true">${ARKA[k]}${sk?"":`<rect y="146" width="360" height="24" fill="${r?"#3a4a66":"#5a3f2a"}"/>`}<g transform="translate(158 26)">${FIG[k]()}<rect x="4" y="122" width="190" height="9" rx="2" fill="${r?"#8794a3":"#a06d42"}"/><path d="M12 131h174v13H12z" fill="${r?"#566272":"#6f4a2d"}"/></g>${k==="risk"?`<circle cx="337" cy="30" r="6" fill="${acik?"#ff6b5a":"#54302c"}"/><circle cx="337" cy="47" r="6" fill="${acik?"#5a4a22":"#ffd166"}"/><circle cx="337" cy="64" r="6" fill="#234531"/>`:""}</svg>`}
+const kod=s=>(S.ajan&&S.ajan.maclar||{})[s]||{};
+function bloklar(){const B=[];let b=null;for(let l of ((S.ajan||{}).arastirma||"").split("\n")){l=l.replace(/^[#*\-\s]+/,"").replace(/\*\*/g,"").trim();const m=l.match(/^`?(\d{6,8})`?[\s|:·–-]+(.*)/);if(m){b={kod:m[1],ad:m[2],s:[]};B.push(b)}else if(b&&/^(Eksik|Motivasyon|Kaynak)/i.test(l))b.s.push(l)}return B}
+const bos=s=>/^[^:]*:\s*(bulunamadı|yok)/i.test(s);
+let CAN={},TARA=null;
+const surer={veri:"Şu an veri topluyor",skor:"Şu an skorlara bakıyor",arastirmaci:"Şu an haber arıyor",analizci:"Şu an maçları tartıyor",risk:"Şu an risk hesabı yapıyor",sef:"Şu an kuponu yayınlıyor"};
+function durum(k){if(k==="canli")return TARA?{d:TARA.hata?["no","Canlı veri alınamadı"]:["ok","Son tarama "+saat(TARA.t)],acik:!TARA.hata}:{d:["wait","Yalnızca dokununca çalışır"],acik:false};
+ const q=durum0(k);if(CAN.kim===k){q.d=["ok",surer[k]];q.acik=true}return q}
+function durum0(k){const a=S.ajan,n=S.kay||{},aj=a&&!a.prova&&a.gun===BUGUN,simdi=saat(Date.now());
+ const bekle=a&&a.prova&&a.zaman?["wait",BUGUN>a.gun?"Yalnızca prova yaptı":"Prova yaptı, ilk iş "+tarih(a.gun)+" 06.11"]:simdi<"06:11"?["wait","Sırada, bugün 06.11"]:["off",S.gun&&!(S.gun.coupons||[]).length&&!(S.gun.basket||[]).length?"Bugün uygun maç yok":"Bugün iş kaydı yok"];
+ if(k==="veri"){const L=M.veri.k.map(x=>n[x[0]]).filter(Boolean),h=L.filter(x=>!x.ok&&!/bekliyor/.test(x.durum)).length,t=(n.nesine_bulten||{}).basarili,b=t&&gunu(t)===BUGUN;
+  return{d:h?["no",h+" kaynak alınamadı"]:b?["ok","Çalıştı, "+zaman(t)]:["wait","Son çekim "+zaman(t)],ekran:S.gun&&S.gun.tarama?`${S.gun.tarama.futbol} maç · ${S.gun.tarama.aday} aday`:"veri bekleniyor",acik:!!b&&!h}}
+ if(k==="skor"){const s=n.nesine_skor,b=s&&gunu(s.denendi)===BUGUN,f=((S.karne||{}).secim||{}).Futbol;return{d:!s?["off","Henüz çalışmadı"]:!s.ok?["no","Skor alınamadı"]:[b?"ok":"wait","Son kontrol "+zaman(s.denendi)],ekran:f?`${f.tutan}/${f.n} seçim tuttu`:"karne bekleniyor",acik:!!(b&&s.ok)}}
+ if(k==="sef"){const y=S.yayin,b=y&&y.date===BUGUN;return{d:b?["ok",`Bugün ${y.coupons.length} kupon yayında`]:S.gun&&S.gun.date===BUGUN&&simdi>"06:11"?["off","Bugün kupon yok"]:["wait",y?"Son yayın "+tarih(y.date):"Henüz yayın yok"],ekran:b?`${y.coupons.length} kupon yayında`:"06.11 bekleniyor",acik:!!b}}
+ const Y=(a||{}).yorum||{},B=bloklar(),d=aj?["ok","Bugün çalıştı"]:bekle;
+ const ek={arastirmaci:B.length?`${B.filter(b=>b.s.some(x=>/^Eksik/i.test(x)&&!bos(x))).length}/${B.length} maçta haber`:"haber bekleniyor",analizci:Y.mac?`${Object.keys(Y.mac).length} maç · ${Object.values(Y.mac).filter(x=>x.alt||x.yedek).length} değişti`:"seçim bekleniyor",
+  risk:Y.risk?((v=>v?v+" veto":"veto yok")((Y.cikar||[]).length))+(/\bpas\b/i.test(Y.not||"")?" · PAS":/ara ver/i.test(Y.not||"")?" · ARA VER":""):"karar bekleniyor"}[k];
+ return{d,ekran:ek,acik:aj}}
+function sonIs(k){const a=S.ajan,Y=(a||{}).yorum||{},g=S.gun;
+ const bas=a?(a.prova?`<p class="uyari">Bu bir <b>provadır</b>: ${tarih(a.gun)} maçlarıyla ${zaman(a.zaman)} denendi. Yayınlanmış kupon değildir.</p>`:`<p class="soft">${tarih(a.gun)} maçları, ${zaman(a.zaman)}</p>`):"";
+ const yok="<p>Henüz iş kaydı yok. İlk çalışmadan sonra burada görünecek.</p>",mac=c=>{const m=kod(c);return m.m?`<b>${e(m.m)}</b>`:`<b>Maç ${e(c)}</b>`};
+ if(k==="veri"){if(!g)return"<p>Bugünün taslağı henüz hazırlanmadı.</p>";const t=g.tarama||{},i=(g.coupons||[]).concat(g.basket||[]);
+  return `<p class="soft">Oranlar ${e(g.oddsAt)}</p><p>${t.bulten!=null?`Bültende ${t.bulten} futbol maçı var, seçili liglerde ${t.futbol}. `:""}${t.aday} aday çıktı; ${(t.elenen||{})["pr düşük"]||0} maç güvenden, ${(t.elenen||{}).MBS||0} maç MBS'ten elendi.</p><p>${e(g.note)}</p>`+(i.length?"<p class='soft'>Aşağıdakiler ham taslaktır; son hâli Koordinatör'ün masasında.</p>":"")+i.map(kupon).join("")}
+ if(k==="skor"){const r=S.sonuc||{},s=Object.keys(r).sort().pop(),K=(S.karne||{}),sat=(b,o)=>o?`<h3>${b}</h3><div class="t"><table><tr><th></th><th>Tutan</th><th>Beklenen</th><th>1 birimlik oyunda</th></tr>${Object.entries(o).sort((x,y)=>y[1].n-x[1].n).slice(0,12).map(([n,v])=>`<tr><td>${e(n)}</td><td>${v.tutan}/${v.n}</td><td>${say(v.beklenen)}</td><td>${v.n} → ${say(v.donus.toFixed(1))}</td></tr>`).join("")}</table></div>`:"";
+  return (s?`<p class="soft">${tarih(s)} sonuçları (taslaktaki seçimler dahil)</p>`+Object.values(r[s]).map(x=>`<div class="k"><div class="s"><b>${e(x.m)}</b><span class="${x.res==="won"?"ok":x.res==="lost"?"no":"off"}">${x.res==="won"?"Tuttu":x.res==="lost"?"Yattı":"Elle bakılacak"}</span></div><p>${e(x.p)} · ${e(x.score)}</p></div>`).join(""):"")+(K.olcum?`<h3>Tahminler ne kadar isabetli?</h3><p>Hata puanı <b>${say(K.olcum.brier.toFixed(3))}</b>. Her seçime ortalama yüzdeyi yazsaydık ${say(K.olcum.temel.toFixed(3))} olurdu. Düşük olan daha iyi.</p>${K.olcum.kapanis_n?`<p>${K.olcum.kapanis_n} seçimin ${K.olcum.dusen} tanesinde oran maç saatine kadar düştü; piyasa bizim tarafa geldi demektir.</p>`:"<p class='soft'>Maç saatindeki orana göre karşılaştırma yeni başladı, sayı biriktikçe burada görünecek.</p>"}`:"")+sat("Kuponlar",K.kupon)+sat("Seçim türü",K.tur)+sat("Ligler",K.lig)+"<p class='soft'>Son sütun: her kupona ya da seçime 1 birim oynansaydı ne kadar dönerdi.</p>"}
+ if(k==="sef"){const y=S.yayin;return y?`<p class="soft">${tarih(y.date)} · oranlar ${e(y.oddsAt)}</p><p>${e(y.note)}</p>`+y.coupons.map(kupon).join(""):yok}
+ if(!a)return yok;
+ if(k==="arastirmaci"){const B=bloklar();return bas+(B.length?B.map(b=>`<div class="k"><b>${e(kod(b.kod).m||b.ad)}</b>${b.s.map(x=>`<p class="${bos(x)?"soft":""}">${e(x)}</p>`).join("")}</div>`).join(""):a.arastirma?`<p style="white-space:pre-wrap">${e(a.arastirma)}</p>`:yok)}
+ if(k==="analizci")return bas+(Y.mac?Object.entries(Y.mac).map(([c,x])=>{const m=kod(c);return`<div class="k"><div class="s">${mac(c)}<span class="${x.alt||x.yedek?"wait":"off"}">${x.alt?"Seçim değişti":x.yedek?"Yedekle değişti":"Aynı kaldı"}</span></div><p>${x.alt?`${e(m.p)} yerine <b>${e(x.alt)}</b>`:x.yedek?`Yerine ${mac(x.yedek)}`:e(m.p||"")}${x.neden?" · "+e(x.neden):""}</p>${(x.why||[]).map(w=>`<p class="soft">${e(w)}</p>`).join("")}</div>`}).join(""):yok);
+ if(k==="risk"){const v=(Y.cikar||[]).map(String),t=[...new Set([...Object.keys(Y.risk||{}),...v])];return bas+(Y.not?`<p><b>Günün notu:</b> ${e(Y.not)}</p>`:"")+(t.length?t.map(c=>`<div class="k"><div class="s">${mac(c)}${v.includes(c)?'<span class="no">Veto</span>':""}</div><p>${e((Y.risk||{})[c]||"")}</p></div>`).join(""):yok)}}
+const DU={won:["ok","Tuttu"],lost:["no","Yattı"],pending:["wait","Bekliyor"],void:["off","İptal"]};
+const kupon=c=>{const d=DU[c.status]||["off",""];return`<div class="k"><div class="s"><b>${e(c.name)} · ${e(c.odd)} · güven %${say(c.conf)}</b><span class="${d[0]}">${d[1]}</span></div>${c.items.map(i=>`<p>${e(i.t)} ${e(i.m)} · ${e(i.p)} ${e(i.o)}</p>`).join("")}${c.note?`<p class="soft">${e(c.note)}</p>`:""}</div>`};
+function kaynak([a,ad,u,ne],k){const s=a&&(S.kay||{})[a];let d=!s?["off",a?"Kayıt yok":"Ofis içi"]:s.ok?["ok","Çalışıyor, "+zaman(s.basarili)]:/bekliyor/.test(s.durum)?["wait","Anahtar bekliyor"]:["no","Alınamadı: "+s.durum];if(!a&&/Web/.test(ad))d[1]="Maça göre değişir";if(!a&&/Yayınlanan/.test(ad))d[1]="Bu site";if(a==="")d=["off","Dokununca okunur"];
+ return`<div class="k"><div class="s"><b>${u?`<a href="${u}">${e(ad)}</a>`:e(ad)}</b><span class="${d[0]}">${e(d[1])}</span></div><p>${e(ne)}</p></div>`}
+function ac(k){const m=M[k],d=document.getElementById("d");if(!m){if(d.open)d.close();return}const q=durum(k);
+ document.getElementById("dt").textContent=m.ad;document.getElementById("di").innerHTML=`<p class="du ${q.d[0]}">${e(q.d[1])}</p>${k==="canli"?"":rakam(k)}<p>${e(m.rol)}</p>${k==="canli"?`<div id="canli-son" aria-live="polite"></div><p><button class="ana" id="tara">Yeniden bak</button></p><p class="soft">Canlı bahiste oran hızlı değişir ve sitenin payı daha yüksektir. Kaybı kapatmak için oynama.</p>`:""}<p><b>Ne zaman:</b> ${e(m.vakit)}</p><p><b>İşini kime verir:</b> ${e(m.verir)}</p><h3>Nereden ne alıyor?</h3>${m.k.map(x=>kaynak(x,k)).join("")}${k==="canli"?"":"<h3>Son işi</h3>"+sonIs(k)}<h3>Kuralları</h3><ul>${m.kural.map(x=>`<li>${e(x)}</li>`).join("")}</ul>`;
+ if(!d.open)d.showModal();d.scrollTop=0;if(k==="canli"){document.getElementById("tara").onclick=canliAc;canliAc()}}
+// Ekranda dönen bildirimler: [büyük sayı, açıklama]. Yalnızca kayıtlı veriden üretilir.
+function oynanan(){const y=S.yayin;if(!y)return null;const I=y.coupons.flatMap(c=>c.items),r=(S.sonuc||{})[y.date]||{},dk=t=>{const[a,b]=String(t).split(/[:.]/);return a*60+ +b},simdi=dk(saat(Date.now()));
+ const R=I.map(i=>i.res&&i.res!=="pending"?i.res:(r[i.code+"|"+i.p]||{}).res),b=R.filter(Boolean).length;
+ return{n:I.length,bitti:b,tuttu:R.filter(x=>x==="won").length,basladi:I.filter((i,x)=>!R[x]&&y.date===BUGUN&&dk(i.t)<=simdi).length,ilk:y.date===BUGUN?I.filter((i,x)=>!R[x]&&dk(i.t)>simdi).sort((p,q)=>dk(p.t)-dk(q.t))[0]:null}}
+function mesaj(k){if(k==="canli")return!TARA?[["Dokun","canlı maçlara bakayım"]]:TARA.hata?[["!","canlı veri alınamadı"]]:[[String(TARA.canli),"canlı maç bizim liglerde"],[String(TARA.oneri.length),"canlı öneri"],[String(TARA.diger),"canlı maç diğer liglerde"]];const a=S.ajan,Y=(a||{}).yorum||{},n=S.kay||{},g=S.gun,t=(g||{}).tarama,K=S.karne||{},p=a&&a.prova?" (prova)":"",L=[];const f=(x,y)=>L.push([String(x),y]);
+ if(k==="veri"){if(t){if(t.bulten!=null)f(t.bulten,"futbol maçı bültende bulundu");f(t.futbol,"maç bizim liglerimizde");f(t.aday,"maç kupona aday oldu");if(t.basket)f(t.basket,"basket maçı bizim liglerde");if(t.futbol&&t.gecmis!=null)f(t.gecmis,"maçın geçmişi çıkarıldı");if(t.futbol&&t.dis){f(((g.maclar||[]).filter(m=>(m.dis||[]).some(x=>x!=="API-Football"))).length,"maça ikinci görüş bulundu")}const el=((t.elenen||{})["pr düşük"]||0)+((t.elenen||{}).MBS||0);if(el)f(el,"maç güven ya da MBS'ten elendi")}
+  const s=n.nesine_bulten;if(s&&s.basarili)f(saat(s.basarili),gunu(s.basarili)===BUGUN?"son oran çekimi, bugün":"son oran çekimi, "+tarih(gunu(s.basarili)));if(n.arsiv&&n.arsiv.adet)f(n.arsiv.adet,"maç arşivde birikti")}
+ if(k==="arastirmaci"){const B=bloklar(),h=B.filter(b=>b.s.some(x=>/^Eksik/i.test(x)&&!bos(x))).length;if(B.length){f(B.length,"maç incelendi"+p);f(h,"maçta kadro haberi bulundu"+p);f(B.length-h,"maçta haber çıkmadı"+p)}}
+ if(k==="analizci"&&Y.mac){const V=Object.values(Y.mac),d=V.filter(x=>x.alt||x.yedek).length;f(V.length,"seçim tek tek tartıldı"+p);f(d,"seçim değiştirildi"+p);f(V.length-d,"seçim aynı kaldı"+p)}
+ if(k==="risk"&&Y.risk){f((Y.cikar||[]).length,"maça veto"+p);if(/\bpas\b/i.test(Y.not||""))f("PAS","günün kararı"+p);else if(/ara ver/i.test(Y.not||""))f("ARA VER","günün kararı"+p);f(Object.keys(Y.risk).length,"kupona gerekçe yazıldı"+p)}
+ if(k==="sef"&&S.yayin){const y=S.yayin,o=oynanan(),bu=y.date===BUGUN;f(y.coupons.length,bu?"kupon bugün yayında":"kupon, "+tarih(y.date));f(`${o.bitti}/${o.n}`,"maç oynandı ve sonuçlandı");if(o.basladi)f(o.basladi,"maç başladı, sonuç bekliyor");if(o.ilk)f(o.ilk.t.replace(":","."),"sıradaki maç: "+o.ilk.m)}
+ if(k==="skor"){const F=(K.secim||{}).Futbol,U=(K.kupon||{}).Futbol,H=(K.kupon_7gun||{}).Futbol;if(F){f(F.n,"futbol seçimi oynandı");f(F.tutan,"seçim tuttu, beklenen "+say(F.beklenen))}if(U)f(`${U.tutan}/${U.n}`,"futbol kuponu tuttu");if(H)f(`${H.tutan}/${H.n}`,"kupon tuttu, son 7 gün")}
+ return L.length?L:[["…",durum(k).d[1]]]}
+const KAD={nesine_bulten:"Nesine",iddaa_lab:"iddaa·lab",iddaa_gecmis:"iddaa.com geçmiş",football_analytics:"Football Analytics",odds_api:"Avrupa piyasası",api_football:"API-Football",arsiv:"kendi arşivimiz"};
+// Masanın kısa raporu: tek cümle, birinci ağızdan. Yalnızca kayıtlı veriden.
+function soz(k){const a=S.ajan,Y=(a||{}).yorum||{},g=S.gun,t=(g||{}).tarama,K=S.karne||{},p=a?(a.prova?"Provada ":a.gun===BUGUN?"Bugün ":tarih(a.gun)+" günü "):"";
+ if(k==="canli"){if(!TARA)return"Bana dokunursan o an oynanan maçlara bakar, öneri çıkarırım. Kendi kendime çalışmam.";if(TARA.hata)return"Canlı veriye ulaşamadım, biraz sonra yeniden dene.";return TARA.canli?`Bizim liglerde ${TARA.canli} canlı maç buldum, ${TARA.oneri.length||"hiçbirinden"} öneri ${TARA.oneri.length?"çıkardım":"çıkmadı"}.`:"Şu an bizim liglerde canlı maç yok."}
+ if(k==="veri"){if(!t)return"Bugünün verisini henüz toplamadım. Gece 01.07'den sonra başlarım.";const n=Object.keys(KAD).filter(x=>((S.kay||{})[x]||{}).ok).length;
+  return`${n} kaynağa baktım, bültende ${t.bulten} futbol maçı buldum. `+(t.futbol?`${t.futbol} tanesi bizim liglerde, ${t.aday} tanesi kupona aday.`:`Bizim liglerde bugün futbol yok${t.basket?`, ${t.basket} basket maçı var`:""}.`)}
+ if(k==="skor"){const F=(K.secim||{}).Futbol;return F?`Bugüne kadar ${F.n} futbol seçimini takip ettim, ${F.tutan} tanesi tuttu. Tahminlere göre ${say(F.beklenen)} tutmalıydı.`:"Henüz sonuçlanan seçim yok."}
+ if(k==="sef"){const y=S.yayin,o=oynanan();if(!y)return"Henüz kupon yayınlamadım.";return y.date===BUGUN?`Bugün ${y.coupons.length} kupon yayında. ${o.bitti?`${o.n} maçın ${o.bitti} tanesi bitti, ${o.tuttu} seçim tuttu.`:`${o.n} maçın hiçbiri henüz bitmedi.`}`:`Bugün yayında kupon yok. Son kuponlar ${tarih(y.date)} tarihinde çıktı.`}
+ if(!a)return"Henüz çalışmadım, ilk işim sabah 06.11'de.";
+ if(k==="arastirmaci"){const B=bloklar(),h=B.filter(b=>b.s.some(x=>/^Eksik/i.test(x)&&!bos(x)));if(!B.length)return p+"araştırdığım maç yok.";const w=h.filter(b=>/doğrulan/i.test(b.s.join(" "))).length;return`${p}${B.length} maçı araştırdım, ${h.length?`${h.length} tanesinde eksik oyuncu haberi buldum`:"eksik oyuncu haberi bulamadım"}.${w?` ${w} haberi doğrulayamadım.`:""}`}
+ if(k==="analizci"){const V=Object.values(Y.mac||{}),d=V.filter(x=>x.alt||x.yedek).length;return V.length?`${p}${V.length} seçimi tarttım, ${d?d+" tanesini değiştirdim":"değişiklik yapmadım"}.`:p+"tartacak seçim çıkmadı."}
+ const v=(Y.cikar||[]).length,n=Y.not||"";return`${p}${v?v+" maçı veto ettim":"veto etmedim"}. Kararım: ${/ara ver/i.test(n)?"ara ver":/\bpas\b/i.test(n)?"pas, bugünkü oranlar riske değmiyor":Y.risk?"kupon başına üst sınırlar içeride":"henüz yok"}.`}
+// Kapı levhası: sıra, görev, hangi tarafta
+const ODA={canli:"Dokununca canlı maç önerir",veri:"Maç, oran ve istatistik toplar",arastirmaci:"Sakat ve cezalı haberi arar",analizci:"En güçlü seçimleri belirler",risk:"Kasayı korur, zayıf kuponu veto eder",sef:"Ekibi yönetir, kuponu yayınlar",skor:"Sonuçları ve tutma karnesini yazar"};
+let MS={},KUR=null;
+const satir=([x,y])=>`<span><b>${e(x)}</b> ${e(y)}</span>`;
+const oda=(k,i)=>{const q=durum(k),L=MS[k].filter(x=>!["…","Dokun","!"].includes(x[0]));return`<button class="oda ${k==="canli"?"canli":i%2?"sol":"sag"} ${CAN.kim===k?"su":""}" data-k="${k}" aria-label="${M[k].ad}, ${ODA[k]}. ${e(soz(k))}"><span class="kapi ${q.d[0]}"><b>${M[k].ad}</b><i>${CAN.kim===k?surer[k]:ODA[k]}</i></span>${sahne(k,q.acik)}<span class="bilgi">${L.length?L.slice(0,3).map(satir).join(""):e(soz(k))}</span></button>`};
+function rakam(k){const L=MS[k].filter(x=>!["…","Dokun","!"].includes(x[0]));return`<p class="on" style="font-size:1rem">${e(soz(k))}</p>${L.length?`<div class="say">${L.map(([x,y])=>`<span><b>${e(x)}</b>${e(y)}</span>`).join("")}</div>`:""}`}
+function ciz(){const h=+saat(Date.now()).slice(0,2),o=document.getElementById("ofis");o.style.setProperty("--gokk",h>=8&&h<17?"#8cc4de":h>=17&&h<20||h>=6&&h<8?"#c9785c":"#1a2750");
+ for(const k in M)MS[k]=mesaj(k);
+ const led=CAN.kim?`Şu an ${M[CAN.kim].ad} çalışıyor`:S.yayin&&S.yayin.date===BUGUN?`Bugün ${S.yayin.coupons.length} kupon yayında`:S.gun&&!(S.gun.coupons||[]).length?"Bugün seçili liglerde kupon yok":"Sıradaki yayın 06.11";
+ const od=document.activeElement&&document.activeElement.dataset.k;
+ o.innerHTML=`<div class="tabela">${e(led)}</div><div class="odalar">${Object.keys(ODA).map(oda).join("")}<div class="kurye" id="kurye" aria-hidden="true"></div></div>`;if(od)o.querySelector(`[data-k=${od}]`).focus({preventScroll:true});
+ const n=S.kay||{},A=[],ek=(t,x)=>t&&A.push([t,x]);
+ for(const [a,b] of [["nesine_bulten",x=>`Nesine'den ${x.adet} maç alındı`],["iddaa_lab",x=>`iddaa·lab'dan ${x.adet} model tahmini alındı`],["iddaa_gecmis",x=>`${x.adet} maç için takım geçmişi alındı`],["nesine_skor",x=>x.adet?`${x.adet} maç sonucu geldi`:"Skorlar kontrol edildi, yeni sonuç yok"],["arsiv",x=>`Arşiv ${x.adet} maça ulaştı`],["football_analytics",x=>`Football Analytics'ten ${x.adet} maça ikinci görüş alındı`],["api_football",x=>`API-Football'dan ${x.adet} maçın eksik oyuncuları alındı`],["odds_api",x=>`Avrupa piyasasından ${x.adet} maçın oranı alındı`]]){const x=n[a];if(x&&!/bekliyor/.test(x.durum||""))x.ok?ek(x.basarili,b(x)):ek(x.denendi,`${a.replace("_"," ")} alınamadı: ${x.durum}`)}
+ if(S.ajan)ek(S.ajan.zaman,S.ajan.prova?"Üç ajan prova yaptı":"Üç ajan işini bitirdi");
+ A.sort((x,y)=>new Date(y[0])-new Date(x[0]));document.getElementById("akt").innerHTML=A.map(([t,x])=>`<li><time>${gunu(t)===BUGUN?saat(t):e(tarih(gunu(t)))}</time><span>${e(x)}</span></li>`).join("")||"<li><span></span><span>Henüz kayıt yok.</span></li>";kurye()}
+// Koridordaki kâğıt: kupon şu an kimin kapısında
+function kurye(){const k=CAN.kim||(S.yayin&&S.yayin.date===BUGUN?"sef":S.ajan&&!S.ajan.prova&&S.ajan.gun===BUGUN?"risk":"veri"),x=document.getElementById("kurye"),b=document.querySelector(`.oda[data-k=${k}]`),v=document.querySelector(".oda[data-k=veri]");x.style.top=(KUR==null?v.offsetTop+18:KUR)+"px";x.getBoundingClientRect();KUR=b.offsetTop+18;x.style.top=KUR+"px"}
+addEventListener("resize",()=>{if(document.getElementById("kurye"))kurye()});
+// Anlık durum: GitHub'ın herkese açık iş kaydı ve ajanların bıraktığı durum dosyası. Saatte 60 istek sınırı var.
+const GH="https://api.github.com/repos/yusufbas34/kupon/";
+async function gh(u,h){const r=await fetch(GH+u,{cache:"no-store",headers:h||{}});if(!r.ok)throw r.status;return r.json()}
+async function kontrol(elle){const an=document.getElementById("an"),b=document.getElementById("kontrol");b.disabled=true;const once=CAN.kim;let yazi,alt="";
+ try{const R=(await gh("actions/workflows/kupon.yml/runs?branch=main&per_page=5")).workflow_runs||[],c=R.find(x=>x.status==="in_progress"),q=R.find(x=>["queued","pending","waiting"].includes(x.status)),s=R.find(x=>x.status==="completed");let kim=null;
+  if(c){const J=(await gh(`actions/runs/${c.id}/jobs`)).jobs||[],a=J.flatMap(x=>x.steps||[]).find(x=>x.status==="in_progress");kim=a&&/sonuc/.test(a.name)?"skor":"veri"}
+  const h=saat(Date.now());if(!kim&&(elle||(h>"06:05"&&h<"07:00")))try{const x=await gh("contents/data/auto/durum.json?ref=main",{Accept:"application/vnd.github.raw+json"});if(x.ajan!=="bitti"&&Date.now()-new Date(x.zaman)<12e5)kim=x.ajan}catch(x){if(x!==404)throw x}
+  CAN={kim};yazi=kim?`<b class="ok">${M[kim].ad} çalışıyor</b><br>${surer[kim]}`:q?"<b>Bir iş sırada bekliyor</b>":"<b>Şu an çalışan yok</b><br>Ekip sıradaki işi bekliyor.";
+  if(s)alt=`Son robot turu ${zaman(s.updated_at)}, ${s.conclusion==="success"?"sorunsuz bitti":"hata verdi"}. `;alt+="Kontrol: "+saat(Date.now())}
+ catch(x){CAN={};yazi="<b>Durum alınamadı</b>";alt=x===403||x===429?"GitHub'ın saatlik sorgu sınırı doldu, biraz sonra dene.":"Bağlantıyı kontrol edip yeniden dene."}
+ an.innerHTML=yazi;document.getElementById("ans").textContent=alt;b.disabled=false;if(once!==CAN.kim){if(once&&!CAN.kim)await yukle();ciz()}}
+document.getElementById("kontrol").onclick=()=>kontrol(true);
+setInterval(()=>{if(!document.hidden)kontrol()},12e4);
+// ---- Canlı maç ajanı: yalnızca dokununca çalışır, iddaa.com'un herkese açık canlı verisini okur ----
+const LIGLER=/^(Türkiye (Süper Lig|1\. Lig)|İngiltere (Premier Lig|Championship)|İspanya La Liga|İtalya Serie A|Almanya (2\. )?Bundesliga|Fransa Ligue [12]|Portekiz Premier Lig|Belçika Pro Lig|Hollanda Eredivisie|İskoçya (Premiership|Premier Ligi)|Danimarka Süper Lig|İsveç Allsvenskan|Suudi Arabistan Pro Lig|UEFA (Şampiyonlar|Avrupa|Avrupa Konferans|Konferans) Ligi)( Elemeleri)?(,|$)/;
+const ID="https://sportsbookv2.iddaa.com/sportsbook/";
+async function idd(u){const r=await fetch(ID+u,{cache:"no-store"});if(!r.ok)throw r.status;const d=await r.json();if(!d.isSuccess)throw d.message;return d.data}
+const pois=(k,l)=>{let p=Math.exp(-l);for(let i=1;i<=k;i++)p*=l/i;return p};
+// Kalan dakikaya göre skor dağılımı
+function dagilim(h,a,lh,la,dk){const f=Math.max(0,(94-dk)/94),D=[];for(let i=0;i<9;i++)for(let j=0;j<9;j++)D.push([h+i,a+j,pois(i,lh*f)*pois(j,la*f)]);return D}
+const PZ={4:["1","0","2"],14:["Alt","Üst"],203:["Alt","Üst"],207:["Alt","Üst"],131:["Var","Yok"]};
+function tutar(st,c,n,h,a){return st===4?(n==="1"?h>a:n==="0"?h===a:h<a):st===131?(h>0&&a>0)===(n==="Var"):((st===14?h+a:st===203?h:a)>c)===(n==="Üst")}
+const adi=(st,c,n)=>st===4?{1:"MS 1",0:"MS X",2:"MS 2"}[n]:st===131?"KG "+n:({14:"",203:"Ev ",207:"Dep "}[st])+say(c)+" "+n;
+function dakika(s){const g=s.s===2||s.s===3?Math.max(0,(Date.now()-s.t)/6e4):0;return Math.min(s.s===2?45:s.s===3?90:45,Math.floor(s.min+g))}
+function oner(e,lam){const s=e.sc,dk=dakika(s),h=s.ht.r,a=s.at.r,kir=(s.ht.rc||0)+(s.at.rc||0);if(dk>85)return{neden:"son dakikalar"};
+ const D=lam&&!kir?dagilim(h,a,lam[0],lam[1],dk):null,A=[];
+ for(const m of e.m||[]){const N=PZ[m.st];if(!N||m.s!==1)continue;const O=N.map(n=>(m.o||[]).find(o=>o.n===n));if(O.some(o=>!o||!(o.odd>1)))continue;
+  const c=m.sov==null?0:parseFloat(m.sov);if(m.st!==4&&m.st!==131&&(isNaN(c)||c%1!==.5))continue;
+  const T=O.reduce((x,o)=>x+1/o.odd,0);O.forEach(o=>{const pm=100/o.odd/T,pl=D?100*D.reduce((x,[i,j,p])=>x+(tutar(m.st,c,o.n,i,j)?p:0),0):null,pr=Math.floor(pl==null?pm-1:(pm+pl)/2);if(pr>=60&&o.odd>=1.1)A.push({p:adi(m.st,c,o.n),o:o.odd,pm,pl,pr,pay:100*(T-1)/T})})}
+ A.sort((x,y)=>(x.pr>=70)-(y.pr>=70)||y.pr*y.o-x.pr*x.o);return A[0]?{s:A[0],kir}:{neden:"kurala uyan seçim yok"}}
+async function tara(){const [L,C]=await Promise.all([idd("events?st=1&type=1&version=0"),idd("competitions")]),lig=Object.fromEntries(C.map(c=>[c.i,c.n])),g=Object.fromEntries(((S.gun||{}).maclar||[]).map(m=>[m.c,m]));
+ const oyn=L.events.filter(e=>{const s=(L.sc||{})[e.i];return s&&[2,3,4].includes(s.s)}),biz=oyn.filter(e=>g[e.i]||LIGLER.test(lig[e.ci]||"")),bak=biz.slice(0,12);
+ const Y=await Promise.all(bak.map(e=>idd("event/"+e.i).then(x=>({...x,sc:x.sc||L.sc[e.i]})).catch(()=>null)));
+ const R=Y.map((e,i)=>({ad:`${bak[i].hn} – ${bak[i].an}`,kod:bak[i].i,lig:lig[bak[i].ci]||"",e,...(e?oner(e,(g[bak[i].i]||{}).bek):{neden:"oranlar alınamadı"})}));
+ return{t:Date.now(),canli:biz.length,diger:oyn.length-biz.length,oneri:R.filter(x=>x.s).sort((x,y)=>y.s.pr*y.s.o-x.s.pr*x.s.o).slice(0,5),R}}
+function canliHtml(){const T=TARA;if(!T)return"";if(T.hata)return`<p class="uyari">iddaa.com canlı verisi alınamadı. Biraz sonra yeniden dene.</p>`;
+ const sk=x=>{const s=x.e.sc;return`${s.ht.r}-${s.at.r}, ${s.s===4?"devre arası":"yaklaşık "+dakika(s)+". dakika"}`},kup=x=>{const i=S.yayin&&S.yayin.date===BUGUN&&S.yayin.coupons.flatMap(c=>c.items).find(i=>+i.code===x.kod);return i?`<p>Bugünkü kuponumuzda: <b>${e(i.p)}</b></p>`:""};
+ let h=`<p class="soft">Tarama ${saat(T.t)}. Oranlar saniyeler içinde değişir.</p>`;
+ if(!T.canli){const s=saat(T.t),n=((S.gun||{}).maclar||[]).filter(m=>m.t.replace(".",":")>s)[0];return h+`<p class="on">Şu an seçili liglerimizde canlı maç yok.</p><p>${T.diger?`Diğer liglerde ${T.diger} canlı maç var, onlara bakmıyorum. `:""}${n?`Bugün sıradaki maç ${e(n.t.replace(":","."))} ${e(n.m)}.`:"Bugün bizim liglerde maç kalmadı ya da hiç yok."}</p>`}
+ h+=T.oneri.length?T.oneri.map(x=>{const s=x.s,q=(s.pr/100*s.o-1)/(s.o-1)/4,bb=100/s.o,c=x.e.sc;return`<div class="k"><b>${e(x.ad)}</b><p class="soft">${e(x.lig)} · ${sk(x)} · korner ${c.ht.co}-${c.at.co} · sarı ${c.ht.yc}-${c.at.yc}</p><p class="on">${e(s.p)} · ${say(s.o.toFixed(2))} · güven %${s.pr}</p><p>${q>=.001?`Risk: en çok kasanın %${say(Math.min(100*q,1).toFixed(1))}'i.`:`Risk: <b>pas</b>. Bu oranda başa baş için güvenin %${say(bb.toFixed(1))} olması gerekir.`}</p><p class="soft">Piyasa %${say(s.pm.toFixed(1))}, ${s.pl==null?(x.kir?"kırmızı kart olduğu için model kullanılmadı":"bu maç için model yok"):"model %"+say(s.pl.toFixed(1))}. Sitenin oranlara koyduğu pay %${say(s.pay.toFixed(0))}. MBS ${x.e.mbc}.</p>${kup(x)}</div>`}).join(""):`<p class="on">${T.canli} canlı maç var ama kurala uyan öneri yok.</p>`;
+ const d=T.R.filter(x=>!T.oneri.includes(x));if(d.length)h+=`<h3>Öneri çıkmayan maçlar</h3><ul>${d.map(x=>`<li>${e(x.ad)}${x.e?" ("+sk(x)+")":""}: ${e(x.neden||"ilk 5'e girmedi")}</li>`).join("")}</ul>`;return h}
+async function canliAc(){const b=document.getElementById("tara"),y=document.getElementById("canli-son");b.disabled=true;b.textContent="Bakılıyor…";try{TARA=await tara()}catch(x){TARA={t:Date.now(),hata:1}}
+ if(y.isConnected){y.innerHTML=canliHtml();b.disabled=false;b.textContent="Yeniden bak";const u=document.querySelector("#di .du"),q=durum("canli");u.className="du "+q.d[0];u.textContent=q.d[1]}ciz()}
+function oynat(a){document.getElementById("yer").classList.toggle("oynat",a);const b=document.getElementById("dur");b.setAttribute("aria-pressed",!a);b.textContent=a?"Hareketi durdur":"Hareketi başlat"}
+document.getElementById("dur").onclick=()=>oynat(!document.getElementById("yer").classList.contains("oynat"));
+const git=()=>ac(location.hash.slice(1)),kapa=()=>{if(location.hash)history.replaceState(null,"",location.pathname+location.search);document.getElementById("d").close()};
+document.getElementById("ofis").onclick=x=>{const b=x.target.closest("[data-k]");if(b)location.hash=b.dataset.k};
+document.getElementById("kapat").onclick=kapa;document.getElementById("d").addEventListener("cancel",x=>{x.preventDefault();kapa()});document.getElementById("d").onclick=x=>{if(x.target.id==="d")kapa()};
+addEventListener("hashchange",git);
+async function yukle(){const [kay,karne,sonuc,ajan,gun,ix]=await Promise.all(["kaynaklar","karne","sonuc","ajan",BUGUN].map(x=>j(`data/auto/${x}.json`)).concat(j("data/index.json")));
+ const son=((ix||{}).dates||[]).slice().sort().pop();S={kay,karne,sonuc,ajan,gun,yayin:son&&await j(`data/${son}.json`)}}
+(async()=>{await yukle();ciz();oynat(!matchMedia("(prefers-reduced-motion:reduce)").matches);git();kontrol(true)})();
+</script></body></html>
