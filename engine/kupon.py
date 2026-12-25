@@ -30,8 +30,13 @@ sayi = lambda s: float(str(s).replace(",", "."))
 # Yusuf'un seçtiği ligler (25.12.2026). Nesine adı baştan eşleşir; ", Şampiyonluk Turu" gibi ekler sayılır.
 LIG = {1: r"Türkiye (Süper Ligi?|1\. Lig)|İngiltere (Premier Lig|Championship)|İspanya La Liga|İtalya Serie A|Almanya (Bundesliga( 2)?|2\. Bundesliga)|"
           r"Fransa Ligue [12]|Portekiz (Premier Lig|Liga Portugal)|Belçika Pro Lig|Hollanda Eredivisie|İskoçya Premiership|Danimarka S[uü]per ?[Ll]ig[ai]?|İsveç Allsvenskan|"
-          r"Suudi Arabistan Pro Lig|UEFA (Şampiyonlar|Şamp\.|Avrupa|Konferans) Ligi",
-       2: r"NBA|EuroLeague|EuroCup|(FIBA )?(Basketbol )?Şampiyonlar Ligi|FIBA (Avrupa|Europe)[^,]*"}
+          r"Suudi Arabistan Pro Lig|UEFA (Şampiyonlar|Şamp\.|Avrupa|Konferans) Ligi|"
+          r"Brezilya S[eé]rie? A|Arjantin (Liga Profesional|Profesyonel Lig[ai]?|Premier Lig[ai]?|S[uü]per ?[Ll]ig[ai]?|Primera( Division)?|Ligi)|((ABD|Amerika) )?(MLS|Major League Soccer)( Ligi)?",
+       2: r"NBA|((ABD|Amerika) )?WNBA|Euro[Ll]eague|Euro[Cc]up|(FIBA )?(Basketbol )?Şampiyonlar Ligi|FIBA (Avrupa|Europe)[^,]*|"
+          r"Türkiye (Sigorta )?(Erkekler )?Basketbol Süper Ligi|İspanya (Basketbol Ligi|(Liga )?ACB|Liga Endesa)|İtalya (Basketbol Ligi|(Lega )?Serie A)|Fransa (Basketbol Ligi|Pro A|(Betclic )?[EÉ]lite)|"
+          r"Yunanistan (Basketbol Ligi|A1)|ABA Lig[ai]|Almanya (Basketbol Ligi|BBL|Basketbol Bundesliga)|Litvanya (Basketbol Ligi|LKL)( LKL)?|İsrail (Basketbol (Süper )?Ligi|Süper Ligi|Winner Lig[ai]?)|"
+          r"Avustralya (Basketbol Ligi|NBL)|Çin (CBA|Basketbol Ligi)( CBA)?|Japonya (B\. ?Ligi?|Basketbol Ligi)"}
+YAKIN = r"Brezilya|Arjantin|ABD|Amerika|MLS|WNBA|Litvanya|İsrail|FIBA"      # bültende henüz adını görmediğimiz liglerin ülkeleri; eşleşmeyen ad kayda geçer
 def lig_uygun(e): return bool(re.match(rf"({LIG[e['GT']]})\s*(\(Basketbol\)\s*)?(,|$)", e["_l"])) and not re.search("Kadın|Genç|U19|U21", e["_l"])
 
 def oku(yol, yoksa=None):
@@ -357,6 +362,8 @@ def sabah():
     if ev is None: sys.exit("Nesine bülteni alınamadı; taslak değiştirilmedi.")
     ev = [e for e in ev if t < e["_t"] < son]; L = lab(); its = []; elenen = {"pr düşük": 0, "MBS": 0}
     fut = [e for e in ev if e["GT"] == 1]; arsiv_kuyruk(fut); A = arsiv_oku()
+    yakin = sorted({e["_l"] for e in ev if e["GT"] in LIG and re.search(YAKIN, e["_l"]) and not lig_uygun(e)})
+    if yakin: print("listeye uymayan lig adları:", "; ".join(yakin))
     ev = [e for e in ev if lig_uygun(e)]; tum = len(fut); fut = [e for e in ev if e["GT"] == 1]
     M = []; X = {e["C"]: lab_bul(e, L) for e in fut}
     sira = sorted(((min(s["mbs"] for s in S) > KURAL["mac"], -S[0]["pr"], e["C"], e) for e in fut if (S := secenekler(e, X[e["C"]])) and S[0]["pr"] >= 60), key=lambda q: q[:3])

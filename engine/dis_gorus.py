@@ -20,7 +20,9 @@ LIG = [("Türkiye Süper", "super-lig", "soccer_turkey_super_league"), ("İngilt
        ("Danimarka", "superligaen", "soccer_denmark_superliga"), ("İsveç", None, "soccer_sweden_allsvenskan"),
        ("Suudi", None, "soccer_saudi_arabia_pro_league"), ("UEFA Şamp", "champions-league", "soccer_uefa_champs_league"),
        ("UEFA Avrupa Konferans", "conference-league", "soccer_uefa_europa_conference_league"), ("UEFA Konferans", "conference-league", "soccer_uefa_europa_conference_league"),
-       ("UEFA Avrupa", "europa-league", "soccer_uefa_europa_league"), ("NBA", None, "basketball_nba"), ("EuroLeague", None, "basketball_euroleague")]
+       ("UEFA Avrupa", "europa-league", "soccer_uefa_europa_league"), ("NBA", None, "basketball_nba"), ("EuroLeague", None, "basketball_euroleague"), ("Euroleague", None, "basketball_euroleague"),
+       ("Brezilya", "brasileirao", "soccer_brazil_campeonato"), ("Arjantin", None, "soccer_argentina_primera_division"), ("MLS", None, "soccer_usa_mls"), ("ABD MLS", None, "soccer_usa_mls"), ("Amerika MLS", None, "soccer_usa_mls"),
+       ("WNBA", None, "basketball_wnba"), ("ABD WNBA", None, "basketball_wnba"), ("Avustralya Basketbol", None, "basketball_nbl"), ("Avustralya NBL", None, "basketball_nbl")]
 def lig(ad): return next((x[1:] for x in LIG if ad.startswith(x[0])), (None, None))
 
 # ---------- takım adı eşleme ----------

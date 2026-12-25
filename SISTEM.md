@@ -23,7 +23,7 @@ Sayfalar: `index.html` ajan ofisi (ilk sayfa), `kuponlar.html` kuponlar ve oylar
 Football Analytics (açık veri, CC BY 4.0) ve The Odds API (GitHub Secrets: `ODDS_API_KEY`). API-Football (`API_FOOTBALL_KEY`) eksik oyuncuları verir; yüzdeye girmez, özette `eksik` satırında durur. Günde bir kez okunur, `data/auto/dis.json` içinde durur. Güveni düşürebilir, yükseltemez.
 
 ## Ligler
-Yalnızca `engine/kupon.py` içindeki `LIG` listesi: Türkiye Süper Lig ve 1. Lig; İngiltere Premier Lig ve Championship; La Liga, Serie A, Bundesliga, 2. Bundesliga, Ligue 1, Ligue 2; Portekiz, Belçika, Hollanda, İskoçya Premiership, Danimarka, İsveç, Suudi Arabistan; UEFA'nın üç kupası. Basket: NBA, EuroLeague, EuroCup, FIBA kupaları. Uygun maç yoksa o gün kupon olmaz; başka ligden doldurulmaz.
+Yalnızca `engine/kupon.py` içindeki `LIG` listesi: Türkiye Süper Lig ve 1. Lig; İngiltere Premier Lig ve Championship; La Liga, Serie A, Bundesliga, 2. Bundesliga, Ligue 1, Ligue 2; Portekiz, Belçika, Hollanda, İskoçya Premiership, Danimarka, İsveç, Suudi Arabistan; Brezilya Serie A, Arjantin, MLS; UEFA'nın üç kupası. Basket: NBA, WNBA, EuroLeague, EuroCup, FIBA kupaları (BCL), Türkiye, İspanya, İtalya, Fransa, Yunanistan, Almanya, ABA, Litvanya, İsrail, Avustralya NBL, Çin CBA, Japonya B.Lig. Brezilya, Arjantin, MLS, WNBA, Litvanya ve İsrail'in Nesine'deki yazılışı henüz görülmedi; uymayan ad `sabah` kaydında "listeye uymayan lig adları" diye çıkar. Uygun maç yoksa o gün kupon olmaz; başka ligden doldurulmaz.
 
 ## Üç ajan (`.claude/agents/`)
 | Sıra | Ajan | Girdi → çıktı |

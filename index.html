@@ -272,7 +272,7 @@ async function kontrol(elle){const an=document.getElementById("an"),b=document.g
 document.getElementById("kontrol").onclick=()=>kontrol(true);
 setInterval(()=>{if(!document.hidden)kontrol()},12e4);
 // ---- Canlı maç ajanı: yalnızca dokununca çalışır, iddaa.com'un herkese açık canlı verisini okur ----
-const LIGLER=/^(Türkiye (Süper Lig|1\. Lig)|İngiltere (Premier Lig|Championship)|İspanya La Liga|İtalya Serie A|Almanya (2\. )?Bundesliga|Fransa Ligue [12]|Portekiz Premier Lig|Belçika Pro Lig|Hollanda Eredivisie|İskoçya (Premiership|Premier Ligi)|Danimarka Süper Lig|İsveç Allsvenskan|Suudi Arabistan Pro Lig|UEFA (Şampiyonlar|Avrupa|Avrupa Konferans|Konferans) Ligi)( Elemeleri)?(,|$)/;
+const LIGLER=/^(Türkiye (Süper Lig|1\. Lig)|İngiltere (Premier Lig|Championship)|İspanya La Liga|İtalya Serie A|Almanya (2\. )?Bundesliga|Fransa Ligue [12]|Portekiz Premier Lig|Belçika Pro Lig|Hollanda Eredivisie|İskoçya (Premiership|Premier Ligi)|Danimarka Süper Lig|İsveç Allsvenskan|Suudi Arabistan Pro Lig|Brezilya Serie A|Arjantin (Liga Profesional|Premier Lig|Süper Lig|Primera Division)|((ABD|Amerika) )?MLS|UEFA (Şampiyonlar|Avrupa|Avrupa Konferans|Konferans) Ligi)( Elemeleri)?(,|$)/;
 const ID="https://sportsbookv2.iddaa.com/sportsbook/";
 async function idd(u){const r=await fetch(ID+u,{cache:"no-store"});if(!r.ok)throw r.status;const d=await r.json();if(!d.isSuccess)throw d.message;return d.data}
 const pois=(k,l)=>{let p=Math.exp(-l);for(let i=1;i<=k;i++)p*=l/i;return p};
