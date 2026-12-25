@@ -1,32 +1,64 @@
 #!/usr/bin/env python3
-"""Maç nöbetçisi: yayındaki kupon maçları bitince sonucu birkaç dakika içinde sonuc.json'a işler (takip.yml).
-GitHub zamanlamaları saatlerce geciktiği için tek tek zamanlama yerine maçın bitişini bekler."""
-import datetime as dt, os, subprocess, sys, time
+"""Maç nöbetçisi: yayındaki kupon maçlarına kendi saatlerine göre iki kez bakar (takip.yml).
+  devre arası  ilk yarı skoru ve ilk yarı kornerleri -> devre.json; "İY" seçimleri burada sonuçlanır
+  maç bitişi   sonuç -> sonuc.json
+Maç o an hâlâ sürüyorsa (uzatma, geç başlama) kısa aralıkla yeniden bakar; arada hiçbir siteye istek atmaz.
+GitHub zamanlamaları saatlerce geciktiği için tek tek zamanlama yerine maçın saatini bekler."""
+import datetime as dt, json, os, subprocess, sys, time, urllib.request
 import kupon as K
 
-SURE = {1: 108, 2: 125}      # başlamadan bitişe en erken dakika (futbol, basketbol)
-ARA, OMUR, ERKEN, VAZGEC = 240, 5.3 * 3600, 3 * 3600, 5 * 3600
+# Başlama saatinden sonra kaçıncı dakikada bakılacağı: (devre arası, bitiş)
+SAAT = {"futbol": (50, 111), "basket": (52, 118), "nba": (68, 142)}
+TEKRAR, OMUR, TAZELE, VAZGEC = 5, 5.3 * 3600, 1800, 5 * 3600      # dakika; saniye
+DEVRE = os.path.join(K.AUTO, "devre.json")
+U_CANLI = "https://sportsbookv2.iddaa.com/sportsbook/events?st=1&type=1&version=0"
 
-def bekleyen(simdi):
-    """[(kod, en erken bitiş)]: sonucu yazılmamış, başlayalı 5 saati geçmemiş yayındaki maçlar"""
-    S = K.oku(os.path.join(K.AUTO, "sonuc.json"), {}); R = []
+def tur(c, i): return "futbol" if c.get("sport") != "basketbol" else "nba" if "NBA" in i.get("l", "") else "basket"
+
+def isler(simdi):
+    """[(saat, "devre" | "bitis", kod)]: yayındaki, sonucu yazılmamış maçların bakılacak saatleri"""
+    S = K.oku(os.path.join(K.AUTO, "sonuc.json"), {}); DV = K.oku(DEVRE, {}); R = set()
     for g in (simdi.date() - dt.timedelta(days=1), simdi.date()):
         for c in K.oku(os.path.join(K.VERI, f"{g}.json"), {}).get("coupons", []):
             for i in c["items"]:
                 if not i.get("code") or i.get("res", "pending") != "pending" or f"{i['code']}|{i['p']}" in S.get(str(g), {}): continue
-                s, d = map(int, i["t"].replace(".", ":").split(":"))
-                bas = dt.datetime.combine(g + dt.timedelta(days=s < 7), dt.time(s, d), simdi.tzinfo)
-                if (simdi - bas).total_seconds() < VAZGEC: R.append((int(i["code"]), bas + dt.timedelta(minutes=SURE[2 if c.get("sport") == "basketbol" else 1])))
+                s, d = map(int, i["t"].replace(".", ":").split(":")); y, b = SAAT[tur(c, i)]
+                bas = dt.datetime.combine(g + dt.timedelta(days=s < 7), dt.time(s, d), simdi.tzinfo); dk = lambda n: bas + dt.timedelta(minutes=n)
+                if (simdi - bas).total_seconds() >= VAZGEC: continue
+                if str(i["code"]) not in DV and simdi < dk(b): R.add((dk(y), "devre", int(i["code"])))
+                R.add((dk(b), "bitis", int(i["code"])))
+    return sorted(R)
+
+def devre_al(kodlar):
+    """İlk yarısı biten maçlar: {kod: {"iy": [ev, dep], "korner": [ev, dep] ya da yok}}. Korneri Nesine yalnızca devre arasında ilk yarı sayısı olarak verir;
+    ikinci yarı başladıysa iddaa.com'un ayrı tuttuğu ilk yarı korneri (hco) kullanılır. İkisi de yoksa boş kalır, tahmin edilmez."""
+    b = K.cek("nesine_skor", K.U_SKOR, K.NESINE, kodlar); R = {}; canli = None
+    for d in json.loads(b).get("d") or [] if b else []:
+        E = {s["T"]: [s["H"], s["A"]] for s in d.get("ES") or []}
+        if 2 not in E: continue      # ilk yarı sürüyor
+        z = R[str(d["C"])] = dict(iy=E[2], zaman=K.simdi().isoformat(timespec="minutes"))
+        if d.get("BTIP") == 2: continue
+        k = next(([int(s["H"]), int(s["A"])] for s in d.get("SE") or [] if s["ET"] == 1), None)
+        if not str(d.get("ST", "")).upper().startswith("D.A"):
+            k = None
+            if canli is None:
+                x = K.cek("iddaa_canli", U_CANLI); canli = ((json.loads(x).get("data") or {}).get("sc") or {}) if x else {}
+            q = canli.get(str(d["C"])) or {}; h, a = q.get("ht") or {}, q.get("at") or {}
+            if None not in (h.get("hco"), a.get("hco")): k = [h["hco"], a["hco"]]
+        if k: z["korner"] = k
     return R
 
 def git(*a): return subprocess.run(["git", *a], capture_output=True, text=True)
 
-def isle():
+def tazele(): git("fetch", "-q", "origin", "main"); git("reset", "-q", "--hard", "origin/main")
+
+def isle(yeni):
     """En güncel depo üstünde sonuçları yeniden hesaplar; başkası araya girerse baştan dener."""
     for _ in range(4):
-        git("fetch", "-q", "origin", "main"); git("reset", "-q", "--hard", "origin/main")
+        tazele()
+        if yeni: D = K.oku(DEVRE, {}) | yeni; K.yaz(DEVRE, {k: D[k] for k in list(D)[-60:]})
         K.sonuc(); K.karne()
-        git("add", "data/auto/sonuc.json", "data/auto/karne.json", "data/auto/kaynaklar.json")
+        git("add", "data/auto/sonuc.json", "data/auto/karne.json", "data/auto/kaynaklar.json", "data/auto/devre.json")
         git("commit", "-qm", f"Maç sonucu {K.simdi():%Y-%m-%d %H.%M}")
         p = git("push", "-q", "origin", "HEAD:main")
         if p.returncode == 0: return True
@@ -34,16 +66,22 @@ def isle():
     return False
 
 def nobet():
-    son = time.time() + OMUR
+    son = time.time() + OMUR; ERT = {}      # ertelenen iş -> yeniden bakılacak saat
     while True:
-        an = K.simdi(); B = bekleyen(an)
+        tazele(); an = K.simdi(); B = sorted((max(s, ERT.get((t, k), s)), t, k) for s, t, k in isler(an))
         if not B: print("bekleyen maç yok"); return False
-        kalan = (min(b for _, b in B) - an).total_seconds()
-        if kalan > ERKEN: print("sıradaki maçın bitmesine çok var"); return False
-        if time.time() + max(kalan, 0) > son: return True      # süre doldu, yeni nöbetçi devralır
-        if kalan > 0: print(f"{kalan/60:.0f} dakika bekleniyor", flush=True); time.sleep(kalan); continue
-        if K.skor_al(sorted({k for k, b in B if b <= an})): isle()
-        git("checkout", "-q", "--", "data"); time.sleep(ARA)
+        simdiki = [(t, k) for s, t, k in B if s <= an]
+        if simdiki:
+            dv = sorted({k for t, k in simdiki if t == "devre"}); bt = sorted({k for t, k in simdiki if t == "bitis"})
+            yeni = devre_al(dv) if dv else {}; bitti = K.skor_al(bt) if bt else {}
+            print(f"{an:%H.%M} devre arası: {len(yeni)}/{len(dv)}, bitiş: {len(bitti)}/{len(bt)}", flush=True)
+            if yeni or bitti: isle(yeni)
+            for t, k in simdiki: ERT[t, k] = K.simdi() + dt.timedelta(minutes=TEKRAR)
+            continue
+        kalan = (B[0][0] - an).total_seconds(); omur = son - time.time()
+        if omur <= 0: return True      # süre doldu, yeni nöbetçi devralır
+        print(f"sıradaki bakış {B[0][0]:%d.%m %H.%M}, {'devre arası' if B[0][1] == 'devre' else 'maç bitişi'}", flush=True)
+        time.sleep(max(1, min(kalan, omur, TAZELE)))      # yarım saatte bir yalnızca depoyu tazeler: yeni kupon çıktıysa görür
 
 if __name__ == "__main__":
     if not os.environ.get("GITHUB_ACTIONS"): sys.exit("yalnızca GitHub Actions'ta çalışır (depoyu origin/main'e sıfırlar)")

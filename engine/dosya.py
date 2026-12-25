@@ -47,7 +47,7 @@ def kadro(kod):
 
 def oranlar(e):
     """{seçim adı: [oran, payı ayıklanmış %]}"""
-    if e["GT"] == 1: return {s["p"]: [s["o"], s["pm"]] for s in K.secenekler(e, None)}
+    if e["GT"] == 1: return {s["p"]: [s["o"], s["pm"]] for s in K.secenekler(e, None, kor=K.KOR_ORAN)}
     O = {}
     for m in e["MA"]:
         if m["MTID"] in (142, 144, 149, 150, 151) and len(m["OCA"]) == 2:

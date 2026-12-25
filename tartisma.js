@@ -4,6 +4,7 @@ const sy=x=>x==null?null:parseFloat(String(x).replace(",",".")),kac=(a,b)=>b?Mat
  gunFark=(a,b)=>Math.round((new Date(b.slice(0,10)+"T12:00")-new Date(a.slice(0,10)+"T12:00"))/864e5);
 // Seçim -> (ev sahibi, deplasman, iy ev, iy dep) skorunda tutar mı; tanımıyorsa null. engine/kupon.py sonucla() ile aynı kurallar
 function tutKural(p){let m;const u=(n,c,y)=>(n>c)===(y==="Üst");
+ if(m=p.match(/^İY Korner (\d+,5) (Alt|Üst)/))return(h,a,ih,ia,k)=>k?u(k[0]+k[1],sy(m[1]),m[2]):null; // geçmiş maç listesinde korner yok: null döner
  if(m=p.match(/^Hnd \(([+-]?\d+(?:,\d)?)\) ([12])/)){const c=sy(m[1]);return(h,a)=>(h+c-a>0)===(m[2]==="1")}
  if(p.startsWith("İY ")){const f=tutKural(p.slice(3));return f&&((h,a,ih,ia)=>ih==null||ia==null?null:f(ih,ia))}
  if(m=p.match(/^(?:MS|ÇŞ) ([12X](?:-[12X])?)(?= |$)/)){const k=m[1].split("-");return(h,a)=>k.includes(h>a?"1":a>h?"2":"X")}

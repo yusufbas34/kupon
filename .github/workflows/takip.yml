@@ -3,13 +3,13 @@ on:
   workflow_dispatch:   # kupon.yml ve oran.yml her turda uyandırır; bekleyen maç yoksa hemen kapanır
   push:
     branches: [main]
-    paths: ['data/20*.json', 'engine/takip.py', '.github/workflows/takip.yml']
+    paths: ['data/20*.json', 'engine/takip.py', 'engine/kupon.py', '.github/workflows/takip.yml']
   schedule:
     - cron: '52 * * * *'
 permissions:
   contents: write
   actions: write
-concurrency: mac-nobeti
+concurrency: {group: mac-nobeti, cancel-in-progress: true}   # yeni kupon ya da yeni kod gelince nöbet baştan kurulur; durum depodan okunur, iş kaybolmaz
 jobs:
   nobet:
     runs-on: ubuntu-latest

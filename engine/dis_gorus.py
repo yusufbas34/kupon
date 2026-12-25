@@ -6,8 +6,8 @@ import csv, datetime as dt, io, json, math, os, re, unicodedata
 from collections import defaultdict
 
 U_FA = "https://footballanalytics.pro/data/all.csv"          # CC BY 4.0, "may be fetched by scripts"
-U_ODDS = "https://api.the-odds-api.com/v4/sports/{}/odds?regions=eu&markets=h2h,totals&oddsFormat=decimal&apiKey={}"
-ODDS_LIG = 8     # günde en çok 8 lig x 2 kredi = 16; ücretsiz plan ayda 500
+U_ODDS = "https://api.the-odds-api.com/v4/sports/{}/odds?regions=eu&markets={}&oddsFormat=decimal&apiKey={}"
+ODDS_KREDI = 16     # günlük tavan; futbol ligi 2 kredi (MS, toplam gol), basket ligi 3 (artı handikap); ücretsiz plan ayda 500
 
 # Nesine lig adının başı -> (Football Analytics dosyası, The Odds API anahtarı)
 LIG = [("Türkiye Süper", "super-lig", "soccer_turkey_super_league"), ("İngiltere Premier", "premier-league", "soccer_epl"),
@@ -88,9 +88,11 @@ def odds(cek, fut, gun):
     N = defaultdict(list)
     for e in fut:
         if lig(e["_l"])[1]: N[lig(e["_l"])[1]].append(e)
-    O = {}; oldu = not N
-    for s, E in sorted(N.items(), key=lambda q: -len(q[1]))[:ODDS_LIG]:
-        b = cek("odds_api", U_ODDS.format(s, K))
+    O = {}; oldu = not N; kredi = ODDS_KREDI
+    for s, E in sorted(N.items(), key=lambda q: -len(q[1])):
+        pz = "h2h,totals,spreads" if s.startswith("basketball") else "h2h,totals"; kredi -= pz.count(",") + 1
+        if kredi < 0: break
+        b = cek("odds_api", U_ODDS.format(s, pz, K))
         if b is None: break
         oldu = True; M = json.loads(b)
         for e in E:
@@ -107,6 +109,9 @@ def odds(cek, fut, gun):
                     for o in c:
                         if q["key"] == "h2h": F[{h: "1", a: "2"}.get(o["name"], "X")].append(o["price"])
                         elif q["key"] == "totals" and o["point"] % 1 == .5: F[f"{o['point']} {o['name']}"].append(o["price"])
+                        elif q["key"] == "spreads" and o["point"] % 1 == .5:      # çizgi hep ev sahibinin handikabı olarak yazılır
+                            z = o["point"] if o["name"] == h else -o["point"]; F[f"hnd {float(z)} {1 if o['name'] == h else 2}"].append(o["price"])
+                            if o["name"] == h: P["hnd", str(float(z))].append(1 / o["price"] / t)
                         if q["key"] == "h2h": P["ms", {h: "0", a: "2"}.get(o["name"], "1")].append(1 / o["price"] / t)
                         elif q["key"] == "totals" and o["name"] == "Over" and o["point"] % 1 == .5: P["au", str(o["point"])].append(1 / o["price"] / t)
             x = {}
@@ -119,6 +124,7 @@ def dis_oran(x, tur, cizgi, yon):
     """Şirketlerin ortalama oranı. Çifte şans, iki sonucun oranından hesaplanır; kaynakta olmayan tür için None."""
     F = (x or {}).get("oran") or {}
     if tur == "ms": return F.get(yon)
+    if tur == "hnd": return F.get(f"hnd {float(cizgi)} {yon}")
     if tur == "ust": return F.get(f"{float(cizgi)} {'Over' if yon == 'Üst' else 'Under'}")
     if tur == "cs":
         a, b = (F.get(k) for k in yon.split("-")); return round(1 / (1 / a + 1 / b), 3) if a and b else None
@@ -172,6 +178,7 @@ def ihtimal(x, tur, cizgi, yon, iy=.45):
             l = {"ust": h + a, "iy": (h + a) * iy, "ev": h, "dep": a}[tur]; q = 100 * sum(P(k, l) for k in range(int(cizgi) + 1)); return q if yon == "Alt" else 100 - q
         x = {"ms": {"0": T(lambda i, j: i > j) / 100, "1": T(lambda i, j: i == j) / 100, "2": T(lambda i, j: i < j) / 100}}
     if tur == "ust" and str(cizgi) in x.get("au", {}): q = 100 * x["au"][str(cizgi)]; return q if yon == "Üst" else 100 - q
+    if tur == "hnd" and str(float(cizgi)) in x.get("hnd", {}): q = 100 * x["hnd"][str(float(cizgi))]; return q if yon == "1" else 100 - q
     m = x.get("ms") or {}
     if tur == "ms" and {"1": "0", "X": "1", "2": "2"}[yon] in m: return 100 * m[{"1": "0", "X": "1", "2": "2"}[yon]]
     if tur == "cs" and len(m) == 3: return 100 * sum(m[k] for k in {"1-X": "01", "1-2": "02", "X-2": "12"}[yon])

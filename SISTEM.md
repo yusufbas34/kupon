@@ -42,7 +42,11 @@ Ajanlar sırayla, birer kez çalışır; dosyaların tam yolu istemde verilir. A
 
 **Sonuçları kontrol et** (Kuponlar sekmesi, `sonucBak`): tarayıcı canlı skoru ve biten maçı iddaa.com'dan okur, seçimi `tutKural` ile "ön sonuç" olarak gösterir. Hiçbir yere yazmaz; `sonuc.json` kaydı gelince o geçerlidir. Kupa maçında uzatma ihtimali yüzünden kaydı bekler.
 
-**Maç nöbetçisi** (`engine/takip.py`, `takip.yml`): yayındaki maçın biteceği saati bekler, Nesine'ye 4 dakikada bir bakar, sonucu `sonuc.json`'a yazar. Diğer iş akışları ve kupon yayını uyandırır; bekleyen maç yoksa kapanır. iddaa.com maç geçmişi sonucu 45 dakikadan geç yazabildiği için asıl kaynak budur.
+**Maç nöbetçisi** (`engine/takip.py`, `takip.yml`): yayındaki her maça kendi saatine göre iki kez bakar. Devre arasında (futbol +50 dk, NBA +68, diğer basket +52) ilk yarı skorunu ve korneri `devre.json`'a yazar, "İY" seçimlerini hemen sonuçlar. Bitişte (futbol +111, NBA +142, diğer basket +118) sonucu `sonuc.json`'a yazar. Maç sürüyorsa 5 dakika arayla yeniden bakar. Bekleyen maç varken uyur, yarım saatte bir yalnızca depoyu tazeler. Nesine korneri yalnızca toplam verir, o yüzden ilk yarı korneri devre arasında ("D.A.") okunur; kaçarsa iddaa.com'un `hco` alanına bakılır, o da yoksa seçim `elle` kalır. iddaa.com maç geçmişi sonucu 45 dakikadan geç yazabildiği için asıl kaynak budur. Saatler `index.html` içindeki `bakis` ile aynı olmalı.
+
+**Pazar önceliği** (Yusuf, 25.12.2026; `ONCELIK`): futbolda 1,5 Üst, çifte şans, 3,5/4,5 maç ve takım golü, maç sonucu, ilk yarı toplam korner. Seçim önce bu gruptan, hedef aralıkta en yüksek güvenle yapılır; gruptan uygun çıkmazsa diğer pazarlara bakılır. Nesine'de ilk yarı takım korneri pazarı yoktur (yalnızca maç geneli takım korneri var, MST 822/823). Korner (MST 49) için iki takımın da arşivde en az 3 kornerli maçı gerekir. Basketbolda maç sonucu, handikap, toplam ve takım sayısı birlikte tartılır; son 20 maçın sayıları güveni yalnızca düşürür.
+
+**Dış oran** (`xo`): kaynağı The Odds API, anahtarı (`ODDS_API_KEY`) GitHub Secrets'ta durur; anahtar yokken alan boş kalır. Nesine'nin oran vermediği ama Avrupa'nın verdiği seçim `dn: true` ile adaya girer, Nesine'de olan seçenek varken öne geçmez; kuponda "Nesine'de yok" yazar.
 
 **Maç dosyası** (`engine/dosya.py` → `data/auto/dosya.json`, `oran.yml` yarım saatte bir): kupondaki maçların son 20 maçı, aralarındaki maçlar, puan durumu, açıklanan ilk 11 ve gün içi Nesine oranları. Tartışmayı `tartisma.js` bu dosyadan kurar: seçimi geçmiş maçlarda tek tek dener, eksik veriyi açıkça söyler. Ziyaretçinin tarayıcısı iddaa.com'a ulaşamazsa oran bu dosyadan, saatiyle gelir. iddaa.com yanıtındaki `wodd` alanı Nesine oranıyla aynıdır. Kupona ve yayındaki yüzdeye dokunmaz.
 
@@ -57,7 +61,6 @@ Ajanlar sırayla, birer kez çalışır; dosyaların tam yolu istemde verilir. A
    - `karne.json` içindeki `pay`: bültendeki her maçın sabah oranı `data/arsiv/oran-<ay>.csv` dosyasında birikir ve üç pay ayıklama yöntemi (oransal, üs, shin) gerçek sonuçlarla ölçülür. Kullanımdaki yöntem oransal. En az 1.000 maçta biri hata payından büyük farkla daha iyi çıkmadan değiştirme: diğer ikisi favorinin yüzdesini 3–9 puan yükseltir.
    - Canlı ajanın maç öncesi gol beklentisi (`bek`): model yoksa Nesine'nin MS ve 2,5 oranından çözülür (`piyasa_beklenti`), o da yoksa geçmişten. Bu yeni bir görüş değil, oranın başka dille yazılmışıdır; kupon yüzdesine girmez.
    - `karne.json` içindeki `yaris`: aynı seçimlerde piyasa ile modelin log kaybı. Fark `pay`dan büyük olana kadar ağırlık değiştirme. Birleşik satırı yoksa "istatistik yetersiz".
-   - Korner seçimi ancak Nesine'de pazar açıksa ve adı doğrulandıysa konur.
    - Risk notunu motor yazar (çeyrek Kelly, tavan %1); ajan yalnızca gerekçe ekler, tavanı düşürür ya da kuponu çıkarır.
 3. `ladder/current` belgesini `db_get` + `as_file:true` ile dosyaya al (içeriğini okuma).
 4. `python3 engine/kupon.py yayinla <ladder dosyası> yorum.json <geçici klasör>`. "ANALİZ EKSİK" yazarsa analizciye yalnızca o maçları tamamlat, komutu yeniden çalıştır; yorumu kendin uydurma.
