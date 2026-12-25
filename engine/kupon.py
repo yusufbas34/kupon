@@ -725,9 +725,13 @@ def yayinla(ladder, yorum, cikti):
             yeni = dict(n=n, date=gun, oddsAt=D["oddsAt"], note=" ".join(filter(None, [f"Merdivenin {n}. basamağı ({L['attempt']}. deneme).", Y.get("not", ""), D["note"], "Kaybetmeyi göze alabileceğin kadarıyla oyna kral."])), status="pending", coupons=C)
             if C: L["rungs"].append(yeni)
             else: yeni = None; print("Bütün futbol kuponları çıkarıldı; bugün pas.")
-    if D and D["basket"] and gun not in L.setdefault("extra", {}): 
+    if D and D["basket"] and gun not in L.setdefault("extra", {}):
+        for i in (i for c in D["basket"] for i in c["items"]): i["why"] += Y.get("mac", {}).get(str(i["code"]), {}).get("why", [])
         if not {str(k) for k in Y.get("cikar", [])} & {str(i["code"]) for c in D["basket"] for i in c["items"]}: L["extra"][gun] = [c | {"played": False, "note": risk_notu(c, Y)} for c in D["basket"]]
     if D and (Y.get("mac") or Y.get("risk")): ajan_kaydi(yorum, Y, gun)
+    if yorum and D:
+        eksik = analizsiz(([yeni] if yeni else []) + [{"coupons": L["extra"].get(gun, [])}])
+        if eksik: print("ANALİZ EKSİK, analizci tamamlamadan yayınlama:", "; ".join(eksik))
     os.makedirs(cikti, exist_ok=True)
     yaz(os.path.join(cikti, "ladder.json"), {k: L[k] for k in ("attempt", "start", "history", "rungs", "extra")})
     for r in eski + ([yeni | {"attempt": L["attempt"]}] if yeni else []):
@@ -739,13 +743,30 @@ def yayinla(ladder, yorum, cikti):
     print(f"Hazır. ladder/current okunan sürüm: {ver}. Yeni basamak: {yeni['n'] if yeni else 'yok'}")
     for r in L["rungs"][-2:]: print(r["date"], r["status"], [(c["name"], c["status"], c["odd"], c["conf"]) for c in r["coupons"]])
 
+def analizsiz(R):
+    """Yayındaki maçlardan analizcinin hiç yorum yazmadıkları."""
+    return [f"{i['code']} {i['m']}" for r in R for c in r["coupons"] for i in c["items"] if not any(w.startswith("Yorum: ") for w in i["why"])]
+
+def bloklar(s):
+    """arastirma.md -> {maç kodu: metin}"""
+    B = {}; k = ""
+    for l in s.split("\n"):
+        m = re.match(r"^[#*\-\s`]*(\d{6,8})\b", l); k = m[1] if m else k; B[k] = B.get(k, "") + l + "\n"
+    return B
+
 def ajan_kaydi(yorum, Y, gun, prova=False):
     """Üç ajanın son işi: ofis.html bunu gösterir. arastirma.md, yorum.json ile aynı klasörde beklenir."""
     D = oku(os.path.join(AUTO, gun + ".json"), {}); y = os.path.join(os.path.dirname(os.path.abspath(yorum)), "arastirma.md"); ar = ""
     if os.path.exists(y):
         with open(y, encoding="utf8") as f: ar = f.read()[:20000]
     M = {str(i["code"]): {k: i.get(k) for k in ("m", "l", "t", "p", "o", "pr")} for c in D.get("coupons", []) + D.get("basket", []) + [{"items": D.get("yedek", [])}] for i in c["items"]}
-    yaz(os.path.join(AUTO, "ajan.json"), dict(gun=gun, zaman=simdi().isoformat(timespec="minutes"), prova=prova, arastirma=ar, yorum={k: Y[k] for k in ("not", "cikar", "risk", "mac") if k in Y}, maclar=M))
+    Y = {k: Y[k] for k in ("not", "cikar", "risk", "mac") if k in Y}; E = oku(os.path.join(AUTO, "ajan.json"), {})
+    if E.get("gun") == gun and not E.get("prova") and not prova:      # aynı gün ikinci tur öncekini silmesin, üstüne eklensin
+        e = E.get("yorum", {}); M = E.get("maclar", {}) | M
+        for k in ("risk", "mac"): Y[k] = e.get(k, {}) | Y.get(k, {})
+        Y["cikar"] = sorted({str(x) for x in e.get("cikar", []) + Y.get("cikar", [])})
+        ar = "".join((bloklar(E.get("arastirma", "")) | bloklar(ar)).values())[:20000]
+    yaz(os.path.join(AUTO, "ajan.json"), dict(gun=gun, zaman=simdi().isoformat(timespec="minutes"), prova=prova, arastirma=ar, yorum=Y, maclar=M))
 
 def risk_notu(c, Y):
     ek = next((Y["risk"][str(i["code"])] for i in c["items"] if str(i["code"]) in Y.get("risk", {})), "")

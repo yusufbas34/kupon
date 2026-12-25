@@ -53,7 +53,7 @@ Ajanlar sırayla, birer kez çalışır; dosyaların tam yolu istemde verilir. A
    - Korner seçimi ancak Nesine'de pazar açıksa ve adı doğrulandıysa konur.
    - Risk notunu motor yazar (çeyrek Kelly, tavan %1); ajan yalnızca gerekçe ekler, tavanı düşürür ya da kuponu çıkarır.
 3. `ladder/current` belgesini `db_get` + `as_file:true` ile dosyaya al (içeriğini okuma).
-4. `python3 engine/kupon.py yayinla <ladder dosyası> yorum.json <geçici klasör>`
+4. `python3 engine/kupon.py yayinla <ladder dosyası> yorum.json <geçici klasör>`. "ANALİZ EKSİK" yazarsa analizciye yalnızca o maçları tamamlat, komutu yeniden çalıştır; yorumu kendin uydurma.
 5. `<geçici klasör>/ladder.json` dosyasını `db_write_files` ile `update`, `ifVersion` = çıktıda yazan sürüm. Çakışırsa 3. adımdan yeniden başla.
 6. `<geçici klasör>/snap.txt` satırını Kupon Takibi sayfasındaki SNAP satırının yerine koy.
 7. `data/` değişikliklerini commit edip push et.

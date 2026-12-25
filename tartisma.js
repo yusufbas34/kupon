@@ -89,3 +89,25 @@ function konusma(i,g,bitti,F){
 async function oranBul(i,F){let g;try{g=await Promise.race([guncel(i),new Promise((_,x)=>setTimeout(()=>x("süre"),6000))])}catch(x){g=undefined}
  if(g)return g;const o=F&&F.oran&&F.oran[i.p];if(!o)return g;
  return{o:o[0],pm:o[1],t:F.zaman,kay:g===undefined?"dosya":"kapali",basladi:F.bas&&Date.now()>=Date.parse(F.bas)}}
+
+// ---- Oda içerikleri: yayındaki HER kupon maçı listelenir; ajan kaydı eksikse açıkça söylenir ----
+const yayinda=()=>{const y=S.yayin,a=S.ajan;return y&&(!a||a.prova||y.date>=a.gun)?y:null},
+ yayinMac=()=>{const y=yayinda();return y?y.coupons.flatMap(c=>c.items):[]},
+ ajanMac=()=>{const y=yayinda(),a=S.ajan;return a&&(!y||a.gun===y.date)?(a.yorum||{}).mac||{}:{}};
+// Analizcinin yazdıkları: önce o günkü kayıt, yoksa kupona işlenen notlar
+function yazdigi(i){const x=ajanMac()[i.code];return(x&&x.why&&x.why.length?x.why:(i.why||[]).filter(w=>/^(Yorum|Kadro: |Eksik veri)/.test(w)))}
+function analizOzet(){const I=yayinMac(),K=new Set(I.map(i=>String(i.code))),A=Object.entries(ajanMac()).filter(([c])=>!K.has(c));
+ return{n:I.length,yazili:I.filter(i=>yazdigi(i).length).length,aday:A,deg:Object.values(ajanMac()).filter(x=>x.alt||x.yedek).length}}
+function olcuTablo(i){const F=((S.dosya||{}).mac||{})[i.code]||formdan(i),t=tutKural(i.p),R=[],ek=(a,b)=>R.push(`<tr><td>${e(a)}</td><td>${e(b)}</td></tr>`),O=sy(i.o),mg=((i.why||[]).find(w=>/^Geçmiş maç istatistiği/.test(w))||"").match(/%([\d,]+)\.?$/);
+ ek("Güven",yz(i.pr));if(i.pm!=null)ek("Piyasa (site payı çıkınca)",yz(sy(i.pm)));if(i.pl!=null)ek("iddaa·lab modeli",yz(sy(i.pl)));if(mg)ek("Gol hesabı",yz(sy(mg[1])));
+ if(F&&t){const s=(M,f)=>{const L=M.map(f).filter(x=>x!=null);return L.length?`${L.filter(Boolean).length}/${L.length}`:""},h=m=>t(m[3],m[4],m[5],m[6]),a=m=>t(m[4],m[3],m[6],m[5]),g=F.gec;
+  for(const[ad,v]of[[`${F.h}, son ${g.h.length} maç`,s(g.h,h)],[`${F.h}, kendi evinde`,s(g.h.filter(m=>m[1]),h)],[`${F.a}, son ${g.a.length} maç`,s(g.a,a)],[`${F.a}, deplasmanda`,s(g.a.filter(m=>!m[1]),a)],["Aralarındaki maçlar",s(g.ara,h)]])if(v)ek(ad,v+" tutardı")}
+ if(F&&F.tablo)ek("Puan durumu",`${F.h} ${F.tablo.h.r}., ${F.a} ${F.tablo.a.r}. (${F.tablo.n} takım)`);
+ ek(`${i.o} oran için gereken`,`${yz(100/O)}, ${bir(Math.abs(i.pr-100/O))} puan ${i.pr>=100/O?"artıda":"eksik"}`);return`<table class="tb">${R.join("")}</table>`}
+const kupAd=c=>`<h3>${e(c.name)}</h3>`,macBas=i=>`<b>${e(i.m)}</b>`;
+function analizIcerik(){const y=yayinda(),o=analizOzet();
+ return(y?`<p class="soft">${tarih(y.date)} kuponları: ${o.n} maç</p>`+y.coupons.map(c=>kupAd(c)+c.items.map(i=>{const Y=yazdigi(i);return`<div class="k">${macBas(i)}<p>${e(i.p)} · ${e(i.o)}</p>${Y.length?Y.map(w=>`<p>${e(w)}</p>`).join(""):`<p class="uyari">Analizci bu maça yorum yazmamış. Aşağıdaki sayılar otomatik hesaptır.</p>`}${olcuTablo(i)}</div>`}).join("")).join(""):"")
+ +(o.aday.length?`<h3>${y?"Kupona girmeyen adaylar":"Tartılan maçlar"}</h3>`+o.aday.map(([c,x])=>{const m=kod(c);return`<div class="k"><b>${e(m.m||"Maç "+c)}</b><p>${e(m.p||"")}${x.alt?` yerine ${e(x.alt)}`:""}${x.yedek?`, yerine ${e(kod(x.yedek).m||x.yedek)}`:""}</p>${x.neden?`<p>${e(x.neden)}</p>`:""}${(x.why||[]).map(w=>`<p class="soft">${e(w)}</p>`).join("")}</div>`}).join(""):"")}
+// Araştırmacı ve risk odalarında kaydı eksik kalan yayındaki maçlar / kuponlar
+function arastirmaEksik(){const v=new Set(bloklar().map(b=>b.kod));return yayinMac().filter(i=>!v.has(String(i.code))).map(i=>{const k=(i.why||[]).filter(w=>/^Kadro/.test(w)).pop();return`<div class="k">${macBas(i)}<p class="soft">${e(k||"Kadro: araştırma kaydı yok.")}</p></div>`}).join("")}
+function riskKupon(){const y=yayinda();return y?y.coupons.map(c=>`<div class="k"><b>${e(c.name)}</b> · ${e(c.odd)}${riskli(c)}${c.note?`<p class="soft">${e(c.note)}</p>`:""}</div>`).join(""):""}
