@@ -7,34 +7,121 @@
  "status": "pending",
  "coupons": [
   {
-   "id": "d25k1",
-   "name": "Kupon 1",
-   "odd": "1,16",
    "conf": 52.6,
-   "status": "pending",
-   "note": "",
+   "id": "d25k1",
    "items": [
     {
-     "id": "3407191",
-     "code": 3407191,
-     "m": "Al Ahli Dubai – AL Wahda",
-     "l": "BAE - Arap Körfez Ligi",
-     "t": "18:35",
-     "mbs": 2,
-     "p": "Ev 2,5 Alt",
-     "o": "1,08",
-     "pm": 74.2,
-     "pl": null,
-     "pf": null,
-     "px": null,
-     "xf": null,
-     "pr": 73,
-     "res": "pending",
-     "score": "",
      "alt": [
       "ÇŞ 1-2 1,10 (%72)",
       "İY 0,5 Üst 1,12 (%70)"
      ],
+     "code": 3407191,
+     "form": {
+      "a": {
+       "last": [
+        {
+         "d": "2026-12-13",
+         "ft": "0-2",
+         "ht": "0-2",
+         "opp": "AL Ittihad Kalba (D)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-09",
+         "ft": "2-1",
+         "ht": "1-0",
+         "opp": "FC Nasaf (İ)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-03",
+         "ft": "1-2",
+         "ht": "0-1",
+         "opp": "Al-Wasl FC (İ)",
+         "r": "M"
+        },
+        {
+         "d": "2026-11-25",
+         "ft": "2-1",
+         "ht": "0-0",
+         "opp": "Al Kuveyt SC (D)",
+         "r": "G"
+        },
+        {
+         "d": "2026-11-21",
+         "ft": "1-1",
+         "ht": "0-1",
+         "opp": "Dubai United (D)",
+         "r": "B"
+        }
+       ],
+       "side": "maç",
+       "team": "AL Wahda"
+      },
+      "h": {
+       "last": [
+        {
+         "d": "2026-12-12",
+         "ft": "3-1",
+         "ht": "2-0",
+         "opp": "FC Baniyas (D)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-08",
+         "ft": "0-4",
+         "ht": "0-1",
+         "opp": "Al Ahli Jeddah (D)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-04",
+         "ft": "1-0",
+         "ht": "1-0",
+         "opp": "Al-Nasr Dubai SC (D)",
+         "r": "G"
+        },
+        {
+         "d": "2026-11-29",
+         "ft": "1-2",
+         "ht": "1-1",
+         "opp": "AL Ain FC (D)",
+         "r": "M"
+        },
+        {
+         "d": "2026-11-24",
+         "ft": "1-5",
+         "ht": "0-2",
+         "opp": "Al-Qadisiyah (İ)",
+         "r": "M"
+        }
+       ],
+       "side": "maç",
+       "team": "Al Ahli Dubai"
+      }
+     },
+     "id": "3407191",
+     "l": "BAE - Arap Körfez Ligi",
+     "m": "Al Ahli Dubai – AL Wahda",
+     "mbs": 2,
+     "o": "1,08",
+     "p": "Ev 2,5 Alt",
+     "pf": null,
+     "pl": null,
+     "pm": 74.2,
+     "pr": 73,
+     "px": null,
+     "res": "pending",
+     "score": "",
+     "src": [
+      "Nesine bülteni (25 Ara 05.21)",
+      "iddaa·lab: bu maç yok",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner ve kart: arşivde yeterli maç yok",
+      "Dış piyasa ve kadro: kontrol edilmedi",
+      "BetExplorer dış piyasa (25 Ara 06.55): maç sayfası var ama henüz hiçbir şirket oran açmamış; dış oran ve Poisson tahmini yapılamadı"
+     ],
+     "t": "18:35",
      "why": [
       "Seçim: Al Ahli Dubai en fazla 2 gol atarsa tutar, aksi halde yatar.",
       "Piyasa: Nesine oranı 1,08 → pay ayıklanınca %74,2.",
@@ -51,116 +138,117 @@
       "Yorum: Birleşik tabloda Al Ahli Dubai'nin beklentisi 1,4 gol; 3 gol atması geçmişe göre %18 civarı. Toplam beklenti 3,0 olduğu için maç üstü yerine ev sahibi 2,5 altı daha mantıklı.",
       "Kadro: arandı, bu maça ait güncel haber bulunamadı."
      ],
+     "xf": null
+    },
+    {
+     "alt": [],
+     "code": 3407118,
+     "form": {
+      "a": {
+       "last": [
+        {
+         "d": "2026-12-19",
+         "ft": "0-1",
+         "ht": "0-1",
+         "opp": "Persepolis (İ)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-14",
+         "ft": "2-1",
+         "ht": "0-1",
+         "opp": "SN Abadan  (D)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-09",
+         "ft": "0-0",
+         "ht": "0-0",
+         "opp": "Al-Muharraq SC (İ)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-04",
+         "ft": "1-1",
+         "ht": "0-1",
+         "opp": "Mes Shahr-e Babak (D)",
+         "r": "B"
+        },
+        {
+         "d": "2026-11-30",
+         "ft": "1-1",
+         "ht": "1-0",
+         "opp": "Fajr Sepasi FC (İ)",
+         "r": "B"
+        }
+       ],
+       "side": "maç",
+       "team": "GOL Gohar"
+      },
+      "h": {
+       "last": [
+        {
+         "d": "2026-12-18",
+         "ft": "1-1",
+         "ht": "0-0",
+         "opp": "Esteghlal K. (D)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-02",
+         "ft": "0-0",
+         "ht": "0-0",
+         "opp": "TS Tabriz (İ)",
+         "r": "B"
+        },
+        {
+         "d": "2026-11-27",
+         "ft": "0-0",
+         "ht": "0-0",
+         "opp": "Paykan Fc (D)",
+         "r": "B"
+        },
+        {
+         "d": "2026-11-21",
+         "ft": "2-2",
+         "ht": "2-2",
+         "opp": "Mobarake Sep (İ)",
+         "r": "B"
+        },
+        {
+         "d": "2026-11-06",
+         "ft": "1-1",
+         "ht": "0-0",
+         "opp": "Chador Malu Yazd (D)",
+         "r": "B"
+        }
+       ],
+       "side": "maç",
+       "team": "F. Khuzestan"
+      }
+     },
+     "id": "3407118",
+     "l": "İran Pro Ligi",
+     "m": "F. Khuzestan – GOL Gohar",
+     "mbs": 2,
+     "o": "1,07",
+     "p": "ÇŞ 1-X",
+     "pf": null,
+     "pl": null,
+     "pm": 76,
+     "pr": 72,
+     "px": null,
+     "res": "pending",
+     "score": "",
      "src": [
       "Nesine bülteni (25 Ara 05.21)",
       "iddaa·lab: bu maç yok",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
-      "Dış piyasa ve kadro: kontrol edilmedi"
+      "Dış piyasa ve kadro: kontrol edilmedi",
+      "BetExplorer dış piyasa (25 Ara 06.55): maç sayfası var ama henüz hiçbir şirket oran açmamış; dış oran ve Poisson tahmini yapılamadı"
      ],
-     "form": {
-      "h": {
-       "team": "Al Ahli Dubai",
-       "side": "maç",
-       "last": [
-        {
-         "r": "G",
-         "d": "2026-12-12",
-         "opp": "FC Baniyas (D)",
-         "ft": "3-1",
-         "ht": "2-0"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-08",
-         "opp": "Al Ahli Jeddah (D)",
-         "ft": "0-4",
-         "ht": "0-1"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-04",
-         "opp": "Al-Nasr Dubai SC (D)",
-         "ft": "1-0",
-         "ht": "1-0"
-        },
-        {
-         "r": "M",
-         "d": "2026-11-29",
-         "opp": "AL Ain FC (D)",
-         "ft": "1-2",
-         "ht": "1-1"
-        },
-        {
-         "r": "M",
-         "d": "2026-11-24",
-         "opp": "Al-Qadisiyah (İ)",
-         "ft": "1-5",
-         "ht": "0-2"
-        }
-       ]
-      },
-      "a": {
-       "team": "AL Wahda",
-       "side": "maç",
-       "last": [
-        {
-         "r": "M",
-         "d": "2026-12-13",
-         "opp": "AL Ittihad Kalba (D)",
-         "ft": "0-2",
-         "ht": "0-2"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-09",
-         "opp": "FC Nasaf (İ)",
-         "ft": "2-1",
-         "ht": "1-0"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-03",
-         "opp": "Al-Wasl FC (İ)",
-         "ft": "1-2",
-         "ht": "0-1"
-        },
-        {
-         "r": "G",
-         "d": "2026-11-25",
-         "opp": "Al Kuveyt SC (D)",
-         "ft": "2-1",
-         "ht": "0-0"
-        },
-        {
-         "r": "B",
-         "d": "2026-11-21",
-         "opp": "Dubai United (D)",
-         "ft": "1-1",
-         "ht": "0-1"
-        }
-       ]
-      }
-     }
-    },
-    {
-     "id": "3407118",
-     "code": 3407118,
-     "m": "F. Khuzestan – GOL Gohar",
-     "l": "İran Pro Ligi",
      "t": "16:30",
-     "mbs": 2,
-     "p": "ÇŞ 1-X",
-     "o": "1,07",
-     "pm": 76.0,
-     "pl": null,
-     "pf": null,
-     "px": null,
-     "xf": null,
-     "pr": 72,
-     "res": "pending",
-     "score": "",
-     "alt": [],
      "why": [
       "Seçim: deplasman kazanmazsa tutar, aksi halde yatar.",
       "Piyasa: Nesine oranı 1,07 → pay ayıklanınca %76,0.",
@@ -177,131 +265,40 @@
       "Yorum: Birleşik beklenti 1,7 gol (0,9 - 0,8), 2,5 üst yalnızca %24. F. Khuzestan son 5 maçta 5 beraberlik aldı; düşük skor beraberliği, yani 1-X'i destekliyor. Geçmiş istatistiği (%69,8) piyasanın altında, zayıf halka bu.",
       "Kadro: kontrol edilmedi."
      ],
-     "src": [
-      "Nesine bülteni (25 Ara 05.21)",
-      "iddaa·lab: bu maç yok",
-      "iddaa.com takım geçmişi (son 20 maç)",
-      "Korner ve kart: arşivde yeterli maç yok",
-      "Dış piyasa ve kadro: kontrol edilmedi"
-     ],
-     "form": {
-      "h": {
-       "team": "F. Khuzestan",
-       "side": "maç",
-       "last": [
-        {
-         "r": "B",
-         "d": "2026-12-18",
-         "opp": "Esteghlal K. (D)",
-         "ft": "1-1",
-         "ht": "0-0"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-02",
-         "opp": "TS Tabriz (İ)",
-         "ft": "0-0",
-         "ht": "0-0"
-        },
-        {
-         "r": "B",
-         "d": "2026-11-27",
-         "opp": "Paykan Fc (D)",
-         "ft": "0-0",
-         "ht": "0-0"
-        },
-        {
-         "r": "B",
-         "d": "2026-11-21",
-         "opp": "Mobarake Sep (İ)",
-         "ft": "2-2",
-         "ht": "2-2"
-        },
-        {
-         "r": "B",
-         "d": "2026-11-06",
-         "opp": "Chador Malu Yazd (D)",
-         "ft": "1-1",
-         "ht": "0-0"
-        }
-       ]
-      },
-      "a": {
-       "team": "GOL Gohar",
-       "side": "maç",
-       "last": [
-        {
-         "r": "M",
-         "d": "2026-12-19",
-         "opp": "Persepolis (İ)",
-         "ft": "0-1",
-         "ht": "0-1"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-14",
-         "opp": "SN Abadan  (D)",
-         "ft": "2-1",
-         "ht": "0-1"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-09",
-         "opp": "Al-Muharraq SC (İ)",
-         "ft": "0-0",
-         "ht": "0-0"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-04",
-         "opp": "Mes Shahr-e Babak (D)",
-         "ft": "1-1",
-         "ht": "0-1"
-        },
-        {
-         "r": "B",
-         "d": "2026-11-30",
-         "opp": "Fajr Sepasi FC (İ)",
-         "ft": "1-1",
-         "ht": "1-0"
-        }
-       ]
-      }
-     }
+     "xf": null
     }
-   ]
+   ],
+   "name": "Kupon 1",
+   "note": "",
+   "odd": "1,16",
+   "status": "pending"
   },
   {
-   "id": "d25k6",
-   "name": "Basket Kuponu",
-   "sport": "basketbol",
-   "odd": "1,26",
    "conf": 63,
-   "status": "pending",
-   "note": "Tek maç. Uzatmalar dahil.",
+   "id": "d25k6",
    "items": [
     {
-     "id": "3407463",
-     "code": 3407463,
-     "m": "Minnesota – Oklahoma",
-     "l": "NBA",
-     "t": "04:00",
-     "p": "MS 1 (Minnesota kazanır)",
-     "o": "1,26",
-     "pm": 63.4,
-     "pr": 63,
-     "mbs": 1,
-     "res": "pending",
-     "score": "",
      "alt": [
       "LA Lakers – Philadelphia: Hnd (5,5) 1: LA Lakers +5,5 1,27 (%62)",
       "Golden State – Denver: MS 2 (Denver kazanır) 1,29 (%62)",
       "Minnesota – Oklahoma: Hnd (-1,5) 1: Minnesota -1,5 1,32 (%60)"
      ],
+     "code": 3407463,
+     "id": "3407463",
+     "l": "NBA",
+     "m": "Minnesota – Oklahoma",
+     "mbs": 1,
+     "o": "1,26",
+     "p": "MS 1 (Minnesota kazanır)",
+     "pm": 63.4,
+     "pr": 63,
+     "res": "pending",
+     "score": "",
      "src": [
       "Nesine basket bülteni (25 Ara 05.21)",
       "Sakatlık listesi: kontrol edilmedi"
      ],
+     "t": "04:00",
      "why": [
       "Seçim: MS 1 (Minnesota kazanır); uzatmalar dahil sonuca göre.",
       "Piyasa: Nesine oranı 1,26 → pay ayıklanınca %63,4. 1,25 ve üstü tekli adayların en yükseği.",
@@ -309,7 +306,12 @@
       "Güven: sadece piyasa → %63."
      ]
     }
-   ]
+   ],
+   "name": "Basket Kuponu",
+   "note": "Tek maç. Uzatmalar dahil.",
+   "odd": "1,26",
+   "sport": "basketbol",
+   "status": "pending"
   }
  ]
 }
