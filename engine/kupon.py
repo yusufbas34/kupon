@@ -12,7 +12,7 @@ KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 VERI = os.path.join(KOK, "data"); AUTO = os.path.join(VERI, "auto"); ARSIV = os.path.join(VERI, "arsiv")
 TSI = dt.timezone(dt.timedelta(hours=3))
 AY = ["Oca", "Şub", "Mar", "Nis", "May", "Haz", "Tem", "Ağu", "Eyl", "Eki", "Kas", "Ara"]
-KURAL = dict(kupon=5, mac=2, pr_min=70, oran_min=1.06, kupon_oran=(1.10, 1.40), basket_oran=1.25, fark=8)
+KURAL = dict(kupon=5, mac=2, pr_min=60, pr_ust=70, oran_min=1.06, kupon_oran=(1.10, 1.80), basket_oran=1.25, fark=8)
 NESINE = {"Origin": "https://www.nesine.com", "Referer": "https://www.nesine.com/"}
 U_BULTEN = "https://bulten.nesine.com/api/bulten/getprebultenfull"
 U_SKOR = "https://ls.nesine.com/api/v2/LiveScore/GetMatchDetailByCodeList"
@@ -307,8 +307,8 @@ def futbol_item(e, x, S, t, A, B, G):
                 form=dict(h=form_kutu(*F[0]), a=form_kutu(*F[1])), _b={k: v["toplam"] for k, v in B.items()} | {"ust": {k: v["ust"] for k, v in B.items()}}, _s=S[:4], _uyari=[w for w, v in (("model yok", not x), (f"piyasa-model farkı {tr(fark,0)}", fark > KURAL["fark"])) if v])
 
 def kupon_kur(its, gun):
-    """En güvenilir maçları ikişer eşler; toplam oran bandı dışında kalan çifti kurmaz."""
-    its = sorted(its, key=lambda i: (-i["pr"], bool(i["_uyari"]))); C = []; lo, hi = KURAL["kupon_oran"]
+    """Hedef güven aralığındaki maçları ikişer eşler; toplam oran bandı dışında kalan çifti kurmaz."""
+    its = sorted(its, key=lambda i: (i["pr"] >= KURAL["pr_ust"], -i["pr"], bool(i["_uyari"]))); C = []; lo, hi = KURAL["kupon_oran"]
     while len(its) > 1 and len(C) < KURAL["kupon"]:
         a = its.pop(0)
         b = next((i for i in its if lo <= sayi(a["o"]) * sayi(i["o"]) <= hi), None)
@@ -352,11 +352,13 @@ def sabah():
     GM = gecmis_al([q[3] for q in sira], gun)
     for e in fut:
         x = X[e["C"]]; G = GM.get(str(e["C"])); B = birlestir(A, e, G)
-        M.append(dict(t=e["T"], m=f"{e['HN']} – {e['AN']}", l=e["_l"], **{k: {q: v[q] for q in ("ev", "dep", "toplam", "ust", "n")} for k, v in B.items()}))
+        z = x or arsiv_gorus(B)      # canlı maç ajanı (ofis.html) maç öncesi gol beklentisini buradan alır
+        M.append(dict(c=e["C"], bek=[round(z["lambda_home"], 2), round(z["lambda_away"], 2)] if z else None, t=e["T"], m=f"{e['HN']} – {e['AN']}", l=e["_l"], **{k: {q: v[q] for q in ("ev", "dep", "toplam", "ust", "n")} for k, v in B.items()}))
         S = [s for s in secenekler(e, x, arsiv_gorus(B)) if s["pr"] >= KURAL["pr_min"]]
         if not S: elenen["pr düşük"] += 1; continue
         S = [s for s in S if s["mbs"] <= KURAL["mac"]]
         if not S: elenen["MBS"] += 1; continue
+        S.sort(key=lambda s: (s["pr"] >= KURAL["pr_ust"], -round(s["pr"] * s["o"] / 100, 2), -s["pr"]))   # hedef %60-69; o aralıkta yoksa daha güvenlisi
         its.append(futbol_item(e, x, S, t, A, B, G))
     C, yedek = kupon_kur(its, gun); bk = basket([e for e in ev if e["GT"] == 2], gun, t)
     en = C[0]["conf"] if C else 0
@@ -403,7 +405,7 @@ def karne():
                 if b: ekle("secim", "Basket", w, i["pr"], i["o"]); continue
                 ekle("secim", "Futbol", w, i["pr"], i["o"]); ekle("lig", i["l"].strip(), w, i["pr"], i["o"])
                 ekle("tur", "Çifte şans" if "ÇŞ" in p else "Üst" if "Üst" in p else "Alt" if "Alt" in p else "Diğer", w, i["pr"], i["o"])
-                ekle("oran", "1,10 altı" if o < 1.1 else "1,10–1,19" if o < 1.2 else "1,20 ve üstü", w, i["pr"], i["o"])
+                ekle("oran", "1,10 altı" if o < 1.1 else "1,10–1,19" if o < 1.2 else "1,20–1,29" if o < 1.3 else "1,30 ve üstü", w, i["pr"], i["o"])
                 ekle("model", "Model görüşü var" if i.get("pl") else "Model yok", w, i["pr"], i["o"])
     for g in K.values():
         for k in g.values(): k["beklenen"] = round(k["beklenen"], 1); k["donus"] = round(k["donus"], 2)

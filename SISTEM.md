@@ -7,6 +7,7 @@ GitHub Actions veriyi toplar, kuralları uygular ve taslağı hazırlar; bu kıs
 | `data/auto/ozet.md` | Bugünün taslağı, tek ekranlık özet. **Claude'un okuyacağı tek dosya.** |
 | `data/auto/<gün>.json` | Taslağın tamamı (analiz maddeleriyle) |
 | `data/auto/ajan.json` | Üç ajanın son işi. `yayinla`, `yorum.json` ile aynı klasördeki `arastirma.md` dosyasından üretir; `ofis.html` gösterir |
+| `data/auto/durum.json` | O an çalışan ajan (`engine/durum.sh` yazar) |
 | `data/auto/karne.json` | Tür, lig ve oran aralığına göre tutan/beklenen/dönüş (`kupon.py karne`) |
 | `data/auto/sonuc.json` | Biten maçların skorları ve tuttu/yattı sonucu |
 | `data/arsiv/<yıl-ay>.csv` | Bültendeki bütün futbol maçlarının skoru, hakemi, gol dakikaları ve ham istatistikleri (kodlar: `engine/kupon.py` içindeki `IST`). `istatistik.html` bunu gösterir |
@@ -26,9 +27,11 @@ Yalnızca `engine/kupon.py` içindeki `LIG` listesi: Türkiye Süper Lig ve 1. L
 
 Ajanlar sırayla, birer kez çalışır; dosyaların tam yolu istemde verilir. Ajan türü listede yoksa genel ajana ilgili `.claude/agents/*.md` dosyasını okutup uygulat.
 
+**Canlı maç ajanı** (`ofis.html`): yapay zekâ değil, tarayıcıda çalışan program. Yalnızca ofiste dokununca iddaa.com canlı verisini okur; önerisi kupona ve karneye yazılmaz.
+
 ## Claude'un günlük işi
 1. `git pull`, `data/auto/ozet.md` oku. Tarih bugün değilse yukarıdaki komutla `sabah` çalıştır. Kupon ve basket yoksa ajanları çalıştırma: sonuçları işle (3–7), "bugün pas" de.
-2. `ladder/current` dosyasıyla `python3 engine/kupon.py kasa <ladder dosyası>` çalıştır, sonra üç ajanı sırayla çalıştır. `yorum.json` biçimi (hepsi isteğe bağlı):
+2. `ladder/current` dosyasıyla `python3 engine/kupon.py kasa <ladder dosyası>` çalıştır, sonra üç ajanı sırayla çalıştır. Her ajandan hemen önce `sh engine/durum.sh arastirmaci` (sonra `analizci`, `risk`), 3. adımdan önce `sh engine/durum.sh sef`, 7. adımın commit'inden önce `sh engine/durum.sh bitti` çalıştır: ofis sayfası kimin çalıştığını buradan gösterir; hata verirse işe devam et. `yorum.json` biçimi (hepsi isteğe bağlı):
    `{"not":"…","cikar":["<kod>"],"risk":{"<kod>":"…"},"mac":{"<kod>":{"why":["Kadro: …"],"alt":"3,5 Alt","yedek":<yedek maç kodu>,"neden":"…"}}}`
    - `alt`, o maçın özetteki alternatiflerinden biri; `yedek`, özetin Yedek bölümündeki bir maç olmalı. `cikar`, o maçın bulunduğu kuponu tümden kaldırır.
    - Goller iddaa.com takım geçmişinden, korner ve kart kendi arşivimizden gelir. Birleşik satırı yoksa "istatistik yetersiz".
@@ -45,6 +48,6 @@ Ajanlar sırayla, birer kez çalışır; dosyaların tam yolu istemde verilir. A
 ## Değişmez kurallar
 - Bahis oynanmaz, siteye giriş yapılmaz, para tutarı yazılmaz. `played` alanı ve oylar değiştirilmez.
 - 403/429 veren sitenin etrafından dolanılmaz.
-- 2 maçlık kupona MBS 3 maç konmaz. Seçim güveni en az %70. Yeterli maç yoksa kupon sayısı düşer, kural esnemez.
+- 2 maçlık kupona MBS 3 maç konmaz. Seçim güveni en az %60, hedef %60–69 (25.12.2026'da %70'ten indirildi); kupon oranı 1,10–1,80. Yeterli maç yoksa kupon sayısı düşer, kural esnemez.
 
 Test: `python3 engine/test_kupon.py`
