@@ -1,4 +1,4 @@
-# 2026-12-25 taslak · oranlar 25 Ara 11.07 (Nesine)
+# 2026-12-25 taslak · oranlar 25 Ara 11.13 (Nesine)
 Seçili liglerde 0 futbol maçı var (bültende 49); 0 aday; güven yüzünden 0, MBS yüzünden 0 maç elendi.
 Seçili liglerde bugün futbol maçı yok; bugün pas.
 
@@ -6,6 +6,7 @@ Seçili liglerde bugün futbol maçı yok; bugün pas.
 3407461 | 20:00 New York – San Antonio | NBA | MS 2 (San Antonio kazanır) 1,26 | piyasa 63.4 model - geçmiş - → %63 (başa baş %79,4) | alt: Minnesota – Oklahoma: MS 1 (Minnesota kazanır) 1,26 (%63); LA Lakers – Philadelphia: Hnd (5,5) 1: LA Lakers +5,5 1,27 (%62); Golden State – Denver: MS 2 (Denver kazanır) 1,29 (%62)
 
 ## Karne
+Ölçüm: Brier 0,198 (hep ortalama yazsak 0,199; düşük iyi)
 Kuponlar: Futbol 25/53 (beklenen 30,0, 1 birimlik oyunda 53 → 31,1) · Basket 4/7 (beklenen 4,5, 1 birimlik oyunda 7 → 5,0)
 Son 7 gün: Futbol 11/23 (beklenen 12,3, 1 birimlik oyunda 23 → 13,3) · Basket 2/5 (beklenen 3,2, 1 birimlik oyunda 5 → 2,5)
 Seçim türü: Alt 20/26 (beklenen 19,8, 1 birimlik oyunda 26 → 22,5) · Üst 25/34 (beklenen 25,2, 1 birimlik oyunda 34 → 27,8) · Diğer 12/16 (beklenen 12,2, 1 birimlik oyunda 16 → 13,3) · Çifte şans 20/30 (beklenen 22,4, 1 birimlik oyunda 30 → 22,1)
