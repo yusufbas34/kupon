@@ -2,9 +2,9 @@
  "nesine_skor": {
   "ok": true,
   "durum": "HTTP 200",
-  "adet": 7,
-  "denendi": "2026-12-25T00:20+03:00",
-  "basarili": "2026-12-25T00:20+03:00"
+  "adet": 3,
+  "denendi": "2026-12-25T03:25+03:00",
+  "basarili": "2026-12-25T03:25+03:00"
  },
  "nesine_bulten": {
   "ok": true,
@@ -23,9 +23,9 @@
  "arsiv": {
   "ok": true,
   "durum": "",
-  "adet": 139,
-  "denendi": "2026-12-25T00:20+03:00",
-  "basarili": "2026-12-25T00:20+03:00"
+  "adet": 142,
+  "denendi": "2026-12-25T03:25+03:00",
+  "basarili": "2026-12-25T03:25+03:00"
  },
  "iddaa_gecmis": {
   "ok": true,
