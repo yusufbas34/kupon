@@ -1,10 +1,10 @@
 {
  "kupon": {
   "Futbol": {
-   "n": 53,
-   "tutan": 25,
-   "beklenen": 30.0,
-   "donus": 31.08
+   "n": 54,
+   "tutan": 26,
+   "beklenen": 30.5,
+   "donus": 32.24
   },
   "Basket": {
    "n": 7,
@@ -15,10 +15,10 @@
  },
  "secim": {
   "Futbol": {
-   "n": 106,
-   "tutan": 77,
-   "beklenen": 79.7,
-   "donus": 85.72
+   "n": 108,
+   "tutan": 79,
+   "beklenen": 81.1,
+   "donus": 87.87
   },
   "Basket": {
    "n": 7,
@@ -299,24 +299,24 @@
    "donus": 0.0
   },
   "İran Pro Ligi": {
-   "n": 2,
-   "tutan": 0,
-   "beklenen": 1.4,
-   "donus": 0.0
+   "n": 3,
+   "tutan": 1,
+   "beklenen": 2.2,
+   "donus": 1.07
   },
   "BAE - Arap Körfez Ligi": {
-   "n": 2,
-   "tutan": 2,
-   "beklenen": 1.5,
-   "donus": 2.14
+   "n": 3,
+   "tutan": 3,
+   "beklenen": 2.2,
+   "donus": 3.22
   }
  },
  "tur": {
   "Alt": {
-   "n": 26,
-   "tutan": 20,
-   "beklenen": 19.8,
-   "donus": 22.5
+   "n": 27,
+   "tutan": 21,
+   "beklenen": 20.5,
+   "donus": 23.58
   },
   "Üst": {
    "n": 34,
@@ -331,10 +331,10 @@
    "donus": 13.34
   },
   "Çifte şans": {
-   "n": 30,
-   "tutan": 20,
-   "beklenen": 22.4,
-   "donus": 22.07
+   "n": 31,
+   "tutan": 21,
+   "beklenen": 23.1,
+   "donus": 23.14
   }
  },
  "oran": {
@@ -345,10 +345,10 @@
    "donus": 67.35
   },
   "1,10 altı": {
-   "n": 23,
-   "tutan": 16,
-   "beklenen": 17.2,
-   "donus": 17.17
+   "n": 25,
+   "tutan": 18,
+   "beklenen": 18.6,
+   "donus": 19.32
   },
   "1,20–1,29": {
    "n": 1,
@@ -365,18 +365,18 @@
    "donus": 21.28
   },
   "Model yok": {
-   "n": 80,
-   "tutan": 58,
-   "beklenen": 59.9,
-   "donus": 64.44
+   "n": 82,
+   "tutan": 60,
+   "beklenen": 61.3,
+   "donus": 66.59
   }
  },
  "kupon_7gun": {
   "Futbol": {
-   "n": 23,
-   "tutan": 11,
-   "beklenen": 12.3,
-   "donus": 13.27
+   "n": 24,
+   "tutan": 12,
+   "beklenen": 12.8,
+   "donus": 14.43
   },
   "Basket": {
    "n": 5,
@@ -386,17 +386,17 @@
   }
  },
  "olcum": {
-  "n": 106,
-  "brier": 0.1977,
-  "temel": 0.1987,
+  "n": 108,
+  "brier": 0.1955,
+  "temel": 0.1964,
   "kapanis_n": 0,
   "dusen": 0,
   "kapanis_ort": null,
   "aralik": [
-   63.5,
-   80.2
+   64.1,
+   80.6
   ],
-  "beklenen": 75.2
+  "beklenen": 75.1
  },
  "yaris": {
   "n": 26,
@@ -406,6 +406,6 @@
   "pay": 0.1026
  },
  "pay": {
-  "n": 0
+  "n": 45
  }
 }

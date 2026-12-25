@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "oddsAt": "25 Ara 15.36 (Nesine)",
+ "oddsAt": "25 Ara 21.10 (Nesine)",
  "note": "Seçili liglerde bugün futbol maçı yok; bugün pas.",
  "coupons": [],
  "basket": [
@@ -8,37 +8,37 @@
    "id": "d25k6",
    "name": "Basket Kuponu",
    "sport": "basketbol",
-   "odd": "1,26",
+   "odd": "1,27",
    "conf": 63,
    "status": "pending",
    "note": "Tek maç. Uzatmalar dahil.",
    "items": [
     {
-     "id": "3407461",
-     "code": 3407461,
-     "m": "New York – San Antonio",
+     "id": "3407462",
+     "code": 3407462,
+     "m": "LA Lakers – Philadelphia",
      "l": "NBA",
-     "t": "20:00",
-     "p": "MS 2 (San Antonio kazanır)",
-     "o": "1,26",
+     "t": "01:00",
+     "p": "Hnd (-5,5) 2: Philadelphia +5,5",
+     "o": "1,27",
      "xo": null,
-     "pm": 63.6,
+     "pm": 63.2,
      "pr": 63,
      "mbs": 1,
      "res": "pending",
      "score": "",
      "alt": [
-      "LA Lakers – Philadelphia: Hnd (5,5) 1: LA Lakers +5,5 1,27 (%62)",
-      "Golden State – Denver: MS 2 (Denver kazanır) 1,29 (%62)",
-      "Minnesota – Oklahoma: MS 1 (Minnesota kazanır) 1,29 (%62)"
+      "Golden State – Denver: MS 2 (Denver kazanır) 1,28 (%62)",
+      "Minnesota – Oklahoma: MS 1 (Minnesota kazanır) 1,31 (%61)",
+      "LA Lakers – Philadelphia: Hnd (-4,5) 2: Philadelphia +4,5 1,32 (%60)"
      ],
      "src": [
-      "Nesine basket bülteni (25 Ara 15.36)",
+      "Nesine basket bülteni (25 Ara 21.10)",
       "Sakatlık listesi: kontrol edilmedi"
      ],
      "why": [
-      "Seçim: MS 2 (San Antonio kazanır); uzatmalar dahil sonuca göre.",
-      "Piyasa: Nesine oranı 1,26 → pay ayıklanınca %63,6. 1,25 ve üstü tekli adayların en yükseği.",
+      "Seçim: Hnd (-5,5) 2: Philadelphia +5,5; uzatmalar dahil sonuca göre.",
+      "Piyasa: Nesine oranı 1,27 → pay ayıklanınca %63,2. 1,25 ve üstü tekli adayların en yükseği.",
       "Risk: Yatma ihtimali %37; ikinci görüş ve sakatlık bilgisi yok.",
       "Güven: sadece piyasa → %63."
      ]
@@ -51,8 +51,8 @@
  "pazar": {},
  "tarama": {
   "futbol": 0,
-  "bulten": 37,
-  "basket": 7,
+  "bulten": 0,
+  "basket": 4,
   "gecmis": 0,
   "model": 0,
   "dis": {
