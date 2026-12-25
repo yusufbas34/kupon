@@ -1,0 +1,163 @@
+"""Dış görüşler: başka model ve piyasaların aynı maç için ihtimalleri. Her kaynak günde bir kez okunur, sonuç data/auto/dis.json'da durur.
+
+Bir görüş güveni düşürebilir, yükseltemez (kupon.py secenekler). Yeni kaynak eklemek için {maç kodu: görüş} döndüren bir işlev yazıp KAYNAK'a ekle.
+Görüş biçimi: {"ms": {"0","1","2"}} ve/veya {"lam": [ev, dep]} ve/veya {"au": {"2.5": üst ihtimali}}, hepsi 0-1 arası."""
+import csv, datetime as dt, io, json, math, os, re, unicodedata
+from collections import defaultdict
+
+U_FA = "https://footballanalytics.pro/data/all.csv"          # CC BY 4.0, "may be fetched by scripts"
+U_ELO = "http://api.clubelo.com/Fixtures"
+U_ODDS = "https://api.the-odds-api.com/v4/sports/{}/odds?regions=eu&markets=h2h,totals&oddsFormat=decimal&apiKey={}"
+ODDS_LIG = 8     # günde en çok 8 lig x 2 kredi = 16; ücretsiz plan ayda 500
+
+# Nesine lig adının başı -> (Football Analytics dosyası, ClubElo ülkesi, The Odds API anahtarı)
+LIG = [("Türkiye Süper", "super-lig", "TUR", "soccer_turkey_super_league"), ("İngiltere Premier", "premier-league", "ENG", "soccer_epl"),
+       ("İngiltere Championship", "championship", "ENG", "soccer_efl_champ"), ("İspanya La Liga", "la-liga", "ESP", "soccer_spain_la_liga"),
+       ("İtalya Serie A", "serie-a", "ITA", "soccer_italy_serie_a"), ("Almanya 2. Bundesliga", None, "GER", "soccer_germany_bundesliga2"),
+       ("Almanya Bundesliga 2", None, "GER", "soccer_germany_bundesliga2"), ("Almanya Bundesliga", "bundesliga", "GER", "soccer_germany_bundesliga"),
+       ("Fransa Ligue 1", "ligue-1", "FRA", "soccer_france_ligue_one"), ("Fransa Ligue 2", None, "FRA", "soccer_france_ligue_two"),
+       ("Portekiz", "liga-portugal", "POR", "soccer_portugal_primeira_liga"), ("Belçika", None, "BEL", "soccer_belgium_first_div"),
+       ("Hollanda", "eredivisie", "NED", "soccer_netherlands_eredivisie"), ("İskoçya", None, "SCO", "soccer_spl"),
+       ("Danimarka", "superligaen", "DEN", "soccer_denmark_superliga"), ("İsveç", None, "SWE", "soccer_sweden_allsvenskan"),
+       ("Suudi", None, None, "soccer_saudi_arabia_pro_league"), ("UEFA Şamp", "champions-league", "EU", "soccer_uefa_champs_league"),
+       ("UEFA Avrupa Konferans", "conference-league", "EU", "soccer_uefa_europa_conference_league"), ("UEFA Konferans", "conference-league", "EU", "soccer_uefa_europa_conference_league"),
+       ("UEFA Avrupa", "europa-league", "EU", "soccer_uefa_europa_league"), ("NBA", None, None, "basketball_nba"), ("EuroLeague", None, None, "basketball_euroleague")]
+def lig(ad): return next((x[1:] for x in LIG if ad.startswith(x[0])), (None, None, None))
+
+# ---------- takım adı eşleme ----------
+KISA = {"utd": "united", "man": "manchester", "nottm": "nottingham", "st": "saint"}
+EK = {"fc", "sc", "afc", "cf", "ac", "fk", "as", "sk", "bk", "cp", "if", "de", "da", "do", "the", "and"}
+GENEL = {"united", "city", "town", "rovers", "wanderers", "athletic", "county", "albion", "real", "sporting", "hotspur", "deportivo"}
+def parca(ad):
+    s = unicodedata.normalize("NFKD", ad.replace("ı", "i").replace("ø", "o").replace("Ø", "O").replace("ß", "ss")).encode("ascii", "ignore").decode().lower()
+    T = [KISA.get(w, w) for w in re.findall(r"[a-z0-9]+", s)]
+    return tuple(w for w in T if w not in EK) or tuple(T)
+def puan(a, b):
+    if a == b: return 9
+    bas = "".join(w[0] for w in b)
+    if len(a) == 1 and len(a[0]) == 3 and a[0] == bas: return 5
+    t = 0
+    for w in a:
+        k = max((1 if w == v else .8 if min(len(w), len(v)) >= 3 and (w.startswith(v) or v.startswith(w)) else 0 for v in b), default=0)
+        t += k * (.3 if w in GENEL else 1)
+    return t
+def esle(ad, adaylar):
+    """En iyi ve tek belirgin aday; kararsızsa None."""
+    P = sorted(((puan(parca(ad), parca(b)), b) for b in adaylar), reverse=True)
+    return P[0][1] if P and P[0][0] >= .8 and (len(P) == 1 or P[0][0] - P[1][0] >= .2) else None
+
+# ---------- Football Analytics: sonuçlanan maçların model beklentilerinden takım gücü ----------
+def takim_gucu(T):
+    """log(beklenen gol) = ortalama + hücum + rakibin savunması; yeni maç daha ağır. T: (ev, dep, λev, λdep, gün)."""
+    A, D = defaultdict(float), defaultdict(float); son = max(t[4] for t in T); mh = ma = 0
+    Q = [(h, a, math.log(x), math.log(y), .97 ** (son - g)) for h, a, x, y, g in T]; W = sum(q[4] for q in Q)
+    for _ in range(25):
+        mh = sum(w * (x - A[h] - D[a]) for h, a, x, y, w in Q) / W; ma = sum(w * (y - A[a] - D[h]) for h, a, x, y, w in Q) / W
+        for V, U, ev in ((A, D, True), (D, A, False)):
+            s, n = defaultdict(float), defaultdict(float)
+            for h, a, x, y, w in Q:
+                for k, v in ((h, x - mh - U[a]), (a, y - ma - U[h])) if ev else ((a, x - mh - U[h]), (h, y - ma - U[a])): s[k] += w * v; n[k] += w
+            for k in s: V[k] = s[k] / (n[k] + .3)
+    return mh, ma, A, D
+
+def fa(cek, fut, gun):
+    b = cek("football_analytics", U_FA)
+    if b is None: return None
+    L = defaultdict(list); G = defaultdict(lambda: [0, 0])
+    for r in csv.DictReader(io.StringIO(b.decode("utf8"))):
+        if not r["lambda_home"] or r["home_score"] == "": continue
+        x, y = float(r["lambda_home"]), float(r["lambda_away"]); g = G[r["league_slug"]]; g[0] += int(r["home_score"]) + int(r["away_score"]); g[1] += x + y
+        L[r["league_slug"]].append((" ".join(parca(r["home_team"])), " ".join(parca(r["away_team"])), x, y, dt.date.fromisoformat(r["kickoff_utc"][:10]).toordinal()))
+    ort = sum(g[0] for g in G.values()) / sum(g[1] for g in G.values()); O = {}
+    for e in fut:
+        T = L.get(lig(e["_l"])[0])
+        if not T: continue
+        n = defaultdict(int)
+        for t in T: n[t[0]] += 1; n[t[1]] += 1
+        h, a = esle(e["HN"], n), esle(e["AN"], n)
+        if not h or not a or h == a or min(n[h], n[a]) < 5: continue
+        mh, ma, A, D = takim_gucu(T); g = G[lig(e["_l"])[0]]; k = (g[0] + 400 * ort) / (g[1] + 400)     # model golü biraz az tahmin ediyor: ölçülen sapmayla düzelt
+        O[str(e["C"])] = {"lam": [round(k * math.exp(mh + A[h] + D[a]), 3), round(k * math.exp(ma + A[a] + D[h]), 3)]}
+    return O
+
+# ---------- ClubElo: gol farkı dağılımından maç sonucu ----------
+def elo(cek, fut, gun):
+    b = cek("clubelo", U_ELO)
+    if b is None: return None
+    R = list(csv.DictReader(io.StringIO(b.decode("utf8", "replace")))); O = {}
+    if not R or "HomeTeam" not in R[0]: raise ValueError("biçim")
+    for e in fut:
+        M = [r for r in R if r["Date"] == str(e["_t"].date()) and r["Country"] == lig(e["_l"])[1]]
+        h, a = esle(e["HN"], {r["HomeTeam"] for r in M}), esle(e["AN"], {r["AwayTeam"] for r in M})
+        r = next((r for r in M if r["HomeTeam"] == h and r["AwayTeam"] == a), None)
+        if not r: continue
+        p = {"0": 0, "1": 0, "2": 0}
+        for k, v in r.items():
+            m = re.fullmatch(r"GD([<=>])(-?\d+)", k or "")
+            if m: g = int(m[2]) + {"<": -1, "=": 0, ">": 1}[m[1]]; p["0" if g > 0 else "1" if g == 0 else "2"] += float(v)
+        if .97 < sum(p.values()) < 1.03: O[str(e["C"])] = {"ms": {k: round(v, 4) for k, v in p.items()}}
+    return O
+
+# ---------- The Odds API: Avrupa bahis şirketlerinin ortalaması, payı ayıklanmış ----------
+def odds(cek, fut, gun):
+    K = os.environ.get("ODDS_API_KEY", "").strip()
+    if not K: raise ValueError("anahtar bekliyor")
+    N = defaultdict(list)
+    for e in fut:
+        if lig(e["_l"])[2]: N[lig(e["_l"])[2]].append(e)
+    O = {}; oldu = not N
+    for s, E in sorted(N.items(), key=lambda q: -len(q[1]))[:ODDS_LIG]:
+        b = cek("odds_api", U_ODDS.format(s, K))
+        if b is None: break
+        oldu = True; M = json.loads(b)
+        for e in E:
+            Y = [m for m in M if abs((dt.datetime.fromisoformat(m["commence_time"].replace("Z", "+00:00")) - e["_t"]).total_seconds()) <= 3600]
+            h, a = esle(e["HN"], {m["home_team"] for m in Y}), esle(e["AN"], {m["away_team"] for m in Y})
+            m = next((m for m in Y if m["home_team"] == h and m["away_team"] == a), None)
+            if not m: continue
+            P = defaultdict(list)
+            for k in m["bookmakers"]:
+                for q in k["markets"]:
+                    c = q["outcomes"]
+                    if any(o["price"] <= 1 for o in c): continue
+                    t = sum(1 / o["price"] for o in c)
+                    for o in c:
+                        if q["key"] == "h2h": P["ms", {h: "0", a: "2"}.get(o["name"], "1")].append(1 / o["price"] / t)
+                        elif q["key"] == "totals" and o["name"] == "Over" and o["point"] % 1 == .5: P["au", str(o["point"])].append(1 / o["price"] / t)
+            x = {}
+            for (t, k), v in P.items():
+                if len(v) >= 3: x.setdefault(t, {})[k] = round(sum(v) / len(v), 4)
+            if x: x["n"] = len(m["bookmakers"]); O[str(e["C"])] = x
+    return O if oldu else None
+
+KAYNAK = {"football_analytics": ("Football Analytics", fa), "clubelo": ("ClubElo", elo), "odds_api": ("Avrupa piyasası", odds)}
+
+def topla(ev, gun, cek, kaynak, oku, yaz, yol):
+    """{maç kodu: {kaynak adı: görüş}}. Başarılı kaynak aynı gün yeniden okunmaz."""
+    D = oku(yol, {}); D = D if D.get("gun") == str(gun) else {"gun": str(gun), "kaynak": {}}
+    for k, (ad, f) in KAYNAK.items():
+        if k in D["kaynak"]: continue
+        E = ev if k == "odds_api" else [e for e in ev if e["GT"] == 1]
+        try: O = f(cek, E, gun)
+        except (ValueError, KeyError, TypeError) as h:
+            print(f"{k}: {h}"); kaynak(k, ok=False, durum=str(h) if str(h) in ("anahtar bekliyor", "biçim") else "veri biçimi değişmiş", adet=0); continue
+        if O is None: continue      # cek hatayı zaten kaydetti
+        D["kaynak"][k] = O; kaynak(k, ok=True, durum="HTTP 200", adet=len(O))
+    yaz(yol, D); R = defaultdict(dict)
+    for k, O in D["kaynak"].items():
+        for c, x in O.items(): R[c][KAYNAK[k][0]] = x
+    return R
+
+def ihtimal(x, tur, cizgi, yon, iy=.45):
+    """Görüşün bu seçime verdiği yüzde; kaynak o türü bilmiyorsa None."""
+    if "lam" in x and "ms" not in x:
+        P = lambda k, l: math.exp(-l) * l ** k / math.factorial(k); h, a = x["lam"]
+        p = [(i, j, P(i, h) * P(j, a)) for i in range(11) for j in range(11)]; T = lambda f: 100 * sum(v for i, j, v in p if f(i, j))
+        if tur == "kg": q = T(lambda i, j: i and j); return q if yon == "Var" else 100 - q
+        if tur in ("ust", "iy", "ev", "dep"):
+            l = {"ust": h + a, "iy": (h + a) * iy, "ev": h, "dep": a}[tur]; q = 100 * sum(P(k, l) for k in range(int(cizgi) + 1)); return q if yon == "Alt" else 100 - q
+        x = {"ms": {"0": T(lambda i, j: i > j) / 100, "1": T(lambda i, j: i == j) / 100, "2": T(lambda i, j: i < j) / 100}}
+    if tur == "ust" and str(cizgi) in x.get("au", {}): q = 100 * x["au"][str(cizgi)]; return q if yon == "Üst" else 100 - q
+    m = x.get("ms") or {}
+    if tur == "ms" and {"1": "0", "X": "1", "2": "2"}[yon] in m: return 100 * m[{"1": "0", "X": "1", "2": "2"}[yon]]
+    if tur == "cs" and len(m) == 3: return 100 * sum(m[k] for k in {"1-X": "01", "1-2": "02", "X-2": "12"}[yon])
