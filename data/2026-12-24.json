@@ -4,7 +4,7 @@
  "attempt": 2,
  "oddsAt": "24 Ara 01.42 (Nesine)",
  "note": "Merdivenin 1. basamağı (2. deneme). Gol tablosuyla karşılaştırıldı, bir maç yedekle değişti. Altı maçın hiçbirinde model görüşü ve güncel kadro bilgisi yok, bunu hesaba kat kral. En güvenilir kupon %54,8; art arda 5 basamak ≈ %4,9. Bugün 5 yerine 3 kupon var: kalan maçlar güven ya da MBS kuralına takıldı. Kaybetmeyi göze alabileceğin kadarıyla oyna kral.",
- "status": "pending",
+ "status": "skipped",
  "coupons": [
   {
    "conf": 54.8,
@@ -110,8 +110,8 @@
      "pm": 75.2,
      "pr": 74,
      "px": null,
-     "res": "pending",
-     "score": "",
+     "res": "lost",
+     "score": "İY 0-0, MS 0-0",
      "src": [
       "Nesine bülteni (24 Ara 01.42)",
       "iddaa·lab: bu maç yok",
@@ -239,8 +239,8 @@
      "pm": 75.2,
      "pr": 74,
      "px": null,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 1-1, MS 3-1",
      "src": [
       "Nesine bülteni (24 Ara 01.42)",
       "iddaa·lab: bu maç yok",
@@ -272,7 +272,7 @@
    "name": "Kupon 1",
    "note": "",
    "odd": "1,13",
-   "status": "pending"
+   "status": "lost"
   },
   {
    "conf": 51.8,
@@ -380,8 +380,8 @@
      "pm": 74.9,
      "pr": 73,
      "px": null,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 2-0, MS 2-2",
      "src": [
       "Nesine bülteni (24 Ara 01.42)",
       "iddaa·lab: bu maç yok",
@@ -507,8 +507,8 @@
      "pm": 72.1,
      "pr": 71,
      "px": null,
-     "res": "pending",
-     "score": "",
+     "res": "lost",
+     "score": "İY 1-1, MS 1-2",
      "src": [
       "Nesine bülteni (24 Ara 01.42)",
       "iddaa·lab: bu maç yok",
@@ -540,7 +540,7 @@
    "name": "Kupon 2",
    "note": "Fajr Sepasi – Shams Azar Qazvin çıkarıldı: Fajr son 5 maçın 5'inde berabere kaldı ve beklenen gol 2,1, beraberlik riski yüksek. Yerine yedekteki ZOB Ahan 1-X kondu.",
    "odd": "1,20",
-   "status": "pending"
+   "status": "lost"
   },
   {
    "conf": 51.1,
@@ -644,8 +644,8 @@
      "pm": 75,
      "pr": 72,
      "px": null,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 1-2, MS 1-2",
      "src": [
       "Nesine bülteni (24 Ara 01.42)",
       "iddaa·lab: bu maç yok",
@@ -774,8 +774,8 @@
      "pm": 72.3,
      "pr": 71,
      "px": null,
-     "res": "pending",
-     "score": "",
+     "res": "lost",
+     "score": "İY 0-0, MS 2-0",
      "src": [
       "Nesine bülteni (24 Ara 01.42)",
       "iddaa·lab: bu maç yok",
@@ -807,7 +807,7 @@
    "name": "Kupon 3",
    "note": "",
    "odd": "1,20",
-   "status": "pending"
+   "status": "lost"
   },
   {
    "conf": 63,
