@@ -40,6 +40,8 @@ Ajanlar sırayla, birer kez çalışır; dosyaların tam yolu istemde verilir. A
 
 **Danışman**: tartışma bitince aynı pencerede "Danışmana sor" düğmesi çıkar. Sayfa, adresi `ayar.json` içindeki `danisman` alanından alıp `worker/` aracısına yalnızca maç kodunu yollar; aracı Claude API'ye web aramasıyla bir kez sorar, cevabı saklar. Anahtar yalnızca Cloudflare'de durur, depoya ya da sayfaya yazma. Güven yalnızca düşebilir, kupon değişmez. Kupon Takibi sayfasındaki eski değerlendirme bölümü durur ama siteden artık açılmaz; `ai` koleksiyonuna ve `sample` iznine dokunma.
 
+**Sonuçları kontrol et** (Kuponlar sekmesi, `sonucBak`): tarayıcı canlı skoru ve biten maçı iddaa.com'dan okur, seçimi `tutKural` ile "ön sonuç" olarak gösterir. Hiçbir yere yazmaz; `sonuc.json` kaydı gelince o geçerlidir. Kupa maçında uzatma ihtimali yüzünden kaydı bekler.
+
 **Maç dosyası** (`engine/dosya.py` → `data/auto/dosya.json`, `oran.yml` yarım saatte bir): kupondaki maçların son 20 maçı, aralarındaki maçlar, puan durumu, açıklanan ilk 11 ve gün içi Nesine oranları. Tartışmayı `tartisma.js` bu dosyadan kurar: seçimi geçmiş maçlarda tek tek dener, eksik veriyi açıkça söyler. Ziyaretçinin tarayıcısı iddaa.com'a ulaşamazsa oran bu dosyadan, saatiyle gelir. iddaa.com yanıtındaki `wodd` alanı Nesine oranıyla aynıdır. Kupona ve yayındaki yüzdeye dokunmaz.
 
 ## Claude'un günlük işi

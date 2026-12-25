@@ -138,7 +138,7 @@ const anlam=i=>{const w=(i.why||[]).find(x=>/^Seçim: .*tutar/.test(x));return w
 // Maçın son hâli: yayın dosyası, sonuc.json ve varsa canlı skor
 const YK=i=>i.t.slice(0,2)<"07"?1:0,sira=i=>YK(i)+i.t;
 function hal(i){const y=S.yayin,x=i.res==="pending"&&((S.sonuc||{})[y.date]||{})[i.code+"|"+i.p]||i,an=saat(Date.now());
- if(x.res!=="pending"&&x.res!=="elle")return{res:x.res,skor:x.score,d:DU[x.res]};
+ if(x.res!=="pending"&&x.res!=="elle")return{res:x.res,skor:x.score,on:x.on,d:DU[x.res]};
  const c=CSK[i.code];if(c)return{res:"pending",canli:c,d:["wait","Canlı"]};
  const ba=y.date<BUGUN?(YK(i)&&y.date===gunu(Date.now()-864e5)?an>=i.t.replace(".",":"):true):!YK(i)&&an>=i.t.replace(".",":");
  return{res:"pending",ba,d:ba?["wait","Sonuç bekleniyor"]:["off",gece(i.t)]}}
@@ -147,14 +147,27 @@ function suan(p,h,a){let m;if(m=p.match(/^MS ([1X2])/))return m[1]===(h>a?"1":h<
  if(m=p.match(/^(Ev |Dep )?(\d+),5 (Alt|Üst)/)){const n=!m[1]?h+a:m[1]==="Ev "?h:a;return(n>+m[2])===(m[3]==="Üst")}return null}
 let CSK={};
 async function takip(){const y=S.yayin;if(!y)return;const I=y.coupons.filter(c=>c.sport!=="basketbol").flatMap(c=>c.items).filter(i=>{const h=hal(i);return h.canli||h.ba});if(!I.length||y.date<gunu(Date.now()-864e5))return;
- const [L,so]=await Promise.all([idd("events?st=1&type=1&version=0").catch(()=>null),j("data/auto/sonuc.json")]);if(so)S.sonuc=so;CSK={};if(L)for(const i of I){const c=(L.sc||{})[i.code];if(c&&[2,3,4].includes(c.s))CSK[i.code]=c}kuponlar()}
+ const [L,so]=await Promise.all([idd("events?st=1&type=1&version=0").catch(()=>null),j("data/auto/sonuc.json")]);if(so)S.sonuc=so;onKoy();CSK={};if(L)for(const i of I){const c=(L.sc||{})[i.code];if(c&&[2,3,4].includes(c.s))CSK[i.code]=c}kuponlar()}
+// "Sonuçları kontrol et": sistem kaydı + canlı skor + iddaa.com'un biten maç kaydı. Sistem kaydı gelince ön sonucun yerini alır.
+let ONS={},SNB={};const KUPA=/kupa|\bcup\b|copa|coppa|pokal|coupe|taça/i;
+function onKoy(){const g=S.yayin&&S.yayin.date;if(!g)return;S.sonuc=S.sonuc||{};const R=S.sonuc[g]=S.sonuc[g]||{};for(const[k,v]of Object.entries(ONS))if(!R[k]&&v.g===g)R[k]=v}
+async function bitenSkor(i,spor){const al=u=>fetch("https://statisticsv2.iddaa.com/statistics/"+u,{cache:"no-store"}).then(r=>r.ok?r.json():Promise.reject(r.status)).then(x=>x.data),t=spor===2?"basketball":"soccer";
+ const[c,d]=await Promise.all([al(`${t}/match-card/${i.code}`),al(`${t}/recent-matches/${i.code}?matchHistoryType=2&isOnlyCurrentTournament=false`)]);if(!c||!d)return null;
+ const m=(d.m||[]).find(m=>m.t===c.ts&&m.h.n===d.h.n&&m.a.n===d.a.n);return m&&m.h.rs!=null&&m.a.rs!=null?{h:m.h.rs,a:m.a.rs,ih:m.h.fhs,ia:m.a.fhs,kupa:spor===1&&KUPA.test(c.lg.n+" "+i.l)}:null}
+async function sonucBak(elle){const y=S.yayin;if(!y||SNB.is)return;SNB={is:elle};if(elle)kuponlar();await takip();
+ const hepsi=y.coupons.flatMap(c=>c.items.map(i=>[i,c.sport==="basketbol"||/^(NBA|EuroLeague|EuroCup)/i.test(i.l)?2:1])),bek=hepsi.filter(([i])=>{const h=hal(i);return h.res==="pending"&&h.ba&&!h.canli});let hata=0;const not=[];
+ await Promise.all(bek.map(async([i,sp])=>{try{const b=await bitenSkor(i,sp);if(!b)return;const sk=(sp===1&&b.ih!=null?`İY ${b.ih}-${b.ia}, `:"")+`MS ${b.h}-${b.a}`;
+  if(b.kupa){not.push(`${i.m} ${sk}: kupa maçı, uzatma ihtimaline karşı sistem kaydını bekliyorum.`);return}
+  const f=tutKural(i.p),v=f&&f(b.h,b.a,b.ih,b.ia);if(v==null)not.push(`${i.m} ${sk}: bu seçimi kendim hesaplayamadım.`);else ONS[i.code+"|"+i.p]={g:y.date,m:i.m,p:i.p,pr:i.pr,res:v?"won":"lost",score:sk,on:1}}catch(x){hata++}}));
+ onKoy();const H=hepsi.map(([i])=>hal(i)),n=f=>H.filter(f).length,bit=n(h=>h.res!=="pending"),t=n(h=>h.res==="won"),ya=n(h=>h.res==="lost"),ca=n(h=>h.canli),be=n(h=>h.res==="pending"&&h.ba&&!h.canli),kal=H.length-bit-ca-be;
+ SNB={yazi:elle||bit?`${saat(Date.now())} kontrolü: ${H.length} maçtan ${bit?`${bit} tanesi bitti (${[t&&t+" tuttu",ya&&ya+" yattı"].filter(Boolean).join(", ")||"iptal"})`:"henüz biten yok"}${ca?`, ${ca} tanesi oynanıyor`:""}${kal?`, ${kal} tanesi başlamadı`:""}${be?`, ${be} tanesinin sonucu bekleniyor`:""}.`:"",not:not.concat(hata&&elle?["Bazı skorlar alınamadı. Reklam engelleyici ya da VPN varsa kapatıp yeniden dene."]:[])};kuponlar();ciz()}
 const riskli=c=>{const o=parseFloat(String(c.odd).replace(",",".")),p=c.conf/100,b=100/o;return p*o>1?`<p class="rsk"><b>Risk uzmanı: oynanabilir.</b> Kasanın en çok %${say(Math.min(1,Math.round(2500*(p*o-1)/(o-1))/100))} kadarı.</p>`:`<p class="rsk"><b>Risk uzmanı: pas, oynama.</b> Bu oran için en az %${say(Math.ceil(b))} tutma ihtimali gerekir, bizde %${say(c.conf)}. Kupon tahmin olarak burada duruyor.</p>`};
 function kuponlar(){const y=S.yayin,o=document.getElementById("kup");
  if(!y){o.innerHTML="<p>Kuponlar şu an alınamadı. Sayfayı yenile.</p>";return}
  const bu=y.date===BUGUN,an=saat(Date.now()),dis=y.coupons.some(c=>c.items.some(i=>i.xo));
  const mac=i=>{const x=hal(i),c=x.canli,t=c?suan(i.p,c.ht.r,c.at.r):null;
-  return`<div class="mac"><div class="ad"><span>${e(i.m)}</span><b class="${x.d[0]}">${e(x.d[1])}</b></div><p class="sec">${e(i.p)}</p>${anlam(i)?`<p class="ne">${e(anlam(i))}</p>`:""}${x.skor?`<p class="ne">Skor: ${e(x.skor)}</p>`:""}${c?`<p class="ne"><b>${c.ht.r}-${c.at.r}</b>, ${c.s===4?"devre arası":"yaklaşık "+dakika(c)+". dakika"}${t==null?"":t?". Bu skorla tutuyor.":". Bu skorla tutmuyor."}</p>`:""}<dl class="orn"><div><dt>Nesine</dt><dd>${e(i.o)}</dd></div><div><dt>Dış piyasa</dt><dd>${i.xo?e(i.xo):"yok"}</dd></div><div><dt>Güven</dt><dd>%${say(i.pr)}</dd></div></dl><button class="dur" data-m="${e(i.code)}">Ajanlar tartışsın</button></div>`};
- o.innerHTML=`<p>${bu?tarih(y.date)+" kuponları.":`Bugün için yayında kupon yok${an<"06:11"?", yenileri 06.11'de çıkar":""}. Bunlar ${tarih(y.date)} kuponları.`} Sonuçlar geldikçe kendiliğinden işlenir.</p><div class="kupler">${y.coupons.map(c=>{const I=[...c.items].sort((a,b)=>sira(a)<sira(b)?-1:1),H=I.map(hal),v=H.map(x=>x.res),st=v.includes("lost")?"lost":v.every(x=>x==="won"||x==="void")?"won":"pending",d=DU[st],n=v.filter(x=>x!=="pending").length,w=v.filter(x=>x==="won").length,k=v.indexOf("pending"),x=H[k];
+  return`<div class="mac"><div class="ad"><span>${e(i.m)}</span><b class="${x.d[0]}">${e(x.d[1])}</b></div><p class="sec">${e(i.p)}</p>${anlam(i)?`<p class="ne">${e(anlam(i))}</p>`:""}${x.skor?`<p class="ne">Skor: ${e(x.skor)}${x.on?" (ön sonuç, sistem kaydı bekleniyor)":""}</p>`:""}${c?`<p class="ne"><b>${c.ht.r}-${c.at.r}</b>, ${c.s===4?"devre arası":"yaklaşık "+dakika(c)+". dakika"}${t==null?"":t?". Bu skorla tutuyor.":". Bu skorla tutmuyor."}</p>`:""}<dl class="orn"><div><dt>Nesine</dt><dd>${e(i.o)}</dd></div><div><dt>Dış piyasa</dt><dd>${i.xo?e(i.xo):"yok"}</dd></div><div><dt>Güven</dt><dd>%${say(i.pr)}</dd></div></dl><button class="dur" data-m="${e(i.code)}">Ajanlar tartışsın</button></div>`};
+ o.innerHTML=`<p>${bu?tarih(y.date)+" kuponları.":`Bugün için yayında kupon yok${an<"06:11"?", yenileri 06.11'de çıkar":""}. Bunlar ${tarih(y.date)} kuponları.`} Sonuçlar geldikçe kendiliğinden işlenir.</p><button class="ana" id="snb"${SNB.is?" disabled":""}>${SNB.is?"Skorlara bakılıyor…":"Sonuçları kontrol et"}</button><div role="status">${SNB.yazi?`<p class="on">${e(SNB.yazi)}</p>`:""}${(SNB.not||[]).map(x=>`<p class="soft">${e(x)}</p>`).join("")}</div><div class="kupler">${y.coupons.map(c=>{const I=[...c.items].sort((a,b)=>sira(a)<sira(b)?-1:1),H=I.map(hal),v=H.map(x=>x.res),st=v.includes("lost")?"lost":v.every(x=>x==="won"||x==="void")?"won":"pending",d=DU[st],n=v.filter(x=>x!=="pending").length,w=v.filter(x=>x==="won").length,k=v.indexOf("pending"),x=H[k];
   const yazi=st==="won"?"Kupon tuttu.":st==="lost"?"Kupon yattı."+(k>=0?" Kalan maç sonucu değiştirmez.":""):`${I.length>1?`${I.length} maçtan ${n?w+" tanesi tuttu":"henüz biten yok"}. `:""}${x.canli?"Şu an oynanıyor: ":x.ba?"Sonucu beklenen: ":"Sıradaki "+gece(I[k].t).toLowerCase()+", "}${I[k].m}.`;
   return`<section class="kart"><div class="tepe"><h3>${e(c.name)}</h3><span class="${d[0]}">${d[1]}</span></div><div class="ilr" aria-hidden="true">${H.map(x=>`<i class="${x.res==="pending"?(x.canli?"wait":""):x.d[0]}"></i>`).join("")}</div><p class="drm">${e(yazi)}</p><div class="top"><span><b>${e(c.odd)}</b>toplam oran</span><span><b>%${say(c.conf)}</b>tutma ihtimali</span></div>${st==="pending"?riskli(c):""}${I.map(mac).join("")}</section>`}).join("")}</div>
  <p class="soft">Oranlar ${e(y.oddsAt.replace(" (Nesine)",""))} itibarıyla. ${dis?"Dış piyasa, Avrupa bahis şirketlerinin ortalama oranıdır; her seçim türünde bulunmaz.":/bekliyor/.test(((S.kay||{}).odds_api||{}).durum||"")?"Dış piyasa oranı için The Odds API anahtarı bekleniyor.":"Bu kuponlarda dış piyasa oranı bulunamadı."}</p>
@@ -252,7 +265,7 @@ async function kontrol(elle){const an=document.getElementById("an"),b=document.g
   CAN={kim};yazi=kim?`<b class="ok">${M[kim].ad} çalışıyor</b><br>${surer[kim]}`:q?"<b>Bir iş sırada bekliyor</b>":"<b>Şu an çalışan yok</b><br>Ekip sıradaki işi bekliyor.";
   if(s)alt=`Son robot turu ${zaman(s.updated_at)}, ${s.conclusion==="success"?"sorunsuz bitti":"hata verdi"}. `;alt+="Kontrol: "+saat(Date.now())}
  catch(x){CAN={};yazi="<b>Durum alınamadı</b>";alt=x===403||x===429?"GitHub'ın saatlik sorgu sınırı doldu, biraz sonra dene.":"Bağlantıyı kontrol edip yeniden dene."}
- an.innerHTML=yazi;document.getElementById("ans").textContent=alt;b.disabled=false;if(once!==CAN.kim){if(once&&!CAN.kim){await yukle();kuponlar()}ciz()}}
+ an.innerHTML=yazi;document.getElementById("ans").textContent=alt;b.disabled=false;if(once!==CAN.kim){if(once&&!CAN.kim){await yukle();onKoy();kuponlar()}ciz()}}
 document.getElementById("kontrol").onclick=()=>kontrol(true);
 setInterval(()=>{if(!document.hidden)kontrol()},12e4);
 // ---- Canlı maç ajanı: yalnızca dokununca çalışır, iddaa.com'un herkese açık canlı verisini okur ----
@@ -288,11 +301,11 @@ async function canliAc(){const b=document.getElementById("tara"),y=document.getE
 let G="ofis";function goster(h){G=h==="kuponlar"||/^mac-/.test(h)?"kupon":h&&!M[h]?G:"ofis";document.body.dataset.g=G;document.querySelectorAll(".sekme a").forEach(a=>a.dataset.s===G?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"))}
 const git=()=>{const h=location.hash.slice(1),o=G;goster(h);if(o!==G||h==="kuponlar"){if(G==="kupon"&&matchMedia("(min-width:1000px)").matches){if(h==="kuponlar")document.getElementById("kuponG").scrollIntoView({block:"start"})}else if(o!==G)scrollTo(0,0)}ac(h)},kapa=()=>{TUR++;history.replaceState(null,"",location.pathname+location.search+(G==="kupon"?"#kuponlar":""));document.getElementById("d").close()};
 document.getElementById("ofis").onclick=x=>{const b=x.target.closest("[data-k]");if(b)location.hash=b.dataset.k};
-document.getElementById("kup").onclick=x=>{const b=x.target.closest("[data-m]");if(b)location.hash="mac-"+b.dataset.m};
+document.getElementById("kup").onclick=x=>{if(x.target.closest("#snb"))return sonucBak(true).then(()=>document.getElementById("snb").focus({preventScroll:true}));const b=x.target.closest("[data-m]");if(b)location.hash="mac-"+b.dataset.m};
 setInterval(()=>{if(!document.hidden)takip()},12e4);
 document.getElementById("kapat").onclick=kapa;document.getElementById("d").addEventListener("cancel",x=>{x.preventDefault();kapa()});document.getElementById("d").onclick=x=>{if(x.target.id==="d")kapa()};
 addEventListener("hashchange",git);
 async function yukle(){const [kay,karne,sonuc,ajan,gun,ix]=await Promise.all(["kaynaklar","karne","sonuc","ajan",BUGUN].map(x=>j(`data/auto/${x}.json`)).concat(j("data/index.json")));
  const son=((ix||{}).dates||[]).slice().sort().filter(g=>g<=BUGUN).pop();S={kay,karne,sonuc,ajan,gun,dosya:await j("data/auto/dosya.json"),yayin:son&&await j(`data/${son}.json`)}}
-(async()=>{await yukle();kuponlar();ciz();oynat(!matchMedia("(prefers-reduced-motion:reduce)").matches);git();takip();kontrol(true)})();
+(async()=>{await yukle();kuponlar();ciz();oynat(!matchMedia("(prefers-reduced-motion:reduce)").matches);git();sonucBak(false);kontrol(true)})();
 </script></body></html>
