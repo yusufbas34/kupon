@@ -1,0 +1,9 @@
+/* Bütün sayfaların ortak rengi ve sekmeleri. Renkler ofis resminden alındı. */
+:root{color-scheme:dark;--bg:#0f1b26;--card:#172836;--ink:#eaf2f6;--soft:#a9bcc8;--line:#2c4455;--ok:#62d79f;--no:#ff9a8d;--off:#a9bcc8;--wait:#f2c14e;--altin:#f2c14e;--cam:#74d3e8;--on:#f2c14e;--onink:#241a02;
+--mute:#a9bcc8;--rule:#2c4455}
+body{background:#0f1b26 linear-gradient(#0f1b26,#16283a) fixed;padding-bottom:84px}
+.sekme{position:fixed;left:0;right:0;bottom:0;z-index:5;display:grid;grid-template-columns:repeat(4,1fr);background:#0b151e;border-top:1px solid var(--line);padding:4px 6px calc(4px + env(safe-area-inset-bottom))}
+.sekme a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:54px;font:600 .82rem/1.1 system-ui,sans-serif;color:var(--soft);text-decoration:none;border-radius:10px}
+.sekme svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.sekme a[aria-current]{color:var(--altin)}.sekme a:focus-visible{outline:2px solid var(--altin);outline-offset:-2px}
+@media(min-width:821px){body{padding-bottom:0}.sekme{position:sticky;top:0;bottom:auto;display:flex;justify-content:center;gap:6px;border:0;border-bottom:1px solid var(--line);padding:8px}.sekme a{flex-direction:row;gap:8px;min-height:44px;padding:0 18px;font-size:.98rem}.sekme a[aria-current]{background:#20313f}}
