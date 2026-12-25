@@ -1,5 +1,5 @@
-# 2026-12-25 taslak · oranlar 25 Ara 15.28 (Nesine)
-Seçili liglerde 0 futbol maçı var (bültende 43); 0 aday; güven yüzünden 0, MBS yüzünden 0 maç elendi.
+# 2026-12-25 taslak · oranlar 25 Ara 15.36 (Nesine)
+Seçili liglerde 0 futbol maçı var (bültende 37); 0 aday; güven yüzünden 0, MBS yüzünden 0 maç elendi.
 Seçili liglerde bugün futbol maçı yok; bugün pas.
 
 ## Basket Kuponu · oran 1,26 · güven %63 · risk: pas (başa baş için güven %79,4 gerekir)
