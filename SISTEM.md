@@ -6,22 +6,33 @@ GitHub Actions veriyi toplar, kuralları uygular ve taslağı hazırlar; bu kıs
 |---|---|
 | `data/auto/ozet.md` | Bugünün taslağı, tek ekranlık özet. **Claude'un okuyacağı tek dosya.** |
 | `data/auto/<gün>.json` | Taslağın tamamı (analiz maddeleriyle) |
+| `data/auto/karne.json` | Tür, lig ve oran aralığına göre tutan/beklenen/dönüş (`kupon.py karne`) |
 | `data/auto/sonuc.json` | Biten maçların skorları ve tuttu/yattı sonucu |
 | `data/arsiv/<yıl-ay>.csv` | Bültendeki bütün futbol maçlarının skoru, hakemi, gol dakikaları ve ham istatistikleri (kodlar: `engine/kupon.py` içindeki `IST`). `istatistik.html` bunu gösterir |
 | `data/auto/kaynaklar.json` | Kaynakların durumu (`kaynaklar.html` gösterir) |
 
 Elle çalıştırma: `gh api -X POST repos/yusufbas34/kupon/actions/workflows/kupon.yml/dispatches -f ref=main -f 'inputs[is]=sabah'` (ya da `sonuc`).
 
+## Ligler
+Yalnızca `engine/kupon.py` içindeki `LIG` listesi: Türkiye Süper Lig ve 1. Lig; İngiltere Premier Lig ve Championship; La Liga, Serie A, Bundesliga, 2. Bundesliga, Ligue 1, Ligue 2; Portekiz, Belçika, Hollanda, İskoçya Premiership, Danimarka, İsveç, Suudi Arabistan; UEFA'nın üç kupası. Basket: NBA, EuroLeague, EuroCup, FIBA kupaları. Uygun maç yoksa o gün kupon olmaz; başka ligden doldurulmaz.
+
+## Üç ajan (`.claude/agents/`)
+| Sıra | Ajan | Girdi → çıktı |
+|---|---|---|
+| 1 | `arastirmaci` | ozet.md → `arastirma.md` (kadro, motivasyon) |
+| 2 | `analizci` | ozet.md + arastirma.md → `yorum.json` |
+| 3 | `risk-uzmani` | hepsi + `kasa` satırı → yorum.json'a risk ve veto |
+
+Ajanlar sırayla, birer kez çalışır; dosyaların tam yolu istemde verilir. Ajan türü listede yoksa genel ajana ilgili `.claude/agents/*.md` dosyasını okutup uygulat.
+
 ## Claude'un günlük işi
-1. `git pull`, `data/auto/ozet.md` oku. Tarih bugün değilse yukarıdaki komutla `sabah` çalıştır.
-2. Yorumla. Özetteki `birleşik` satırı iki takımın son 5 genel + iç/dış saha ortalamalarını birleştirir (gol, korner, sarı kart).
-   - Seçim bu tabloyla çelişiyorsa `alt` ya da `yedek` ile değiştir; destekliyorsa bunu `why` satırında sayılarla yaz.
-   - Beklenen değer çizgiye yakınsa (ör. 9 korner beklentisinde 8,5 üst ≈ %54) güvenli sayma. En az %70 kuralı burada da geçerli.
-   - Goller iddaa.com takım geçmişinden, korner ve kart kendi arşivimizden gelir. Birleşik satırı yoksa yeterli maç yok demektir; uydurma, "istatistik yetersiz" yaz.
-   - Korner seçimi ancak Nesine'de pazar açıksa ve adı doğrulandıysa konur ("Tanınmayan yüksek çizgili pazarlar" bölümü ipucu verir).
-   Şüpheli maçlarda kadro ve form kontrol et. Kararı `yorum.json` olarak yaz (hepsi isteğe bağlı):
-   `{"not":"…","mac":{"<kod>":{"why":["Kadro: …"],"alt":"3,5 Alt","yedek":<yedek maç kodu>,"neden":"…"}}}`
-   `alt`, o maçın özetteki alternatiflerinden biri; `yedek`, özetin Yedek bölümündeki bir maç olmalı.
+1. `git pull`, `data/auto/ozet.md` oku. Tarih bugün değilse yukarıdaki komutla `sabah` çalıştır. Kupon ve basket yoksa ajanları çalıştırma: sonuçları işle (3–7), "bugün pas" de.
+2. `ladder/current` dosyasıyla `python3 engine/kupon.py kasa <ladder dosyası>` çalıştır, sonra üç ajanı sırayla çalıştır. `yorum.json` biçimi (hepsi isteğe bağlı):
+   `{"not":"…","cikar":["<kod>"],"risk":{"<kod>":"…"},"mac":{"<kod>":{"why":["Kadro: …"],"alt":"3,5 Alt","yedek":<yedek maç kodu>,"neden":"…"}}}`
+   - `alt`, o maçın özetteki alternatiflerinden biri; `yedek`, özetin Yedek bölümündeki bir maç olmalı. `cikar`, o maçın bulunduğu kuponu tümden kaldırır.
+   - Goller iddaa.com takım geçmişinden, korner ve kart kendi arşivimizden gelir. Birleşik satırı yoksa "istatistik yetersiz".
+   - Korner seçimi ancak Nesine'de pazar açıksa ve adı doğrulandıysa konur.
+   - Risk notunu motor yazar (çeyrek Kelly, tavan %1); ajan yalnızca gerekçe ekler, tavanı düşürür ya da kuponu çıkarır.
 3. `ladder/current` belgesini `db_get` + `as_file:true` ile dosyaya al (içeriğini okuma).
 4. `python3 engine/kupon.py yayinla <ladder dosyası> yorum.json <geçici klasör>`
 5. `<geçici klasör>/ladder.json` dosyasını `db_write_files` ile `update`, `ifVersion` = çıktıda yazan sürüm. Çakışırsa 3. adımdan yeniden başla.

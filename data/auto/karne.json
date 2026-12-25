@@ -1,0 +1,388 @@
+{
+ "kupon": {
+  "Futbol": {
+   "n": 53,
+   "tutan": 25,
+   "beklenen": 30.0,
+   "donus": 31.08
+  },
+  "Basket": {
+   "n": 7,
+   "tutan": 4,
+   "beklenen": 4.5,
+   "donus": 5.03
+  }
+ },
+ "secim": {
+  "Futbol": {
+   "n": 106,
+   "tutan": 77,
+   "beklenen": 79.7,
+   "donus": 85.72
+  },
+  "Basket": {
+   "n": 7,
+   "tutan": 4,
+   "beklenen": 4.5,
+   "donus": 5.03
+  }
+ },
+ "lig": {
+  "Fransa Ligue 2": {
+   "n": 4,
+   "tutan": 2,
+   "beklenen": 3.0,
+   "donus": 2.28
+  },
+  "Türkiye 1. Lig": {
+   "n": 3,
+   "tutan": 3,
+   "beklenen": 2.3,
+   "donus": 3.28
+  },
+  "Belçika Pro Lig": {
+   "n": 4,
+   "tutan": 3,
+   "beklenen": 3.1,
+   "donus": 3.36
+  },
+  "İtalya Serie A": {
+   "n": 5,
+   "tutan": 4,
+   "beklenen": 3.8,
+   "donus": 4.46
+  },
+  "İspanya La Liga": {
+   "n": 3,
+   "tutan": 1,
+   "beklenen": 2.3,
+   "donus": 1.11
+  },
+  "Avusturya Bundesliga": {
+   "n": 2,
+   "tutan": 1,
+   "beklenen": 1.5,
+   "donus": 1.12
+  },
+  "Almanya 2. Bundesliga": {
+   "n": 1,
+   "tutan": 1,
+   "beklenen": 0.8,
+   "donus": 1.12
+  },
+  "Fransa Ligue 1": {
+   "n": 1,
+   "tutan": 1,
+   "beklenen": 0.8,
+   "donus": 1.13
+  },
+  "İngiltere Championship": {
+   "n": 2,
+   "tutan": 2,
+   "beklenen": 1.5,
+   "donus": 2.26
+  },
+  "Almanya Bundesliga 2": {
+   "n": 3,
+   "tutan": 3,
+   "beklenen": 2.3,
+   "donus": 3.37
+  },
+  "Türkiye Süper Ligi": {
+   "n": 3,
+   "tutan": 2,
+   "beklenen": 2.3,
+   "donus": 2.22
+  },
+  "İngiltere 1. Lig": {
+   "n": 5,
+   "tutan": 3,
+   "beklenen": 3.8,
+   "donus": 3.34
+  },
+  "Portekiz Premier Lig": {
+   "n": 5,
+   "tutan": 4,
+   "beklenen": 3.7,
+   "donus": 4.54
+  },
+  "İspanya 2. Lig": {
+   "n": 2,
+   "tutan": 2,
+   "beklenen": 1.5,
+   "donus": 2.26
+  },
+  "İngiltere Premier Lig": {
+   "n": 2,
+   "tutan": 2,
+   "beklenen": 1.6,
+   "donus": 2.22
+  },
+  "Macaristan 1. Ligi": {
+   "n": 1,
+   "tutan": 1,
+   "beklenen": 0.8,
+   "donus": 1.2
+  },
+  "Avustralya A-Ligi": {
+   "n": 1,
+   "tutan": 1,
+   "beklenen": 0.8,
+   "donus": 1.14
+  },
+  "Güney Afrika Premier Lig": {
+   "n": 3,
+   "tutan": 3,
+   "beklenen": 2.3,
+   "donus": 3.38
+  },
+  "Mısır Premier Lig": {
+   "n": 5,
+   "tutan": 3,
+   "beklenen": 3.7,
+   "donus": 3.3
+  },
+  "İngiltere 2. Lig": {
+   "n": 1,
+   "tutan": 1,
+   "beklenen": 0.8,
+   "donus": 1.12
+  },
+  "Suudi Arabistan Pro Lig": {
+   "n": 4,
+   "tutan": 1,
+   "beklenen": 3.0,
+   "donus": 1.14
+  },
+  "İtalya Kupası": {
+   "n": 1,
+   "tutan": 1,
+   "beklenen": 0.8,
+   "donus": 1.11
+  },
+  "Japonya J Ligi": {
+   "n": 2,
+   "tutan": 2,
+   "beklenen": 1.6,
+   "donus": 2.25
+  },
+  "İngiltere Lig Kupası": {
+   "n": 1,
+   "tutan": 1,
+   "beklenen": 0.8,
+   "donus": 1.11
+  },
+  "Polonya Ekstraklasa": {
+   "n": 1,
+   "tutan": 1,
+   "beklenen": 0.8,
+   "donus": 1.17
+  },
+  "UEFA Şamp. Ligi Kadınlar": {
+   "n": 2,
+   "tutan": 1,
+   "beklenen": 1.6,
+   "donus": 1.12
+  },
+  "UEFA Konferans Ligi": {
+   "n": 10,
+   "tutan": 6,
+   "beklenen": 7.3,
+   "donus": 6.8
+  },
+  "Türkiye Süper Lig": {
+   "n": 2,
+   "tutan": 1,
+   "beklenen": 1.5,
+   "donus": 1.11
+  },
+  "Hollanda Eredivisie": {
+   "n": 1,
+   "tutan": 1,
+   "beklenen": 0.8,
+   "donus": 1.11
+  },
+  "Almanya Bundesliga": {
+   "n": 1,
+   "tutan": 0,
+   "beklenen": 0.7,
+   "donus": 0.0
+  },
+  "İtalya Serie B": {
+   "n": 1,
+   "tutan": 1,
+   "beklenen": 0.7,
+   "donus": 1.1
+  },
+  "Hollanda 1. Lig": {
+   "n": 1,
+   "tutan": 1,
+   "beklenen": 0.7,
+   "donus": 1.11
+  },
+  "Norveç Eliteserien, Düş./Yük.": {
+   "n": 1,
+   "tutan": 1,
+   "beklenen": 0.7,
+   "donus": 1.11
+  },
+  "Katar QSL Kupası": {
+   "n": 1,
+   "tutan": 1,
+   "beklenen": 0.7,
+   "donus": 1.1
+  },
+  "İtalya Süper Kupası": {
+   "n": 1,
+   "tutan": 0,
+   "beklenen": 0.8,
+   "donus": 0.0
+  },
+  "İngiltere Trophy Kupası": {
+   "n": 3,
+   "tutan": 3,
+   "beklenen": 2.2,
+   "donus": 3.22
+  },
+  "Türkiye Kupası": {
+   "n": 2,
+   "tutan": 2,
+   "beklenen": 1.4,
+   "donus": 2.15
+  },
+  "Tunus 1. Lig": {
+   "n": 1,
+   "tutan": 1,
+   "beklenen": 0.7,
+   "donus": 1.09
+  },
+  "İngiltere Profesyonel Gelişim Ligi": {
+   "n": 1,
+   "tutan": 1,
+   "beklenen": 0.7,
+   "donus": 1.1
+  },
+  "Fas Botola Pro": {
+   "n": 1,
+   "tutan": 1,
+   "beklenen": 0.8,
+   "donus": 1.07
+  },
+  "Yunanistan Süper Lig": {
+   "n": 1,
+   "tutan": 1,
+   "beklenen": 0.8,
+   "donus": 1.06
+  },
+  "Portekiz 2. Lig": {
+   "n": 2,
+   "tutan": 2,
+   "beklenen": 1.5,
+   "donus": 2.17
+  },
+  "İskoçya Championship": {
+   "n": 2,
+   "tutan": 0,
+   "beklenen": 1.5,
+   "donus": 0.0
+  },
+  "Japonya İmparator Kupası": {
+   "n": 2,
+   "tutan": 2,
+   "beklenen": 1.4,
+   "donus": 2.17
+  },
+  "İskoçya 1. Lig": {
+   "n": 1,
+   "tutan": 0,
+   "beklenen": 0.7,
+   "donus": 0.0
+  },
+  "İran Pro Ligi": {
+   "n": 2,
+   "tutan": 0,
+   "beklenen": 1.4,
+   "donus": 0.0
+  },
+  "BAE - Arap Körfez Ligi": {
+   "n": 2,
+   "tutan": 2,
+   "beklenen": 1.5,
+   "donus": 2.14
+  }
+ },
+ "tur": {
+  "Alt": {
+   "n": 26,
+   "tutan": 20,
+   "beklenen": 19.8,
+   "donus": 22.5
+  },
+  "Üst": {
+   "n": 34,
+   "tutan": 25,
+   "beklenen": 25.2,
+   "donus": 27.81
+  },
+  "Diğer": {
+   "n": 16,
+   "tutan": 12,
+   "beklenen": 12.2,
+   "donus": 13.34
+  },
+  "Çifte şans": {
+   "n": 30,
+   "tutan": 20,
+   "beklenen": 22.4,
+   "donus": 22.07
+  }
+ },
+ "oran": {
+  "1,10–1,19": {
+   "n": 82,
+   "tutan": 60,
+   "beklenen": 61.7,
+   "donus": 67.35
+  },
+  "1,10 altı": {
+   "n": 23,
+   "tutan": 16,
+   "beklenen": 17.2,
+   "donus": 17.17
+  },
+  "1,20 ve üstü": {
+   "n": 1,
+   "tutan": 1,
+   "beklenen": 0.8,
+   "donus": 1.2
+  }
+ },
+ "model": {
+  "Model görüşü var": {
+   "n": 26,
+   "tutan": 19,
+   "beklenen": 19.8,
+   "donus": 21.28
+  },
+  "Model yok": {
+   "n": 80,
+   "tutan": 58,
+   "beklenen": 59.9,
+   "donus": 64.44
+  }
+ },
+ "kupon_7gun": {
+  "Futbol": {
+   "n": 23,
+   "tutan": 11,
+   "beklenen": 12.3,
+   "donus": 13.27
+  },
+  "Basket": {
+   "n": 5,
+   "tutan": 2,
+   "beklenen": 3.2,
+   "donus": 2.51
+  }
+ }
+}

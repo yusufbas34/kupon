@@ -4,6 +4,7 @@
   python3 engine/kupon.py sonuc               biten maçlar   -> data/auto/sonuc.json
   python3 engine/kupon.py yayinla LADDER [YORUM] CIKTI_KLASORU
                                               yorumlanmış taslak -> site dosyası + ladder/current yazımı + SNAP satırı
+  python3 engine/kupon.py karne | kasa LADDER  tutma karnesi | oynanan kuponların birim cinsinden durumu
 Kurallar: sadece okuma, bahis yok, para yok. Reddeden siteye (403/429) aynı çalışmada tekrar gidilmez."""
 import csv, datetime as dt, glob, gzip, json, math, os, re, sys, time, urllib.error, urllib.request
 
@@ -22,6 +23,13 @@ simdi = lambda: dt.datetime.now(TSI)
 damga = lambda t: f"{t.day} {AY[t.month-1]} {t:%H.%M}"
 tr = lambda x, n=2: f"{x:.{n}f}".replace(".", ",")
 sayi = lambda s: float(str(s).replace(",", "."))
+
+# Yusuf'un seçtiği ligler (25.12.2026). Nesine adı baştan eşleşir; ", Şampiyonluk Turu" gibi ekler sayılır.
+LIG = {1: r"Türkiye (Süper Ligi?|1\. Lig)|İngiltere (Premier Lig|Championship)|İspanya La Liga|İtalya Serie A|Almanya (Bundesliga( 2)?|2\. Bundesliga)|"
+          r"Fransa Ligue [12]|Portekiz (Premier Lig|Liga Portugal)|Belçika Pro Lig|Hollanda Eredivisie|İskoçya Premiership|Danimarka S[uü]per ?[Ll]ig[ai]?|İsveç Allsvenskan|"
+          r"Suudi Arabistan Pro Lig|UEFA (Şampiyonlar|Şamp\.|Avrupa|Konferans) Ligi",
+       2: r"NBA|EuroLeague|EuroCup|(FIBA )?(Basketbol )?Şampiyonlar Ligi|FIBA (Avrupa|Europe)[^,]*"}
+def lig_uygun(e): return bool(re.match(rf"({LIG[e['GT']]})\s*(\(Basketbol\)\s*)?(,|$)", e["_l"])) and not re.search("Kadın|Genç|U19|U21", e["_l"])
 
 def oku(yol, yoksa=None):
     try:
@@ -338,6 +346,7 @@ def sabah():
     if ev is None: sys.exit("Nesine bülteni alınamadı; taslak değiştirilmedi.")
     ev = [e for e in ev if t < e["_t"] < son]; L = lab(); its = []; elenen = {"pr düşük": 0, "MBS": 0}
     fut = [e for e in ev if e["GT"] == 1]; arsiv_kuyruk(fut); A = arsiv_oku()
+    ev = [e for e in ev if lig_uygun(e)]; tum = len(fut); fut = [e for e in ev if e["GT"] == 1]
     M = []; X = {e["C"]: lab_bul(e, L) for e in fut}
     sira = sorted(((min(s["mbs"] for s in S) > KURAL["mac"], -S[0]["pr"], e["C"], e) for e in fut if (S := secenekler(e, X[e["C"]])) and S[0]["pr"] >= 60), key=lambda q: q[:3])
     GM = gecmis_al([q[3] for q in sira], gun)
@@ -351,11 +360,11 @@ def sabah():
         its.append(futbol_item(e, x, S, t, A, B, G))
     C, yedek = kupon_kur(its, gun); bk = basket([e for e in ev if e["GT"] == 2], gun, t)
     en = C[0]["conf"] if C else 0
-    note = (f"En güvenilir kupon %{tr(en,1)}; art arda 5 basamak ≈ %{tr(100*(en/100)**5,1)}." if C else "Kurallara uyan kupon çıkmadı.") + \
-           (f" Bugün {KURAL['kupon']} yerine {len(C)} kupon var: kalan maçlar güven ya da MBS kuralına takıldı." if len(C) < KURAL["kupon"] else "")
+    note = (f"En güvenilir kupon %{tr(en,1)}; art arda 5 basamak ≈ %{tr(100*(en/100)**5,1)}." if C else "Seçili liglerde kurallara uyan futbol kuponu yok; bugün pas." if fut else "Seçili liglerde bugün futbol maçı yok; bugün pas.") + \
+           (f" Bugün {KURAL['kupon']} yerine {len(C)} kupon var: kalan maçlar güven ya da MBS kuralına takıldı." if C and len(C) < KURAL["kupon"] else "")
     d = dict(date=str(gun), oddsAt=damga(t) + " (Nesine)", note=note, coupons=C, basket=bk, yedek=yedek[:6], maclar=sorted(M, key=lambda m: m["t"]), pazar=tanimsiz(fut),
-             tarama=dict(futbol=len(fut), aday=len(its), elenen=elenen))
-    yaz(os.path.join(AUTO, f"{gun}.json"), d)
+             tarama=dict(futbol=len(fut), bulten=tum, aday=len(its), elenen=elenen))
+    yaz(os.path.join(AUTO, f"{gun}.json"), d); karne()
     with open(os.path.join(AUTO, "ozet.md"), "w", encoding="utf8") as f: f.write(ozet(d))
     print(ozet(d))
 
@@ -368,18 +377,70 @@ def tanimsiz(fut):
                 P.setdefault(str(m["MTID"]), []).append(f"{e['C']} {tr(m['SOV'],1)} {'/'.join(tr(c['O']) for c in sorted(m['OCA'], key=lambda c: c['N']))}")
     return {k: v[:3] for k, v in P.items()}
 
+# ---------- risk ve karne ----------
+def basabas(o): return tr(100 / sayi(o), 1)
+
+def risk(o, conf):
+    """Çeyrek Kelly, kasanın en çok %1'i. Tutar yok, yalnızca yüzde. Ajan bu tavanı düşürebilir, yükseltemez."""
+    o, q = sayi(o), float(conf) / 100; f = (q * o - 1) / (o - 1) / 4
+    return f"risk: en çok kasanın %{tr(min(100 * f, 1), 1)}'i" if f >= .001 else f"risk: pas (başa baş için güven %{tr(100 / o, 1)} gerekir)"
+
+def karne():
+    """Yayınlanan bütün kuponların karnesi: tür, lig ve oran aralığına göre tutan / beklenen / 1 birimlik düz oyunda dönüş."""
+    K = {}; S = oku(os.path.join(AUTO, "sonuc.json"), {})
+    def ekle(grup, ad, tuttu, pr, o):
+        k = K.setdefault(grup, {}).setdefault(ad, dict(n=0, tutan=0, beklenen=0, donus=0)); k["n"] += 1; k["tutan"] += tuttu; k["beklenen"] += pr / 100; k["donus"] += sayi(o) * tuttu
+    for f in sorted(glob.glob(VERI + "/20*.json")):
+        d = oku(f, {}); uygula(d.get("coupons", []), S.get(d.get("date"), {}))
+        for c in d.get("coupons", []):
+            b = "Basket" in c["name"]
+            if c["status"] in ("won", "lost"):
+                ekle("kupon", "Basket" if b else "Futbol", c["status"] == "won", float(c["conf"]), c["odd"])
+                if d["date"] >= str(simdi().date() - dt.timedelta(days=7)): ekle("kupon_7gun", "Basket" if b else "Futbol", c["status"] == "won", float(c["conf"]), c["odd"])
+            for i in c["items"]:
+                if i["res"] not in ("won", "lost") or not i.get("pr"): continue
+                w = i["res"] == "won"; p = i["p"]; o = sayi(i["o"])
+                if b: ekle("secim", "Basket", w, i["pr"], i["o"]); continue
+                ekle("secim", "Futbol", w, i["pr"], i["o"]); ekle("lig", i["l"].strip(), w, i["pr"], i["o"])
+                ekle("tur", "Çifte şans" if "ÇŞ" in p else "Üst" if "Üst" in p else "Alt" if "Alt" in p else "Diğer", w, i["pr"], i["o"])
+                ekle("oran", "1,10 altı" if o < 1.1 else "1,10–1,19" if o < 1.2 else "1,20 ve üstü", w, i["pr"], i["o"])
+                ekle("model", "Model görüşü var" if i.get("pl") else "Model yok", w, i["pr"], i["o"])
+    for g in K.values():
+        for k in g.values(): k["beklenen"] = round(k["beklenen"], 1); k["donus"] = round(k["donus"], 2)
+    yaz(os.path.join(AUTO, "karne.json"), K)
+
+def karne_satiri():
+    K = oku(os.path.join(AUTO, "karne.json"), {})
+    y = lambda g, a: (lambda k: f"{a} {k['tutan']}/{k['n']} (beklenen {tr(k['beklenen'],1)}, 1 birimlik oyunda {tr(k['n'],0)} → {tr(k['donus'],1)})")(K[g][a])
+    return "\n".join(["## Karne"] + [f"{b}: " + " · ".join(y(g, a) for a in K[g]) for g, b in (("kupon", "Kuponlar"), ("kupon_7gun", "Son 7 gün"), ("tur", "Seçim türü"), ("oran", "Oran"), ("model", "Model")) if g in K])
+
+def kasa(ladder):
+    """Yalnızca Yusuf'un oynadım dediği kuponların birim cinsinden durumu (tutar yok)."""
+    with open(ladder, encoding="utf8") as f: ham = f.read()
+    try: L = json.loads(ham)
+    except ValueError: L = next(json.loads(s) for s in ham.splitlines() if s.startswith("{"))
+    L = L.get("data", L); T = [(r["date"], c) for r in L["rungs"] for c in r["coupons"]] + [(g, c) for g, cs in L.get("extra", {}).items() for c in cs]
+    O = sorted(((g, c["status"], sayi(c["odd"])) for g, c in T if c.get("played") and c["status"] in ("won", "lost")), key=lambda x: x[0])
+    if not O: print("Oynandı işaretli, sonuçlanmış kupon yok."); return
+    son = [x for x in O if x[0] >= str(simdi().date() - dt.timedelta(days=7))]; kayip = 0
+    for x in reversed(O):
+        if x[1] == "won": break
+        kayip += 1
+    print(f"Oynanan {len(O)} kupon; son 7 günde {len(son)} kupon, net {tr(sum(o - 1 if s == 'won' else -1 for _, s, o in son),2)} birim; üst üste kayıp {kayip}.")
+
 def ozet(d):
     """Yorum için kısa özet: uzun analizler yok, yalnızca karar için gerekenler."""
-    s = lambda i: f"{i['code']} | {i['t']} {i['m']} | {i['l']} | {i['p']} {i['o']} | piyasa {i['pm']} model {i.get('pl') or '-'} geçmiş {(i.get('_s') or [{}])[0].get('pa') or '-'} → %{i['pr']} | alt: {'; '.join(i['alt']) or '-'}" + (f" | ⚠ {', '.join(i['_uyari'])}" if i.get("_uyari") else "")
+    s = lambda i: f"{i['code']} | {i['t']} {i['m']} | {i['l']} | {i['p']} {i['o']} | piyasa {i['pm']} model {i.get('pl') or '-'} geçmiş {(i.get('_s') or [{}])[0].get('pa') or '-'} → %{i['pr']} (başa baş %{basabas(i['o'])}) | alt: {'; '.join(i['alt']) or '-'}" + (f" | ⚠ {', '.join(i['_uyari'])}" if i.get("_uyari") else "")
     def bs(i):
         b = i.get("_b") or {}
         return [f"  birleşik: " + " | ".join(f"{k} {tr(b[k],1)} (" + ", ".join(f"{c}Ü %{p}" for c, p in b["ust"][k].items()) + ")" for k in CIZGI if k in b)] if b.get("ust") else []
     st = lambda L: [z for i in L for z in [s(i)] + bs(i)]
     T = d["tarama"]
-    o = [f"# {d['date']} taslak · oranlar {d['oddsAt']}", f"{T['futbol']} futbol maçı tarandı, {T['aday']} aday; güven yüzünden {T['elenen']['pr düşük']}, MBS yüzünden {T['elenen']['MBS']} maç elendi.", d["note"]]
-    for c in d["coupons"] + d["basket"]: o += [f"\n## {c['name']} · oran {c['odd']} · güven %{c['conf']}"] + st(c["items"])
+    o = [f"# {d['date']} taslak · oranlar {d['oddsAt']}", f"Seçili liglerde {T['futbol']} futbol maçı var (bültende {T['bulten']}); {T['aday']} aday; güven yüzünden {T['elenen']['pr düşük']}, MBS yüzünden {T['elenen']['MBS']} maç elendi.", d["note"]]
+    for c in d["coupons"] + d["basket"]: o += [f"\n## {c['name']} · oran {c['odd']} · güven %{c['conf']} · {risk(c['odd'], c['conf'])}"] + st(c["items"])
     if d["yedek"]: o += ["\n## Yedek"] + st(d["yedek"])
     if d["pazar"]: o += ["\n## Tanınmayan yüksek çizgili pazarlar (korner olabilir; Nesine'de adını doğrula)"] + [f"MTID {k}: {'; '.join(v)}" for k, v in d["pazar"].items()]
+    o += ["", karne_satiri()]
     o.append(f"\nBirleşik istatistiği olan maç: {sum('gol' in m for m in d['maclar'])}/{len(d['maclar'])}")
     return "\n".join(o) + "\n"
 
@@ -502,11 +563,15 @@ def yayinla(ladder, yorum, cikti):
                 for i in c["items"]: i["why"] += Y.get("mac", {}).get(str(i["code"]), {}).get("why", [])
                 a, b = c["items"]; c.update(odd=tr(sayi(a["o"]) * sayi(b["o"])), conf=round(a["pr"] * b["pr"] / 100, 1), played=False)
                 for i in c["items"]: i.pop("_s", None); i.pop("_uyari", None); i.pop("_b", None)
+            cikar = {str(k) for k in Y.get("cikar", [])}; C = [c for c in C if not cikar & {str(i["code"]) for i in c["items"]}]
             C.sort(key=lambda c: -c["conf"])
+            for c in C: c["note"] = risk_notu(c, Y)
             for k, c in enumerate(C, 1): c.update(name=f"Kupon {k}", id=f"d{int(gun[8:])}k{k}")
             yeni = dict(n=n, date=gun, oddsAt=D["oddsAt"], note=" ".join(filter(None, [f"Merdivenin {n}. basamağı ({L['attempt']}. deneme).", Y.get("not", ""), D["note"], "Kaybetmeyi göze alabileceğin kadarıyla oyna kral."])), status="pending", coupons=C)
-            L["rungs"].append(yeni)
-    if D and D["basket"] and gun not in L.setdefault("extra", {}): L["extra"][gun] = [c | {"played": False} for c in D["basket"]]
+            if C: L["rungs"].append(yeni)
+            else: yeni = None; print("Bütün futbol kuponları çıkarıldı; bugün pas.")
+    if D and D["basket"] and gun not in L.setdefault("extra", {}): 
+        if not {str(k) for k in Y.get("cikar", [])} & {str(i["code"]) for c in D["basket"] for i in c["items"]}: L["extra"][gun] = [c | {"played": False, "note": risk_notu(c, Y)} for c in D["basket"]]
     os.makedirs(cikti, exist_ok=True)
     yaz(os.path.join(cikti, "ladder.json"), {k: L[k] for k in ("attempt", "start", "history", "rungs", "extra")})
     for r in eski + ([yeni | {"attempt": L["attempt"]}] if yeni else []):
@@ -518,6 +583,10 @@ def yayinla(ladder, yorum, cikti):
     print(f"Hazır. ladder/current okunan sürüm: {ver}. Yeni basamak: {yeni['n'] if yeni else 'yok'}")
     for r in L["rungs"][-2:]: print(r["date"], r["status"], [(c["name"], c["status"], c["odd"], c["conf"]) for c in r["coupons"]])
 
+def risk_notu(c, Y):
+    ek = next((Y["risk"][str(i["code"])] for i in c["items"] if str(i["code"]) in Y.get("risk", {})), "")
+    x = risk(c["odd"], c["conf"]); return " ".join(filter(None, [c.get("note", ""), x[0].upper() + x[1:] + ".", ek]))
+
 def alt_uygula(i, p):
     s = next(s for s in i["_s"] if s["p"] == p)
     i.update(p=s["p"], o=tr(s["o"]), pm=s["pm"], pl=s["pl"], pr=s["pr"], mbs=s["mbs"])
@@ -528,5 +597,7 @@ if __name__ == "__main__":
     a = sys.argv[1:]
     if a == ["sabah"]: sabah()
     elif a == ["sonuc"]: sonuc(); arsiv_isle()
+    elif a == ["karne"]: karne(); print(karne_satiri())
+    elif a[:1] == ["kasa"] and len(a) == 2: kasa(a[1])
     elif a[:1] == ["yayinla"] and len(a) in (3, 4): yayinla(a[1], a[2] if len(a) == 4 else None, a[-1])
     else: sys.exit(__doc__)
