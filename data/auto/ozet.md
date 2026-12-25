@@ -1,33 +1,18 @@
-# 2026-12-24 taslak · oranlar 24 Ara 13.05 (Nesine)
-38 futbol maçı tarandı, 9 aday; güven yüzünden 17, MBS yüzünden 12 maç elendi.
-En güvenilir kupon %55,5; art arda 5 basamak ≈ %5,3. Bugün 5 yerine 4 kupon var: kalan maçlar güven ya da MBS kuralına takıldı.
+# 2026-12-25 taslak · oranlar 25 Ara 05.21 (Nesine)
+46 futbol maçı tarandı, 3 aday; güven yüzünden 21, MBS yüzünden 22 maç elendi.
+En güvenilir kupon %52,6; art arda 5 basamak ≈ %4,0. Bugün 5 yerine 1 kupon var: kalan maçlar güven ya da MBS kuralına takıldı.
 
-## Kupon 1 · oran 1,13 · güven %55.5
-3452265 | 15:00 A. Keçiörengücü – Kocaelispor | Türkiye Kupası | ÇŞ 1-2 1,06 | piyasa 76.5 model - geçmiş 74.5 → %75 | alt: İY 0,5 Üst 1,11 (%70) | ⚠ model yok
-  birleşik: gol 2,7 (1,5Ü %75, 2,5Ü %51, 3,5Ü %29)
-3402737 | 21:00 Cer. Cleopatra – El Ahly (Mıs) | Mısır Premier Lig | ÇŞ X-2 1,07 | piyasa 75.8 model - geçmiş 75.1 → %74 | alt: ÇŞ 1-2 1,12 (%71); 3,5 Alt 1,11 (%71); Ev 1,5 Alt 1,12 (%70) | ⚠ model yok
-  birleşik: gol 2,6 (1,5Ü %74, 2,5Ü %49, 3,5Ü %27)
+## Kupon 1 · oran 1,16 · güven %52.6
+3407191 | 18:35 Al Ahli Dubai – AL Wahda | BAE - Arap Körfez Ligi | Ev 2,5 Alt 1,08 | piyasa 74.2 model - geçmiş 82.1 → %73 | alt: ÇŞ 1-2 1,10 (%72); İY 0,5 Üst 1,12 (%70) | ⚠ model yok
+  birleşik: gol 3,0 (1,5Ü %81, 2,5Ü %59, 3,5Ü %36)
+3407118 | 16:30 F. Khuzestan – GOL Gohar | İran Pro Ligi | ÇŞ 1-X 1,07 | piyasa 76.0 model - geçmiş 69.8 → %72 | alt: - | ⚠ model yok
+  birleşik: gol 1,7 (1,5Ü %51, 2,5Ü %24, 3,5Ü %9)
 
-## Kupon 2 · oran 1,13 · güven %54.0
-3402740 | 16:00 Paykan – M. Sepahan | İran Pro Ligi | ÇŞ 1-2 1,06 | piyasa 75.7 model - geçmiş 74.0 → %74 | alt: 3,5 Alt 1,07 (%73) | ⚠ model yok
-  birleşik: gol 2,6 (1,5Ü %73, 2,5Ü %48, 3,5Ü %26)
-3402741 | 14:30 Fajr Sepasi – Shams Azar Qazvin | İran Pro Ligi | ÇŞ 1-2 1,07 | piyasa 74.6 model - geçmiş 72.5 → %73 | alt: - | ⚠ model yok
-  birleşik: gol 2,1 (1,5Ü %62, 2,5Ü %35, 3,5Ü %16)
-
-## Kupon 3 · oran 1,16 · güven %52.6
-3402750 | 15:50 Al Nasr Dubai – Khor Fakkan | BAE - Arap Körfez Ligi | 4,5 Alt 1,07 | piyasa 74.7 model - geçmiş 73.5 → %73 | alt: İY 0,5 Üst 1,07 (%73) | ⚠ model yok
-  birleşik: gol 3,5 (1,5Ü %86, 2,5Ü %67, 3,5Ü %45)
-3407190 | 18:35 Sharjah – AL Ain | BAE - Arap Körfez Ligi | ÇŞ 1-2 1,08 | piyasa 74.8 model - geçmiş 71.8 → %72 | alt: Dep 2,5 Alt 1,12 (%70) | ⚠ model yok
-  birleşik: gol 2,3 (1,5Ü %67, 2,5Ü %40, 3,5Ü %20)
-
-## Kupon 4 · oran 1,18 · güven %51.1
-3484268 | 17:00 Göztepe – Çorum FK | Türkiye Kupası | İY 0,5 Üst 1,08 | piyasa 74.0 model - geçmiş 75.8 → %72 | alt: - | ⚠ model yok
-  birleşik: gol 3,1 (1,5Ü %82, 2,5Ü %61, 3,5Ü %39)
-3402738 | 18:00 AL Ittihad – ZED | Mısır Premier Lig | Ev 1,5 Alt 1,09 | piyasa 73.6 model - geçmiş 69.9 → %71 | alt: ÇŞ X-2 1,13 (%70); İY 1,5 Alt 1,08 (%70) | ⚠ model yok
-  birleşik: gol 2,5 (1,5Ü %72, 2,5Ü %47, 3,5Ü %25)
+## Basket Kuponu · oran 1,26 · güven %63
+3407463 | 04:00 Minnesota – Oklahoma | NBA | MS 1 (Minnesota kazanır) 1,26 | piyasa 63.4 model - geçmiş - → %63 | alt: LA Lakers – Philadelphia: Hnd (5,5) 1: LA Lakers +5,5 1,27 (%62); Golden State – Denver: MS 2 (Denver kazanır) 1,29 (%62); Minnesota – Oklahoma: Hnd (-1,5) 1: Minnesota -1,5 1,32 (%60)
 
 ## Yedek
-3402739 | 14:30 ZOB Ahan I. – Kheybar Khorramabad | İran Pro Ligi | ÇŞ 1-X 1,13 | piyasa 71.1 model - geçmiş 71.5 → %70 | alt: - | ⚠ model yok
-  birleşik: gol 2,0 (1,5Ü %61, 2,5Ü %34, 3,5Ü %15)
+3407189 | 15:50 AL Jazira (Bae) – AL Dhafra Scc | BAE - Arap Körfez Ligi | 4,5 Alt 1,10 | piyasa 72.8 model - geçmiş 87.0 → %71 | alt: - | ⚠ model yok
+  birleşik: gol 2,6 (1,5Ü %74, 2,5Ü %49, 3,5Ü %27)
 
-Birleşik istatistiği olan maç: 36/38
+Birleşik istatistiği olan maç: 25/46
