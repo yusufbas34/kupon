@@ -6,6 +6,7 @@ GitHub Actions veriyi toplar, kuralları uygular ve taslağı hazırlar; bu kıs
 |---|---|
 | `data/auto/ozet.md` | Bugünün taslağı, tek ekranlık özet. **Claude'un okuyacağı tek dosya.** |
 | `data/auto/<gün>.json` | Taslağın tamamı (analiz maddeleriyle) |
+| `data/auto/ajan.json` | Üç ajanın son işi. `yayinla`, `yorum.json` ile aynı klasördeki `arastirma.md` dosyasından üretir; `ofis.html` gösterir |
 | `data/auto/karne.json` | Tür, lig ve oran aralığına göre tutan/beklenen/dönüş (`kupon.py karne`) |
 | `data/auto/sonuc.json` | Biten maçların skorları ve tuttu/yattı sonucu |
 | `data/arsiv/<yıl-ay>.csv` | Bültendeki bütün futbol maçlarının skoru, hakemi, gol dakikaları ve ham istatistikleri (kodlar: `engine/kupon.py` içindeki `IST`). `istatistik.html` bunu gösterir |

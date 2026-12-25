@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ajan ofisi · Günün kuponları</title>
+<style>
+:root{color-scheme:light dark;--bg:#f6f7f5;--card:#fff;--ink:#1c211e;--soft:#5b655f;--line:#dde2de;--ok:#18794e;--no:#b42318;--off:#6b7280;--wait:#8a5a00;
+--wall:#e4ebe6;--wall2:#dfe5ec;--floor:#c9b08c;--floor2:#aab4bf;--desk:#8a5f3c;--desk2:#6f4a2d;--steel:#6d7884;--steel2:#535d68;--screen:#17231d;--glow:#7ff0b5;--dim:#7d8a83;--body:#33403a}
+@media(prefers-color-scheme:dark){:root{--bg:#131714;--card:#1c221e;--ink:#eaf0ec;--soft:#a3aea7;--line:#313a34;--ok:#5fd39b;--no:#ff9b8f;--off:#a1a8b3;--wait:#f0c069;
+--wall:#26302a;--wall2:#242b34;--floor:#5a4a36;--floor2:#3b444e;--desk:#7a5434;--desk2:#5a3c25;--steel:#66717d;--steel2:#474f59;--screen:#0c130f;--body:#4b5a52}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{max-width:1080px;margin:auto;padding:24px 16px 48px}h1{font-size:1.6rem;margin:.4em 0 .2em}p{margin:.4em 0;max-width:65ch}a{color:inherit}.soft{color:var(--soft)}
+.ofis{display:grid;grid-template-columns:1fr 2fr;gap:14px;margin:18px 0}
+.oda{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:12px;min-width:0}.oda h2{font-size:1rem;margin:0 0 2px}.oda>p{font-size:.88rem;margin:0 0 10px}
+.masalar{display:grid;grid-template-columns:1fr;gap:12px}.ajan .masalar{grid-template-columns:1fr 1fr}
+.masa{font:inherit;color:inherit;text-align:left;padding:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--card);cursor:pointer;display:flex;flex-direction:column;min-width:0;width:100%}
+.masa svg{display:block;width:100%;height:auto}.masa:hover{border-color:var(--ok)}:focus-visible{outline:3px solid var(--ok);outline-offset:2px}
+.et{padding:8px 10px 10px;display:block}.et b{display:block;line-height:1.25}.du{font-size:.84rem;font-weight:600;display:block;line-height:1.35;margin-top:2px}
+.ok{color:var(--ok)}.no{color:var(--no)}.off{color:var(--off)}.wait{color:var(--wait)}
+.akis{display:flex;flex-wrap:wrap;gap:6px 8px;padding:0;margin:8px 0;list-style:none;font-size:.94rem}.akis li:not(:last-child)::after{content:"→";margin-left:8px;color:var(--soft)}
+dialog{border:0;padding:0;background:var(--card);color:var(--ink);width:min(520px,100vw);max-width:none;height:100dvh;max-height:none;margin:0 0 0 auto;box-shadow:0 0 40px #0006}
+dialog::backdrop{background:#0008}.ust{position:sticky;top:0;background:var(--card);border-bottom:1px solid var(--line);display:flex;gap:12px;align-items:center;justify-content:space-between;padding:12px 16px}
+.ust h2{margin:0;font-size:1.2rem;line-height:1.2}.ust button{font:inherit;min-width:44px;min-height:44px;border:1px solid var(--line);border-radius:8px;background:none;color:inherit;cursor:pointer}
+.ic{padding:4px 16px 32px}.ic h3{font-size:1rem;margin:1.5em 0 .4em}.ic ul{padding-left:1.2em;margin:.3em 0}.ic li{margin:.3em 0}
+.k{border-top:1px solid var(--line);padding:10px 0;overflow-wrap:anywhere}.k .s{display:flex;flex-wrap:wrap;gap:2px 12px;justify-content:space-between;align-items:baseline}.k .s span{font-size:.86rem;font-weight:600}.k p{margin:.2em 0;font-size:.94rem}
+.uyari{border:1px solid var(--wait);border-radius:8px;padding:8px 12px;font-size:.92rem}
+.t{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.92rem;font-variant-numeric:tabular-nums}th,td{padding:6px 8px 6px 0;border-bottom:1px solid var(--line);text-align:right}th:first-child,td:first-child{text-align:left}
+@media(max-width:760px){.ofis{grid-template-columns:1fr}.masalar{grid-template-columns:1fr 1fr}.oda{padding:10px}.masalar{gap:10px}dialog{width:100vw;height:auto;max-height:88dvh;margin:auto 0 0;border-radius:16px 16px 0 0}}
+@media(prefers-reduced-motion:no-preference){.acik .isik{animation:y 2.4s ease-in-out infinite}.acik .kafa{animation:n 3.6s ease-in-out infinite}@keyframes y{50%{opacity:.35}}@keyframes n{50%{transform:translateY(1.5px)}}
+dialog[open]{animation:g .2s ease-out}@keyframes g{from{transform:translateY(24px);opacity:0}}}
+</style></head><body><main>
+<a href="./">← Kuponlara dön</a> · <a href="istatistik.html">İstatistikler</a> · <a href="kaynaklar.html">Kaynaklar</a>
+<h1>Ajan ofisi</h1>
+<p class="soft">Kuponu hazırlayan ekip. Bir masaya dokun: ne iş yaptığını, hangi siteden ne aldığını ve son işini gör.</p>
+<div class="ofis" id="ofis"></div>
+<h2 style="font-size:1.1rem">İş sırası</h2>
+<ol class="akis"><li>Veri toplayıcı</li><li>Araştırmacı</li><li>Analizci</li><li>Risk uzmanı</li><li>Koordinatör yayınlar</li><li>Skor ve karne</li></ol>
+<p class="soft">Yeşil ışık, masanın bugün iş kaydı olduğunu gösterir; canlı izleme değildir. Yüzdeler tahmindir, kaybetmeyi göze alabileceğin kadarıyla oyna.</p>
+</main>
+<dialog id="d" aria-labelledby="dt"><div class="ust"><h2 id="dt"></h2><button id="kapat" aria-label="Kapat">✕</button></div><div class="ic" id="di"></div></dialog>
+<script>
+const e=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const j=u=>fetch(u,{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null);
+const TR=o=>new Intl.DateTimeFormat("tr-TR",{timeZone:"Europe/Istanbul",...o});
+const gunu=t=>new Date(t).toLocaleDateString("sv-SE",{timeZone:"Europe/Istanbul"}),BUGUN=gunu(Date.now());
+const saat=t=>TR({hour:"2-digit",minute:"2-digit"}).format(new Date(t)),tarih=g=>TR({day:"numeric",month:"long"}).format(new Date(g+"T12:00:00+03:00"));
+const zaman=t=>t?(gunu(t)===BUGUN?"bugün "+saat(t):tarih(gunu(t))+" "+saat(t)):"henüz yok";
+const say=n=>String(n).replace(".",",");
+// Kaynak: [kaynaklar.json anahtarı, ad, adres, ne alıyor]
+const M={
+veri:{ad:"Veri toplayıcı",tip:"robot",oda:0,rol:"Oranları, model tahminlerini ve takım geçmişini toplar, seçili ligleri süzer, güveni hesaplar ve taslak kuponu çıkarır. Yapay zekâ kullanmaz, GitHub'da çalışan bir programdır.",vakit:"Her gece ve sabah, 01.07 ile 06.07 arasında dört kez kurulu. GitHub gecikirse kalan turlar yedek olur.",verir:"Araştırmacı ve Analizci",
+ k:[["nesine_bulten","Nesine bülteni","https://www.nesine.com/iddaa","Maçlar, saatler, oranlar, MBS"],["iddaa_lab","iddaa·lab","https://batuhanlgn.github.io/iddaa-lab/","Beklenen gol, maç sonucu, 2,5 alt/üst ve KG olasılıkları"],["iddaa_gecmis","iddaa.com takım geçmişi","https://www.iddaa.com","İki takımın son 20 maçı ve aralarındaki maçlar"],["arsiv","Kendi maç arşivimiz","istatistik.html","Korner, kart, şut, faul, xG ve hakem (Nesine canlı skordan birikir)"]],
+ kural:["Seçim güveni en az %70, kupon oranı 1,10–1,40.","2 maçlık kupona MBS 3 maç girmez.","Uygun maç yoksa kupon çıkmaz, başka ligden doldurulmaz.","Reddeden sitenin etrafından dolanmaz."]},
+skor:{ad:"Skor ve karne",tip:"robot",oda:0,rol:"Biten maçların skorunu bulur, seçimleri tuttu ya da yattı diye işler, tutma karnesini hesaplar. Yapay zekâ kullanmaz.",vakit:"Öğleden sonra ve gece iki saatte bir, ayrıca her veri turunda.",verir:"Analizci (karne) ve Koordinatör (sonuçlar)",
+ k:[["nesine_skor","Nesine canlı skor","https://www.nesine.com/iddaa/canli-skor/futbol","İlk yarı ve maç sonu skorları"],[null,"Yayınlanan kuponlar","./","Seçim, oran ve güven yüzdesi"]],
+ kural:["Futbol 90 dakika skoruna göre, basketbolda uzatma sayılır.","Emin olamadığı seçimi elle bakılmak üzere ayırır."]},
+sef:{ad:"Koordinatör",tip:"sef",oda:1,rol:"Üç ajanı sırayla çalıştırır, çıkan kararı kontrol eder, kuponu siteye yazar ve günün özetini gönderir. Seçimi kendi yapmaz.",vakit:"Her sabah 06.11.",verir:"Kupon sayfası",
+ k:[["nesine_bulten","Veri toplayıcının özeti","","Taslak kuponlar ve karne"],[null,"Üç ajanın dosyaları","","Araştırma, seçim ve risk kararı"]],
+ kural:["Günde tek basamak kurar, kurulmuş basamağı değiştirmez.","Oylara ve oynadım işaretlerine dokunmaz.","Bahis oynamaz, siteye giriş yapmaz."]},
+arastirmaci:{ad:"Araştırmacı",tip:"ara",oda:1,rol:"Kupondaki maçlar için sakat, cezalı, rotasyon ve maçın önemi haberlerini arar. Seçim yapmaz, yalnızca bulduğunu yazar.",vakit:"Her sabah 06.11'den sonra, ilk sırada.",verir:"Analizci ve Risk uzmanı",
+ k:[["nesine_bulten","Veri toplayıcının özeti","","Hangi maçlara bakacağı"],[null,"Web araması","","Spor haber siteleri ve kulüp haberleri; hangi siteye baktığı aşağıda, maçların altında yazar"]],
+ kural:["Maç başına en çok 1 arama, toplam 12.","4 günden eski habere eski yazar, bulamazsa bulunamadı der.","Tahmin ve uydurma yok."]},
+analizci:{ad:"Analizci",tip:"ana",oda:1,rol:"Piyasa, model, geçmiş maçlar ve haberleri birlikte okur. Zayıf seçimi değiştirir ya da çıkarır, gerekçesini yazar.",vakit:"Araştırmacı bitince.",verir:"Risk uzmanı",
+ k:[["nesine_bulten","Veri toplayıcının özeti","","Oran, piyasa ve model yüzdesi, birleşik gol, korner ve kart beklentisi"],[null,"Araştırmacının dosyası","","Kadro ve motivasyon haberleri"],[null,"Karne","","Hangi seçim türü beklendiği kadar tutuyor"]],
+ kural:["Güven yüzdesini kendisi yükseltemez.","Benzer güvende iki seçimden başa başa yakın olanı seçer.","Kupon sayısını doldurmaya çalışmaz."]},
+risk:{ad:"Risk uzmanı",tip:"risk",oda:1,rol:"Kasayı korur. Her kupon için kasanın en çok yüzde kaçı ya da pas der, gerekirse kuponu veto eder.",vakit:"Analizci bitince, yayından önce.",verir:"Koordinatör",
+ k:[["nesine_bulten","Risk hesabı","","Oran ve güvene göre üst sınır"],[null,"Analizcinin kararı","","Seçimler ve gerekçeleri"],[null,"Araştırmacının dosyası","","Doğrulanmış eksik oyuncu haberi"],[null,"Oynandı işaretli kuponlar","","Son 7 gün ve üst üste kayıp sayısı, tutar olmadan"]],
+ kural:["Para tutarı yazmaz, sormaz, saklamaz.","Kupon başına en çok kasanın %1'i, günde en çok %2.","Üst üste 5 kayıpta ara ver der.","Pas yazan kupon sayfada takip için durur, oynama önerisi değildir."]}};
+let S={};
+const kisi=(sac,ten,ust,ek="")=>`<g class="kafa"><path d="M66 122c0-24 14-33 34-33s34 9 34 33z" fill="${ust}"/><rect x="93" y="78" width="14" height="14" fill="${ten}"/><circle cx="100" cy="66" r="18" fill="${ten}"/>${sac}<circle cx="93" cy="67" r="1.8" fill="#222"/><circle cx="107" cy="67" r="1.8" fill="#222"/><path d="M95 75q5 3.5 10 0" fill="none" stroke="#222" stroke-width="1.5" stroke-linecap="round"/>${ek}</g>`;
+const robot=(renk)=>`<g class="kafa"><rect x="70" y="92" width="60" height="32" rx="7" fill="${renk}"/><rect x="95" y="84" width="10" height="9" fill="var(--steel2)"/><rect x="78" y="50" width="44" height="35" rx="8" fill="${renk}"/><path d="M100 50v-9" stroke="var(--steel2)" stroke-width="3"/><circle class="isik" cx="100" cy="39" r="4" fill="var(--glow)"/><rect x="84" y="60" width="32" height="13" rx="6" fill="var(--screen)"/><circle class="isik" cx="92" cy="66.500" r="3" fill="var(--glow)"/><circle class="isik" cx="108" cy="66.500" r="3" fill="var(--glow)"/></g>`;
+const FIG={
+veri:()=>robot("#8fa3b5")+`<g><rect x="150" y="62" width="36" height="62" rx="3" fill="var(--steel2)"/>${[70,82,94,106].map(y=>`<rect x="154" y="${y}" width="28" height="8" rx="1.500" fill="var(--screen)"/><circle class="isik" cx="159" cy="${y+4}" r="1.800" fill="var(--glow)"/>`).join("")}</g>`,
+skor:()=>robot("#c08a5c")+`<g transform="translate(24 100)"><circle r="13" cy="11" cx="14" fill="#fff" stroke="#333"/><path d="M14 5l6 4-2 7h-8l-2-7z" fill="#333"/></g>`,
+sef:()=>kisi(`<path d="M81 66c-3-26 41-26 38 0-4-9-10-12-19-12s-15 3-19 12z" fill="#3a2a20"/>`,"#e0ac83","#2f4858",`<path d="M100 92l-5 6 5 17 5-17z" fill="#d9a441"/><path d="M81 62a19 19 0 0 1 38 0" fill="none" stroke="#222" stroke-width="3"/><rect x="77" y="61" width="7" height="12" rx="3" fill="#222"/>`),
+arastirmaci:()=>kisi(`<path d="M80 74c-6-34 46-34 40 0l-3 10c2-22-6-26-17-26s-19 4-17 26z" fill="#8c4a2f"/>`,"#f0c6a4","#7a4b78",`<g fill="none" stroke="#222" stroke-width="1.800"><circle cx="93" cy="67" r="5.500"/><circle cx="107" cy="67" r="5.500"/><path d="M98.500 67h3"/></g>`)+`<g><rect x="18" y="116" width="40" height="7" fill="#f3efe3" stroke="#999" stroke-width=".7"/><rect x="21" y="109" width="36" height="7" fill="#e5dfcf" stroke="#999" stroke-width=".7"/><rect x="17" y="102" width="38" height="7" fill="#f3efe3" stroke="#999" stroke-width=".7"/></g><g stroke="#555" stroke-width="4" fill="none"><circle cx="157" cy="106" r="10" fill="#cfe6ee" stroke-width="3"/><path d="M164 113l9 9"/></g>`,
+analizci:()=>kisi(`<path d="M82 60c2-18 34-18 36 0-7-5-29-5-36 0z" fill="#1d1d1f"/><path d="M88 78q12 12 24 0v5q-12 9-24 0z" fill="#1d1d1f"/>`,"#b97f56","#2c6e63")+`<g><rect x="146" y="88" width="42" height="28" rx="3" fill="var(--screen)"/><path d="M151 110l8-8 7 4 8-11 9 5" fill="none" stroke="var(--glow)" stroke-width="2"/><path d="M167 116v7" stroke="var(--steel2)" stroke-width="5"/></g><g fill="#e8e3d6"><rect x="24" y="108" width="30" height="15" rx="2" stroke="#888" stroke-width=".7"/><path d="M29 112h20M29 116h20M29 120h12" stroke="#888"/></g>`,
+risk:()=>kisi(`<path d="M81 64c-1-22 39-24 38-1-8-2-14-6-20-6s-12 4-18 7z" fill="#a9adb0"/>`,"#d59f78","#6b2d2d",`<path d="M92 91l8 9 8-9 4 4-12 18-12-18z" fill="#f2f2f2"/>`)+`<path d="M166 86l17 6c0 17-6 27-17 32-11-5-17-15-17-32z" fill="#38618a" stroke="#fff" stroke-opacity=".5" stroke-width="1.500"/><path d="M158 104l6 7 11-14" fill="none" stroke="#fff" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"/><g><rect x="22" y="94" width="34" height="29" rx="3" fill="var(--steel)"/><circle cx="39" cy="108" r="7" fill="none" stroke="var(--screen)" stroke-width="2.500"/><path d="M39 108l4-4" stroke="var(--screen)" stroke-width="2"/></g>`};
+function sahne(k,ekran,acik){const m=M[k],r=m.tip==="robot";
+ return `<svg viewBox="0 0 200 160" aria-hidden="true"><rect width="200" height="126" fill="var(${r?"--wall2":"--wall"})"/><rect y="118" width="200" height="42" fill="var(${r?"--floor2":"--floor"})"/>
+<rect x="14" y="8" width="172" height="26" rx="4" fill="var(--screen)"/><text x="100" y="26" text-anchor="middle" font-size="13.500" font-weight="650" font-family="system-ui,sans-serif" fill="var(${acik?"--glow":"--dim"})">${e(ekran)}</text>
+${FIG[k]()}<rect x="8" y="122" width="184" height="9" rx="2" fill="var(${r?"--steel":"--desk"})"/><path d="M16 131h168v21H16z" fill="var(${r?"--steel2":"--desk2"})"/><rect x="82" y="137" width="36" height="9" rx="2" fill="var(${r?"--steel":"--desk"})"/><circle class="${acik?"isik":""}" cx="176" cy="141" r="4" fill="var(${acik?"--glow":"--dim"})"/></svg>`}
+const kod=s=>(S.ajan&&S.ajan.maclar||{})[s]||{};
+function bloklar(){const B=[];let b=null;for(let l of ((S.ajan||{}).arastirma||"").split("\n")){l=l.replace(/^[#*\-\s]+/,"").replace(/\*\*/g,"").trim();const m=l.match(/^`?(\d{6,8})`?[\s|:·–-]+(.*)/);if(m){b={kod:m[1],ad:m[2],s:[]};B.push(b)}else if(b&&/^(Eksik|Motivasyon|Kaynak)/i.test(l))b.s.push(l)}return B}
+const bos=s=>/^[^:]*:\s*(bulunamadı|yok)/i.test(s);
+function durum(k){const a=S.ajan,n=S.kay||{},aj=a&&!a.prova&&a.gun===BUGUN,simdi=saat(Date.now());
+ const bekle=a&&a.prova&&a.zaman?["wait",BUGUN>a.gun?"Yalnızca prova yaptı":"Prova yaptı, ilk iş "+tarih(a.gun)+" 06.11"]:simdi<"06:11"?["wait","Sırada, bugün 06.11"]:["off",S.gun&&!(S.gun.coupons||[]).length&&!(S.gun.basket||[]).length?"Bugün uygun maç yok":"Bugün iş kaydı yok"];
+ if(k==="veri"){const L=M.veri.k.map(x=>n[x[0]]).filter(Boolean),h=L.filter(x=>!x.ok).length,t=(n.nesine_bulten||{}).basarili,b=t&&gunu(t)===BUGUN;
+  return{d:h?["no",h+" kaynak alınamadı"]:b?["ok","Çalıştı, "+zaman(t)]:["wait","Son çekim "+zaman(t)],ekran:S.gun&&S.gun.tarama?`${S.gun.tarama.futbol} maç · ${S.gun.tarama.aday} aday`:"veri bekleniyor",acik:!!b&&!h}}
+ if(k==="skor"){const s=n.nesine_skor,b=s&&gunu(s.denendi)===BUGUN,f=((S.karne||{}).secim||{}).Futbol;return{d:!s?["off","Henüz çalışmadı"]:!s.ok?["no","Skor alınamadı"]:[b?"ok":"wait","Son kontrol "+zaman(s.denendi)],ekran:f?`${f.tutan}/${f.n} seçim tuttu`:"karne bekleniyor",acik:!!(b&&s.ok)}}
+ if(k==="sef"){const y=S.yayin,b=y&&y.date===BUGUN;return{d:b?["ok",`Bugün ${y.coupons.length} kupon yayında`]:S.gun&&S.gun.date===BUGUN&&simdi>"06:11"?["off","Bugün kupon yok"]:["wait",y?"Son yayın "+tarih(y.date):"Henüz yayın yok"],ekran:b?`${y.coupons.length} kupon yayında`:"06.11 bekleniyor",acik:!!b}}
+ const Y=(a||{}).yorum||{},B=bloklar(),d=aj?["ok","Bugün çalıştı"]:bekle;
+ const ek={arastirmaci:B.length?`${B.filter(b=>b.s.some(x=>/^Eksik/i.test(x)&&!bos(x))).length}/${B.length} maçta haber`:"haber bekleniyor",analizci:Y.mac?`${Object.keys(Y.mac).length} maç · ${Object.values(Y.mac).filter(x=>x.alt||x.yedek).length} değişti`:"seçim bekleniyor",
+  risk:Y.risk?((v=>v?v+" veto":"veto yok")((Y.cikar||[]).length))+(/\bpas\b/i.test(Y.not||"")?" · PAS":/ara ver/i.test(Y.not||"")?" · ARA VER":""):"karar bekleniyor"}[k];
+ return{d,ekran:ek,acik:aj}}
+function sonIs(k){const a=S.ajan,Y=(a||{}).yorum||{},g=S.gun;
+ const bas=a?(a.prova?`<p class="uyari">Bu bir <b>provadır</b>: ${tarih(a.gun)} maçlarıyla ${zaman(a.zaman)} denendi. Yayınlanmış kupon değildir.</p>`:`<p class="soft">${tarih(a.gun)} maçları, ${zaman(a.zaman)}</p>`):"";
+ const yok="<p>Henüz iş kaydı yok. İlk çalışmadan sonra burada görünecek.</p>",mac=c=>{const m=kod(c);return m.m?`<b>${e(m.m)}</b>`:`<b>Maç ${e(c)}</b>`};
+ if(k==="veri"){if(!g)return"<p>Bugünün taslağı henüz hazırlanmadı.</p>";const t=g.tarama||{},i=(g.coupons||[]).concat(g.basket||[]);
+  return `<p class="soft">Oranlar ${e(g.oddsAt)}</p><p>${t.bulten!=null?`Bültende ${t.bulten} futbol maçı var, seçili liglerde ${t.futbol}. `:""}${t.aday} aday çıktı; ${(t.elenen||{})["pr düşük"]||0} maç güvenden, ${(t.elenen||{}).MBS||0} maç MBS'ten elendi.</p><p>${e(g.note)}</p>`+(i.length?"<p class='soft'>Aşağıdakiler ham taslaktır; son hâli Koordinatör'ün masasında.</p>":"")+i.map(kupon).join("")}
+ if(k==="skor"){const r=S.sonuc||{},s=Object.keys(r).sort().pop(),K=(S.karne||{}),sat=(b,o)=>o?`<h3>${b}</h3><div class="t"><table><tr><th></th><th>Tutan</th><th>Beklenen</th><th>1 birimlik oyunda</th></tr>${Object.entries(o).sort((x,y)=>y[1].n-x[1].n).slice(0,12).map(([n,v])=>`<tr><td>${e(n)}</td><td>${v.tutan}/${v.n}</td><td>${say(v.beklenen)}</td><td>${v.n} → ${say(v.donus.toFixed(1))}</td></tr>`).join("")}</table></div>`:"";
+  return (s?`<p class="soft">${tarih(s)} sonuçları (taslaktaki seçimler dahil)</p>`+Object.values(r[s]).map(x=>`<div class="k"><div class="s"><b>${e(x.m)}</b><span class="${x.res==="won"?"ok":x.res==="lost"?"no":"off"}">${x.res==="won"?"Tuttu":x.res==="lost"?"Yattı":"Elle bakılacak"}</span></div><p>${e(x.p)} · ${e(x.score)}</p></div>`).join(""):"")+sat("Kuponlar",K.kupon)+sat("Seçim türü",K.tur)+sat("Ligler",K.lig)+"<p class='soft'>Son sütun: her kupona ya da seçime 1 birim oynansaydı ne kadar dönerdi.</p>"}
+ if(k==="sef"){const y=S.yayin;return y?`<p class="soft">${tarih(y.date)} · oranlar ${e(y.oddsAt)}</p><p>${e(y.note)}</p>`+y.coupons.map(kupon).join(""):yok}
+ if(!a)return yok;
+ if(k==="arastirmaci"){const B=bloklar();return bas+(B.length?B.map(b=>`<div class="k"><b>${e(kod(b.kod).m||b.ad)}</b>${b.s.map(x=>`<p class="${bos(x)?"soft":""}">${e(x)}</p>`).join("")}</div>`).join(""):a.arastirma?`<p style="white-space:pre-wrap">${e(a.arastirma)}</p>`:yok)}
+ if(k==="analizci")return bas+(Y.mac?Object.entries(Y.mac).map(([c,x])=>{const m=kod(c);return`<div class="k"><div class="s">${mac(c)}<span class="${x.alt||x.yedek?"wait":"off"}">${x.alt?"Seçim değişti":x.yedek?"Yedekle değişti":"Aynı kaldı"}</span></div><p>${x.alt?`${e(m.p)} yerine <b>${e(x.alt)}</b>`:x.yedek?`Yerine ${mac(x.yedek)}`:e(m.p||"")}${x.neden?" · "+e(x.neden):""}</p>${(x.why||[]).map(w=>`<p class="soft">${e(w)}</p>`).join("")}</div>`}).join(""):yok);
+ if(k==="risk"){const v=(Y.cikar||[]).map(String),t=[...new Set([...Object.keys(Y.risk||{}),...v])];return bas+(Y.not?`<p><b>Günün notu:</b> ${e(Y.not)}</p>`:"")+(t.length?t.map(c=>`<div class="k"><div class="s">${mac(c)}${v.includes(c)?'<span class="no">Veto</span>':""}</div><p>${e((Y.risk||{})[c]||"")}</p></div>`).join(""):yok)}}
+const DU={won:["ok","Tuttu"],lost:["no","Yattı"],pending:["wait","Bekliyor"],void:["off","İptal"]};
+const kupon=c=>{const d=DU[c.status]||["off",""];return`<div class="k"><div class="s"><b>${e(c.name)} · ${e(c.odd)} · güven %${say(c.conf)}</b><span class="${d[0]}">${d[1]}</span></div>${c.items.map(i=>`<p>${e(i.t)} ${e(i.m)} · ${e(i.p)} ${e(i.o)}</p>`).join("")}${c.note?`<p class="soft">${e(c.note)}</p>`:""}</div>`};
+function kaynak([a,ad,u,ne],k){const s=a&&(S.kay||{})[a],d=!s?["off",a?"Kayıt yok":"Ofis içi"]:s.ok?["ok","Çalışıyor, "+zaman(s.basarili)]:["no","Alınamadı: "+s.durum];if(!a&&/Web/.test(ad))d[1]="Maça göre değişir";if(!a&&/Yayınlanan/.test(ad))d[1]="Bu site";
+ return`<div class="k"><div class="s"><b>${u?`<a href="${u}">${e(ad)}</a>`:e(ad)}</b><span class="${d[0]}">${e(d[1])}</span></div><p>${e(ne)}</p></div>`}
+function ac(k){const m=M[k],d=document.getElementById("d");if(!m){if(d.open)d.close();return}const q=durum(k);
+ document.getElementById("dt").textContent=m.ad;document.getElementById("di").innerHTML=`<p class="du ${q.d[0]}">${e(q.d[1])}</p><p>${e(m.rol)}</p><p><b>Ne zaman:</b> ${e(m.vakit)}</p><p><b>İşini kime verir:</b> ${e(m.verir)}</p><h3>Nereden ne alıyor?</h3>${m.k.map(x=>kaynak(x,k)).join("")}<h3>Son işi</h3>${sonIs(k)}<h3>Kuralları</h3><ul>${m.kural.map(x=>`<li>${e(x)}</li>`).join("")}</ul>`;
+ if(!d.open)d.showModal();d.scrollTop=0}
+function ciz(){document.getElementById("ofis").innerHTML=[["Veri odası","Robotlar, yapay zekâ yok",""],["Ajan odası","Yapay zekâ ajanları","ajan"]].map(([a,p,c],n)=>`<section class="oda ${c}"><h2>${a}</h2><p class="soft">${p}</p><div class="masalar">${Object.keys(M).filter(k=>M[k].oda===n).map(k=>{const q=durum(k);return`<button class="masa ${q.acik?"acik":""}" data-k="${k}">${sahne(k,q.ekran,q.acik)}<span class="et"><b>${M[k].ad}</b><span class="du ${q.d[0]}">${e(q.d[1])}</span></span></button>`}).join("")}</div></section>`).join("")}
+const git=()=>ac(location.hash.slice(1)),kapa=()=>{if(location.hash)history.replaceState(null,"",location.pathname+location.search);document.getElementById("d").close()};
+document.getElementById("ofis").onclick=x=>{const b=x.target.closest("[data-k]");if(b)location.hash=b.dataset.k};
+document.getElementById("kapat").onclick=kapa;document.getElementById("d").addEventListener("cancel",x=>{x.preventDefault();kapa()});document.getElementById("d").onclick=x=>{if(x.target.id==="d")kapa()};
+addEventListener("hashchange",git);
+(async()=>{const [kay,karne,sonuc,ajan,gun,ix]=await Promise.all(["kaynaklar","karne","sonuc","ajan",BUGUN].map(x=>j(`data/auto/${x}.json`)).concat(j("data/index.json")));
+ const son=((ix||{}).dates||[]).slice().sort().pop();S={kay,karne,sonuc,ajan,gun,yayin:son&&await j(`data/${son}.json`)};ciz();git()})();
+</script></body></html>

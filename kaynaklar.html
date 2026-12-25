@@ -13,7 +13,7 @@ article header{display:flex;flex-wrap:wrap;gap:4px 12px;justify-content:space-be
 dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:10px 0 0;font-size:.94rem}dt{color:var(--soft)}dd{margin:0;overflow-wrap:anywhere}
 ol{padding-left:1.3em;max-width:65ch}li{margin:.35em 0}
 </style></head><body><main>
-<a href="./">← Kuponlara dön</a> · <a href="istatistik.html">İstatistikler</a>
+<a href="./">← Kuponlara dön</a> · <a href="istatistik.html">İstatistikler</a> · <a href="ofis.html">Ajan ofisi</a>
 <h1>Bilgiler nereden geliyor?</h1>
 <p class="soft">Her kaynaktan ne alındığı, nerede kullanıldığı ve son çekimin durumu. Saatler Türkiye saati.</p>
 <div id="liste"></div>
@@ -23,6 +23,7 @@ ol{padding-left:1.3em;max-width:65ch}li{margin:.35em 0}
 <li>İki takımın da en az 5 maçı varsa son 5 genel, iç saha ve dış saha gol ortalamaları birleştirilir. Daha düşük çıkarsa yüzde aşağı çekilir.</li>
 <li>%70'in altındaki seçimler ve 2 maçlık kuponda oynanamayan MBS 3 maçlar elenir.</li>
 <li>Kuponun yüzdesi, iki maçın yüzdelerinin çarpımıdır.</li></ol>
+<p>Kadro, sakatlık ve ceza haberlerini her sabah <a href="ofis.html#arastirmaci">Araştırmacı ajan</a> webde arar; bulamazsa öyle yazar.</p>
 <p class="soft">23 Aralık 2026 ve öncesindeki kuponlar elle hazırlandı. O maçların kaynakları kendi analiz sayfasında yazıyor. Yüzdeler tahmindir; kaybetmeyi göze alabileceğin kadarıyla oyna.</p>
 </main><script>
 const K=[
@@ -34,8 +35,7 @@ const K=[
 ["sportmonks","Sportmonks","https://www.sportmonks.com","Planın kapsadığı liglerin maç ve istatistikleri","Şimdilik yalnızca arşivleniyor, yüzdeye girmiyor"],
 ["firebase","Firebase","","Arkadaşların oyları","Oy sayıları"]];
 const X=[["BetExplorer","https://www.betexplorer.com","Dış piyasa oranları","Otomatik istekleri sınırlıyor (HTTP 429)"],
-["football-charts","https://football-charts.com","İkinci model","Anahtar bu sisteme tanımlı değil"],
-["Kadro, sakatlık, ceza","","Eksik oyuncu bilgisi","Otomatik kaynak yok; yorumda kontrol edilmediyse öyle yazar"]];
+["football-charts","https://football-charts.com","İkinci model","Anahtar bu sisteme tanımlı değil"]];
 const e=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const z=s=>s?new Date(s).toLocaleString("tr-TR",{timeZone:"Europe/Istanbul",day:"numeric",month:"long",hour:"2-digit",minute:"2-digit"}):"henüz yok";
 const ad=(a,u)=>`<h3>${u?`<a href="${u}" rel="noopener">${e(a)}</a>`:e(a)}</h3>`;

@@ -572,6 +572,7 @@ def yayinla(ladder, yorum, cikti):
             else: yeni = None; print("Bütün futbol kuponları çıkarıldı; bugün pas.")
     if D and D["basket"] and gun not in L.setdefault("extra", {}): 
         if not {str(k) for k in Y.get("cikar", [])} & {str(i["code"]) for c in D["basket"] for i in c["items"]}: L["extra"][gun] = [c | {"played": False, "note": risk_notu(c, Y)} for c in D["basket"]]
+    if D and (Y.get("mac") or Y.get("risk")): ajan_kaydi(yorum, Y, gun)
     os.makedirs(cikti, exist_ok=True)
     yaz(os.path.join(cikti, "ladder.json"), {k: L[k] for k in ("attempt", "start", "history", "rungs", "extra")})
     for r in eski + ([yeni | {"attempt": L["attempt"]}] if yeni else []):
@@ -582,6 +583,14 @@ def yayinla(ladder, yorum, cikti):
     with open(os.path.join(cikti, "snap.txt"), "w", encoding="utf8") as f: f.write("const SNAP=" + json.dumps(sn, ensure_ascii=False).replace("<", "\\u003c") + ";")
     print(f"Hazır. ladder/current okunan sürüm: {ver}. Yeni basamak: {yeni['n'] if yeni else 'yok'}")
     for r in L["rungs"][-2:]: print(r["date"], r["status"], [(c["name"], c["status"], c["odd"], c["conf"]) for c in r["coupons"]])
+
+def ajan_kaydi(yorum, Y, gun, prova=False):
+    """Üç ajanın son işi: ofis.html bunu gösterir. arastirma.md, yorum.json ile aynı klasörde beklenir."""
+    D = oku(os.path.join(AUTO, gun + ".json"), {}); y = os.path.join(os.path.dirname(os.path.abspath(yorum)), "arastirma.md"); ar = ""
+    if os.path.exists(y):
+        with open(y, encoding="utf8") as f: ar = f.read()[:20000]
+    M = {str(i["code"]): {k: i.get(k) for k in ("m", "l", "t", "p", "o", "pr")} for c in D.get("coupons", []) + D.get("basket", []) + [{"items": D.get("yedek", [])}] for i in c["items"]}
+    yaz(os.path.join(AUTO, "ajan.json"), dict(gun=gun, zaman=simdi().isoformat(timespec="minutes"), prova=prova, arastirma=ar, yorum={k: Y[k] for k in ("not", "cikar", "risk", "mac") if k in Y}, maclar=M))
 
 def risk_notu(c, Y):
     ek = next((Y["risk"][str(i["code"])] for i in c["items"] if str(i["code"]) in Y.get("risk", {})), "")
