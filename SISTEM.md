@@ -35,6 +35,8 @@ Ajanlar sırayla, birer kez çalışır; dosyaların tam yolu istemde verilir. A
 
 **Canlı maç ajanı** (`index.html`): yapay zekâ değil, tarayıcıda çalışan program. Yalnızca ofiste dokununca iddaa.com canlı verisini okur; önerisi kupona ve karneye yazılmaz.
 
+**Kupon takibi ve tartışma** (`index.html`): başlamış maçların skoru iddaa.com'dan iki dakikada bir okunur. "Ajanlar tartışsın" düğmesi güncel oranı çeker, konuşmayı `why` notlarından kurallarla kurar; yapay zekâ çalışmaz, kupon değişmez. `xo` alanı dış piyasanın ortalama oranıdır (The Odds API).
+
 ## Claude'un günlük işi
 1. `git pull`, `data/auto/ozet.md` oku. Tarih bugün değilse yukarıdaki komutla `sabah` çalıştır. Kupon ve basket yoksa ajanları çalıştırma: sonuçları işle (3–7), "bugün pas" de.
 2. `ladder/current` dosyasıyla `python3 engine/kupon.py kasa <ladder dosyası>` çalıştır, sonra üç ajanı sırayla çalıştır. Her ajandan hemen önce `sh engine/durum.sh arastirmaci` (sonra `analizci`, `risk`), 3. adımdan önce `sh engine/durum.sh sef`, 7. adımın commit'inden önce `sh engine/durum.sh bitti` çalıştır: ofis sayfası kimin çalıştığını buradan gösterir; hata verirse işe devam et. `yorum.json` biçimi (hepsi isteğe bağlı):

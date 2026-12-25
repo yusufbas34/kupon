@@ -96,20 +96,30 @@ def odds(cek, fut, gun):
             h, a = esle(e["HN"], {m["home_team"] for m in Y}), esle(e["AN"], {m["away_team"] for m in Y})
             m = next((m for m in Y if m["home_team"] == h and m["away_team"] == a), None)
             if not m: continue
-            P = defaultdict(list)
+            P = defaultdict(list); F = defaultdict(list)      # P: payı ayıklanmış olasılık, F: şirketin yazdığı oran
             for k in m["bookmakers"]:
                 for q in k["markets"]:
                     c = q["outcomes"]
                     if any(o["price"] <= 1 for o in c): continue
                     t = sum(1 / o["price"] for o in c)
                     for o in c:
+                        if q["key"] == "h2h": F[{h: "1", a: "2"}.get(o["name"], "X")].append(o["price"])
+                        elif q["key"] == "totals" and o["point"] % 1 == .5: F[f"{o['point']} {o['name']}"].append(o["price"])
                         if q["key"] == "h2h": P["ms", {h: "0", a: "2"}.get(o["name"], "1")].append(1 / o["price"] / t)
                         elif q["key"] == "totals" and o["name"] == "Over" and o["point"] % 1 == .5: P["au", str(o["point"])].append(1 / o["price"] / t)
             x = {}
             for (t, k), v in P.items():
                 if len(v) >= 3: x.setdefault(t, {})[k] = round(sum(v) / len(v), 4)
-            if x: x["n"] = len(m["bookmakers"]); O[str(e["C"])] = x
+            if x: x["oran"] = {k: round(sum(v) / len(v), 3) for k, v in F.items() if len(v) >= 3}; x["n"] = len(m["bookmakers"]); O[str(e["C"])] = x
     return O if oldu else None
+
+def dis_oran(x, tur, cizgi, yon):
+    """Şirketlerin ortalama oranı. Çifte şans, iki sonucun oranından hesaplanır; kaynakta olmayan tür için None."""
+    F = (x or {}).get("oran") or {}
+    if tur == "ms": return F.get(yon)
+    if tur == "ust": return F.get(f"{float(cizgi)} {'Over' if yon == 'Üst' else 'Under'}")
+    if tur == "cs":
+        a, b = (F.get(k) for k in yon.split("-")); return round(1 / (1 / a + 1 / b), 3) if a and b else None
 
 # ---------- API-Football: eksik oyuncular (görüş değil bilgi; yüzdeye girmez, Araştırmacı ajan okur) ----------
 def eksik(cek, fut, gun):
