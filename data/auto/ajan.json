@@ -17,6 +17,145 @@
     ],
     "neden": "Seçilen takımda önemli eksik ve belirsizlik haberi var; doğrulanamadığı için seçim güvenli sayılmadı."
    }
+  },
+  "tartisma": {
+   "3407191": {
+    "z": "2026-12-25T15:28+03:00",
+    "s": [
+     {
+      "k": "analizci",
+      "t": "Bu maçta skora değil, tek bir şeye bakıyorum: Al Ahli Dubai üç gol atar mı? Son 20 maçta üç kez attı. Ama ortalamaya aldanmayalım, içinde Asya maçları da var.",
+      "kime": "arastirmaci"
+     },
+     {
+      "k": "arastirmaci",
+      "t": "Doğru, ayırdım. Lig ve kupada Ajman'a, Baniyas'a ve AL Ain'e üç attılar. Üç gollü maçların hiçbiri Asya'da değil. Asya'da Suudi rakiplerden 4 ve 5 yedikleri iki maçta ise toplam bir gol buldular.",
+      "kime": "analizci"
+     },
+     {
+      "k": "analizci",
+      "t": "Yani saldırı gücü sayının gösterdiğinden iyi. Bu sezon ligde 10 maçta 19 gol atmışlar, maç başı 1,9. Hazır gol hesabımızın %82'si bana iyimser geliyor, piyasanın %73'ü daha gerçekçi.",
+      "oy": "0"
+     },
+     {
+      "k": "arastirmaci",
+      "t": "Diğer tarafta AL Wahda kolay dağılan bir takım değil. Son 20 maçta yalnızca bir kez üç gol yedi, o da Baniyas'tan. Doğrulanmış bir eksik listesi bulamadım; bir ön izleme Al Ahli'de Azmoun'u, AL Wahda'da Benteke'yi ilk 11'de bekliyor, ama bu tahmin.",
+      "kime": "analizci",
+      "oy": "0"
+     },
+     {
+      "k": "analizci",
+      "t": "Seçimi yatıracak senaryo belli: Al Ahli erken öne geçer, AL Wahda açılır, maç kopar. Aralarındaki 5-4 böyle bir maçtı. Son üç karşılaşma ise 2-2, 0-0 ve 1-1 bitti, denge daha olağan görünüyor.",
+      "oy": "+"
+     },
+     {
+      "k": "risk",
+      "t": "Mantık fena değil, fiyat kötü. Sen kendi hesabını bile iyimser buldun, üstüne ev sahibi iyi hücum ediyor diyorsun. O zaman bu kadar düşük orana neden girelim?",
+      "kime": "analizci",
+      "oy": "-"
+     },
+     {
+      "k": "sef",
+      "t": "Seçim makul: AL Wahda az gol yiyor, son maçlar dengeli geçti. Ama kolay bir maç değil, Al Ahli evinde üç gol atabiliyor. İlk 11'de Azmoun ve Benteke'ye bakın: AL Wahda gol tehdidini kaybederse Al Ahli daha rahat yüklenir."
+     }
+    ],
+    "src": [
+     "https://www.shababalahli.ae/?go=news&more=147",
+     "https://ratingbet.com/predictions/shabab-al-ahli-vs-al-wahda-prediction-teams-form-analysis-possible-lineups-on-december-25-2026/"
+    ]
+   },
+   "3407118": {
+    "z": "2026-12-25T15:28+03:00",
+    "s": [
+     {
+      "k": "analizci",
+      "t": "F. Khuzestan'ı tek kelimeyle anlatırım: inatçı. Ligde 16 maçta bir kez yenilmişler ama 9 kez berabere kalmışlar. Kazanamıyorlar, kaybetmiyorlar da. Biz de zaten kaybetmemesine oynuyoruz.",
+      "oy": "+"
+     },
+     {
+      "k": "arastirmaci",
+      "t": "Rakibin sorunu gol. GOL Gohar son 20 maçın 13'ünde gol atamadı. Ama ligde deplasmanda üç galibiyeti var: Abadan, Malavan ve Shams Azar. Yani dışarıda her maça teslim çıkmıyorlar.",
+      "kime": "analizci"
+     },
+     {
+      "k": "analizci",
+      "t": "O üç maça baktım, hepsinde gol de yemişler: 2-1, 2-1, 3-2. Kazanmak için iki gol atmaları gerekmiş. F. Khuzestan son 10 iç saha maçında hiç yenilmedi ve son 20 maçın yarısında gol yemedi. Burada iki gol bulmak zor iş.",
+      "kime": "arastirmaci",
+      "oy": "+"
+     },
+     {
+      "k": "arastirmaci",
+      "t": "Kadro tarafında elim zayıf. Bir site F. Khuzestan'da Ali Nemati'yi sakat gösteriyor ama sayfada tarih yok. GOL Gohar için hiç liste bulamadım.",
+      "kime": "analizci",
+      "oy": "0"
+     },
+     {
+      "k": "analizci",
+      "t": "Benim beklentim 0-0 ya da 1-0 gibi kapalı bir maç. Zaten risk de burada: bu kadar az gollü maçta tek bir duran top sonucu çevirir. 0-1 biterse şaşırmam.",
+      "oy": "0"
+     },
+     {
+      "k": "risk",
+      "t": "İşte ona takılıyorum. Hem \"rakip gol atamıyor\" diyorsun hem \"0-1 şaşırtmaz\". Gol az olunca üstün olan takım da farkı açamıyor, tek hata kuponu yakar. Bu oran o hatayı ödemiyor.",
+      "kime": "analizci",
+      "oy": "-"
+     },
+     {
+      "k": "sef",
+      "t": "Bugünkü üç seçim içinde gerekçesi en sağlam olan bu. İç sahada yenilmeyen takım, gol bulmakta zorlanan rakiple oynuyor. Zayıf yanı, maçın tek golle dönebilecek kadar kapalı olması."
+     }
+    ],
+    "src": [
+     "https://www.football.com/gh/news/186567",
+     "https://footystats.org/iran/foolad-khuzestan-fc-vs-gol-gohar-fc-sirjan-h2h-stats"
+    ]
+   },
+   "3407463": {
+    "z": "2026-12-25T15:28+03:00",
+    "s": [
+     {
+      "k": "arastirmaci",
+      "t": "Bu maçta haber sayılardan önemli, o yüzden önce ben konuşayım. Minnesota'da Anthony Edwards dizinden sakat, oynamıyor. DiVincenzo'nun durumu kaynaktan kaynağa değişiyor.",
+      "kime": "analizci"
+     },
+     {
+      "k": "arastirmaci",
+      "t": "Oklahoma daha da eksik: Holmgren, Jalen Williams, Wallace, Sorber ve Mitchell yok. Bir habere göre Jaylin Williams da hasta. Alex Caruso oynayabilecek görünüyor.",
+      "kime": "analizci"
+     },
+     {
+      "k": "analizci",
+      "t": "O zaman son 20 maçın yüzdeleri iki takım için de yarı yarıya anlamsız, o kadroların bir kısmı bu gece sahada yok. Oklahoma'nın uzunları eksik, Minnesota'nın pota altında üstün olmasını beklerim. Favori olması bana mantıklı geliyor.",
+      "oy": "0"
+     },
+     {
+      "k": "analizci",
+      "t": "Ama beni durduran bir şey var: Minnesota evinde üst üste üç maç kaybetti. Phoenix'e 6, Lakers'a 3 ve 15 sayıyla. Son üç galibiyeti deplasmanda geldi. Oklahoma ise dışarıda son dört maçının üçünü çift haneli farkla kazandı.",
+      "kime": "arastirmaci",
+      "oy": "-"
+     },
+     {
+      "k": "arastirmaci",
+      "t": "Dinlenmede fark yok, ikisi de iki gün önce oynadı. Kasım'da Oklahoma deplasmanında Minnesota 113-106 kazanmıştı. O gece kimlerin eksik olduğunu bilmiyorum, bu yüzden o sonuca fazla yaslanma.",
+      "kime": "analizci"
+     },
+     {
+      "k": "risk",
+      "t": "İki takımın da asıl oyuncuları yokken bu maç normalden daha belirsiz. Belirsizlik favorinin aleyhinedir, çünkü düşük oranı biz alıyoruz. Üstelik sakat listesi maç saatine kadar değişebilir.",
+      "kime": "analizci",
+      "oy": "-"
+     },
+     {
+      "k": "sef",
+      "t": "Minnesota favori ama ben bu seçimi günün en zayıfı sayıyorum. Edwards yok, evde üç yenilgi var, oran bunları karşılamıyor. Maçtan önce DiVincenzo'nun son durumuna mutlaka bakılmalı."
+     }
+    ],
+    "src": [
+     "https://sportsradio957.iheart.com/content/2026-12-25-thunder-vs-timberwolves-injury-report-dec-25/",
+     "https://www.espn.com/nba/game/_/gameId/401909100/thunder-timberwolves",
+     "https://sports.yahoo.com/nba/articles/thunder-injury-report-good-sign-230938298.html"
+    ]
+   }
   }
  },
  "maclar": {

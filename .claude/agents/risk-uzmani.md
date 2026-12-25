@@ -15,4 +15,5 @@ Kurallar:
 - Veto (maç kodunu `cikar` listesine ekle) yalnızca şu durumda: kaynağı ve tarihi belli, son 4 günlük bir haber seçimi doğrudan zayıflatıyorsa. Bilginin bulunamaması ya da doğrulanmamış haber veto nedeni değildir; gerekçede belirt. "pas" yazan kuponu silme, takip için kalsın.
 
 yorum.json içine şunları ekle, analizcinin alanlarını silme: `"risk":{"<kupondaki bir maç kodu>":"tek cümle gerekçe"}`, gerekiyorsa `cikar`, ve `not` sonuna günün genel önerisi (tek cümle).
+Ayrıca `tartisma.<kod>.s` listesinin sonuna her maç için bir satır ekle: `{"k":"risk","kime":"analizci","t":"…","oy":"+|0|-"}`. Analizcinin en zayıf gerekçesine o maça özel itiraz et, en çok 3 kısa cümle; yalnızca başa baş yüzdesini tekrarlama. Diğer satırlara dokunma.
 Yanıtın en çok 4 satır: her kupon için öneri, günün kararı (oyna-küçük / pas / ara ver), nedeni. Kazanç vaadi yok, "kesin" kelimesi yok.

@@ -731,6 +731,8 @@ def yayinla(ladder, yorum, cikti):
     if D and (Y.get("mac") or Y.get("risk")): ajan_kaydi(yorum, Y, gun)
     if yorum and D:
         eksik = analizsiz(([yeni] if yeni else []) + [{"coupons": L["extra"].get(gun, [])}])
+        T = Y.get("tartisma", {}); yok = [f"{i['code']} {i['m']}" for r in ([yeni] if yeni else []) + [{"coupons": L["extra"].get(gun, [])}] for c in r["coupons"] for i in c["items"] if not T.get(str(i["code"]), {}).get("s")]
+        if yok: print("TARTIŞMA EKSİK:", "; ".join(yok))
         if eksik: print("ANALİZ EKSİK, analizci tamamlamadan yayınlama:", "; ".join(eksik))
     os.makedirs(cikti, exist_ok=True)
     yaz(os.path.join(cikti, "ladder.json"), {k: L[k] for k in ("attempt", "start", "history", "rungs", "extra")})
@@ -760,10 +762,12 @@ def ajan_kaydi(yorum, Y, gun, prova=False):
     if os.path.exists(y):
         with open(y, encoding="utf8") as f: ar = f.read()[:20000]
     M = {str(i["code"]): {k: i.get(k) for k in ("m", "l", "t", "p", "o", "pr")} for c in D.get("coupons", []) + D.get("basket", []) + [{"items": D.get("yedek", [])}] for i in c["items"]}
-    Y = {k: Y[k] for k in ("not", "cikar", "risk", "mac") if k in Y}; E = oku(os.path.join(AUTO, "ajan.json"), {})
+    Y = {k: Y[k] for k in ("not", "cikar", "risk", "mac", "tartisma") if k in Y}
+    for x in Y.get("tartisma", {}).values(): x.setdefault("z", simdi().isoformat(timespec="minutes"))
+    E = oku(os.path.join(AUTO, "ajan.json"), {})
     if E.get("gun") == gun and not E.get("prova") and not prova:      # aynı gün ikinci tur öncekini silmesin, üstüne eklensin
         e = E.get("yorum", {}); M = E.get("maclar", {}) | M
-        for k in ("risk", "mac"): Y[k] = e.get(k, {}) | Y.get(k, {})
+        for k in ("risk", "mac", "tartisma"): Y[k] = e.get(k, {}) | Y.get(k, {})
         Y["cikar"] = sorted({str(x) for x in e.get("cikar", []) + Y.get("cikar", [])})
         ar = "".join((bloklar(E.get("arastirma", "")) | bloklar(ar)).values())[:20000]
     yaz(os.path.join(AUTO, "ajan.json"), dict(gun=gun, zaman=simdi().isoformat(timespec="minutes"), prova=prova, arastirma=ar, yorum=Y, maclar=M))

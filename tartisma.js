@@ -17,8 +17,8 @@ const serit=L=>`<span class="srt" aria-hidden="true">${L.slice().reverse().map(x
  seritli=(ad,o,L)=>`<div class="sr"><span>${e(ad)}</span>${serit(L)}<b>${o}</b></div>`,skr=m=>`${m[1]?"":"dep. "}${m[2]} ${m[3]}-${m[4]} (${trh(m[0])})`;
 
 /** Konuşma satırları: {k: kim, kime, t: metin, oy, ek: html} */
-function konusma(i,g,bitti,F){
- const L=[],N={},de=(k,t,o={})=>{L.push({k,t,...o});if(o.oy)N[k]=o.oy};
+function konusma(i,g,bitti,F,Y){
+ const L=[],N={};let son=false;const de=(k,t,o={})=>{L.push({k,t,...o,son:son||o.son||k==="veri"});if(o.oy)N[k]=o.oy};
  const W=i.why||[],bul=q=>W.find(w=>q.test(w))||"",O=sy(i.o),ko=g&&g.o?g.o:O,basa=100/ko,mg=sy((bul(/^Geçmiş maç istatistiği/).match(/%([\d,]+)\.?$/)||[])[1]),
   dg=[...bul(/^Dış görüş/).matchAll(/([^,:]+) %([\d,]+)/g)].map(m=>[m[1].trim(),sy(m[2])]),mdl=(i.pl!=null?[["iddaa·lab modeli",sy(i.pl)]]:[]).concat(mg!=null?[["gol hesabı",mg]]:[],dg),
   tut=tutKural(i.p),basket=F&&F.sp===2,gl=basket?"sayı":"gol",nm=anlam(i);
@@ -76,14 +76,20 @@ function konusma(i,g,bitti,F){
  // --- karne
  const C=S.karne||{},tr=/ÇŞ/.test(i.p)?"Çifte şans":/Üst/.test(i.p)?"Üst":/Alt/.test(i.p)?"Alt":"Diğer",ar=O<1.1?"1,10 altı":O<1.2?"1,10–1,19":O<1.3?"1,20–1,29":"1,30 ve üstü",kt=basket?(C.secim||{}).Basket:(C.tur||{})[tr],kr=!basket&&(C.oran||{})[ar];
  if(kt&&kt.n>=5)de("skor",`Karneye baktım: ${basket?"basket":tr==="Diğer"?"bu tür":tr.toLocaleLowerCase("tr")} seçimlerimiz ${kt.tutan}/${kt.n} tuttu, ${say(kt.beklenen)} bekliyorduk.${kr&&kr.n>=5?` Oranı ${ar} olanlarda ${kr.tutan}/${kr.n}; hepsine 1 birim oynansa ${kr.n} birim ${bir(kr.donus)} birime dönerdi.`:""}`,{oy:kt.tutan>=kt.beklenen?DES:ARA});
- if(bitti)de("skor",bitti.res==="won"?"Karneye tuttu diye yazdım. Tek maç, hesabın doğru olduğunu göstermez.":`Karneye yattı diye yazdım. ${yz(i.pr)} güven, 100 denemenin ${100-Math.round(i.pr)} tanesinde yatmak demek.`);
+ if(bitti)de("skor",bitti.res==="won"?"Karneye tuttu diye yazdım. Tek maç, hesabın doğru olduğunu göstermez.":`Karneye yattı diye yazdım. ${yz(i.pr)} güven, 100 denemenin ${100-Math.round(i.pr)} tanesinde yatmak demek.`,{son:true});
+ // Ajanların kendi yazdığı tartışma varsa oylar oradan gelir; kurallı konuşmadan yalnızca güncel oran ve son hesap kalır
+ if(Y){for(const k of Object.keys(N))if(k!=="veri")delete N[k];for(const s of Y.s)if(OY[s.oy])N[s.k]=OY[s.oy]}
+ son=true;
  // Sabahki kuralın aynısı: piyasa (varsa modelle ortalaması), düşük görüş aşağı çeker
  let pr=i.pr;if(yeni!=null){const v=i.pl!=null;pr=v?(yeni+sy(i.pl))/2:basket?yeni:yeni-1;const q=mdl.slice(v?1:0);if(q.length){const m=q.reduce((x,z)=>x+z[1],0)/q.length;if(m<pr)pr=(pr+m)/2}pr=Math.floor(pr)}
  const ac=pr-basa;
  if(!bitti)de("risk",`Son hesap: güven ${yz(pr)}, gereken ${yz(basa)}. ${ac>=0?`${bir(ac)} puan artıdayız, yine de küçük kal.`:`${bir(-ac)} puan eksik. Tutma ihtimali yüksek olabilir ama fiyat düşük; bu güvenle oranın en az ${od(Math.ceil(1e4/pr)/100)} olması gerekirdi. Oyum pas.`}`,{oy:ac>=0?DES:KAR});
  const ad=o=>Object.keys(N).filter(k=>N[k]===o).map(k=>M[k].ad).join(", ")||"yok",oyl=`Destekleyen: ${ad(DES)}. Kararsız: ${ad(ARA)}. Karşı: ${ad(KAR)}.`;
  de("sef",bitti?oyl+" Sonuç belli, kayıt kapandı.":`${oyl} ${yeni==null?`Yeni oran olmadığı için güven sabahki gibi ${yz(i.pr)}.`:pr!==i.pr?`Güven ${yz(i.pr)} idi, şimdi ${yz(pr)}.`:`Güven değişmedi, ${yz(pr)}.`} ${pr<60?"60'ın altına indi, bugün kursak bu maçı almazdık. ":""}${ac<0?"Karar: pas geçmek daha mantıklı.":"Karar: küçük oranda oynanabilir."}${bosluk?" Kadro bilgisi eksik kaldı, maçtan önce bir kez daha bak.":""} Yayındaki kupon değişmez.`);
- return L}
+ return Y?[...Y.s.map(s=>({...s,oy:OY[s.oy]})),{ara:bitti?"Maç bitti":"Şu anki oranla son kontrol"},...L.filter(x=>x.son)]:L}
+/** Ajanların bu maç için yazdığı tartışma: {z: yazıldığı an, s: [{k,kime,t,oy}], src: [bağlantı]} */
+const OY={get "+"(){return DES},get "0"(){return ARA},get "-"(){return KAR}};
+function yazilan(kd){const a=S.ajan,y=yayinda(),T=a&&y&&a.gun===y.date&&((a.yorum||{}).tartisma||{})[kd];if(!T||!Array.isArray(T.s))return null;const s=T.s.filter(x=>x&&M[x.k]&&x.t).map(x=>({...x,kime:M[x.kime]?x.kime:undefined}));return s.length?{...T,s}:null}
 
 /** Güncel oran: önce doğrudan iddaa.com, olmazsa sistemin yarım saatte bir çektiği dosya */
 async function oranBul(i,F){let g;try{g=await Promise.race([guncel(i),new Promise((_,x)=>setTimeout(()=>x("süre"),6000))])}catch(x){g=undefined}

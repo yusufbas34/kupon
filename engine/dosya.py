@@ -70,6 +70,21 @@ def ozet_satirlari(D):
     bek = lambda G: f"son maç {G[0][0]}, son 14 günde {sum((dt.date.today() - dt.date.fromisoformat(m[0])).days <= 14 for m in G)} maç" if G else "geçmiş yok"
     return [f"{k} | {m['h']} – {m['a']} | " + (f"tablo ({m['tablo']['n']} takım): {s(m['tablo']['h'])} / {s(m['tablo']['a'])} | " if m.get("tablo") else "") + f"{bek(m['gec']['h'])} / {bek(m['gec']['a'])}" for k, m in D.items()]
 
+def son_maclar(D, P, t):
+    """Ajanların yorum yazarken dayanacağı ham liste: seçimin geçmişte tutma sayısı ve son 10 maç."""
+    R = []
+    for k, m in D.items():
+        if dt.datetime.fromisoformat(m["bas"]) <= t: continue
+        G = m["gec"]; ad = f"{m['h']} – {m['a']}"; R.append(f"### {k} {ad}")
+        for p in sorted(P[k]):
+            def say(M, ev):
+                V = [K.sonucla(p, ad, *((x[3], x[4]) if ev else (x[4], x[3]),) , ((x[5], x[6]) if ev else (x[6], x[5])) if None not in x[5:7] else None) for x in M]
+                V = [v for v in V if v is not None]; return f"{sum(V)}/{len(V)}"
+            R.append(f"{p}: {m['h']} {say(G['h'], 1)} (evinde {say([x for x in G['h'] if x[1]], 1)}), {m['a']} {say(G['a'], 0)} (deplasmanda {say([x for x in G['a'] if not x[1]], 0)}), aralarında {say(G['ara'], 1)}")
+        for t_, L in ((m["h"], G["h"][:10]), (m["a"], G["a"][:10]), ("Aralarında", G["ara"][:5])):
+            R.append(f"{t_}: " + " · ".join(f"{x[0][5:]} {'İ' if x[1] else 'D'} {x[2]} {x[3]}-{x[4]} {x[7]}" for x in L))
+    return R
+
 def main():
     t = K.simdi(); P = kuponlar(t.date())
     if not P: print("kupon yok"); return
@@ -93,7 +108,7 @@ def main():
     y = os.path.join(K.AUTO, "ozet.md")
     if sys.argv[1:] == ["ozet"] and D and os.path.exists(y):
         with open(y, encoding="utf8") as f: s = f.read()
-        with open(y, "w", encoding="utf8") as f: f.write(s.split("\n## Puan durumu")[0].rstrip() + "\n\n## Puan durumu ve maç sıklığı\n" + "\n".join(ozet_satirlari(D)) + "\n")
+        with open(y, "w", encoding="utf8") as f: f.write(s.split("\n## Puan durumu")[0].rstrip() + "\n\n## Puan durumu ve maç sıklığı\n" + "\n".join(ozet_satirlari(D)) + "\n\n## Son maçlar (İ iç saha, D deplasman, sonda lig kısaltması; skor takımın gözünden)\n" + "\n".join(son_maclar(D, P, t)) + "\n")
     print(f"{len(D)} maç dosyası, {sum(bool(m.get('tablo')) for m in D.values())} puan durumu, {sum(m.get('zaman') == t.isoformat(timespec='minutes') for m in D.values())} güncel oran")
 
 if __name__ == "__main__": main()

@@ -8,7 +8,8 @@ Sen araştırmacısın. Oran, form ve gol istatistiği `data/auto/ozet.md` için
 
 1. `data/auto/ozet.md` oku. Yalnızca kupondaki maçlar için çalış, yedeklere bakma.
 2. Özette `eksik (API-Football)` satırı varsa onu temel al, kaynak olarak yaz; aramayı orada olmayan bilgiye harca.
-3. Maç başına en çok 1 web araması, toplam en çok 12: sakat ve cezalılar, beklenen kadro ya da rotasyon, maçın iki takım için önemi, hava/saha sorunu. Basket maçında sakatlık listesi.
+3. Basket maçında ve ilk aramada haber çıkmayan maçta `mode: "extended"` kullan. Okuduğun sayfaların tam adresini `Kaynak:` satırına koy.
+   Maç başına en çok 1 web araması, toplam en çok 12: sakat ve cezalılar, beklenen kadro ya da rotasyon, maçın iki takım için önemi, hava/saha sorunu. Basket maçında sakatlık listesi.
 4. Sana verilen yola şu biçimde yaz, maç başına en çok 4 satır:
    `<kod> <maç>` / `Eksik: …` / `Motivasyon: …` (puan durumundaki sırayı sayıyla yaz) / `Kaynak: site adı, haber tarihi`
 
