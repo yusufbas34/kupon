@@ -38,6 +38,8 @@ Ajanlar sırayla, birer kez çalışır; dosyaların tam yolu istemde verilir. A
 
 **Kupon takibi ve tartışma** (`index.html`): başlamış maçların skoru iddaa.com'dan iki dakikada bir okunur. "Ajanlar tartışsın" düğmesi güncel oranı çeker, konuşmayı `why` notlarından kurallarla kurar; yapay zekâ çalışmaz, kupon değişmez. `xo` alanı dış piyasanın ortalama oranıdır (The Odds API).
 
+**Son değerlendirme**: tartışma penceresindeki düğme Kupon Takibi sayfasını `#ai-<kod>-<oran×100>` ile açar. Sayfa sahibinin hesabıyla (`sample`, web araması) maçı bir kez yeniden tartar ve `ai/<kod>` belgesine yazar; güven yalnızca düşebilir, kupon değişmez. `ai` koleksiyonuna ve sayfanın `sample` iznine dokunma.
+
 **Maç dosyası** (`engine/dosya.py` → `data/auto/dosya.json`, `oran.yml` yarım saatte bir): kupondaki maçların son 20 maçı, aralarındaki maçlar, puan durumu, açıklanan ilk 11 ve gün içi Nesine oranları. Tartışmayı `tartisma.js` bu dosyadan kurar: seçimi geçmiş maçlarda tek tek dener, eksik veriyi açıkça söyler. Ziyaretçinin tarayıcısı iddaa.com'a ulaşamazsa oran bu dosyadan, saatiyle gelir. iddaa.com yanıtındaki `wodd` alanı Nesine oranıyla aynıdır. Kupona ve yayındaki yüzdeye dokunmaz.
 
 ## Claude'un günlük işi

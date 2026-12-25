@@ -117,3 +117,7 @@ function analizIcerik(){const y=yayinda(),o=analizOzet();
 // Araştırmacı ve risk odalarında kaydı eksik kalan yayındaki maçlar / kuponlar
 function arastirmaEksik(){const v=new Set(bloklar().map(b=>b.kod));return yayinMac().filter(i=>!v.has(String(i.code))).map(i=>{const k=(i.why||[]).filter(w=>/^Kadro/.test(w)).pop();return`<div class="k">${macBas(i)}<p class="soft">${e(k||"Kadro: araştırma kaydı yok.")}</p></div>`}).join("")}
 function riskKupon(){const y=yayinda();return y?y.coupons.map(c=>`<div class="k"><b>${e(c.name)}</b> · ${e(c.odd)}${riskli(c)}${c.note?`<p class="soft">${e(c.note)}</p>`:""}</div>`).join(""):""}
+
+// Claude'un son değerlendirmesi: Kupon Takibi sayfası (claude.ai) maçı bir kez web aramasıyla yeniden tartar ve saklar
+function sonBag(i,g,gec){const s=document.getElementById("sonk");if(!s||gec||!/^\d+$/.test(String(i.code)))return;const o=Math.round(100*((g&&g.o)||sy(i.o)));
+ s.innerHTML=`<a href="https://claude.ai/artifact/AzcR8b5Kh8jQmNEbuvRbSA#ai-${i.code}-${o}" target="_blank" rel="noopener">Claude son kez değerlendirsin</a><small>Claude'da açılır, haberleri arayıp maçı yeniden tartar. Maç başına bir kez, senin Claude kullanımından düşer.</small>`}

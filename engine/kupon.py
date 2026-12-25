@@ -729,7 +729,10 @@ def yayinla(ladder, yorum, cikti):
         for i in (i for c in D["basket"] for i in c["items"]): i["why"] += Y.get("mac", {}).get(str(i["code"]), {}).get("why", [])
         if not {str(k) for k in Y.get("cikar", [])} & {str(i["code"]) for c in D["basket"] for i in c["items"]}: L["extra"][gun] = [c | {"played": False, "note": risk_notu(c, Y)} for c in D["basket"]]
     if D and (Y.get("mac") or Y.get("risk")): ajan_kaydi(yorum, Y, gun)
-    if yorum and D:
+    if yorum and D:      # Kupon Takibi'ndeki "son değerlendirme" bu ham listeyi Claude'a verir
+        H = oku(os.path.join(AUTO, "dosya.json"), {}).get("mac", {}); sat = lambda M: [f"{x[0][5:]} {'iç' if x[1] else 'dep'} {x[2]} {x[3]}-{x[4]} {x[7]}" for x in M[:10]]
+        for i in (i for r in ([yeni] if yeni else []) + [{"coupons": L["extra"].get(gun, [])}] for c in r["coupons"] for i in c["items"]):
+            if (h := H.get(str(i["code"]))) and h.get("gec"): i["ham"] = dict(ev=sat(h["gec"]["h"]), dep=sat(h["gec"]["a"]), aralarinda=sat(h["gec"]["ara"]), tablo=h.get("tablo"))
         eksik = analizsiz(([yeni] if yeni else []) + [{"coupons": L["extra"].get(gun, [])}])
         T = Y.get("tartisma", {}); yok = [f"{i['code']} {i['m']}" for r in ([yeni] if yeni else []) + [{"coupons": L["extra"].get(gun, [])}] for c in r["coupons"] for i in c["items"] if not T.get(str(i["code"]), {}).get("s")]
         if yok: print("TARTIŞMA EKSİK:", "; ".join(yok))
