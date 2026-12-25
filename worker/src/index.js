@@ -1,0 +1,98 @@
+// Danışman aracısı: sitedeki düğme buraya yalnızca maç kodu yollar, Claude API anahtarı burada gizli kalır.
+import { DurableObject } from "cloudflare:workers";
+import Anthropic from "@anthropic-ai/sdk";
+import { macBul, soru, denetle, bugun, SEMA, SISTEM } from "./hesap.js";
+
+const TAKILDI = 8 * 6e4, DENEME = 2;
+
+export default {
+  async fetch(req, env) {
+    const kok = req.headers.get("Origin"), izin = kok === env.IZINLI;
+    const bas = { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store", Vary: "Origin", ...(izin ? { "Access-Control-Allow-Origin": kok } : {}) };
+    const ver = (d, s = 200) => new Response(JSON.stringify(d), { status: s, headers: bas });
+    if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: { ...bas, "Access-Control-Allow-Methods": "GET, POST" } });
+    if (!izin) return ver({ durum: "hata", neden: "izin" }, 403);
+    const kod = /^\/mac\/(\d{1,12})$/.exec(new URL(req.url).pathname)?.[1];
+    if (!kod || !["GET", "POST"].includes(req.method)) return ver({ durum: "hata", neden: "adres" }, 404);
+    const defter = env.DEFTER.get(env.DEFTER.idFromName("ana"));
+    return ver(req.method === "GET" ? await defter.bak(kod) : await defter.sor(kod));
+  },
+};
+
+/** Tek defter: aynı maç iki kez sorulmaz, günlük sınır aşılmaz */
+export class Defter extends DurableObject {
+  async bak(kod) {
+    const k = await this.ctx.storage.get("m:" + kod);
+    if (!k) return { durum: "yok" };
+    if (k.durum === "calisiyor" && Date.now() - k.z > TAKILDI) return { durum: "hata", neden: "sure" };
+    return k.durum === "tamam" ? { durum: "tamam", sonuc: k.sonuc } : { durum: k.durum, neden: k.neden };
+  }
+
+  async sor(kod) {
+    if (!this.env.ANTHROPIC_API_KEY) return { durum: "hata", neden: "anahtar" };
+    const al = u => fetch(this.env.SITE + u, { cf: { cacheTtl: 0 } }).then(r => (r.ok ? r.json() : null)).catch(() => null);
+    const son = ((await al("data/index.json"))?.dates || []).slice().sort().filter(g => g <= bugun()).pop();
+    const [gun, dosya, ajan] = await Promise.all([son && al(`data/${son}.json`), al("data/auto/dosya.json"), al("data/auto/ajan.json")]);
+    const m = macBul(gun, dosya, ajan, kod);
+    // Ağ beklemesi sırasında başka istek gelmiş olabilir: kilit burada, bölünmeden alınır
+    return this.ctx.blockConcurrencyWhile(async () => {
+      const once = await this.bak(kod), eski = await this.ctx.storage.get("m:" + kod);
+      if (once.durum === "tamam" || once.durum === "calisiyor") return once;
+      if (!gun) return { durum: "hata", neden: "site" };
+      if (!m) return { durum: "hata", neden: "mac" };
+      if (Date.now() >= m.bas) return { durum: "hata", neden: "basladi" };
+      if ((eski?.deneme || 0) >= DENEME) return { durum: "hata", neden: "deneme" };
+      const g = "g:" + bugun(), n = (await this.ctx.storage.get(g)) || 0;
+      if (n >= Number(this.env.GUNLUK || 8)) return { durum: "hata", neden: "gunluk" };
+      await this.ctx.storage.put({ [g]: n + 1, ["m:" + kod]: { durum: "calisiyor", z: Date.now(), deneme: (eski?.deneme || 0) + 1, m } });
+      await this.ctx.storage.setAlarm(Date.now());
+      return { durum: "calisiyor" };
+    });
+  }
+
+  // Telefon bağlantısı kopsa da iş burada sürer
+  async alarm() {
+    for (const [ad, k] of await this.ctx.storage.list({ prefix: "m:" })) {
+      if (k.durum !== "calisiyor") continue;
+      if (k.basladi) { // önceki çalışma yarıda kesilmiş: kendiliğinden ikinci kez para harcama
+        await this.ctx.storage.put(ad, { durum: "hata", neden: "sure", z: Date.now(), deneme: k.deneme });
+        continue;
+      }
+      await this.ctx.storage.put(ad, { ...k, basladi: Date.now() });
+      let son;
+      try { son = { durum: "tamam", sonuc: await danis(this.env, k.m) }; }
+      catch (e) {
+        console.error("danışman", e?.status || "", e?.message);
+        son = { durum: "hata", neden: e instanceof Anthropic.AuthenticationError || e instanceof Anthropic.PermissionDeniedError ? "anahtar" : e instanceof Anthropic.RateLimitError ? "yogun" : /credit|billing|spend/i.test(e?.message || "") ? "bakiye" : "cevap" };
+      }
+      // Anahtar, bakiye ya da yoğunluk sorunu ne maçın ne günün hakkını yer
+      const geri = ["anahtar", "bakiye", "yogun"].includes(son.neden) ? 1 : 0, g = "g:" + bugun(k.z);
+      if (geri) await this.ctx.storage.put(g, Math.max(0, ((await this.ctx.storage.get(g)) || 0) - 1));
+      await this.ctx.storage.put(ad, { ...son, z: Date.now(), deneme: k.deneme - geri });
+    }
+    // Alarm çalışırken sıraya giren maç kaldıysa yeniden uyan
+    if ([...(await this.ctx.storage.list({ prefix: "m:" })).values()].some(k => k.durum === "calisiyor" && !k.basladi)) await this.ctx.storage.setAlarm(Date.now());
+  }
+}
+
+async function danis(env, m) {
+  const c = new Anthropic({ apiKey: env.ANTHROPIC_API_KEY, maxRetries: 1, timeout: 4 * 6e4, ...(env.API_ADRES ? { baseURL: env.API_ADRES } : {}) });
+  const messages = [{ role: "user", content: soru(m) }], hepsi = [];
+  for (let tur = 0; tur < 3; tur++) {
+    const y = await c.beta.messages.stream({
+      model: "claude-opus-5-6", max_tokens: 16000, system: SISTEM, messages,
+      thinking: { type: "adaptive" },
+      output_config: { effort: "medium", format: { type: "json_schema", schema: SEMA } },
+      tools: [{ type: "web_search_20260318", name: "web_search", max_uses: 4 }],
+      betas: ["server-side-fallback-2026-07-01"], fallbacks: "default",
+    }).finalMessage();
+    console.log("kullanım", JSON.stringify(y.usage));
+    hepsi.push(...y.content);
+    if (y.stop_reason === "pause_turn") { messages.push({ role: "assistant", content: y.content }); continue; }
+    if (y.stop_reason !== "end_turn") throw new Error("durdu: " + y.stop_reason);
+    // Arama öncesi ara notlar olabilir; cevap son metin bloğudur
+    const t = y.content.filter(b => b.type === "text").map(b => b.text), oku = s => { try { return JSON.parse(s); } catch { return null; } };
+    return denetle(oku(t.join("")) || oku(t.at(-1) || ""), m, hepsi);
+  }
+  throw new Error("çok uzun sürdü");
+}

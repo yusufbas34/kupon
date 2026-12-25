@@ -1,0 +1,16 @@
+{
+  "name": "kupon-danisman",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "observability": { "enabled": true },
+  "vars": {
+    "SITE": "https://yusufbas34.github.io/kupon/",
+    "IZINLI": "https://yusufbas34.github.io",
+    // Bir günde en çok kaç maç sorulabilir (harcama freni)
+    "GUNLUK": "8"
+  },
+  "durable_objects": { "bindings": [{ "name": "DEFTER", "class_name": "Defter" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Defter"] }]
+}

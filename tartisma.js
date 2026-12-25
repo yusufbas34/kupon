@@ -84,8 +84,16 @@ function konusma(i,g,bitti,F,Y){
  let pr=i.pr;if(yeni!=null){const v=i.pl!=null;pr=v?(yeni+sy(i.pl))/2:basket?yeni:yeni-1;const q=mdl.slice(v?1:0);if(q.length){const m=q.reduce((x,z)=>x+z[1],0)/q.length;if(m<pr)pr=(pr+m)/2}pr=Math.floor(pr)}
  const ac=pr-basa;
  if(!bitti)de("risk",`Son hesap: güven ${yz(pr)}, gereken ${yz(basa)}. ${ac>=0?`${bir(ac)} puan artıdayız, yine de küçük kal.`:`${bir(-ac)} puan eksik. Tutma ihtimali yüksek olabilir ama fiyat düşük; bu güvenle oranın en az ${od(Math.ceil(1e4/pr)/100)} olması gerekirdi. Oyum pas.`}`,{oy:ac>=0?DES:KAR});
- const ad=o=>Object.keys(N).filter(k=>N[k]===o).map(k=>M[k].ad).join(", ")||"yok",oyl=`Destekleyen: ${ad(DES)}. Kararsız: ${ad(ARA)}. Karşı: ${ad(KAR)}.`;
- de("sef",bitti?oyl+" Sonuç belli, kayıt kapandı.":`${oyl} ${yeni==null?`Yeni oran olmadığı için güven sabahki gibi ${yz(i.pr)}.`:pr!==i.pr?`Güven ${yz(i.pr)} idi, şimdi ${yz(pr)}.`:`Güven değişmedi, ${yz(pr)}.`} ${pr<60?"60'ın altına indi, bugün kursak bu maçı almazdık. ":""}${ac<0?"Karar: pas geçmek daha mantıklı.":"Karar: küçük oranda oynanabilir."}${bosluk?" Kadro bilgisi eksik kaldı, maçtan önce bir kez daha bak.":""} Yayındaki kupon değişmez.`);
+ const ad=o=>Object.keys(N).filter(k=>k!=="sef"&&N[k]===o).map(k=>M[k].ad),ve=L=>L.length>1?L.slice(0,-1).join(", ")+" ve "+L[L.length-1]:L[0]||"",iyi=ad(DES),orta=ad(ARA),kotu=ad(KAR),haber=Y&&(Y.src||[]).length;
+ if(bitti)de("sef",`Sonuç belli: seçim ${bitti.res==="won"?"tuttu":bitti.res==="lost"?"yattı":"iptal oldu"}. Bu dosyayı kapatıyorum.`);
+ else{const hd=od(Math.ceil(1e4/pr)/100),c=[];
+  if(ac<0){c.push(iyi.length?`${ve(iyi)} seçimi beğeniyor ama ben yine de pas geçerdim.`:"Ben bu maçı pas geçerdim.");
+   c.push(N.analizci===KAR?"Analizci maçın kendisine güvenmiyor, oran da bu riski karşılamıyor.":`Maç yatar demiyoruz, sorun oran: ${od(ko)} bu risk için az.`);
+   if(orta.length)c.push(`${ve(orta)} da ikna olmuş değil.`);c.push(`Oran ${hd} ya da üstüne çıkarsa yeniden konuşuruz.`)}
+  else{c.push(kotu.length?`${ve(kotu)} itiraz etti, haklı yanları var. Yine de oran bu riski karşılıyor.`:"Ciddi bir itiraz duymadım, oran da bu riski karşılıyor.");if(orta.length)c.push(`${ve(orta)} tam ikna olmadı.`);c.push(`Küçük oranda oynanabilir; oran ${hd} altına düşerse vazgeçerim.`)}
+  if(pr<i.pr)c.push(`Sabah ${yz(i.pr)} diyorduk, güncel oranla ${yz(pr)} oldu.${pr<60?" Kupona bugün seçsek 60 sınırını geçemezdi.":""}`);
+  if(bosluk&&!haber)c.push("Kadro haberini bulamadık, maçtan önce ilk 11'e bak.");
+  de("sef",c.join(" "))}
  return Y?[...Y.s.map(s=>({...s,oy:OY[s.oy]})),{ara:bitti?"Maç bitti":"Şu anki oranla son kontrol"},...L.filter(x=>x.son)]:L}
 /** Ajanların bu maç için yazdığı tartışma: {z: yazıldığı an, s: [{k,kime,t,oy}], src: [bağlantı]} */
 const OY={get "+"(){return DES},get "0"(){return ARA},get "-"(){return KAR}};
@@ -118,6 +126,17 @@ function analizIcerik(){const y=yayinda(),o=analizOzet();
 function arastirmaEksik(){const v=new Set(bloklar().map(b=>b.kod));return yayinMac().filter(i=>!v.has(String(i.code))).map(i=>{const k=(i.why||[]).filter(w=>/^Kadro/.test(w)).pop();return`<div class="k">${macBas(i)}<p class="soft">${e(k||"Kadro: araştırma kaydı yok.")}</p></div>`}).join("")}
 function riskKupon(){const y=yayinda();return y?y.coupons.map(c=>`<div class="k"><b>${e(c.name)}</b> · ${e(c.odd)}${riskli(c)}${c.note?`<p class="soft">${e(c.note)}</p>`:""}</div>`).join(""):""}
 
-// Claude'un son değerlendirmesi: Kupon Takibi sayfası (claude.ai) maçı bir kez web aramasıyla yeniden tartar ve saklar
-function sonBag(i,g,gec){const s=document.getElementById("sonk");if(!s||gec||!/^\d+$/.test(String(i.code)))return;const o=Math.round(100*((g&&g.o)||sy(i.o)));
- s.innerHTML=`<a href="https://claude.ai/artifact/AzcR8b5Kh8jQmNEbuvRbSA#ai-${i.code}-${o}" target="_blank" rel="noopener">Claude son kez değerlendirsin</a><small>Claude'da açılır, haberleri arayıp maçı yeniden tartar. Maç başına bir kez, senin Claude kullanımından düşer.</small>`}
+// Danışman: tartışma bitince aynı pencerede, API üzerinden (worker/) son görüş. Sayfada anahtar yoktur; aracıya yalnızca maç kodu gider.
+const NEDEN={anahtar:"API anahtarı eksik ya da geçersiz.",bakiye:"API hesabında bakiye kalmamış.",yogun:"API şu an yoğun, birkaç dakika sonra yeniden dene.",gunluk:"Bugünkü soru hakkı doldu, yarın yenilenir.",basladi:"Maç başladı, danışman yalnızca maçtan önce konuşur.",mac:"Bu maç yayındaki kuponda görünmüyor.",deneme:"Bu maç için deneme hakkı bitti.",sure:"Cevap yarıda kaldı.",ag:"Danışmana ulaşamadım. İnternetini kontrol edip yeniden dene."},
+ KARAR={oyna:"Küçük oranda oynanabilir",pas:"Pas geç",bekle:"İlk 11'i bekle"};
+async function danisman(i,gec,canli){const s=document.getElementById("sonk");if(!s||!/^\d+$/.test(String(i.code)))return;
+ const u=((await j("ayar.json"))||{}).danisman;if(!canli())return;
+ if(!/^https?:\/\//.test(u||"")){if(!gec)s.innerHTML='<p class="soft">Danışman henüz bağlanmadı. Bağlanınca son sözü burada söyleyecek.</p>';return}
+ const cagir=m=>fetch(`${u.replace(/\/$/,"")}/mac/${i.code}`,{method:m,cache:"no-store"}).then(r=>r.json()).catch(()=>({durum:"hata",neden:"ag"})),
+  bal=h=>{s.innerHTML=`<div class="dns"><span class="yz" aria-hidden="true">D</span><div class="bal" role="status"><b>Danışman</b>${h}</div></div>`},
+  dugme=not=>{s.innerHTML=`${not?`<p class="no" role="status">${e(not)}</p>`:""}${gec?"":'<button class="ana" id="dsor">Danışmana sor</button><small>Son haberlere bakar, cevabı burada verir. Maç başına bir kez.</small>'}`;const b=document.getElementById("dsor");if(b)b.onclick=()=>izle(cagir("POST"))},
+  goster=d=>{bal(`<p class="krr"><b>${e(KARAR[d.karar]||KARAR.pas)}</b> · güven ${yz(d.guven)} · oran ${od(d.oran)}</p>${d.cevap.map(x=>`<p>${e(x)}</p>`).join("")}${d.degistirir?`<p><b>Fikrimi ne değiştirir?</b> ${e(d.degistirir)}</p>`:""}<p class="soft">${zaman(d.z)}${d.kaynak.length?" · Kaynaklar: "+d.kaynak.filter(x=>/^https:\/\//.test(x)).map(x=>`<a href="${e(x)}" rel="noopener">${e(x.split("/")[2].replace(/^www\./,""))}</a>`).join(", "):" · Web'den doğrulanmış kaynak gelmedi"}</p>`)},
+  izle=async ilk=>{bal('<p>Haberlere bakıyorum, bir iki dakika sürebilir. Pencereyi kapatsan da cevap kaybolmaz.</p><div class="yaz" aria-hidden="true"><i></i><i></i><i></i></div>');let c=await ilk,ag=0;
+   for(let n=0;n<150&&canli();n++){if(c.durum==="tamam")return goster(c.sonuc);if(c.durum!=="calisiyor"&&!(c.neden==="ag"&&n&&++ag<5))return dugme(NEDEN[c.neden]||"Danışman cevap veremedi, yeniden deneyebilirsin.");await new Promise(r=>setTimeout(r,DBEK));c=await cagir("GET")}if(canli())dugme("Cevap gecikti. Biraz sonra bu pencereyi yeniden aç.")};
+ const c=await cagir("GET");if(!canli())return;if(c.durum==="tamam")goster(c.sonuc);else if(c.durum==="calisiyor")izle(c);else dugme(c.neden==="ag"&&!gec?NEDEN.ag:"")}
+let DBEK=3000;
