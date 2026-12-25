@@ -1,6 +1,8 @@
 {
-  "name": "kupon-danisman",
-  "main": "src/index.js",
+  // Danışman aracısı (worker/). Cloudflare bu depoyu kökünden kurduğu için ayar burada durur.
+  "name": "kupon",
+  "main": "worker/src/index.js",
+  "build": { "command": "npm ci --prefix worker --omit=dev --no-audit --no-fund" },
   "compatibility_date": "2026-12-01",
   "compatibility_flags": ["nodejs_compat"],
   "workers_dev": true,

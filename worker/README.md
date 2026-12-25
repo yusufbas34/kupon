@@ -4,8 +4,9 @@ Sitedeki "Danışmana sor" düğmesi buraya maç kodunu yollar. Bu küçük prog
 
 ## Bir kerelik kurulum
 1. https://console.anthropic.com adresinde hesap aç, bakiye yükle, aylık harcama sınırı koy ve bir API anahtarı oluştur.
-2. [Cloudflare'e kur](https://deploy.workers.cloudflare.com/?url=https://github.com/yusufbas34/kupon/tree/main/worker) bağlantısını aç, ücretsiz hesapla gir. `ANTHROPIC_API_KEY` alanına anahtarı yapıştır, kur.
-3. Çıkan `https://kupon-danisman.….workers.dev` adresini (gizli değildir) `ayar.json` içindeki `danisman` alanına yaz.
+2. Cloudflare'de Workers & Pages → Create → bu depoyu seç, ayarlara dokunmadan kur (kökteki `wrangler.jsonc` danışmanı kurar; her main güncellemesinde kendiliğinden yenilenir).
+3. Kurulum bitince Settings → Variables and Secrets → Add: tür **Secret**, ad `ANTHROPIC_API_KEY`, değer anahtarın.
+4. Çıkan `https://kupon.….workers.dev` adresini (gizli değildir) `ayar.json` içindeki `danisman` alanına yaz.
 
 ## Sınırlar
 - Yalnızca yayındaki kuponda olan ve başlamamış maçlar.
@@ -13,4 +14,4 @@ Sitedeki "Danışmana sor" düğmesi buraya maç kodunu yollar. Bu küçük prog
 - Güven sabahkinden yüksek olamaz; oranı karşılamıyorsa karar "pas" olur. Kupona dokunmaz.
 - Site açık olduğu için düğmeye ziyaretçiler de basabilir. Harcamayı günlük sınır ve Anthropic'teki harcama sınırı tutar.
 
-Yerelde denemek için `.dev.vars.example` dosyasını `.dev.vars` olarak kopyala, `npm install`, `npm run dev`.
+Yerelde denemek için depo kökünde `.dev.vars` dosyasına anahtarı yaz, `npx wrangler dev` çalıştır.
