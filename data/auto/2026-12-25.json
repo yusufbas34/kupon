@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "oddsAt": "25 Ara 11.07 (Nesine)",
+ "oddsAt": "25 Ara 11.13 (Nesine)",
  "note": "Seçili liglerde bugün futbol maçı yok; bugün pas.",
  "coupons": [],
  "basket": [
@@ -32,7 +32,7 @@
       "Golden State – Denver: MS 2 (Denver kazanır) 1,29 (%62)"
      ],
      "src": [
-      "Nesine basket bülteni (25 Ara 11.07)",
+      "Nesine basket bülteni (25 Ara 11.13)",
       "Sakatlık listesi: kontrol edilmedi"
      ],
      "why": [
@@ -52,11 +52,11 @@
   "futbol": 0,
   "bulten": 49,
   "basket": 5,
-  "gecmis": 39,
+  "gecmis": 0,
   "model": 0,
   "dis": {
+   "API-Football": 0,
    "Football Analytics": 0,
-   "ClubElo": 0,
    "Avrupa piyasası": 0
   },
   "aday": 0,

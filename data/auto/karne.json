@@ -384,5 +384,13 @@
    "beklenen": 3.2,
    "donus": 2.51
   }
+ },
+ "olcum": {
+  "n": 106,
+  "brier": 0.1977,
+  "temel": 0.1987,
+  "kapanis_n": 0,
+  "dusen": 0,
+  "kapanis_ort": null
  }
 }
