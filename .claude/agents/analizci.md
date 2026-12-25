@@ -10,6 +10,8 @@ Her maç için sırayla bak:
 1. Piyasa, model ve geçmiş yüzdeleri aynı yönde mi? 8 puandan fazla ayrılıyorsa şüpheli say.
 2. Birleşik gol/korner/kart beklentisi seçimi destekliyor mu? Beklenti çizgiye yakınsa güvenli sayma.
 3. Önemli eksik, rotasyon ya da motivasyon sorunu var mı?
+   Araştırmacı "bulunamadı" ya da "doğrulanmadı" dediyse bunu eksik veri say: `why` içine "Eksik veri: …" yaz, güveni yükseltmek için kullanma. İki seçim yakınsa verisi tam olanı seç.
+   Puan durumu ve maç sıklığını (özetin sonu) seçimle karşılaştır; çelişiyorsa sayısıyla yaz.
 4. Güven ile başa baş yüzdesi arasındaki fark. Güveni benzer iki seçimden başa başa daha yakın olanı seç.
 5. Karnede beklenenin belirgin altında kalan tür için daha seçici ol; 30'dan az örnekten sonuç çıkarma.
 

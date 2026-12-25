@@ -427,6 +427,11 @@ def kupon_kur(its, gun):
                  status="pending", note="", items=c) for n, c in enumerate(C, 1)], its
 
 # ---------- basket ----------
+def basket_adi(e, m, n):
+    c = tr(m["SOV"], 1); ad = (e["HN"], e["AN"])[n-1]; yon = ("Alt", "Üst")[n-1]
+    return {142: f"MS {n} ({ad} kazanır)", 144: f"Hnd ({c}) {n}: {ad} {'+' if (m['SOV'] > 0) == (n == 1) else '-'}{tr(abs(m['SOV']),1)}",
+            149: f"Toplam {c} {yon}", 150: f"Ev {c} {yon}", 151: f"Dep {c} {yon}"}[m["MTID"]]
+
 def basket(ev, gun, t, DG={}):
     B = []
     for e in ev:
@@ -434,9 +439,7 @@ def basket(ev, gun, t, DG={}):
             if m["MTID"] not in (142, 144, 149, 150, 151) or len(m["OCA"]) != 2: continue
             for n, o, p in pay_ayikla(m):
                 if o < KURAL["basket_oran"] or m["MBS"] > 1: continue
-                c = tr(m["SOV"], 1); ad = (e["HN"], e["AN"])[n-1]; yon = ("Alt", "Üst")[n-1]
-                et = {142: f"MS {n} ({ad} kazanır)", 144: f"Hnd ({c}) {n}: {ad} {'+' if (m['SOV'] > 0) == (n == 1) else '-'}{tr(abs(m['SOV']),1)}",
-                      149: f"Toplam {c} {yon}", 150: f"Ev {c} {yon}", 151: f"Dep {c} {yon}"}[m["MTID"]]
+                et = basket_adi(e, m, n)
                 d = dis.ihtimal(DG.get(str(e["C"]), {}).get("Avrupa piyasası", {}), "ms", 0, str(n)) if m["MTID"] == 142 else None
                 xo = dis.dis_oran(DG.get(str(e["C"]), {}).get("Avrupa piyasası"), "ms", 0, str(n)) if m["MTID"] == 142 else None
                 B.append((min(p, (p + d) / 2) if d else p, o, et, e, m["MBS"], tr(xo) if xo else None))

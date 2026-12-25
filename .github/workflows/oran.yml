@@ -1,0 +1,22 @@
+name: Güncel oranlar
+on:
+  workflow_dispatch:
+  schedule:   # UTC; Türkiye saatiyle 07.00-01.00 arası yarım saatte bir. GitHub geciktirebilir.
+    - cron: '11,41 4-21 * * *'
+permissions:
+  contents: write
+concurrency: guncel-oran
+jobs:
+  oran:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 engine/dosya.py
+      - run: |
+          git config user.name "kupon-bot"; git config user.email "kupon-bot@users.noreply.github.com"
+          git add data/auto/dosya.json
+          git diff --cached --quiet && exit 0
+          cp data/auto/dosya.json /tmp/dosya.json
+          git commit -qm "Güncel oranlar $(TZ=Europe/Istanbul date '+%F %H.%M')"
+          for i in 1 2 3; do git push && exit 0; git fetch -q; git reset -q --hard origin/$GITHUB_REF_NAME; cp /tmp/dosya.json data/auto/dosya.json; git add data/auto/dosya.json; git diff --cached --quiet && exit 0; git commit -qm "Güncel oranlar"; done; exit 1

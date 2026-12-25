@@ -33,8 +33,9 @@ main{max-width:1080px;margin:auto;padding:24px 16px 48px}h1{font-size:1.6rem;mar
 .on{font-size:1.1rem;font-weight:650}
 .ilr{display:flex;gap:4px;margin:10px 0 6px}.ilr i{flex:1;height:8px;border-radius:4px;background:var(--line)}.ilr .ok{background:var(--ok)}.ilr .no{background:var(--no)}.ilr .wait{background:var(--wait)}
 .drm{font-weight:600;font-size:.96rem;margin:0 0 12px}.mac .dur{margin-top:10px;width:100%}
-.knm{list-style:none;margin:14px 0;padding:0}.knm li{display:grid;grid-template-columns:52px 1fr;gap:10px;margin:0 0 14px;max-width:62ch}
+.knm{list-style:none;margin:14px 0;padding:0}.knm>li{display:grid;grid-template-columns:52px 1fr;gap:10px;margin:0 0 14px;max-width:62ch}
 .bal{position:relative;border:1px solid var(--line);border-radius:4px 14px 14px 14px;background:var(--bg);padding:8px 12px 10px}.bal b{font-size:.9rem}.bal p{margin:.2em 0 0}.bal .oy{font-size:.84rem;font-weight:650;float:right}
+.kime{font-weight:400;color:var(--soft)}.gec{font:inherit;min-height:44px;padding:6px 14px;border:1px solid var(--line);border-radius:8px;background:none;color:inherit;cursor:pointer}.sr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;margin:8px 0 0;font-size:.9rem}.sr .srt{grid-column:1/-1;grid-row:2;display:flex;gap:3px}.srt i{flex:1;max-width:22px;height:14px;border-radius:3px}.srt .t{background:#3fae7d}.srt .y{background:#d9605a}.yl li{margin:2px 0}.yl{margin:6px 0 0;padding-left:18px;font-size:.92rem}.tb{width:100%;margin-top:8px;border-collapse:collapse;font-size:.88rem}.tb td,.tb th{text-align:left;padding:4px 8px 4px 0;border-top:1px solid var(--line);vertical-align:top}
 .yaz i{display:inline-block;width:7px;height:7px;margin:8px 4px 4px 0;border-radius:50%;background:var(--soft)}
 
 .kupler{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px;margin:14px 0;align-items:start}
@@ -56,7 +57,7 @@ dialog::backdrop{background:#0008}.ust{position:sticky;top:0;z-index:2;backgroun
 .uyari{border:1px solid var(--wait);border-radius:8px;padding:8px 12px;font-size:.92rem}
 .t{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.92rem;font-variant-numeric:tabular-nums}th,td{padding:6px 8px 6px 0;border-bottom:1px solid var(--line);text-align:right}th:first-child,td:first-child{text-align:left}
 @media(max-width:820px){dialog{width:100vw;height:auto;max-height:88dvh;margin:auto 0 0;border-radius:16px 16px 0 0}}
-@media(prefers-reduced-motion:no-preference){.yaz i{animation:y 1s infinite}.yaz i+i{animation-delay:.2s}.yaz i+i+i{animation-delay:.4s}.knm li{animation:g .2s ease-out}
+@media(prefers-reduced-motion:no-preference){.yaz i{animation:y 1s infinite}.yaz i+i{animation-delay:.2s}.yaz i+i+i{animation-delay:.4s}.knm>li{animation:g .2s ease-out}
 @keyframes y{50%{opacity:.35}}@keyframes n{50%{transform:translateY(1.5px)}}
 dialog[open]{animation:g .2s ease-out}@keyframes g{from{transform:translateY(24px);opacity:0}}}
 </style><link rel="stylesheet" href="tema.css"></head><body data-g="ofis"><nav class="sekme" aria-label="Sayfalar"><a href="./#" data-s="ofis" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V8l8-5 8 5v13zM4 14h16M12 3v18"/></svg>Ofis</a><a href="#kuponlar" data-s="kupon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v3a2 2 0 0 0 0 4v3H3v-3a2 2 0 0 0 0-4zM14 7v10"/></svg>Kuponlar</a><a href="istatistik.html" data-s="ist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V11M10 20V4M16 20v-7M21 20H3"/></svg>İstatistik</a><a href="kaynaklar.html" data-s="kay"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.700 3.600 3 8 3s8-1.300 8-3V6M4 12c0 1.700 3.600 3 8 3s8-1.300 8-3"/></svg>Kaynaklar</a></nav><main class="genis" id="ofisG">
@@ -68,6 +69,7 @@ dialog[open]{animation:g .2s ease-out}@keyframes g{from{transform:translateY(24p
 <details><summary>Bugün neler oldu?</summary><ol class="akt" id="akt"></ol></details></div>
 </main>
 <dialog id="d" aria-labelledby="dt"><div class="ust"><h2 id="dt"></h2><button id="kapat" aria-label="Kapat">✕</button></div><div class="ic" id="di"></div></dialog>
+<script src="tartisma.js"></script>
 <script>
 if(/^#\d{4}-\d{2}-\d{2}$/.test(location.hash))location.replace("kuponlar.html"+location.hash); // eski kupon bağlantıları
 const e=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -157,44 +159,26 @@ function kuponlar(){const y=S.yayin,o=document.getElementById("kup");
   return`<section class="kart"><div class="tepe"><h3>${e(c.name)}</h3><span class="${d[0]}">${d[1]}</span></div><div class="ilr" aria-hidden="true">${H.map(x=>`<i class="${x.res==="pending"?(x.canli?"wait":""):x.d[0]}"></i>`).join("")}</div><p class="drm">${e(yazi)}</p><div class="top"><span><b>${e(c.odd)}</b>toplam oran</span><span><b>%${say(c.conf)}</b>tutma ihtimali</span></div>${st==="pending"?riskli(c):""}${I.map(mac).join("")}</section>`}).join("")}</div>
  <p class="soft">Oranlar ${e(y.oddsAt.replace(" (Nesine)",""))} itibarıyla. ${dis?"Dış piyasa, Avrupa bahis şirketlerinin ortalama oranıdır; her seçim türünde bulunmaz.":/bekliyor/.test(((S.kay||{}).odds_api||{}).durum||"")?"Dış piyasa oranı için The Odds API anahtarı bekleniyor.":"Bu kuponlarda dış piyasa oranı bulunamadı."}</p>
  <p><a href="kuponlar.html#${y.date}">Maç analizleri, oylama ve önceki günler</a></p>`}
-// ---- Tartışma: ajanların sabahki notları ve o anki oranla kurulur; yapay zekâ yeniden çalışmaz ----
-async function guncel(i){const v=await idd("event/"+i.code),P=(st,c)=>{const m=(v.m||[]).find(m=>[].concat(st).includes(m.st)&&m.s===1&&(c==null||+m.sov===c));if(!m||m.o.some(o=>!(o.odd>1)))return null;const T=m.o.reduce((x,o)=>x+1/o.odd,0);return n=>{const o=m.o.find(o=>o.n===n);return o&&{o:o.odd,pm:100/o.odd/T}}};
+// ---- Tartışma: metni tartisma.js kurar ----
+// wodd: internet sitelerinin oranı, Nesine ile birebir aynı (25.12.2026, 17.688 oranda ölçüldü)
+const nes=o=>o.wodd||o.odd;
+async function guncel(i){const v=await idd("event/"+i.code),P=(st,c)=>{const m=(v.m||[]).find(m=>[].concat(st).includes(m.st)&&m.s===1&&(c==null||+m.sov===c));if(!m||m.o.some(o=>!(nes(o)>1)))return null;const T=m.o.reduce((x,o)=>x+1/nes(o),0);return n=>{const o=m.o.find(o=>o.n===n);return o&&{o:nes(o),pm:100/nes(o)/T}}};
  let m,f;const p=i.p;if(v.sc&&v.sc.s>1)return{sc:v.sc};
  if(m=p.match(/^MS ([1X2])/))return(f=P([1,2]))&&f(m[1].replace("X","0"));
- if(m=p.match(/^ÇŞ (.)-(.)/)){f=P(1);const [a,b]=[m[1],m[2]].map(x=>x.replace("X","0")),q=(v.m||[]).find(x=>x.st===92),o=q&&q.o.find(o=>o.n===a+" ve "+b);return f&&o&&o.odd>1?{o:o.odd,pm:f(a).pm+f(b).pm}:null}
+ if(m=p.match(/^ÇŞ (.)-(.)/)){f=P(1);const [a,b]=[m[1],m[2]].map(x=>x.replace("X","0")),q=(v.m||[]).find(x=>x.st===92),o=q&&q.o.find(o=>o.n===a+" ve "+b);return f&&o&&nes(o)>1?{o:nes(o),pm:f(a).pm+f(b).pm}:null}
  if(m=p.match(/^KG (Var|Yok)/))return(f=P(89))&&f(m[1]);
  if(m=p.match(/^(Ev |Dep |İY )?(\d+,5) (Alt|Üst)/))return(f=P({"Ev ":603,"Dep ":604,"İY ":60}[m[1]]||101,+m[2].replace(",",".")))&&f(m[3]);return null}
 const DES=["ok","Destekliyor"],KAR=["no","Karşı"],ARA=["wait","Kararsız"],yz=x=>"%"+say(Math.round(x*10)/10),od=x=>x.toFixed(2).replace(".",",");
-function konusma(i,g,bitti){const W=i.why||[],bul=q=>W.find(w=>q.test(w))||"",sy=x=>x?parseFloat(x.replace(",",".")):null,gec=sy((bul(/^Geçmiş maç istatistiği/).match(/%([\d,]+)\.?$/)||[])[1]),dg=[...bul(/^Dış görüş/).matchAll(/([^,:]+) %([\d,]+)/g)].map(m=>[m[1].trim(),sy(m[2])]),L=[],N={ok:[],no:[]};
- const de=(k,t,oy)=>{L.push([k,t,oy]);if(oy&&N[oy[0]])N[oy[0]].push(M[k].ad)};const O=sy(i.o),basa=100/O;let yeni=null;
- de("sef",bitti?`${i.m} bitti, seçimimiz ${bitti.res==="won"?"tuttu":"yattı"}${bitti.skor?` (${bitti.skor})`:""}. Sabah ne demiştik, bir daha bakalım.`:`${i.m} masada. Seçimimiz ${i.p}${anlam(i)?", "+anlam(i):""}. Sabah ${yz(i.pr)} güven verdik. Oranı yeniden çektirdim, herkes kendi değerine göre konuşsun.`);
- if(!bitti){if(g===undefined)de("veri","Güncel oranı alamadım, iddaa.com yanıt vermedi. Sabahki "+i.o+" ile konuşuyoruz.");else if(g===null)de("veri",`Bu seçimin güncel oranını bulamadım, pazar kapanmış olabilir. Elimde sabahki ${i.o} var.`);
- else if(g.sc)de("veri",`Maç başlamış, skor ${g.sc.ht.r}-${g.sc.at.r}. Bundan sonra sabahki oranla kıyas yapmak doğru olmaz.`);
- else{const f=g.pm-i.pm;yeni=g.pm;de("veri",`iddaa.com'da oran şu an ${od(g.o)}, Nesine'de sabah ${i.o} idi. Payı ayıklayınca piyasa ${yz(i.pm)} yerine şimdi ${yz(g.pm)} diyor. ${f>=1?"Piyasa bizim tarafa gelmiş.":f<=-1?"Piyasa bizden uzaklaşmış.":"Belirgin bir değişiklik yok."}`,f>=1?DES:f<=-1?KAR:ARA)}}
- if(i.xo){const x=sy(i.xo);de("veri",`Avrupa şirketlerinin ortalaması ${i.xo}. ${x>O*1.03?"Nesine aynı seçime daha az veriyor.":x<O*.97?"Nesine aynı seçime daha çok veriyor.":"Nesine ile aynı seviyede."}`)}
- const bz=i.pl!=null?[["iddaa·lab modeli",i.pl]]:[],go=bz.concat(gec!=null?[["geçmiş maçlar",gec]]:[],dg);
- if(go.length){const or=go.reduce((x,q)=>x+q[1],0)/go.length;de("analizci",`Bende ${go.map(([a,b])=>a+" "+yz(b)).join(", ")}. ${(go.length>1?`Ortalaması ${yz(or)}, sabahki `:"Bu, sabahki ")+(or>=i.pr?"güveni destekliyor.":"güvenin altında. Zayıf halka burası.")}`,or>=i.pr?DES:or<i.pr-3?KAR:ARA)}
- else de("analizci","Bu maçta elimde model ya da geçmiş maç hesabı yok, sadece piyasaya bakabiliyoruz. Bununla güçlü konuşamam.",ARA);
- const yr=W.filter(w=>/^Yorum: /.test(w)).pop();if(yr)de("analizci","Sabah şunu not etmiştim: "+yr.slice(7));
- const kd=W.filter(w=>/^Kadro/.test(w)).pop()||"",A=(bloklar().find(b=>b.kod===String(i.code))||{s:[]}).s.filter(x=>/^Eksik/i.test(x)&&!bos(x));
- if(A.length)de("arastirmaci",A.join(" "),ARA);else if(!kd||/kontrol etmedi|kontrol edilmedi|bulunamadı/.test(kd))de("arastirmaci","Kadro tarafında elimde doğrulanmış bilgi yok. Sakat ya da cezalı varsa bilmiyoruz, bunu eksik say.",ARA);else de("arastirmaci",kd.replace(/^Kadro[^:]*: ?/,""),ARA);
- // Sabahki kuralın aynısı: piyasa (varsa modelle ortalaması), düşük görüş aşağı çeker
- let pr=i.pr;if(yeni!=null){pr=bz.length?(yeni+i.pl)/2:/MS/.test(i.p)&&gec==null&&!W.some(w=>/^Model/.test(w))?yeni:yeni-1;const q=go.slice(bz.length);if(q.length){const m=q.reduce((x,z)=>x+z[1],0)/q.length;if(m<pr)pr=(pr+m)/2}pr=Math.floor(pr)}
- const oy=g&&g.o?Math.max(g.o,O):O,b2=100/oy,ac=pr-b2;de("risk",`${od(oy)} oranda başa baş kalmak için ${yz(b2)} tutması gerekir. Bizim güven ${yz(pr)}. ${ac>=0?`${say(Math.round(ac*10)/10)} puan artıdayız, yine de küçük kal.`:`${say(Math.round(-ac*10)/10)} puan eksik. Tutabilir, ama bu fiyata uzun vadede kaybettirir. Benim oyum pas.`}`,ac>=0?DES:KAR);
- if(ac<0&&pr>=60)de("analizci",`Tutma ihtimalinde anlaşıyoruz, 100 denemede ${pr} civarı tutar. İtirazın fiyata, orada haklısın.`);
- if(bitti)de("skor",bitti.res==="won"?`Karneye tuttu diye yazdım. Tek maç, hesabın doğru olduğunu göstermez.`:`Karneye yattı diye yazdım. ${yz(i.pr)} güven, 100 denemenin ${100-Math.round(i.pr)} tanesinde yatmak demek.`);
- const f=pr-i.pr,oyl=`Destekleyen: ${[...new Set(N.ok)].join(", ")||"yok"}. Karşı çıkan: ${[...new Set(N.no)].join(", ")||"yok"}.`;
- de("sef",bitti?oyl+" Sonuç belli, kayıt kapandı.":`${oyl} ${yeni==null?"Yeni oran olmadığı için güven sabahki gibi "+yz(i.pr)+".":f?`Güven ${yz(i.pr)} idi, şimdi ${yz(pr)}.`:`Güven değişmedi, ${yz(pr)}.`} ${pr<60?"60'ın altına indi, bugün kursak bu maçı almazdık. ":""}${ac<0?"Karar: pas geçmek daha mantıklı.":"Karar: küçük oranda oynanabilir."} Yayındaki kupon değişmez.`);
- return L}
 const yuz=k=>`<span class="yz" style="background-position:${YUZ.indexOf(k)*100/6}% 0" aria-hidden="true"></span>`;
 let TUR=0;
 async function tartis(kd){const d=document.getElementById("d"),y=S.yayin,i=y&&y.coupons.flatMap(c=>c.items).find(i=>String(i.code)===kd);if(!i){kapa();return}
  const tur=++TUR,ic=document.getElementById("di"),sus=matchMedia("(prefers-reduced-motion:reduce)").matches,bek=t=>new Promise(r=>setTimeout(r,sus?0:t));
  document.getElementById("dt").textContent="Ajanlar tartışıyor";ic.innerHTML=`<p class="on">${e(i.m)}</p><p>${e(i.p)} · Nesine ${e(i.o)} · güven ${yz(i.pr)}</p><ol class="knm" id="knm" aria-live="polite"></ol><div id="kson"></div>`;if(!d.open)d.showModal();d.scrollTop=0;
  const kn=document.getElementById("knm"),yaz=(k,h)=>{const l=document.createElement("li");l.innerHTML=`${yuz(k)}<div class="bal">${h}</div>`;kn.append(l);if(!sus)l.scrollIntoView({block:"nearest",behavior:"smooth"});return l.lastElementChild};
- const x=hal(i),bitti=x.res==="pending"?null:x;let g;const cek=bitti?null:guncel(i).catch(()=>undefined),ilk=yaz("veri",bitti?"":'<p>Güncel oranı çekiyorum…</p>');g=await cek;if(tur!==TUR)return;ilk.parentElement.remove();
- for(const [k,t,oy] of konusma(i,g,bitti)){const b=yaz(k,`<b>${M[k].ad}</b><div class="yaz" aria-hidden="true"><i></i><i></i><i></i></div>`);await bek(Math.min(1700,500+t.length*7));if(tur!==TUR||!d.open)return;b.innerHTML=`${oy?`<span class="oy ${oy[0]}">${oy[1]}</span>`:""}<b>${M[k].ad}</b><p>${e(t)}</p>`;if(!sus)b.scrollIntoView({block:"nearest",behavior:"smooth"});await bek(350);if(tur!==TUR)return}
- document.getElementById("dt").textContent="Tartışma bitti";document.getElementById("kson").innerHTML=`<p><button class="ana" id="yine">Yeniden tartışsınlar</button></p><p class="soft">Konuşma, ajanların sabahki notları ve ${saat(Date.now())} itibarıyla çekilen oranla kurulur. Yapay zekâ yeniden çalışmaz, yayındaki kupon değişmez. Kaybetmeyi göze alabileceğin kadarıyla oyna.</p>`;document.getElementById("yine").onclick=()=>tartis(kd);if(!sus)document.getElementById("kson").scrollIntoView({block:"nearest",behavior:"smooth"})}
+ const x=hal(i),bitti=x.res==="pending"?null:x;let g;const F=((await j("data/auto/dosya.json").catch(()=>0)||{}).mac||{})[kd]||formdan(i);if(tur!==TUR)return;const cek=bitti?null:oranBul(i,F),ilk=yaz("veri",bitti?"":'<p>Güncel oranı ve maç dosyasını çekiyorum…</p>');g=await cek;if(tur!==TUR)return;ilk.parentElement.remove();
+ let hizli=sus;const gec=document.createElement("button");gec.className="gec";gec.textContent="Beklemeden göster";gec.onclick=()=>{hizli=true;gec.remove()};if(!sus)kn.before(gec);
+ for(const {k,t,oy,kime,ek} of konusma(i,g,bitti,F)){const bas=`<b>${M[k].ad}${kime?`<span class="kime"> → ${M[kime].ad}</span>`:""}</b>`,b=yaz(k,`${bas}<div class="yaz" aria-hidden="true"><i></i><i></i><i></i></div>`);if(!hizli)await bek(Math.min(1500,400+t.length*5));if(tur!==TUR||!d.open)return;b.innerHTML=`${oy?`<span class="oy ${oy[0]}">${oy[1]}</span>`:""}${bas}<p>${e(t)}</p>${ek||""}`;if(!hizli){b.scrollIntoView({block:"nearest",behavior:"smooth"});await bek(300)}if(tur!==TUR)return}gec.remove();
+ document.getElementById("dt").textContent="Tartışma bitti";document.getElementById("kson").innerHTML=`<p><button class="ana" id="yine">Yeniden tartışsınlar</button></p><p class="soft">Konuşma, iddaa.com takım verileri, ajanların sabahki notları ve ${saat(g&&g.kay==="dosya"?g.t:Date.now())} oranıyla kurulur. Yapay zekâ yeniden çalışmaz, yayındaki kupon değişmez. Kaybetmeyi göze alabileceğin kadarıyla oyna.</p>`;document.getElementById("yine").onclick=()=>tartis(kd);if(!sus)document.getElementById("kson").scrollIntoView({block:"nearest",behavior:"smooth"})}
 const DU={won:["ok","Tuttu"],lost:["no","Yattı"],pending:["wait","Bekliyor"],void:["off","İptal"]};
 const kupon=c=>{const d=DU[c.status]||["off",""];return`<div class="k"><div class="s"><b>${e(c.name)} · ${e(c.odd)} · güven %${say(c.conf)}</b><span class="${d[0]}">${d[1]}</span></div>${c.items.map(i=>`<p>${e(i.t)} ${e(i.m)} · ${e(i.p)} ${e(i.o)}</p>`).join("")}${c.note?`<p class="soft">${e(c.note)}</p>`:""}</div>`};
 function kaynak([a,ad,u,ne],k){const s=a&&(S.kay||{})[a];let d=!s?["off",a?"Kayıt yok":"Ofis içi"]:s.ok?["ok","Çalışıyor, "+zaman(s.basarili)]:/bekliyor/.test(s.durum)?["wait","Anahtar bekliyor"]:["no","Alınamadı: "+s.durum];if(!a&&/Web/.test(ad))d[1]="Maça göre değişir";if(!a&&/Yayınlanan/.test(ad))d[1]="Bu site";if(a==="")d=["off","Dokununca okunur"];
@@ -284,16 +268,16 @@ const adi=(st,c,n)=>st===4?{1:"MS 1",0:"MS X",2:"MS 2"}[n]:st===131?"KG "+n:({14
 function dakika(s){const g=s.s===2||s.s===3?Math.max(0,(Date.now()-s.t)/6e4):0;return Math.min(s.s===2?45:s.s===3?90:45,Math.floor(s.min+g))}
 function oner(e,lam){const s=e.sc,dk=dakika(s),h=s.ht.r,a=s.at.r,kir=(s.ht.rc||0)+(s.at.rc||0);if(dk>85)return{neden:"son dakikalar"};
  const D=lam&&!kir?dagilim(h,a,lam[0],lam[1],dk):null,A=[];
- for(const m of e.m||[]){const N=PZ[m.st];if(!N||m.s!==1)continue;const O=N.map(n=>(m.o||[]).find(o=>o.n===n));if(O.some(o=>!o||!(o.odd>1)))continue;
+ for(const m of e.m||[]){const N=PZ[m.st];if(!N||m.s!==1)continue;const O=N.map(n=>(m.o||[]).find(o=>o.n===n));if(O.some(o=>!o||!(nes(o)>1)))continue;
   const c=m.sov==null?0:parseFloat(m.sov);if(m.st!==4&&m.st!==131&&(isNaN(c)||c%1!==.5))continue;
-  const T=O.reduce((x,o)=>x+1/o.odd,0);O.forEach(o=>{const pm=100/o.odd/T,pl=D?100*D.reduce((x,[i,j,p])=>x+(tutar(m.st,c,o.n,i,j)?p:0),0):null,pr=Math.floor(pl==null?pm-1:(pm+pl)/2);if(pr>=60&&o.odd>=1.1)A.push({p:adi(m.st,c,o.n),o:o.odd,pm,pl,pr,pay:100*(T-1)/T})})}
+  const T=O.reduce((x,o)=>x+1/nes(o),0);O.forEach(o=>{const pm=100/nes(o)/T,pl=D?100*D.reduce((x,[i,j,p])=>x+(tutar(m.st,c,o.n,i,j)?p:0),0):null,pr=Math.floor(pl==null?pm-1:(pm+pl)/2);if(pr>=60&&nes(o)>=1.1)A.push({p:adi(m.st,c,o.n),o:nes(o),pm,pl,pr,pay:100*(T-1)/T})})}
  A.sort((x,y)=>(x.pr>=70)-(y.pr>=70)||y.pr*y.o-x.pr*x.o);return A[0]?{s:A[0],kir}:{neden:"kurala uyan seçim yok"}}
 async function tara(){const [L,C]=await Promise.all([idd("events?st=1&type=1&version=0"),idd("competitions")]),lig=Object.fromEntries(C.map(c=>[c.i,c.n])),g=Object.fromEntries(((S.gun||{}).maclar||[]).map(m=>[m.c,m]));
  const oyn=L.events.filter(e=>{const s=(L.sc||{})[e.i];return s&&[2,3,4].includes(s.s)}),biz=oyn.filter(e=>g[e.i]||LIGLER.test(lig[e.ci]||"")),bak=biz.slice(0,12);
  const Y=await Promise.all(bak.map(e=>idd("event/"+e.i).then(x=>({...x,sc:x.sc||L.sc[e.i]})).catch(()=>null)));
  const R=Y.map((e,i)=>({ad:`${bak[i].hn} – ${bak[i].an}`,kod:bak[i].i,lig:lig[bak[i].ci]||"",e,...(e?oner(e,(g[bak[i].i]||{}).bek):{neden:"oranlar alınamadı"})}));
  return{t:Date.now(),canli:biz.length,diger:oyn.length-biz.length,oneri:R.filter(x=>x.s).sort((x,y)=>y.s.pr*y.s.o-x.s.pr*x.s.o).slice(0,5),R}}
-function canliHtml(){const T=TARA;if(!T)return"";if(T.hata)return`<p class="uyari">iddaa.com canlı verisi alınamadı. Biraz sonra yeniden dene.</p>`;
+function canliHtml(){const T=TARA;if(!T)return"";if(T.hata)return`<p class="uyari">iddaa.com canlı verisi alınamadı. Bu, tarayıcının iddaa.com bağlantısı kesik demek: reklam engelleyici, VPN ya da ağ filtresi varsa bu sayfa için kapatıp yeniden dene.</p>`;
  const sk=x=>{const s=x.e.sc;return`${s.ht.r}-${s.at.r}, ${s.s===4?"devre arası":"yaklaşık "+dakika(s)+". dakika"}`},kup=x=>{const i=S.yayin&&S.yayin.date===BUGUN&&S.yayin.coupons.flatMap(c=>c.items).find(i=>+i.code===x.kod);return i?`<p>Bugünkü kuponumuzda: <b>${e(i.p)}</b></p>`:""};
  let h=`<p class="soft">Tarama ${saat(T.t)}. Oranlar saniyeler içinde değişir.</p>`;
  if(!T.canli){const s=saat(T.t),n=((S.gun||{}).maclar||[]).filter(m=>m.t.replace(".",":")>s)[0];return h+`<p class="on">Şu an seçili liglerimizde canlı maç yok.</p><p>${T.diger?`Diğer liglerde ${T.diger} canlı maç var, onlara bakmıyorum. `:""}${n?`Bugün sıradaki maç ${e(n.t.replace(":","."))} ${e(n.m)}.`:"Bugün bizim liglerde maç kalmadı ya da hiç yok."}</p>`}

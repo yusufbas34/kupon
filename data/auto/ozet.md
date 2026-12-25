@@ -16,3 +16,9 @@ Oran: 1,10–1,19 60/82 (beklenen 61,7, 1 birimlik oyunda 82 → 67,3) · 1,10 a
 Model: Model görüşü var 19/26 (beklenen 19,8, 1 birimlik oyunda 26 → 21,3) · Model yok 58/80 (beklenen 59,9, 1 birimlik oyunda 80 → 64,4)
 
 Birleşik istatistiği olan maç: 0/0
+
+## Puan durumu ve maç sıklığı
+3407191 | Al Ahli Dubai – AL Wahda | tablo (14 takım): 4. (10 maç, 7G 1B 2M, 19-9) / 7. (10 maç, 4G 2B 4M, 11-12) | son maç 2026-12-12, son 14 günde 1 maç / son maç 2026-12-13, son 14 günde 1 maç
+3407118 | F. Khuzestan – GOL Gohar | tablo (18 takım): 5. (16 maç, 6G 9B 1M, 15-9) / 8. (16 maç, 6G 4B 6M, 16-14) | son maç 2026-12-18, son 14 günde 1 maç / son maç 2026-12-19, son 14 günde 2 maç
+3407463 | Minnesota – Oklahoma | tablo (30 takım): 5. (21-10) / 14. (16-14) | son maç 2026-12-24, son 14 günde 7 maç / son maç 2026-12-24, son 14 günde 7 maç
+3407461 | New York – San Antonio | tablo (30 takım): 16. (15-15) / 1. (26-6) | son maç 2026-12-24, son 14 günde 7 maç / son maç 2026-12-24, son 14 günde 8 maç
