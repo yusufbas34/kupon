@@ -14,6 +14,7 @@ on:
     - cron: '23 12-21/2 * * *'
 permissions:
   contents: write
+  actions: write
 concurrency: kupon-motoru
 jobs:
   calis:
@@ -41,3 +42,7 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -qm "Kupon verisi $(TZ=Europe/Istanbul date '+%F %H.%M')"
           for i in 1 2 3; do git push && exit 0; git pull --rebase -X theirs; done; exit 1
+      - if: always() && github.ref == 'refs/heads/main'
+        run: gh workflow run takip.yml --ref main -R "$GITHUB_REPOSITORY"
+        env: {GH_TOKEN: '${{ github.token }}'}
+        continue-on-error: true

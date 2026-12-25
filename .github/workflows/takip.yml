@@ -1,0 +1,24 @@
+name: Maç nöbetçisi
+on:
+  workflow_dispatch:   # kupon.yml ve oran.yml her turda uyandırır; bekleyen maç yoksa hemen kapanır
+  push:
+    branches: [main]
+    paths: ['data/20*.json', 'engine/takip.py', '.github/workflows/takip.yml']
+  schedule:
+    - cron: '52 * * * *'
+permissions:
+  contents: write
+  actions: write
+concurrency: mac-nobeti
+jobs:
+  nobet:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - id: n
+        run: python3 -u engine/takip.py
+      - if: steps.n.outputs.devam == 'evet'
+        run: gh workflow run takip.yml --ref main -R "$GITHUB_REPOSITORY"
+        env: {GH_TOKEN: '${{ github.token }}'}

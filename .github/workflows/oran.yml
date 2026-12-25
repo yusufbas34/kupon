@@ -5,6 +5,7 @@ on:
     - cron: '11,41 4-21 * * *'
 permissions:
   contents: write
+  actions: write
 concurrency: guncel-oran
 jobs:
   oran:
@@ -20,3 +21,7 @@ jobs:
           cp data/auto/dosya.json /tmp/dosya.json
           git commit -qm "Güncel oranlar $(TZ=Europe/Istanbul date '+%F %H.%M')"
           for i in 1 2 3; do git push && exit 0; git fetch -q; git reset -q --hard origin/$GITHUB_REF_NAME; cp /tmp/dosya.json data/auto/dosya.json; git add data/auto/dosya.json; git diff --cached --quiet && exit 0; git commit -qm "Güncel oranlar"; done; exit 1
+      - if: always() && github.ref == 'refs/heads/main'
+        run: gh workflow run takip.yml --ref main -R "$GITHUB_REPOSITORY"
+        env: {GH_TOKEN: '${{ github.token }}'}
+        continue-on-error: true
