@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "oddsAt": "25 Ara 13.11 (Nesine)",
+ "oddsAt": "25 Ara 15.28 (Nesine)",
  "note": "Seçili liglerde bugün futbol maçı yok; bugün pas.",
  "coupons": [],
  "basket": [
@@ -22,23 +22,23 @@
      "p": "MS 2 (San Antonio kazanır)",
      "o": "1,26",
      "xo": null,
-     "pm": 63.4,
+     "pm": 63.6,
      "pr": 63,
      "mbs": 1,
      "res": "pending",
      "score": "",
      "alt": [
-      "Minnesota – Oklahoma: MS 1 (Minnesota kazanır) 1,26 (%63)",
       "LA Lakers – Philadelphia: Hnd (5,5) 1: LA Lakers +5,5 1,27 (%62)",
-      "Golden State – Denver: MS 2 (Denver kazanır) 1,29 (%62)"
+      "Golden State – Denver: MS 2 (Denver kazanır) 1,29 (%62)",
+      "Minnesota – Oklahoma: MS 1 (Minnesota kazanır) 1,29 (%62)"
      ],
      "src": [
-      "Nesine basket bülteni (25 Ara 13.11)",
+      "Nesine basket bülteni (25 Ara 15.28)",
       "Sakatlık listesi: kontrol edilmedi"
      ],
      "why": [
       "Seçim: MS 2 (San Antonio kazanır); uzatmalar dahil sonuca göre.",
-      "Piyasa: Nesine oranı 1,26 → pay ayıklanınca %63,4. 1,25 ve üstü tekli adayların en yükseği.",
+      "Piyasa: Nesine oranı 1,26 → pay ayıklanınca %63,6. 1,25 ve üstü tekli adayların en yükseği.",
       "Risk: Yatma ihtimali %37; ikinci görüş ve sakatlık bilgisi yok.",
       "Güven: sadece piyasa → %63."
      ]
@@ -51,8 +51,8 @@
  "pazar": {},
  "tarama": {
   "futbol": 0,
-  "bulten": 49,
-  "basket": 14,
+  "bulten": 43,
+  "basket": 7,
   "gecmis": 0,
   "model": 0,
   "dis": {

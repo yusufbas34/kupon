@@ -1,9 +1,9 @@
-# 2026-12-25 taslak · oranlar 25 Ara 13.11 (Nesine)
-Seçili liglerde 0 futbol maçı var (bültende 49); 0 aday; güven yüzünden 0, MBS yüzünden 0 maç elendi.
+# 2026-12-25 taslak · oranlar 25 Ara 15.28 (Nesine)
+Seçili liglerde 0 futbol maçı var (bültende 43); 0 aday; güven yüzünden 0, MBS yüzünden 0 maç elendi.
 Seçili liglerde bugün futbol maçı yok; bugün pas.
 
 ## Basket Kuponu · oran 1,26 · güven %63 · risk: pas (başa baş için güven %79,4 gerekir)
-3407461 | 20:00 New York – San Antonio | NBA | MS 2 (San Antonio kazanır) 1,26 | piyasa 63.4 model - geçmiş - → %63 (başa baş %79,4) | alt: Minnesota – Oklahoma: MS 1 (Minnesota kazanır) 1,26 (%63); LA Lakers – Philadelphia: Hnd (5,5) 1: LA Lakers +5,5 1,27 (%62); Golden State – Denver: MS 2 (Denver kazanır) 1,29 (%62)
+3407461 | 20:00 New York – San Antonio | NBA | MS 2 (San Antonio kazanır) 1,26 | piyasa 63.6 model - geçmiş - → %63 (başa baş %79,4) | alt: LA Lakers – Philadelphia: Hnd (5,5) 1: LA Lakers +5,5 1,27 (%62); Golden State – Denver: MS 2 (Denver kazanır) 1,29 (%62); Minnesota – Oklahoma: MS 1 (Minnesota kazanır) 1,29 (%62)
 
 ## Karne
 Ölçüm: Brier 0,198 (hep ortalama yazsak 0,199; düşük iyi)
