@@ -325,16 +325,22 @@
    "donus": 27.81
   },
   "Diğer": {
-   "n": 16,
-   "tutan": 12,
-   "beklenen": 12.2,
-   "donus": 13.34
+   "n": 14,
+   "tutan": 10,
+   "beklenen": 10.8,
+   "donus": 11.16
   },
   "Çifte şans": {
    "n": 31,
    "tutan": 21,
    "beklenen": 23.1,
    "donus": 23.14
+  },
+  "Maç sonucu": {
+   "n": 2,
+   "tutan": 2,
+   "beklenen": 1.4,
+   "donus": 2.18
   }
  },
  "oran": {
@@ -406,6 +412,6 @@
   "pay": 0.1026
  },
  "pay": {
-  "n": 45
+  "n": 46
  }
 }

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "oddsAt": "25 Ara 21.10 (Nesine)",
+ "oddsAt": "25 Ara 21.21 (Nesine)",
  "note": "Seçili liglerde bugün futbol maçı yok; bugün pas.",
  "coupons": [],
  "basket": [
@@ -9,7 +9,7 @@
    "name": "Basket Kuponu",
    "sport": "basketbol",
    "odd": "1,27",
-   "conf": 63,
+   "conf": 60,
    "status": "pending",
    "note": "Tek maç. Uzatmalar dahil.",
    "items": [
@@ -22,25 +22,30 @@
      "p": "Hnd (-5,5) 2: Philadelphia +5,5",
      "o": "1,27",
      "xo": null,
+     "dn": false,
      "pm": 63.2,
-     "pr": 63,
+     "pr": 60,
      "mbs": 1,
      "res": "pending",
      "score": "",
      "alt": [
-      "Golden State – Denver: MS 2 (Denver kazanır) 1,28 (%62)",
-      "Minnesota – Oklahoma: MS 1 (Minnesota kazanır) 1,31 (%61)",
-      "LA Lakers – Philadelphia: Hnd (-4,5) 2: Philadelphia +4,5 1,32 (%60)"
+      "Minnesota – Oklahoma: Hnd (-7,5) 2: Oklahoma +7,5 1,34 (%59)",
+      "Minnesota – Oklahoma: MS 1 (Minnesota kazanır) 1,31 (%59)",
+      "Boston – Miami: Hnd (-9,5) 2: Miami +9,5 1,35 (%59)"
      ],
      "src": [
-      "Nesine basket bülteni (25 Ara 21.10)",
+      "Nesine basket bülteni (25 Ara 21.21)",
+      "iddaa.com takım geçmişi (son 20 maç)",
       "Sakatlık listesi: kontrol edilmedi"
      ],
      "why": [
       "Seçim: Hnd (-5,5) 2: Philadelphia +5,5; uzatmalar dahil sonuca göre.",
-      "Piyasa: Nesine oranı 1,27 → pay ayıklanınca %63,2. 1,25 ve üstü tekli adayların en yükseği.",
-      "Risk: Yatma ihtimali %37; ikinci görüş ve sakatlık bilgisi yok.",
-      "Güven: sadece piyasa → %63."
+      "Piyasa: Nesine oranı 1,27 → pay ayıklanınca %63,2. 1,25 ve üstü maç sonucu, handikap ve sayı alt/üst seçenekleri birlikte tartıldı.",
+      "Sayı beklentisi (son 20 maç): LA Lakers 114, Philadelphia 111; toplam 225 (maçtan maça ±19), fark 3 LA Lakers lehine (±14).",
+      "Son maçlarda bu seçim: LA Lakers 11/20 tutardı, Philadelphia 11/20 tutardı.",
+      "Geçmiş maç istatistiği: son maçlardaki sayılara göre bu seçim %56,8.",
+      "Risk: Yatma ihtimali %40; sakatlık bilgisini otomatik sistem kontrol etmedi.",
+      "Güven: %63,2 piyasa, geçmiş maçlar ve dış piyasa daha düşük olduğu için aşağı çekildi → %60."
      ]
     }
    ]
@@ -48,7 +53,6 @@
  ],
  "yedek": [],
  "maclar": [],
- "pazar": {},
  "tarama": {
   "futbol": 0,
   "bulten": 0,

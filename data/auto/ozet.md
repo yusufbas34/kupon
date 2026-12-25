@@ -1,9 +1,9 @@
-# 2026-12-25 taslak · oranlar 25 Ara 21.10 (Nesine)
+# 2026-12-25 taslak · oranlar 25 Ara 21.21 (Nesine)
 Seçili liglerde 0 futbol maçı var (bültende 0); 0 aday; güven yüzünden 0, MBS yüzünden 0 maç elendi.
 Seçili liglerde bugün futbol maçı yok; bugün pas.
 
-## Basket Kuponu · oran 1,27 · güven %63 · risk: pas (başa baş için güven %78,7 gerekir)
-3407462 | 01:00 LA Lakers – Philadelphia | NBA | Hnd (-5,5) 2: Philadelphia +5,5 1,27 | piyasa 63.2 model - geçmiş - → %63 (başa baş %78,7) | alt: Golden State – Denver: MS 2 (Denver kazanır) 1,28 (%62); Minnesota – Oklahoma: MS 1 (Minnesota kazanır) 1,31 (%61); LA Lakers – Philadelphia: Hnd (-4,5) 2: Philadelphia +4,5 1,32 (%60)
+## Basket Kuponu · oran 1,27 · güven %60 · risk: pas (başa baş için güven %78,7 gerekir)
+3407462 | 01:00 LA Lakers – Philadelphia | NBA | Hnd (-5,5) 2: Philadelphia +5,5 1,27 | piyasa 63.2 model - geçmiş - → %60 (başa baş %78,7) | alt: Minnesota – Oklahoma: Hnd (-7,5) 2: Oklahoma +7,5 1,34 (%59); Minnesota – Oklahoma: MS 1 (Minnesota kazanır) 1,31 (%59); Boston – Miami: Hnd (-9,5) 2: Miami +9,5 1,35 (%59)
 
 ## Karne
 Ölçüm: Brier 0,196 (hep ortalama yazsak 0,196; düşük iyi)
@@ -11,7 +11,7 @@ Seçimler: beklenen %75,1, gerçekte %95 aralık %64–%81
 Piyasa mı model mi (26 seçim, log kaybı düşük iyi): piyasa 0,573, model 0,624 → fark henüz şanstan ayırt edilemiyor
 Kuponlar: Futbol 26/54 (beklenen 30,5, 1 birimlik oyunda 54 → 32,2) · Basket 4/7 (beklenen 4,5, 1 birimlik oyunda 7 → 5,0)
 Son 7 gün: Futbol 12/24 (beklenen 12,8, 1 birimlik oyunda 24 → 14,4) · Basket 2/5 (beklenen 3,2, 1 birimlik oyunda 5 → 2,5)
-Seçim türü: Alt 21/27 (beklenen 20,5, 1 birimlik oyunda 27 → 23,6) · Üst 25/34 (beklenen 25,2, 1 birimlik oyunda 34 → 27,8) · Diğer 12/16 (beklenen 12,2, 1 birimlik oyunda 16 → 13,3) · Çifte şans 21/31 (beklenen 23,1, 1 birimlik oyunda 31 → 23,1)
+Seçim türü: Alt 21/27 (beklenen 20,5, 1 birimlik oyunda 27 → 23,6) · Üst 25/34 (beklenen 25,2, 1 birimlik oyunda 34 → 27,8) · Diğer 10/14 (beklenen 10,8, 1 birimlik oyunda 14 → 11,2) · Çifte şans 21/31 (beklenen 23,1, 1 birimlik oyunda 31 → 23,1) · Maç sonucu 2/2 (beklenen 1,4, 1 birimlik oyunda 2 → 2,2)
 Oran: 1,10–1,19 60/82 (beklenen 61,7, 1 birimlik oyunda 82 → 67,3) · 1,10 altı 18/25 (beklenen 18,6, 1 birimlik oyunda 25 → 19,3) · 1,20–1,29 1/1 (beklenen 0,8, 1 birimlik oyunda 1 → 1,2)
 Model: Model görüşü var 19/26 (beklenen 19,8, 1 birimlik oyunda 26 → 21,3) · Model yok 60/82 (beklenen 61,3, 1 birimlik oyunda 82 → 66,6)
 
