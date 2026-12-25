@@ -197,18 +197,31 @@ def ust_p(l, c): return 100 - 100 * sum(pois(k, l) for k in range(int(c) + 1))
 
 CIZGI = {"gol": (1.5, 2.5, 3.5), "korner": (7.5, 8.5, 9.5, 10.5), "sari": (3.5, 4.5)}
 
-def seri(A, ad, alan, saha=None):
-    """Son 5 maçta (takımın, rakibin) değerleri. saha: None genel, 'ev' iç saha, 'dep' dış saha."""
+def seri(A, ad, alan, saha=None, son=5):
+    """Son 5 (ya da `son`) maçta (takımın, rakibin) değerleri. saha: None genel, 'ev' iç saha, 'dep' dış saha."""
     V = []
     for r in reversed(A):
         if ad not in (r["ev"], r["dep"]) or (saha and r[saha] != ad): continue
         v = (r["ms_ev"], r["ms_dep"]) if alan == "gol" else ist(r, alan)
         if v: V.append(v if r["ev"] == ad else v[::-1])
-        if len(V) == 5: break
+        if len(V) == son: break
     return V
 
+# Lig gol ortalamaları (ev, deplasman): openfootball, Temmuz 2024 sonrası 9.521 maç, kamu malı. Listede olmayan lig genel ortalamayı alır.
+LIG_GOL = [("Türkiye Süper", 1.57, 1.27), ("İngiltere Premier", 1.52, 1.32), ("İngiltere Champ", 1.43, 1.12), ("İspanya", 1.53, 1.16), ("İtalya", 1.32, 1.19), ("Almanya 2.", 1.6, 1.38), ("Almanya Bundesliga 2", 1.6, 1.38),
+           ("Almanya", 1.74, 1.48), ("Fransa Ligue 1", 1.59, 1.3), ("Fransa Ligue 2", 1.46, 1.11), ("Portekiz", 1.44, 1.2), ("Hollanda", 1.74, 1.41), ("Belçika", 1.56, 1.15), ("İskoçya", 1.67, 1.24),
+           ("Brezilya", 1.52, 1.06), ("Arjantin", 1.18, .81), ("MLS", 1.57, 1.16), ("ABD MLS", 1.57, 1.16), ("UEFA Şamp", 1.84, 1.42), ("", 1.53, 1.23)]
+GOL_SON, GOL_AGIRLIK = 20, .4      # ölçüldü: SISTEM.md "geçmiş görüşü"
+
+def gol_beklenti(h, d, lig):
+    """Toplam golü lig ortalamasına çeker (%40 takımlar, %60 lig), iki takımın farkına dokunmaz."""
+    _, oe, od = next(x for x in LIG_GOL if lig.startswith(x[0]))
+    t = GOL_AGIRLIK * (h + d) + (1 - GOL_AGIRLIK) * (oe + od); f = h - d
+    return max((t + f) / 2, .2), max((t - f) / 2, .2)
+
 def birlestir(A, e, G=None):
-    """İki takımın son 5 genel, ev sahibinin iç saha ve deplasmanın dış saha ortalamalarını birleştirir.
+    """İki takımın son genel, ev sahibinin iç saha ve deplasmanın dış saha ortalamalarını birleştirir: korner ve kartta son 5, golde son 20 maç + lig ortalaması.
+    Ekranda gösterilen maç başı ortalamalar (_o, n) her zaman son 5 maçtır.
     Beklenen değer = takımın kendi ortalaması ile rakibinin izin verdiği ortalamanın ortası."""
     B = {}
     for alan, C in CIZGI.items():
@@ -218,6 +231,9 @@ def birlestir(A, e, G=None):
         o = lambda T, i: [sum(v[i] for v in t) / len(t) for t in T if len(t) >= 3]   # 3 maçtan az saha verisi sayılmaz
         m = lambda L: sum(L) / len(L)
         h, d = (m(o(H, 0)) + m(o(D, 1))) / 2, (m(o(D, 0)) + m(o(H, 1))) / 2
+        if alan == "gol":
+            H2, D2 = [seri(X, e["HN"], alan, s, GOL_SON) for s in (None, "ev")], [seri(X, e["AN"], alan, s, GOL_SON) for s in (None, "dep")]
+            h, d = gol_beklenti((m(o(H2, 0)) + m(o(D2, 1))) / 2, (m(o(D2, 0)) + m(o(H2, 1))) / 2, e["_l"])
         B[alan] = dict(ev=round(h, 2), dep=round(d, 2), toplam=round(h + d, 2), ust={tr(c, 1): round(ust_p(h + d, c)) for c in C},
                        n=[len(H[0]), len(H[1]), len(D[0]), len(D[1])], _o=[[(sum(v[0] for v in t)/len(t), sum(v[1] for v in t)/len(t)) if t else None for t in T] for T in (H, D)])
     return B
@@ -239,7 +255,7 @@ def birlesik_satirlar(B, e):
         if not b: continue
         yaz_ = lambda ad, T, saha, n: f"{ad} maç başı " + ", ".join(f"{k} {tr(t[0],1)} {fiil} / {tr(t[1],1)} rakip (son {m})" for k, t, m in (("genelde", T[0], n[0]), (saha, T[1], n[1])) if t)
         S.append(f"{et} istatistiği: {yaz_(e['HN'], b['_o'][0], 'iç sahada', b['n'][:2])}; {yaz_(e['AN'], b['_o'][1], 'dış sahada', b['n'][2:])}.")
-        S.append(f"{et} birleşik: beklenen toplam {tr(b['toplam'],1)} ({tr(b['ev'],1)} + {tr(b['dep'],1)}) → " + ", ".join(f"{c} üst %{p}" for c, p in b["ust"].items()) + ".")
+        S.append(f"{et} birleşik{' (son 20 maç ve lig ortalaması)' if alan == 'gol' else ''}: beklenen toplam {tr(b['toplam'],1)} ({tr(b['ev'],1)} + {tr(b['dep'],1)}) → " + ", ".join(f"{c} üst %{p}" for c, p in b["ust"].items()) + ".")
     return S
 
 def form_satiri(T, ad):
@@ -418,7 +434,7 @@ def oran_izle(ev, gun):
 
 def karne():
     """Yayınlanan bütün kuponların karnesi: tür, lig ve oran aralığına göre tutan / beklenen / 1 birimlik düz oyunda dönüş."""
-    K = {}; S = oku(os.path.join(AUTO, "sonuc.json"), {}); OR = oku(os.path.join(AUTO, "oran.json"), {}); BR = []; KP = []
+    K = {}; S = oku(os.path.join(AUTO, "sonuc.json"), {}); OR = oku(os.path.join(AUTO, "oran.json"), {}); BR = []; KP = []; MP = []
     def ekle(grup, ad, tuttu, pr, o):
         k = K.setdefault(grup, {}).setdefault(ad, dict(n=0, tutan=0, beklenen=0, donus=0)); k["n"] += 1; k["tutan"] += tuttu; k["beklenen"] += pr / 100; k["donus"] += sayi(o) * tuttu
     for f in sorted(glob.glob(VERI + "/20*.json")):
@@ -432,7 +448,9 @@ def karne():
                 if i["res"] not in ("won", "lost") or not i.get("pr"): continue
                 w = i["res"] == "won"; p = i["p"]; o = sayi(i["o"])
                 if b: ekle("secim", "Basket", w, i["pr"], i["o"]); continue
-                BR.append((i["pr"] / 100, w)); z = OR.get(d["date"], {}).get(f"{i.get('code')}|{p}")
+                BR.append((i["pr"] / 100, w))
+                if i.get("pm") and i.get("pl"): MP.append((sayi(i["pm"]) / 100, sayi(i["pl"]) / 100, w))
+                z = OR.get(d["date"], {}).get(f"{i.get('code')}|{p}")
                 if z: KP.append(o / z["son"] - 1)
                 ekle("secim", "Futbol", w, i["pr"], i["o"]); ekle("lig", i["l"].strip(), w, i["pr"], i["o"])
                 ekle("tur", "Çifte şans" if "ÇŞ" in p else "Üst" if "Üst" in p else "Alt" if "Alt" in p else "Diğer", w, i["pr"], i["o"])
@@ -444,12 +462,25 @@ def karne():
         m = sum(w for _, w in BR) / len(BR)
         K["olcum"] = dict(n=len(BR), brier=round(sum((p - w) ** 2 for p, w in BR) / len(BR), 4), temel=round(m * (1 - m), 4),
                           kapanis_n=len(KP), dusen=sum(x > .001 for x in KP), kapanis_ort=round(100 * sum(KP) / len(KP), 2) if KP else None)
+        K["olcum"]["aralik"] = wilson(sum(w for _, w in BR), len(BR)); K["olcum"]["beklenen"] = round(100 * sum(p for p, _ in BR) / len(BR), 1)
+    if len(MP) >= 5:      # aynı seçimlerde piyasa ile modelin log kaybı; ortalama fark ve %95 payı. Pay farktan büyükse karar verilemez
+        lk = lambda p, w: -math.log(max(min(p if w else 1 - p, 1), 1e-6)); F = [lk(l, w) - lk(m, w) for m, l, w in MP]; n = len(F); f = sum(F) / n
+        K["yaris"] = dict(n=n, piyasa=round(sum(lk(m, w) for m, _, w in MP) / n, 4), model=round(sum(lk(l, w) for _, l, w in MP) / n, 4), fark=round(f, 4), pay=round(1.96 * (sum((x - f) ** 2 for x in F) / (n - 1) / n) ** .5, 4))
     yaz(os.path.join(AUTO, "karne.json"), K)
+
+def wilson(k, n, z=1.96):
+    """Tutma oranının %95 aralığı (yüzde)."""
+    p = k / n; o = (p + z * z / 2 / n) / (1 + z * z / n); y = z * (p * (1 - p) / n + z * z / 4 / n / n) ** .5 / (1 + z * z / n)
+    return [round(100 * (o - y), 1), round(100 * (o + y), 1)]
+
+def yaris_yorum(y): return "fark henüz şanstan ayırt edilemiyor" if abs(y["fark"]) <= y["pay"] else "piyasa daha isabetli" if y["fark"] > 0 else "model daha isabetli"
 
 def karne_satiri():
     K = oku(os.path.join(AUTO, "karne.json"), {})
     y = lambda g, a: (lambda k: f"{a} {k['tutan']}/{k['n']} (beklenen {tr(k['beklenen'],1)}, 1 birimlik oyunda {tr(k['n'],0)} → {tr(k['donus'],1)})")(K[g][a])
     m = K.get("olcum"); ol = [f"Ölçüm: Brier {tr(m['brier'],3)} (hep ortalama yazsak {tr(m['temel'],3)}; düşük iyi)" + (f" · kapanışta oranı düşen {m['dusen']}/{m['kapanis_n']}, ortalama fark %{tr(m['kapanis_ort'],1)}" if m["kapanis_n"] else "")] if m else []
+    if m and m.get("aralik"): ol.append(f"Seçimler: beklenen %{tr(m['beklenen'],1)}, gerçekte %95 aralık %{tr(m['aralik'][0],0)}–%{tr(m['aralik'][1],0)}")
+    if (r := K.get("yaris")): ol.append(f"Piyasa mı model mi ({r['n']} seçim, log kaybı düşük iyi): piyasa {tr(r['piyasa'],3)}, model {tr(r['model'],3)} → {yaris_yorum(r)}")
     return "\n".join(["## Karne"] + ol + [f"{b}: " + " · ".join(y(g, a) for a in K[g]) for g, b in (("kupon", "Kuponlar"), ("kupon_7gun", "Son 7 gün"), ("tur", "Seçim türü"), ("oran", "Oran"), ("model", "Model")) if g in K])
 
 def kasa(ladder):

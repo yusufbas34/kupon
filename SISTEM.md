@@ -43,7 +43,9 @@ Ajanlar sırayla, birer kez çalışır; dosyaların tam yolu istemde verilir. A
 2. `ladder/current` dosyasıyla `python3 engine/kupon.py kasa <ladder dosyası>` çalıştır, sonra üç ajanı sırayla çalıştır. Her ajandan hemen önce `sh engine/durum.sh arastirmaci` (sonra `analizci`, `risk`), 3. adımdan önce `sh engine/durum.sh sef`, 7. adımın commit'inden önce `sh engine/durum.sh bitti` çalıştır: ofis sayfası kimin çalıştığını buradan gösterir; hata verirse işe devam et. `yorum.json` biçimi (hepsi isteğe bağlı):
    `{"not":"…","cikar":["<kod>"],"risk":{"<kod>":"…"},"mac":{"<kod>":{"why":["Kadro: …"],"alt":"3,5 Alt","yedek":<yedek maç kodu>,"neden":"…"}}}`
    - `alt`, o maçın özetteki alternatiflerinden biri; `yedek`, özetin Yedek bölümündeki bir maç olmalı. `cikar`, o maçın bulunduğu kuponu tümden kaldırır.
-   - Goller iddaa.com takım geçmişinden, korner ve kart kendi arşivimizden gelir. Birleşik satırı yoksa "istatistik yetersiz".
+   - Goller iddaa.com takım geçmişinden, korner ve kart kendi arşivimizden gelir.
+   - "Geçmiş görüşü" (25.12.2026'da ölçüldü): golde son 20 maç kullanılır, toplam gol %60 lig ortalamasına çekilir, takımlar arası farka dokunulmaz. openfootball verisiyle ayar Temmuz 2025 öncesi 10.250 maçta yapıldı, sonraki 4.194 maçta sınandı: eski "son 5 maç" hesabına göre log kaybı MS 1,042→1,024, KG 0,700→0,686, 2,5 üst 0,704→0,685 (hepsinde fark, hata payından büyük). Eski hesap gol sayısı ve KG'de düz lig ortalamasından da kötüydü. Dixon-Coles düşük skor düzeltmesi aynı ölçümde fark etmedi, eklenmedi.
+   - `karne.json` içindeki `yaris`: aynı seçimlerde piyasa ile modelin log kaybı. Fark `pay`dan büyük olana kadar ağırlık değiştirme. Birleşik satırı yoksa "istatistik yetersiz".
    - Korner seçimi ancak Nesine'de pazar açıksa ve adı doğrulandıysa konur.
    - Risk notunu motor yazar (çeyrek Kelly, tavan %1); ajan yalnızca gerekçe ekler, tavanı düşürür ya da kuponu çıkarır.
 3. `ladder/current` belgesini `db_get` + `as_file:true` ile dosyaya al (içeriğini okuma).

@@ -19,7 +19,7 @@ ol{padding-left:1.3em;max-width:65ch}li{margin:.35em 0}
 <h2>Bir seçimin yüzdesi nasıl hesaplanıyor?</h2>
 <ol><li>Nesine oranından şirket payı ayıklanır ve piyasa yüzdesi bulunur.</li>
 <li>iddaa·lab maçı kapsıyorsa iki yüzdenin ortalaması alınır. Kapsamıyorsa piyasadan 1 puan düşülür.</li>
-<li>İki takımın da en az 5 maçı varsa son 5 genel, iç saha ve dış saha gol ortalamaları birleştirilir. Daha düşük çıkarsa yüzde aşağı çekilir.</li>
+<li>İki takımın da en az 5 maçı varsa son 20 maçtaki genel, iç saha ve dış saha gol ortalamaları birleştirilir, toplam gol lig ortalamasına yaklaştırılır. Daha düşük çıkarsa yüzde aşağı çekilir. Lig ortalamaları <a href="https://github.com/openfootball" rel="noopener">openfootball</a> açık verisinden.</li>
 <li>%60'ın altındaki seçimler ve 2 maçlık kuponda oynanamayan MBS 3 maçlar elenir.</li>
 <li>Kuponun yüzdesi, iki maçın yüzdelerinin çarpımıdır.</li></ol>
 <p><a href="./#canli">Canlı maç ajanı</a> dokununca iddaa.com'un canlı skor, dakika, korner, kart ve oranlarını okur. Kendiliğinden çalışmaz.</p>
@@ -30,14 +30,16 @@ const K=[
 ["nesine_bulten","Nesine bülteni","https://www.nesine.com/iddaa","Futbol ve basketbol maçları, saatler, oranlar, MBS","Kupon seçimi, piyasa yüzdesi, basket kuponu"],
 ["iddaa_lab","iddaa·lab","https://batuhanlgn.github.io/iddaa-lab/","Beklenen gol, maç sonucu, 2,5 alt/üst ve KG olasılıkları","Model yüzdesi, olası skorlar"],
 ["nesine_skor","Nesine canlı skor","https://www.nesine.com/iddaa/canli-skor/futbol","İlk yarı ve maç sonu skorları (futbolda 90 dakika, basketbolda uzatma dahil)","Kuponların tuttu/yattı durumu"],
-["iddaa_gecmis","iddaa.com takım geçmişi","https://www.iddaa.com","İki takımın son 20 maçı ve aralarındaki maçlar (ilk yarı ve maç sonu)","Son 5 genel, iç saha, dış saha ve birleşik gol analizi"],
+["iddaa_gecmis","iddaa.com takım geçmişi","https://www.iddaa.com","İki takımın son 20 maçı ve aralarındaki maçlar (ilk yarı ve maç sonu)","Son 5 maç formu, son 20 maçtan gol beklentisi"],
 ["football_analytics","Football Analytics","https://footballanalytics.pro/data","12 ligimizde 2.147 biten maçın model beklentileri (açık veri, CC BY 4.0); takım gücünü bundan hesaplıyoruz","İkinci görüş: güveni düşürebilir, yükseltemez"],
 ["odds_api","The Odds API","https://the-odds-api.com","Avrupa'daki bahis şirketlerinin ortalama oranı, futbol ve basketbol","İkinci görüş: dış piyasa"],
 ["api_football","API-Football","https://www.api-football.com","Sakat, cezalı ve şüpheli oyuncular","Araştırmacı ajanın kadro kontrolü"],
 ["arsiv","Kendi maç arşivimiz","","Bültendeki her futbol maçının skoru, gol dakikaları, korner, kart, şut, faul, xG ve hakem bilgisi (Nesine canlı skordan)","Takım formu ve ortalamalar; güveni düşürebilir, yükseltemez. İstatistikler sayfası da buradan çıkar"],
 ["sportmonks","Sportmonks","https://www.sportmonks.com","Planın kapsadığı liglerin maç ve istatistikleri","Şimdilik yalnızca arşivleniyor, yüzdeye girmiyor"],
 ["firebase","Firebase","","Arkadaşların oyları","Oy sayıları"]];
-const X=[["BetExplorer","https://www.betexplorer.com","Dış piyasa oranları","Otomatik istekleri sınırlıyor (HTTP 429)"],
+const X=[["FootyStats","https://footystats.org/tr/stats","Lig ve takım bazında alt/üst, KG, korner ve kart yüzdeleri","Otomatik okumayı reddediyor (HTTP 403); API'si ücretli"],
+["openfootball (güncel sezon)","https://github.com/openfootball","Maç sonuçları","2026-27 sonuçları 20 Eylül'de kalmış; yalnızca lig ortalamaları için kullandık"],
+["BetExplorer","https://www.betexplorer.com","Dış piyasa oranları","Otomatik istekleri sınırlıyor (HTTP 429)"],
 ["football-charts","https://football-charts.com","İkinci model","Ücretsiz planı, başkalarının da gördüğü sayfalara izin vermiyor"],
 ["ClubElo","http://clubelo.com","Takım güç puanları","Sunucusu yanıt vermedi"],
 ["OddsPortal","https://www.oddsportal.com","Oran hareketleri","Şartları izinsiz otomatik veri çekmeyi yasaklıyor"],

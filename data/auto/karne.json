@@ -391,6 +391,18 @@
   "temel": 0.1987,
   "kapanis_n": 0,
   "dusen": 0,
-  "kapanis_ort": null
+  "kapanis_ort": null,
+  "aralik": [
+   63.5,
+   80.2
+  ],
+  "beklenen": 75.2
+ },
+ "yaris": {
+  "n": 26,
+  "piyasa": 0.5726,
+  "model": 0.624,
+  "fark": 0.0515,
+  "pay": 0.1026
  }
 }
