@@ -1,38 +1,38 @@
-# 2026-12-27 taslak · oranlar 27 Ara 01.37 (Nesine)
+# 2026-12-27 taslak · oranlar 27 Ara 01.40 (Nesine)
 Seçili liglerde 9 futbol maçı var (bültende 86); 9 aday; güven yüzünden 0, MBS yüzünden 0 maç elendi.
-En güvenilir kupon %66,4; art arda 5 basamak ≈ %12,9. Şu türlerde 2 kupon çıkmadı, uyan maç az: 1,5 Üst, Maç Sonucu.
+En güvenilir kupon %63,2; art arda 5 basamak ≈ %10,1. Şu türlerde 2 kupon çıkmadı, uyan maç az: 1,5 Üst, Maç Sonucu.
 
 ## 1,5 Üst Kuponu 1 · oran 1,16 · güven %59.3 · risk: pas (başa baş için güven %86,2 gerekir)
-3409857 | 21:15 Mechelen – Zulte Waregem | Belçika Pro Lig | 1,5 Üst 1,09 | piyasa 76.5 model 79.1 geçmiş 80.5 · Avrupa piyasası 77.3 → %77 (başa baş %91,7) | alt: -
+3409857 | 21:15 Mechelen – Zulte Waregem | Belçika Pro Lig | 1,5 Üst 1,09 | piyasa 76.5 model 79.1 geçmiş 80.5 bizim veri 77.2 · Avrupa piyasası 77.3 → %77 (başa baş %91,7) | alt: -
   birleşik: gol 3,0 (1,5Ü %81, 2,5Ü %58, 3,5Ü %36)
-3409858 | 20:30 KAA Gent – Antwerp | Belçika Pro Lig | 1,5 Üst 1,06 | piyasa 78.2 model 76.9 geçmiş 75.5 · Avrupa piyasası 78.9 → %77 (başa baş %94,3) | alt: -
+3409858 | 20:30 KAA Gent – Antwerp | Belçika Pro Lig | 1,5 Üst 1,06 | piyasa 78.2 model 76.9 geçmiş 75.5 bizim veri 76.1 · Avrupa piyasası 78.9 → %77 (başa baş %94,3) | alt: -
   birleşik: gol 2,7 (1,5Ü %76, 2,5Ü %51, 3,5Ü %29)
 
-## Korner Kuponu 1 · oran 1,20 · güven %66.4 · risk: pas (başa baş için güven %83,3 gerekir)
-3409993 | 19:30 Man. Utd – Nottingham F. | İngiltere Premier Lig | Korner 13,5 Alt 1,09 | piyasa 83.1 model - geçmiş 87.9 · Avrupa piyasası 83.1 → %82 (başa baş %91,7) | alt: Korner 6,5 Üst 1,09 (Nesine yok) (%81); Korner 7,5 Üst 1,11 (%71); Korner 12,5 Alt 1,19 (Nesine yok) (%74) | ⚠ Nesine'de yok, dış oran
-  birleşik: gol 3,0 (1,5Ü %80, 2,5Ü %58, 3,5Ü %35) | korner 9,5 (7,5Ü %71, 8,5Ü %59, 9,5Ü %47, 10,5Ü %36) | sari 4,2 (3,5Ü %60, 4,5Ü %41)
-3409994 | 22:00 Crystal Palace – Arsenal | İngiltere Premier Lig | Korner 13,5 Alt 1,10 | piyasa 82.1 model - geçmiş 85.6 · Avrupa piyasası 82.1 → %81 (başa baş %90,9) | alt: Korner 6,5 Üst 1,09 (Nesine yok) (%81); Korner 7,5 Üst 1,10 (%72); Korner 12,5 Alt 1,19 (Nesine yok) (%74) | ⚠ Nesine'de yok, dış oran
+## Korner Kuponu 1 · oran 1,22 · güven %63.2 · risk: pas (başa baş için güven %82,0 gerekir)
+3409994 | 22:00 Crystal Palace – Arsenal | İngiltere Premier Lig | Korner 13,5 Alt 1,10 | piyasa 82.1 model - geçmiş 85.6 bizim veri 87.3 · Avrupa piyasası 82.1 → %81 (başa baş %90,9) | alt: Korner 6,5 Üst 1,09 (Nesine yok) (%81); Korner 7,5 Üst 1,10 (%72); Korner 12,5 Alt 1,19 (Nesine yok) (%74) | ⚠ Nesine'de yok, dış oran
   birleşik: gol 3,0 (1,5Ü %79, 2,5Ü %57, 3,5Ü %34) | korner 9,8 (7,5Ü %74, 8,5Ü %63, 9,5Ü %51, 10,5Ü %40) | sari 4,5 (3,5Ü %66, 4,5Ü %47)
-
-## Korner Kuponu 2 · oran 1,28 · güven %54.8 · risk: pas (başa baş için güven %78,1 gerekir)
-3409929 | 15:00 Hearts – Hibernian | İskoçya Premiership | Korner 13,5 Alt 1,17 | piyasa 76.3 model - geçmiş 78.7 · Avrupa piyasası 76.3 → %75 (başa baş %85,5) | alt: Korner 7,5 Üst 1,11 (Nesine yok) (%78); Korner 14,5 Alt 1,10 (Nesine yok) (%79); Korner 8,5 Üst 1,25 (Nesine yok) (%70) | ⚠ Nesine'de yok, dış oran
+3409929 | 15:00 Hearts – Hibernian | İskoçya Premiership | Korner 7,5 Üst 1,11 | piyasa 79.9 model - geçmiş 81.5 bizim veri 87.2 · Avrupa piyasası 79.9 → %78 (başa baş %90,1) | alt: Korner 13,5 Alt 1,17 (Nesine yok) (%75); Korner 14,5 Alt 1,10 (Nesine yok) (%79); Korner 8,5 Üst 1,25 (Nesine yok) (%70) | ⚠ Nesine'de yok, dış oran
   birleşik: gol 3,0 (1,5Ü %81, 2,5Ü %59, 3,5Ü %36) | korner 10,8 (7,5Ü %82, 8,5Ü %72, 9,5Ü %61, 10,5Ü %50) | sari 4,8 (3,5Ü %70, 4,5Ü %51)
+
+## Korner Kuponu 2 · oran 1,19 · güven %59.9 · risk: pas (başa baş için güven %84,0 gerekir)
+3409993 | 19:30 Man. Utd – Nottingham F. | İngiltere Premier Lig | Korner 13,5 Alt 1,09 | piyasa 83.1 model - geçmiş 87.9 bizim veri 85.8 · Avrupa piyasası 83.1 → %82 (başa baş %91,7) | alt: Korner 6,5 Üst 1,09 (Nesine yok) (%81); Korner 7,5 Üst 1,11 (%71); Korner 12,5 Alt 1,19 (Nesine yok) (%74) | ⚠ Nesine'de yok, dış oran
+  birleşik: gol 3,0 (1,5Ü %80, 2,5Ü %58, 3,5Ü %35) | korner 9,5 (7,5Ü %71, 8,5Ü %59, 9,5Ü %47, 10,5Ü %36) | sari 4,2 (3,5Ü %60, 4,5Ü %41)
 3409913 | 18:30 Santa Clara – Estrela | Portekiz Premier Lig | Korner 11,5 Alt 1,09 | piyasa 74.0 model - geçmiş - → %73 (başa baş %91,7) | alt: - | ⚠ korner geçmişi yok, yalnızca piyasa, güven %75 altında, model yok
   birleşik: gol 2,7 (1,5Ü %75, 2,5Ü %50, 3,5Ü %28)
   oran hareketi: MS 1 1,77→1,65, Dep 0,5 Alt 2,30→2,16, Ev 1,5 Üst 1,87→1,79, Ev 0,5 Alt 3,61→3,80
 
 ## Maç Sonucu Kuponu 1 · oran 1,19 · güven %57.8 · risk: pas (başa baş için güven %84,0 gerekir)
-3409995 | 17:00 Coventry – Chelsea | İngiltere Premier Lig | ÇŞ 1-2 1,08 | piyasa 77.4 model 78.0 geçmiş 76.4 · Football Analytics 79.3 · Avrupa piyasası 77.6 → %77 (başa baş %92,6) | alt: ÇŞ X-2 1,19 (Nesine yok) (%75)
+3409995 | 17:00 Coventry – Chelsea | İngiltere Premier Lig | ÇŞ 1-2 1,08 | piyasa 77.4 model 78.0 geçmiş 76.4 bizim veri 85.8 · Football Analytics 79.3 · Avrupa piyasası 77.6 → %77 (başa baş %92,6) | alt: ÇŞ X-2 1,19 (Nesine yok) (%74)
   birleşik: gol 3,1 (1,5Ü %82, 2,5Ü %60, 3,5Ü %38) | korner 9,8 (7,5Ü %74, 8,5Ü %63, 9,5Ü %51, 10,5Ü %40) | sari 4,3 (3,5Ü %62, 4,5Ü %43)
-3409860 | 15:30 Anderlecht – St. Truidense | Belçika Pro Lig | ÇŞ 1-2 1,10 | piyasa 76.1 model 75.7 geçmiş 75.5 · Avrupa piyasası 75.9 → %75 (başa baş %90,9) | alt: ÇŞ 1-X 1,11 (%72)
+3409860 | 15:30 Anderlecht – St. Truidense | Belçika Pro Lig | ÇŞ 1-2 1,10 | piyasa 76.1 model 75.7 geçmiş 75.5 bizim veri 82.0 · Avrupa piyasası 75.9 → %75 (başa baş %90,9) | alt: ÇŞ 1-X 1,11 (%72)
   birleşik: gol 2,8 (1,5Ü %77, 2,5Ü %53, 3,5Ü %31)
 
-## Genel Kupon · oran 12,48 · güven %5.1 · risk: pas (başa baş için güven %8,0 gerekir)
-g3409995 | 17:00 Coventry – Chelsea | İngiltere Premier Lig | MS 1 4,12 | piyasa 20.3 model 23.4 geçmiş 33.2 · Football Analytics 31.0 · Avrupa piyasası 20.2 → %21 (başa baş %24,3) | alt: Ev 1,5 Üst 2,62 (%33); İY 1,5 Üst 2,00 (%42); 3,5 Üst 2,10 (%40); İY Korner 4,5 Üst 1,59 (%49); Ev Korner 4,5 Üst 1,90 (%41); Korner 10,5 Üst 1,85 (%42); Kaleci kurtarışı: Carl Rushworth 5+ 2,06 (%41); Kaleci kurtarışı: Emiliano Martinez 3+ 1,59 (%53); Kaleci kurtarışı: Emiliano Martinez 4+ 2,49 (%34); Kaleci kurtarışı: Carl Rushworth 6+ 3,07 (%27); Kaleci kurtarışı: Emiliano Martinez 5+ 3,74 (%22); Şut: Caleb Yirenkyi 1+ 1,91 (%44); Şut: Estevao 4+ 1,92 (%44); İsabetli şut: Gustavo Hamer 1+ 1,92 (%44); İsabetli şut: Jack Rudoni 1+ 1,92 (%44); İsabetli şut: Victor Torp 1+ 1,92 (%44); Şut: Joao Pedro 4+ 1,86 (%45); İsabetli şut: Joao Pedro 2+ 1,95 (%43); İsabetli şut: Danny Welbeck 2+ 1,95 (%43); Şut: Gustavo Hamer 2+ 1,97 (%43); Şut: Brandon Thomas-Asante 3+ 1,98 (%42); Şut: Valentin Barco 2+ 1,79 (%47)
+## Genel Kupon · oran 16,59 · güven %3.9 · risk: pas (başa baş için güven %6,0 gerekir)
+g3409860 | 15:30 Anderlecht – St. Truidense | Belçika Pro Lig | MS 2 3,28 | piyasa 25.4 model 29.3 geçmiş 27.4 bizim veri 31.8 · Avrupa piyasası 24.6 → %27 (başa baş %30,5) | alt: MS 1 1,64 (%48); Dep 1,5 Üst 2,21 (%37); 4,5 Üst 3,61 (%20); 3,5 Üst 2,05 (%36); Ev Korner 5,5 Üst 1,59 (%49); Korner 10,5 Üst 1,77 (%44); Dep Korner 4,5 Üst 1,76 (%44)
+  birleşik: gol 2,8 (1,5Ü %77, 2,5Ü %53, 3,5Ü %31)
+g3409995 | 17:00 Coventry – Chelsea | İngiltere Premier Lig | Ev 1,5 Üst 2,62 | piyasa 31.8 model 35.8 geçmiş 42.2 bizim veri 40.6 · Football Analytics 50.6 · Avrupa piyasası 32.4 → %33 (başa baş %38,2) | alt: MS 1 4,12 (%21); 3,5 Üst 2,10 (%40); 4,5 Üst 3,74 (%22); İY 1,5 Üst 2,00 (%42); İY Korner 5,5 Üst 2,23 (%35); İY Korner 4,5 Üst 1,59 (%49); Dep Korner 5,5 Üst 1,59 (%48); Kaleci kurtarışı: Carl Rushworth 5+ 2,06 (%41); Kaleci kurtarışı: Emiliano Martinez 3+ 1,59 (%53); Kaleci kurtarışı: Emiliano Martinez 4+ 2,49 (%34); Kaleci kurtarışı: Carl Rushworth 6+ 3,07 (%27); Kaleci kurtarışı: Emiliano Martinez 5+ 3,74 (%22); Şut: Caleb Yirenkyi 1+ 1,91 (%44); Şut: Estevao 4+ 1,92 (%44); İsabetli şut: Gustavo Hamer 1+ 1,92 (%44); İsabetli şut: Jack Rudoni 1+ 1,92 (%44); İsabetli şut: Victor Torp 1+ 1,92 (%44); Şut: Joao Pedro 4+ 1,86 (%45); İsabetli şut: Joao Pedro 2+ 1,95 (%43); İsabetli şut: Danny Welbeck 2+ 1,95 (%43); Şut: Gustavo Hamer 2+ 1,97 (%43); Şut: Brandon Thomas-Asante 3+ 1,98 (%42); Şut: Valentin Barco 2+ 1,79 (%47)
   birleşik: gol 3,1 (1,5Ü %82, 2,5Ü %60, 3,5Ü %38) | korner 9,8 (7,5Ü %74, 8,5Ü %63, 9,5Ü %51, 10,5Ü %40) | sari 4,3 (3,5Ü %62, 4,5Ü %43)
-g3409857 | 21:15 Mechelen – Zulte Waregem | Belçika Pro Lig | 2,5 Üst 1,57 | piyasa 53.1 model 57.5 geçmiş 58.3 · Avrupa piyasası 53.7 → %55 (başa baş %63,7) | alt: MS 1 2,59 (%33); MS 2 2,04 (%40); İY 1,5 Üst 2,32 (%37); 3,5 Üst 2,59 (%33); Ev 1,5 Üst 2,19 (%39); İY Korner 5,5 Üst 2,08 (%38); Ev Korner 5,5 Üst 1,64 (%48); Dep Korner 4,5 Üst 1,60 (%49)
-  birleşik: gol 3,0 (1,5Ü %81, 2,5Ü %58, 3,5Ü %36)
-g3409994 | 22:00 Crystal Palace – Arsenal | İngiltere Premier Lig | Kaleci kurtarışı: Dean Henderson 5+ 1,93 | piyasa 44.0 model - geçmiş - → %44 (başa baş %51,8) | alt: KG Var 1,63 (%50); Ev 1,5 Üst 3,83 (%21); Ev Korner 3,5 Üst 1,62 (%49); İY Korner 4,5 Üst 1,61 (%49); Korner 10,5 Üst 1,90 (%41); Kaleci kurtarışı: David Raya 3+ 1,81 (%46); Kaleci kurtarışı: Dean Henderson 6+ 2,82 (%30); Kaleci kurtarışı: David Raya 4+ 3,03 (%28); Kaleci kurtarışı: Toplam 7+ 1,64 (%51); Şut: William Saliba 1+ 1,90 (%44); Şut: Myles Lewis-Skelly 2+ 1,88 (%45); Şut: Evann Guessand 2+ 1,94 (%43); Şut: Mikel Merino 3+ 2,04 (%41); Şut: Eddie Nketiah 3+ 1,73 (%49); İsabetli şut: Riccardo Calafiori 1+ 1,72 (%49); İsabetli şut: Yeremy Pino 1+ 1,72 (%49); Şut: Chris Richards 1+ 1,71 (%49); Şut: Anan Khalaili 2+ 2,12 (%40); İsabetli şut: Evann Guessand 1+ 2,12 (%40); İsabetli şut: Declan Rice 1+ 2,12 (%40); İsabetli şut: Jurrien Timber 1+ 2,12 (%40)
+g3409994 | 22:00 Crystal Palace – Arsenal | İngiltere Premier Lig | Kaleci kurtarışı: Dean Henderson 5+ 1,93 | piyasa 44.0 model - geçmiş - → %44 (başa baş %51,8) | alt: KG Var 1,63 (%50); Ev 1,5 Üst 3,83 (%21); Ev Korner 3,5 Üst 1,62 (%49); Korner 10,5 Üst 1,90 (%41); İY Korner 4,5 Üst 1,61 (%48); Kaleci kurtarışı: David Raya 3+ 1,81 (%46); Kaleci kurtarışı: Dean Henderson 6+ 2,82 (%30); Kaleci kurtarışı: David Raya 4+ 3,03 (%28); Kaleci kurtarışı: Toplam 7+ 1,64 (%51); Şut: William Saliba 1+ 1,90 (%44); Şut: Myles Lewis-Skelly 2+ 1,88 (%45); Şut: Evann Guessand 2+ 1,94 (%43); Şut: Mikel Merino 3+ 2,04 (%41); Şut: Eddie Nketiah 3+ 1,73 (%49); İsabetli şut: Riccardo Calafiori 1+ 1,72 (%49); İsabetli şut: Yeremy Pino 1+ 1,72 (%49); Şut: Chris Richards 1+ 1,71 (%49); Şut: Anan Khalaili 2+ 2,12 (%40); İsabetli şut: Evann Guessand 1+ 2,12 (%40); İsabetli şut: Declan Rice 1+ 2,12 (%40); İsabetli şut: Jurrien Timber 1+ 2,12 (%40)
   birleşik: gol 3,0 (1,5Ü %79, 2,5Ü %57, 3,5Ü %34) | korner 9,8 (7,5Ü %74, 8,5Ü %63, 9,5Ü %51, 10,5Ü %40) | sari 4,5 (3,5Ü %66, 4,5Ü %47)
 
 ## Yedek: Korner (yalnızca bu türün kuponuna girer)
@@ -40,21 +40,21 @@ g3409994 | 22:00 Crystal Palace – Arsenal | İngiltere Premier Lig | Kaleci ku
   birleşik: gol 2,9 (1,5Ü %79, 2,5Ü %56, 3,5Ü %34)
 
 ## Yedek: Maç Sonucu (yalnızca bu türün kuponuna girer)
-3409859 | 18:00 KRC Genk – Lommel SK | Belçika Pro Lig | ÇŞ 1-2 1,12 | piyasa 82.3 model 77.4 geçmiş 77.1 · Avrupa piyasası 82.3 → %79 (başa baş %89,3) | alt: ÇŞ 1-X 1,07 (Nesine yok) (%82) | ⚠ Nesine'de yok, dış oran
+3409859 | 18:00 KRC Genk – Lommel SK | Belçika Pro Lig | ÇŞ 1-2 1,12 | piyasa 82.3 model 77.4 geçmiş 77.1 bizim veri 77.4 · Avrupa piyasası 82.3 → %79 (başa baş %89,3) | alt: ÇŞ 1-X 1,07 (Nesine yok) (%81) | ⚠ Nesine'de yok, dış oran
   birleşik: gol 2,9 (1,5Ü %79, 2,5Ü %56, 3,5Ü %34)
 
 ## Yedek: Genel Kupon (yalnızca bu türün kuponuna girer)
-g3409860 | 15:30 Anderlecht – St. Truidense | Belçika Pro Lig | MS 2 3,28 | piyasa 25.4 model 29.3 geçmiş 27.4 · Avrupa piyasası 24.6 → %26 (başa baş %30,5) | alt: MS 1 1,64 (%48); Dep 1,5 Üst 2,21 (%36); İY 1,5 Üst 1,98 (%39); 3,5 Üst 2,05 (%36); Ev Korner 5,5 Üst 1,59 (%49); Korner 10,5 Üst 1,77 (%44); Dep Korner 4,5 Üst 1,76 (%44)
-  birleşik: gol 2,8 (1,5Ü %77, 2,5Ü %53, 3,5Ü %31)
-g3409993 | 19:30 Man. Utd – Nottingham F. | İngiltere Premier Lig | Kaleci kurtarışı: Matz Sels 5+ 2,01 | piyasa 42.3 model - geçmiş - → %42 (başa baş %49,8) | alt: MS 1 1,84 (%44); MS 2 2,86 (%28); İY 1,5 Üst 2,03 (%39); Ev 1,5 Üst 1,59 (%49); Dep 1,5 Üst 2,08 (%37); Korner 9,5 Üst 1,58 (%50); Ev Korner 5,5 Üst 1,67 (%47); Korner 10,5 Üst 1,99 (%39); Kaleci kurtarışı: Senne Lammens 4+ 1,99 (%42); Kaleci kurtarışı: Matz Sels 6+ 2,99 (%28); Kaleci kurtarışı: Senne Lammens 5+ 3,15 (%26); Takım isabetli şutu: Nottingham Forest 5+ 1,68 (%50); Şut: Youri Tielemans 2+ 1,90 (%44); Şut: Morgan Gibbs-White 3+ 1,89 (%44); İsabetli şut: Ryan Yates 1+ 1,92 (%44); Şut: Mason Mount 3+ 1,94 (%43); Şut: Dan Ndoye 3+ 1,94 (%43); Şut: Matheus Cunha 3+ 1,84 (%46); Şut: Joshua Zirkzee 4+ 2,00 (%42); Şut: Diogo Dalot 2+ 2,02 (%42); Şut: Jair Cunha 1+ 2,03 (%41); Şut: Luke Shaw 1+ 2,03 (%41); Şut: Ryan Yates 2+ 1,77 (%48); Şut: Igor Jesus 3+ 1,75 (%48)
+g3409857 | 21:15 Mechelen – Zulte Waregem | Belçika Pro Lig | 3,5 Üst 2,59 | piyasa 32.2 model 33.9 geçmiş 35.9 bizim veri 44.1 · Avrupa piyasası 31.4 → %33 (başa baş %38,6) | alt: MS 2 2,04 (%40); MS 1 2,59 (%32); İY 1,5 Üst 2,32 (%37); Dep 1,5 Üst 1,87 (%44); 2,5 Üst 1,57 (%55); İY Korner 5,5 Üst 2,08 (%38); Ev Korner 5,5 Üst 1,64 (%48); Dep Korner 4,5 Üst 1,60 (%49)
+  birleşik: gol 3,0 (1,5Ü %81, 2,5Ü %58, 3,5Ü %36)
+g3409859 | 18:00 KRC Genk – Lommel SK | Belçika Pro Lig | Dep 1,5 Üst 3,06 | piyasa 27.1 model 26.9 geçmiş 29.7 bizim veri 35.7 · Avrupa piyasası 28.7 → %27 (başa baş %32,7) | alt: İY 2,5 Üst 3,82 (%17); Korner 12,5 Üst 2,37 (%33); Korner 11,5 Üst 1,86 (%42); İY Korner 6,5 Üst 2,68 (%29)
+  birleşik: gol 2,9 (1,5Ü %79, 2,5Ü %56, 3,5Ü %34)
+g3409993 | 19:30 Man. Utd – Nottingham F. | İngiltere Premier Lig | MS 2 2,86 | piyasa 29.1 model 28.8 geçmiş 38.9 bizim veri 38.0 · Football Analytics 28.5 · Avrupa piyasası 28.4 → %28 (başa baş %35,0) | alt: MS 1 1,84 (%43); Dep 1,5 Üst 2,08 (%37); İY 1,5 Üst 2,03 (%39); 3,5 Üst 2,14 (%35); İY Korner 4,5 Üst 1,65 (%47); Ev Korner 5,5 Üst 1,67 (%46); Korner 9,5 Üst 1,58 (%49); Kaleci kurtarışı: Senne Lammens 4+ 1,99 (%42); Kaleci kurtarışı: Matz Sels 5+ 2,01 (%42); Kaleci kurtarışı: Matz Sels 6+ 2,99 (%28); Kaleci kurtarışı: Senne Lammens 5+ 3,15 (%26); Takım isabetli şutu: Nottingham Forest 5+ 1,68 (%50); Şut: Youri Tielemans 2+ 1,90 (%44); Şut: Morgan Gibbs-White 3+ 1,89 (%44); İsabetli şut: Ryan Yates 1+ 1,92 (%44); Şut: Mason Mount 3+ 1,94 (%43); Şut: Dan Ndoye 3+ 1,94 (%43); Şut: Matheus Cunha 3+ 1,84 (%46); Şut: Joshua Zirkzee 4+ 2,00 (%42); Şut: Diogo Dalot 2+ 2,02 (%42); Şut: Jair Cunha 1+ 2,03 (%41); Şut: Luke Shaw 1+ 2,03 (%41); Şut: Ryan Yates 2+ 1,77 (%48)
   birleşik: gol 3,0 (1,5Ü %80, 2,5Ü %58, 3,5Ü %35) | korner 9,5 (7,5Ü %71, 8,5Ü %59, 9,5Ü %47, 10,5Ü %36) | sari 4,2 (3,5Ü %60, 4,5Ü %41)
-g3409913 | 18:30 Santa Clara – Estrela | Portekiz Premier Lig | Şut: Brenner Santos 3+ 1,90 | piyasa 44.7 model - geçmiş - → %44 (başa baş %52,6) | alt: MS 1 1,65 (%49); MS 2 3,64 (%22); KG Var 1,68 (%46); 2,5 Üst 1,80 (%42); Ev 1,5 Üst 1,79 (%42); Ev Korner 5,5 Üst 1,83 (%43); İY Korner 4,5 Üst 1,81 (%43); İY Korner 5,5 Üst 2,67 (%29); Şut: Jose Luis Rocha Tavares 2+ 1,89 (%44); Şut: Leandro Antonetti 3+ 1,94 (%43); Şut: Emanuel Moreira Fernandes 1+ 1,84 (%46); Şut: Rafa Soares 1+ 1,84 (%46); Şut: Pedro Pacheco 2+ 1,97 (%43); Şut: Fernando 3+ 1,82 (%46); Şut: Stefan Lekovic 1+ 1,79 (%47); Şut: Tiago Duarte 4+ 1,78 (%47); Şut: Atanas Chernev 1+ 2,02 (%42); Şut: Lucas Mincarelli 1+ 2,02 (%42); Şut: Luan Patrick 1+ 2,02 (%42); İsabetli şut: Tiago Ribeiro 1+ 1,72 (%49); İsabetli şut: Jose Luis Rocha Tavares 1+ 1,72 (%49)
+g3409913 | 18:30 Santa Clara – Estrela | Portekiz Premier Lig | MS 2 3,64 | piyasa 22.8 model 22.6 geçmiş 30.5 bizim veri 25.9 · Football Analytics 22.1 · Avrupa piyasası 23.2 → %22 (başa baş %27,5) | alt: MS 1 1,65 (%48); KG Var 1,68 (%46); Ev 1,5 Üst 1,79 (%42); 2,5 Üst 1,80 (%42); Ev Korner 5,5 Üst 1,83 (%43); İY Korner 4,5 Üst 1,81 (%43); İY Korner 5,5 Üst 2,67 (%29); Şut: Brenner Santos 3+ 1,90 (%44); Şut: Jose Luis Rocha Tavares 2+ 1,89 (%44); Şut: Leandro Antonetti 3+ 1,94 (%43); Şut: Emanuel Moreira Fernandes 1+ 1,84 (%46); Şut: Rafa Soares 1+ 1,84 (%46); Şut: Pedro Pacheco 2+ 1,97 (%43); Şut: Fernando 3+ 1,82 (%46); Şut: Stefan Lekovic 1+ 1,79 (%47); Şut: Tiago Duarte 4+ 1,78 (%47); Şut: Atanas Chernev 1+ 2,02 (%42); Şut: Lucas Mincarelli 1+ 2,02 (%42); Şut: Luan Patrick 1+ 2,02 (%42); İsabetli şut: Tiago Ribeiro 1+ 1,72 (%49); İsabetli şut: Jose Luis Rocha Tavares 1+ 1,72 (%49)
   birleşik: gol 2,7 (1,5Ü %75, 2,5Ü %50, 3,5Ü %28)
   oran hareketi: MS 1 1,77→1,65, Dep 0,5 Alt 2,30→2,16, Ev 1,5 Üst 1,87→1,79, Ev 0,5 Alt 3,61→3,80
-g3409859 | 18:00 KRC Genk – Lommel SK | Belçika Pro Lig | Dep 1,5 Üst 3,06 | piyasa 27.1 model 26.9 geçmiş 29.7 · Avrupa piyasası 28.7 → %27 (başa baş %32,7) | alt: İY 2,5 Üst 3,82 (%17); Korner 12,5 Üst 2,37 (%33); Korner 11,5 Üst 1,86 (%42); İY Korner 6,5 Üst 2,68 (%29)
-  birleşik: gol 2,9 (1,5Ü %79, 2,5Ü %56, 3,5Ü %34)
-g3409858 | 20:30 KAA Gent – Antwerp | Belçika Pro Lig | İY 1,5 Üst 2,18 | piyasa 38.2 model 35.9 geçmiş 34.6 · Avrupa piyasası 37.9 → %36 (başa baş %45,9) | alt: 3,5 Üst 2,42 (%31); İY Korner 5,5 Üst 2,37 (%33); Korner 10,5 Üst 2,00 (%39); Korner 9,5 Üst 1,59 (%49)
-  birleşik: gol 2,7 (1,5Ü %76, 2,5Ü %51, 3,5Ü %29)
+g3409929 | 15:00 Hearts – Hibernian | İskoçya Premiership | Dep 1,5 Üst 2,98 | piyasa 28.0 model 24.8 geçmiş 38.0 bizim veri 37.7 · Avrupa piyasası 29.4 → %26 (başa baş %33,6) | alt: İY 1,5 Üst 2,06 (%37); 4,5 Üst 3,99 (%17)
+  birleşik: gol 3,0 (1,5Ü %81, 2,5Ü %59, 3,5Ü %36) | korner 10,8 (7,5Ü %82, 8,5Ü %72, 9,5Ü %61, 10,5Ü %50) | sari 4,8 (3,5Ü %70, 4,5Ü %51)
 
 ## Bu sabahki kaynaklar
 Geldi: nesine_skor (0), nesine_bulten (257), iddaa_lab (163), arsiv (1154), iddaa_gecmis (9), football_analytics (4), odds_api (16), sportmonks (507), openligadb (144), sportmonks_oran (4), canli_oneri (15)
@@ -107,7 +107,6 @@ Memphis: 12-24 İ Toronto 141-104 NBA · 12-22 D New Orleans 102-90 NBA · 12-21
 Aralarında: 11-26 D Memphis 97-115 NBA · 03-08 D Memphis 123-120 NBA · 12-16 İ Memphis 103-121 NBA · 12-06 D Memphis 98-107 NBA · 11-29 İ Memphis 107-112 NBA
 ### 3409857 Mechelen – Zulte Waregem
 1,5 Üst: Mechelen 14/20 (evinde 7/9), Zulte Waregem 17/20 (deplasmanda 7/9), aralarında 2/2
-2,5 Üst: Mechelen 10/20 (evinde 7/9), Zulte Waregem 15/20 (deplasmanda 6/9), aralarında 1/2
 Mechelen: 12-19 D SK Beveren 1-1 PL · 12-13 İ Union Saint Gilloise 0-4 PL · 12-06 D Rochefort 0-1 BVB · 11-28 D Cercle Brugge 1-3 PL · 11-21 İ Club Brugge 1-5 PL · 11-07 D O.H. Leuven 0-2 PL · 11-04 D Kortrijk 3-1 PL · 10-31 İ KRC Genk 1-0 PL · 10-18 İ Eupen 5-1 BVB · 10-11 İ St. Truidense 4-3 PL
 Zulte Waregem: 12-19 D Cercle Brugge 3-3 PL · 12-12 İ Standard Liege 4-2 PL · 12-05 İ Cercle Brugge 3-0 BVB · 11-28 D Lommel SK 1-0 PL · 11-21 İ Antwerp 2-2 PL · 11-08 D St. Truidense 1-4 PL · 10-30 İ Club Brugge 2-4 PL · 10-24 D RAAL La Louviere 0-3 PL · 10-17 İ RFC Seraing 3-0 BVB · 10-10 İ KAA Gent 0-2 PL
 Aralarında: 02-28 İ Zulte Waregem 2-1 PL · 07-26 D Zulte Waregem 1-1 PL
@@ -132,7 +131,7 @@ Crystal Palace: 12-20 D Sunderland 2-2 PL · 12-16 İ Sunderland 1-0 İLK · 12-
 Arsenal: 12-20 İ Manchester United 3-2 PL · 12-13 İ Bournemouth 4-1 PL · 12-09 İ Real Madrid 2-4 UŞL · 12-06 D Tottenham  1-1 PL · 12-02 D Brentford 1-1 PL · 11-29 İ Manchester City 2-2 PL · 11-24 İ B. Dortmund 1-1 UŞL · 11-21 D Newcastle United 2-2 PL · 11-07 İ Hull City 1-0 PL · 11-04 D Slavia Prag 2-1 UŞL
 Aralarında: 05-24 İ Arsenal 1-2 PL · 12-23 D Arsenal 1-1 İLK · 10-26 D Arsenal 0-1 PL · 04-23 D Arsenal 2-2 PL · 12-21 İ Arsenal 1-5 PL
 ### 3409929 Hearts – Hibernian
-Korner 13,5 Alt: Hearts 15/18, Hibernian 13/17 maçta tutardı
+Korner 7,5 Üst: Hearts 16/18, Hibernian 16/17 maçta tutardı
 Hearts korner (kendi-rakip): 12-20 D Rangers 5-5 (İY 2-3) · 12-13 İ Motherwell 6-8 (İY 2-4) · 12-05 D St. Mirren 5-4 (İY 4-0) · 12-02 İ Aberdeen 9-4 (İY 6-3) · 11-29 İ Celtic 3-4 (İY 2-1) · 11-21 D Dundee 8-1 (İY 4-1) · 11-08 İ Falkirk 4-5 (İY 0-4) · 10-28 İ Rangers 4-4 (İY 2-1) · 10-25 D Motherwell 5-6 (İY 3-3) · 10-18 D Celtic 3-6 (İY 2-3)
 Hibernian korner (kendi-rakip): 12-19 İ St. Johnstone 6-2 (İY 3-1) · 12-07 İ Rangers 6-6 (İY 0-4) · 12-02 D Kilmarnock 6-3 (İY 5-0) · 11-28 D Motherwell 2-5 (İY 1-2) · 11-24 İ Dundee 5-3 (İY 2-2) · 11-21 İ Dundee Utd 4-5 (İY 2-2) · 11-07 D Aberdeen 6-8 (İY 5-8) · 10-28 D St. Mirren 5-3 (İY 1-2) · 10-25 İ Celtic 2-6 (İY 1-2) · 10-17 İ Falkirk 6-3 (İY 3-2)
 Hearts: 12-20 D Rangers 1-4 PL · 12-17 D Pafos FC 2-0 UAK · 12-13 İ Motherwell 3-0 PL · 12-10 İ Banja Luka 1-0 UAK · 12-05 D St Mirren 5-0 PL · 12-02 İ Aberdeen 4-1 PL · 11-29 İ Celtic 3-1 PL · 11-26 İ Monaco 2-3 UAK · 11-21 D Dundee 8-0 PL · 11-08 İ Falkirk 2-5 PL
@@ -146,12 +145,13 @@ Santa Clara: 12-20 İ Vitoria de Guimaraes 1-1 LP · 12-12 D Estoril-Praia 0-2 L
 Estrela: 12-20 İ Maritimo 1-1 LP · 12-13 D Porto 2-3 LP · 12-06 İ Gil Vicente 1-0 LP · 11-28 D Vitoria de Guimaraes 1-1 LP · 11-22 İ Portimonense 1-0 TDP · 11-08 İ Benfica 2-3 LP · 10-31 D Moreirense FC 1-2 LP · 10-24 İ Casa Pia 0-2 LP · 10-17 D Fazendense 2-1 TDP · 10-11 D FC Arouca 0-1 LP
 Aralarında: 02-07 D CF Estrela 0-1 LP · 08-31 İ CF Estrela 0-0 LP · 02-23 D CF Estrela 0-0 LP · 09-21 İ CF Estrela 1-0 LP
 ### 3409995 Coventry – Chelsea
-MS 1: Coventry 8/20 (evinde 6/11), Chelsea 7/20 (deplasmanda 4/8), aralarında 0/0
+Ev 1,5 Üst: Coventry 7/20 (evinde 6/11), Chelsea 11/20 (deplasmanda 5/8), aralarında 0/0
 ÇŞ 1-2: Coventry 19/20 (evinde 11/11), Chelsea 17/20 (deplasmanda 6/8), aralarında 0/0
 Coventry: 12-19 D Bournemouth 1-1 PL · 12-13 İ Aston Villa 0-6 PL · 12-05 D Manchester United 1-3 PL · 12-01 İ Ipswich Town 2-0 PL · 11-28 D Leeds United 0-3 PL · 11-21 İ Crystal Palace 3-2 PL · 11-06 D Everton 1-3 PL · 10-31 İ Sunderland 3-1 PL · 10-24 İ Fulham 0-1 PL · 10-19 D Tottenham  1-3 PL
 Chelsea: 12-21 İ Aston Villa 0-2 PL · 12-12 D Manchester City 3-3 PL · 12-05 İ Liverpool 3-0 PL · 12-02 İ Crystal Palace 2-1 PL · 11-27 D Nottingham Forest 2-3 PL · 11-21 İ Leeds United 1-4 PL · 11-08 D Sunderland 0-1 PL · 10-31 İ Manchester United 2-0 PL · 10-28 D Liverpool 1-1 İLK · 10-24 İ Tottenham  0-2 PL
 Aralarında: 
 ### 3409860 Anderlecht – St. Truidense
+MS 2: Anderlecht 6/20 (evinde 2/9), St. Truidense 8/20 (deplasmanda 2/9), aralarında 1/6
 ÇŞ 1-2: Anderlecht 18/20 (evinde 8/9), St. Truidense 16/20 (deplasmanda 7/9), aralarında 5/6
 Anderlecht: 12-20 D Standard Liege 2-0 PL · 12-13 İ Charleroi 3-0 PL · 12-10 İ Hoffenheim 1-4 UAL · 11-29 D Antwerp 1-0 PL · 11-26 D OFI Crete 3-1 UAL · 11-22 İ O.H. Leuven 1-0 PL · 11-08 D Club Brugge 1-1 PL · 11-05 İ FC Red Bull Salzburg 2-0 UAL · 10-31 İ Westerlo 4-1 PL · 10-25 D KAA Gent 0-4 PL
 St. Truidense: 12-20 İ Kortrijk 5-1 PL · 12-17 D FC Lugano 0-2 UAK · 12-13 D KAA Gent 2-2 PL · 12-10 İ Ajax 2-0 UAK · 12-05 D Charleroi 1-2 BVB · 11-29 İ KRC Genk 3-3 PL · 11-26 D Hajduk Split 2-0 UAK · 11-21 D Charleroi 2-2 PL · 11-08 İ Zulte Waregem 4-1 PL · 11-05 İ Brann 1-1 UAK
