@@ -620,7 +620,7 @@ def basket(ev, gun, t, DG={}, GB={}):
     why += [f"Risk: Yatma ihtimali %{100-pr}; sakatlık bilgisini otomatik sistem kontrol etmedi.",
             f"Güven: %{tr(s['pm'],1)} piyasa" + (", geçmiş maçlar ve dış piyasa daha düşük olduğu için aşağı çekildi" if s["pr"] < s["pm"] else "") + f" → %{pr}."]
     return [dict(id=f"d{gun.day}k7", tur="basket", name="Basket Kuponu", sport="basketbol", odd=tr(s["o"]), conf=pr, status="pending", note=" ".join(filter(None, ["Tek maç. Uzatmalar dahil.", dis_notu(i)])),
-        items=[dict(id=str(e["C"]), code=e["C"], m=i[0]["m"], l=e["_l"], t=e["T"], p=s["p"], o=tr(s["o"]), xo=s["xo"], dn=s["dn"], pm=round(s["pm"], 1), pr=pr, mbs=s["mbs"], res="pending", score="",
+        items=[dict(id=str(e["C"]), code=e["C"], m=i[0]["m"], l=e["_l"], t=e["T"], p=s["p"], o=tr(s["o"]), xo=s["xo"], dn=s["dn"], pm=round(s["pm"], 1), pa=round(s["pa"], 1) if s["pa"] is not None else None, pr=pr, mbs=s["mbs"], res="pending", score="",
             alt=[f"{b['e']['HN']} – {b['e']['AN']}: {b['p']} {tr(b['o'])} (%{int(b['pr'])})" for b in B[1:4]],
             src=[f"Nesine basket bülteni ({damga(t)})", "iddaa.com takım geçmişi (son 20 maç)" if s["bk"] else "Takım geçmişi: yeterli maç yok", "Sakatlık listesi: kontrol edilmedi"], why=why)])]
 
@@ -788,7 +788,7 @@ def kasa(ladder):
 
 def ozet(d):
     """Yorum için kısa özet: uzun analizler yok, yalnızca karar için gerekenler."""
-    s = lambda i: f"{i['code']} | {i['t']} {i['m']} | {i['l']} | {i['p']} {i['o']} | piyasa {i['pm']} model {i.get('pl') or '-'} geçmiş {(i.get('_s') or [{}])[0].get('pa') or '-'}{''.join(f" · {ad} {v}" for ad, v in ((i.get('_s') or [{}])[0].get('dis') or {}).items())} → %{i['pr']} (başa baş %{basabas(i['o'])}) | alt: {'; '.join(i['alt']) or '-'}" + (f" | ⚠ {', '.join(i['_uyari'])}" if i.get("_uyari") else "")
+    s = lambda i: f"{i['code']} | {i['t']} {i['m']} | {i['l']} | {i['p']} {i['o']} | piyasa {i['pm']} model {i.get('pl') or '-'} geçmiş {(i.get('_s') or [{}])[0].get('pa') or i.get('pa') or '-'}{''.join(f" · {ad} {v}" for ad, v in ((i.get('_s') or [{}])[0].get('dis') or {}).items())} → %{i['pr']} (başa baş %{basabas(i['o'])}) | alt: {'; '.join(i['alt']) or '-'}" + (f" | ⚠ {', '.join(i['_uyari'])}" if i.get("_uyari") else "")
     def bs(i):
         b = i.get("_b") or {}
         return [f"  birleşik: " + " | ".join(f"{k} {tr(b[k],1)} (" + ", ".join(f"{c}Ü %{p}" for c, p in b["ust"][k].items()) + ")" for k in CIZGI if k in b)] if b.get("ust") else []

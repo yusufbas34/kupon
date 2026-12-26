@@ -292,8 +292,8 @@
      "p": "MS 1 (Minnesota kazanır)",
      "pm": 63.4,
      "pr": 63,
-     "res": "pending",
-     "score": "",
+     "res": "lost",
+     "score": "İY 56-52, MS 107-114",
      "src": [
       "Nesine basket bülteni (25 Ara 05.21)",
       "Sakatlık listesi: kontrol edilmedi"
@@ -311,7 +311,7 @@
    "note": "Tek maç. Uzatmalar dahil.",
    "odd": "1,26",
    "sport": "basketbol",
-   "status": "pending"
+   "status": "lost"
   }
  ]
 }
