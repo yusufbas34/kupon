@@ -586,7 +586,7 @@ def genel_adaylari(e, x, g, dg, kor, V=None):
     S = [s for s in secenekler(e, x, g, dg, kor, V) if G_SECIM.match(s["p"]) and not s["dn"] and s["mbs"] <= 3 and G_ORAN[0] <= s["o"] <= G_ORAN[1] and (s["pl"] is None or abs(s["pm"] - s["pl"]) <= KURAL["fark"])]
     return [dict(code=e["C"], _s0=s, p=s["p"], o=tr(s["o"]), pr=s["pr"], vt=s.get("vt"), xo=s["xo"], xf=s["xf"], dn=False) for s in S + [z for z in oyuncu_secim(e) if z["p"].startswith(("Kaleci", "Takım isabetli"))][:5] + [z for z in oyuncu_secim(e) if z["p"].startswith(("İsabetli", "Şut")) and z["o"] <= 2.6][:14]]
 
-g_deger = lambda i: siralama(i) * sayi(i["o"]) / 100      # performans desteği: güven x oran
+g_deger = lambda i: min(siralama(i), 1.1 * i["pr"]) * sayi(i["o"]) / 100      # kendi verimiz en çok %10 öne geçirir, yoksa hep en düşük ihtimalliyi seçer
 
 def genel_kur(ADAY, gun):
     """Sürpriz kupon: ayrı 3 maç, 3 farklı pazar grubu, toplam oran G_TOPLAM içinde; güven x oran çarpımı en yüksek üçlü. Güven sınırı yok."""
