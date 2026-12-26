@@ -147,5 +147,47 @@
   "ne": "ABD üniversite maçları",
   "durum": "kullanılmıyor",
   "neden": "Seçili liglerimizde üniversite ligi yok"
+ },
+ {
+  "ad": "BSD (Bzzoiro)",
+  "adres": "https://sports.bzzoiro.com/docs/",
+  "ne": "Maç maç sakat ve cezalı, tahmini ve kesin kadro, xG, korner, kart, hakem, hava, piyasa ortalaması",
+  "durum": "anahtar gerekiyor",
+  "neden": "Futbol ücretsiz, günde 7.500 istek. Türkiye, Belçika, İskoçya, Portekiz, Championship, Danimarka ve Hollanda bu sezon tam kapsamda. Lisansı saklamaya, yapay zekâyla işlemeye ve kendi sitende göstermeye izin veriyor; ham veriyi toplu dağıtmak yasak. İlk sıradaki aday."
+ },
+ {
+  "ad": "Open-Meteo",
+  "adres": "https://open-meteo.com/en/terms",
+  "ne": "Maç saatinde rüzgâr ve yağış",
+  "durum": "deneniyor",
+  "neden": "Kâr amacı olmayan kullanım ücretsiz, günde 10.000 istek, CC BY 4.0 kaynak notu ister. 27.12.2026'da ortak bulut adresinin kotası dolu olduğu için yanıt vermedi. BSD maç havasını da verdiği için yedek."
+ },
+ {
+  "ad": "KickoffAPI",
+  "adres": "https://kickoffapi.com/pricing.html",
+  "ne": "Fikstür, canlı skor, puan durumu; 1.245 lig",
+  "durum": "anahtar gerekiyor",
+  "neden": "Ücretsiz plan günde 100 istek, xG ve tahmin ücretli. BSD varken eksik kalıyor; yalnızca yedek."
+ },
+ {
+  "ad": "Fantasy Premier League",
+  "adres": "https://fantasy.premierleague.com",
+  "ne": "Premier Lig oyuncularının sakatlık ve oynama ihtimali",
+  "durum": "kullanılmıyor",
+  "neden": "Kullanım şartları sayfası okunamadı, otomatik kullanıma izin olduğunu doğrulayamadık."
+ },
+ {
+  "ad": "eatpizzanot/soccer-dataset",
+  "adres": "https://github.com/eatpizzanot/soccer-dataset",
+  "ne": "271 ligden geçmiş maçlar",
+  "durum": "kullanılmıyor",
+  "neden": "Bir bölümü football-data.co.uk verisinden derlenmiş, o site yapay zekâ araçlarına izin vermiyor."
+ },
+ {
+  "ad": "vaastav/Fantasy-Premier-League",
+  "adres": "https://github.com/vaastav/Fantasy-Premier-League",
+  "ne": "Premier Lig oyuncu istatistikleri",
+  "durum": "kullanılmıyor",
+  "neden": "Haftalık güncelleme bitti, sezonda üç kez yenileniyor."
  }
 ]
