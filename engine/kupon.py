@@ -516,8 +516,8 @@ def futbol_item(e, x, S, t, A, B, G, eksik=None):
                 form=dict(h=form_kutu(*F[0]), a=form_kutu(*F[1])), _b={k: v["toplam"] for k, v in B.items()} | {"ust": {k: v["ust"] for k, v in B.items()}}, _eksik=eksik, _s=S[:4], _uyari=[w for w, v in (("korner geçmişi yok, yalnızca piyasa", "Korner" in s["p"] and not B.get("korner")), (f"güven %{KURAL['pr_hedef']} altında", s["pr"] < KURAL["pr_hedef"]), ("Nesine'de yok, dış oran", s["dn"]), ("model yok", not m_ and not s["dis"]), (f"piyasa-model farkı {tr(fark,0)}", fark > KURAL["fark"])) if v])
 
 def sira(i):
-    """Önce hedef güveni tutan, sonra Nesine'de olan, sonra oranı güvenine göre en iyi olan (güven x oran)."""
-    return i["pr"] < KURAL["pr_hedef"], bool(i.get("dn")), -i["pr"] * sayi(i["o"])
+    """Önce Nesine'de oynanabilen, sonra hedef güveni tutan, sonra oranı güvenine göre en iyi olan (güven x oran)."""
+    return bool(i.get("dn")), i["pr"] < KURAL["pr_hedef"], -i["pr"] * sayi(i["o"])
 
 def kupon_kur(T, gun):
     """T: {tür: maçlar}. Her maç günde en çok bir kuponda yer alır; seçeneği az olan tür önce seçer, önce her türe birer kupon kurulur."""
