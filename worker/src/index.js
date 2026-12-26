@@ -43,7 +43,7 @@ export class Defter extends DurableObject {
       if (Date.now() >= m.bas) return { durum: "hata", neden: "basladi" };
       if ((eski?.deneme || 0) >= DENEME) return { durum: "hata", neden: "deneme" };
       const g = "g:" + bugun(), n = (await this.ctx.storage.get(g)) || 0;
-      if (n >= Number(this.env.GUNLUK || 8)) return { durum: "hata", neden: "gunluk" };
+      if (n >= Number(this.env.GUNLUK || 16)) return { durum: "hata", neden: "gunluk" };
       await this.ctx.storage.put({ [g]: n + 1, ["m:" + kod]: { durum: "calisiyor", z: Date.now(), deneme: (eski?.deneme || 0) + 1, m } });
       await this.ctx.storage.setAlarm(Date.now());
       return { durum: "calisiyor" };

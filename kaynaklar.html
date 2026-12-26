@@ -7,10 +7,10 @@
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
 main{max-width:860px;margin:auto;padding:24px 16px 48px}h1{font-size:1.6rem;margin:.4em 0 .2em}h2{font-size:1.15rem;margin:2em 0 .6em}
 p{margin:.4em 0;max-width:65ch}a{color:inherit}.soft{color:var(--soft)}
-article{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:10px 0}
-article header{display:flex;flex-wrap:wrap;gap:4px 12px;justify-content:space-between;align-items:baseline}h3{margin:0;font-size:1.02rem}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:2px 14px;margin:8px 0}
+summary{display:flex;gap:12px;justify-content:space-between;align-items:center;min-height:48px;cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}summary .d{text-align:right}summary .d::after{content:" ▾";color:var(--soft)}details[open] .d::after{content:" ▴"}
 .d{font-weight:600;font-size:.9rem}.ok{color:var(--ok)}.no{color:var(--no)}.off{color:var(--off)}
-dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:10px 0 0;font-size:.94rem}dt{color:var(--soft)}dd{margin:0;overflow-wrap:anywhere}
+dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:2px 0 12px;font-size:.94rem}dt{color:var(--soft)}dd{margin:0;overflow-wrap:anywhere}
 ol{padding-left:1.3em;max-width:65ch}li{margin:.35em 0}
 </style><link rel="stylesheet" href="tema.css"></head><body><nav class="sekme" aria-label="Sayfalar"><a href="./" data-s="ofis"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V8l8-5 8 5v13zM4 14h16M12 3v18"/></svg>Ofis</a><a href="./#kuponlar" data-s="kupon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v3a2 2 0 0 0 0 4v3H3v-3a2 2 0 0 0 0-4zM14 7v10"/></svg>Kuponlar</a><a href="istatistik.html" data-s="ist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V11M10 20V4M16 20v-7M21 20H3"/></svg>İstatistik</a><a href="kaynaklar.html" data-s="kay" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.700 3.600 3 8 3s8-1.300 8-3V6M4 12c0 1.700 3.600 3 8 3s8-1.300 8-3"/></svg>Kaynaklar</a></nav><main>
 <h1>Bilgiler nereden geliyor?</h1>
@@ -41,11 +41,10 @@ const K=[
 ["firebase","Firebase","","Arkadaşların oyları","Oy sayıları"]];
 const e=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const z=s=>s?new Date(s).toLocaleString("tr-TR",{timeZone:"Europe/Istanbul",day:"numeric",month:"long",hour:"2-digit",minute:"2-digit"}):"henüz yok";
-const ad=(a,u)=>`<h3>${u?`<a href="${u}" rel="noopener">${e(a)}</a>`:e(a)}</h3>`;
 const j=u=>fetch(u,{cache:"no-store"}).then(r=>r.ok?r.json():{}).catch(()=>({}));
 Promise.all(["auto/kaynaklar","kaynak_listesi","auto/deneme"].map(x=>j(`data/${x}.json`))).then(([S,X,DN])=>{X=Array.isArray(X)?X.filter(x=>x.durum!=="kullanılıyor"):[];
  document.getElementById("liste").innerHTML=K.map(([k,a,u,ne,ner])=>{const s=S[k];
   const d=k==="firebase"?["ok","Sayfada canlı"]:!s?["off","Henüz çekilmedi"]:s.ok?["ok",`Çalışıyor · ${s.adet} ${k==="nesine_skor"?"sonuç":"maç"}`]:[/bekliyor/.test(s.durum)?"off":"no",/bekliyor/.test(s.durum)?"Anahtar bekliyor":`Alınamadı · ${s.durum}`];
-  return `<article><header>${ad(a,u)}<span class="d ${d[0]}">${e(d[1])}</span></header><dl><dt>Alınan</dt><dd>${e(ne)}</dd><dt>Kullanıldığı yer</dt><dd>${e(ner)}</dd>${k==="firebase"?"":`<dt>Son başarılı çekim</dt><dd>${e(z(s&&s.basarili))}</dd>`}</dl></article>`}).join("")
- +"<h2>Değerlendirdiğimiz diğer kaynaklar</h2>"+X.map(x=>{const t=DN[x.ad];return`<article><header>${ad(x.ad,x.adres)}<span class="d off">${e(x.durum[0].toLocaleUpperCase("tr")+x.durum.slice(1))}</span></header><dl><dt>Ne verirdi</dt><dd>${e(x.ne)}</dd><dt>Neden</dt><dd>${e(x.neden)}</dd>${t?`<dt>Son deneme</dt><dd>${e(z(t.zaman))}, ${t.ok?"yanıt verdi":`yanıt vermedi (${t.kod||"bağlantı yok"})`}</dd>`:""}</dl></article>`}).join("")});
+  return `<details><summary><b>${e(a)}</b><span class="d ${d[0]}">${e(d[1])}</span></summary><dl><dt>Alınan</dt><dd>${e(ne)}</dd><dt>Kullanıldığı yer</dt><dd>${e(ner)}</dd>${k==="firebase"?"":`<dt>Son başarılı çekim</dt><dd>${e(z(s&&s.basarili))}</dd>`}${u?`<dt>Adres</dt><dd><a href="${u}" rel="noopener">${e(u.replace(/^https?:\/\/(www\.)?/,""))}</a></dd>`:""}</dl></details>`}).join("")
+ +"<h2>Değerlendirdiğimiz diğer kaynaklar</h2>"+X.map(x=>{const t=DN[x.ad];return`<details><summary><b>${e(x.ad)}</b><span class="d off">${e(x.durum[0].toLocaleUpperCase("tr")+x.durum.slice(1))}</span></summary><dl><dt>Ne verirdi</dt><dd>${e(x.ne)}</dd><dt>Neden</dt><dd>${e(x.neden)}</dd>${t?`<dt>Son deneme</dt><dd>${e(z(t.zaman))}, ${t.ok?"yanıt verdi":`yanıt vermedi (${t.kod||"bağlantı yok"})`}</dd>`:""}${x.adres?`<dt>Adres</dt><dd><a href="${e(x.adres)}" rel="noopener">${e(x.adres.replace(/^https?:\/\/(www\.)?/,""))}</a></dd>`:""}</dl></details>`}).join("")});
 </script></body></html>

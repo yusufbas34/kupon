@@ -6,24 +6,25 @@
 @media(prefers-color-scheme:dark){:root{--bg:#131714;--card:#1c221e;--ink:#eaf0ec;--soft:#a3aea7;--line:#313a34;--on:#5fd39b;--onink:#10251a}}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
 main{max-width:1080px;margin:auto;padding:24px 16px 48px}h1{font-size:1.6rem;margin:.4em 0 .2em}p{margin:.4em 0;max-width:65ch}a{color:inherit}.soft{color:var(--soft)}
-.f{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}.f>*{font:inherit;min-height:44px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:inherit;padding:0 14px}
+.f{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}.sek{flex-wrap:nowrap;overflow-x:auto;margin:14px -16px 0;padding:2px 16px;scrollbar-width:none}.sek button{white-space:nowrap;flex:none}.sek+.f{margin-top:10px}summary{cursor:pointer;min-height:44px;line-height:44px}#daha{font:inherit;width:100%;min-height:48px;margin-top:10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:inherit;cursor:pointer}@media(max-width:600px){th,td{padding:8px 9px}td{font-size:.94rem}}
+.f>*{font:inherit;min-height:44px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:inherit;padding:0 14px}
 #q{flex:1 1 200px}select{flex:1 1 180px;min-width:0}button[aria-pressed=true]{background:var(--on);color:var(--onink);border-color:var(--on)}
 .t{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:10px}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
 th,td{padding:9px 12px;text-align:right;white-space:nowrap;border-bottom:1px solid var(--line)}th:first-child,td:first-child{text-align:left;position:sticky;left:0;background:var(--card);white-space:normal;min-width:130px}
 th button{all:unset;cursor:pointer;font-weight:600;font-size:.88rem}th button:focus-visible{outline:2px solid var(--on)}td small{display:block;color:var(--soft)}tr:last-child td{border:0}
 </style><link rel="stylesheet" href="tema.css"></head><body><nav class="sekme" aria-label="Sayfalar"><a href="./" data-s="ofis"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V8l8-5 8 5v13zM4 14h16M12 3v18"/></svg>Ofis</a><a href="./#kuponlar" data-s="kupon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v3a2 2 0 0 0 0 4v3H3v-3a2 2 0 0 0 0-4zM14 7v10"/></svg>Kuponlar</a><a href="istatistik.html" data-s="ist" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V11M10 20V4M16 20v-7M21 20H3"/></svg>İstatistik</a><a href="kaynaklar.html" data-s="kay"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.700 3.600 3 8 3s8-1.300 8-3V6M4 12c0 1.700 3.600 3 8 3s8-1.300 8-3"/></svg>Kaynaklar</a></nav><main>
 <h1>Takım istatistikleri</h1>
-<p class="soft" id="bilgi">Yükleniyor…</p>
-<div class="f"><button type="button" data-g="bugun" aria-pressed="false">Bugünün maçları</button><button type="button" data-g="gol" aria-pressed="true">Gol</button><button type="button" data-g="ist" aria-pressed="false">Korner, kart, xG</button><button type="button" data-g="hakem" aria-pressed="false">Hakem</button>
+<p class="soft" id="ozet">Yükleniyor…</p><details><summary>Bu sayılar nasıl hesaplanıyor?</summary><p class="soft" id="bilgi"></p></details>
+<div class="f sek"><button type="button" data-g="bugun" aria-pressed="false">Bugünün maçları</button><button type="button" data-g="gol" aria-pressed="true">Gol</button><button type="button" data-g="ist" aria-pressed="false">Korner, kart, xG</button><button type="button" data-g="hakem" aria-pressed="false">Hakem</button></div><div class="f">
 <input id="q" type="search" placeholder="Takım ya da hakem ara" aria-label="Takım ya da hakem ara"><select id="lig" aria-label="Lig"><option value="">Bütün ligler</option></select></div>
-<div class="t"><table><thead id="bas"></thead><tbody id="govde"></tbody></table></div>
+<div class="t"><table><thead id="bas"></thead><tbody id="govde"></tbody></table></div><button type="button" id="daha" hidden></button>
 </main><script>
 const e=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])),$=i=>document.getElementById(i);
 const csv=t=>t.trim().split(/\r?\n/).map(l=>[...l.matchAll(/(?:^|,)(?:"((?:[^"]|"")*)"|([^,]*))/g)].map(m=>m[1]!==undefined?m[1].replace(/""/g,'"'):m[2]));
 const say=(r,k)=>{const m=(" "+(r.ist||"")).match(new RegExp(" "+k+":([\\d.]+)/([\\d.]+)"));return m?[+m[1],+m[2]]:null};
 const ort=a=>a.length?a.reduce((x,y)=>x+y,0)/a.length:null,yuz=a=>a.length?100*a.filter(Boolean).length/a.length:null;
 const S1=v=>v==null?"–":v.toLocaleString("tr-TR",{minimumFractionDigits:1,maximumFractionDigits:1}),S2=v=>v==null?"–":"%"+Math.round(v);
-let M=[],BG=[],G="gol",SIRA=1,YON=-1;
+let M=[],BG=[],G="gol",SIRA=1,YON=-1,KAC=25;
 const K={bugun:[["Maç"],["Saat"],["Beklenen gol",S1],["1,5 üst",S2],["2,5 üst",S2],["3,5 üst",S2],["Beklenen korner",S1],["7,5 üst",S2],["8,5 üst",S2],["9,5 üst",S2],["Beklenen sarı kart",S1],["3,5 üst",S2]],
  gol:[["Takım"],["Maç"],["Attı",S1],["Yedi",S1],["1,5 üst",S2],["2,5 üst",S2],["3,5 üst",S2],["KG var",S2],["İY gol",S2]],
  ist:[["Takım"],["Maç"],["Korner",S1],["Rakip korner",S1],["Toplam korner",S1],["Sarı kart",S1],["Toplam kart",S1],["Şut",S1],["İsabetli",S1],["xG",S1]],
@@ -39,15 +40,16 @@ const satirlar=()=>{const L=$("lig").value;if(G==="bugun")return BG.filter(m=>!L
 function ciz(){const C=K[G],q=$("q").value.trim().toLocaleLowerCase("tr");
  const R=satirlar().filter(r=>!q||r[0].toLocaleLowerCase("tr").includes(q)).sort((a,b)=>SIRA===0?-YON*a[0].localeCompare(b[0],"tr"):(typeof (a[SIRA]??b[SIRA])==="string"?YON*String(a[SIRA]).localeCompare(b[SIRA]):YON*((a[SIRA]??-1)-(b[SIRA]??-1)))||(G==="bugun"?0:b[1]-a[1])||a[0].localeCompare(b[0],"tr"));
  $("bas").innerHTML="<tr>"+C.map((c,i)=>`<th scope="col"${i===SIRA?` aria-sort="${YON<0?"descending":"ascending"}"`:""}><button type="button" data-s="${i}">${c[0]}${i===SIRA?(YON<0?" ↓":" ↑"):""}</button></th>`).join("")+"</tr>";
- $("govde").innerHTML=R.slice(0,300).map(r=>"<tr>"+C.map((c,i)=>`<td>${i?(c[1]?c[1](r[i]):r[i]):e(r[0])+`<small>${e(r[r.length-1])}</small>`}</td>`).join("")+"</tr>").join("")||`<tr><td colspan="${C.length}">Eşleşen kayıt yok.</td></tr>`}
+ $("govde").innerHTML=R.slice(0,KAC).map(r=>"<tr>"+C.map((c,i)=>`<td>${i?(c[1]?c[1](r[i]):r[i]):e(r[0])+`<small>${e(r[r.length-1])}</small>`}</td>`).join("")+"</tr>").join("")||`<tr><td colspan="${C.length}">Eşleşen kayıt yok.</td></tr>`;$("daha").hidden=R.length<=KAC;$("daha").textContent=`Daha fazla göster (${R.length-KAC} kayıt daha)`}
 document.addEventListener("click",x=>{const g=x.target.closest("[data-g]"),s=x.target.closest("[data-s]");
- if(g){G=g.dataset.g;SIRA=1;YON=G==="bugun"?1:-1;document.querySelectorAll("[data-g]").forEach(b=>b.setAttribute("aria-pressed",b===g));ciz()}
+ if(g){G=g.dataset.g;SIRA=1;YON=G==="bugun"?1:-1;KAC=25;document.querySelectorAll("[data-g]").forEach(b=>b.setAttribute("aria-pressed",b===g));ciz()}
  if(s){const n=+s.dataset.s;YON=n===SIRA?-YON:-1;SIRA=n;ciz()}});
-$("q").oninput=$("lig").onchange=ciz;
+$("q").oninput=$("lig").onchange=()=>{KAC=25;ciz()};$("daha").onclick=()=>{KAC+=50;ciz()};
 (async()=>{const now=new Date(),A=[];for(let i=0;i<8;i++){const d=new Date(Date.UTC(now.getUTCFullYear(),now.getUTCMonth()+1-i,1));A.push(d.toISOString().slice(0,7))}A.push("sezon-2627");const VAR=new Set();
  const P=await Promise.all(A.map(a=>fetch(`data/arsiv/${a}.csv`,{cache:"no-store"}).then(r=>r.ok?r.text():"").catch(()=>"")));
  for(const t of P){if(!t)continue;const [b,...s]=csv(t);for(const r of s){const o={};b.forEach((k,i)=>o[k]=i>4&&i<9?+r[i]:r[i]);const a=[o.tarih+o.ev,o.tarih+o.dep];if(t===P[8]&&a.some(x=>VAR.has(x)))continue;a.forEach(x=>VAR.add(x));M.push(o)}}
  const gun=now.toLocaleDateString("sv-SE",{timeZone:"Europe/Istanbul"});BG=await fetch(`data/auto/${gun}.json`,{cache:"no-store"}).then(r=>r.ok?r.json():{}).then(d=>d.maclar||[]).catch(()=>[]);
  const L=[...new Set([...M.map(r=>r.lig),...BG.map(m=>m.l)])].sort((a,b)=>a.localeCompare(b,"tr"));$("lig").innerHTML+=L.map(l=>`<option>${e(l)}</option>`).join("");
- $("bilgi").textContent=M.length?`Arşivde ${new Set(M.map(r=>r.lig)).size} ligden ${M.length} maç var ve her gün büyüyor. Maç sayısı az olan takımın ortalaması yanıltabilir. Bugünün maçlarında beklenen değer, iki takımın genel ve iç/dış saha ortalamalarından çıkar (golde son 20 maç ve lig ortalaması, kornerde son 20, kartta son 5 maç); bir takımın 3 maçı yoksa boş kalır. Sıralamak için sütun başlığına dokun.`:"Arşivde henüz maç yok.";ciz()})();
+ $("ozet").textContent=M.length?`${new Set(M.map(r=>r.lig)).size} ligden ${M.length} maç. Sıralamak için sütun başlığına dokun.`:"";if(BG.length)document.querySelector("[data-g=bugun]").click();
+ $("bilgi").textContent=M.length?`Maç sayısı az olan takımın ortalaması yanıltabilir. Bugünün maçlarında beklenen değer, iki takımın genel ve iç/dış saha ortalamalarından çıkar (golde son 20 maç ve lig ortalaması, kornerde son 20, kartta son 5 maç); bir takımın 3 maçı yoksa boş kalır.`:"Arşivde henüz maç yok.";ciz()})();
 </script></body></html>

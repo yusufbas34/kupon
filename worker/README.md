@@ -10,7 +10,7 @@ Sitedeki "Danışmana sor" düğmesi buraya maç kodunu yollar. Bu küçük prog
 
 ## Sınırlar
 - Yalnızca yayındaki kuponda olan ve başlamamış maçlar.
-- Maç ve kupon başına bir cevap; kupona 10 üzerinden puan da verir; başarısız olursa en çok 2 deneme. Günde en çok 8 soru (`GUNLUK`).
+- Maç ve kupon başına bir cevap; kupona 10 üzerinden puan da verir; başarısız olursa en çok 2 deneme. Günde en çok 16 soru (`GUNLUK`).
 - Güven sabahkinden yüksek olamaz; oranı karşılamıyorsa karar "pas" olur. Kupona dokunmaz.
 - Site açık olduğu için düğmeye ziyaretçiler de basabilir. Harcamayı günlük sınır ve Anthropic'teki harcama sınırı tutar.
 
