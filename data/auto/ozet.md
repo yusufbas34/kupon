@@ -1,4 +1,4 @@
-# 2026-12-26 taslak · oranlar 26 Ara 13.48 (Nesine)
+# 2026-12-26 taslak · oranlar 26 Ara 13.53 (Nesine)
 Seçili liglerde 29 futbol maçı var (bültende 223); 29 aday; güven yüzünden 0, MBS yüzünden 0 maç elendi.
 En güvenilir kupon %64,0; art arda 5 basamak ≈ %10,7.
 
@@ -72,7 +72,7 @@ En güvenilir kupon %64,0; art arda 5 basamak ≈ %10,7.
   birleşik: gol 2,6 (1,5Ü %73, 2,5Ü %48, 3,5Ü %26)
 
 ## Bu sabahki kaynaklar
-Geldi: nesine_skor (0), nesine_bulten (480), iddaa_lab (171), arsiv (941), iddaa_gecmis (29), football_analytics (19), odds_api (37), sportmonks (495), openligadb (144), sportmonks_oran (12)
+Geldi: nesine_skor (0), nesine_bulten (481), iddaa_lab (171), arsiv (941), iddaa_gecmis (29), football_analytics (19), odds_api (37), sportmonks (495), openligadb (144), sportmonks_oran (12)
 Gelmedi: clubelo (URLError), api_football (anahtar geçersiz)
 Yoklanan açık kaynaklar: OpenLigaDB yanıt verdi, TheSportsDB yanıt verdi. Tüm liste ve nedenleri: data/kaynak_listesi.json
 
