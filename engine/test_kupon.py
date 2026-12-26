@@ -58,5 +58,9 @@ F, Q, n = D.sm_oran([oo(2, 69, "Over", "1.80", "9.5"), oo(2, 69, "Under", "2.00"
 esit([F["kor 9.5 Üst"], round(Q["evkor 4.5 Üst"], 3), sorted(F)[-1], n, "ust 2 Üst" in F], [1.8, .538, "ust 1.5 Üst", 1, False], "sm_oran")
 av2 = {"Avrupa piyasası": D.kat({}, dict(o=F, pd=Q, n=n))}; S2 = {s["p"]: s for s in K.secenekler(dict(HN="A", AN="B", MA=[]), None, None, av2)}
 esit([S2["Korner 9,5 Üst"]["dn"], S2["Korner 9,5 Üst"]["o"], S2["1,5 Üst"]["o"]], [True, 1.8, 1.2], "Nesine'de olmayan korner dışarıdan")
+X_ = dict(lambda_home=1.5, lambda_away=1.1, ms={"0": .5, "1": .25, "2": .25}, kg={"Var": .5, "Yok": .5}, au25={"Üst": .5, "Alt": .5}, scores=[])
+K.skorlar = lambda x: "-"
+for x_ in (None, X_):
+    for s_ in K.secenekler(dict(e, _t=t0, _l="x", C=9), x_, None, av2, None)[:40]: K.futbol_item(dict(e, _t=t0, _l="x", C=9, T="18:00"), x_, [s_], t0, [], {}, [])
 print("kural testleri tamam" if not kotu else f"{kotu} hata")
 sys.exit(bool(kotu))
