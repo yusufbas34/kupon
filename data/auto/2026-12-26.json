@@ -54,20 +54,20 @@
    "1,28",
    null
   ],
-  "3407165|İY 2,5 Alt": [
-   "1,26",
+  "3407045|MS 2": [
+   "3,30",
    null
   ],
-  "3407166|Dep 3,5 Alt": [
-   "1,25",
+  "3407307|Korner 10,5 Üst": [
+   "1,80",
    null
   ],
-  "3407164|Dep 2,5 Alt": [
-   "1,23",
+  "3407166|3,5 Üst": [
+   "2,08",
    null
   ]
  },
- "oddsAt": "26 Ara 16.58 (Nesine)",
+ "oddsAt": "26 Ara 17.04 (Nesine)",
  "note": "En güvenilir kupon %66,4; art arda 5 basamak ≈ %12,9.",
  "coupons": [
   {
@@ -116,8 +116,8 @@
       "Güven: (%76,4 piyasa + %80,1 model) / 2 → %77."
      ],
      "src": [
-      "Nesine bülteni (26 Ara 16.58)",
-      "iddaa·lab modeli (26 Ara 16.58)",
+      "Nesine bülteni (26 Ara 17.04)",
+      "iddaa·lab modeli (26 Ara 17.04)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Dış görüş: Avrupa piyasası",
@@ -281,8 +281,8 @@
       "Güven: (%77,9 piyasa + %76,4 model) / 2 → %77."
      ],
      "src": [
-      "Nesine bülteni (26 Ara 16.58)",
-      "iddaa·lab modeli (26 Ara 16.58)",
+      "Nesine bülteni (26 Ara 17.04)",
+      "iddaa·lab modeli (26 Ara 17.04)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
       "Dış görüş: Avrupa piyasası",
@@ -422,7 +422,7 @@
    "tur": "gol",
    "name": "1,5 Üst Kuponu 2",
    "odd": "1,17",
-   "conf": 57.0,
+   "conf": 57.8,
    "status": "pending",
    "note": "",
    "items": [
@@ -464,8 +464,8 @@
       "Güven: (%77,0 piyasa + %75,2 model) / 2 → %76."
      ],
      "src": [
-      "Nesine bülteni (26 Ara 16.58)",
-      "iddaa·lab modeli (26 Ara 16.58)",
+      "Nesine bülteni (26 Ara 17.04)",
+      "iddaa·lab modeli (26 Ara 17.04)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Dış görüş: Avrupa piyasası",
@@ -587,182 +587,178 @@
      "_uyari": []
     },
     {
-     "id": "3407270",
-     "code": 3407270,
-     "m": "QPR – Bristol City",
-     "l": "İngiltere Championship",
+     "id": "3407306",
+     "code": 3407306,
+     "m": "Tottenham – Bournemouth",
+     "l": "İngiltere Premier Lig",
      "t": "18:00",
      "mbs": 1,
      "p": "1,5 Üst",
      "o": "1,08",
-     "pm": 77.2,
-     "pl": 74.4,
+     "pm": 76.8,
+     "pl": 76.3,
      "pf": null,
      "px": null,
-     "xf": "1,27",
-     "xo": null,
+     "xf": null,
+     "xo": "1,23",
      "dn": false,
-     "pr": 75,
+     "pr": 76,
      "res": "pending",
      "score": "",
      "alt": [],
      "why": [
       "Seçim: maçta en az 2 gol olursa tutar, aksi halde yatar.",
-      "Piyasa: Nesine oranı 1,08 → pay ayıklanınca %77,2.",
-      "Son maçlarda bu seçim: QPR 15/20 tutardı, Bristol City 14/20 tutardı.",
-      "iddaa·lab modeli: beklenen gol 1,50 – 1,16, bu seçim %74,4.",
-      "En olası skorlar (model): 1-1 (%12), 1-0 (%10), 2-1 (%9), 0-1 (%8).",
-      "QPR son 5 maç: Wrexham 1-2 (D) · Watford 3-2 (İ) · Wolverhampton 0-1 (İ) · Stoke City 0-1 (D) · Sheffield United 1-1 (İ) → maç başı 1,0 attı, 1,4 yedi; 2,5 üst 2/5, KG var 3/5.",
-      "Bristol City son 5 maç: Cardiff City 1-4 (İ) · West Ham 0-2 (D) · Derby County 0-3 (D) · Swansea City 2-4 (İ) · West Bromwich 0-1 (D) → maç başı 0,6 attı, 2,8 yedi; 2,5 üst 3/5, KG var 2/5.",
-      "Gol istatistiği: QPR maç başı genelde 1,0 attı / 1,4 rakip (son 5), iç sahada 1,4 attı / 1,2 rakip (son 5); Bristol City maç başı genelde 0,6 attı / 2,8 rakip (son 5), dış sahada 0,6 attı / 2,0 rakip (son 5).",
-      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,6 (1,6 + 1,0) → 1,5 üst %73, 2,5 üst %48, 3,5 üst %26.",
-      "Aralarındaki son 4 maç istatistiği: QPR 0-0 Bristol City · Bristol City 1-2 QPR · QPR 1-1 Bristol City · Bristol City 1-1 QPR; 2,5 üst 1/4.",
-      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %72,9.",
-      "Dış görüş: Football Analytics %76,0, Avrupa piyasası %78,5.",
-      "Risk: Seçimin yatma ihtimali %25.",
+      "Piyasa: Nesine oranı 1,08 → pay ayıklanınca %76,8.",
+      "Son maçlarda bu seçim: Tottenham 17/20 tutardı, Bournemouth 18/20 tutardı.",
+      "iddaa·lab modeli: beklenen gol 1,38 – 1,38, bu seçim %76,3.",
+      "En olası skorlar (model): 1-1 (%12), 1-0 (%9), 0-1 (%9), 2-1 (%8).",
+      "Tottenham son 5 maç: Liverpool 1-2 (D) · Hull City 0-2 (D) · Arsenal 1-1 (İ) · Fulham 1-1 (İ) · Sunderland 2-0 (D) → maç başı 1,0 attı, 1,2 yedi; 2,5 üst 1/5, KG var 3/5.",
+      "Bournemouth son 5 maç: Coventry 1-1 (İ) · Liverpool 2-4 (D) · Arsenal 1-4 (D) · FC Viktoria Plzen 2-3 (İ) · Hull City 0-2 (İ) → maç başı 1,2 attı, 2,8 yedi; 2,5 üst 3/5, KG var 4/5.",
+      "Gol istatistiği: Tottenham maç başı genelde 1,0 attı / 1,2 rakip (son 5), iç sahada 1,8 attı / 0,6 rakip (son 5); Bournemouth maç başı genelde 1,2 attı / 2,8 rakip (son 5), dış sahada 1,8 attı / 2,2 rakip (son 5).",
+      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,9 (1,5 + 1,4) → 1,5 üst %79, 2,5 üst %56, 3,5 üst %34.",
+      "Korner istatistiği: Tottenham maç başı genelde 6,0 kullandı / 3,4 rakip (son 5), iç sahada 7,8 kullandı / 2,8 rakip (son 5); Bournemouth maç başı genelde 8,0 kullandı / 4,0 rakip (son 5), dış sahada 5,0 kullandı / 3,6 rakip (son 5).",
+      "Korner birleşik: beklenen toplam 10,1 (5,8 + 4,3) → 7,5 üst %77, 8,5 üst %66, 9,5 üst %54, 10,5 üst %43.",
+      "Sarı kart istatistiği: Tottenham maç başı genelde 2,2 gördü / 2,6 rakip (son 5), iç sahada 1,8 gördü / 1,6 rakip (son 5); Bournemouth maç başı genelde 1,2 gördü / 1,6 rakip (son 5), dış sahada 2,2 gördü / 2,2 rakip (son 5).",
+      "Sarı kart birleşik: beklenen toplam 3,9 (1,9 + 1,9) → 3,5 üst %54, 4,5 üst %34.",
+      "Aralarındaki son 4 maç istatistiği: Bournemouth 3-2 Tottenham · Tottenham 0-1 Bournemouth · Tottenham 2-2 Bournemouth · Bournemouth 1-0 Tottenham; 2,5 üst 2/4.",
+      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %78,9.",
+      "Dış piyasa: Avrupa bahis şirketlerinin ortalama oranı 1,23, Nesine 1,08.",
+      "Dış görüş: Football Analytics %71,8, Avrupa piyasası %76,4.",
+      "Risk: Seçimin yatma ihtimali %24.",
       "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
-      "Güven: (%77,2 piyasa + %74,4 model) / 2 → %75."
+      "Güven: (%76,8 piyasa + %76,3 model) / 2, geçmiş maçlar ve dış görüşler daha düşük olduğu için aşağı çekildi → %76."
      ],
      "src": [
-      "Nesine bülteni (26 Ara 16.58)",
-      "iddaa·lab modeli (26 Ara 16.58)",
+      "Nesine bülteni (26 Ara 17.04)",
+      "iddaa·lab modeli (26 Ara 17.04)",
       "iddaa.com takım geçmişi (son 20 maç)",
-      "Korner ve kart: arşivde yeterli maç yok",
+      "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
       "Dış görüş: Football Analytics",
       "Dış görüş: Avrupa piyasası",
       "Kadro: otomatik kontrol edilmedi"
      ],
      "form": {
       "h": {
-       "team": "QPR",
+       "team": "Tottenham",
        "side": "maç",
        "last": [
         {
          "r": "M",
          "d": "2026-12-19",
-         "opp": "Wrexham (D)",
+         "opp": "Liverpool (D)",
          "ft": "1-2",
-         "ht": "0-0"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-12",
-         "opp": "Watford (İ)",
-         "ft": "3-2",
-         "ht": "2-1"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-08",
-         "opp": "Wolverhampton (İ)",
-         "ft": "0-1",
-         "ht": "0-0"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-05",
-         "opp": "Stoke City (D)",
-         "ft": "0-1",
          "ht": "0-1"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-14",
+         "opp": "Hull City (D)",
+         "ft": "0-2",
+         "ht": "0-2"
         },
         {
          "r": "B",
-         "d": "2026-11-28",
-         "opp": "Sheffield United (İ)",
+         "d": "2026-12-06",
+         "opp": "Arsenal (İ)",
+         "ft": "1-1",
+         "ht": "1-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-03",
+         "opp": "Fulham (İ)",
          "ft": "1-1",
          "ht": "0-1"
+        },
+        {
+         "r": "G",
+         "d": "2026-11-29",
+         "opp": "Sunderland (D)",
+         "ft": "2-0",
+         "ht": "1-0"
         }
        ]
       },
       "a": {
-       "team": "Bristol City",
+       "team": "Bournemouth",
        "side": "maç",
        "last": [
         {
-         "r": "M",
+         "r": "B",
          "d": "2026-12-19",
-         "opp": "Cardiff City (İ)",
+         "opp": "Coventry (İ)",
+         "ft": "1-1",
+         "ht": "1-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-16",
+         "opp": "Liverpool (D)",
+         "ft": "2-4",
+         "ht": "0-2"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-13",
+         "opp": "Arsenal (D)",
          "ft": "1-4",
          "ht": "1-1"
         },
         {
          "r": "M",
-         "d": "2026-12-12",
-         "opp": "West Ham (D)",
-         "ft": "0-2",
-         "ht": "0-0"
+         "d": "2026-12-10",
+         "opp": "FC Viktoria Plzen (İ)",
+         "ft": "2-3",
+         "ht": "2-1"
         },
         {
          "r": "M",
-         "d": "2026-12-09",
-         "opp": "Derby County (D)",
-         "ft": "0-3",
+         "d": "2026-12-05",
+         "opp": "Hull City (İ)",
+         "ft": "0-2",
          "ht": "0-1"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-05",
-         "opp": "Swansea City (İ)",
-         "ft": "2-4",
-         "ht": "1-2"
-        },
-        {
-         "r": "M",
-         "d": "2026-11-28",
-         "opp": "West Bromwich (D)",
-         "ft": "0-1",
-         "ht": "0-0"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-05",
-         "opp": "Ipswich Town (İ)",
-         "ft": "2-1",
-         "ht": "1-0"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-02",
-         "opp": "Manchester City (D)",
-         "ft": "0-2",
-         "ht": "0-2"
-        },
-        {
-         "r": "G",
-         "d": "2026-11-28",
-         "opp": "Coventry (İ)",
-         "ft": "3-0",
-         "ht": "2-0"
         }
        ]
       }
      },
      "_b": {
-      "gol": 2.58,
+      "gol": 2.92,
+      "korner": 10.12,
+      "sari": 3.85,
       "ust": {
        "gol": {
-        "1,5": 73,
-        "2,5": 48,
-        "3,5": 26
+        "1,5": 79,
+        "2,5": 56,
+        "3,5": 34
+       },
+       "korner": {
+        "7,5": 77,
+        "8,5": 66,
+        "9,5": 54,
+        "10,5": 43
+       },
+       "sari": {
+        "3,5": 54,
+        "4,5": 34
        }
       }
      },
      "_eksik": null,
      "_s": [
       {
-       "xo": null,
-       "xf": "1,27",
+       "xo": "1,23",
+       "xf": null,
        "dis": {
-        "Football Analytics": 76.0,
-        "Avrupa piyasası": 78.5
+        "Football Analytics": 71.8,
+        "Avrupa piyasası": 76.4
        },
-       "pa": 72.9,
+       "pa": 78.9,
        "p": "1,5 Üst",
        "anlam": "maçta en az 2 gol olursa",
        "o": 1.08,
-       "pm": 77.2,
-       "pl": 74.4,
-       "pr": 75,
+       "pm": 76.8,
+       "pl": 76.3,
+       "pr": 76,
        "mbs": 1,
        "dn": false
       }
@@ -825,8 +821,8 @@
       "Güven: %84,0 piyasa − 1 puan (model yok) → %83."
      ],
      "src": [
-      "Nesine bülteni (26 Ara 16.58)",
-      "iddaa·lab modeli (26 Ara 16.58)",
+      "Nesine bülteni (26 Ara 17.04)",
+      "iddaa·lab modeli (26 Ara 17.04)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
       "Dış görüş: Avrupa piyasası",
@@ -998,7 +994,7 @@
        "p": "Korner 7,5 Üst",
        "anlam": "maçta toplam en az 8 korner olursa",
        "o": 1.12,
-       "pm": 71.9,
+       "pm": 72.0,
        "pl": null,
        "pr": 70,
        "mbs": 1,
@@ -1053,8 +1049,8 @@
       "Güven: %81,0 piyasa − 1 puan (model yok) → %80."
      ],
      "src": [
-      "Nesine bülteni (26 Ara 16.58)",
-      "iddaa·lab modeli (26 Ara 16.58)",
+      "Nesine bülteni (26 Ara 17.04)",
+      "iddaa·lab modeli (26 Ara 17.04)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
       "Dış görüş: Avrupa piyasası",
@@ -1288,8 +1284,8 @@
       "Güven: %78,0 piyasa − 1 puan (model yok) → %77."
      ],
      "src": [
-      "Nesine bülteni (26 Ara 16.58)",
-      "iddaa·lab modeli (26 Ara 16.58)",
+      "Nesine bülteni (26 Ara 17.04)",
+      "iddaa·lab modeli (26 Ara 17.04)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Dış görüş: Avrupa piyasası",
@@ -1506,8 +1502,8 @@
       "Güven: %76,3 piyasa − 1 puan (model yok) → %75."
      ],
      "src": [
-      "Nesine bülteni (26 Ara 16.58)",
-      "iddaa·lab modeli (26 Ara 16.58)",
+      "Nesine bülteni (26 Ara 17.04)",
+      "iddaa·lab modeli (26 Ara 17.04)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
       "Dış görüş: Avrupa piyasası",
@@ -1696,380 +1692,6 @@
   {
    "tur": "sonuc",
    "name": "Maç Sonucu Kuponu 1",
-   "odd": "1,16",
-   "conf": 58.5,
-   "status": "pending",
-   "note": "",
-   "items": [
-    {
-     "id": "3407266",
-     "code": 3407266,
-     "m": "Cardiff City – Millwall",
-     "l": "İngiltere Championship",
-     "t": "18:00",
-     "mbs": 1,
-     "p": "ÇŞ 1-2",
-     "o": "1,09",
-     "pm": 76.8,
-     "pl": 75.7,
-     "pf": null,
-     "px": null,
-     "xf": null,
-     "xo": "1,23",
-     "dn": false,
-     "pr": 76,
-     "res": "pending",
-     "score": "",
-     "alt": [
-      "ÇŞ 1-X 1,15 (%70)"
-     ],
-     "why": [
-      "Seçim: maç berabere bitmezse tutar, aksi halde yatar.",
-      "Piyasa: Nesine oranı 1,09 → pay ayıklanınca %76,8.",
-      "Son maçlarda bu seçim: Cardiff City 15/20 tutardı, Millwall 14/20 tutardı.",
-      "iddaa·lab modeli: beklenen gol 1,67 – 1,34, bu seçim %75,7.",
-      "En olası skorlar (model): 1-1 (%11), 2-1 (%9), 1-0 (%8), 1-2 (%7).",
-      "Cardiff City son 5 maç: Bristol City 4-1 (D) · Southampton 4-1 (İ) · West Bromwich 1-1 (D) · Lincoln City 3-2 (İ) · Swansea City 0-3 (D) → maç başı 2,4 attı, 1,6 yedi; 2,5 üst 4/5, KG var 4/5.",
-      "Millwall son 5 maç: Charlton 1-1 (İ) · Wolverhampton 1-1 (D) · Sheffield United 2-2 (İ) · Watford 2-1 (D) · Burnley 0-1 (İ) → maç başı 1,2 attı, 1,2 yedi; 2,5 üst 2/5, KG var 4/5.",
-      "Gol istatistiği: Cardiff City maç başı genelde 2,4 attı / 1,6 rakip (son 5), iç sahada 3,0 attı / 2,8 rakip (son 5); Millwall maç başı genelde 1,2 attı / 1,2 rakip (son 5), dış sahada 0,8 attı / 2,0 rakip (son 5).",
-      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,9 (1,7 + 1,2) → 1,5 üst %78, 2,5 üst %55, 3,5 üst %33.",
-      "Aralarındaki son 2 maç istatistiği: Millwall 2-2 Cardiff City · Cardiff City 1-0 Millwall; 2,5 üst 1/2.",
-      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %76,0.",
-      "Dış piyasa: Avrupa bahis şirketlerinin ortalama oranı 1,23, Nesine 1,09.",
-      "Dış görüş: Football Analytics %78,1, Avrupa piyasası %76,0.",
-      "Risk: Seçimin yatma ihtimali %24.",
-      "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
-      "Güven: (%76,8 piyasa + %75,7 model) / 2 → %76."
-     ],
-     "src": [
-      "Nesine bülteni (26 Ara 16.58)",
-      "iddaa·lab modeli (26 Ara 16.58)",
-      "iddaa.com takım geçmişi (son 20 maç)",
-      "Korner ve kart: arşivde yeterli maç yok",
-      "Dış görüş: Football Analytics",
-      "Dış görüş: Avrupa piyasası",
-      "Kadro: otomatik kontrol edilmedi"
-     ],
-     "form": {
-      "h": {
-       "team": "Cardiff City",
-       "side": "maç",
-       "last": [
-        {
-         "r": "G",
-         "d": "2026-12-19",
-         "opp": "Bristol City (D)",
-         "ft": "4-1",
-         "ht": "1-1"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-12",
-         "opp": "Southampton (İ)",
-         "ft": "4-1",
-         "ht": "0-0"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-08",
-         "opp": "West Bromwich (D)",
-         "ft": "1-1",
-         "ht": "0-1"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-05",
-         "opp": "Lincoln City (İ)",
-         "ft": "3-2",
-         "ht": "3-0"
-        },
-        {
-         "r": "M",
-         "d": "2026-11-29",
-         "opp": "Swansea City (D)",
-         "ft": "0-3",
-         "ht": "0-1"
-        }
-       ]
-      },
-      "a": {
-       "team": "Millwall",
-       "side": "maç",
-       "last": [
-        {
-         "r": "B",
-         "d": "2026-12-19",
-         "opp": "Charlton (İ)",
-         "ft": "1-1",
-         "ht": "1-1"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-12",
-         "opp": "Wolverhampton (D)",
-         "ft": "1-1",
-         "ht": "0-0"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-08",
-         "opp": "Sheffield United (İ)",
-         "ft": "2-2",
-         "ht": "1-0"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-05",
-         "opp": "Watford (D)",
-         "ft": "2-1",
-         "ht": "0-1"
-        },
-        {
-         "r": "M",
-         "d": "2026-11-28",
-         "opp": "Burnley (İ)",
-         "ft": "0-1",
-         "ht": "0-0"
-        }
-       ]
-      }
-     },
-     "_b": {
-      "gol": 2.88,
-      "ust": {
-       "gol": {
-        "1,5": 78,
-        "2,5": 55,
-        "3,5": 33
-       }
-      }
-     },
-     "_eksik": null,
-     "_s": [
-      {
-       "xo": "1,23",
-       "xf": null,
-       "dis": {
-        "Football Analytics": 78.1,
-        "Avrupa piyasası": 76.0
-       },
-       "pa": 76.0,
-       "p": "ÇŞ 1-2",
-       "anlam": "maç berabere bitmezse",
-       "o": 1.09,
-       "pm": 76.8,
-       "pl": 75.7,
-       "pr": 76,
-       "mbs": 1,
-       "dn": false
-      },
-      {
-       "xo": "1,31",
-       "xf": null,
-       "dis": {
-        "Football Analytics": 63.8,
-        "Avrupa piyasası": 71.1
-       },
-       "pa": 73.5,
-       "p": "ÇŞ 1-X",
-       "anlam": "deplasman kazanmazsa",
-       "o": 1.15,
-       "pm": 72.7,
-       "pl": 69.8,
-       "pr": 70,
-       "mbs": 1,
-       "dn": false
-      }
-     ],
-     "_uyari": []
-    },
-    {
-     "id": "3407276",
-     "code": 3407276,
-     "m": "Wolverhampton – Swansea City",
-     "l": "İngiltere Championship",
-     "t": "18:00",
-     "mbs": 1,
-     "p": "ÇŞ 1-2",
-     "o": "1,06",
-     "pm": 78.5,
-     "pl": 76.2,
-     "pf": null,
-     "px": null,
-     "xf": null,
-     "xo": "1,20",
-     "dn": false,
-     "pr": 77,
-     "res": "pending",
-     "score": "",
-     "alt": [
-      "ÇŞ 1-X 1,13 (Nesine yok) (%79)"
-     ],
-     "why": [
-      "Seçim: maç berabere bitmezse tutar, aksi halde yatar.",
-      "Piyasa: Nesine oranı 1,06 → pay ayıklanınca %78,5.",
-      "Son maçlarda bu seçim: Wolverhampton 15/20 tutardı, Swansea City 16/20 tutardı.",
-      "iddaa·lab modeli: beklenen gol 1,76 – 1,04, bu seçim %76,2.",
-      "En olası skorlar (model): 1-1 (%11), 1-0 (%11), 2-1 (%10), 2-0 (%9).",
-      "Wolverhampton son 5 maç: Norwich City 1-3 (D) · Millwall 1-1 (İ) · Queens Park Rangers 1-0 (D) · Southampton 4-1 (İ) · Lincoln City 0-0 (D) → maç başı 1,4 attı, 1,0 yedi; 2,5 üst 2/5, KG var 3/5.",
-      "Swansea City son 5 maç: Preston 1-1 (İ) · Charlton 1-1 (D) · Bolton 1-2 (İ) · Bristol City 4-2 (D) · Cardiff City 3-0 (İ) → maç başı 2,0 attı, 1,2 yedi; 2,5 üst 3/5, KG var 4/5.",
-      "Gol istatistiği: Wolverhampton maç başı genelde 1,4 attı / 1,0 rakip (son 5), iç sahada 2,6 attı / 0,6 rakip (son 5); Swansea City maç başı genelde 2,0 attı / 1,2 rakip (son 5), dış sahada 1,6 attı / 2,0 rakip (son 5).",
-      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,7 (1,6 + 1,1) → 1,5 üst %76, 2,5 üst %51, 3,5 üst %29.",
-      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %75,2.",
-      "Dış piyasa: Avrupa bahis şirketlerinin ortalama oranı 1,20, Nesine 1,06.",
-      "Dış görüş: Football Analytics %76,6, Avrupa piyasası %78,1.",
-      "Risk: Seçimin yatma ihtimali %23.",
-      "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
-      "Güven: (%78,5 piyasa + %76,2 model) / 2, geçmiş maçlar ve dış görüşler daha düşük olduğu için aşağı çekildi → %77."
-     ],
-     "src": [
-      "Nesine bülteni (26 Ara 16.58)",
-      "iddaa·lab modeli (26 Ara 16.58)",
-      "iddaa.com takım geçmişi (son 20 maç)",
-      "Korner ve kart: arşivde yeterli maç yok",
-      "Dış görüş: Football Analytics",
-      "Dış görüş: Avrupa piyasası",
-      "Kadro: otomatik kontrol edilmedi"
-     ],
-     "form": {
-      "h": {
-       "team": "Wolverhampton",
-       "side": "maç",
-       "last": [
-        {
-         "r": "M",
-         "d": "2026-12-19",
-         "opp": "Norwich City (D)",
-         "ft": "1-3",
-         "ht": "1-1"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-12",
-         "opp": "Millwall (İ)",
-         "ft": "1-1",
-         "ht": "0-0"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-08",
-         "opp": "Queens Park Rangers (D)",
-         "ft": "1-0",
-         "ht": "0-0"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-05",
-         "opp": "Southampton (İ)",
-         "ft": "4-1",
-         "ht": "2-0"
-        },
-        {
-         "r": "B",
-         "d": "2026-11-28",
-         "opp": "Lincoln City (D)",
-         "ft": "0-0",
-         "ht": "0-0"
-        }
-       ]
-      },
-      "a": {
-       "team": "Swansea City",
-       "side": "maç",
-       "last": [
-        {
-         "r": "B",
-         "d": "2026-12-19",
-         "opp": "Preston (İ)",
-         "ft": "1-1",
-         "ht": "1-0"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-12",
-         "opp": "Charlton (D)",
-         "ft": "1-1",
-         "ht": "0-1"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-08",
-         "opp": "Bolton (İ)",
-         "ft": "1-2",
-         "ht": "0-1"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-05",
-         "opp": "Bristol City (D)",
-         "ft": "4-2",
-         "ht": "2-1"
-        },
-        {
-         "r": "G",
-         "d": "2026-11-29",
-         "opp": "Cardiff City (İ)",
-         "ft": "3-0",
-         "ht": "1-0"
-        }
-       ]
-      }
-     },
-     "_b": {
-      "gol": 2.73,
-      "ust": {
-       "gol": {
-        "1,5": 76,
-        "2,5": 51,
-        "3,5": 29
-       }
-      }
-     },
-     "_eksik": null,
-     "_s": [
-      {
-       "xo": "1,20",
-       "xf": null,
-       "dis": {
-        "Football Analytics": 76.6,
-        "Avrupa piyasası": 78.1
-       },
-       "pa": 75.2,
-       "p": "ÇŞ 1-2",
-       "anlam": "maç berabere bitmezse",
-       "o": 1.06,
-       "pm": 78.5,
-       "pl": 76.2,
-       "pr": 77,
-       "mbs": 1,
-       "dn": false
-      },
-      {
-       "xo": "1,13",
-       "xf": null,
-       "dis": {
-        "Football Analytics": 76.8,
-        "Avrupa piyasası": 82.7
-       },
-       "pa": 73.8,
-       "p": "ÇŞ 1-X",
-       "anlam": "deplasman kazanmazsa",
-       "o": 1.129,
-       "pm": 82.7,
-       "pl": 78.5,
-       "pr": 79,
-       "mbs": 1,
-       "dn": true
-      }
-     ],
-     "_uyari": []
-    }
-   ],
-   "id": "d26k5"
-  },
-  {
-   "tur": "sonuc",
-   "name": "Maç Sonucu Kuponu 2",
    "odd": "1,23",
    "conf": 57.8,
    "status": "pending",
@@ -2115,8 +1737,8 @@
       "Güven: (%76,0 piyasa + %78,0 model) / 2 → %77."
      ],
      "src": [
-      "Nesine bülteni (26 Ara 16.58)",
-      "iddaa·lab modeli (26 Ara 16.58)",
+      "Nesine bülteni (26 Ara 17.04)",
+      "iddaa·lab modeli (26 Ara 17.04)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Dış görüş: Football Analytics",
@@ -2297,8 +1919,8 @@
       "Güven: (%75,6 piyasa + %75,2 model) / 2 → %75."
      ],
      "src": [
-      "Nesine bülteni (26 Ara 16.58)",
-      "iddaa·lab modeli (26 Ara 16.58)",
+      "Nesine bülteni (26 Ara 17.04)",
+      "iddaa·lab modeli (26 Ara 17.04)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Dış görüş: Football Analytics",
@@ -2439,6 +2061,381 @@
      "_uyari": []
     }
    ],
+   "id": "d26k5"
+  },
+  {
+   "tur": "sonuc",
+   "name": "Maç Sonucu Kuponu 2",
+   "odd": "1,19",
+   "conf": 57.0,
+   "status": "pending",
+   "note": "",
+   "items": [
+    {
+     "id": "3407266",
+     "code": 3407266,
+     "m": "Cardiff City – Millwall",
+     "l": "İngiltere Championship",
+     "t": "18:00",
+     "mbs": 1,
+     "p": "ÇŞ 1-2",
+     "o": "1,09",
+     "pm": 76.8,
+     "pl": 75.7,
+     "pf": null,
+     "px": null,
+     "xf": null,
+     "xo": "1,23",
+     "dn": false,
+     "pr": 76,
+     "res": "pending",
+     "score": "",
+     "alt": [
+      "ÇŞ 1-X 1,15 (%70)"
+     ],
+     "why": [
+      "Seçim: maç berabere bitmezse tutar, aksi halde yatar.",
+      "Piyasa: Nesine oranı 1,09 → pay ayıklanınca %76,8.",
+      "Son maçlarda bu seçim: Cardiff City 15/20 tutardı, Millwall 14/20 tutardı.",
+      "iddaa·lab modeli: beklenen gol 1,67 – 1,34, bu seçim %75,7.",
+      "En olası skorlar (model): 1-1 (%11), 2-1 (%9), 1-0 (%8), 1-2 (%7).",
+      "Cardiff City son 5 maç: Bristol City 4-1 (D) · Southampton 4-1 (İ) · West Bromwich 1-1 (D) · Lincoln City 3-2 (İ) · Swansea City 0-3 (D) → maç başı 2,4 attı, 1,6 yedi; 2,5 üst 4/5, KG var 4/5.",
+      "Millwall son 5 maç: Charlton 1-1 (İ) · Wolverhampton 1-1 (D) · Sheffield United 2-2 (İ) · Watford 2-1 (D) · Burnley 0-1 (İ) → maç başı 1,2 attı, 1,2 yedi; 2,5 üst 2/5, KG var 4/5.",
+      "Gol istatistiği: Cardiff City maç başı genelde 2,4 attı / 1,6 rakip (son 5), iç sahada 3,0 attı / 2,8 rakip (son 5); Millwall maç başı genelde 1,2 attı / 1,2 rakip (son 5), dış sahada 0,8 attı / 2,0 rakip (son 5).",
+      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,9 (1,7 + 1,2) → 1,5 üst %78, 2,5 üst %55, 3,5 üst %33.",
+      "Aralarındaki son 2 maç istatistiği: Millwall 2-2 Cardiff City · Cardiff City 1-0 Millwall; 2,5 üst 1/2.",
+      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %76,0.",
+      "Dış piyasa: Avrupa bahis şirketlerinin ortalama oranı 1,23, Nesine 1,09.",
+      "Dış görüş: Football Analytics %78,1, Avrupa piyasası %76,0.",
+      "Risk: Seçimin yatma ihtimali %24.",
+      "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
+      "Güven: (%76,8 piyasa + %75,7 model) / 2 → %76."
+     ],
+     "src": [
+      "Nesine bülteni (26 Ara 17.04)",
+      "iddaa·lab modeli (26 Ara 17.04)",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner ve kart: arşivde yeterli maç yok",
+      "Dış görüş: Football Analytics",
+      "Dış görüş: Avrupa piyasası",
+      "Kadro: otomatik kontrol edilmedi"
+     ],
+     "form": {
+      "h": {
+       "team": "Cardiff City",
+       "side": "maç",
+       "last": [
+        {
+         "r": "G",
+         "d": "2026-12-19",
+         "opp": "Bristol City (D)",
+         "ft": "4-1",
+         "ht": "1-1"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-12",
+         "opp": "Southampton (İ)",
+         "ft": "4-1",
+         "ht": "0-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-08",
+         "opp": "West Bromwich (D)",
+         "ft": "1-1",
+         "ht": "0-1"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-05",
+         "opp": "Lincoln City (İ)",
+         "ft": "3-2",
+         "ht": "3-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-11-29",
+         "opp": "Swansea City (D)",
+         "ft": "0-3",
+         "ht": "0-1"
+        }
+       ]
+      },
+      "a": {
+       "team": "Millwall",
+       "side": "maç",
+       "last": [
+        {
+         "r": "B",
+         "d": "2026-12-19",
+         "opp": "Charlton (İ)",
+         "ft": "1-1",
+         "ht": "1-1"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-12",
+         "opp": "Wolverhampton (D)",
+         "ft": "1-1",
+         "ht": "0-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-08",
+         "opp": "Sheffield United (İ)",
+         "ft": "2-2",
+         "ht": "1-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-05",
+         "opp": "Watford (D)",
+         "ft": "2-1",
+         "ht": "0-1"
+        },
+        {
+         "r": "M",
+         "d": "2026-11-28",
+         "opp": "Burnley (İ)",
+         "ft": "0-1",
+         "ht": "0-0"
+        }
+       ]
+      }
+     },
+     "_b": {
+      "gol": 2.88,
+      "ust": {
+       "gol": {
+        "1,5": 78,
+        "2,5": 55,
+        "3,5": 33
+       }
+      }
+     },
+     "_eksik": null,
+     "_s": [
+      {
+       "xo": "1,23",
+       "xf": null,
+       "dis": {
+        "Football Analytics": 78.1,
+        "Avrupa piyasası": 76.0
+       },
+       "pa": 76.0,
+       "p": "ÇŞ 1-2",
+       "anlam": "maç berabere bitmezse",
+       "o": 1.09,
+       "pm": 76.8,
+       "pl": 75.7,
+       "pr": 76,
+       "mbs": 1,
+       "dn": false
+      },
+      {
+       "xo": "1,31",
+       "xf": null,
+       "dis": {
+        "Football Analytics": 63.8,
+        "Avrupa piyasası": 71.1
+       },
+       "pa": 73.5,
+       "p": "ÇŞ 1-X",
+       "anlam": "deplasman kazanmazsa",
+       "o": 1.15,
+       "pm": 72.7,
+       "pl": 69.8,
+       "pr": 70,
+       "mbs": 1,
+       "dn": false
+      }
+     ],
+     "_uyari": []
+    },
+    {
+     "id": "3407270",
+     "code": 3407270,
+     "m": "QPR – Bristol City",
+     "l": "İngiltere Championship",
+     "t": "18:00",
+     "mbs": 1,
+     "p": "ÇŞ 1-2",
+     "o": "1,09",
+     "pm": 76.7,
+     "pl": 73.9,
+     "pf": null,
+     "px": null,
+     "xf": null,
+     "xo": "1,22",
+     "dn": false,
+     "pr": 75,
+     "res": "pending",
+     "score": "",
+     "alt": [
+      "ÇŞ 1-X 1,16 (Nesine yok) (%75)"
+     ],
+     "why": [
+      "Seçim: maç berabere bitmezse tutar, aksi halde yatar.",
+      "Piyasa: Nesine oranı 1,09 → pay ayıklanınca %76,7.",
+      "Son maçlarda bu seçim: QPR 13/20 tutardı, Bristol City 17/20 tutardı.",
+      "iddaa·lab modeli: beklenen gol 1,50 – 1,16, bu seçim %73,9.",
+      "En olası skorlar (model): 1-1 (%12), 1-0 (%10), 2-1 (%9), 0-1 (%8).",
+      "QPR son 5 maç: Wrexham 1-2 (D) · Watford 3-2 (İ) · Wolverhampton 0-1 (İ) · Stoke City 0-1 (D) · Sheffield United 1-1 (İ) → maç başı 1,0 attı, 1,4 yedi; 2,5 üst 2/5, KG var 3/5.",
+      "Bristol City son 5 maç: Cardiff City 1-4 (İ) · West Ham 0-2 (D) · Derby County 0-3 (D) · Swansea City 2-4 (İ) · West Bromwich 0-1 (D) → maç başı 0,6 attı, 2,8 yedi; 2,5 üst 3/5, KG var 2/5.",
+      "Gol istatistiği: QPR maç başı genelde 1,0 attı / 1,4 rakip (son 5), iç sahada 1,4 attı / 1,2 rakip (son 5); Bristol City maç başı genelde 0,6 attı / 2,8 rakip (son 5), dış sahada 0,6 attı / 2,0 rakip (son 5).",
+      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,6 (1,6 + 1,0) → 1,5 üst %73, 2,5 üst %48, 3,5 üst %26.",
+      "Aralarındaki son 4 maç istatistiği: QPR 0-0 Bristol City · Bristol City 1-2 QPR · QPR 1-1 Bristol City · Bristol City 1-1 QPR; 2,5 üst 1/4.",
+      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %74,6.",
+      "Dış piyasa: Avrupa bahis şirketlerinin ortalama oranı 1,22, Nesine 1,09.",
+      "Dış görüş: Football Analytics %75,4, Avrupa piyasası %76,4.",
+      "Risk: Seçimin yatma ihtimali %25.",
+      "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
+      "Güven: (%76,7 piyasa + %73,9 model) / 2 → %75."
+     ],
+     "src": [
+      "Nesine bülteni (26 Ara 17.04)",
+      "iddaa·lab modeli (26 Ara 17.04)",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner ve kart: arşivde yeterli maç yok",
+      "Dış görüş: Football Analytics",
+      "Dış görüş: Avrupa piyasası",
+      "Kadro: otomatik kontrol edilmedi"
+     ],
+     "form": {
+      "h": {
+       "team": "QPR",
+       "side": "maç",
+       "last": [
+        {
+         "r": "M",
+         "d": "2026-12-19",
+         "opp": "Wrexham (D)",
+         "ft": "1-2",
+         "ht": "0-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-12",
+         "opp": "Watford (İ)",
+         "ft": "3-2",
+         "ht": "2-1"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-08",
+         "opp": "Wolverhampton (İ)",
+         "ft": "0-1",
+         "ht": "0-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-05",
+         "opp": "Stoke City (D)",
+         "ft": "0-1",
+         "ht": "0-1"
+        },
+        {
+         "r": "B",
+         "d": "2026-11-28",
+         "opp": "Sheffield United (İ)",
+         "ft": "1-1",
+         "ht": "0-1"
+        }
+       ]
+      },
+      "a": {
+       "team": "Bristol City",
+       "side": "maç",
+       "last": [
+        {
+         "r": "M",
+         "d": "2026-12-19",
+         "opp": "Cardiff City (İ)",
+         "ft": "1-4",
+         "ht": "1-1"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-12",
+         "opp": "West Ham (D)",
+         "ft": "0-2",
+         "ht": "0-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-09",
+         "opp": "Derby County (D)",
+         "ft": "0-3",
+         "ht": "0-1"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-05",
+         "opp": "Swansea City (İ)",
+         "ft": "2-4",
+         "ht": "1-2"
+        },
+        {
+         "r": "M",
+         "d": "2026-11-28",
+         "opp": "West Bromwich (D)",
+         "ft": "0-1",
+         "ht": "0-0"
+        }
+       ]
+      }
+     },
+     "_b": {
+      "gol": 2.58,
+      "ust": {
+       "gol": {
+        "1,5": 73,
+        "2,5": 48,
+        "3,5": 26
+       }
+      }
+     },
+     "_eksik": null,
+     "_s": [
+      {
+       "xo": "1,22",
+       "xf": null,
+       "dis": {
+        "Football Analytics": 75.4,
+        "Avrupa piyasası": 76.4
+       },
+       "pa": 74.6,
+       "p": "ÇŞ 1-2",
+       "anlam": "maç berabere bitmezse",
+       "o": 1.09,
+       "pm": 76.7,
+       "pl": 73.9,
+       "pr": 75,
+       "mbs": 1,
+       "dn": false
+      },
+      {
+       "xo": "1,16",
+       "xf": null,
+       "dis": {
+        "Football Analytics": 74.1,
+        "Avrupa piyasası": 80.8
+       },
+       "pa": 75.2,
+       "p": "ÇŞ 1-X",
+       "anlam": "deplasman kazanmazsa",
+       "o": 1.156,
+       "pm": 80.8,
+       "pl": 71.0,
+       "pr": 75,
+       "mbs": 1,
+       "dn": true
+      }
+     ],
+     "_uyari": []
+    }
+   ],
    "id": "d26k6"
   }
  ],
@@ -2471,7 +2468,7 @@
      "score": "",
      "alt": [],
      "src": [
-      "Nesine basket bülteni (26 Ara 16.58)",
+      "Nesine basket bülteni (26 Ara 17.04)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Sakatlık listesi: kontrol edilmedi"
      ],
@@ -2543,8 +2540,8 @@
       "Güven: (%27,5 piyasa + %35,5 model) / 2 → %31."
      ],
      "src": [
-      "Nesine bülteni (26 Ara 16.58)",
-      "iddaa·lab modeli (26 Ara 16.58)",
+      "Nesine bülteni (26 Ara 17.04)",
+      "iddaa·lab modeli (26 Ara 17.04)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Dış görüş: Avrupa piyasası",
@@ -2816,8 +2813,8 @@
       "Güven: yaklaşık %40, yalnızca Nesine oranından."
      ],
      "src": [
-      "Nesine bülteni (26 Ara 16.58)",
-      "iddaa·lab modeli (26 Ara 16.58)",
+      "Nesine bülteni (26 Ara 17.04)",
+      "iddaa·lab modeli (26 Ara 17.04)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
       "Kadro: otomatik kontrol edilmedi"
@@ -3350,8 +3347,8 @@
       "Güven: (%40,3 piyasa + %38,0 model) / 2 → %39."
      ],
      "src": [
-      "Nesine bülteni (26 Ara 16.58)",
-      "iddaa·lab modeli (26 Ara 16.58)",
+      "Nesine bülteni (26 Ara 17.04)",
+      "iddaa·lab modeli (26 Ara 17.04)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Dış görüş: Football Analytics",
@@ -3894,8 +3891,8 @@
     "Güven: (%83,3 piyasa + %84,6 model) / 2, geçmiş maçlar ve dış görüşler daha düşük olduğu için aşağı çekildi → %82."
    ],
    "src": [
-    "Nesine bülteni (26 Ara 16.58)",
-    "iddaa·lab modeli (26 Ara 16.58)",
+    "Nesine bülteni (26 Ara 17.04)",
+    "iddaa·lab modeli (26 Ara 17.04)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
     "Dış görüş: Avrupa piyasası",
@@ -4073,8 +4070,8 @@
     "Güven: (%81,8 piyasa + %81,1 model) / 2 → %80."
    ],
    "src": [
-    "Nesine bülteni (26 Ara 16.58)",
-    "iddaa·lab modeli (26 Ara 16.58)",
+    "Nesine bülteni (26 Ara 17.04)",
+    "iddaa·lab modeli (26 Ara 17.04)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
     "Dış görüş: Avrupa piyasası",
@@ -4253,8 +4250,8 @@
     "Güven: (%74,5 piyasa + %75,1 model) / 2 → %74."
    ],
    "src": [
-    "Nesine bülteni (26 Ara 16.58)",
-    "iddaa·lab modeli (26 Ara 16.58)",
+    "Nesine bülteni (26 Ara 17.04)",
+    "iddaa·lab modeli (26 Ara 17.04)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
     "Dış görüş: Avrupa piyasası",
@@ -4391,19 +4388,19 @@
    "tur": "gol"
   },
   {
-   "id": "3407275",
-   "code": 3407275,
-   "m": "Portsmouth – Watford",
+   "id": "3407274",
+   "code": 3407274,
+   "m": "Preston – Derby County",
    "l": "İngiltere Championship",
    "t": "18:00",
    "mbs": 1,
    "p": "1,5 Üst",
    "o": "1,17",
-   "pm": 71.0,
-   "pl": 70.8,
+   "pm": 70.8,
+   "pl": 69.9,
    "pf": null,
    "px": null,
-   "xf": "1,39",
+   "xf": "1,37",
    "xo": null,
    "dn": false,
    "pr": 70,
@@ -4412,24 +4409,24 @@
    "alt": [],
    "why": [
     "Seçim: maçta en az 2 gol olursa tutar, aksi halde yatar.",
-    "Piyasa: Nesine oranı 1,17 → pay ayıklanınca %71,0.",
-    "Son maçlarda bu seçim: Portsmouth 11/20 tutardı, Watford 13/20 tutardı.",
-    "iddaa·lab modeli: beklenen gol 1,38 – 1,10, bu seçim %70,8.",
-    "En olası skorlar (model): 1-1 (%13), 1-0 (%12), 0-1 (%9), 2-1 (%9).",
-    "Portsmouth son 5 maç: Middlesbrough 0-1 (D) · Birmingham 0-1 (İ) · Preston 1-0 (D) · West Bromwich 0-2 (İ) · Wrexham 0-1 (D) → maç başı 0,2 attı, 1,0 yedi; 2,5 üst 0/5, KG var 0/5.",
-    "Watford son 5 maç: Bolton 3-2 (İ) · Queens Park Rangers 2-3 (D) · Birmingham 3-3 (D) · Millwall 1-2 (İ) · Derby County 0-0 (D) → maç başı 1,8 attı, 2,0 yedi; 2,5 üst 4/5, KG var 4/5.",
-    "Gol istatistiği: Portsmouth maç başı genelde 0,2 attı / 1,0 rakip (son 5), iç sahada 1,0 attı / 1,2 rakip (son 5); Watford maç başı genelde 1,8 attı / 2,0 rakip (son 5), dış sahada 1,4 attı / 2,6 rakip (son 5).",
-    "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,6 (1,6 + 1,0) → 1,5 üst %73, 2,5 üst %47, 3,5 üst %26.",
-    "Aralarındaki son 4 maç istatistiği: Watford 1-1 Portsmouth · Portsmouth 2-2 Watford · Portsmouth 1-0 Watford · Watford 2-1 Portsmouth; 2,5 üst 2/4.",
-    "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %72,7.",
-    "Dış görüş: Football Analytics %70,3, Avrupa piyasası %72,0.",
+    "Piyasa: Nesine oranı 1,17 → pay ayıklanınca %70,8.",
+    "Son maçlarda bu seçim: Preston 15/20 tutardı, Derby County 16/20 tutardı.",
+    "iddaa·lab modeli: beklenen gol 1,26 – 1,17, bu seçim %69,9.",
+    "En olası skorlar (model): 1-1 (%13), 1-0 (%11), 0-1 (%10), 0-0 (%9).",
+    "Preston son 5 maç: Swansea City 1-1 (D) · Middlesbrough 1-3 (İ) · Portsmouth 0-1 (İ) · Burnley 1-1 (D) · Norwich City 1-1 (İ) → maç başı 0,8 attı, 1,4 yedi; 2,5 üst 1/5, KG var 4/5.",
+    "Derby County son 5 maç: Lincoln City 1-1 (İ) · Blackburn Rovers 1-0 (D) · Bristol City 3-0 (İ) · Middlesbrough 1-1 (D) · Watford 0-0 (İ) → maç başı 1,2 attı, 0,4 yedi; 2,5 üst 1/5, KG var 2/5.",
+    "Gol istatistiği: Preston maç başı genelde 0,8 attı / 1,4 rakip (son 5), iç sahada 1,0 attı / 1,6 rakip (son 5); Derby County maç başı genelde 1,2 attı / 0,4 rakip (son 5), dış sahada 0,6 attı / 2,0 rakip (son 5).",
+    "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,5 (1,3 + 1,2) → 1,5 üst %72, 2,5 üst %46, 3,5 üst %25.",
+    "Aralarındaki son 4 maç istatistiği: Preston 0-1 Derby County · Derby County 0-1 Preston · Derby County 2-0 Preston · Preston 1-1 Derby County; 2,5 üst 0/4.",
+    "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %71,7.",
+    "Dış görüş: Football Analytics %77,6, Avrupa piyasası %72,8.",
     "Risk: Seçimin yatma ihtimali %30.",
     "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
-    "Güven: (%71,0 piyasa + %70,8 model) / 2 → %70."
+    "Güven: (%70,8 piyasa + %69,9 model) / 2 → %70."
    ],
    "src": [
-    "Nesine bülteni (26 Ara 16.58)",
-    "iddaa·lab modeli (26 Ara 16.58)",
+    "Nesine bülteni (26 Ara 17.04)",
+    "iddaa·lab modeli (26 Ara 17.04)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner ve kart: arşivde yeterli maç yok",
     "Dış görüş: Football Analytics",
@@ -4438,82 +4435,82 @@
    ],
    "form": {
     "h": {
-     "team": "Portsmouth",
+     "team": "Preston",
      "side": "maç",
      "last": [
       {
-       "r": "M",
+       "r": "B",
        "d": "2026-12-19",
-       "opp": "Middlesbrough (D)",
-       "ft": "0-1",
-       "ht": "0-0"
+       "opp": "Swansea City (D)",
+       "ft": "1-1",
+       "ht": "0-1"
       },
       {
        "r": "M",
        "d": "2026-12-12",
-       "opp": "Birmingham (İ)",
+       "opp": "Middlesbrough (İ)",
+       "ft": "1-3",
+       "ht": "0-1"
+      },
+      {
+       "r": "M",
+       "d": "2026-12-09",
+       "opp": "Portsmouth (İ)",
        "ft": "0-1",
+       "ht": "0-0"
+      },
+      {
+       "r": "B",
+       "d": "2026-12-06",
+       "opp": "Burnley (D)",
+       "ft": "1-1",
+       "ht": "0-1"
+      },
+      {
+       "r": "B",
+       "d": "2026-11-28",
+       "opp": "Norwich City (İ)",
+       "ft": "1-1",
+       "ht": "0-0"
+      }
+     ]
+    },
+    "a": {
+     "team": "Derby County",
+     "side": "maç",
+     "last": [
+      {
+       "r": "B",
+       "d": "2026-12-19",
+       "opp": "Lincoln City (İ)",
+       "ft": "1-1",
+       "ht": "0-0"
+      },
+      {
+       "r": "G",
+       "d": "2026-12-12",
+       "opp": "Blackburn Rovers (D)",
+       "ft": "1-0",
        "ht": "0-0"
       },
       {
        "r": "G",
        "d": "2026-12-09",
-       "opp": "Preston (D)",
-       "ft": "1-0",
-       "ht": "0-0"
-      },
-      {
-       "r": "M",
-       "d": "2026-12-05",
-       "opp": "West Bromwich (İ)",
-       "ft": "0-2",
-       "ht": "0-1"
-      },
-      {
-       "r": "M",
-       "d": "2026-11-28",
-       "opp": "Wrexham (D)",
-       "ft": "0-1",
-       "ht": "0-1"
-      }
-     ]
-    },
-    "a": {
-     "team": "Watford",
-     "side": "maç",
-     "last": [
-      {
-       "r": "G",
-       "d": "2026-12-19",
-       "opp": "Bolton (İ)",
-       "ft": "3-2",
-       "ht": "3-1"
-      },
-      {
-       "r": "M",
-       "d": "2026-12-12",
-       "opp": "Queens Park Rangers (D)",
-       "ft": "2-3",
-       "ht": "1-2"
+       "opp": "Bristol City (İ)",
+       "ft": "3-0",
+       "ht": "1-0"
       },
       {
        "r": "B",
-       "d": "2026-12-08",
-       "opp": "Birmingham (D)",
-       "ft": "3-3",
-       "ht": "0-2"
-      },
-      {
-       "r": "M",
        "d": "2026-12-05",
-       "opp": "Millwall (İ)",
-       "ft": "1-2",
+       "opp": "Middlesbrough (D)",
+       "ft": "1-1",
        "ht": "1-0"
       },
       {
        "r": "B",
        "d": "2026-11-28",
-       "opp": "Derby County (D)",
+       "opp": "Watford (İ)",
        "ft": "0-0",
        "ht": "0-0"
       }
@@ -4521,12 +4518,12 @@
     }
    },
    "_b": {
-    "gol": 2.57,
+    "gol": 2.52,
     "ust": {
      "gol": {
-      "1,5": 73,
-      "2,5": 47,
-      "3,5": 26
+      "1,5": 72,
+      "2,5": 46,
+      "3,5": 25
      }
     }
    },
@@ -4534,17 +4531,17 @@
    "_s": [
     {
      "xo": null,
-     "xf": "1,39",
+     "xf": "1,37",
      "dis": {
-      "Football Analytics": 70.3,
-      "Avrupa piyasası": 72.0
+      "Football Analytics": 77.6,
+      "Avrupa piyasası": 72.8
      },
-     "pa": 72.7,
+     "pa": 71.7,
      "p": "1,5 Üst",
      "anlam": "maçta en az 2 gol olursa",
      "o": 1.17,
-     "pm": 71.0,
-     "pl": 70.8,
+     "pm": 70.8,
+     "pl": 69.9,
      "pr": 70,
      "mbs": 1,
      "dn": false
@@ -4554,219 +4551,6 @@
     "güven %75 altında"
    ],
    "tur": "gol"
-  },
-  {
-   "id": "3407306",
-   "code": 3407306,
-   "m": "Tottenham – Bournemouth",
-   "l": "İngiltere Premier Lig",
-   "t": "18:00",
-   "mbs": 1,
-   "p": "Korner 13,5 Alt",
-   "o": "1,14",
-   "pm": 79.1,
-   "pl": null,
-   "pf": null,
-   "px": null,
-   "xf": null,
-   "xo": "1,14",
-   "dn": true,
-   "pr": 78,
-   "res": "pending",
-   "score": "",
-   "alt": [
-    "Korner 14,5 Alt 1,07 (Nesine yok) (%83)",
-    "Korner 7,5 Üst 1,14 (Nesine yok) (%77)"
-   ],
-   "why": [
-    "Seçim: maçta toplam en fazla 13 korner olursa tutar, aksi halde yatar.",
-    "Piyasa: Nesine bu seçime oran vermiyor. Avrupa bahis şirketlerinin ortalama oranı 1,14 → pay ayıklanınca %79,1.",
-    "Son maçlarda bu seçim: Tottenham 12/16 tutardı, Bournemouth 14/17 tutardı.",
-    "Korner beklentisi: Tottenham 5,8, Bournemouth 4,3, maç geneli 10,1, ilk yarı 4,8.",
-    "Tottenham son 5 maç: Liverpool 1-2 (D) · Hull City 0-2 (D) · Arsenal 1-1 (İ) · Fulham 1-1 (İ) · Sunderland 2-0 (D) → maç başı 1,0 attı, 1,2 yedi; 2,5 üst 1/5, KG var 3/5.",
-    "Bournemouth son 5 maç: Coventry 1-1 (İ) · Liverpool 2-4 (D) · Arsenal 1-4 (D) · FC Viktoria Plzen 2-3 (İ) · Hull City 0-2 (İ) → maç başı 1,2 attı, 2,8 yedi; 2,5 üst 3/5, KG var 4/5.",
-    "Gol istatistiği: Tottenham maç başı genelde 1,0 attı / 1,2 rakip (son 5), iç sahada 1,8 attı / 0,6 rakip (son 5); Bournemouth maç başı genelde 1,2 attı / 2,8 rakip (son 5), dış sahada 1,8 attı / 2,2 rakip (son 5).",
-    "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,9 (1,5 + 1,4) → 1,5 üst %79, 2,5 üst %56, 3,5 üst %34.",
-    "Korner istatistiği: Tottenham maç başı genelde 6,0 kullandı / 3,4 rakip (son 5), iç sahada 7,8 kullandı / 2,8 rakip (son 5); Bournemouth maç başı genelde 8,0 kullandı / 4,0 rakip (son 5), dış sahada 5,0 kullandı / 3,6 rakip (son 5).",
-    "Korner birleşik: beklenen toplam 10,1 (5,8 + 4,3) → 7,5 üst %77, 8,5 üst %66, 9,5 üst %54, 10,5 üst %43.",
-    "Sarı kart istatistiği: Tottenham maç başı genelde 2,2 gördü / 2,6 rakip (son 5), iç sahada 1,8 gördü / 1,6 rakip (son 5); Bournemouth maç başı genelde 1,2 gördü / 1,6 rakip (son 5), dış sahada 2,2 gördü / 2,2 rakip (son 5).",
-    "Sarı kart birleşik: beklenen toplam 3,9 (1,9 + 1,9) → 3,5 üst %54, 4,5 üst %34.",
-    "Aralarındaki son 4 maç istatistiği: Bournemouth 3-2 Tottenham · Tottenham 0-1 Bournemouth · Tottenham 2-2 Bournemouth · Bournemouth 1-0 Tottenham; 2,5 üst 2/4.",
-    "Geçmiş maç istatistiği: iki takımın birleşik korner beklentisine göre bu seçim %83,6.",
-    "Dış görüş: Avrupa piyasası %79,1.",
-    "Risk: Seçimin yatma ihtimali %22.",
-    "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
-    "Güven: %79,1 piyasa − 1 puan (model yok) → %78."
-   ],
-   "src": [
-    "Nesine bülteni (26 Ara 16.58)",
-    "iddaa·lab modeli (26 Ara 16.58)",
-    "iddaa.com takım geçmişi (son 20 maç)",
-    "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
-    "Dış görüş: Avrupa piyasası",
-    "Kadro: otomatik kontrol edilmedi"
-   ],
-   "form": {
-    "h": {
-     "team": "Tottenham",
-     "side": "maç",
-     "last": [
-      {
-       "r": "M",
-       "d": "2026-12-19",
-       "opp": "Liverpool (D)",
-       "ft": "1-2",
-       "ht": "0-1"
-      },
-      {
-       "r": "M",
-       "d": "2026-12-14",
-       "opp": "Hull City (D)",
-       "ft": "0-2",
-       "ht": "0-2"
-      },
-      {
-       "r": "B",
-       "d": "2026-12-06",
-       "opp": "Arsenal (İ)",
-       "ft": "1-1",
-       "ht": "1-0"
-      },
-      {
-       "r": "B",
-       "d": "2026-12-03",
-       "opp": "Fulham (İ)",
-       "ft": "1-1",
-       "ht": "0-1"
-      },
-      {
-       "r": "G",
-       "d": "2026-11-29",
-       "opp": "Sunderland (D)",
-       "ft": "2-0",
-       "ht": "1-0"
-      }
-     ]
-    },
-    "a": {
-     "team": "Bournemouth",
-     "side": "maç",
-     "last": [
-      {
-       "r": "B",
-       "d": "2026-12-19",
-       "opp": "Coventry (İ)",
-       "ft": "1-1",
-       "ht": "1-0"
-      },
-      {
-       "r": "M",
-       "d": "2026-12-16",
-       "opp": "Liverpool (D)",
-       "ft": "2-4",
-       "ht": "0-2"
-      },
-      {
-       "r": "M",
-       "d": "2026-12-13",
-       "opp": "Arsenal (D)",
-       "ft": "1-4",
-       "ht": "1-1"
-      },
-      {
-       "r": "M",
-       "d": "2026-12-10",
-       "opp": "FC Viktoria Plzen (İ)",
-       "ft": "2-3",
-       "ht": "2-1"
-      },
-      {
-       "r": "M",
-       "d": "2026-12-05",
-       "opp": "Hull City (İ)",
-       "ft": "0-2",
-       "ht": "0-1"
-      }
-     ]
-    }
-   },
-   "_b": {
-    "gol": 2.92,
-    "korner": 10.12,
-    "sari": 3.85,
-    "ust": {
-     "gol": {
-      "1,5": 79,
-      "2,5": 56,
-      "3,5": 34
-     },
-     "korner": {
-      "7,5": 77,
-      "8,5": 66,
-      "9,5": 54,
-      "10,5": 43
-     },
-     "sari": {
-      "3,5": 54,
-      "4,5": 34
-     }
-    }
-   },
-   "_eksik": null,
-   "_s": [
-    {
-     "xo": "1,14",
-     "xf": null,
-     "dis": {
-      "Avrupa piyasası": 79.1
-     },
-     "pa": 83.6,
-     "p": "Korner 13,5 Alt",
-     "anlam": "maçta toplam en fazla 13 korner olursa",
-     "o": 1.14,
-     "pm": 79.1,
-     "pl": null,
-     "pr": 78,
-     "mbs": 1,
-     "dn": true
-    },
-    {
-     "xo": "1,07",
-     "xf": null,
-     "dis": {
-      "Avrupa piyasası": 84.7
-     },
-     "pa": 89.1,
-     "p": "Korner 14,5 Alt",
-     "anlam": "maçta toplam en fazla 14 korner olursa",
-     "o": 1.07,
-     "pm": 84.7,
-     "pl": null,
-     "pr": 83,
-     "mbs": 1,
-     "dn": true
-    },
-    {
-     "xo": "1,14",
-     "xf": null,
-     "dis": {
-      "Avrupa piyasası": 79.1
-     },
-     "pa": 76.5,
-     "p": "Korner 7,5 Üst",
-     "anlam": "maçta toplam en az 8 korner olursa",
-     "o": 1.14,
-     "pm": 79.1,
-     "pl": null,
-     "pr": 77,
-     "mbs": 1,
-     "dn": true
-    }
-   ],
-   "_uyari": [
-    "Nesine'de yok, dış oran"
-   ],
-   "tur": "korner"
   },
   {
    "id": "3407305",
@@ -4813,8 +4597,8 @@
     "Güven: %83,3 piyasa − 1 puan (model yok) → %82."
    ],
    "src": [
-    "Nesine bülteni (26 Ara 16.58)",
-    "iddaa·lab modeli (26 Ara 16.58)",
+    "Nesine bülteni (26 Ara 17.04)",
+    "iddaa·lab modeli (26 Ara 17.04)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
     "Dış görüş: Avrupa piyasası",
@@ -5043,8 +4827,8 @@
     "Güven: %77,1 piyasa − 1 puan (model yok) → %76."
    ],
    "src": [
-    "Nesine bülteni (26 Ara 16.58)",
-    "iddaa·lab modeli (26 Ara 16.58)",
+    "Nesine bülteni (26 Ara 17.04)",
+    "iddaa·lab modeli (26 Ara 17.04)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
     "Dış görüş: Avrupa piyasası",
@@ -5273,8 +5057,8 @@
     "Güven: %76,6 piyasa − 1 puan (model yok) → %75."
    ],
    "src": [
-    "Nesine bülteni (26 Ara 16.58)",
-    "iddaa·lab modeli (26 Ara 16.58)",
+    "Nesine bülteni (26 Ara 17.04)",
+    "iddaa·lab modeli (26 Ara 17.04)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
     "Dış görüş: Avrupa piyasası",
@@ -5459,6 +5243,418 @@
    "tur": "korner"
   },
   {
+   "id": "3407166",
+   "code": 3407166,
+   "m": "Kilmarnock – Rangers",
+   "l": "İskoçya Premiership",
+   "t": "20:45",
+   "mbs": 1,
+   "p": "Korner 7,5 Üst",
+   "o": "1,10",
+   "pm": 80.8,
+   "pl": null,
+   "pf": null,
+   "px": null,
+   "xf": null,
+   "xo": "1,10",
+   "dn": true,
+   "pr": 79,
+   "res": "pending",
+   "score": "",
+   "alt": [
+    "Korner 14,5 Alt 1,10 (Nesine yok) (%78)",
+    "Korner 13,5 Alt 1,20 (Nesine yok) (%73)",
+    "Korner 8,5 Üst 1,23 (Nesine yok) (%71)"
+   ],
+   "why": [
+    "Seçim: maçta toplam en az 8 korner olursa tutar, aksi halde yatar.",
+    "Piyasa: Nesine bu seçime oran vermiyor. Avrupa bahis şirketlerinin ortalama oranı 1,10 → pay ayıklanınca %80,8.",
+    "Son maçlarda bu seçim: Kilmarnock 17/19 tutardı, Rangers 16/18 tutardı.",
+    "Korner beklentisi: Kilmarnock 5,3, Rangers 5,7, maç geneli 11,0, ilk yarı 5,2.",
+    "Kilmarnock son 5 maç: Dundee Utd 0-1 (D) · Dundee 3-1 (İ) · Motherwell 1-0 (D) · Hibernian 1-2 (İ) · St Mirren 4-1 (D) → maç başı 1,8 attı, 1,0 yedi; 2,5 üst 3/5, KG var 3/5.",
+    "Rangers son 5 maç: Hearts 4-1 (İ) · Hibernian 3-1 (D) · Hibernian 2-1 (D) · Dundee Utd 3-0 (İ) · Falkirk 2-1 (İ) → maç başı 2,8 attı, 0,8 yedi; 2,5 üst 5/5, KG var 4/5.",
+    "Gol istatistiği: Kilmarnock maç başı genelde 1,8 attı / 1,0 rakip (son 5), iç sahada 2,2 attı / 2,2 rakip (son 5); Rangers maç başı genelde 2,8 attı / 0,8 rakip (son 5), dış sahada 2,2 attı / 1,0 rakip (son 5).",
+    "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 3,0 (1,0 + 2,0) → 1,5 üst %80, 2,5 üst %58, 3,5 üst %36.",
+    "Korner istatistiği: Kilmarnock maç başı genelde 3,2 kullandı / 4,6 rakip (son 5), iç sahada 7,0 kullandı / 2,8 rakip (son 5); Rangers maç başı genelde 6,0 kullandı / 3,4 rakip (son 5), dış sahada 6,6 kullandı / 4,8 rakip (son 5).",
+    "Korner birleşik: beklenen toplam 11,0 (5,3 + 5,7) → 7,5 üst %83, 8,5 üst %75, 9,5 üst %64, 10,5 üst %53.",
+    "Sarı kart istatistiği: Kilmarnock maç başı genelde 1,6 gördü / 1,6 rakip (son 5), iç sahada 1,8 gördü / 0,8 rakip (son 5); Rangers maç başı genelde 1,8 gördü / 3,8 rakip (son 5), dış sahada 2,0 gördü / 2,4 rakip (son 5).",
+    "Sarı kart birleşik: beklenen toplam 4,0 (2,4 + 1,6) → 3,5 üst %56, 4,5 üst %36.",
+    "Aralarındaki son 5 maç istatistiği: Rangers 3-1 Kilmarnock · Rangers 5-1 Kilmarnock · Kilmarnock 0-3 Rangers · Rangers 3-1 Kilmarnock · Kilmarnock 2-4 Rangers; 2,5 üst 5/5.",
+    "Geçmiş maç istatistiği: iki takımın birleşik korner beklentisine göre bu seçim %83,5.",
+    "Dış görüş: Avrupa piyasası %80,8.",
+    "Risk: Seçimin yatma ihtimali %21.",
+    "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
+    "Güven: %80,8 piyasa − 1 puan (model yok) → %79."
+   ],
+   "src": [
+    "Nesine bülteni (26 Ara 17.04)",
+    "iddaa·lab modeli (26 Ara 17.04)",
+    "iddaa.com takım geçmişi (son 20 maç)",
+    "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
+    "Dış görüş: Avrupa piyasası",
+    "Kadro: otomatik kontrol edilmedi"
+   ],
+   "form": {
+    "h": {
+     "team": "Kilmarnock",
+     "side": "maç",
+     "last": [
+      {
+       "r": "M",
+       "d": "2026-12-19",
+       "opp": "Dundee Utd (D)",
+       "ft": "0-1",
+       "ht": "0-0"
+      },
+      {
+       "r": "G",
+       "d": "2026-12-12",
+       "opp": "Dundee (İ)",
+       "ft": "3-1",
+       "ht": "0-1"
+      },
+      {
+       "r": "G",
+       "d": "2026-12-05",
+       "opp": "Motherwell (D)",
+       "ft": "1-0",
+       "ht": "1-0"
+      },
+      {
+       "r": "M",
+       "d": "2026-12-02",
+       "opp": "Hibernian (İ)",
+       "ft": "1-2",
+       "ht": "0-0"
+      },
+      {
+       "r": "G",
+       "d": "2026-11-28",
+       "opp": "St Mirren (D)",
+       "ft": "4-1",
+       "ht": "1-1"
+      }
+     ]
+    },
+    "a": {
+     "team": "Rangers",
+     "side": "maç",
+     "last": [
+      {
+       "r": "G",
+       "d": "2026-12-20",
+       "opp": "Hearts (İ)",
+       "ft": "4-1",
+       "ht": "2-0"
+      },
+      {
+       "r": "G",
+       "d": "2026-12-13",
+       "opp": "Hibernian (D)",
+       "ft": "3-1",
+       "ht": "1-1"
+      },
+      {
+       "r": "G",
+       "d": "2026-12-07",
+       "opp": "Hibernian (D)",
+       "ft": "2-1",
+       "ht": "1-0"
+      },
+      {
+       "r": "G",
+       "d": "2026-12-02",
+       "opp": "Dundee Utd (İ)",
+       "ft": "3-0",
+       "ht": "1-0"
+      },
+      {
+       "r": "G",
+       "d": "2026-11-28",
+       "opp": "Falkirk (İ)",
+       "ft": "2-1",
+       "ht": "0-1"
+      }
+     ]
+    }
+   },
+   "_b": {
+    "gol": 3.02,
+    "korner": 11.03,
+    "sari": 3.95,
+    "ust": {
+     "gol": {
+      "1,5": 80,
+      "2,5": 58,
+      "3,5": 36
+     },
+     "korner": {
+      "7,5": 83,
+      "8,5": 75,
+      "9,5": 64,
+      "10,5": 53
+     },
+     "sari": {
+      "3,5": 56,
+      "4,5": 36
+     }
+    }
+   },
+   "_eksik": null,
+   "_s": [
+    {
+     "xo": "1,10",
+     "xf": null,
+     "dis": {
+      "Avrupa piyasası": 80.8
+     },
+     "pa": 83.5,
+     "p": "Korner 7,5 Üst",
+     "anlam": "maçta toplam en az 8 korner olursa",
+     "o": 1.105,
+     "pm": 80.8,
+     "pl": null,
+     "pr": 79,
+     "mbs": 1,
+     "dn": true
+    },
+    {
+     "xo": "1,10",
+     "xf": null,
+     "dis": {
+      "Avrupa piyasası": 79.9
+     },
+     "pa": 83.3,
+     "p": "Korner 14,5 Alt",
+     "anlam": "maçta toplam en fazla 14 korner olursa",
+     "o": 1.1,
+     "pm": 79.9,
+     "pl": null,
+     "pr": 78,
+     "mbs": 1,
+     "dn": true
+    },
+    {
+     "xo": "1,20",
+     "xf": null,
+     "dis": {
+      "Avrupa piyasası": 74.8
+     },
+     "pa": 76.3,
+     "p": "Korner 13,5 Alt",
+     "anlam": "maçta toplam en fazla 13 korner olursa",
+     "o": 1.195,
+     "pm": 74.8,
+     "pl": null,
+     "pr": 73,
+     "mbs": 1,
+     "dn": true
+    },
+    {
+     "xo": "1,23",
+     "xf": null,
+     "dis": {
+      "Avrupa piyasası": 72.9
+     },
+     "pa": 74.6,
+     "p": "Korner 8,5 Üst",
+     "anlam": "maçta toplam en az 9 korner olursa",
+     "o": 1.225,
+     "pm": 72.9,
+     "pl": null,
+     "pr": 71,
+     "mbs": 1,
+     "dn": true
+    }
+   ],
+   "_uyari": [
+    "Nesine'de yok, dış oran"
+   ],
+   "tur": "korner"
+  },
+  {
+   "id": "3407276",
+   "code": 3407276,
+   "m": "Wolverhampton – Swansea City",
+   "l": "İngiltere Championship",
+   "t": "18:00",
+   "mbs": 1,
+   "p": "ÇŞ 1-2",
+   "o": "1,06",
+   "pm": 78.5,
+   "pl": 76.2,
+   "pf": null,
+   "px": null,
+   "xf": null,
+   "xo": "1,20",
+   "dn": false,
+   "pr": 77,
+   "res": "pending",
+   "score": "",
+   "alt": [
+    "ÇŞ 1-X 1,13 (Nesine yok) (%79)"
+   ],
+   "why": [
+    "Seçim: maç berabere bitmezse tutar, aksi halde yatar.",
+    "Piyasa: Nesine oranı 1,06 → pay ayıklanınca %78,5.",
+    "Son maçlarda bu seçim: Wolverhampton 15/20 tutardı, Swansea City 16/20 tutardı.",
+    "iddaa·lab modeli: beklenen gol 1,76 – 1,04, bu seçim %76,2.",
+    "En olası skorlar (model): 1-1 (%11), 1-0 (%11), 2-1 (%10), 2-0 (%9).",
+    "Wolverhampton son 5 maç: Norwich City 1-3 (D) · Millwall 1-1 (İ) · Queens Park Rangers 1-0 (D) · Southampton 4-1 (İ) · Lincoln City 0-0 (D) → maç başı 1,4 attı, 1,0 yedi; 2,5 üst 2/5, KG var 3/5.",
+    "Swansea City son 5 maç: Preston 1-1 (İ) · Charlton 1-1 (D) · Bolton 1-2 (İ) · Bristol City 4-2 (D) · Cardiff City 3-0 (İ) → maç başı 2,0 attı, 1,2 yedi; 2,5 üst 3/5, KG var 4/5.",
+    "Gol istatistiği: Wolverhampton maç başı genelde 1,4 attı / 1,0 rakip (son 5), iç sahada 2,6 attı / 0,6 rakip (son 5); Swansea City maç başı genelde 2,0 attı / 1,2 rakip (son 5), dış sahada 1,6 attı / 2,0 rakip (son 5).",
+    "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,7 (1,6 + 1,1) → 1,5 üst %76, 2,5 üst %51, 3,5 üst %29.",
+    "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %75,2.",
+    "Dış piyasa: Avrupa bahis şirketlerinin ortalama oranı 1,20, Nesine 1,06.",
+    "Dış görüş: Football Analytics %76,6, Avrupa piyasası %78,1.",
+    "Risk: Seçimin yatma ihtimali %23.",
+    "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
+    "Güven: (%78,5 piyasa + %76,2 model) / 2, geçmiş maçlar ve dış görüşler daha düşük olduğu için aşağı çekildi → %77."
+   ],
+   "src": [
+    "Nesine bülteni (26 Ara 17.04)",
+    "iddaa·lab modeli (26 Ara 17.04)",
+    "iddaa.com takım geçmişi (son 20 maç)",
+    "Korner ve kart: arşivde yeterli maç yok",
+    "Dış görüş: Football Analytics",
+    "Dış görüş: Avrupa piyasası",
+    "Kadro: otomatik kontrol edilmedi"
+   ],
+   "form": {
+    "h": {
+     "team": "Wolverhampton",
+     "side": "maç",
+     "last": [
+      {
+       "r": "M",
+       "d": "2026-12-19",
+       "opp": "Norwich City (D)",
+       "ft": "1-3",
+       "ht": "1-1"
+      },
+      {
+       "r": "B",
+       "d": "2026-12-12",
+       "opp": "Millwall (İ)",
+       "ft": "1-1",
+       "ht": "0-0"
+      },
+      {
+       "r": "G",
+       "d": "2026-12-08",
+       "opp": "Queens Park Rangers (D)",
+       "ft": "1-0",
+       "ht": "0-0"
+      },
+      {
+       "r": "G",
+       "d": "2026-12-05",
+       "opp": "Southampton (İ)",
+       "ft": "4-1",
+       "ht": "2-0"
+      },
+      {
+       "r": "B",
+       "d": "2026-11-28",
+       "opp": "Lincoln City (D)",
+       "ft": "0-0",
+       "ht": "0-0"
+      }
+     ]
+    },
+    "a": {
+     "team": "Swansea City",
+     "side": "maç",
+     "last": [
+      {
+       "r": "B",
+       "d": "2026-12-19",
+       "opp": "Preston (İ)",
+       "ft": "1-1",
+       "ht": "1-0"
+      },
+      {
+       "r": "B",
+       "d": "2026-12-12",
+       "opp": "Charlton (D)",
+       "ft": "1-1",
+       "ht": "0-1"
+      },
+      {
+       "r": "M",
+       "d": "2026-12-08",
+       "opp": "Bolton (İ)",
+       "ft": "1-2",
+       "ht": "0-1"
+      },
+      {
+       "r": "G",
+       "d": "2026-12-05",
+       "opp": "Bristol City (D)",
+       "ft": "4-2",
+       "ht": "2-1"
+      },
+      {
+       "r": "G",
+       "d": "2026-11-29",
+       "opp": "Cardiff City (İ)",
+       "ft": "3-0",
+       "ht": "1-0"
+      }
+     ]
+    }
+   },
+   "_b": {
+    "gol": 2.73,
+    "ust": {
+     "gol": {
+      "1,5": 76,
+      "2,5": 51,
+      "3,5": 29
+     }
+    }
+   },
+   "_eksik": null,
+   "_s": [
+    {
+     "xo": "1,20",
+     "xf": null,
+     "dis": {
+      "Football Analytics": 76.6,
+      "Avrupa piyasası": 78.1
+     },
+     "pa": 75.2,
+     "p": "ÇŞ 1-2",
+     "anlam": "maç berabere bitmezse",
+     "o": 1.06,
+     "pm": 78.5,
+     "pl": 76.2,
+     "pr": 77,
+     "mbs": 1,
+     "dn": false
+    },
+    {
+     "xo": "1,13",
+     "xf": null,
+     "dis": {
+      "Football Analytics": 76.8,
+      "Avrupa piyasası": 82.7
+     },
+     "pa": 73.8,
+     "p": "ÇŞ 1-X",
+     "anlam": "deplasman kazanmazsa",
+     "o": 1.129,
+     "pm": 82.7,
+     "pl": 78.5,
+     "pr": 79,
+     "mbs": 1,
+     "dn": true
+    }
+   ],
+   "_uyari": [],
+   "tur": "sonuc"
+  },
+  {
    "id": "3407046",
    "code": 3407046,
    "m": "Standard Liege – U. S. Gilloise",
@@ -5496,8 +5692,8 @@
     "Güven: (%84,0 piyasa + %85,3 model) / 2, geçmiş maçlar ve dış görüşler daha düşük olduğu için aşağı çekildi → %82."
    ],
    "src": [
-    "Nesine bülteni (26 Ara 16.58)",
-    "iddaa·lab modeli (26 Ara 16.58)",
+    "Nesine bülteni (26 Ara 17.04)",
+    "iddaa·lab modeli (26 Ara 17.04)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner ve kart: arşivde yeterli maç yok",
     "Dış görüş: Avrupa piyasası",
@@ -5663,8 +5859,8 @@
     "Güven: (%83,0 piyasa + %79,6 model) / 2 → %81."
    ],
    "src": [
-    "Nesine bülteni (26 Ara 16.58)",
-    "iddaa·lab modeli (26 Ara 16.58)",
+    "Nesine bülteni (26 Ara 17.04)",
+    "iddaa·lab modeli (26 Ara 17.04)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
     "Dış görüş: Avrupa piyasası",
@@ -5844,8 +6040,8 @@
     "Güven: (%87,1 piyasa + %81,0 model) / 2, geçmiş maçlar ve dış görüşler daha düşük olduğu için aşağı çekildi → %83."
    ],
    "src": [
-    "Nesine bülteni (26 Ara 16.58)",
-    "iddaa·lab modeli (26 Ara 16.58)",
+    "Nesine bülteni (26 Ara 17.04)",
+    "iddaa·lab modeli (26 Ara 17.04)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
     "Dış görüş: Avrupa piyasası",
@@ -5998,191 +6194,6 @@
    "tur": "sonuc"
   },
   {
-   "id": "3407269",
-   "code": 3407269,
-   "m": "Stoke City – Wrexham",
-   "l": "İngiltere Championship",
-   "t": "18:00",
-   "mbs": 1,
-   "p": "ÇŞ 1-2",
-   "o": "1,21",
-   "pm": 69.4,
-   "pl": 71.1,
-   "pf": null,
-   "px": null,
-   "xf": null,
-   "xo": "1,36",
-   "dn": false,
-   "pr": 70,
-   "res": "pending",
-   "score": "",
-   "alt": [
-    "ÇŞ 1-X 1,13 (%71)"
-   ],
-   "why": [
-    "Seçim: maç berabere bitmezse tutar, aksi halde yatar.",
-    "Piyasa: Nesine oranı 1,21 → pay ayıklanınca %69,4.",
-    "Son maçlarda bu seçim: Stoke City 17/20 tutardı, Wrexham 14/20 tutardı.",
-    "iddaa·lab modeli: beklenen gol 1,23 – 1,04, bu seçim %71,1.",
-    "En olası skorlar (model): 1-1 (%13), 1-0 (%13), 0-1 (%11), 0-0 (%10).",
-    "Stoke City son 5 maç: Burnley 3-3 (D) · West Bromwich 1-0 (İ) · Lincoln City 0-2 (D) · Queens Park Rangers 1-0 (İ) · West Ham 0-1 (D) → maç başı 1,0 attı, 1,2 yedi; 2,5 üst 1/5, KG var 1/5.",
-    "Wrexham son 5 maç: Queens Park Rangers 2-1 (İ) · Bolton 0-1 (D) · Charlton 2-0 (İ) · Norwich City 1-1 (D) · Portsmouth 1-0 (İ) → maç başı 1,2 attı, 0,6 yedi; 2,5 üst 1/5, KG var 2/5.",
-    "Gol istatistiği: Stoke City maç başı genelde 1,0 attı / 1,2 rakip (son 5), iç sahada 1,4 attı / 0,2 rakip (son 5); Wrexham maç başı genelde 1,2 attı / 0,6 rakip (son 5), dış sahada 0,6 attı / 0,8 rakip (son 5).",
-    "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,4 (1,5 + 0,9) → 1,5 üst %69, 2,5 üst %43, 3,5 üst %22.",
-    "Aralarındaki son 2 maç istatistiği: Wrexham 2-0 Stoke City · Stoke City 1-0 Wrexham; 2,5 üst 0/2.",
-    "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %73,6.",
-    "Dış piyasa: Avrupa bahis şirketlerinin ortalama oranı 1,36, Nesine 1,21.",
-    "Dış görüş: Football Analytics %73,9, Avrupa piyasası %68,9.",
-    "Risk: Seçimin yatma ihtimali %30.",
-    "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
-    "Güven: (%69,4 piyasa + %71,1 model) / 2 → %70."
-   ],
-   "src": [
-    "Nesine bülteni (26 Ara 16.58)",
-    "iddaa·lab modeli (26 Ara 16.58)",
-    "iddaa.com takım geçmişi (son 20 maç)",
-    "Korner ve kart: arşivde yeterli maç yok",
-    "Dış görüş: Football Analytics",
-    "Dış görüş: Avrupa piyasası",
-    "Kadro: otomatik kontrol edilmedi"
-   ],
-   "form": {
-    "h": {
-     "team": "Stoke City",
-     "side": "maç",
-     "last": [
-      {
-       "r": "B",
-       "d": "2026-12-19",
-       "opp": "Burnley (D)",
-       "ft": "3-3",
-       "ht": "2-0"
-      },
-      {
-       "r": "G",
-       "d": "2026-12-12",
-       "opp": "West Bromwich (İ)",
-       "ft": "1-0",
-       "ht": "1-0"
-      },
-      {
-       "r": "M",
-       "d": "2026-12-09",
-       "opp": "Lincoln City (D)",
-       "ft": "0-2",
-       "ht": "0-2"
-      },
-      {
-       "r": "G",
-       "d": "2026-12-05",
-       "opp": "Queens Park Rangers (İ)",
-       "ft": "1-0",
-       "ht": "1-0"
-      },
-      {
-       "r": "M",
-       "d": "2026-11-28",
-       "opp": "West Ham (D)",
-       "ft": "0-1",
-       "ht": "0-0"
-      }
-     ]
-    },
-    "a": {
-     "team": "Wrexham",
-     "side": "maç",
-     "last": [
-      {
-       "r": "G",
-       "d": "2026-12-19",
-       "opp": "Queens Park Rangers (İ)",
-       "ft": "2-1",
-       "ht": "0-0"
-      },
-      {
-       "r": "M",
-       "d": "2026-12-11",
-       "opp": "Bolton (D)",
-       "ft": "0-1",
-       "ht": "0-1"
-      },
-      {
-       "r": "G",
-       "d": "2026-12-08",
-       "opp": "Charlton (İ)",
-       "ft": "2-0",
-       "ht": "0-0"
-      },
-      {
-       "r": "B",
-       "d": "2026-12-05",
-       "opp": "Norwich City (D)",
-       "ft": "1-1",
-       "ht": "0-0"
-      },
-      {
-       "r": "G",
-       "d": "2026-11-28",
-       "opp": "Portsmouth (İ)",
-       "ft": "1-0",
-       "ht": "1-0"
-      }
-     ]
-    }
-   },
-   "_b": {
-    "gol": 2.4,
-    "ust": {
-     "gol": {
-      "1,5": 69,
-      "2,5": 43,
-      "3,5": 22
-     }
-    }
-   },
-   "_eksik": null,
-   "_s": [
-    {
-     "xo": "1,36",
-     "xf": null,
-     "dis": {
-      "Football Analytics": 73.9,
-      "Avrupa piyasası": 68.9
-     },
-     "pa": 73.6,
-     "p": "ÇŞ 1-2",
-     "anlam": "maç berabere bitmezse",
-     "o": 1.21,
-     "pm": 69.4,
-     "pl": 71.1,
-     "pr": 70,
-     "mbs": 1,
-     "dn": false
-    },
-    {
-     "xo": "1,26",
-     "xf": null,
-     "dis": {
-      "Football Analytics": 69.2,
-      "Avrupa piyasası": 74.0
-     },
-     "pa": 76.1,
-     "p": "ÇŞ 1-X",
-     "anlam": "deplasman kazanmazsa",
-     "o": 1.13,
-     "pm": 73.6,
-     "pl": 69.5,
-     "pr": 71,
-     "mbs": 1,
-     "dn": false
-    }
-   ],
-   "_uyari": [
-    "güven %75 altında"
-   ],
-   "tur": "sonuc"
-  },
-  {
    "id": "g3407044",
    "code": 3407044,
    "m": "RAAL La Louviere – SK Beveren",
@@ -6229,8 +6240,8 @@
     "Güven: (%33,3 piyasa + %34,5 model) / 2 → %33."
    ],
    "src": [
-    "Nesine bülteni (26 Ara 16.58)",
-    "iddaa·lab modeli (26 Ara 16.58)",
+    "Nesine bülteni (26 Ara 17.04)",
+    "iddaa·lab modeli (26 Ara 17.04)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner ve kart: arşivde yeterli maç yok",
     "Dış görüş: Avrupa piyasası",
@@ -6506,8 +6517,8 @@
     "Güven: (%45,4 piyasa + %44,2 model) / 2, geçmiş maçlar ve dış görüşler daha düşük olduğu için aşağı çekildi → %43."
    ],
    "src": [
-    "Nesine bülteni (26 Ara 16.58)",
-    "iddaa·lab modeli (26 Ara 16.58)",
+    "Nesine bülteni (26 Ara 17.04)",
+    "iddaa·lab modeli (26 Ara 17.04)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
     "Dış görüş: Avrupa piyasası",
@@ -6729,8 +6740,8 @@
     "Güven: %52,2 piyasa − 1 puan (model yok) → %51."
    ],
    "src": [
-    "Nesine bülteni (26 Ara 16.58)",
-    "iddaa·lab modeli (26 Ara 16.58)",
+    "Nesine bülteni (26 Ara 17.04)",
+    "iddaa·lab modeli (26 Ara 17.04)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner ve kart: arşivde yeterli maç yok",
     "Kadro: otomatik kontrol edilmedi"
@@ -7974,8 +7985,8 @@
  ],
  "tarama": {
   "futbol": 25,
-  "bulten": 165,
-  "basket": 24,
+  "bulten": 151,
+  "basket": 22,
   "gecmis": 25,
   "model": 25,
   "dis": {
