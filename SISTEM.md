@@ -47,7 +47,7 @@ Ajanlar sırayla, birer kez çalışır; dosyaların tam yolu istemde verilir. A
 
 **Sonuçları kontrol et** (Kuponlar sekmesi, `sonucBak`): tarayıcı canlı skoru ve biten maçı iddaa.com'dan okur, seçimi `tutKural` ile "ön sonuç" olarak gösterir. Hiçbir yere yazmaz; `sonuc.json` kaydı gelince o geçerlidir. Kupa maçında uzatma ihtimali yüzünden kaydı bekler.
 
-**Canlı öneri takibi** (`canli_isle`): canlı ajan öneri verince site onu aracıya (`POST /canli`, Durable Object) yazar: günde en çok 60, 30 gün. `oran.yml` yarım saatte bir ve `sonuc` işi defteri okuyup `data/auto/canli.json` dosyasına alır, biten maçı Nesine skoruyla sonuçlar. Ekibin karnesine karışmaz, para tutarı yoktur.
+**Canlı öneri takibi** (`canli_isle`): canlı ajan öneri verince site onu aracıya (`POST /canli`, Durable Object) yazar: günde en çok 60, 30 gün. `oran.yml`, `sonuc` işi ve maç nöbetçisi defteri okuyup `data/auto/canli.json` dosyasına alır, biten maçı Nesine skoruyla sonuçlar. Ekibin karnesine karışmaz, para tutarı yoktur.
 
 **Kod eşlemesi**: iddaa.com canlıya geçen maça yeni kod verir. Nesine koduyla ortak anahtar Betradar numarasıdır (`BRID` / `LSBRID` / `bri`); `data/auto/kod.json` son 5 günün eşlemesini tutar.
 

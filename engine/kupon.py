@@ -977,6 +977,15 @@ def sonuc():
         for r in S[g].values(): print(g, r["res"], r["m"], "|", r["p"], "|", r["score"])
 
 # ---------- yayınla ----------
+def biten_skor(kod):
+    """iddaa.com istatistik kaydından biten maçın 90 dakika skoru: (ms, iy, None). Kupa maçında uzatma ayrılamadığı için boş döner."""
+    try:
+        c = json.loads(cek("iddaa_istatistik", U_GECMIS.split("recent-matches")[0] + f"match-card/{kod}"))["data"]; d = json.loads(cek("iddaa_istatistik", U_GECMIS.format(kod, 2)))["data"]
+        if re.search(r"kupa|\bcup\b|copa|coppa|pokal|coupe|taça", c["lg"]["n"], re.I): return None
+        m = next(m for m in d["m"] if m["t"] == c["ts"] and m["h"]["n"] == d["h"]["n"] and m["a"]["n"] == d["a"]["n"]); h, a = m["h"], m["a"]
+        return None if None in (h["rs"], a["rs"]) else ((h["rs"], a["rs"]), (h["fhs"], a["fhs"]), None)
+    except (TypeError, KeyError, ValueError, StopIteration): return None
+
 def canli_isle():
     """Canlı ajanın sitede verdiği önerileri Danışman aracısındaki defterden alır, biten maçı sonuçlar: canli.json"""
     y = os.path.join(AUTO, "canli.json"); L = oku(y, {}).get("liste", []); var = {(x["g"], x["kod"], x["p"]) for x in L}
@@ -996,6 +1005,11 @@ def canli_isle():
         s = cek("nesine_skor", U_SKOR, NESINE, sorted(int(c) for c in oku(os.path.join(AUTO, "dosya.json"), {}).get("mac", {})))
         kod_ekle({(str(d["MD"])[:10], d["C"]): d.get("LSBRID") for d in (json.loads(s).get("d") or [] if s else [])}); M = ters()
     kod = {id(x): M[x["br"]] for x in bek if x["br"] in M}; R = skor_al(sorted(set(kod.values()))) if kod else {}
+    for k in sorted({x["kod"] for x in bek if id(x) not in kod}):      # Nesine kodu bulunamadı: iddaa.com istatistik kaydı canlı kodu da tanır
+        if s := biten_skor(k):
+            R[-k] = s
+            for x in bek:
+                if x["kod"] == k: kod[id(x)] = -k
     for x in bek:
         if kod.get(id(x)) in R:
             ft, iy, _ = R[kod[id(x)]]; v = sonucla(x["p"], x["m"], ft, iy); x.update(res="elle" if v is None else "won" if v else "lost", score=f"MS {ft[0]}-{ft[1]}")

@@ -59,7 +59,9 @@ def isle(yeni):
         tazele()
         if yeni: D = K.oku(DEVRE, {}) | yeni; K.yaz(DEVRE, {k: D[k] for k in list(D)[-60:]})
         K.sonuc(); K.karne()
-        git("add", "data/auto/sonuc.json", "data/auto/karne.json", "data/auto/kaynaklar.json", "data/auto/devre.json")
+        try: K.canli_isle()
+        except Exception as x: print("canlı öneri:", x)
+        git("add", "data/auto/sonuc.json", "data/auto/karne.json", "data/auto/kaynaklar.json", "data/auto/devre.json", "data/auto/canli.json", "data/auto/kod.json")
         git("commit", "-qm", f"Maç sonucu {K.simdi():%Y-%m-%d %H.%M}")
         p = git("push", "-q", "origin", "HEAD:main")
         if p.returncode == 0: return True
