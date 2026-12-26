@@ -2,9 +2,9 @@
  "nesine_skor": {
   "ok": true,
   "durum": "HTTP 200",
-  "adet": 1,
-  "denendi": "2026-12-26T22:41+03:00",
-  "basarili": "2026-12-26T22:41+03:00"
+  "adet": 0,
+  "denendi": "2026-12-26T23:35+03:00",
+  "basarili": "2026-12-26T23:35+03:00"
  },
  "nesine_bulten": {
   "ok": true,
@@ -84,8 +84,8 @@
  "canli_oneri": {
   "ok": true,
   "durum": "HTTP 200",
-  "adet": 11,
-  "denendi": "2026-12-26T22:41+03:00",
-  "basarili": "2026-12-26T22:41+03:00"
+  "adet": 13,
+  "denendi": "2026-12-26T23:35+03:00",
+  "basarili": "2026-12-26T23:35+03:00"
  }
 }
