@@ -1113,7 +1113,7 @@ def alt_uygula(i, p):
     s = next(s for s in i["_s"] if s["p"] == p)
     i.update(p=s["p"], o=tr(s["o"]), pm=s["pm"], pl=s["pl"], pr=s["pr"], mbs=s["mbs"], xo=s.get("xo"), xf=s.get("xf"), dn=s.get("dn", False))
     i["why"] = [f"Seçim: {s['anlam']} tutar, aksi halde yatar.", piyasa_satiri(s)] + \
-               [w for w in i["why"] if "En olası" in w or w.startswith(("Kadro", "Eksik veri", "Model:", "Korner beklentisi", "Korner istatistiği", "Gol birleşik"))] + ([f"Dış piyasa: Avrupa bahis şirketlerinin ortalama oranı {s['xo']}, Nesine {tr(s['o'])}."] if s.get("xo") and not s.get("dn") else []) + [f"Güven: %{s['pr']}."]
+               [w for w in i["why"] if "En olası" in w or w.startswith(("Kadro", "Eksik veri" if s.get("oy") else "Kadro", "Model:", "Korner beklentisi", "Korner istatistiği", "Gol birleşik"))] + ([f"Dış piyasa: Avrupa bahis şirketlerinin ortalama oranı {s['xo']}, Nesine {tr(s['o'])}."] if s.get("xo") and not s.get("dn") else []) + [f"Güven: %{s['pr']}."]
 
 if __name__ == "__main__":
     a = sys.argv[1:]
