@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-25T13:42:07.541668+03:00",
+ "generated": "2026-12-26T13:10:33.982557+03:00",
  "token_present": true,
  "calls": {
   "leagues": 200,
-  "fixtures_2026-12-25": 200,
-  "fixtures_2026-12-26": 200
+  "fixtures_2026-12-26": 200,
+  "fixtures_2026-12-27": 200
  },
  "leagues": [
   {
@@ -38,6 +38,6 @@
   "predictions",
   "xGFixture"
  ],
- "fixtures_2026-12-25_count": 0,
- "fixtures_2026-12-26_count": 12
+ "fixtures_2026-12-26_count": 12,
+ "fixtures_2026-12-27_count": 4
 }
