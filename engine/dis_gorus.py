@@ -120,9 +120,74 @@ def odds(cek, fut, gun):
             if x: x["oran"] = {k: round(sum(v) / len(v), 3) for k, v in F.items() if len(v) >= 3}; x["n"] = len(m["bookmakers"]); O[str(e["C"])] = x
     return O if oldu else None
 
+# ---------- Sportmonks: planımızdaki liglerin (İngiltere Premier, Bundesliga, İskoçya, Danimarka) şirket oranları; korner, ilk yarı ve takım golü de var ----------
+U_SM = "https://api.sportmonks.com/v3/football/fixtures/between/{}/{}?include=participants;odds&filters=markets:1,2,14,20,21,28,60,63,67,69,74,80,81&per_page=50&page={}&api_token={}"
+SM_LIG = {8: "İngiltere Premier", 82: "Almanya Bundesliga", 501: "İskoçya", 271: "Danimarka"}
+SM_TUR = {80: "ust", 81: "ust", 28: "iy", 20: "ev", 21: "dep", 60: "kor", 67: "kor", 69: "kor", 63: "iykor", 74: "takimkor"}
+
+def sm_oran(L):
+    """Bir maçın oran satırları -> (ortalama oran, payı ayıklanmış ihtimal, şirket sayısı); anahtar 'tür çizgi yön'."""
+    P = defaultdict(dict)      # (şirket, tür, çizgi) -> {yön: oran}
+    for o in L:
+        try: v = float(o["value"])
+        except (TypeError, ValueError): continue
+        if v <= 1 or o.get("stopped"): continue
+        t, l = o["market_id"], str(o.get("label") or "")
+        if t == 1 and l in ("Home", "Draw", "Away", "1", "X", "2"): P[o["bookmaker_id"], "ms", "0"][{"Home": "1", "Draw": "X", "Away": "2"}.get(l, l)] = v
+        elif t == 14 and l in ("Yes", "No"): P[o["bookmaker_id"], "kg", "0"][{"Yes": "Var", "No": "Yok"}[l]] = v
+        elif t in SM_TUR:
+            tur = SM_TUR[t]; c = o.get("total") or o.get("name")
+            if tur == "takimkor":
+                if not (k := re.match(r"(Over|Under) ([\d.]+)$", str(o.get("total")))) or l not in "12": continue
+                tur = ("evkor", "depkor")[l == "2"]; l, c = k[1], k[2]
+            if l not in ("Over", "Under") or not re.fullmatch(r"\d+\.5", str(c)): continue
+            P[o["bookmaker_id"], tur, str(c)][{"Over": "Üst", "Under": "Alt"}[l]] = v
+    F, Q, S = defaultdict(list), defaultdict(list), set()
+    for (b, tur, c), y in P.items():
+        if len(y) != (3 if tur == "ms" else 2): continue
+        t = sum(1 / v for v in y.values())
+        if not 1 < t < 1.25: continue      # eşleşmeyen ya da bayat satır
+        S.add(b)
+        for k, v in y.items(): F[f"{tur} {c} {k}"].append(v); Q[f"{tur} {c} {k}"].append(1 / v / t)
+    o = lambda D: {k: round(sum(v) / len(v), 4) for k, v in D.items()}
+    return o(F), o(Q), len(S)
+
+def sportmonks(cek, fut, gun):
+    T = os.environ.get("SPORTMONKS_TOKEN", "").strip()
+    if not T: raise ValueError("anahtar bekliyor")
+    M = []
+    for n in range(1, 6):
+        b = cek("sportmonks_oran", U_SM.format(gun, gun + dt.timedelta(days=1), n, T))
+        if b is None: return None
+        d = json.loads(b); M += d.get("data") or []
+        if not (d.get("pagination") or {}).get("has_more"): break
+    O = {}
+    for e in fut:
+        Y = []
+        for m in M:
+            if not e["_l"].startswith(SM_LIG.get(m["league_id"], "?")) or abs(m["starting_at_timestamp"] - e["_t"].timestamp()) > 3600: continue
+            ad = {(p.get("meta") or {}).get("location"): p["name"] for p in m["participants"]}; Y.append((ad.get("home", ""), ad.get("away", ""), m))
+        h, a = esle(e["HN"], {y[0] for y in Y}), esle(e["AN"], {y[1] for y in Y}); m = next((y[2] for y in Y if y[:2] == (h, a)), None)
+        if m:
+            F, Q, n = sm_oran(m.get("odds") or [])
+            if F: O[str(e["C"])] = {"o": F, "pd": Q, "n": n}
+    return O
+
+def kat(x, s):
+    """Sportmonks oranlarını Avrupa piyasası görüşüne katar: The Odds API'de olan değer kalır, olmayanlar (korner, takım golü, ilk yarı, eksik maçlar) eklenir."""
+    x = {k: (dict(v) if isinstance(v, dict) else v) for k, v in (x or {}).items()}; F, Q = s["o"], s["pd"]
+    x["so"], x["pd"] = F, Q; x.setdefault("oran", {}); x.setdefault("n", s["n"])
+    if not x.get("ms") and all(f"ms 0 {k}" in Q for k in "1X2"): x["ms"] = {n: Q[f"ms 0 {k}"] for n, k in (("0", "1"), ("1", "X"), ("2", "2"))}; x["oran"].update({k: F[f"ms 0 {k}"] for k in "1X2"})
+    for k, v in Q.items():
+        t, c, y = k.split(" ")
+        if t == "ust" and y == "Üst": x.setdefault("au", {}).setdefault(c, v)
+    return x
+
 def dis_oran(x, tur, cizgi, yon):
     """Şirketlerin ortalama oranı. Çifte şans, iki sonucun oranından hesaplanır; kaynakta olmayan tür için None."""
-    F = (x or {}).get("oran") or {}
+    F = (x or {}).get("oran") or {}; k = f"{tur} {float(cizgi) if cizgi else 0} {yon}"; z = ((x or {}).get("so") or {}).get(k)
+    if tur not in ("ms", "ust", "cs", "hnd"): return z
+    if tur == "ust" and z and f"{float(cizgi)} {'Over' if yon == 'Üst' else 'Under'}" not in F: return z
     if tur == "ms": return F.get(yon)
     if tur == "hnd": return F.get(f"hnd {float(cizgi)} {yon}")
     if tur == "ust": return F.get(f"{float(cizgi)} {'Over' if yon == 'Üst' else 'Under'}")
@@ -155,6 +220,7 @@ def secim_coz(p):
     if k := re.match(r"ÇŞ (\S-\S)", p): return "cs", 0, k[1]
     if k := re.match(r"KG (Var|Yok)", p): return "kg", 0, k[1]
     if k := re.match(r"Hnd \((-?[\d,]+)\) ([12])", p): return "hnd", s(k[1]), k[2]
+    if k := re.match(r"(Ev |Dep |İY )?Korner ([\d,]+) (Alt|Üst)", p): return {"Ev ": "evkor", "Dep ": "depkor", "İY ": "iykor"}.get(k[1], "kor"), s(k[2]), k[3]
     if k := re.match(r"(Ev |Dep |İY |Toplam )?([\d,]+) (Alt|Üst)", p): return {"Ev ": "ev", "Dep ": "dep", "İY ": "iy"}.get(k[1], "ust"), s(k[2]), k[3]
 
 def yazilan_oran(x, p):
@@ -187,7 +253,7 @@ def eksik(cek, fut, gun):
         if R: O[str(e["C"])] = {"eksik": R}
     return O
 
-KAYNAK = {"api_football": ("API-Football", eksik), "football_analytics": ("Football Analytics", fa), "odds_api": ("Avrupa piyasası", odds)}
+KAYNAK = {"api_football": ("API-Football", eksik), "football_analytics": ("Football Analytics", fa), "odds_api": ("Avrupa piyasası", odds), "sportmonks_oran": ("Sportmonks", sportmonks)}
 
 def topla(ev, gun, cek, kaynak, oku, yaz, yol):
     """{maç kodu: {kaynak adı: görüş}}. Başarılı kaynak aynı gün yeniden okunmaz."""
@@ -202,11 +268,16 @@ def topla(ev, gun, cek, kaynak, oku, yaz, yol):
         D["kaynak"][k] = O; kaynak(k, ok=True, durum="HTTP 200", adet=len(O))
     yaz(yol, D); R = defaultdict(dict)
     for k, O in D["kaynak"].items():
-        for c, x in O.items(): R[c][KAYNAK[k][0]] = x | ({"plam": g} if k == "odds_api" and (g := gol_coz(x)) else {})
+        for c, x in O.items(): R[c][KAYNAK[k][0]] = x
+    for G in R.values():
+        if (s := G.pop("Sportmonks", None)): G["Avrupa piyasası"] = kat(G.get("Avrupa piyasası"), s)
+        if (x := G.get("Avrupa piyasası")) and (g := gol_coz(x)): G["Avrupa piyasası"] = x | {"plam": g}
     return R
 
 def ihtimal(x, tur, cizgi, yon, iy=.45):
     """Görüşün bu seçime verdiği yüzde; kaynak o türü bilmiyorsa None."""
+    if tur not in ("ms", "cs", "hnd") and (k := f"{tur} {float(cizgi) if cizgi else 0} {yon}") in x.get("pd", {}) and str(cizgi) not in (x.get("au", {}) if tur == "ust" else {}): return 100 * x["pd"][k]
+    if tur.endswith("kor"): return None
     if "lam" in x and "ms" not in x:
         P = lambda k, l: math.exp(-l) * l ** k / math.factorial(k); h, a = x["lam"]
         p = [(i, j, P(i, h) * P(j, a)) for i in range(11) for j in range(11)]; T = lambda f: 100 * sum(v for i, j, v in p if f(i, j))

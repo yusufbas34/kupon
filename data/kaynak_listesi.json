@@ -1,0 +1,151 @@
+[
+ {
+  "ad": "FootyStats",
+  "adres": "https://footystats.org/tr/stats",
+  "ne": "Lig ve takım bazında alt/üst, KG, korner ve kart yüzdeleri",
+  "durum": "kullanılmıyor",
+  "neden": "Otomatik okumayı reddediyor (HTTP 403); API'si ücretli"
+ },
+ {
+  "ad": "openfootball (güncel sezon)",
+  "adres": "https://github.com/openfootball",
+  "ne": "Maç sonuçları",
+  "durum": "kullanılmıyor",
+  "neden": "2026-27 sonuçları 20 Eylül'de kalmış; yalnızca lig ortalamaları için kullandık"
+ },
+ {
+  "ad": "Understat",
+  "adres": "https://understat.com",
+  "ne": "5 büyük ligde beklenen gol (xG)",
+  "durum": "kullanılmıyor",
+  "neden": "Kullanım şartlarını okuyamadık; bulut sunucularını engellediği bildirilmiş. Beklenen gol için Football Analytics kullanıyoruz"
+ },
+ {
+  "ad": "Windrawwin ve PredictZ",
+  "adres": "https://www.windrawwin.com",
+  "ne": "Hazır maç tahminleri",
+  "durum": "kullanılmıyor",
+  "neden": "Windrawwin içeriğini kullanmak için izin istiyor; PredictZ şartları okunamadı"
+ },
+ {
+  "ad": "Vitibet",
+  "adres": "https://www.vitibet.com",
+  "ne": "Futbol ve basketbolda yüzdelik tahmin",
+  "durum": "kullanılmıyor",
+  "neden": "Şartları okunamadı; hesap yöntemi ve doğrulanmış isabet karnesi bulunamadı"
+ },
+ {
+  "ad": "BetExplorer",
+  "adres": "https://www.betexplorer.com",
+  "ne": "Dış piyasa oranları",
+  "durum": "kullanılmıyor",
+  "neden": "Otomatik istekleri sınırlıyor (HTTP 429)"
+ },
+ {
+  "ad": "football-charts",
+  "adres": "https://football-charts.com",
+  "ne": "İkinci model",
+  "durum": "kullanılmıyor",
+  "neden": "Ücretsiz planı, başkalarının da gördüğü sayfalara izin vermiyor"
+ },
+ {
+  "ad": "ClubElo",
+  "adres": "http://clubelo.com",
+  "ne": "Takım güç puanları",
+  "durum": "kullanılmıyor",
+  "neden": "Sunucusu yanıt vermedi"
+ },
+ {
+  "ad": "OddsPortal",
+  "adres": "https://www.oddsportal.com",
+  "ne": "Oran hareketleri",
+  "durum": "kullanılmıyor",
+  "neden": "Şartları izinsiz otomatik veri çekmeyi yasaklıyor"
+ },
+ {
+  "ad": "FBref",
+  "adres": "https://fbref.com",
+  "ne": "İleri takım istatistikleri",
+  "durum": "kullanılmıyor",
+  "neden": "İleri verisini Ocak 2026'da kaldırdı; veriden araç yapmak için izin istiyor"
+ },
+ {
+  "ad": "OpenLigaDB",
+  "adres": "https://www.openligadb.de",
+  "ne": "Almanya 2. Bundesliga: sezonun bütün sonuçları, ilk yarı skorlarıyla",
+  "durum": "kullanılıyor",
+  "neden": "Anahtarsız ve açık veri. Sezon arşivine her sabah eklenir",
+  "deneme": "https://api.openligadb.de/getmatchdata/bl2/2026/1"
+ },
+ {
+  "ad": "TheSportsDB",
+  "adres": "https://www.thesportsdb.com",
+  "ne": "Fikstür, sonuç, logo; futbol ve basketbol",
+  "durum": "deneniyor",
+  "neden": "Her sabah yoklanıyor. Oran, korner ve sakatlık vermediği için yüzdeye girmiyor; iddaa.com sonuçları daha tam",
+  "deneme": "https://www.thesportsdb.com/api/v1/json/123/eventsday.php?d={gun}&s=Basketball"
+ },
+ {
+  "ad": "balldontlie",
+  "adres": "https://www.balldontlie.io",
+  "ne": "NBA maçları, takımlar, oyuncular",
+  "durum": "anahtar gerekiyor",
+  "neden": "Ücretsiz plan yalnızca takım, oyuncu ve maç sonucu veriyor; NBA sonuçları iddaa.com'dan zaten geliyor. Sakatlık listesi ücretli planda"
+ },
+ {
+  "ad": "Football-Data.org",
+  "adres": "https://www.football-data.org",
+  "ne": "12 büyük ligde fikstür ve puan durumu",
+  "durum": "anahtar gerekiyor",
+  "neden": "Verdiği her şey iddaa.com'dan geliyor; korner, oran ve kadro yok"
+ },
+ {
+  "ad": "StatsBomb Open Data",
+  "adres": "https://github.com/statsbomb/open-data",
+  "ne": "Şut, pas ve baskı koordinatları",
+  "durum": "kullanılmıyor",
+  "neden": "Kaliteli ama eski: en yeni erkek turnuvaları 2024. Bu sezonun maçı yok"
+ },
+ {
+  "ad": "DataHub Football",
+  "adres": "https://datahub.io/collections/football",
+  "ne": "Geçmiş maç sonuçları",
+  "durum": "kullanılmıyor",
+  "neden": "football-data.co.uk verisinin gecikmeli kopyası; aynı şartlara takılıyor"
+ },
+ {
+  "ad": "football-data.co.uk",
+  "adres": "https://football-data.co.uk/data.php",
+  "ne": "Sezonun bütün maçları, korner, kart, xG",
+  "durum": "izin vermiyor",
+  "neden": "Yapay zekâ botlarını adıyla engelliyor ve botla veri ürünü yapılmasını istemiyor. Sahibi izin verirse 13 ligin korneri gelir"
+ },
+ {
+  "ad": "Nesine istatistik",
+  "adres": "https://istatistik.nesine.com",
+  "ne": "Son maçlar, korner ve kart sayfaları",
+  "durum": "izin vermiyor",
+  "neden": "robots.txt bütün otomatik okumayı kapatıyor"
+ },
+ {
+  "ad": "ESPN gizli uç noktaları",
+  "adres": "https://www.espn.com",
+  "ne": "Skor, puan durumu, NBA sakat listesi",
+  "durum": "kullanılmıyor",
+  "neden": "Resmî bir API değil, yayımlanmış bir kullanım izni bulamadık"
+ },
+ {
+  "ad": "nba_api",
+  "adres": "https://github.com/swar/nba_api",
+  "ne": "NBA takım ve oyuncu istatistikleri",
+  "durum": "kullanılmıyor",
+  "neden": "NBA sunucusu bulut sistemlerine yanıt vermiyor; sistemimiz de bulutta çalışıyor"
+ },
+ {
+  "ad": "NCAA API",
+  "adres": "https://github.com/henrygd/ncaa-api",
+  "ne": "ABD üniversite maçları",
+  "durum": "kullanılmıyor",
+  "neden": "Seçili liglerimizde üniversite ligi yok"
+ }
+]

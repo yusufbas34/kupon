@@ -4,7 +4,7 @@ Kullanım: python3 engine/dosya.py          (oran.yml yarım saatte bir, kupon.y
 Site bu dosyayı "Ajanlar tartışsın" için okur; ziyaretçinin tarayıcısı iddaa.com'a ulaşamazsa güncel oran da buradan gelir.
 Takım verisi maç başına günde bir kez çekilir, oran her seferinde yenilenir. Kuponu ve yüzdeyi değiştirmez."""
 import datetime as dt, json, os, re, sys, time
-import kupon as K
+import hareket, kupon as K
 
 YOL = os.path.join(K.AUTO, "dosya.json"); S = "https://statisticsv2.iddaa.com/statistics/"
 K.kaynak = lambda *a, **k: None      # kaynaklar.json yalnızca kupon.yml işine ait: iki iş aynı dosyaya yazmasın
@@ -70,6 +70,16 @@ def ozet_satirlari(D):
     bek = lambda G: f"son maç {G[0][0]}, son 14 günde {sum((dt.date.today() - dt.date.fromisoformat(m[0])).days <= 14 for m in G)} maç" if G else "geçmiş yok"
     return [f"{k} | {m['h']} – {m['a']} | " + (f"tablo ({m['tablo']['n']} takım): {s(m['tablo']['h'])} / {s(m['tablo']['a'])} | " if m.get("tablo") else "") + f"{bek(m['gec']['h'])} / {bek(m['gec']['a'])}" for k, m in D.items()]
 
+def kornerler(A, ad):
+    """Son 20 kornerli maç: [tarih, iç saha mı, rakip, korner, rakip korner, iy korner, iy rakip], yeniden eskiye."""
+    R = []
+    for r in reversed(A):
+        if ad not in (r["ev"], r["dep"]) or not (v := K.ist(r, "korner")): continue
+        ic = r["ev"] == ad; y = K.ist(r, "iykorner"); c = lambda q: [int(z) for z in (q if ic else q[::-1])] if q else [None, None]
+        R.append([r["tarih"], int(ic), r["dep"] if ic else r["ev"], *c(v), *c(y)])
+        if len(R) == 20: break
+    return R
+
 def son_maclar(D, P, t):
     """Ajanların yorum yazarken dayanacağı ham liste: seçimin geçmişte tutma sayısı ve son 10 maç."""
     R = []
@@ -77,18 +87,25 @@ def son_maclar(D, P, t):
         if dt.datetime.fromisoformat(m["bas"]) <= t: continue
         G = m["gec"]; ad = f"{m['h']} – {m['a']}"; R.append(f"### {k} {ad}")
         for p in sorted(P[k]):
+            if "Korner" in p:
+                Z = K.tutma(dict(HN=m["h"], AN=m["a"]), [], p, K.arsiv_oku()); R.append(f"{p}: " + (", ".join(f"{a} {x}/{n}" for a, x, n in Z) or "geçmişi yok") + " maçta tutardı"); continue
             def say(M, ev):
                 V = [K.sonucla(p, ad, *((x[3], x[4]) if ev else (x[4], x[3]),) , ((x[5], x[6]) if ev else (x[6], x[5])) if None not in x[5:7] else None) for x in M]
                 V = [v for v in V if v is not None]; return f"{sum(V)}/{len(V)}"
             R.append(f"{p}: {m['h']} {say(G['h'], 1)} (evinde {say([x for x in G['h'] if x[1]], 1)}), {m['a']} {say(G['a'], 0)} (deplasmanda {say([x for x in G['a'] if not x[1]], 0)}), aralarında {say(G['ara'], 1)}")
+        if any("Korner" in p for p in P[k]):
+            for t_, L in ((m["h"], (m.get("krn") or {}).get("h", [])[:10]), (m["a"], (m.get("krn") or {}).get("a", [])[:10])):
+                R.append(f"{t_} korner (kendi-rakip): " + " · ".join(f"{x[0][5:]} {'İ' if x[1] else 'D'} {x[2]} {x[3]}-{x[4]}" + (f" (İY {x[5]}-{x[6]})" if x[5] is not None else "") for x in L))
         for t_, L in ((m["h"], G["h"][:10]), (m["a"], G["a"][:10]), ("Aralarında", G["ara"][:5])):
             R.append(f"{t_}: " + " · ".join(f"{x[0][5:]} {'İ' if x[1] else 'D'} {x[2]} {x[3]}-{x[4]} {x[7]}" for x in L))
     return R
 
 def main():
     t = K.simdi(); P = kuponlar(t.date())
+    ev = K.bulten() or []
+    if ev: hareket.guncelle(ev, t)
     if not P: print("kupon yok"); return
-    ev = K.bulten() or []; E = {str(e["C"]): e for e in ev}; O = K.oku(YOL, {}); D = O.get("mac", {}); D = {k: v for k, v in D.items() if k in P}
+    E = {str(e["C"]): e for e in ev}; O = K.oku(YOL, {}); D = O.get("mac", {}); D = {k: v for k, v in D.items() if k in P}
     for k in P:
         e = E.get(k)
         if e and e["_t"] > t:
@@ -104,6 +121,9 @@ def main():
             if m["sp"] == 1 and not m.get("kadro") and -30 < kalan < 90: m["kadro"] = kadro(k)
         except (ConnectionError, KeyError, TypeError, ValueError) as h: print(k, type(h).__name__, h)
         m.setdefault("gec", dict(h=[], a=[], ara=[]))
+    A = K.arsiv_oku()
+    for k, m in D.items():
+        if any("Korner" in p for p in P.get(k, ())) and m.get("h"): m["krn"] = dict(h=kornerler(A, m["h"]), a=kornerler(A, m["a"]))
     K.yaz(YOL, dict(zaman=t.isoformat(timespec="minutes"), mac=D))
     y = os.path.join(K.AUTO, "ozet.md")
     if sys.argv[1:] == ["ozet"] and D and os.path.exists(y):

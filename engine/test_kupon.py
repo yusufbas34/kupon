@@ -29,7 +29,7 @@ e = dict(HN="A", AN="B", MA=[pz(1, 1, 0, 1.5, 4, 6), pz(11, 101, 1.5, 3.2, 1.25)
 av = {"Avrupa piyasası": {"ms": {"0": .62, "1": .22, "2": .16}, "au": {"3.5": .3, "1.5": .75}, "oran": {"1": 1.52, "X": 4.2, "2": 6, "3.5 Under": 1.4, "3.5 Over": 3, "1.5 Over": 1.27, "1.5 Under": 3.8}}}
 S = {s["p"]: s for s in K.secenekler(e, None, None, av)}
 esit(S["3,5 Alt"]["dn"], True, "Nesine'de olmayan"); esit(S["3,5 Alt"]["o"], 1.4, "dış oran"); esit(S["1,5 Üst"]["dn"], False, "Nesine'de olan"); esit(S["1,5 Üst"]["xo"], "1,27", "yan dış oran")
-esit(any("Korner" in p for p in S), False, "korner geçmişi yokken korner"); esit("İY Korner 4,5 Üst" in {s["p"] for s in K.secenekler(e, None, kor={"toplam": 10})}, True, "korner geçmişi varken")
+esit(S["İY Korner 4,5 Üst"]["pa"], None, "korner geçmişi yokken yalnızca piyasa"); esit("İY Korner 4,5 Üst" in {s["p"] for s in K.secenekler(e, None, kor=K.KOR_ORAN)}, True, "korner geçmişi varken")
 z = dict(h=[["2026-12-01", k % 2, 110 + k, 100] for k in range(12)], a=[["2026-12-01", k % 2, 100, 108 + k] for k in range(12)]); b = K.basket_beklenti(z)
 esit([K.basket_p(b, "ms", 0, 1) > 90, K.basket_p(b, "hnd", -30.5, 1) < 10, K.basket_p(b, "ust", 190.5, 2) > 90, round(K.basket_p(b, "dep", 100.5, 1) + K.basket_p(b, "dep", 100.5, 2))], [True, True, True, 100], "basket_p")
 esit([x[1:] for x in K.basket_tutma(dict(HN="A", AN="B"), z, "hnd", -5.5, 1)], [(12, 12), (12, 12)], "basket_tutma"); esit(K.basket_beklenti(dict(h=z["h"][:5], a=z["a"])), None, "az maç")
@@ -37,5 +37,26 @@ D = K.dis; a = {"ms": {"0": .5, "1": .25, "2": .25}, "au": {"2.5": .55}, "oran":
 esit([abs(D.ihtimal({"lam": a["plam"]}, *z) - v) < 2.5 for z, v in ((("ms", 0, "1"), 50), (("ms", 0, "2"), 25), (("ust", 2.5, "Üst"), 55))], [True] * 3, "gol_coz")
 esit([D.yazilan_oran(a, "MS 1 (A)"), D.yazilan_oran(a, "2,5 Üst"), D.yazilan_oran(a, "İY Korner 4,5 Üst"), D.yazilan_oran(None, "MS 1")], [(1.9, None), (1.75, None), (None, None), (None, None)], "yazilan_oran")
 esit([D.yazilan_oran(a, "3,5 Alt")[0], 1.2 < D.yazilan_oran(a, "3,5 Alt")[1] < 1.6], [None, True], "hesaplanan dış oran")
+# 26.12.2026: maç korneri, takım korneri, türe göre kupon, puan, oran takibi, sezon arşivi
+esit([sonucla("Korner 9,5 Üst", "A – B", (1, 0), (0, 0), None, (6, 4)), sonucla("Dep Korner 4,5 Üst", "A – B", (1, 0), (0, 0), None, (6, 4)), sonucla("Ev Korner 4,5 Üst", "A – B", (1, 0), (0, 0), None, (6, 4)), sonucla("Korner 9,5 Üst", "A – B", (1, 0), (0, 0))], [True, False, True, None], "maç korneri")
+def pk(kod, p, o, pr): return dict(code=kod, p=p, o=K.tr(o), pr=pr, m=f"T{kod} – R{kod}", t="18:00", l="x", why=[])
+import datetime as dt
+C, Yd = K.kupon_kur({"gol": [pk(1, "1,5 Üst", 1.1, 78), pk(2, "1,5 Üst", 1.12, 76), pk(3, "1,5 Üst", 1.15, 72)], "korner": [pk(1, "Korner 8,5 Üst", 1.2, 75), pk(4, "İY Korner 3,5 Üst", 1.2, 75)], "sonuc": [pk(2, "ÇŞ 1-X", 1.1, 80)]}, dt.date(2026, 12, 27))
+kd = [i["code"] for c in C for i in c["items"]]
+esit([sorted(c["name"] for c in C), len(kd) == len(set(kd)), {i["tur"] for i in Yd}], [["1,5 Üst Kuponu 1", "Korner Kuponu 1"], True, set()], "kupon_kur")
+P = K.puanla(C[0], {"puan": {str(C[0]["items"][1]["code"]): {"risk": [12, "x"], "analizci": ["bozuk"], "veri": [9, "ajan yazamaz"]}}}, {})
+esit([P["risk"], P["analizci"][2], P["veri"][0], P["skor"][0], "sef" in P], [[10, "x", "ajan"], "hesap", 4, 5, False], "puanla")
+import hareket, sezon
+t0 = dt.datetime(2026, 12, 27, 10, tzinfo=K.TSI); ev = lambda o: dict(e, C=9, GT=1, _t=t0 + dt.timedelta(hours=5), _l="İngiltere Premier Lig", MA=[pz(11, 101, 1.5, 3.2, o)])
+H = hareket.isle([ev(1.25)], t0, {}); H = hareket.isle([ev(1.25)], t0, H); H = hareket.isle([ev(1.12)], t0, H)
+esit([(x["p"], x["ilk"], x["son"], x["dus"]) for x in H["dusen"]] + [len(H["mac"]["9"]["o"]["1,5 Üst"])], [("1,5 Üst", 1.25, 1.12, 10.4), 2], "oran takibi")
+esit(hareket.isle([], t0, H)["izlenen"], 0, "başlayan maç düşer")
+A = [[f"2026-10-0{n}", f"D2|2026-10-0{n}|{a}|{b}", "x", a, b, "0", "0", h, d, "", "", ""] for n, a, b, h, d in ((1, "FC X", "Y", "2", "1"), (2, "Z", "FC X", "0", "0"), (3, "FC X", "Q", "3", "0"), (4, "W", "FC X", "1", "4"))]; ad = {}
+sezon.ogren(A, ad, [("Iks", "2026-10-01", True, 2, 1), ("Iks", "2026-10-02", False, 0, 0), ("Iks", "2026-10-03", True, 3, 0), ("Iks", "2026-10-04", False, 4, 1)]); esit(ad, {"D2|FC X": "Iks"}, "takım adını sonuçlardan öğrenme")
+oo = lambda b, t, l, v, tot=None: dict(bookmaker_id=b, market_id=t, label=l, value=v, total=tot, name=None, stopped=False)
+F, Q, n = D.sm_oran([oo(2, 69, "Over", "1.80", "9.5"), oo(2, 69, "Under", "2.00", "9.5"), oo(3, 69, "Over", "1.90", "9.5"), oo(2, 74, "1", "1.72", "Over 4.5"), oo(2, 74, "1", "2.00", "Under 4.5"), oo(2, 80, "Over", "1.20", "1.5"), oo(2, 80, "Under", "4.50", "1.5"), oo(2, 80, "Over", "1.9", "2")])
+esit([F["kor 9.5 Üst"], round(Q["evkor 4.5 Üst"], 3), sorted(F)[-1], n, "ust 2 Üst" in F], [1.8, .538, "ust 1.5 Üst", 1, False], "sm_oran")
+av2 = {"Avrupa piyasası": D.kat({}, dict(o=F, pd=Q, n=n))}; S2 = {s["p"]: s for s in K.secenekler(dict(HN="A", AN="B", MA=[]), None, None, av2)}
+esit([S2["Korner 9,5 Üst"]["dn"], S2["Korner 9,5 Üst"]["o"], S2["1,5 Üst"]["o"]], [True, 1.8, 1.2], "Nesine'de olmayan korner dışarıdan")
 print("kural testleri tamam" if not kotu else f"{kotu} hata")
 sys.exit(bool(kotu))

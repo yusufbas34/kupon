@@ -32,6 +32,7 @@ jobs:
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
           API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+          SPORTMONKS_TOKEN: ${{ secrets.SPORTMONKS_TOKEN }}
       - if: github.event_name == 'push' || inputs.is == 'sabah' || (github.event_name == 'schedule' && github.event.schedule != '23 12-21/2 * * *')
         run: python3 engine/dosya.py ozet
         continue-on-error: true

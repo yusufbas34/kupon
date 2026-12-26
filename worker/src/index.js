@@ -1,7 +1,7 @@
 // Danışman aracısı: sitedeki düğme buraya yalnızca maç kodu yollar, Claude API anahtarı burada gizli kalır.
 import { DurableObject } from "cloudflare:workers";
 import Anthropic from "@anthropic-ai/sdk";
-import { macBul, soru, denetle, bugun, SEMA, SISTEM } from "./hesap.js";
+import { macBul, kuponBul, soru, denetle, bugun, SEMA, SISTEM } from "./hesap.js";
 
 const TAKILDI = 8 * 6e4, DENEME = 2;
 
@@ -12,7 +12,7 @@ export default {
     const ver = (d, s = 200) => new Response(JSON.stringify(d), { status: s, headers: bas });
     if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: { ...bas, "Access-Control-Allow-Methods": "GET, POST" } });
     if (!izin) return ver({ durum: "hata", neden: "izin" }, 403);
-    const kod = /^\/mac\/(\d{1,12})$/.exec(new URL(req.url).pathname)?.[1];
+    const [, tip, no] = /^\/(mac|kupon)\/(\d{1,12})$/.exec(new URL(req.url).pathname) || [], kod = no && (tip === "kupon" ? "k" : "") + no;
     if (!kod || !["GET", "POST"].includes(req.method)) return ver({ durum: "hata", neden: "adres" }, 404);
     const defter = env.DEFTER.get(env.DEFTER.idFromName("ana"));
     return ver(req.method === "GET" ? await defter.bak(kod) : await defter.sor(kod));
@@ -33,7 +33,7 @@ export class Defter extends DurableObject {
     const al = u => fetch(this.env.SITE + u, { cf: { cacheTtl: 0 } }).then(r => (r.ok ? r.json() : null)).catch(() => null);
     const son = ((await al("data/index.json"))?.dates || []).slice().sort().filter(g => g <= bugun()).pop();
     const [gun, dosya, ajan] = await Promise.all([son && al(`data/${son}.json`), al("data/auto/dosya.json"), al("data/auto/ajan.json")]);
-    const m = macBul(gun, dosya, ajan, kod);
+    const m = kod[0] === "k" ? kuponBul(gun, dosya, ajan, kod.slice(1)) : macBul(gun, dosya, ajan, kod);
     // Ağ beklemesi sırasında başka istek gelmiş olabilir: kilit burada, bölünmeden alınır
     return this.ctx.blockConcurrencyWhile(async () => {
       const once = await this.bak(kod), eski = await this.ctx.storage.get("m:" + kod);
