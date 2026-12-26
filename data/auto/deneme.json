@@ -1,0 +1,14 @@
+{
+ "OpenLigaDB": {
+  "ok": true,
+  "kod": 200,
+  "bayt": 18087,
+  "zaman": "2026-12-26T13:43+03:00"
+ },
+ "TheSportsDB": {
+  "ok": true,
+  "kod": 200,
+  "bayt": 4783,
+  "zaman": "2026-12-26T13:43+03:00"
+ }
+}
