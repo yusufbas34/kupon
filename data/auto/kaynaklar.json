@@ -2,37 +2,37 @@
  "nesine_skor": {
   "ok": true,
   "durum": "HTTP 200",
-  "adet": 0,
-  "denendi": "2026-12-26T13:43+03:00",
-  "basarili": "2026-12-26T13:43+03:00"
+  "adet": 3,
+  "denendi": "2026-12-26T13:46+03:00",
+  "basarili": "2026-12-26T13:46+03:00"
  },
  "nesine_bulten": {
   "ok": true,
   "durum": "HTTP 200",
   "adet": 480,
-  "denendi": "2026-12-26T13:43+03:00",
-  "basarili": "2026-12-26T13:43+03:00"
+  "denendi": "2026-12-26T13:46+03:00",
+  "basarili": "2026-12-26T13:46+03:00"
  },
  "iddaa_lab": {
   "ok": true,
   "durum": "HTTP 200",
   "adet": 171,
-  "denendi": "2026-12-26T13:43+03:00",
-  "basarili": "2026-12-26T13:43+03:00"
+  "denendi": "2026-12-26T13:46+03:00",
+  "basarili": "2026-12-26T13:46+03:00"
  },
  "arsiv": {
   "ok": true,
   "durum": "",
-  "adet": 441,
-  "denendi": "2026-12-26T13:40+03:00",
-  "basarili": "2026-12-26T13:40+03:00"
+  "adet": 941,
+  "denendi": "2026-12-26T13:46+03:00",
+  "basarili": "2026-12-26T13:46+03:00"
  },
  "iddaa_gecmis": {
   "ok": true,
   "durum": "HTTP 200",
   "adet": 29,
-  "denendi": "2026-12-26T13:43+03:00",
-  "basarili": "2026-12-26T13:43+03:00"
+  "denendi": "2026-12-26T13:46+03:00",
+  "basarili": "2026-12-26T13:46+03:00"
  },
  "football_analytics": {
   "ok": true,
@@ -58,7 +58,7 @@
   "ok": false,
   "durum": "anahtar geçersiz",
   "adet": 0,
-  "denendi": "2026-12-26T13:43+03:00"
+  "denendi": "2026-12-26T13:46+03:00"
  },
  "sportmonks": {
   "ok": true,
@@ -71,8 +71,8 @@
   "ok": true,
   "durum": "HTTP 200",
   "adet": 144,
-  "denendi": "2026-12-26T13:43+03:00",
-  "basarili": "2026-12-26T13:43+03:00"
+  "denendi": "2026-12-26T13:46+03:00",
+  "basarili": "2026-12-26T13:46+03:00"
  },
  "sportmonks_oran": {
   "ok": true,
