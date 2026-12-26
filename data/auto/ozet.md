@@ -1,4 +1,4 @@
-# 2026-12-26 taslak · oranlar 26 Ara 17.04 (Nesine)
+# 2026-12-26 taslak · oranlar 26 Ara 17.08 (Nesine)
 Seçili liglerde 25 futbol maçı var (bültende 151); 25 aday; güven yüzünden 0, MBS yüzünden 0 maç elendi.
 En güvenilir kupon %66,4; art arda 5 basamak ≈ %12,9.
 
@@ -14,7 +14,7 @@ En güvenilir kupon %66,4; art arda 5 basamak ≈ %12,9.
   oran hareketi: 3,5 Üst 2,68→2,54, Dep 1,5 Üst 1,98→1,89, 2,5 Alt 1,73→1,80, 1,5 Alt 3,43→3,62
 3407306 | 18:00 Tottenham – Bournemouth | İngiltere Premier Lig | 1,5 Üst 1,08 | piyasa 76.8 model 76.3 geçmiş 78.9 · Football Analytics 71.8 · Avrupa piyasası 76.4 → %76 (başa baş %92,6) | alt: -
   birleşik: gol 2,9 (1,5Ü %79, 2,5Ü %56, 3,5Ü %34) | korner 10,1 (7,5Ü %77, 8,5Ü %66, 9,5Ü %54, 10,5Ü %43) | sari 3,9 (3,5Ü %54, 4,5Ü %34)
-  oran hareketi: Korner 12,5 Üst 2,80→2,62, Dep Korner 4,5 Üst 1,78→1,67, Korner 11,5 Üst 2,15→2,02, Korner 10,5 Üst 1,71→1,62
+  oran hareketi: Dep Korner 4,5 Üst 1,78→1,66, Korner 12,5 Üst 2,80→2,62, Korner 11,5 Üst 2,15→2,02, 1,5 Alt 3,80→3,58
 
 ## Korner Kuponu 1 · oran 1,21 · güven %66.4 · risk: pas (başa baş için güven %82,6 gerekir)
 3407302 | 18:00 Everton – Sunderland | İngiltere Premier Lig | Korner 13,5 Alt 1,08 | piyasa 84.0 model - geçmiş 87.2 · Avrupa piyasası 84.0 → %83 (başa baş %92,6) | alt: Korner 6,5 Üst 1,11 (Nesine yok) (%80); Korner 12,5 Alt 1,16 (Nesine yok) (%76); Korner 7,5 Üst 1,12 (%70) | ⚠ Nesine'de yok, dış oran
@@ -66,12 +66,12 @@ g3407304 | 23:00 Newcastle Utd – Man. City | İngiltere Premier Lig | Ev 1,5 �
   birleşik: gol 3,0 (1,5Ü %80, 2,5Ü %58, 3,5Ü %35) | korner 10,5 (7,5Ü %80, 8,5Ü %70, 9,5Ü %59, 10,5Ü %48) | sari 3,5 (3,5Ü %45, 4,5Ü %27)
 3407274 | 18:00 Preston – Derby County | İngiltere Championship | 1,5 Üst 1,17 | piyasa 70.8 model 69.9 geçmiş 71.7 · Football Analytics 77.6 · Avrupa piyasası 72.8 → %70 (başa baş %85,5) | alt: - | ⚠ güven %75 altında
   birleşik: gol 2,5 (1,5Ü %72, 2,5Ü %46, 3,5Ü %25)
-  oran hareketi: Dep 0,5 Alt 2,95→2,60, 1,5 Alt 2,97→2,71, Dep 1,5 Alt 1,32→1,23, MS 1 2,36→2,20
+  oran hareketi: Dep 0,5 Alt 2,95→2,62, MS 1 2,36→2,13, Dep 1,5 Alt 1,32→1,24, ÇŞ 1-X 1,29→1,22
 
 ## Yedek: Korner (yalnızca bu türün kuponuna girer)
 3407305 | 18:00 Fulham – Brighton | İngiltere Premier Lig | Korner 13,5 Alt 1,08 | piyasa 83.3 model - geçmiş 85.7 · Avrupa piyasası 83.3 → %82 (başa baş %92,6) | alt: Korner 6,5 Üst 1,09 (Nesine yok) (%81); Korner 12,5 Alt 1,18 (Nesine yok) (%75); Korner 7,5 Üst 1,12 (%71) | ⚠ Nesine'de yok, dış oran
   birleşik: gol 2,7 (1,5Ü %74, 2,5Ü %50, 3,5Ü %28) | korner 9,8 (7,5Ü %74, 8,5Ü %63, 9,5Ü %51, 10,5Ü %40) | sari 3,8 (3,5Ü %52, 4,5Ü %32)
-  oran hareketi: Ev 0,5 Alt 2,36→2,18, KG Yok 1,83→1,72, 1,5 Alt 3,52→3,31, Ev 1,5 Alt 1,17→1,12
+  oran hareketi: Ev 0,5 Alt 2,36→2,20, MS 2 1,58→1,50, Ev 0,5 Üst 1,29→1,35, ÇŞ 1-X 1,72→1,83
 3407168 | 18:00 Dundee – St. Mirren | İskoçya Premiership | Korner 7,5 Üst 1,16 | piyasa 77.1 model - geçmiş 80.0 · Avrupa piyasası 77.1 → %76 (başa baş %86,2) | alt: Korner 13,5 Alt 1,12 (Nesine yok) (%78); Korner 6,5 Üst 1,07 (Nesine yok) (%80); Korner 12,5 Alt 1,23 (Nesine yok) (%71) | ⚠ Nesine'de yok, dış oran
   birleşik: gol 3,0 (1,5Ü %80, 2,5Ü %58, 3,5Ü %35) | korner 10,5 (7,5Ü %80, 8,5Ü %70, 9,5Ü %59, 10,5Ü %48) | sari 3,5 (3,5Ü %45, 4,5Ü %27)
 3407165 | 18:00 Celtic – Motherwell | İskoçya Premiership | Korner 8,5 Üst 1,17 | piyasa 76.6 model - geçmiş 78.2 · Avrupa piyasası 76.6 → %75 (başa baş %85,5) | alt: Korner 14,5 Alt 1,15 (Nesine yok) (%76); Korner 7,5 Üst 1,08 (Nesine yok) (%80); Korner 15,5 Alt 1,08 (Nesine yok) (%80) | ⚠ Nesine'de yok, dış oran
@@ -102,7 +102,7 @@ g3407046 | 22:45 Standard Liege – U. S. Gilloise | Belçika Pro Lig | Dep Korn
   oran hareketi: Dep 1,5 Alt 2,11→2,20, ÇŞ 1-X 2,16→2,26, MS 1 5,15→5,51
 
 ## Bu sabahki kaynaklar
-Geldi: nesine_skor (8), nesine_bulten (416), iddaa_lab (177), arsiv (954), iddaa_gecmis (29), football_analytics (19), odds_api (37), sportmonks (495), openligadb (144), sportmonks_oran (12), canli_oneri (0)
+Geldi: nesine_skor (0), nesine_bulten (416), iddaa_lab (177), arsiv (954), iddaa_gecmis (29), football_analytics (19), odds_api (37), sportmonks (495), openligadb (144), sportmonks_oran (12), canli_oneri (5)
 Gelmedi: clubelo (URLError), api_football (anahtar geçersiz)
 Yoklanan açık kaynaklar: OpenLigaDB yanıt verdi, TheSportsDB yanıt verdi. Tüm liste ve nedenleri: data/kaynak_listesi.json
 
