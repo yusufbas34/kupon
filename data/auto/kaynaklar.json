@@ -3,22 +3,22 @@
   "ok": true,
   "durum": "HTTP 200",
   "adet": 0,
-  "denendi": "2026-12-26T13:18+03:00",
-  "basarili": "2026-12-26T13:18+03:00"
+  "denendi": "2026-12-26T13:20+03:00",
+  "basarili": "2026-12-26T13:20+03:00"
  },
  "nesine_bulten": {
   "ok": true,
   "durum": "HTTP 200",
   "adet": 480,
-  "denendi": "2026-12-26T13:18+03:00",
-  "basarili": "2026-12-26T13:18+03:00"
+  "denendi": "2026-12-26T13:20+03:00",
+  "basarili": "2026-12-26T13:20+03:00"
  },
  "iddaa_lab": {
   "ok": true,
   "durum": "HTTP 200",
   "adet": 171,
-  "denendi": "2026-12-26T13:18+03:00",
-  "basarili": "2026-12-26T13:18+03:00"
+  "denendi": "2026-12-26T13:20+03:00",
+  "basarili": "2026-12-26T13:20+03:00"
  },
  "arsiv": {
   "ok": true,
@@ -31,8 +31,8 @@
   "ok": true,
   "durum": "HTTP 200",
   "adet": 29,
-  "denendi": "2026-12-26T13:18+03:00",
-  "basarili": "2026-12-26T13:18+03:00"
+  "denendi": "2026-12-26T13:20+03:00",
+  "basarili": "2026-12-26T13:20+03:00"
  },
  "football_analytics": {
   "ok": true,
@@ -58,6 +58,6 @@
   "ok": false,
   "durum": "plan ya da anahtar hatası",
   "adet": 0,
-  "denendi": "2026-12-26T13:18+03:00"
+  "denendi": "2026-12-26T13:20+03:00"
  }
 }
