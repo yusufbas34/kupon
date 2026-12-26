@@ -1,3 +1,28 @@
 {
- "ad": {}
+ "ad": {
+  "E0|AFC Bournemouth": "Bournemouth",
+  "E0|Aston Villa": "Aston Villa",
+  "E0|Brentford": "Brentford",
+  "E0|Brighton & Hove Albion": "Brighton",
+  "E0|Everton": "Everton",
+  "E0|Fulham": "Fulham",
+  "E0|Hull City": "Hull City",
+  "E0|Ipswich Town": "Ipswich Town",
+  "E0|Leeds United": "Leeds Utd",
+  "E0|Liverpool": "Liverpool",
+  "E0|Newcastle United": "Newcastle Utd",
+  "E0|Sunderland": "Sunderland",
+  "E0|Tottenham Hotspur": "Tottenham",
+  "SC0|Aberdeen": "Aberdeen",
+  "SC0|Celtic": "Celtic",
+  "SC0|Dundee": "Dundee",
+  "SC0|Dundee United": "Dundee Utd",
+  "SC0|Falkirk": "Falkirk",
+  "SC0|Kilmarnock": "Kilmarnock",
+  "SC0|Motherwell": "Motherwell",
+  "SC0|Rangers": "Rangers",
+  "SC0|St. Johnstone": "St. Johnstone",
+  "SC0|St. Mirren": "St. Mirren"
+ },
+ "gun": "2026-12-26"
 }

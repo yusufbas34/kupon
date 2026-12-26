@@ -1,0 +1,496 @@
+tarih,lig,ev,dep,iy_ev,iy_dep,ms_ev,ms_dep,iyk_ev,iyk_dep,k_ev,k_dep,s_ev,s_dep
+2026-07-24,DK,Viborg FF,Odense BK,0,0,1,0,2,5,7,10,2,1
+2026-07-25,DK,AGF,Brøndby IF,0,0,1,1,6,1,10,6,1,5
+2026-07-26,DK,FC København,Lyngby Boldklub,1,2,3,2,2,3,5,5,2,2
+2026-07-26,DK,Horsens,Nordsjælland,1,1,1,1,2,7,4,13,0,0
+2026-07-26,DK,Sønderjyske Fodbold,FC Midtjylland,2,2,2,3,1,2,5,4,1,2
+2026-07-27,DK,Randers FC,Silkeborg IF,1,1,1,1,3,5,5,7,1,0
+2026-07-31,SC0,Dundee United,Rangers,1,0,1,1,3,4,5,10,1,3
+2026-08-01,DK,Lyngby Boldklub,AGF,0,1,2,2,1,0,4,2,2,3
+2026-08-01,SC0,Aberdeen,Hearts,0,1,2,1,2,1,4,6,3,2
+2026-08-01,SC0,Falkirk,St. Mirren,0,1,0,2,2,3,7,7,0,4
+2026-08-02,DK,Brøndby IF,Viborg FF,0,0,1,0,2,1,8,3,2,3
+2026-08-02,DK,FC Midtjylland,Horsens,2,0,2,1,2,2,7,3,2,3
+2026-08-02,DK,Nordsjælland,Randers FC,0,0,1,0,7,1,11,4,2,2
+2026-08-02,DK,Silkeborg IF,FC København,1,2,1,3,3,3,7,4,0,0
+2026-08-02,SC0,Hibernian,Motherwell,0,1,1,2,2,2,9,2,1,3
+2026-08-02,SC0,St. Johnstone,Kilmarnock,1,1,4,3,4,1,6,3,2,2
+2026-08-03,DK,Odense BK,Sønderjyske Fodbold,0,0,1,0,4,6,7,9,1,1
+2026-08-03,SC0,Celtic,Dundee,0,0,1,0,6,3,9,4,1,1
+2026-08-07,DK,Sønderjyske Fodbold,Viborg FF,0,0,0,0,2,4,4,7,1,0
+2026-08-08,SC0,Dundee,Aberdeen,1,0,2,0,2,2,5,4,1,3
+2026-08-08,SC0,St. Mirren,St. Johnstone,0,0,1,0,3,0,5,2,2,1
+2026-08-09,DK,Horsens,Brøndby IF,0,1,0,2,2,2,3,6,2,2
+2026-08-09,DK,Randers FC,Lyngby Boldklub,1,0,2,0,2,7,3,9,0,1
+2026-08-09,SC0,Hearts,Dundee United,2,0,4,0,4,2,7,2,1,2
+2026-08-09,SC0,Kilmarnock,Celtic,0,3,1,5,3,2,5,7,1,0
+2026-08-09,SC0,Motherwell,Falkirk,0,0,0,0,2,0,2,2,2,2
+2026-08-09,SC0,Rangers,Hibernian,0,1,1,2,3,3,7,3,1,1
+2026-08-10,DK,Silkeborg IF,Odense BK,0,0,1,0,3,2,6,3,1,3
+2026-08-14,DK,Viborg FF,AGF,1,1,2,1,2,5,3,10,0,1
+2026-08-16,DK,Lyngby Boldklub,FC Midtjylland,0,0,1,1,1,4,3,5,2,3
+2026-08-16,DK,Nordsjælland,Silkeborg IF,0,0,1,0,4,0,8,1,2,2
+2026-08-16,DK,Odense BK,Horsens,1,1,1,2,4,1,9,3,1,0
+2026-08-16,DK,Randers FC,FC København,0,3,0,4,2,3,6,4,1,0
+2026-08-17,DK,Brøndby IF,Sønderjyske Fodbold,3,0,3,2,8,0,10,1,2,4
+2026-08-21,E0,Arsenal,Coventry City,2,0,3,0,5,1,8,2,1,1
+2026-08-22,E0,Brentford,Tottenham Hotspur,2,0,3,0,2,0,7,3,1,1
+2026-08-22,E0,Everton,Crystal Palace,1,0,2,0,2,0,4,0,0,1
+2026-08-22,E0,Hull City,Manchester United,2,0,2,0,1,1,1,6,2,1
+2026-08-22,E0,Ipswich Town,Sunderland,1,1,2,1,0,4,3,5,0,3
+2026-08-22,E0,Nottingham Forest,Leeds United,0,0,0,1,1,1,3,2,2,1
+2026-08-22,SC0,Dundee United,Dundee,0,1,0,2,2,3,6,6,4,3
+2026-08-23,DK,AGF,Odense BK,1,2,2,2,5,0,15,0,0,6
+2026-08-23,DK,FC Midtjylland,Randers FC,1,0,1,0,5,4,10,5,1,2
+2026-08-23,DK,Horsens,Lyngby Boldklub,1,0,2,1,2,6,2,9,4,3
+2026-08-23,DK,Sønderjyske Fodbold,Nordsjælland,0,1,0,3,3,2,6,4,2,2
+2026-08-23,DK,Viborg FF,FC København,3,0,4,0,0,4,1,6,0,3
+2026-08-23,E0,Brighton & Hove Albion,Aston Villa,4,0,4,0,2,1,5,2,2,3
+2026-08-23,E0,Manchester City,AFC Bournemouth,0,1,2,1,4,1,8,3,1,2
+2026-08-23,E0,Newcastle United,Liverpool,1,0,2,2,2,4,2,6,5,3
+2026-08-24,DK,Brøndby IF,Silkeborg IF,0,1,3,1,5,3,9,4,3,3
+2026-08-24,E0,Fulham,Chelsea,1,2,2,3,4,3,6,4,2,3
+2026-08-28,D1,FC Bayern München,VfB Stuttgart,1,0,5,1,5,2,9,3,1,3
+2026-08-28,DK,Horsens,Viborg FF,0,2,2,3,1,6,3,6,3,1
+2026-08-28,E0,Crystal Palace,Manchester City,0,1,1,4,2,2,2,6,1,2
+2026-08-29,D1,Borussia Dortmund,Hamburger SV,2,0,2,0,2,0,3,1,2,1
+2026-08-29,D1,Elversberg,Bayer 04 Leverkusen,2,0,3,2,4,1,4,3,3,2
+2026-08-29,D1,FC Köln,TSG Hoffenheim,0,1,3,2,2,1,6,7,0,2
+2026-08-29,D1,FC Union Berlin,Eintracht Frankfurt,1,2,3,3,1,1,5,2,2,4
+2026-08-29,D1,FSV Mainz 05,Paderborn,0,0,0,0,4,2,11,2,1,2
+2026-08-29,D1,RB Leipzig,Borussia Mönchengladbach,1,0,3,0,3,2,7,6,1,0
+2026-08-29,E0,AFC Bournemouth,Everton,1,0,1,1,3,4,10,7,3,2
+2026-08-29,E0,Coventry City,Hull City,0,0,0,1,2,2,6,2,1,4
+2026-08-29,E0,Liverpool,Nottingham Forest,0,1,2,2,2,4,3,5,4,2
+2026-08-29,E0,Tottenham Hotspur,Newcastle United,0,0,0,2,6,5,9,7,1,2
+2026-08-29,SC0,Celtic,Falkirk,2,0,2,1,3,2,6,3,1,4
+2026-08-29,SC0,Hearts,St. Johnstone,2,0,2,1,6,2,8,4,0,0
+2026-08-29,SC0,Kilmarnock,Dundee United,0,3,0,4,2,2,3,5,3,3
+2026-08-30,D1,FC Augsburg,Schalke 04,1,0,3,0,4,3,11,3,1,0
+2026-08-30,D1,SC Freiburg,Werder Bremen,2,0,4,1,4,0,6,5,1,1
+2026-08-30,DK,Lyngby Boldklub,Odense BK,0,0,1,1,1,3,4,6,4,4
+2026-08-30,DK,Nordsjælland,Brøndby IF,2,0,3,1,2,4,4,5,3,1
+2026-08-30,DK,Randers FC,AGF,2,0,2,1,0,2,1,5,3,2
+2026-08-30,DK,Silkeborg IF,FC Midtjylland,1,0,1,1,1,5,4,7,0,0
+2026-08-30,E0,Chelsea,Brighton & Hove Albion,3,1,4,3,2,4,4,7,1,3
+2026-08-30,E0,Leeds United,Brentford,0,1,1,1,0,4,5,6,0,4
+2026-08-30,E0,Manchester United,Ipswich Town,1,1,5,2,4,2,8,4,1,3
+2026-08-30,E0,Sunderland,Fulham,0,0,1,0,3,1,3,4,0,2
+2026-08-30,SC0,Aberdeen,Rangers,0,0,0,1,2,3,6,6,6,3
+2026-08-30,SC0,Dundee,Hibernian,0,1,1,2,0,3,3,5,1,1
+2026-08-30,SC0,St. Mirren,Motherwell,3,2,3,3,4,3,7,7,2,2
+2026-08-31,DK,FC København,Sønderjyske Fodbold,2,1,3,1,6,0,7,3,1,1
+2026-08-31,E0,Aston Villa,Arsenal,0,0,0,1,1,3,2,4,3,1
+2026-09-02,DK,AGF,FC Midtjylland,0,1,0,2,2,1,8,5,2,3
+2026-09-02,SC0,Celtic,Aberdeen,3,0,3,0,8,3,15,5,1,1
+2026-09-02,SC0,Dundee,St. Johnstone,0,0,1,1,1,4,2,5,0,2
+2026-09-02,SC0,Falkirk,Rangers,1,1,1,2,3,2,5,6,2,1
+2026-09-02,SC0,Kilmarnock,St. Mirren,0,1,0,1,3,2,7,3,2,2
+2026-09-02,SC0,Motherwell,Dundee United,1,0,3,0,6,0,9,3,1,0
+2026-09-03,DK,FC København,Nordsjælland,2,0,2,0,1,0,2,0,3,2
+2026-09-03,SC0,Hibernian,Hearts,0,2,1,3,1,5,7,8,3,0
+2026-09-04,D1,VfB Stuttgart,FC Köln,1,0,4,1,5,3,10,8,1,3
+2026-09-04,DK,Viborg FF,Lyngby Boldklub,0,1,0,2,4,4,7,5,0,0
+2026-09-04,E0,Ipswich Town,Liverpool,0,2,0,2,3,2,4,3,1,3
+2026-09-05,D1,Bayer 04 Leverkusen,FC Union Berlin,2,0,4,0,5,0,11,1,2,2
+2026-09-05,D1,Borussia Mönchengladbach,Elversberg,2,1,3,4,4,2,13,4,3,1
+2026-09-05,D1,Paderborn,SC Freiburg,0,1,0,1,5,3,5,4,3,3
+2026-09-05,D1,Schalke 04,FC Bayern München,0,0,0,0,0,4,0,11,2,2
+2026-09-05,D1,TSG Hoffenheim,Borussia Dortmund,1,0,2,3,3,2,10,3,4,2
+2026-09-05,D1,Werder Bremen,RB Leipzig,1,0,3,1,0,4,2,7,1,0
+2026-09-05,DK,AGF,Silkeborg IF,0,2,2,2,4,0,8,3,1,0
+2026-09-05,E0,Brentford,Sunderland,0,0,1,1,3,3,4,3,3,2
+2026-09-05,E0,Brighton & Hove Albion,Leeds United,0,1,1,1,2,4,7,6,3,3
+2026-09-05,E0,Fulham,Crystal Palace,2,1,2,3,2,1,7,1,0,0
+2026-09-05,E0,Hull City,Aston Villa,0,0,0,0,2,3,3,4,2,0
+2026-09-05,E0,Manchester City,Coventry City,1,0,1,0,4,2,4,5,1,2
+2026-09-05,E0,Newcastle United,AFC Bournemouth,1,2,2,2,2,2,4,3,2,3
+2026-09-05,E0,Nottingham Forest,Tottenham Hotspur,0,0,0,0,2,5,2,10,2,2
+2026-09-05,SC0,Aberdeen,Kilmarnock,0,0,0,0,3,2,6,7,5,3
+2026-09-05,SC0,Dundee United,Falkirk,0,1,1,1,7,5,14,5,3,2
+2026-09-05,SC0,Rangers,Motherwell,1,0,1,0,3,3,7,5,0,0
+2026-09-05,SC0,St. Mirren,Celtic,1,0,1,2,3,6,6,10,4,1
+2026-09-06,D1,Eintracht Frankfurt,FC Augsburg,1,0,1,4,4,2,9,4,1,1
+2026-09-06,D1,Hamburger SV,FSV Mainz 05,0,2,0,5,1,2,4,5,1,3
+2026-09-06,DK,Brøndby IF,Randers FC,0,1,0,3,2,3,8,5,1,3
+2026-09-06,DK,Odense BK,FC København,0,2,0,5,1,1,6,2,2,2
+2026-09-06,DK,Sønderjyske Fodbold,Horsens,1,2,2,5,1,0,1,1,3,3
+2026-09-06,E0,Arsenal,Chelsea,1,1,2,1,2,0,5,3,2,4
+2026-09-06,E0,Everton,Manchester United,0,0,2,2,0,2,4,3,3,3
+2026-09-06,SC0,Hearts,Dundee,0,1,2,1,9,2,14,2,2,3
+2026-09-07,DK,FC Midtjylland,Nordsjælland,0,0,2,2,2,1,4,3,1,1
+2026-09-09,SC0,Rangers,St. Mirren,0,0,1,0,9,0,12,0,1,1
+2026-09-09,SC0,St. Johnstone,Celtic,0,0,0,1,2,7,2,11,2,2
+2026-09-11,D1,FC Union Berlin,Schalke 04,0,1,1,3,1,5,4,5,3,1
+2026-09-11,DK,FC København,Horsens,1,0,2,0,4,3,7,4,1,3
+2026-09-12,D1,Borussia Dortmund,Paderborn,1,0,3,0,2,2,7,3,1,1
+2026-09-12,D1,FC Augsburg,Bayer 04 Leverkusen,0,1,2,2,1,5,2,14,1,1
+2026-09-12,D1,FC Köln,Werder Bremen,1,0,1,1,4,3,8,5,2,1
+2026-09-12,D1,FSV Mainz 05,Eintracht Frankfurt,0,2,1,3,1,4,4,5,0,2
+2026-09-12,D1,SC Freiburg,Borussia Mönchengladbach,2,0,5,0,3,2,6,2,1,4
+2026-09-12,D1,TSG Hoffenheim,VfB Stuttgart,1,0,2,1,1,0,5,7,1,0
+2026-09-12,E0,AFC Bournemouth,Brentford,1,1,2,2,1,0,2,1,5,1
+2026-09-12,E0,Aston Villa,Nottingham Forest,0,0,1,2,5,0,6,1,2,5
+2026-09-12,E0,Chelsea,Hull City,1,2,2,2,6,2,10,4,1,5
+2026-09-12,E0,Crystal Palace,Ipswich Town,1,2,2,3,5,0,6,3,1,3
+2026-09-12,E0,Liverpool,Fulham,0,0,0,0,3,3,5,8,0,1
+2026-09-12,E0,Sunderland,Arsenal,0,0,0,2,2,1,4,2,5,2
+2026-09-12,E0,Tottenham Hotspur,Everton,0,0,0,0,2,3,5,6,0,2
+2026-09-13,D1,Elversberg,FC Bayern München,0,1,1,2,2,1,3,9,2,0
+2026-09-13,D1,RB Leipzig,Hamburger SV,2,0,5,0,3,4,7,7,1,2
+2026-09-13,DK,Lyngby Boldklub,Sønderjyske Fodbold,1,0,1,1,3,2,6,6,0,0
+2026-09-13,DK,Nordsjælland,AGF,0,0,2,0,1,3,2,4,2,2
+2026-09-13,DK,Randers FC,Odense BK,0,1,1,2,3,6,3,11,3,1
+2026-09-13,DK,Silkeborg IF,Viborg FF,1,0,1,1,1,3,4,6,1,1
+2026-09-13,E0,Coventry City,Brighton & Hove Albion,0,1,0,5,4,3,5,3,0,0
+2026-09-13,E0,Manchester United,Manchester City,0,0,0,1,1,4,6,7,1,2
+2026-09-14,DK,FC Midtjylland,Brøndby IF,2,0,4,1,2,0,6,2,1,4
+2026-09-14,E0,Leeds United,Newcastle United,3,0,4,1,3,2,5,5,1,2
+2026-09-15,SC0,Falkirk,Hearts,1,1,2,1,1,3,3,4,4,3
+2026-09-15,SC0,Hibernian,Kilmarnock,0,1,0,1,2,4,15,7,0,3
+2026-09-15,SC0,Motherwell,Aberdeen,0,1,0,4,3,2,5,2,2,3
+2026-09-18,D1,FC Bayern München,FC Union Berlin,3,0,7,0,5,0,9,2,1,3
+2026-09-18,DK,Lyngby Boldklub,Silkeborg IF,0,1,0,4,5,1,7,1,4,2
+2026-09-18,E0,Brentford,Chelsea,0,0,3,0,2,3,4,12,2,0
+2026-09-19,D1,Borussia Mönchengladbach,FSV Mainz 05,1,2,3,4,3,1,6,4,6,5
+2026-09-19,D1,Eintracht Frankfurt,SC Freiburg,2,1,2,2,1,5,3,5,2,2
+2026-09-19,D1,Hamburger SV,FC Köln,1,0,2,1,2,3,3,5,2,3
+2026-09-19,D1,VfB Stuttgart,Borussia Dortmund,0,0,0,1,2,2,6,2,2,5
+2026-09-19,D1,Werder Bremen,FC Augsburg,0,1,3,2,2,0,2,2,2,2
+2026-09-19,DK,Odense BK,FC Midtjylland,0,1,1,1,5,1,9,2,2,3
+2026-09-19,E0,Brighton & Hove Albion,Arsenal,2,0,3,0,2,0,5,6,4,1
+2026-09-19,E0,Everton,Ipswich Town,1,0,1,0,0,3,4,4,2,2
+2026-09-19,E0,Newcastle United,Hull City,2,0,2,1,2,2,4,7,1,5
+2026-09-19,E0,Nottingham Forest,Coventry City,0,0,0,1,1,1,6,2,2,0
+2026-09-19,E0,Tottenham Hotspur,Aston Villa,0,1,2,3,7,1,11,1,1,2
+2026-09-19,SC0,Dundee,Motherwell,2,1,2,1,3,1,9,9,1,1
+2026-09-19,SC0,Hibernian,Aberdeen,0,1,1,1,1,5,6,9,2,2
+2026-09-19,SC0,Kilmarnock,Hearts,1,0,1,1,1,2,2,6,2,2
+2026-09-19,SC0,St. Johnstone,Falkirk,0,0,1,1,2,5,3,8,4,0
+2026-09-19,SC0,St. Mirren,Dundee United,0,3,0,3,1,1,4,7,2,2
+2026-09-20,D1,Bayer 04 Leverkusen,RB Leipzig,1,0,2,0,1,3,9,6,2,3
+2026-09-20,D1,Paderborn,TSG Hoffenheim,2,0,3,1,5,0,6,5,0,1
+2026-09-20,D1,Schalke 04,Elversberg,0,0,0,0,3,1,4,4,1,2
+2026-09-20,DK,Brøndby IF,FC København,0,0,0,1,1,3,1,4,1,2
+2026-09-20,DK,Horsens,AGF,0,0,2,2,2,2,3,2,2,2
+2026-09-20,DK,Sønderjyske Fodbold,Randers FC,2,1,4,2,2,3,4,4,3,0
+2026-09-20,DK,Viborg FF,Nordsjælland,3,1,4,1,3,1,4,5,0,2
+2026-09-20,E0,AFC Bournemouth,Liverpool,0,0,0,1,2,1,3,3,1,2
+2026-09-20,E0,Fulham,Manchester United,0,0,1,1,2,3,3,13,3,0
+2026-09-20,E0,Leeds United,Crystal Palace,0,0,0,0,4,1,4,3,2,3
+2026-09-20,E0,Manchester City,Sunderland,3,2,5,3,2,3,6,5,0,1
+2026-09-20,SC0,Celtic,Rangers,0,1,0,1,5,2,8,4,2,3
+2026-10-09,D1,Borussia Dortmund,Werder Bremen,0,0,2,2,3,1,9,3,0,0
+2026-10-09,DK,Nordsjælland,Odense BK,0,0,0,0,2,1,9,3,3,1
+2026-10-10,D1,FC Augsburg,FC Bayern München,1,0,2,2,4,5,5,9,3,0
+2026-10-10,D1,FC Union Berlin,Elversberg,0,0,1,0,3,1,7,3,2,1
+2026-10-10,D1,FSV Mainz 05,Bayer 04 Leverkusen,2,2,3,4,4,0,4,3,3,1
+2026-10-10,D1,Paderborn,VfB Stuttgart,0,1,0,2,3,2,7,5,1,0
+2026-10-10,D1,RB Leipzig,Eintracht Frankfurt,4,0,6,0,1,4,3,6,1,3
+2026-10-10,D1,TSG Hoffenheim,Hamburger SV,1,1,2,3,3,0,7,3,3,0
+2026-10-10,E0,Arsenal,Leeds United,0,0,2,1,0,2,2,4,1,4
+2026-10-10,E0,Aston Villa,Brentford,1,1,2,2,0,1,2,2,0,0
+2026-10-10,E0,Chelsea,AFC Bournemouth,2,0,5,1,1,3,1,7,0,4
+2026-10-10,E0,Ipswich Town,Fulham,0,0,2,1,2,2,2,5,2,4
+2026-10-10,E0,Manchester United,Tottenham Hotspur,0,0,1,1,0,1,4,4,4,3
+2026-10-10,E0,Sunderland,Brighton & Hove Albion,0,0,0,2,3,3,7,5,0,1
+2026-10-10,SC0,Dundee United,Hibernian,1,0,1,0,3,0,8,3,4,2
+2026-10-10,SC0,Falkirk,Dundee,1,0,1,2,1,6,3,10,0,0
+2026-10-10,SC0,Hearts,St. Mirren,2,0,5,0,4,1,6,2,2,3
+2026-10-10,SC0,Rangers,Kilmarnock,3,0,3,1,2,1,7,3,1,1
+2026-10-11,D1,FC Köln,Borussia Mönchengladbach,1,1,2,1,0,3,6,6,1,3
+2026-10-11,D1,SC Freiburg,Schalke 04,1,1,2,1,6,1,7,2,3,1
+2026-10-11,DK,Brøndby IF,Lyngby Boldklub,3,0,5,2,5,4,8,4,2,3
+2026-10-11,DK,FC Midtjylland,FC København,1,0,2,1,1,0,4,2,0,0
+2026-10-11,DK,Randers FC,Viborg FF,0,1,0,2,4,3,4,7,3,1
+2026-10-11,DK,Silkeborg IF,Horsens,0,2,3,3,4,3,6,4,1,3
+2026-10-11,E0,Crystal Palace,Nottingham Forest,2,1,3,1,2,3,5,8,2,2
+2026-10-11,E0,Hull City,Everton,0,0,2,2,5,5,7,6,2,0
+2026-10-11,E0,Liverpool,Manchester City,0,0,0,3,4,2,5,6,3,2
+2026-10-11,SC0,Aberdeen,St. Johnstone,0,1,0,1,5,1,13,2,1,0
+2026-10-11,SC0,Motherwell,Celtic,0,1,0,2,1,3,2,9,0,0
+2026-10-12,DK,AGF,Sønderjyske Fodbold,3,0,3,0,3,0,3,7,0,1
+2026-10-12,E0,Coventry City,Newcastle United,1,0,4,1,0,3,2,6,1,1
+2026-10-16,D1,Eintracht Frankfurt,FC Köln,0,0,1,0,2,2,7,3,2,2
+2026-10-16,DK,Horsens,Randers FC,0,0,0,0,1,3,4,7,1,3
+2026-10-17,D1,Elversberg,FC Augsburg,3,1,4,3,1,9,4,12,4,3
+2026-10-17,D1,FC Bayern München,RB Leipzig,3,0,6,1,5,1,11,3,1,0
+2026-10-17,D1,FC Union Berlin,Borussia Dortmund,0,0,0,0,2,2,5,5,3,3
+2026-10-17,D1,Hamburger SV,VfB Stuttgart,0,0,1,0,2,4,5,9,3,0
+2026-10-17,D1,Schalke 04,FSV Mainz 05,0,1,0,1,2,1,4,1,0,2
+2026-10-17,D1,Werder Bremen,Paderborn,0,2,2,2,2,2,5,3,1,1
+2026-10-17,E0,Brentford,Liverpool,1,0,1,2,3,4,3,10,3,3
+2026-10-17,E0,Everton,Chelsea,0,0,0,2,3,4,5,7,3,4
+2026-10-17,E0,Fulham,Hull City,1,0,1,0,7,1,10,2,2,2
+2026-10-17,E0,Manchester City,Ipswich Town,2,1,3,2,1,0,2,3,1,2
+2026-10-17,E0,Newcastle United,Aston Villa,0,1,0,1,2,3,4,5,6,2
+2026-10-17,SC0,Aberdeen,St. Mirren,1,1,3,1,1,4,2,6,1,2
+2026-10-17,SC0,Dundee,Rangers,1,1,2,2,3,0,3,6,2,2
+2026-10-17,SC0,Hibernian,Falkirk,1,2,1,2,3,2,6,3,1,3
+2026-10-17,SC0,Kilmarnock,Motherwell,1,1,3,2,2,3,5,3,1,0
+2026-10-17,SC0,St. Johnstone,Dundee United,1,0,1,1,2,4,4,7,2,4
+2026-10-18,D1,Bayer 04 Leverkusen,SC Freiburg,1,1,2,1,2,1,4,3,0,1
+2026-10-18,D1,Borussia Mönchengladbach,TSG Hoffenheim,0,1,1,2,2,1,3,6,3,2
+2026-10-18,DK,FC København,AGF,1,0,1,1,5,1,11,1,1,1
+2026-10-18,DK,Lyngby Boldklub,Nordsjælland,2,0,3,3,0,3,1,7,3,6
+2026-10-18,DK,Odense BK,Brøndby IF,2,1,2,1,1,7,2,9,2,1
+2026-10-18,DK,Sønderjyske Fodbold,Silkeborg IF,3,0,4,0,4,0,9,1,1,1
+2026-10-18,E0,AFC Bournemouth,Sunderland,1,0,2,0,4,1,5,3,3,2
+2026-10-18,E0,Brighton & Hove Albion,Crystal Palace,3,0,5,0,3,1,8,5,2,1
+2026-10-18,E0,Leeds United,Manchester United,0,1,1,1,0,1,2,3,2,2
+2026-10-18,E0,Nottingham Forest,Arsenal,0,0,0,1,3,2,8,6,1,1
+2026-10-18,SC0,Celtic,Hearts,5,1,7,1,3,2,6,3,3,1
+2026-10-19,DK,Viborg FF,FC Midtjylland,0,0,1,2,1,1,3,3,3,3
+2026-10-19,E0,Tottenham Hotspur,Coventry City,1,0,3,1,1,3,4,4,1,3
+2026-10-23,D1,VfB Stuttgart,Borussia Mönchengladbach,1,1,2,3,3,2,6,5,2,4
+2026-10-23,DK,Randers FC,Brøndby IF,1,1,1,3,2,3,6,6,0,1
+2026-10-23,E0,Ipswich Town,Nottingham Forest,1,1,1,1,0,2,0,5,1,1
+2026-10-24,D1,Borussia Dortmund,Eintracht Frankfurt,0,0,1,0,8,0,13,1,0,2
+2026-10-24,D1,FC Augsburg,FC Union Berlin,0,0,1,1,3,0,5,1,0,3
+2026-10-24,D1,FC Köln,Schalke 04,0,0,0,0,5,2,6,5,2,3
+2026-10-24,D1,FSV Mainz 05,Werder Bremen,1,2,2,3,2,1,6,6,0,0
+2026-10-24,D1,Paderborn,Hamburger SV,0,0,1,0,4,1,6,3,1,2
+2026-10-24,D1,RB Leipzig,Elversberg,0,0,4,0,1,5,4,6,1,1
+2026-10-24,E0,Arsenal,Everton,1,0,2,0,10,3,12,3,1,3
+2026-10-24,E0,Aston Villa,Manchester City,1,0,2,1,3,5,4,7,4,4
+2026-10-24,E0,Chelsea,Tottenham Hotspur,0,0,0,2,3,2,4,6,3,3
+2026-10-24,E0,Coventry City,Fulham,0,0,0,1,1,2,4,6,0,2
+2026-10-24,SC0,Dundee United,Aberdeen,2,1,3,2,1,4,3,8,0,1
+2026-10-24,SC0,Falkirk,Kilmarnock,2,0,3,0,2,2,9,7,0,2
+2026-10-24,SC0,Rangers,St. Johnstone,1,0,4,0,9,0,12,2,1,1
+2026-10-24,SC0,St. Mirren,Dundee,1,0,2,1,2,1,2,5,4,3
+2026-10-25,D1,SC Freiburg,FC Bayern München,0,2,1,3,1,2,5,6,3,1
+2026-10-25,D1,TSG Hoffenheim,Bayer 04 Leverkusen,0,0,3,0,3,1,5,3,4,4
+2026-10-25,DK,AGF,Viborg FF,1,0,2,1,6,1,10,3,4,3
+2026-10-25,DK,FC Midtjylland,Lyngby Boldklub,2,1,3,2,3,0,5,2,1,0
+2026-10-25,DK,Silkeborg IF,Nordsjælland,1,0,1,1,1,6,1,7,5,2
+2026-10-25,E0,Crystal Palace,Newcastle United,0,0,0,2,1,1,7,4,3,3
+2026-10-25,E0,Hull City,Brentford,1,0,1,1,4,3,5,6,0,1
+2026-10-25,E0,Liverpool,Brighton & Hove Albion,2,0,2,0,1,0,4,2,0,2
+2026-10-25,E0,Manchester United,AFC Bournemouth,0,2,0,3,1,4,5,4,4,1
+2026-10-25,E0,Sunderland,Leeds United,0,0,0,0,1,1,4,5,1,2
+2026-10-25,SC0,Hibernian,Celtic,1,2,1,2,1,2,2,6,2,3
+2026-10-25,SC0,Motherwell,Hearts,0,1,0,2,3,3,6,5,3,5
+2026-10-26,DK,FC København,Odense BK,0,1,1,1,3,0,4,2,0,2
+2026-10-28,SC0,Aberdeen,Falkirk,0,0,0,1,5,3,5,4,2,4
+2026-10-28,SC0,Celtic,Dundee United,1,2,2,2,3,5,13,5,2,2
+2026-10-28,SC0,Dundee,Kilmarnock,1,0,3,1,4,3,7,5,0,3
+2026-10-28,SC0,Hearts,Rangers,0,1,2,2,2,1,4,4,2,4
+2026-10-28,SC0,St. Johnstone,Motherwell,1,1,2,2,0,4,2,8,1,2
+2026-10-28,SC0,St. Mirren,Hibernian,0,0,1,1,2,1,3,5,5,2
+2026-10-30,D1,Elversberg,FSV Mainz 05,3,0,4,1,3,9,5,11,0,5
+2026-10-30,DK,Lyngby Boldklub,Randers FC,1,1,2,1,2,1,3,4,1,3
+2026-10-31,D1,Bayer 04 Leverkusen,VfB Stuttgart,1,2,2,4,5,2,12,3,4,4
+2026-10-31,D1,Borussia Mönchengladbach,Paderborn,0,0,0,0,1,4,4,7,2,3
+2026-10-31,D1,FC Augsburg,SC Freiburg,1,0,1,2,0,2,1,2,0,3
+2026-10-31,D1,FC Bayern München,Borussia Dortmund,1,0,2,2,0,1,5,2,2,1
+2026-10-31,D1,Schalke 04,RB Leipzig,0,1,0,2,1,2,3,7,2,0
+2026-10-31,D1,Werder Bremen,TSG Hoffenheim,0,0,2,0,2,2,8,4,3,0
+2026-10-31,E0,AFC Bournemouth,Leeds United,1,0,2,0,2,1,4,4,2,2
+2026-10-31,E0,Aston Villa,Fulham,1,0,1,1,5,2,7,7,1,3
+2026-10-31,E0,Brentford,Nottingham Forest,1,0,2,0,2,2,3,4,1,3
+2026-10-31,E0,Chelsea,Manchester United,0,0,2,0,3,6,8,7,1,5
+2026-10-31,E0,Coventry City,Sunderland,2,0,3,1,3,1,4,4,2,1
+2026-10-31,E0,Hull City,Ipswich Town,0,1,2,2,3,3,6,3,3,3
+2026-10-31,E0,Manchester City,Brighton & Hove Albion,0,1,0,1,3,1,8,2,0,3
+2026-10-31,E0,Tottenham Hotspur,Crystal Palace,1,0,2,0,6,0,19,0,1,1
+2026-10-31,SC0,Kilmarnock,St. Johnstone,2,1,2,2,6,1,10,2,3,2
+2026-10-31,SC0,Motherwell,St. Mirren,0,0,1,0,3,2,6,3,4,5
+2026-11-01,D1,Eintracht Frankfurt,Hamburger SV,1,1,3,1,5,3,6,6,2,4
+2026-11-01,D1,FC Union Berlin,FC Köln,1,0,1,1,2,2,2,6,4,3
+2026-11-01,DK,Brøndby IF,AGF,1,0,2,0,5,4,9,6,3,1
+2026-11-01,DK,Nordsjælland,FC Midtjylland,2,0,2,3,2,1,6,2,1,1
+2026-11-01,DK,Odense BK,Silkeborg IF,1,1,4,1,3,5,10,6,0,3
+2026-11-01,DK,Viborg FF,Horsens,0,0,1,0,3,2,10,3,2,1
+2026-11-01,E0,Liverpool,Arsenal,0,1,0,1,6,1,7,4,4,4
+2026-11-01,SC0,Falkirk,Celtic,2,0,2,0,0,4,0,14,1,3
+2026-11-02,DK,Sønderjyske Fodbold,FC København,0,2,0,2,0,1,1,5,3,1
+2026-11-02,E0,Newcastle United,Everton,0,0,0,1,2,0,4,5,3,2
+2026-11-06,D1,Hamburger SV,Borussia Mönchengladbach,1,1,3,1,3,3,5,3,1,3
+2026-11-06,E0,Everton,Coventry City,0,0,3,1,1,1,2,2,1,1
+2026-11-07,D1,Borussia Dortmund,Elversberg,0,0,2,1,2,1,6,6,3,1
+2026-11-07,D1,FSV Mainz 05,FC Bayern München,0,1,1,2,4,5,7,8,0,1
+2026-11-07,D1,Paderborn,Eintracht Frankfurt,1,1,2,2,1,2,2,6,1,3
+2026-11-07,D1,RB Leipzig,FC Augsburg,3,1,5,2,2,0,2,2,1,2
+2026-11-07,D1,VfB Stuttgart,Werder Bremen,1,0,1,0,1,1,4,4,0,3
+2026-11-07,DK,Odense BK,Viborg FF,0,2,1,2,0,4,2,7,1,1
+2026-11-07,E0,Arsenal,Hull City,0,0,1,0,1,3,7,4,0,5
+2026-11-07,E0,Fulham,Newcastle United,0,0,1,1,2,3,3,3,0,2
+2026-11-07,E0,Leeds United,Tottenham Hotspur,0,0,1,0,1,2,6,4,2,3
+2026-11-07,E0,Nottingham Forest,Manchester City,2,0,3,1,2,4,3,7,4,0
+2026-11-07,SC0,Aberdeen,Hibernian,0,0,0,4,8,5,8,6,1,1
+2026-11-07,SC0,Dundee United,Motherwell,1,1,1,1,5,5,13,7,2,2
+2026-11-07,SC0,St. Johnstone,Dundee,1,0,2,1,1,2,4,5,1,3
+2026-11-07,SC0,St. Mirren,Rangers,0,1,0,2,4,3,7,4,3,2
+2026-11-08,D1,FC Köln,Bayer 04 Leverkusen,0,1,1,2,1,4,2,6,6,5
+2026-11-08,D1,SC Freiburg,FC Union Berlin,0,0,2,0,2,0,5,1,2,2
+2026-11-08,D1,TSG Hoffenheim,Schalke 04,2,0,2,1,3,0,6,4,0,2
+2026-11-08,DK,AGF,Horsens,0,0,2,0,3,1,5,3,0,3
+2026-11-08,DK,FC København,Brøndby IF,0,0,1,0,4,1,6,2,2,2
+2026-11-08,DK,FC Midtjylland,Sønderjyske Fodbold,1,1,2,2,5,5,9,5,1,5
+2026-11-08,E0,Brighton & Hove Albion,Brentford,2,0,2,0,3,1,7,3,4,2
+2026-11-08,E0,Crystal Palace,Liverpool,0,1,1,3,2,5,4,7,2,4
+2026-11-08,E0,Ipswich Town,AFC Bournemouth,0,1,1,2,0,4,2,7,2,3
+2026-11-08,E0,Manchester United,Aston Villa,2,2,4,4,4,1,8,1,1,1
+2026-11-08,E0,Sunderland,Chelsea,1,0,1,0,0,1,2,2,5,4
+2026-11-08,SC0,Celtic,Kilmarnock,1,0,1,0,6,2,8,3,1,5
+2026-11-08,SC0,Hearts,Falkirk,0,4,2,5,0,4,4,5,1,6
+2026-11-20,D1,FC Bayern München,FC Köln,1,1,1,1,2,0,5,0,1,2
+2026-11-20,DK,AGF,Lyngby Boldklub,2,1,2,1,3,2,4,2,1,2
+2026-11-21,D1,Bayer 04 Leverkusen,Paderborn,1,0,4,0,5,1,8,3,2,0
+2026-11-21,D1,Borussia Mönchengladbach,Borussia Dortmund,0,0,0,1,6,4,7,7,2,1
+2026-11-21,D1,Eintracht Frankfurt,TSG Hoffenheim,1,0,1,0,5,2,9,5,2,2
+2026-11-21,D1,Elversberg,SC Freiburg,0,0,0,1,4,3,5,3,0,3
+2026-11-21,D1,FC Union Berlin,RB Leipzig,1,1,1,5,1,3,4,8,2,2
+2026-11-21,D1,Schalke 04,VfB Stuttgart,0,0,0,0,3,2,4,5,0,1
+2026-11-21,E0,AFC Bournemouth,Nottingham Forest,2,0,2,0,4,1,6,4,1,3
+2026-11-21,E0,Aston Villa,Sunderland,0,0,0,0,5,0,7,2,2,2
+2026-11-21,E0,Chelsea,Leeds United,1,1,1,4,0,1,3,2,1,3
+2026-11-21,E0,Coventry City,Crystal Palace,2,2,3,2,1,1,4,6,1,2
+2026-11-21,E0,Manchester City,Fulham,0,1,1,1,5,2,8,6,1,3
+2026-11-21,E0,Newcastle United,Arsenal,0,1,2,2,0,1,6,3,3,3
+2026-11-21,E0,Tottenham Hotspur,Ipswich Town,1,0,2,0,5,2,8,6,4,1
+2026-11-21,SC0,Celtic,St. Mirren,3,0,4,1,2,3,4,5,1,1
+2026-11-21,SC0,Dundee,Hearts,0,4,0,8,1,4,1,8,1,0
+2026-11-21,SC0,Falkirk,St. Johnstone,1,0,2,1,1,3,3,6,1,3
+2026-11-21,SC0,Hibernian,Dundee United,0,2,0,4,2,2,4,5,2,3
+2026-11-21,SC0,Kilmarnock,Aberdeen,1,3,2,4,7,1,14,1,2,0
+2026-11-21,SC0,Motherwell,Rangers,1,1,1,2,3,10,4,13,1,1
+2026-11-22,D1,FC Augsburg,FSV Mainz 05,2,0,3,1,3,0,6,0,1,3
+2026-11-22,D1,Werder Bremen,Hamburger SV,0,0,4,0,0,3,1,8,3,3
+2026-11-22,DK,Horsens,Silkeborg IF,1,0,3,1,0,1,1,1,2,1
+2026-11-22,DK,Nordsjælland,FC København,1,0,5,0,2,2,4,4,1,2
+2026-11-22,DK,Sønderjyske Fodbold,Odense BK,0,0,1,2,2,3,6,7,2,1
+2026-11-22,DK,Viborg FF,Randers FC,0,0,0,0,1,2,2,4,1,2
+2026-11-22,E0,Hull City,Brighton & Hove Albion,0,0,2,0,1,3,3,4,2,3
+2026-11-22,E0,Liverpool,Manchester United,2,0,4,0,6,3,15,5,1,0
+2026-11-23,DK,Brøndby IF,FC Midtjylland,0,1,0,2,5,0,7,1,0,0
+2026-11-23,E0,Brentford,Everton,2,0,4,0,3,3,6,3,0,1
+2026-11-24,SC0,Hibernian,Dundee,2,0,2,1,2,2,5,3,2,2
+2026-11-24,SC0,Rangers,Aberdeen,0,1,3,2,0,1,2,3,2,4
+2026-11-27,D1,Werder Bremen,Borussia Mönchengladbach,1,1,3,3,1,3,7,4,2,3
+2026-11-27,DK,Sønderjyske Fodbold,Brøndby IF,1,0,1,1,1,1,4,4,1,1
+2026-11-27,E0,Nottingham Forest,Chelsea,1,0,3,2,1,1,1,2,2,3
+2026-11-28,D1,FC Köln,Elversberg,3,0,5,0,3,5,5,9,1,1
+2026-11-28,D1,FSV Mainz 05,FC Union Berlin,0,1,2,1,3,3,6,4,2,1
+2026-11-28,D1,Hamburger SV,FC Bayern München,0,0,0,0,1,3,4,4,3,0
+2026-11-28,D1,Paderborn,Schalke 04,3,0,8,1,1,1,2,3,0,2
+2026-11-28,D1,VfB Stuttgart,Eintracht Frankfurt,1,1,2,2,0,7,6,8,4,1
+2026-11-28,E0,Ipswich Town,Aston Villa,1,2,2,2,2,3,4,7,2,5
+2026-11-28,E0,Leeds United,Coventry City,2,0,3,0,7,1,9,3,1,1
+2026-11-28,E0,Manchester United,Brentford,0,2,0,4,3,1,5,5,3,1
+2026-11-28,SC0,Aberdeen,Dundee,1,0,2,0,6,2,6,6,2,2
+2026-11-28,SC0,Dundee United,St. Johnstone,1,4,2,7,7,6,12,10,0,1
+2026-11-28,SC0,Motherwell,Hibernian,2,0,3,0,2,1,5,2,0,1
+2026-11-28,SC0,Rangers,Falkirk,0,1,2,1,3,1,13,1,3,6
+2026-11-28,SC0,St. Mirren,Kilmarnock,1,1,1,4,1,3,2,6,2,2
+2026-11-29,D1,Borussia Dortmund,Bayer 04 Leverkusen,1,0,1,2,0,3,2,5,2,1
+2026-11-29,D1,SC Freiburg,RB Leipzig,2,0,2,2,3,2,4,4,0,3
+2026-11-29,D1,TSG Hoffenheim,FC Augsburg,0,4,0,4,4,4,8,7,0,2
+2026-11-29,DK,FC København,FC Midtjylland,0,0,0,0,1,1,4,3,0,1
+2026-11-29,DK,Lyngby Boldklub,Viborg FF,1,1,2,4,2,4,10,4,2,3
+2026-11-29,DK,Randers FC,Horsens,0,0,1,0,3,5,6,7,1,0
+2026-11-29,DK,Silkeborg IF,AGF,0,1,0,3,1,1,3,7,3,2
+2026-11-29,E0,Arsenal,Manchester City,1,1,2,2,1,2,6,3,4,4
+2026-11-29,E0,Brighton & Hove Albion,Newcastle United,0,1,0,1,1,1,3,5,3,4
+2026-11-29,E0,Crystal Palace,Hull City,0,1,2,3,2,3,5,5,1,4
+2026-11-29,E0,Everton,Liverpool,1,1,1,1,2,4,5,9,2,1
+2026-11-29,E0,Fulham,AFC Bournemouth,1,1,1,2,0,1,3,2,2,4
+2026-11-29,E0,Sunderland,Tottenham Hotspur,0,1,0,2,0,1,1,5,2,2
+2026-11-29,SC0,Hearts,Celtic,0,0,3,1,2,1,3,4,3,5
+2026-11-30,DK,Odense BK,Nordsjælland,1,1,2,1,4,5,5,7,5,1
+2026-12-01,E0,Coventry City,Ipswich Town,1,0,2,0,3,1,4,7,0,2
+2026-12-02,E0,AFC Bournemouth,Brighton & Hove Albion,0,0,0,0,0,2,1,7,1,2
+2026-12-02,E0,Aston Villa,Everton,0,1,2,1,4,3,9,6,0,0
+2026-12-02,E0,Brentford,Arsenal,0,1,1,1,1,1,3,3,1,2
+2026-12-02,E0,Chelsea,Crystal Palace,0,0,2,1,2,0,12,1,1,4
+2026-12-02,E0,Hull City,Nottingham Forest,1,1,1,1,6,2,8,2,3,1
+2026-12-02,E0,Liverpool,Sunderland,1,1,2,1,4,1,10,2,1,1
+2026-12-02,E0,Manchester City,Leeds United,2,0,2,0,1,1,5,5,0,0
+2026-12-02,E0,Newcastle United,Manchester United,1,0,2,1,1,0,4,3,3,3
+2026-12-02,SC0,Dundee,Celtic,1,1,1,3,1,3,1,8,0,1
+2026-12-02,SC0,Falkirk,Motherwell,0,0,1,1,1,6,4,8,1,3
+2026-12-02,SC0,Hearts,Aberdeen,3,1,4,1,6,3,9,4,2,4
+2026-12-02,SC0,Kilmarnock,Hibernian,0,0,1,2,0,5,3,6,0,2
+2026-12-02,SC0,Rangers,Dundee United,1,0,3,0,3,1,4,2,1,1
+2026-12-02,SC0,St. Johnstone,St. Mirren,0,2,1,4,3,2,6,3,2,2
+2026-12-03,E0,Tottenham Hotspur,Fulham,0,1,1,1,2,1,5,1,1,2
+2026-12-04,D1,FC Bayern München,Paderborn,1,0,1,0,2,1,7,4,2,1
+2026-12-05,D1,Bayer 04 Leverkusen,Borussia Mönchengladbach,0,1,3,1,10,2,14,2,1,1
+2026-12-05,D1,Eintracht Frankfurt,Werder Bremen,1,1,2,1,6,1,13,1,1,3
+2026-12-05,D1,FC Augsburg,FC Köln,0,0,2,0,4,2,7,2,0,0
+2026-12-05,D1,FC Union Berlin,Hamburger SV,1,1,1,2,1,2,3,4,2,1
+2026-12-05,D1,RB Leipzig,FSV Mainz 05,1,1,1,3,3,2,6,6,0,2
+2026-12-05,D1,SC Freiburg,TSG Hoffenheim,1,1,1,1,2,1,3,5,3,1
+2026-12-05,DK,AGF,Randers FC,0,1,2,2,5,1,9,3,0,4
+2026-12-05,E0,AFC Bournemouth,Hull City,0,1,0,2,8,2,13,2,1,2
+2026-12-05,E0,Aston Villa,Crystal Palace,0,3,3,3,4,0,12,0,1,5
+2026-12-05,E0,Brentford,Manchester City,0,1,1,1,5,2,7,4,1,1
+2026-12-05,E0,Chelsea,Liverpool,1,0,3,0,5,2,7,3,4,4
+2026-12-05,E0,Leeds United,Ipswich Town,1,0,2,1,3,0,3,2,2,3
+2026-12-05,E0,Manchester United,Coventry City,3,0,3,1,2,1,4,5,1,2
+2026-12-05,E0,Nottingham Forest,Brighton & Hove Albion,0,0,0,0,2,1,5,4,1,2
+2026-12-05,SC0,Aberdeen,Dundee United,1,0,1,2,4,6,8,9,1,1
+2026-12-05,SC0,Celtic,St. Johnstone,0,0,5,1,7,1,12,2,0,0
+2026-12-05,SC0,Dundee,Falkirk,0,0,1,0,4,4,7,6,1,1
+2026-12-05,SC0,Motherwell,Kilmarnock,0,1,0,1,4,1,5,1,3,1
+2026-12-05,SC0,St. Mirren,Hearts,0,1,0,5,0,4,4,5,4,2
+2026-12-06,D1,Elversberg,VfB Stuttgart,3,0,5,2,1,3,6,7,3,2
+2026-12-06,D1,Schalke 04,Borussia Dortmund,0,1,0,1,0,3,2,4,3,1
+2026-12-06,DK,Brøndby IF,Odense BK,0,0,2,2,5,1,11,4,0,0
+2026-12-06,DK,FC Midtjylland,Silkeborg IF,3,1,3,1,4,1,7,3,4,0
+2026-12-06,DK,Horsens,FC København,1,1,2,2,0,4,3,5,0,0
+2026-12-06,DK,Nordsjælland,Lyngby Boldklub,0,0,0,0,2,4,6,5,1,4
+2026-12-06,E0,Everton,Fulham,1,1,2,2,7,0,11,5,1,2
+2026-12-06,E0,Newcastle United,Sunderland,0,1,0,1,7,0,16,0,2,3
+2026-12-06,E0,Tottenham Hotspur,Arsenal,1,0,1,1,2,1,3,3,2,1
+2026-12-07,DK,Viborg FF,Sønderjyske Fodbold,2,0,2,0,3,1,6,5,1,2
+2026-12-07,SC0,Hibernian,Rangers,0,1,1,2,0,4,6,6,4,1
+2026-12-11,D1,Hamburger SV,Schalke 04,0,3,1,3,2,1,7,1,3,2
+2026-12-12,D1,Borussia Dortmund,FC Augsburg,4,0,4,2,9,1,10,8,2,2
+2026-12-12,D1,Borussia Mönchengladbach,Eintracht Frankfurt,1,1,2,2,2,6,2,12,5,5
+2026-12-12,D1,FC Köln,RB Leipzig,3,1,4,1,3,5,4,13,2,1
+2026-12-12,D1,Paderborn,Elversberg,0,2,1,4,0,6,2,8,2,2
+2026-12-12,D1,VfB Stuttgart,FC Union Berlin,1,0,2,1,2,2,9,3,1,4
+2026-12-12,E0,Fulham,Brentford,0,2,0,2,3,0,8,2,3,1
+2026-12-12,E0,Ipswich Town,Newcastle United,0,3,0,3,2,2,5,4,4,2
+2026-12-12,E0,Liverpool,Leeds United,0,0,0,0,4,1,9,3,2,1
+2026-12-12,E0,Manchester City,Chelsea,0,1,3,3,5,3,13,5,2,4
+2026-12-12,SC0,Dundee United,St. Mirren,0,1,0,2,2,3,8,6,2,2
+2026-12-12,SC0,Falkirk,Aberdeen,0,0,0,0,0,4,4,6,1,1
+2026-12-12,SC0,Kilmarnock,Dundee,0,1,3,1,1,1,3,2,3,0
+2026-12-13,D1,FSV Mainz 05,SC Freiburg,1,2,1,4,3,2,6,3,4,1
+2026-12-13,D1,TSG Hoffenheim,FC Bayern München,1,1,3,1,2,2,4,3,3,0
+2026-12-13,D1,Werder Bremen,Bayer 04 Leverkusen,0,1,0,3,1,3,3,6,2,2
+2026-12-13,E0,Arsenal,AFC Bournemouth,1,1,4,1,2,4,5,6,0,1
+2026-12-13,E0,Brighton & Hove Albion,Everton,1,0,2,1,1,1,1,6,2,2
+2026-12-13,E0,Coventry City,Aston Villa,0,2,0,6,3,4,4,6,2,2
+2026-12-13,E0,Crystal Palace,Manchester United,1,0,2,1,0,1,0,10,2,1
+2026-12-13,E0,Sunderland,Nottingham Forest,1,1,2,2,1,2,3,2,2,3
+2026-12-13,SC0,Hearts,Motherwell,2,0,3,0,2,4,6,8,2,2
+2026-12-14,E0,Hull City,Tottenham Hotspur,2,0,2,0,2,2,5,12,4,3
+2026-12-18,D1,FC Bayern München,Werder Bremen,1,0,2,0,4,1,8,1,0,0
+2026-12-19,D1,Bayer 04 Leverkusen,Eintracht Frankfurt,1,0,4,1,3,2,6,5,1,2
+2026-12-19,D1,Elversberg,Hamburger SV,0,0,1,1,3,4,6,5,2,5
+2026-12-19,D1,FC Augsburg,Paderborn,0,1,3,2,2,0,6,0,2,1
+2026-12-19,D1,FSV Mainz 05,FC Köln,2,1,2,2,4,3,10,4,1,2
+2026-12-19,D1,RB Leipzig,Borussia Dortmund,1,0,2,0,5,2,7,3,2,1
+2026-12-19,E0,AFC Bournemouth,Coventry City,1,0,1,1,6,0,14,3,1,1
+2026-12-19,E0,Brentford,Newcastle United,1,1,1,4,0,4,3,8,0,4
+2026-12-19,E0,Leeds United,Fulham,0,0,3,0,1,1,5,1,3,2
+2026-12-19,E0,Liverpool,Tottenham Hotspur,1,0,2,1,2,1,7,5,4,3
+2026-12-19,E0,Manchester City,Hull City,1,0,2,1,1,3,5,4,1,4
+2026-12-19,SC0,Dundee United,Kilmarnock,0,0,1,0,3,2,8,3,1,2
+2026-12-19,SC0,Hibernian,St. Johnstone,2,0,2,2,3,1,6,2,1,3
+2026-12-19,SC0,Motherwell,Dundee,1,0,2,0,1,1,3,2,2,2
+2026-12-19,SC0,St. Mirren,Falkirk,2,0,2,2,3,3,7,5,1,3
+2026-12-20,D1,FC Union Berlin,TSG Hoffenheim,0,3,1,5,1,1,5,4,3,2
+2026-12-20,D1,SC Freiburg,VfB Stuttgart,1,0,2,1,3,3,5,9,0,1
+2026-12-20,D1,Schalke 04,Borussia Mönchengladbach,1,0,2,1,3,3,6,8,2,2
+2026-12-20,E0,Arsenal,Manchester United,2,1,3,2,2,1,4,6,2,4
+2026-12-20,E0,Brighton & Hove Albion,Ipswich Town,1,0,4,0,6,0,12,1,1,2
+2026-12-20,E0,Nottingham Forest,Everton,1,0,2,1,3,1,4,3,2,3
+2026-12-20,E0,Sunderland,Crystal Palace,0,2,2,2,0,1,7,2,2,2
+2026-12-20,SC0,Aberdeen,Celtic,0,2,0,3,1,5,5,10,0,0
+2026-12-20,SC0,Rangers,Hearts,2,0,4,1,3,2,5,5,2,4
+2026-12-21,E0,Chelsea,Aston Villa,0,2,0,2,5,0,8,0,2,4
