@@ -493,7 +493,7 @@ def futbol_item(e, x, S, t, A, B, G, eksik=None):
     why = [f"Seçim: {s['anlam']} tutar, aksi halde yatar.",
            piyasa_satiri(s)]
     if (z := tutma(e, G, s["p"], A)): why.append("Son maçlarda bu seçim: " + ", ".join(f"{a} {k}/{n} tutardı" for a, k, n in z) + ".")
-    if kr: why.append(f"Korner beklentisi: {e['HN']} {tr(B['korner']['ev'],1)}, {e['AN']} {tr(B['korner']['dep'],1)}, maç geneli {tr(B['korner']['toplam'],1)}, ilk yarı {tr(B['korner']['toplam']*IY_KORNER,1)}.")
+    if kr and "korner" in B: why.append(f"Korner beklentisi: {e['HN']} {tr(B['korner']['ev'],1)}, {e['AN']} {tr(B['korner']['dep'],1)}, maç geneli {tr(B['korner']['toplam'],1)}, ilk yarı {tr(B['korner']['toplam']*IY_KORNER,1)}.")
     elif x:
         why += [f"iddaa·lab modeli: beklenen gol {tr(x['lambda_home'])} – {tr(x['lambda_away'])}, bu seçim %{tr(s['pl'],1)}.",
                 f"En olası skorlar (model): {skorlar(x)}."]
