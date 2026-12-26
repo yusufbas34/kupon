@@ -44,10 +44,10 @@ document.addEventListener("click",x=>{const g=x.target.closest("[data-g]"),s=x.t
  if(g){G=g.dataset.g;SIRA=1;YON=G==="bugun"?1:-1;document.querySelectorAll("[data-g]").forEach(b=>b.setAttribute("aria-pressed",b===g));ciz()}
  if(s){const n=+s.dataset.s;YON=n===SIRA?-YON:-1;SIRA=n;ciz()}});
 $("q").oninput=$("lig").onchange=ciz;
-(async()=>{const now=new Date(),A=[];for(let i=0;i<8;i++){const d=new Date(Date.UTC(now.getUTCFullYear(),now.getUTCMonth()+1-i,1));A.push(d.toISOString().slice(0,7))}
+(async()=>{const now=new Date(),A=[];for(let i=0;i<8;i++){const d=new Date(Date.UTC(now.getUTCFullYear(),now.getUTCMonth()+1-i,1));A.push(d.toISOString().slice(0,7))}A.push("sezon-2627");const VAR=new Set();
  const P=await Promise.all(A.map(a=>fetch(`data/arsiv/${a}.csv`,{cache:"no-store"}).then(r=>r.ok?r.text():"").catch(()=>"")));
- for(const t of P){if(!t)continue;const [b,...s]=csv(t);for(const r of s){const o={};b.forEach((k,i)=>o[k]=i>4&&i<9?+r[i]:r[i]);M.push(o)}}
+ for(const t of P){if(!t)continue;const [b,...s]=csv(t);for(const r of s){const o={};b.forEach((k,i)=>o[k]=i>4&&i<9?+r[i]:r[i]);const a=[o.tarih+o.ev,o.tarih+o.dep];if(t===P[8]&&a.some(x=>VAR.has(x)))continue;a.forEach(x=>VAR.add(x));M.push(o)}}
  const gun=now.toLocaleDateString("sv-SE",{timeZone:"Europe/Istanbul"});BG=await fetch(`data/auto/${gun}.json`,{cache:"no-store"}).then(r=>r.ok?r.json():{}).then(d=>d.maclar||[]).catch(()=>[]);
  const L=[...new Set([...M.map(r=>r.lig),...BG.map(m=>m.l)])].sort((a,b)=>a.localeCompare(b,"tr"));$("lig").innerHTML+=L.map(l=>`<option>${e(l)}</option>`).join("");
- $("bilgi").textContent=M.length?`Arşivde ${new Set(M.map(r=>r.lig)).size} ligden ${M.length} maç var ve her gün büyüyor. Maç sayısı az olan takımın ortalaması yanıltabilir. Bugünün maçlarında beklenen değer, iki takımın genel ve iç/dış saha ortalamalarından çıkar (golde son 20 maç ve lig ortalaması, korner ve kartta son 5 maç); bir takımın 3 maçı yoksa boş kalır. Sıralamak için sütun başlığına dokun.`:"Arşivde henüz maç yok.";ciz()})();
+ $("bilgi").textContent=M.length?`Arşivde ${new Set(M.map(r=>r.lig)).size} ligden ${M.length} maç var ve her gün büyüyor. Maç sayısı az olan takımın ortalaması yanıltabilir. Bugünün maçlarında beklenen değer, iki takımın genel ve iç/dış saha ortalamalarından çıkar (golde son 20 maç ve lig ortalaması, kornerde son 20, kartta son 5 maç); bir takımın 3 maçı yoksa boş kalır. Sıralamak için sütun başlığına dokun.`:"Arşivde henüz maç yok.";ciz()})();
 </script></body></html>

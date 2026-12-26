@@ -17,12 +17,14 @@ function formdan(i){const f=x=>((x&&x.last)||[]).map(m=>{const [a,y]=m.ft.split(
 const serit=L=>`<span class="srt" aria-hidden="true">${L.slice().reverse().map(x=>`<i class="${x?"t":"y"}"></i>`).join("")}</span>`,
  seritli=(ad,o,L)=>`<div class="sr"><span>${e(ad)}</span>${serit(L)}<b>${o}</b></div>`,skr=m=>`${m[1]?"":"dep. "}${m[2]} ${m[3]}-${m[4]} (${trh(m[0])})`;
 
+// Korner seçiminde "son maçlar" gol yerine korner sayısıdır; kural da aynı biçimde işler
+const kornerli=(i,F)=>/Korner/.test(i.p)&&F?{...F,g0:F.gec,gec:{h:(F.krn||{}).h||[],a:(F.krn||{}).a||[],ara:[]}}:F;
 /** Konuşma satırları: {k: kim, kime, t: metin, oy, ek: html} */
 function konusma(i,g,bitti,F,Y){
- const L=[],N={};let son=false;const de=(k,t,o={})=>{L.push({k,t,...o,son:son||o.son||k==="veri"});if(o.oy)N[k]=o.oy};
+ const krn=/Korner/.test(i.p);F=kornerli(i,F);const L=[],N={};let son=false;const de=(k,t,o={})=>{L.push({k,t,...o,son:son||o.son||k==="veri"});if(o.oy)N[k]=o.oy};
  const W=i.why||[],bul=q=>W.find(w=>q.test(w))||"",O=sy(i.o),ko=g&&g.o?g.o:O,basa=100/ko,mg=sy((bul(/^Geçmiş maç istatistiği/).match(/%([\d,]+)\.?$/)||[])[1]),
   dg=[...bul(/^Dış görüş/).matchAll(/([^,:]+) %([\d,]+)/g)].map(m=>[m[1].trim(),sy(m[2])]),mdl=(i.pl!=null?[["iddaa·lab modeli",sy(i.pl)]]:[]).concat(mg!=null?[["gol hesabı",mg]]:[],dg),
-  tut=tutKural(i.p),basket=F&&F.sp===2,gl=basket?"sayı":"gol",nm=anlam(i);
+  tut=tutKural(i.p.replace("Korner ","")),basket=F&&F.sp===2,gl=basket?"sayı":"gol",nm=anlam(i);
  // --- ham sayım
  const say1=(M,f)=>{const R=M.map(m=>[f(m),m]).filter(x=>x[0]!=null);return{n:R.length,k:R.filter(x=>x[0]).length,L:R.map(x=>x[0]),yat:R.filter(x=>!x[0]).map(x=>x[1])}},
   fh=m=>tut(m[3],m[4],m[5],m[6]),fa=m=>tut(m[4],m[3],m[6],m[5]),Z={n:0,k:0,L:[],yat:[]};
@@ -53,7 +55,7 @@ function konusma(i,g,bitti,F,Y){
  if(T){const sz=t=>basket?`${t.w}-${t.l}, maç başı ${bir(t.pf/t.p)} attı, ${bir(t.pa/t.p)} yedi`:`${t.p} maçta ${t.w}G ${t.d}B ${t.l}M, ${t.gf} attı, ${t.ga} yedi`,fark=Math.abs(T.h.r-T.a.r);
   de("arastirmaci",`${T.lig}, ${T.n} takım. ${F.h} ${T.h.r}. sırada, ${F.a} ${T.a.r}. sırada.`,{ek:`<table class="tb"><tr><th>Takım</th><th>Sıra</th><th>Bu sezon</th></tr><tr><td>${e(F.h)}</td><td>${T.h.r}</td><td>${sz(T.h)}</td></tr><tr><td>${e(F.a)}</td><td>${T.a.r}</td><td>${sz(T.a)}</td></tr></table>`});
   if(basket&&T.h.p>4&&T.a.p>4){const d=(T.h.pf-T.h.pa)/T.h.p,q=(T.a.pf-T.a.pa)/T.a.p;de("analizci",`Maç başı farkta ${F.h} ${d>0?"+":""}${bir(d)}, ${F.a} ${q>0?"+":""}${bir(q)}. ${Math.abs(d-q)<3?"İki takım birbirine yakın, bu maç her iki yöne döner.":`${d>q?F.h:F.a} belirgin üstün.`}`)}
-  else if(!basket&&T.h.p>4&&T.a.p>4&&tut){const c=/^İY /.test(i.p)?.45:1,lh=(T.h.gf/T.h.p+T.a.ga/T.a.p)/2,la=(T.a.gf/T.a.p+T.h.ga/T.h.p)/2;let p=0,q=0;for(let x=0;x<9;x++)for(let y=0;y<9;y++){const w=pois(x,lh*c)*pois(y,la*c);q+=w;if(tut(x,y,x,y))p+=w}p=100*p/q;ist.push(["bu sezonki goller",p]);
+  else if(!basket&&!krn&&T.h.p>4&&T.a.p>4&&tut){const c=/^İY /.test(i.p)?.45:1,lh=(T.h.gf/T.h.p+T.a.ga/T.a.p)/2,la=(T.a.gf/T.a.p+T.h.ga/T.h.p)/2;let p=0,q=0;for(let x=0;x<9;x++)for(let y=0;y<9;y++){const w=pois(x,lh*c)*pois(y,la*c);q+=w;if(tut(x,y,x,y))p+=w}p=100*p/q;ist.push(["bu sezonki goller",p]);
    de("analizci",`Bu sezonki gollerden hesapladım: ${F.h} için ${bir(lh)}, ${F.a} için ${bir(la)} gol beklerim. Buna göre seçim ${yz(p)} tutar. ${fark>=T.n/2?"Sıralamada fark büyük, zayıf takım kapanabilir.":fark<=2?"Sıralamada yan yanalar, açık favori yok.":""}`)}}
  else if(veriVar)de("arastirmaci","Puan durumunu bulamadım; kupa maçı ya da farklı ligler olabilir. Rakip gücünü rakamla söyleyemem.",{oy:ARA});
  // --- kadro
@@ -65,9 +67,9 @@ function konusma(i,g,bitti,F,Y){
  else if(kd&&!/kontrol etmedi|kontrol edilmedi|bulunamadı/.test(kd))de("arastirmaci",kd);
  else{bosluk=true;de("arastirmaci",`${kd&&/arandı|bulunamadı/.test(kd)?"Sabah aradım, bu maça ait güncel haber bulamadım.":"Doğrulanmış haberim yok."} ${/bekliyor/.test(ap)&&!basket?"Sakat listesini veren API-Football'un anahtarı da henüz eklenmedi. ":""}${F&&F.kadro?"İlk 11 açıklandı ama eksikleri göstermiyor.":bitti||basket?"":"İlk 11 maça bir saat kala belli olur."}`,{oy:ARA})}
  // --- dinlenme
- if(F&&F.gec.h.length&&F.gec.a.length){const g0=(F.bas||S.yayin.date),d=X=>gunFark(X[0][0],g0),s=X=>X.filter(m=>gunFark(m[0],g0)<=14).length,dh=d(F.gec.h),da=d(F.gec.a);
+ if(F&&(F.g0||F.gec).h.length&&(F.g0||F.gec).a.length){const G0=F.g0||F.gec,g0=(F.bas||S.yayin.date),d=X=>gunFark(X[0][0],g0),s=X=>X.filter(m=>gunFark(m[0],g0)<=14).length,dh=d(G0.h),da=d(G0.a);
   if(bosluk&&!K.length)de("analizci","\"Bilmiyorum\" ile kapatamayız. En azından yorgunluğu söyle: son maçlarını ne zaman oynadılar?",{kime:"arastirmaci"});
-  de("arastirmaci",`${F.h} son maçını ${dh} gün önce, ${F.a} ${da} gün önce oynadı.${F.az?"":` Son 14 günde ${s(F.gec.h)} ve ${s(F.gec.a)} maç yaptılar.`} ${Math.abs(dh-da)>=3?`${dh>da?F.h:F.a} daha dinlenmiş.`:Math.min(dh,da)<=(basket?1:3)?"Kısa arayla oynuyorlar, rotasyon olabilir.":"Dinlenmede belirgin fark yok."}`)}
+  de("arastirmaci",`${F.h} son maçını ${dh} gün önce, ${F.a} ${da} gün önce oynadı.${F.az?"":` Son 14 günde ${s(G0.h)} ve ${s(G0.a)} maç yaptılar.`} ${Math.abs(dh-da)>=3?`${dh>da?F.h:F.a} daha dinlenmiş.`:Math.min(dh,da)<=(basket?1:3)?"Kısa arayla oynuyorlar, rotasyon olabilir.":"Dinlenmede belirgin fark yok."}`)}
  if(R.n)de("arastirmaci",`Aralarındaki son ${R.n} maçın ${R.k} tanesinde bu seçim tutardı.`,{ek:`<ul class="yl">${F.gec.ara.slice(0,R.n).map(m=>`<li>${trh(m[0])} ${m[0].slice(0,4)}: ${m[1]?`${e(F.h)} ${m[3]}-${m[4]} ${e(F.a)}`:`${e(F.a)} ${m[4]}-${m[3]} ${e(F.h)}`}</li>`).join("")}</ul>`});
  // --- analizci toplar
  const hep=mdl.concat(ist),or=hep.length?hep.reduce((x,q)=>x+q[1],0)/hep.length:null,yr=W.filter(w=>/^Yorum: /.test(w)).pop();
@@ -75,7 +77,7 @@ function konusma(i,g,bitti,F,Y){
  else de("analizci","Hesap da geçmiş de yok. Bu maça oy vermiyorum.",{oy:ARA});
  if(yr)de("analizci","Sabahki notum: "+yr.slice(7));
  // --- karne
- const C=S.karne||{},tr=/ÇŞ/.test(i.p)?"Çifte şans":/Üst/.test(i.p)?"Üst":/Alt/.test(i.p)?"Alt":"Diğer",ar=O<1.1?"1,10 altı":O<1.2?"1,10–1,19":O<1.3?"1,20–1,29":"1,30 ve üstü",kt=basket?(C.secim||{}).Basket:(C.tur||{})[tr],kr=!basket&&(C.oran||{})[ar];
+ const C=S.karne||{},tr=krn?"Korner":/ÇŞ/.test(i.p)?"Çifte şans":/Üst/.test(i.p)?"Üst":/Alt/.test(i.p)?"Alt":"Diğer",ar=O<1.1?"1,10 altı":O<1.2?"1,10–1,19":O<1.3?"1,20–1,29":"1,30 ve üstü",kt=basket?(C.secim||{}).Basket:(C.tur||{})[tr],kr=!basket&&(C.oran||{})[ar];
  if(kt&&kt.n>=5)de("skor",`Karneye baktım: ${basket?"basket":tr==="Diğer"?"bu tür":tr.toLocaleLowerCase("tr")} seçimlerimiz ${kt.tutan}/${kt.n} tuttu, ${say(kt.beklenen)} bekliyorduk.${kr&&kr.n>=5?` Oranı ${ar} olanlarda ${kr.tutan}/${kr.n}; hepsine 1 birim oynansa ${kr.n} birim ${bir(kr.donus)} birime dönerdi.`:""}`,{oy:kt.tutan>=kt.beklenen?DES:ARA});
  if(bitti)de("skor",bitti.res==="won"?"Karneye tuttu diye yazdım. Tek maç, hesabın doğru olduğunu göstermez.":`Karneye yattı diye yazdım. ${yz(i.pr)} güven, 100 denemenin ${100-Math.round(i.pr)} tanesinde yatmak demek.`,{son:true});
  // Ajanların kendi yazdığı tartışma varsa oylar oradan gelir; kurallı konuşmadan yalnızca güncel oran ve son hesap kalır
@@ -113,7 +115,7 @@ const yayinda=()=>{const y=S.yayin,a=S.ajan;return y&&(!a||a.prova||y.date>=a.gu
 function yazdigi(i){const x=ajanMac()[i.code];return(x&&x.why&&x.why.length?x.why:(i.why||[]).filter(w=>/^(Yorum|Kadro: |Eksik veri)/.test(w)))}
 function analizOzet(){const I=yayinMac(),K=new Set(I.map(i=>String(i.code))),A=Object.entries(ajanMac()).filter(([c])=>!K.has(c));
  return{n:I.length,yazili:I.filter(i=>yazdigi(i).length).length,aday:A,deg:Object.values(ajanMac()).filter(x=>x.alt||x.yedek).length}}
-function olcuTablo(i){const F=((S.dosya||{}).mac||{})[i.code]||formdan(i),t=tutKural(i.p),R=[],ek=(a,b)=>R.push(`<tr><td>${e(a)}</td><td>${e(b)}</td></tr>`),O=sy(i.o),mg=((i.why||[]).find(w=>/^Geçmiş maç istatistiği/.test(w))||"").match(/%([\d,]+)\.?$/);
+function olcuTablo(i){const F=kornerli(i,((S.dosya||{}).mac||{})[i.code]||formdan(i)),t=tutKural(i.p.replace("Korner ","")),R=[],ek=(a,b)=>R.push(`<tr><td>${e(a)}</td><td>${e(b)}</td></tr>`),O=sy(i.o),mg=((i.why||[]).find(w=>/^Geçmiş maç istatistiği/.test(w))||"").match(/%([\d,]+)\.?$/);
  ek("Güven",yz(i.pr));if(i.pm!=null)ek("Piyasa (site payı çıkınca)",yz(sy(i.pm)));if(i.pl!=null)ek("iddaa·lab modeli",yz(sy(i.pl)));if(mg)ek("Gol hesabı",yz(sy(mg[1])));
  if(F&&t){const s=(M,f)=>{const L=M.map(f).filter(x=>x!=null);return L.length?`${L.filter(Boolean).length}/${L.length}`:""},h=m=>t(m[3],m[4],m[5],m[6]),a=m=>t(m[4],m[3],m[6],m[5]),g=F.gec;
   for(const[ad,v]of[[`${F.h}, son ${g.h.length} maç`,s(g.h,h)],[`${F.h}, kendi evinde`,s(g.h.filter(m=>m[1]),h)],[`${F.a}, son ${g.a.length} maç`,s(g.a,a)],[`${F.a}, deplasmanda`,s(g.a.filter(m=>!m[1]),a)],["Aralarındaki maçlar",s(g.ara,h)]])if(v)ek(ad,v+" tutardı")}
@@ -129,7 +131,7 @@ function riskKupon(){const y=yayinda();return y?y.coupons.map(c=>`<div class="k"
 
 // Danışman: tartışma bitince aynı pencerede, API üzerinden (worker/) son görüş. Sayfada anahtar yoktur; aracıya yalnızca maç kodu gider.
 const NEDEN={anahtar:"API anahtarı eksik ya da geçersiz.",bakiye:"API hesabında bakiye kalmamış.",yogun:"API şu an yoğun, birkaç dakika sonra yeniden dene.",gunluk:"Bugünkü soru hakkı doldu, yarın yenilenir.",basladi:"Maç başladı, danışman yalnızca maçtan önce konuşur.",mac:"Bu maç yayındaki kuponda görünmüyor.",deneme:"Bu maç için deneme hakkı bitti.",sure:"Cevap yarıda kaldı.",ag:"Danışmana ulaşamadım. İnternetini kontrol edip yeniden dene."},
- KARAR={oyna:"Küçük oranda oynanabilir",pas:"Pas geç",bekle:"İlk 11'i bekle"};
+ KARAR={oyna:"Oynanabilir",kucuk:"İlle oynayacaksan küçük",pas:"Pas geç",bekle:"İlk 11'i bekle"};
 async function danisman(i,gec,canli){const s=document.getElementById("sonk");if(!s||!/^\d+$/.test(String(i.code)))return;
  const u=((await j("ayar.json"))||{}).danisman;if(!canli())return;
  if(!/^https?:\/\//.test(u||"")){if(!gec)s.innerHTML='<p class="soft">Danışman henüz bağlanmadı. Bağlanınca son sözü burada söyleyecek.</p>';return}
