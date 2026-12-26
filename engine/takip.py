@@ -42,8 +42,9 @@ def devre_al(kodlar):
         if not str(d.get("ST", "")).upper().startswith("D.A"):
             k = None
             if canli is None:
-                x = K.cek("iddaa_canli", U_CANLI); canli = ((json.loads(x).get("data") or {}).get("sc") or {}) if x else {}
-            q = canli.get(str(d["C"])) or {}; h, a = q.get("ht") or {}, q.get("at") or {}
+                x = K.cek("iddaa_canli", U_CANLI); x = (json.loads(x).get("data") or {}) if x else {}; canli = {e.get("bri"): (x.get("sc") or {}).get(str(e["i"])) for e in x.get("events") or []}
+            # canlıda maç kodu değişir, Betradar numarası aynı kalır
+            q = canli.get(d.get("LSBRID")) or {}; h, a = q.get("ht") or {}, q.get("at") or {}
             if None not in (h.get("hco"), a.get("hco")): k = [h["hco"], a["hco"]]
         if k: z["korner"] = k
     return R

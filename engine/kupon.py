@@ -87,7 +87,15 @@ def bulten():
             e["_t"] = dt.datetime.strptime(e["D"] + " " + e["T"], "%d.%m.%Y %H:%M").replace(tzinfo=TSI)
             e["_l"] = lig.get(e.get("LC"), ""); out.append(e)
     kaynak("nesine_bulten", ok=True, durum="HTTP 200", adet=len(out))
+    s = simdi() + dt.timedelta(hours=36); kod_ekle({(str(e["_t"].date()), e["C"]): e.get("BRID") for e in out if e["_t"] < s})
     return out
+
+def kod_ekle(Y):
+    """iddaa.com canlı maça ayrı kod verir; Nesine koduyla ortak anahtar Betradar numarasıdır. kod.json: {gün: {Nesine kodu: Betradar}}, son 5 gün."""
+    y = os.path.join(AUTO, "kod.json"); K = oku(y, {})
+    for (g, c), br in Y.items():
+        if br: K.setdefault(g, {})[str(c)] = int(br)
+    yaz(y, {g: K[g] for g in sorted(K) if g >= str(simdi().date() - dt.timedelta(days=5))})
 
 def lab_duzelt(x):
     """iddaa·lab "ms" anahtarları iddaa sırasında: "1" ev, "0" beraberlik, "2" deplasman. Bizde "0" ev, "1" beraberlik, "2" deplasman."""
@@ -976,12 +984,21 @@ def canli_isle():
     b = cek("canli_oneri", u.rstrip("/") + "/canli", {"Origin": "https://yusufbas34.github.io"}) if u else None
     try: yeni = json.loads(b)["liste"] if b else []
     except (ValueError, KeyError): yeni = []
-    L += [{k: x[k] for k in ("g", "z", "kod", "m", "l", "p", "o", "pr", "dk", "sk")} | {"res": "pending", "score": ""} for x in sorted(yeni, key=lambda x: x["z"]) if (x["g"], x["kod"], x["p"]) not in var]
+    L += [{k: x.get(k) for k in ("g", "z", "kod", "br", "m", "l", "p", "o", "pr", "dk", "sk")} | {"res": "pending", "score": ""} for x in sorted(yeni, key=lambda x: x["z"]) if (x["g"], x["kod"], x["p"]) not in var]
     if b: kaynak("canli_oneri", ok=True, durum="HTTP 200", adet=len(yeni))
-    bek = [x for x in L if x["res"] == "pending" and time.time() - x["z"] / 1000 < 4 * 86400]; R = skor_al(sorted({x["kod"] for x in bek})) if bek else {}
+    bek = [x for x in L if x["res"] == "pending" and time.time() - x["z"] / 1000 < 4 * 86400]
+    if any(not x["br"] for x in bek):      # numarasız eski kayıt: maç sürerken iddaa.com listesinden tamamlanır
+        s = cek("iddaa_canli", "https://sportsbookv2.iddaa.com/sportsbook/events?st=1&type=1&version=0"); N = {e["i"]: e.get("bri") for e in json.loads(s)["data"]["events"]} if s else {}
+        for x in bek: x["br"] = x["br"] or N.get(x["kod"])
+    ters = lambda: {br: int(c) for G in oku(os.path.join(AUTO, "kod.json"), {}).values() for c, br in G.items()}
+    M = ters()
+    if any(x["br"] and x["br"] not in M for x in bek):      # bültenden düşmüş (başlamış) maç: bugünkü maçların skor kaydından
+        s = cek("nesine_skor", U_SKOR, NESINE, sorted(int(c) for c in oku(os.path.join(AUTO, "dosya.json"), {}).get("mac", {})))
+        kod_ekle({(str(d["MD"])[:10], d["C"]): d.get("LSBRID") for d in (json.loads(s).get("d") or [] if s else [])}); M = ters()
+    kod = {id(x): M[x["br"]] for x in bek if x["br"] in M}; R = skor_al(sorted(set(kod.values()))) if kod else {}
     for x in bek:
-        if x["kod"] in R:
-            ft, iy, _ = R[x["kod"]]; v = sonucla(x["p"], x["m"], ft, iy); x.update(res="elle" if v is None else "won" if v else "lost", score=f"MS {ft[0]}-{ft[1]}")
+        if kod.get(id(x)) in R:
+            ft, iy, _ = R[kod[id(x)]]; v = sonucla(x["p"], x["m"], ft, iy); x.update(res="elle" if v is None else "won" if v else "lost", score=f"MS {ft[0]}-{ft[1]}")
     L = L[-400:]; B = [x for x in L if x["res"] in ("won", "lost")]
     yaz(y, dict(ozet=dict(n=len(B), tutan=sum(x["res"] == "won" for x in B), beklenen=round(sum(x["pr"] for x in B) / 100, 1), donus=round(sum(x["o"] for x in B if x["res"] == "won"), 2)), liste=L))
     print(f"canlı öneri: {len(L)} kayıt, {len(B)} sonuçlandı")

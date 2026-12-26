@@ -17,7 +17,7 @@ const SECIM = /^(MS [1X2]|KG (Var|Yok)|((Ev|Dep) )?\d,5 (Alt|Üst))$/, metin = (
 export function canliDenetle(L) {
   if (!Array.isArray(L)) return [];
   return L.slice(0, 5).filter(x => x && Number.isInteger(x.kod) && x.kod > 0 && x.kod < 1e9 && metin(x.m, 80) && metin(x.l, 60) && SECIM.test(x.p) && x.o > 1 && x.o <= 50 && x.pr >= 1 && x.pr <= 99 && x.dk >= 0 && x.dk <= 90 && /^\d{1,2}-\d{1,2}$/.test(x.sk))
-    .map(x => ({ kod: x.kod, m: x.m, l: x.l, p: x.p, o: Math.round(x.o * 100) / 100, pr: Math.round(x.pr), dk: Math.floor(x.dk), sk: x.sk }));
+    .map(x => ({ kod: x.kod, br: Number.isInteger(x.br) && x.br > 0 && x.br < 1e10 ? x.br : null, m: x.m, l: x.l, p: x.p, o: Math.round(x.o * 100) / 100, pr: Math.round(x.pr), dk: Math.floor(x.dk), sk: x.sk }));
 }
 
 /** Yalnızca yayındaki kuponda olan maç kabul edilir; oran tarayıcıdan değil sitenin dosyasından gelir */
