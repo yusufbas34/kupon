@@ -87,3 +87,14 @@ export function denetle(j, m, icerik, simdi = Date.now()) {
     karar: !["oyna", "kucuk", "pas", "bekle"].includes(j.karar) ? "pas" : j.karar === "oyna" && guven * m.oran < 100 ? "kucuk" : j.karar,
     kaynak: [...new Set((j.kaynak || []).filter(u => /^https:\/\//.test(u) && A.has(u)))].slice(0, 6) };
 }
+
+/** Nesine maç kaydı -> {kod: {sut:[ev,dep], isabet, xg, top, korner}}; kodlar engine/kupon.py IST ile aynı */
+export function macIst(d) {
+  const AD = { 119: "sut", 6: "isabet", 121: "xg", 11: "top", 1: "korner" }, R = {};
+  for (const m of (Array.isArray(d?.d) ? d.d : [])) {
+    const x = {};
+    for (const s of m.SE || []) { const h = Number(s.H), a = Number(s.A); if (AD[s.ET] && Number.isFinite(h) && Number.isFinite(a)) x[AD[s.ET]] = [h, a]; }
+    if (Object.keys(x).length) R[Number(m.C)] = x;
+  }
+  return R;
+}

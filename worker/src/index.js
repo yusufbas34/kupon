@@ -1,8 +1,9 @@
 // Danışman aracısı: sitedeki düğme buraya yalnızca maç kodu yollar, Claude API anahtarı burada gizli kalır.
 import { DurableObject } from "cloudflare:workers";
 import Anthropic from "@anthropic-ai/sdk";
-import { canliDenetle, macBul, kuponBul, soru, denetle, bugun, SEMA, SISTEM } from "./hesap.js";
+import { canliDenetle, macIst, macBul, kuponBul, soru, denetle, bugun, SEMA, SISTEM } from "./hesap.js";
 
+let IST = {};
 const TAKILDI = 8 * 6e4, DENEME = 2;
 
 export default {
@@ -12,6 +13,16 @@ export default {
     const ver = (d, s = 200) => new Response(JSON.stringify(d), { status: s, headers: bas });
     if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: { ...bas, "Access-Control-Allow-Methods": "GET, POST" } });
     if (!izin) return ver({ durum: "hata", neden: "izin" }, 403);
+    if (new URL(req.url).pathname === "/canli-ist") {      // canlı maçların şut, isabet, xG, korner sayıları: Nesine'nin açık maç kaydı, tarayıcı doğrudan okuyamıyor
+      const L = [...new Set((new URL(req.url).searchParams.get("k") || "").split(",").filter(x => /^\d{5,9}$/.test(x)))].slice(0, 12).map(Number), k = L.join();
+      if (req.method !== "GET" || !L.length) return ver({ durum: "hata", neden: "adres" }, 404);
+      if (IST.k !== k || Date.now() - IST.t > 2e4) {
+        const d = await fetch("https://ls.nesine.com/api/v2/LiveScore/GetMatchDetailByCodeList", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(L), signal: AbortSignal.timeout(6000) }).then(r => (r.ok ? r.json() : null)).catch(() => null);
+        if (!d) return ver({ durum: "hata", neden: "kaynak" }, 502);
+        IST = { k, t: Date.now(), mac: macIst(d) };
+      }
+      return ver({ mac: IST.mac });
+    }
     if (new URL(req.url).pathname === "/canli") {      // canlı ajanın önerileri: saklanır, sonucunu depodaki sistem bulur
       const d = env.DEFTER.get(env.DEFTER.idFromName("ana"));
       if (req.method === "GET") return ver({ liste: await d.canliListe() });

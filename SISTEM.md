@@ -19,7 +19,7 @@ GitHub Actions veriyi toplar, kuralları uygular ve taslağı hazırlar; bu kıs
 
 Elle çalıştırma: `gh api -X POST repos/yusufbas34/kupon/actions/workflows/kupon.yml/dispatches -f ref=main -f 'inputs[is]=sabah'` (ya da `sonuc`).
 
-Ortak renk ve sekmeler `tema.css`, ofis resmi `img/ofis.webp` (928x1063; oda sınırları ve yazı yerleri `index.html` içindeki `YER`), yüzler `img/yuz.webp`.
+`tema.css` ya da `tartisma.js` değişince dört sayfadaki `?v=` sayısını artır (telefon eski dosyayı saklıyor). Ortak renk ve sekmeler `tema.css`, ofis resmi `img/ofis.webp` (928x1063; oda sınırları ve yazı yerleri `index.html` içindeki `YER`), yüzler `img/yuz.webp`.
 Sayfalar: `index.html` ajan ofisi (ilk sayfa; Kuponlar içinde Canlı sekmesi, alt menüde ayrı Merdiven sayfası `#merdiven`. Merdiven, cihazda "Bunu oynadım" denen kuponları localStorage'dan hesaplar. Maç kartındaki Analiz ile tartışma aynı ölçüleri kullanır: `tartisma.js` `olculer`), `kuponlar.html` kuponlar ve oylar, `istatistik.html`, `kaynaklar.html`.
 
 ## Dış görüşler (`engine/dis_gorus.py`)
