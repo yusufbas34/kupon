@@ -2,7 +2,7 @@
  "date": "2026-12-27",
  "puan": {},
  "disOran": {},
- "oddsAt": "27 Ara 01.32 (Nesine)",
+ "oddsAt": "27 Ara 01.37 (Nesine)",
  "note": "En güvenilir kupon %66,4; art arda 5 basamak ≈ %12,9. Şu türlerde 2 kupon çıkmadı, uyan maç az: 1,5 Üst, Maç Sonucu.",
  "coupons": [
   {
@@ -51,8 +51,8 @@
       "Güven: (%76,5 piyasa + %79,1 model) / 2 → %77."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 01.32)",
-      "iddaa·lab modeli (27 Ara 01.32)",
+      "Nesine bülteni (27 Ara 01.37)",
+      "iddaa·lab modeli (27 Ara 01.37)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Dış görüş: Avrupa piyasası",
@@ -211,8 +211,8 @@
       "Güven: (%78,2 piyasa + %76,9 model) / 2 → %77."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 01.32)",
-      "iddaa·lab modeli (27 Ara 01.32)",
+      "Nesine bülteni (27 Ara 01.37)",
+      "iddaa·lab modeli (27 Ara 01.37)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Dış görüş: Avrupa piyasası",
@@ -389,8 +389,8 @@
       "Güven: %83,1 piyasa − 1 puan (model yok) → %82."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 01.32)",
-      "iddaa·lab modeli (27 Ara 01.32)",
+      "Nesine bülteni (27 Ara 01.37)",
+      "iddaa·lab modeli (27 Ara 01.37)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
       "Dış görüş: Avrupa piyasası",
@@ -618,8 +618,8 @@
       "Güven: %82,1 piyasa − 1 puan (model yok) → %81."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 01.32)",
-      "iddaa·lab modeli (27 Ara 01.32)",
+      "Nesine bülteni (27 Ara 01.37)",
+      "iddaa·lab modeli (27 Ara 01.37)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
       "Dış görüş: Avrupa piyasası",
@@ -858,8 +858,8 @@
       "Güven: %76,3 piyasa − 1 puan (model yok) → %75."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 01.32)",
-      "iddaa·lab modeli (27 Ara 01.32)",
+      "Nesine bülteni (27 Ara 01.37)",
+      "iddaa·lab modeli (27 Ara 01.37)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
       "Dış görüş: Avrupa piyasası",
@@ -1076,8 +1076,8 @@
       "Güven: %74,0 piyasa − 1 puan (model yok) → %73."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 01.32)",
-      "iddaa·lab modeli (27 Ara 01.32)",
+      "Nesine bülteni (27 Ara 01.37)",
+      "iddaa·lab modeli (27 Ara 01.37)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Kadro: otomatik kontrol edilmedi"
@@ -1254,8 +1254,8 @@
       "Güven: (%77,4 piyasa + %78,0 model) / 2 → %77."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 01.32)",
-      "iddaa·lab modeli (27 Ara 01.32)",
+      "Nesine bülteni (27 Ara 01.37)",
+      "iddaa·lab modeli (27 Ara 01.37)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
       "Dış görüş: Football Analytics",
@@ -1448,8 +1448,8 @@
       "Güven: (%76,1 piyasa + %75,7 model) / 2 → %75."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 01.32)",
-      "iddaa·lab modeli (27 Ara 01.32)",
+      "Nesine bülteni (27 Ara 01.37)",
+      "iddaa·lab modeli (27 Ara 01.37)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Dış görüş: Avrupa piyasası",
@@ -1592,48 +1592,6 @@
  ],
  "basket": [
   {
-   "id": "d27k7",
-   "tur": "basket",
-   "name": "Basket Kuponu",
-   "sport": "basketbol",
-   "odd": "1,07",
-   "conf": 74,
-   "status": "pending",
-   "note": "Tek maç. Uzatmalar dahil.",
-   "items": [
-    {
-     "id": "3410164",
-     "code": 3410164,
-     "m": "LA Clippers – Memphis",
-     "l": "NBA",
-     "t": "06:30",
-     "p": "MS 2 (Memphis kazanır)",
-     "o": "1,07",
-     "xo": "1,26",
-     "dn": false,
-     "pm": 74.9,
-     "pa": null,
-     "pr": 74,
-     "mbs": 1,
-     "res": "pending",
-     "score": "",
-     "alt": [],
-     "src": [
-      "Nesine basket bülteni (27 Ara 01.32)",
-      "Takım geçmişi: yeterli maç yok",
-      "Sakatlık listesi: kontrol edilmedi"
-     ],
-     "why": [
-      "Seçim: MS 2 (Memphis kazanır); uzatmalar dahil sonuca göre.",
-      "Piyasa: Nesine oranı 1,07 → pay ayıklanınca %74,9. Maç sonucu, handikap ve sayı alt/üst seçenekleri birlikte tartıldı.",
-      "Dış piyasa: Avrupa bahis şirketlerinin ortalama oranı 1,26, Nesine 1,07.",
-      "Risk: Yatma ihtimali %26; sakatlık bilgisini otomatik sistem kontrol etmedi.",
-      "Güven: %74,9 piyasa → %74."
-     ]
-    }
-   ]
-  },
-  {
    "id": "d27g1",
    "tur": "genel",
    "name": "Genel Kupon",
@@ -1707,8 +1665,8 @@
       "Güven: (%20,3 piyasa + %23,4 model) / 2 → %21."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 01.32)",
-      "iddaa·lab modeli (27 Ara 01.32)",
+      "Nesine bülteni (27 Ara 01.37)",
+      "iddaa·lab modeli (27 Ara 01.37)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
       "Dış görüş: Football Analytics",
@@ -2229,8 +2187,8 @@
       "Güven: (%53,1 piyasa + %57,5 model) / 2 → %55."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 01.32)",
-      "iddaa·lab modeli (27 Ara 01.32)",
+      "Nesine bülteni (27 Ara 01.37)",
+      "iddaa·lab modeli (27 Ara 01.37)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Dış görüş: Avrupa piyasası",
@@ -2534,8 +2492,8 @@
       "Güven: yaklaşık %44, yalnızca Nesine oranından."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 01.32)",
-      "iddaa·lab modeli (27 Ara 01.32)",
+      "Nesine bülteni (27 Ara 01.37)",
+      "iddaa·lab modeli (27 Ara 01.37)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
       "Kadro: otomatik kontrol edilmedi"
@@ -3026,8 +2984,8 @@
     "Güven: %73,4 piyasa − 1 puan (model yok) → %72."
    ],
    "src": [
-    "Nesine bülteni (27 Ara 01.32)",
-    "iddaa·lab modeli (27 Ara 01.32)",
+    "Nesine bülteni (27 Ara 01.37)",
+    "iddaa·lab modeli (27 Ara 01.37)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner ve kart: arşivde yeterli maç yok",
     "Kadro: otomatik kontrol edilmedi"
@@ -3189,8 +3147,8 @@
     "Güven: (%82,3 piyasa + %77,4 model) / 2 → %79."
    ],
    "src": [
-    "Nesine bülteni (27 Ara 01.32)",
-    "iddaa·lab modeli (27 Ara 01.32)",
+    "Nesine bülteni (27 Ara 01.37)",
+    "iddaa·lab modeli (27 Ara 01.37)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner ve kart: arşivde yeterli maç yok",
     "Dış görüş: Avrupa piyasası",
@@ -3377,8 +3335,8 @@
     "Güven: (%25,4 piyasa + %29,3 model) / 2 → %26."
    ],
    "src": [
-    "Nesine bülteni (27 Ara 01.32)",
-    "iddaa·lab modeli (27 Ara 01.32)",
+    "Nesine bülteni (27 Ara 01.37)",
+    "iddaa·lab modeli (27 Ara 01.37)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner ve kart: arşivde yeterli maç yok",
     "Dış görüş: Avrupa piyasası",
@@ -3670,8 +3628,8 @@
     "Güven: yaklaşık %42, yalnızca Nesine oranından."
    ],
    "src": [
-    "Nesine bülteni (27 Ara 01.32)",
-    "iddaa·lab modeli (27 Ara 01.32)",
+    "Nesine bülteni (27 Ara 01.37)",
+    "iddaa·lab modeli (27 Ara 01.37)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
     "Kadro: otomatik kontrol edilmedi"
@@ -4233,8 +4191,8 @@
     "Güven: yaklaşık %44, yalnızca Nesine oranından."
    ],
    "src": [
-    "Nesine bülteni (27 Ara 01.32)",
-    "iddaa·lab modeli (27 Ara 01.32)",
+    "Nesine bülteni (27 Ara 01.37)",
+    "iddaa·lab modeli (27 Ara 01.37)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner ve kart: arşivde yeterli maç yok",
     "Kadro: otomatik kontrol edilmedi"
@@ -4719,8 +4677,8 @@
     "Güven: (%27,1 piyasa + %26,9 model) / 2 → %27."
    ],
    "src": [
-    "Nesine bülteni (27 Ara 01.32)",
-    "iddaa·lab modeli (27 Ara 01.32)",
+    "Nesine bülteni (27 Ara 01.37)",
+    "iddaa·lab modeli (27 Ara 01.37)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner ve kart: arşivde yeterli maç yok",
     "Dış görüş: Avrupa piyasası",
@@ -4944,8 +4902,8 @@
     "Güven: (%38,2 piyasa + %35,9 model) / 2 → %36."
    ],
    "src": [
-    "Nesine bülteni (27 Ara 01.32)",
-    "iddaa·lab modeli (27 Ara 01.32)",
+    "Nesine bülteni (27 Ara 01.37)",
+    "iddaa·lab modeli (27 Ara 01.37)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner ve kart: arşivde yeterli maç yok",
     "Dış görüş: Avrupa piyasası",

@@ -534,6 +534,48 @@
    "pr": 39,
    "res": "lost",
    "score": "İY 1-2, MS 1-2"
+  },
+  "3407304|1,5 Üst": {
+   "m": "Newcastle Utd – Man. City",
+   "p": "1,5 Üst",
+   "pr": 81,
+   "res": "won",
+   "score": "İY 1-2, MS 1-2"
+  },
+  "3407166|Korner 7,5 Üst": {
+   "m": "Kilmarnock – Rangers",
+   "p": "Korner 7,5 Üst",
+   "pr": 79,
+   "res": "won",
+   "score": "İY 0-2, MS 1-4, İY korner 3-8"
+  },
+  "3407045|ÇŞ 1-2": {
+   "m": "O. H. Leuven – Westerlo",
+   "p": "ÇŞ 1-2",
+   "pr": 74,
+   "res": "lost",
+   "score": "İY 0-0, MS 0-0"
+  },
+  "3407304|MS 1": {
+   "m": "Newcastle Utd – Man. City",
+   "p": "MS 1",
+   "pr": 27,
+   "res": "lost",
+   "score": "İY 1-2, MS 1-2"
+  },
+  "3407044|Ev 1,5 Üst": {
+   "m": "RAAL La Louviere – SK Beveren",
+   "p": "Ev 1,5 Üst",
+   "pr": 38,
+   "res": "lost",
+   "score": "İY 0-0, MS 0-1"
+  },
+  "3407046|Dep Korner 5,5 Üst": {
+   "m": "Standard Liege – U. S. Gilloise",
+   "p": "Dep Korner 5,5 Üst",
+   "pr": 51,
+   "res": "won",
+   "score": "İY 0-0, MS 0-3, İY korner 0-6"
   }
  }
 }
