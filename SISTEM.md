@@ -47,6 +47,8 @@ Ajanlar sırayla, birer kez çalışır; dosyaların tam yolu istemde verilir. A
 
 **Sonuçları kontrol et** (Kuponlar sekmesi, `sonucBak`): tarayıcı canlı skoru ve biten maçı iddaa.com'dan okur, seçimi `tutKural` ile "ön sonuç" olarak gösterir. Hiçbir yere yazmaz; `sonuc.json` kaydı gelince o geçerlidir. Kupa maçında uzatma ihtimali yüzünden kaydı bekler.
 
+**Canlı öneri takibi** (`canli_isle`): canlı ajan öneri verince site onu aracıya (`POST /canli`, Durable Object) yazar: günde en çok 60, 30 gün. `oran.yml` yarım saatte bir ve `sonuc` işi defteri okuyup `data/auto/canli.json` dosyasına alır, biten maçı Nesine skoruyla sonuçlar. Ekibin karnesine karışmaz, para tutarı yoktur.
+
 **Maç nöbetçisi** (`engine/takip.py`, `takip.yml`): yayındaki her maça kendi saatine göre iki kez bakar. Devre arasında (futbol +50 dk, NBA +68, diğer basket +52) ilk yarı skorunu ve korneri `devre.json`'a yazar, "İY" seçimlerini hemen sonuçlar. Bitişte (futbol +111, NBA +142, diğer basket +118) sonucu `sonuc.json`'a yazar. Maç sürüyorsa 5 dakika arayla yeniden bakar. Bekleyen maç varken uyur, yarım saatte bir yalnızca depoyu tazeler. Nesine korneri yalnızca toplam verir, o yüzden ilk yarı korneri devre arasında ("D.A.") okunur; kaçarsa iddaa.com'un `hco` alanına bakılır, o da yoksa seçim `elle` kalır. iddaa.com maç geçmişi sonucu 45 dakikadan geç yazabildiği için asıl kaynak budur. Saatler `index.html` içindeki `bakis` ile aynı olmalı.
 
 **Kupon türleri** (Yusuf, 26.12.2026; `TUR`): günde en çok 2 tane 1,5 Üst, 2 tane korner, 2 tane maç sonucu/çifte şans kuponu (2'şer maç) ve 1 basket kuponu. Bir maç günde tek kupona girer, seçeneği az olan tür önce seçer; uygun maç yoksa kupon sayısı düşer. Yedek ve alternatif aynı türden olmalıdır.

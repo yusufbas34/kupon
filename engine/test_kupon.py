@@ -43,6 +43,7 @@ def pk(kod, p, o, pr): return dict(code=kod, p=p, o=K.tr(o), pr=pr, m=f"T{kod} �
 import datetime as dt
 _l = K.lab_duzelt({"lambda_home": 2.03, "lambda_away": 1.19, "ms": {"1": .573, "0": .21, "2": .217}})
 esit([round(K.model_p(_l, "ms", 0, "1"), 1), round(K.model_p(_l, "ms", 0, "X"), 1), round(K.model_p(_l, "cs", 0, "X-2"), 1), K.lab_duzelt({"a": 1})], [57.3, 21.0, 42.7, {"a": 1}], "iddaa-lab ms anahtarları")
+esit([K.sonucla(p, "A – B", (2, 1), (1, 0)) for p in ("MS X", "KG Yok", "Dep 1,5 Alt", "2,5 Üst")], [False, False, True, True], "canlı öneri seçimleri")
 _g = lambda c, p, o, pr: dict(code=c, p=p, o=o, pr=pr, xo=None, xf=None, dn=False)
 GK, GY, _ = K.genel_kur([_g(1, "MS 1", "2,40", 42), _g(1, "3,5 Üst", "2,10", 30), _g(2, "Korner 9,5 Üst", "1,80", 52), _g(3, "İsabetli şut: A 2+", "2,00", 42), _g(4, "KG Var", "1,70", 50), _g(4, "Korner 10,5 Üst", "2,10", 40)], K.dt.date(2026, 12, 26))
 esit([sorted(i["code"] for i in GK["items"]), len({K.g_grup(i["p"]) for i in GK["items"]}), GK["odd"], [i["code"] for i in GY]], [[1, 2, 3], 3, "8,64", [4]], "sürpriz kupon: 3 maç, 3 pazar grubu")

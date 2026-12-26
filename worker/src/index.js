@@ -1,7 +1,7 @@
 // Danışman aracısı: sitedeki düğme buraya yalnızca maç kodu yollar, Claude API anahtarı burada gizli kalır.
 import { DurableObject } from "cloudflare:workers";
 import Anthropic from "@anthropic-ai/sdk";
-import { macBul, kuponBul, soru, denetle, bugun, SEMA, SISTEM } from "./hesap.js";
+import { canliDenetle, macBul, kuponBul, soru, denetle, bugun, SEMA, SISTEM } from "./hesap.js";
 
 const TAKILDI = 8 * 6e4, DENEME = 2;
 
@@ -12,6 +12,13 @@ export default {
     const ver = (d, s = 200) => new Response(JSON.stringify(d), { status: s, headers: bas });
     if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: { ...bas, "Access-Control-Allow-Methods": "GET, POST" } });
     if (!izin) return ver({ durum: "hata", neden: "izin" }, 403);
+    if (new URL(req.url).pathname === "/canli") {      // canlı ajanın önerileri: saklanır, sonucunu depodaki sistem bulur
+      const d = env.DEFTER.get(env.DEFTER.idFromName("ana"));
+      if (req.method === "GET") return ver({ liste: await d.canliListe() });
+      if (req.method !== "POST") return ver({ durum: "hata", neden: "adres" }, 404);
+      const g = (await req.text()).slice(0, 4000); let L; try { L = JSON.parse(g); } catch { L = null; }
+      return ver({ eklenen: await d.canliEkle(canliDenetle(L)) });
+    }
     const [, tip, no] = /^\/(mac|kupon)\/(g?\d{1,12})$/.exec(new URL(req.url).pathname) || [], kod = no && (tip === "kupon" ? "k" : "") + no;
     if (!kod || !["GET", "POST"].includes(req.method)) return ver({ durum: "hata", neden: "adres" }, 404);
     const defter = env.DEFTER.get(env.DEFTER.idFromName("ana"));
@@ -21,6 +28,22 @@ export default {
 
 /** Tek defter: aynı maç iki kez sorulmaz, günlük sınır aşılmaz */
 export class Defter extends DurableObject {
+  async canliListe() { return [...(await this.ctx.storage.list({ prefix: "c:", reverse: true, limit: 300 })).values()]; }
+
+  /** Aynı maçta aynı seçim günde bir kez yazılır, ilk oranı kalır; günde en çok 60 öneri, 30 gün saklanır */
+  async canliEkle(L) {
+    return this.ctx.blockConcurrencyWhile(async () => {
+      const gun = bugun(), var_ = [...(await this.ctx.storage.list({ prefix: "c:" })).entries()], bu = var_.filter(([, x]) => x.g === gun); let n = 0;
+      for (const x of L) {
+        if (bu.length + n >= 60 || bu.some(([, y]) => y.kod === x.kod && y.p === x.p)) continue;
+        await this.ctx.storage.put(`c:${Date.now()}:${x.kod}:${n++}`, { ...x, g: gun, z: Date.now() });
+      }
+      const eski = var_.filter(([, x]) => Date.now() - x.z > 30 * 864e5).map(([k]) => k).slice(0, 100);
+      if (eski.length) await this.ctx.storage.delete(eski);
+      return n;
+    });
+  }
+
   async bak(kod) {
     const k = await this.ctx.storage.get("m:" + kod);
     if (!k) return { durum: "yok" };

@@ -12,6 +12,14 @@ export function baslama(date, t, bas) {
 /** Sürpriz kuponun maçı başka kuponda da olabilir; o yüzden kendi anahtarı ("g" + kod) vardır */
 const anahtar = i => String(i?.k || i?.code);
 
+const SECIM = /^(MS [1X2]|KG (Var|Yok)|((Ev|Dep) )?\d,5 (Alt|Üst))$/, metin = (s, n) => typeof s === "string" && s.trim().length > 0 && s.length <= n && !/[<>]/.test(s);
+/** Canlı ajanın önerileri tarayıcıdan gelir: yalnızca beklenen biçim kabul edilir, gerisi atılır */
+export function canliDenetle(L) {
+  if (!Array.isArray(L)) return [];
+  return L.slice(0, 5).filter(x => x && Number.isInteger(x.kod) && x.kod > 0 && x.kod < 1e9 && metin(x.m, 80) && metin(x.l, 60) && SECIM.test(x.p) && x.o > 1 && x.o <= 50 && x.pr >= 1 && x.pr <= 99 && x.dk >= 0 && x.dk <= 90 && /^\d{1,2}-\d{1,2}$/.test(x.sk))
+    .map(x => ({ kod: x.kod, m: x.m, l: x.l, p: x.p, o: Math.round(x.o * 100) / 100, pr: Math.round(x.pr), dk: Math.floor(x.dk), sk: x.sk }));
+}
+
 /** Yalnızca yayındaki kuponda olan maç kabul edilir; oran tarayıcıdan değil sitenin dosyasından gelir */
 export function macBul(gun, dosya, ajan, kod) {
   const i = (gun?.coupons || []).flatMap(c => c.items || []).find(x => anahtar(x) === kod);

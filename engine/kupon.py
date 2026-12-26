@@ -969,6 +969,23 @@ def sonuc():
         for r in S[g].values(): print(g, r["res"], r["m"], "|", r["p"], "|", r["score"])
 
 # ---------- yayınla ----------
+def canli_isle():
+    """Canlı ajanın sitede verdiği önerileri Danışman aracısındaki defterden alır, biten maçı sonuçlar: canli.json"""
+    y = os.path.join(AUTO, "canli.json"); L = oku(y, {}).get("liste", []); var = {(x["g"], x["kod"], x["p"]) for x in L}
+    u = oku(os.path.join(KOK, "ayar.json"), {}).get("danisman")
+    b = cek("canli_oneri", u.rstrip("/") + "/canli", {"Origin": "https://yusufbas34.github.io"}) if u else None
+    try: yeni = json.loads(b)["liste"] if b else []
+    except (ValueError, KeyError): yeni = []
+    L += [{k: x[k] for k in ("g", "z", "kod", "m", "l", "p", "o", "pr", "dk", "sk")} | {"res": "pending", "score": ""} for x in sorted(yeni, key=lambda x: x["z"]) if (x["g"], x["kod"], x["p"]) not in var]
+    if b: kaynak("canli_oneri", ok=True, durum="HTTP 200", adet=len(yeni))
+    bek = [x for x in L if x["res"] == "pending" and time.time() - x["z"] / 1000 < 4 * 86400]; R = skor_al(sorted({x["kod"] for x in bek})) if bek else {}
+    for x in bek:
+        if x["kod"] in R:
+            ft, iy, _ = R[x["kod"]]; v = sonucla(x["p"], x["m"], ft, iy); x.update(res="elle" if v is None else "won" if v else "lost", score=f"MS {ft[0]}-{ft[1]}")
+    L = L[-400:]; B = [x for x in L if x["res"] in ("won", "lost")]
+    yaz(y, dict(ozet=dict(n=len(B), tutan=sum(x["res"] == "won" for x in B), beklenen=round(sum(x["pr"] for x in B) / 100, 1), donus=round(sum(x["o"] for x in B if x["res"] == "won"), 2)), liste=L))
+    print(f"canlı öneri: {len(L)} kayıt, {len(B)} sonuçlandı")
+
 def uygula(coupons, son):
     for c in coupons:
         for i in c["items"]:
@@ -1106,7 +1123,8 @@ if __name__ == "__main__":
         if oku(os.path.join(VERI, f"{g}.json"), {}).get("coupons") or oku(os.path.join(AUTO, f"{g}.json"), {}).get("coupons"):
             ev = bulten()
             if ev: oran_izle(ev, g)
-    elif a == ["sonuc"]: sonuc(); arsiv_isle(); karne()
+    elif a == ["sonuc"]: sonuc(); arsiv_isle(); karne(); canli_isle()
+    elif a == ["canli"]: canli_isle()
     elif a == ["karne"]: karne(); print(karne_satiri())
     elif a[:1] == ["kasa"] and len(a) == 2: kasa(a[1])
     elif a[:1] == ["yayinla"] and len(a) in (3, 4): yayinla(a[1], a[2] if len(a) == 4 else None, a[-1])
