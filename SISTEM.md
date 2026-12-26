@@ -63,7 +63,14 @@ Ajanlar sırayla, birer kez çalışır; dosyaların tam yolu istemde verilir. A
 
 **Korner hesabı**: MST 48 maç, 49 ilk yarı, 822/823 takım korneri. Beklenti lig ortalaması artı iki takımın son 20 maçtaki sapmasının %70'i (1.358 maçta sınandı: son 5 maç hesabı düz lig ortalamasından bile kötü). İki takımın 5 kornerli maçı yoksa yalnızca piyasaya bakılır ve uyarı yazılır. Aynı ölçümde piyasa oranı, geçmiş gol ve xG'den daha isabetliydi; bu yüzden geçmiş güveni yalnızca düşürür. Nesine'de ilk yarı takım korneri pazarı yok. Yusuf'un kararı (26.12.2026): kornerde güven önce gelir; Nesine'de olmayan ama %75 ve üstü olan seçim dış oranla yazılır, Nesine'de var diye %70–71'lik seçime inilmez.
 
-**Çalışan puanı** (`puanla`): her kuponda 10 üzerinden puan. Araştırmacı, analizci, risk uzmanı ve koordinatör `yorum.json` içindeki `puan` alanıyla verir; yazmazlarsa analizci ve risk için hesapla bulunan puan kullanılır. Veri toplayıcı (dış oranla kıyas) ve Veri girişi uzmanı (karne; koddaki anahtarı `skor`) her zaman hesaplıdır. Danışman, sitede dokununca `/kupon/<ilk maç kodu>` üzerinden puanlar ve ortalamaya girer. En yüksek ortalama "günün önerisi" olur.
+**Çalışan puanı** (`puanla`): her kuponda 10 üzerinden puan. Araştırmacı, analizci, risk uzmanı ve koordinatör `yorum.json` içindeki `puan` alanıyla verir; yazmazlarsa analizci ve risk için hesapla bulunan puan kullanılır. Veri toplayıcı (dış oranla kıyas) ve Veri girişi uzmanı (karne; koddaki anahtarı `skor`) her zaman hesaplıdır. Danışman, sitede dokununca `/kupon/<ilk maç kodu>` üzerinden puanlar ve ortalamaya girer. Ortak karar yazılmadıysa en yüksek ortalama "günün önerisi" olur.
+
+**Ortak karar** (Yusuf, 27.12.2026; `danis`, `ortak`): ekip her gün tek kuponda birleşir, sitede "Öneri" odur (`data/ortak.json`). Kuponlar yayına girdikten sonra:
+1. `python3 engine/kupon.py danis`: oynanabilir en yüksek puanlı 3 kuponu Danışman'a sorar (günde 16 hak, kendi anahtarının kredisini harcar), adayları ve Danışman'ın bulduklarını yazar. Nesine'de olmayan kupon ve Genel Kupon aday olmaz. Kuponlar siteye çıkmadan (push sonrası 1–2 dk) çalışmaz.
+2. Bu çıktıyı üç ajana aynen ver ve aynı anda son oylarını iste: `<kod> | + ya da 0 (çekinceyle) | en çok 2 cümle`. Dosya okumasınlar, yeni arama yapmasınlar. Fikir değiştirebilirler; ikna olmayan uyum olsun diye oy vermesin.
+3. Kendi oyunu ekleyip `{"sef":["<kod>","0","neden"],"arastirmaci":[…],"analizci":[…],"risk":[…]}` dosyasını yaz, `python3 engine/kupon.py ortak <dosya>` çalıştır, `data/ortak.json` ile `data/auto/danisman.json` dosyalarını gönder. En çok oy alan kazanır, eşitlikte puan ortalaması. Karşı oy sitede görünür; Danışman "pas" derse oyu sayılmaz.
+
+**Ajan karnesi** (`ajan_karne`, `karne.json` içinde `ajan` ve `oneri`; sitede İstatistik > Ajanlar): aynı günün tutan ve yatan kuponları eşlenir, ajan tutana daha yüksek puan verdiyse haklı sayılır. %50 yazı turadır; 20 kupondan önce sonuç çıkarma. Danışman puanlarını `sonuc` işi `data/auto/danisman.json` dosyasına alır.
 
 **Merdiven**: `kasa` komutu basamağı ve bugünkü kuponlarla ulaşma ihtimallerini yazar (tutar yok). Üç ajana da ver. Sitedeki merdiven hesabında başlangıç parası yalnızca ziyaretçinin tarayıcısında durur.
 
@@ -72,7 +79,7 @@ Ajanlar sırayla, birer kez çalışır; dosyaların tam yolu istemde verilir. A
 **Maç dosyası** (`engine/dosya.py` → `data/auto/dosya.json`, `oran.yml` yarım saatte bir): kupondaki maçların son 20 maçı, aralarındaki maçlar, puan durumu, açıklanan ilk 11 ve gün içi Nesine oranları. Tartışmayı `tartisma.js` bu dosyadan kurar: seçimi geçmiş maçlarda tek tek dener, eksik veriyi açıkça söyler. Ziyaretçinin tarayıcısı iddaa.com'a ulaşamazsa oran bu dosyadan, saatiyle gelir. iddaa.com yanıtındaki `wodd` alanı Nesine oranıyla aynıdır. Kupona ve yayındaki yüzdeye dokunmaz.
 
 ## Claude'un günlük işi
-1. `git pull`, `data/auto/ozet.md` oku. Tarih bugün değilse yukarıdaki komutla `sabah` çalıştır. Özetin başında "BUGÜNÜN KUPONLARI YAYINDA" yazıyorsa ajanları çalıştırma, yalnızca sonuçları işle (3–7; yeni basamak ekleme). Kupon ve basket yoksa ajanları çalıştırma: sonuçları işle (3–7), "bugün pas" de.
+1. `git pull`, `data/auto/ozet.md` oku. Tarih bugün değilse yukarıdaki komutla `sabah` çalıştır. Özetin başında "BUGÜNÜN KUPONLARI YAYINDA" yazıyorsa ajanları çalıştırma (`data/ortak.json` içinde bugün yoksa yalnızca ortak karar turunu yap), yalnızca sonuçları işle (3–7; yeni basamak ekleme). Kupon ve basket yoksa ajanları çalıştırma: sonuçları işle (3–7), "bugün pas" de.
 2. `ladder/current` dosyasıyla `python3 engine/kupon.py kasa <ladder dosyası>` çalıştır, sonra üç ajanı sırayla çalıştır. Her ajandan hemen önce `sh engine/durum.sh arastirmaci` (sonra `analizci`, `risk`), 3. adımdan önce `sh engine/durum.sh sef`, 7. adımın commit'inden önce `sh engine/durum.sh bitti` çalıştır: ofis sayfası kimin çalıştığını buradan gösterir; hata verirse işe devam et. `yorum.json` biçimi (hepsi isteğe bağlı):
    `{"not":"…","cikar":["<kod>"],"risk":{"<kod>":"…"},"mac":{"<kod>":{"why":["Kadro: …"],"alt":"3,5 Alt","yedek":<yedek maç kodu>,"neden":"…"}}}`
    - `puan`: yukarıdaki çalışan puanı. Risk uzmanından sonra her kupona sen de `"sef":[puan,"neden"]` ekle; risk ve analizci puanlarını değiştirme. "PUAN EKSİK" yazarsa ilgili ajana tamamlat.
@@ -89,6 +96,7 @@ Ajanlar sırayla, birer kez çalışır; dosyaların tam yolu istemde verilir. A
 5. `<geçici klasör>/ladder.json` dosyasını `db_write_files` ile `update`, `ifVersion` = çıktıda yazan sürüm. Çakışırsa 3. adımdan yeniden başla.
 6. `<geçici klasör>/snap.txt` satırını Kupon Takibi sayfasındaki SNAP satırının yerine koy.
 7. `data/` değişikliklerini commit edip push et.
+8. Kuponlar siteye çıkınca "Ortak karar" turunu yap, `data/ortak.json` ile `data/auto/danisman.json` dosyalarını da push et.
 
 "Kupon kontrol": `sonuc.json` son günü oku, 3–7. adımları `yorum.json` olmadan çalıştır. `elle` yazan seçimi elle sonuçlandır.
 

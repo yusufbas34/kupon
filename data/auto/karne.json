@@ -194,5 +194,76 @@
     0.0045
    ]
   }
+ },
+ "ajan": {
+  "sef": {
+   "n": 6,
+   "tutan": 4.8,
+   "yatan": 4.8,
+   "cift": 9,
+   "dogru": 5.0,
+   "ilk_n": 0,
+   "ilk_tutan": 0
+  },
+  "arastirmaci": {
+   "n": 6,
+   "tutan": 3.7,
+   "yatan": 3.7,
+   "cift": 9,
+   "dogru": 4.5,
+   "ilk_n": 0,
+   "ilk_tutan": 0
+  },
+  "analizci": {
+   "n": 6,
+   "tutan": 5.3,
+   "yatan": 4.5,
+   "cift": 9,
+   "dogru": 6.5,
+   "ilk_n": 0,
+   "ilk_tutan": 0
+  },
+  "risk": {
+   "n": 6,
+   "tutan": 2.3,
+   "yatan": 3.7,
+   "cift": 9,
+   "dogru": 0,
+   "ilk_n": 0,
+   "ilk_tutan": 0
+  },
+  "danisman": {
+   "n": 6,
+   "tutan": 3.4,
+   "yatan": 3.2,
+   "cift": 9,
+   "dogru": 6.5,
+   "ilk_n": 0,
+   "ilk_tutan": 0
+  },
+  "veri": {
+   "n": 6,
+   "tutan": 3.4,
+   "yatan": 1.4,
+   "cift": 9,
+   "dogru": 9,
+   "ilk_n": 1,
+   "ilk_tutan": 1
+  },
+  "skor": {
+   "n": 6,
+   "tutan": 4.7,
+   "yatan": 5.3,
+   "cift": 9,
+   "dogru": 2.5,
+   "ilk_n": 0,
+   "ilk_tutan": 0
+  }
+ },
+ "oneri": {
+  "n": 0,
+  "tutan": 0,
+  "beklenen": 0,
+  "donus": 0
  }
 }

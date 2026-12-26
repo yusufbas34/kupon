@@ -7,7 +7,7 @@
                                               yorumlanmış taslak -> site dosyası + ladder/current yazımı + SNAP satırı
   python3 engine/kupon.py karne | kasa LADDER  tutma karnesi | oynanan kuponların birim cinsinden durumu
 Kurallar: sadece okuma, bahis yok, para yok. Reddeden siteye (403/429) aynı çalışmada tekrar gidilmez."""
-import csv, datetime as dt, glob, gzip, json, math, os, re, sys, time, urllib.error, urllib.request
+import collections, csv, datetime as dt, glob, gzip, json, math, os, re, sys, time, urllib.error, urllib.request
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import dis_gorus as dis, sezon
 
@@ -815,13 +815,14 @@ KARNE_BAS = "2026-12-25"      # Yusuf (26.12.2026): karne ajanların işe başla
 
 def karne():
     """Yayınlanan bütün kuponların karnesi: tür, lig ve oran aralığına göre tutan / beklenen / 1 birimlik düz oyunda dönüş."""
-    K = {}; S = oku(os.path.join(AUTO, "sonuc.json"), {}); OR = oku(os.path.join(AUTO, "oran.json"), {}); BR = []; KP = []; MP = []
+    K = {}; S = oku(os.path.join(AUTO, "sonuc.json"), {}); OR = oku(os.path.join(AUTO, "oran.json"), {}); BR = []; KP = []; MP = []; AG = []; ORT = oku(os.path.join(VERI, "ortak.json"), {})
     def ekle(grup, ad, tuttu, pr, o):
         k = K.setdefault(grup, {}).setdefault(ad, dict(n=0, tutan=0, beklenen=0, donus=0)); k["n"] += 1; k["tutan"] += tuttu; k["beklenen"] += pr / 100; k["donus"] += sayi(o) * tuttu
     for f in sorted(glob.glob(VERI + "/20*.json")):
         d = oku(f, {})
         if d.get("date", "") < KARNE_BAS: continue
         uygula(d.get("coupons", []), S.get(d.get("date"), {}))
+        AG.append((d["date"], d.get("coupons", []), next((c for c in d.get("coupons", []) if c["id"] == (ORT.get(d["date"]) or {}).get("kupon")), None)))
         for c in d.get("coupons", []):
             b = "Basket" in c["name"]; kt = "Genel" if c["name"] == GENEL else "Basket" if b else "Futbol"
             if c["status"] in ("won", "lost"):
@@ -849,7 +850,7 @@ def karne():
     if len(MP) >= 5:      # aynı seçimlerde piyasa ile modelin log kaybı; ortalama fark ve %95 payı. Pay farktan büyükse karar verilemez
         lk = lambda p, w: -math.log(max(min(p if w else 1 - p, 1), 1e-6)); F = [lk(l, w) - lk(m, w) for m, l, w in MP]; n = len(F); f = sum(F) / n
         K["yaris"] = dict(n=n, piyasa=round(sum(lk(m, w) for m, _, w in MP) / n, 4), model=round(sum(lk(l, w) for _, l, w in MP) / n, 4), fark=round(f, 4), pay=round(1.96 * (sum((x - f) ** 2 for x in F) / (n - 1) / n) ** .5, 4))
-    K["pay"] = pay_olc(arsiv_oku())
+    K["pay"] = pay_olc(arsiv_oku()); K["ajan"], K["oneri"] = ajan_karne(AG)
     yaz(os.path.join(AUTO, "karne.json"), K)
 
 def wilson(k, n, z=1.96):
@@ -858,6 +859,85 @@ def wilson(k, n, z=1.96):
     return [round(100 * (o - y), 1), round(100 * (o + y), 1)]
 
 def yaris_yorum(y): return "fark henüz şanstan ayırt edilemiyor" if abs(y["fark"]) <= y["pay"] else "piyasa daha isabetli" if y["fark"] > 0 else "model daha isabetli"
+
+KDR_AD = dict(sef="Koordinatör", arastirmaci="Araştırmacı", analizci="Analizci", risk="Risk uzmanı", danisman="Danışman", veri="Veri toplayıcı", skor="Veri girişi uzmanı")
+
+def oynanir(c): return c["name"] != GENEL and not any(i.get("dn") for i in c["items"])
+
+def dan_puan(gun): return oku(os.path.join(AUTO, "danisman.json"), {}).get(gun, {})
+
+def tam_puan(c, gun):
+    """Kuponun puanları, varsa Danışman'ınkiyle birlikte. Sitedeki ortalama da böyle hesaplanır."""
+    d = dan_puan(gun).get(ank(c["items"][0])); return (c.get("puan") or {}) | ({"danisman": [d[0], d[2], "danisman"]} if d else {})
+
+def ajan_karne(G):
+    """Kim iyi ayırt ediyor? G: [(gün, sonuçlanan kuponlar, ortak karar kuponu)]. Genel Kupon girmez, baştan düşük ihtimallidir.
+    cift: aynı günün tutan ve yatan kuponu yan yana; dogru: tutana daha yüksek puan verilmiş (eşitse yarım). Yazı tura %50 yapar."""
+    A = {}; O = dict(n=0, tutan=0, beklenen=0, donus=0)
+    for gun, C, ort in G:
+        P = [(c, tam_puan(c, gun)) for c in C if c["name"] != GENEL]
+        for a in KDR_AD:
+            V = [(p[a][0], c) for c, p in P if a in p and (p[a][2] != "hesap" or a in ("veri", "skor"))]
+            B = [(v, c["status"] == "won") for v, c in V if c["status"] in ("won", "lost")]
+            if not B: continue
+            k = A.setdefault(a, dict(n=0, tutan=[], yatan=[], cift=0, dogru=0, ilk_n=0, ilk_tutan=0)); k["n"] += len(B)
+            for v, w in B: k["tutan" if w else "yatan"].append(v)
+            for v, w in B:
+                for v2, w2 in B:
+                    if w and not w2: k["cift"] += 1; k["dogru"] += 1 if v > v2 else .5 if v == v2 else 0
+            U = [x for x in V if oynanir(x[1])]; e = max((v for v, _ in U), default=None); E = [c for v, c in U if v == e]      # en yüksek puanı verdiği kupon; birden çoksa ilk tercih sayılmaz
+            if len(E) == 1 and E[0]["status"] in ("won", "lost"): k["ilk_n"] += 1; k["ilk_tutan"] += E[0]["status"] == "won"
+        if ort and ort["status"] in ("won", "lost"): O["n"] += 1; O["tutan"] += ort["status"] == "won"; O["beklenen"] += float(ort["conf"]) / 100; O["donus"] += sayi(ort["odd"]) * (ort["status"] == "won")
+    m = lambda L: round(sum(L) / len(L), 1) if L else None
+    for k in A.values(): k["tutan"], k["yatan"] = m(k["tutan"]), m(k["yatan"])
+    O["beklenen"] = round(O["beklenen"], 1); O["donus"] = round(O["donus"], 2)
+    return A, O
+
+def dan_istek(yol, sor=False):
+    u = oku(os.path.join(KOK, "ayar.json"), {}).get("danisman")
+    if not u: return {}
+    try:
+        with urllib.request.urlopen(urllib.request.Request(u.rstrip("/") + yol, method="POST" if sor else "GET", headers={"Origin": "https://yusufbas34.github.io", "User-Agent": "kupon"}), timeout=20) as f: return json.load(f)
+    except (OSError, ValueError) as h: return {"durum": "hata", "neden": str(h)[:80]}
+
+def dan_al(gunler):
+    """Danışman'ın verdiği kupon puanlarını deftere alır; yalnızca okur, yapay zekâ çalıştırmaz."""
+    y = os.path.join(AUTO, "danisman.json"); H = oku(y, {})
+    for g in gunler:
+        for c in oku(os.path.join(VERI, g + ".json"), {}).get("coupons", []):
+            k = ank(c["items"][0])
+            if k in H.get(g, {}): continue
+            d = dan_istek("/kupon/" + k); s = d.get("sonuc") or {}
+            if d.get("durum") == "tamam" and s.get("puan"): H.setdefault(g, {})[k] = [s["puan"], s.get("karar"), (s.get("cevap") or [""])[0][:300], [x[:500] for x in (s.get("cevap") or [])[1:]]]
+    yaz(y, H); return H
+
+def danis(gun):
+    """Oynanabilir en yüksek puanlı 3 kuponu Danışman'a sorar (günde 16 hak), cevapları bekler ve yazar. Kuponlar sitede yayında olmalı."""
+    C = [c for c in oku(os.path.join(VERI, gun + ".json"), {}).get("coupons", []) if oynanir(c) and c["status"] == "pending"]; dan_al([gun])
+    C = sorted(C, key=lambda c: -puan_ort_ham(c.get("puan") or {}))[:3]; bek = [c for c in C if ank(c["items"][0]) not in dan_puan(gun)]
+    for c in bek[:]:
+        d = dan_istek("/kupon/" + ank(c["items"][0]), True)
+        if d.get("durum") == "hata": print(f"DANIŞMAN CEVAP VERMEDİ: {c['name']}: {d.get('neden')}"); bek.remove(c)
+    for _ in range(40):
+        if not bek: break
+        time.sleep(6); dan_al([gun]); bek = [c for c in bek if ank(c["items"][0]) not in dan_puan(gun) and dan_istek("/kupon/" + ank(c["items"][0])).get("durum") == "calisiyor"]
+    print("Ortak karar adayları (ajanlara ver, son oylarını iste):")
+    for c in sorted(C, key=lambda c: -puan_ort_ham(tam_puan(c, gun))):
+        P = tam_puan(c, gun); d = dan_puan(gun).get(ank(c["items"][0])); print(f"{ank(c['items'][0])} {c['name']}: " + " + ".join(f"{i['m']} {i['p']} ({i['o']}, güven {i['pr']})" for i in c["items"]) + f". Oran {c['odd']}, tutma %{tr(c['conf'], 1)}. Puanlar: " + "; ".join(f"{KDR_AD[a]} {tr(v[0], 1)}" for a, v in P.items()) + f"; ortalama {tr(puan_ort_ham(P), 1)}." + (f" Danışman: {d[2]} {' '.join(d[3])}" if d else ""))
+
+def ortak(oylar, gun):
+    """Son oylardan tek ortak kupon. oylar: {"<ajan>": ["<kuponun ilk maç kodu>", "+|0", "neden"]}. Danışman'ın oyu en yüksek puanı verdiği kupondur; "pas" dediyse oy sayılmaz ("p"), yalnızca puanı eşitliği bozar."""
+    C = {ank(c["items"][0]): c for c in oku(os.path.join(VERI, gun + ".json"), {}).get("coupons", []) if oynanir(c)}; V = {}
+    for a in ("sef", "arastirmaci", "analizci", "risk"):
+        v = oylar.get(a)
+        if not v or str(v[0]) not in C: print(f"OY EKSİK YA DA OYNANAMAZ KUPONA: {a}"); continue
+        V[a] = [str(v[0]), "+" if v[1] == "+" else "0", str(v[2])[:300]]
+    if len(V) < 3: print("Ortak karar yazılmadı: en az 3 oy gerekir."); return None
+    if (D := {k: v for k, v in dan_puan(gun).items() if k in C}):
+        k = max(D, key=lambda k: (D[k][0], C[k]["conf"])); V["danisman"] = [k, "p" if D[k][1] == "pas" else "+", D[k][2]]
+    say = collections.Counter(v[0] for v in V.values() if v[1] != "p"); k = max(say, key=lambda k: (say[k], puan_ort_ham(tam_puan(C[k], gun)), C[k]["conf"]))
+    y = os.path.join(VERI, "ortak.json"); H = oku(y, {}); H[gun] = dict(kupon=C[k]["id"], ad=C[k]["name"], zaman=simdi().isoformat(timespec="minutes"), oy={a: ["p" if v[1] == "p" else "+" if v[0] == k and v[1] == "+" else "0" if v[0] == k else "-", v[2], C[v[0]]["name"]] for a, v in V.items()})
+    yaz(y, H); print(f"Ortak karar: {C[k]['name']} ({say[k]}/{sum(say.values())} oy)"); return H[gun]
 
 def karne_satiri():
     K = oku(os.path.join(AUTO, "karne.json"), {})
@@ -1168,7 +1248,9 @@ if __name__ == "__main__":
         if oku(os.path.join(VERI, f"{g}.json"), {}).get("coupons") or oku(os.path.join(AUTO, f"{g}.json"), {}).get("coupons"):
             ev = bulten()
             if ev: oran_izle(ev, g)
-    elif a == ["sonuc"]: sonuc(); arsiv_isle(); karne(); canli_isle()
+    elif a == ["sonuc"]: sonuc(); arsiv_isle(); dan_al([str(simdi().date() - dt.timedelta(days=n)) for n in (0, 1)]); karne(); canli_isle()
+    elif a == ["danis"]: danis(str(simdi().date()))
+    elif len(a) == 2 and a[0] == "ortak": ortak(oku(a[1], {}), str(simdi().date()))
     elif a == ["canli"]: canli_isle()
     elif a == ["karne"]: karne(); print(karne_satiri())
     elif a[:1] == ["kasa"] and len(a) == 2: kasa(a[1])

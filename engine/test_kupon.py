@@ -73,5 +73,9 @@ X_ = dict(lambda_home=1.5, lambda_away=1.1, ms={"0": .5, "1": .25, "2": .25}, kg
 K.skorlar = lambda x: "-"
 for x_ in (None, X_):
     for s_ in K.secenekler(dict(e, _t=t0, _l="x", C=9), x_, None, av2, None)[:40]: K.futbol_item(dict(e, _t=t0, _l="x", C=9, T="18:00"), x_, [s_], t0, [], {}, [])
+_k = lambda ad, st, **p: dict(id=ad, name=ad, status=st, conf=60, odd="1,20", items=[dict(code=1)], puan={a: [v, "", "ajan"] for a, v in p.items()})
+K.dan_puan = lambda g: {}
+AK, OK_ = K.ajan_karne([("2026-12-25", [_k("a", "won", risk=6, analizci=5), _k("b", "lost", risk=4, analizci=5), _k("c", "lost", risk=7), _k(K.GENEL, "lost", risk=9)], _k("a", "won"))])
+esit([AK["risk"]["cift"], AK["risk"]["dogru"], AK["risk"]["ilk_n"], AK["risk"]["ilk_tutan"], AK["analizci"]["dogru"], AK["analizci"]["ilk_n"], OK_["tutan"], OK_["donus"]], [2, 1, 1, 0, .5, 0, 1, 1.2], "ajan karnesi")
 print("kural testleri tamam" if not kotu else f"{kotu} hata")
 sys.exit(bool(kotu))
