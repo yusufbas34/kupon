@@ -1,5 +1,5 @@
-# 2026-12-26 taslak · oranlar 26 Ara 14.26 (Nesine)
-Seçili liglerde 29 futbol maçı var (bültende 220); 29 aday; güven yüzünden 0, MBS yüzünden 0 maç elendi.
+# 2026-12-26 taslak · oranlar 26 Ara 14.32 (Nesine)
+Seçili liglerde 29 futbol maçı var (bültende 218); 29 aday; güven yüzünden 0, MBS yüzünden 0 maç elendi.
 En güvenilir kupon %66,4; art arda 5 basamak ≈ %12,9.
 
 ## 1,5 Üst Kuponu 1 · oran 1,21 · güven %57.8 · risk: pas (başa baş için güven %82,6 gerekir)
@@ -60,7 +60,7 @@ En güvenilir kupon %66,4; art arda 5 basamak ≈ %12,9.
   birleşik: gol 2,9 (1,5Ü %79, 2,5Ü %56, 3,5Ü %34) | korner 11,9 (7,5Ü %89, 8,5Ü %81, 9,5Ü %73, 10,5Ü %62) | sari 3,4 (3,5Ü %44, 4,5Ü %26)
 
 ## Yedek: Korner (yalnızca bu türün kuponuna girer)
-3407306 | 18:00 Tottenham – Bournemouth | İngiltere Premier Lig | Korner 13,5 Alt 1,14 | piyasa 79.1 model - geçmiş 83.6 · Avrupa piyasası 79.1 → %78 (başa baş %87,7) | alt: Korner 14,5 Alt 1,07 (Nesine yok) (%83); Korner 7,5 Üst 1,14 (Nesine yok) (%77); Korner 12,5 Alt 1,12 (%71) | ⚠ Nesine'de yok, dış oran
+3407306 | 18:00 Tottenham – Bournemouth | İngiltere Premier Lig | Korner 13,5 Alt 1,14 | piyasa 79.1 model - geçmiş 83.6 · Avrupa piyasası 79.1 → %78 (başa baş %87,7) | alt: Korner 14,5 Alt 1,07 (Nesine yok) (%83); Korner 7,5 Üst 1,14 (Nesine yok) (%77); Korner 12,5 Alt 1,11 (%71) | ⚠ Nesine'de yok, dış oran
   birleşik: gol 2,9 (1,5Ü %79, 2,5Ü %56, 3,5Ü %34) | korner 10,1 (7,5Ü %77, 8,5Ü %66, 9,5Ü %54, 10,5Ü %43) | sari 3,9 (3,5Ü %54, 4,5Ü %34)
 3407305 | 18:00 Fulham – Brighton | İngiltere Premier Lig | Korner 13,5 Alt 1,08 | piyasa 83.3 model - geçmiş 85.7 · Avrupa piyasası 83.3 → %82 (başa baş %92,6) | alt: Korner 6,5 Üst 1,09 (Nesine yok) (%81); Korner 12,5 Alt 1,18 (Nesine yok) (%75); Korner 7,5 Üst 1,12 (%70) | ⚠ Nesine'de yok, dış oran
   birleşik: gol 2,7 (1,5Ü %74, 2,5Ü %50, 3,5Ü %28) | korner 9,8 (7,5Ü %74, 8,5Ü %63, 9,5Ü %51, 10,5Ü %40) | sari 3,8 (3,5Ü %52, 4,5Ü %32)
@@ -74,7 +74,7 @@ En güvenilir kupon %66,4; art arda 5 basamak ≈ %12,9.
   birleşik: gol 2,7 (1,5Ü %76, 2,5Ü %51, 3,5Ü %29)
 3407276 | 18:00 Wolverhampton – Swansea City | İngiltere Championship | ÇŞ 1-2 1,06 | piyasa 78.5 model 76.2 geçmiş 75.2 · Football Analytics 76.6 · Avrupa piyasası 78.1 → %77 (başa baş %94,3) | alt: ÇŞ 1-X 1,13 (Nesine yok) (%79)
   birleşik: gol 2,7 (1,5Ü %76, 2,5Ü %51, 3,5Ü %29)
-  oran hareketi: Dep Korner 3,5 Üst 1,48→1,41, Ev Korner 6,5 Üst 1,73→1,82, Dep Korner 3,5 Alt 1,78→1,89
+  oran hareketi: Korner 8,5 Alt 2,60→2,44, Korner 9,5 Alt 1,96→1,84, Ev Korner 6,5 Alt 1,52→1,43, Korner 10,5 Alt 1,56→1,48
 3407166 | 20:45 Kilmarnock – Rangers | İskoçya Premiership | ÇŞ 1-2 1,12 | piyasa 83.0 model 79.6 geçmiş 79.0 · Avrupa piyasası 83.0 → %81 (başa baş %89,3) | alt: - | ⚠ Nesine'de yok, dış oran
   birleşik: gol 3,0 (1,5Ü %80, 2,5Ü %58, 3,5Ü %36) | korner 11,0 (7,5Ü %83, 8,5Ü %75, 9,5Ü %64, 10,5Ü %53) | sari 4,0 (3,5Ü %56, 4,5Ü %36)
 3407043 | 15:30 Club Brugge – Charleroi | Belçika Pro Lig | ÇŞ 1-2 1,12 | piyasa 83.3 model 78.5 geçmiş 75.4 · Avrupa piyasası 83.3 → %80 (başa baş %89,3) | alt: - | ⚠ Nesine'de yok, dış oran
@@ -98,7 +98,7 @@ En güvenilir kupon %66,4; art arda 5 basamak ≈ %12,9.
   birleşik: gol 2,6 (1,5Ü %73, 2,5Ü %47, 3,5Ü %26)
 
 ## Bu sabahki kaynaklar
-Geldi: nesine_skor (0), nesine_bulten (487), iddaa_lab (171), arsiv (941), iddaa_gecmis (29), football_analytics (19), odds_api (37), sportmonks (495), openligadb (144), sportmonks_oran (12)
+Geldi: nesine_skor (0), nesine_bulten (483), iddaa_lab (171), arsiv (941), iddaa_gecmis (29), football_analytics (19), odds_api (37), sportmonks (495), openligadb (144), sportmonks_oran (12)
 Gelmedi: clubelo (URLError), api_football (anahtar geçersiz)
 Yoklanan açık kaynaklar: OpenLigaDB yanıt verdi, TheSportsDB yanıt verdi. Tüm liste ve nedenleri: data/kaynak_listesi.json
 
@@ -248,6 +248,7 @@ Motherwell: 12-19 İ Dundee 2-0 PL · 12-13 D Hearts 0-3 PL · 12-05 İ Kilmarno
 Aralarında: 10-11 D Motherwell 2-0 PL · 05-13 D Motherwell 3-2 PL · 03-14 İ Motherwell 3-1 PL · 12-30 D Motherwell 0-2 PL · 10-05 İ Motherwell 3-2 PL
 ### 3407164 Falkirk – Dundee Utd
 4,5 Alt: Falkirk 19/20 (evinde 10/10), Dundee Utd 17/20 (deplasmanda 9/10), aralarında 5/6
+Dep 2,5 Alt: Falkirk 20/20 (evinde 10/10), Dundee Utd 16/20 (deplasmanda 7/10), aralarında 5/6
 Falkirk: 12-19 D St Mirren 2-2 PL · 12-12 İ Aberdeen 0-0 PL · 12-05 D Dundee 0-1 PL · 12-02 İ Motherwell 1-1 PL · 11-28 D Rangers 1-2 PL · 11-21 İ St Johnstone 2-1 PL · 11-08 D Hearts 5-2 PL · 11-01 İ Celtic 2-0 PL · 10-28 D Aberdeen 1-0 PL · 10-24 İ Kilmarnock 3-0 PL
 Dundee Utd: 12-19 İ Kilmarnock 1-0 PL · 12-12 İ St Mirren 0-2 PL · 12-05 D Aberdeen 2-1 PL · 12-02 D Rangers 0-3 PL · 11-28 İ St Johnstone 2-7 PL · 11-21 D Hibernian 4-0 PL · 11-07 İ Motherwell 1-1 PL · 10-28 D Celtic 2-2 PL · 10-24 İ Aberdeen 3-2 PL · 10-17 D St Johnstone 1-1 PL
 Aralarında: 09-05 D Dundee Utd 1-1 PL · 03-06 İ Dundee Utd 2-1 İK · 02-14 İ Dundee Utd 2-3 PL · 11-22 D Dundee Utd 3-0 PL · 08-03 İ Dundee Utd 2-2 PL

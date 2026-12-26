@@ -53,9 +53,21 @@
   "3410164|MS 2 (Memphis kazanır)": [
    "1,28",
    null
+  ],
+  "3407165|İY 2,5 Alt": [
+   "1,26",
+   null
+  ],
+  "3407166|Dep 3,5 Alt": [
+   "1,25",
+   null
+  ],
+  "3407164|Dep 2,5 Alt": [
+   "1,23",
+   null
   ]
  },
- "oddsAt": "26 Ara 14.26 (Nesine)",
+ "oddsAt": "26 Ara 14.32 (Nesine)",
  "note": "En güvenilir kupon %66,4; art arda 5 basamak ≈ %12,9.",
  "coupons": [
   {
@@ -104,8 +116,8 @@
       "Güven: (%76,3 piyasa + %80,1 model) / 2 → %77."
      ],
      "src": [
-      "Nesine bülteni (26 Ara 14.26)",
-      "iddaa·lab modeli (26 Ara 14.26)",
+      "Nesine bülteni (26 Ara 14.32)",
+      "iddaa·lab modeli (26 Ara 14.32)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Dış görüş: Avrupa piyasası",
@@ -269,8 +281,8 @@
       "Güven: (%75,1 piyasa + %75,1 model) / 2 → %75."
      ],
      "src": [
-      "Nesine bülteni (26 Ara 14.26)",
-      "iddaa·lab modeli (26 Ara 14.26)",
+      "Nesine bülteni (26 Ara 14.32)",
+      "iddaa·lab modeli (26 Ara 14.32)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
       "Dış görüş: Avrupa piyasası",
@@ -452,8 +464,8 @@
       "Güven: (%75,7 piyasa + %75,2 model) / 2 → %75."
      ],
      "src": [
-      "Nesine bülteni (26 Ara 14.26)",
-      "iddaa·lab modeli (26 Ara 14.26)",
+      "Nesine bülteni (26 Ara 14.32)",
+      "iddaa·lab modeli (26 Ara 14.32)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Dış görüş: Avrupa piyasası",
@@ -579,7 +591,7 @@
      "code": 3407303,
      "m": "Aston Villa – Leeds Utd",
      "l": "İngiltere Premier Lig",
-     "t": "18:00",
+     "t": "15:30",
      "mbs": 1,
      "p": "1,5 Üst",
      "o": "1,10",
@@ -617,8 +629,8 @@
       "Güven: (%76,0 piyasa + %75,3 model) / 2 → %75."
      ],
      "src": [
-      "Nesine bülteni (26 Ara 14.26)",
-      "iddaa·lab modeli (26 Ara 14.26)",
+      "Nesine bülteni (26 Ara 14.32)",
+      "iddaa·lab modeli (26 Ara 14.32)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
       "Dış görüş: Football Analytics",
@@ -627,107 +639,107 @@
      ],
      "form": {
       "h": {
-       "team": "Fulham",
-       "side": "maç",
-       "last": [
-        {
-         "r": "M",
-         "d": "2026-12-19",
-         "opp": "Leeds United (D)",
-         "ft": "0-3",
-         "ht": "0-0"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-12",
-         "opp": "Brentford (İ)",
-         "ft": "0-2",
-         "ht": "0-2"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-06",
-         "opp": "Everton (D)",
-         "ft": "2-2",
-         "ht": "1-1"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-03",
-         "opp": "Tottenham (D)",
-         "ft": "1-1",
-         "ht": "1-0"
-        },
-        {
-         "r": "M",
-         "d": "2026-11-29",
-         "opp": "Bournemouth (İ)",
-         "ft": "1-2",
-         "ht": "1-1"
-        }
-       ]
-      },
-      "a": {
-       "team": "Brighton",
+       "team": "Aston Villa",
        "side": "maç",
        "last": [
         {
          "r": "G",
-         "d": "2026-12-20",
-         "opp": "Ipswich Town (İ)",
-         "ft": "4-0",
-         "ht": "1-0"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-17",
-         "opp": "Panathinaikos (D)",
-         "ft": "1-1",
-         "ht": "1-0"
+         "d": "2026-12-21",
+         "opp": "Chelsea (D)",
+         "ft": "2-0",
+         "ht": "2-0"
         },
         {
          "r": "G",
          "d": "2026-12-13",
-         "opp": "Everton (İ)",
-         "ft": "2-1",
-         "ht": "1-0"
+         "opp": "Coventry (D)",
+         "ft": "6-0",
+         "ht": "2-0"
         },
         {
          "r": "B",
-         "d": "2026-12-10",
-         "opp": "Monaco (İ)",
-         "ft": "2-2",
+         "d": "2026-12-08",
+         "opp": "Paris Saint Germain (İ)",
+         "ft": "1-1",
          "ht": "1-0"
         },
         {
          "r": "B",
          "d": "2026-12-05",
-         "opp": "Nottingham Forest (D)",
+         "opp": "Crystal Palace (İ)",
+         "ft": "3-3",
+         "ht": "0-3"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-02",
+         "opp": "Everton (İ)",
+         "ft": "2-1",
+         "ht": "0-1"
+        }
+       ]
+      },
+      "a": {
+       "team": "Leeds Utd",
+       "side": "maç",
+       "last": [
+        {
+         "r": "G",
+         "d": "2026-12-19",
+         "opp": "Fulham (İ)",
+         "ft": "3-0",
+         "ht": "0-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-12",
+         "opp": "Liverpool (D)",
          "ft": "0-0",
          "ht": "0-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-05",
+         "opp": "Ipswich Town (İ)",
+         "ft": "2-1",
+         "ht": "1-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-02",
+         "opp": "Manchester City (D)",
+         "ft": "0-2",
+         "ht": "0-2"
+        },
+        {
+         "r": "G",
+         "d": "2026-11-28",
+         "opp": "Coventry (İ)",
+         "ft": "3-0",
+         "ht": "2-0"
         }
        ]
       }
      },
      "_b": {
-      "gol": 2.66,
-      "korner": 9.83,
-      "sari": 3.75,
+      "gol": 2.88,
+      "korner": 9.16,
+      "sari": 3.7,
       "ust": {
        "gol": {
-        "1,5": 74,
-        "2,5": 50,
-        "3,5": 28
+        "1,5": 78,
+        "2,5": 55,
+        "3,5": 33
        },
        "korner": {
-        "7,5": 74,
-        "8,5": 63,
-        "9,5": 51,
-        "10,5": 40
+        "7,5": 67,
+        "8,5": 55,
+        "9,5": 43,
+        "10,5": 32
        },
        "sari": {
-        "3,5": 52,
-        "4,5": 32
+        "3,5": 51,
+        "4,5": 31
        }
       }
      },
@@ -809,8 +821,8 @@
       "Güven: %84,0 piyasa − 1 puan (model yok) → %83."
      ],
      "src": [
-      "Nesine bülteni (26 Ara 14.26)",
-      "iddaa·lab modeli (26 Ara 14.26)",
+      "Nesine bülteni (26 Ara 14.32)",
+      "iddaa·lab modeli (26 Ara 14.32)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
       "Dış görüş: Avrupa piyasası",
@@ -957,7 +969,7 @@
        "dn": true
       },
       {
-       "xo": "1,09",
+       "xo": "1,16",
        "xf": null,
        "dis": {
         "Avrupa piyasası": 78.0
@@ -1037,8 +1049,8 @@
       "Güven: %81,0 piyasa − 1 puan (model yok) → %80."
      ],
      "src": [
-      "Nesine bülteni (26 Ara 14.26)",
-      "iddaa·lab modeli (26 Ara 14.26)",
+      "Nesine bülteni (26 Ara 14.32)",
+      "iddaa·lab modeli (26 Ara 14.32)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
       "Dış görüş: Avrupa piyasası",
@@ -1272,8 +1284,8 @@
       "Güven: %78,0 piyasa − 1 puan (model yok) → %77."
      ],
      "src": [
-      "Nesine bülteni (26 Ara 14.26)",
-      "iddaa·lab modeli (26 Ara 14.26)",
+      "Nesine bülteni (26 Ara 14.32)",
+      "iddaa·lab modeli (26 Ara 14.32)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Dış görüş: Avrupa piyasası",
@@ -1490,8 +1502,8 @@
       "Güven: %76,3 piyasa − 1 puan (model yok) → %75."
      ],
      "src": [
-      "Nesine bülteni (26 Ara 14.26)",
-      "iddaa·lab modeli (26 Ara 14.26)",
+      "Nesine bülteni (26 Ara 14.32)",
+      "iddaa·lab modeli (26 Ara 14.32)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
       "Dış görüş: Avrupa piyasası",
@@ -1725,8 +1737,8 @@
       "Güven: (%76,6 piyasa + %78,0 model) / 2 → %77."
      ],
      "src": [
-      "Nesine bülteni (26 Ara 14.26)",
-      "iddaa·lab modeli (26 Ara 14.26)",
+      "Nesine bülteni (26 Ara 14.32)",
+      "iddaa·lab modeli (26 Ara 14.32)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Dış görüş: Football Analytics",
@@ -1892,7 +1904,7 @@
       "Seçim: maç berabere bitmezse tutar, aksi halde yatar.",
       "Piyasa: Nesine oranı 1,11 → pay ayıklanınca %75,1.",
       "Son maçlarda bu seçim: Charlton 13/20 tutardı, Southampton 14/20 tutardı.",
-      "iddaa·lab modeli: beklenen gol 1,36 – 1,58, bu seçim %75,2.",
+      "iddaa·lab modeli: beklenen gol 1,36 – 1,59, bu seçim %75,2.",
       "En olası skorlar (model): 1-1 (%11), 1-2 (%9), 0-1 (%8), 2-1 (%8).",
       "Charlton son 5 maç: Millwall 1-1 (D) · Swansea City 1-1 (İ) · Wrexham 0-2 (D) · Birmingham 2-1 (İ) · Blackburn Rovers 0-1 (D) → maç başı 0,8 attı, 1,2 yedi; 2,5 üst 1/5, KG var 3/5.",
       "Southampton son 5 maç: Blackburn Rovers 3-2 (İ) · Cardiff City 1-4 (D) · Burnley 1-1 (İ) · Wolverhampton 1-4 (D) · Middlesbrough 2-0 (İ) → maç başı 1,6 attı, 2,2 yedi; 2,5 üst 3/5, KG var 4/5.",
@@ -1907,8 +1919,8 @@
       "Güven: (%75,1 piyasa + %75,2 model) / 2 → %75."
      ],
      "src": [
-      "Nesine bülteni (26 Ara 14.26)",
-      "iddaa·lab modeli (26 Ara 14.26)",
+      "Nesine bülteni (26 Ara 14.32)",
+      "iddaa·lab modeli (26 Ara 14.32)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Dış görüş: Football Analytics",
@@ -2098,8 +2110,8 @@
       "Güven: (%76,3 piyasa + %75,7 model) / 2 → %75."
      ],
      "src": [
-      "Nesine bülteni (26 Ara 14.26)",
-      "iddaa·lab modeli (26 Ara 14.26)",
+      "Nesine bülteni (26 Ara 14.32)",
+      "iddaa·lab modeli (26 Ara 14.32)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Dış görüş: Football Analytics",
@@ -2263,8 +2275,8 @@
       "Güven: (%76,7 piyasa + %73,9 model) / 2 → %75."
      ],
      "src": [
-      "Nesine bülteni (26 Ara 14.26)",
-      "iddaa·lab modeli (26 Ara 14.26)",
+      "Nesine bülteni (26 Ara 14.32)",
+      "iddaa·lab modeli (26 Ara 14.32)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Dış görüş: Football Analytics",
@@ -2437,7 +2449,7 @@
      "score": "",
      "alt": [],
      "src": [
-      "Nesine basket bülteni (26 Ara 14.26)",
+      "Nesine basket bülteni (26 Ara 14.32)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Sakatlık listesi: kontrol edilmedi"
      ],
@@ -2507,8 +2519,8 @@
       "Güven: (%74,1 piyasa + %81,0 model) / 2 → %77."
      ],
      "src": [
-      "Nesine bülteni (26 Ara 14.26)",
-      "iddaa·lab modeli (26 Ara 14.26)",
+      "Nesine bülteni (26 Ara 14.32)",
+      "iddaa·lab modeli (26 Ara 14.32)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
       "Dış görüş: Avrupa piyasası",
@@ -2736,8 +2748,8 @@
       "Güven: (%75,1 piyasa + %82,8 model) / 2 → %78."
      ],
      "src": [
-      "Nesine bülteni (26 Ara 14.26)",
-      "iddaa·lab modeli (26 Ara 14.26)",
+      "Nesine bülteni (26 Ara 14.32)",
+      "iddaa·lab modeli (26 Ara 14.32)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
       "Dış görüş: Avrupa piyasası",
@@ -2965,8 +2977,8 @@
       "Güven: (%76,5 piyasa + %80,3 model) / 2 → %78."
      ],
      "src": [
-      "Nesine bülteni (26 Ara 14.26)",
-      "iddaa·lab modeli (26 Ara 14.26)",
+      "Nesine bülteni (26 Ara 14.32)",
+      "iddaa·lab modeli (26 Ara 14.32)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
       "Dış görüş: Avrupa piyasası",
@@ -3197,8 +3209,8 @@
     "Güven: (%77,9 piyasa + %76,4 model) / 2 → %77."
    ],
    "src": [
-    "Nesine bülteni (26 Ara 14.26)",
-    "iddaa·lab modeli (26 Ara 14.26)",
+    "Nesine bülteni (26 Ara 14.32)",
+    "iddaa·lab modeli (26 Ara 14.32)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
     "Dış görüş: Avrupa piyasası",
@@ -3375,8 +3387,8 @@
     "Güven: (%78,2 piyasa + %76,3 model) / 2, geçmiş maçlar ve dış görüşler daha düşük olduğu için aşağı çekildi → %76."
    ],
    "src": [
-    "Nesine bülteni (26 Ara 14.26)",
-    "iddaa·lab modeli (26 Ara 14.26)",
+    "Nesine bülteni (26 Ara 14.32)",
+    "iddaa·lab modeli (26 Ara 14.32)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
     "Dış görüş: Football Analytics",
@@ -3554,8 +3566,8 @@
     "Güven: (%83,3 piyasa + %84,6 model) / 2, geçmiş maçlar ve dış görüşler daha düşük olduğu için aşağı çekildi → %82."
    ],
    "src": [
-    "Nesine bülteni (26 Ara 14.26)",
-    "iddaa·lab modeli (26 Ara 14.26)",
+    "Nesine bülteni (26 Ara 14.32)",
+    "iddaa·lab modeli (26 Ara 14.32)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
     "Dış görüş: Avrupa piyasası",
@@ -3733,8 +3745,8 @@
     "Güven: (%81,8 piyasa + %81,1 model) / 2 → %80."
    ],
    "src": [
-    "Nesine bülteni (26 Ara 14.26)",
-    "iddaa·lab modeli (26 Ara 14.26)",
+    "Nesine bülteni (26 Ara 14.32)",
+    "iddaa·lab modeli (26 Ara 14.32)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
     "Dış görüş: Avrupa piyasası",
@@ -3892,7 +3904,7 @@
    "alt": [
     "Korner 14,5 Alt 1,07 (Nesine yok) (%83)",
     "Korner 7,5 Üst 1,14 (Nesine yok) (%77)",
-    "Korner 12,5 Alt 1,12 (%71)"
+    "Korner 12,5 Alt 1,11 (%71)"
    ],
    "why": [
     "Seçim: maçta toplam en fazla 13 korner olursa tutar, aksi halde yatar.",
@@ -3915,8 +3927,8 @@
     "Güven: %79,1 piyasa − 1 puan (model yok) → %78."
    ],
    "src": [
-    "Nesine bülteni (26 Ara 14.26)",
-    "iddaa·lab modeli (26 Ara 14.26)",
+    "Nesine bülteni (26 Ara 14.32)",
+    "iddaa·lab modeli (26 Ara 14.32)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
     "Dış görüş: Avrupa piyasası",
@@ -4087,8 +4099,8 @@
      "pa": 76.4,
      "p": "Korner 12,5 Alt",
      "anlam": "maçta toplam en fazla 12 korner olursa",
-     "o": 1.12,
-     "pm": 72.1,
+     "o": 1.11,
+     "pm": 72.5,
      "pl": null,
      "pr": 71,
      "mbs": 1,
@@ -4145,8 +4157,8 @@
     "Güven: %83,3 piyasa − 1 puan (model yok) → %82."
    ],
    "src": [
-    "Nesine bülteni (26 Ara 14.26)",
-    "iddaa·lab modeli (26 Ara 14.26)",
+    "Nesine bülteni (26 Ara 14.32)",
+    "iddaa·lab modeli (26 Ara 14.32)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
     "Dış görüş: Avrupa piyasası",
@@ -4375,8 +4387,8 @@
     "Güven: %76,6 piyasa − 1 puan (model yok) → %75."
    ],
    "src": [
-    "Nesine bülteni (26 Ara 14.26)",
-    "iddaa·lab modeli (26 Ara 14.26)",
+    "Nesine bülteni (26 Ara 14.32)",
+    "iddaa·lab modeli (26 Ara 14.32)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
     "Dış görüş: Avrupa piyasası",
@@ -4605,8 +4617,8 @@
     "Güven: %80,0 piyasa − 1 puan (model yok) → %79."
    ],
    "src": [
-    "Nesine bülteni (26 Ara 14.26)",
-    "iddaa·lab modeli (26 Ara 14.26)",
+    "Nesine bülteni (26 Ara 14.32)",
+    "iddaa·lab modeli (26 Ara 14.32)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
     "Dış görüş: Avrupa piyasası",
@@ -4831,8 +4843,8 @@
     "Güven: (%78,8 piyasa + %76,5 model) / 2 → %77."
    ],
    "src": [
-    "Nesine bülteni (26 Ara 14.26)",
-    "iddaa·lab modeli (26 Ara 14.26)",
+    "Nesine bülteni (26 Ara 14.32)",
+    "iddaa·lab modeli (26 Ara 14.32)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner ve kart: arşivde yeterli maç yok",
     "Dış görüş: Avrupa piyasası",
@@ -5010,8 +5022,8 @@
     "Güven: (%78,5 piyasa + %76,2 model) / 2, geçmiş maçlar ve dış görüşler daha düşük olduğu için aşağı çekildi → %77."
    ],
    "src": [
-    "Nesine bülteni (26 Ara 14.26)",
-    "iddaa·lab modeli (26 Ara 14.26)",
+    "Nesine bülteni (26 Ara 14.32)",
+    "iddaa·lab modeli (26 Ara 14.32)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner ve kart: arşivde yeterli maç yok",
     "Dış görüş: Football Analytics",
@@ -5194,8 +5206,8 @@
     "Güven: (%83,0 piyasa + %79,6 model) / 2 → %81."
    ],
    "src": [
-    "Nesine bülteni (26 Ara 14.26)",
-    "iddaa·lab modeli (26 Ara 14.26)",
+    "Nesine bülteni (26 Ara 14.32)",
+    "iddaa·lab modeli (26 Ara 14.32)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
     "Dış görüş: Avrupa piyasası",
@@ -5369,8 +5381,8 @@
     "Güven: (%83,3 piyasa + %78,5 model) / 2, geçmiş maçlar ve dış görüşler daha düşük olduğu için aşağı çekildi → %80."
    ],
    "src": [
-    "Nesine bülteni (26 Ara 14.26)",
-    "iddaa·lab modeli (26 Ara 14.26)",
+    "Nesine bülteni (26 Ara 14.32)",
+    "iddaa·lab modeli (26 Ara 14.32)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner ve kart: arşivde yeterli maç yok",
     "Dış görüş: Avrupa piyasası",
@@ -5532,8 +5544,8 @@
     "Güven: %71,1 piyasa − 1 puan (model yok) → %70."
    ],
    "src": [
-    "Nesine bülteni (26 Ara 14.26)",
-    "iddaa·lab modeli (26 Ara 14.26)",
+    "Nesine bülteni (26 Ara 14.32)",
+    "iddaa·lab modeli (26 Ara 14.32)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner ve kart: arşivde yeterli maç yok",
     "Kadro: otomatik kontrol edilmedi"
@@ -5736,8 +5748,8 @@
     "Güven: %71,6 piyasa − 1 puan (model yok) → %70."
    ],
    "src": [
-    "Nesine bülteni (26 Ara 14.26)",
-    "iddaa·lab modeli (26 Ara 14.26)",
+    "Nesine bülteni (26 Ara 14.32)",
+    "iddaa·lab modeli (26 Ara 14.32)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner ve kart: arşivde yeterli maç yok",
     "Kadro: otomatik kontrol edilmedi"
@@ -5942,8 +5954,8 @@
     "Güven: %73,0 piyasa − 1 puan (model yok) → %71."
    ],
    "src": [
-    "Nesine bülteni (26 Ara 14.26)",
-    "iddaa·lab modeli (26 Ara 14.26)",
+    "Nesine bülteni (26 Ara 14.32)",
+    "iddaa·lab modeli (26 Ara 14.32)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner ve kart: arşivde yeterli maç yok",
     "Kadro: otomatik kontrol edilmedi"
@@ -6146,8 +6158,8 @@
     "Güven: %71,5 piyasa − 1 puan (model yok) → %70."
    ],
    "src": [
-    "Nesine bülteni (26 Ara 14.26)",
-    "iddaa·lab modeli (26 Ara 14.26)",
+    "Nesine bülteni (26 Ara 14.32)",
+    "iddaa·lab modeli (26 Ara 14.32)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner ve kart: arşivde yeterli maç yok",
     "Kadro: otomatik kontrol edilmedi"
@@ -6350,8 +6362,8 @@
     "Güven: %71,6 piyasa − 1 puan (model yok) → %70."
    ],
    "src": [
-    "Nesine bülteni (26 Ara 14.26)",
-    "iddaa·lab modeli (26 Ara 14.26)",
+    "Nesine bülteni (26 Ara 14.32)",
+    "iddaa·lab modeli (26 Ara 14.32)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner ve kart: arşivde yeterli maç yok",
     "Kadro: otomatik kontrol edilmedi"
@@ -7100,7 +7112,7 @@
    ],
    "bek": [
     1.36,
-    1.58
+    1.59
    ],
    "t": "18:00",
    "m": "Charlton – Southampton",
@@ -7733,7 +7745,7 @@
  ],
  "tarama": {
   "futbol": 29,
-  "bulten": 220,
+  "bulten": 218,
   "basket": 28,
   "gecmis": 29,
   "model": 29,
