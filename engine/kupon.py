@@ -721,7 +721,8 @@ def sabah():
             St = sorted((s for s in S if r.match(s["p"])), key=sira)
             if St: its[t_].append(futbol_item(e, x, St, t, A, B, G, DG.get(str(e["C"]), {}).get("API-Football", {}).get("eksik")))
     DN = sezon.dene(oku(os.path.join(VERI, "kaynak_listesi.json"), []), gun, cek_ham, t.isoformat(timespec="minutes")); yaz(os.path.join(AUTO, "deneme.json"), DN)
-    C, yedek = kupon_kur(its, gun); bv = [e for e in ev if e["GT"] == 2]; GB = basket_gecmis(bv, gun); bk = basket(bv, gun, t, DG, GB)
+    C, yedek = kupon_kur(its, gun); DUN = {str(i.get("code")) for c in oku(os.path.join(VERI, f"{dt.date.fromisoformat(str(gun)) - dt.timedelta(days=1)}.json"), {}).get("coupons", []) for i in c["items"]}; bv = [e for e in ev if e["GT"] == 2 and str(e["C"]) not in DUN]      # gece maçı dünkü kuponda olabilir
+    GB = basket_gecmis(bv, gun); bk = basket(bv, gun, t, DG, GB)
     var = YY | {(i["code"], i["p"]) for c in C + bk for i in c["items"]}      # aynı maç başka kuponda olabilir, aynı seçim olamaz
     ge, gy, MAC = genel_kur([i for i in GA if (i["code"], i["p"]) not in var], gun)
     def dolu(i):
@@ -881,7 +882,9 @@ def ozet(d):
     import hareket
     st = lambda L: [z for i in L for z in [s(i)] + bs(i) + ek(i) + [f"  {h}" for h in [hareket.satir(i["code"])] if h]]
     T = d["tarama"]
-    o = [f"# {d['date']} taslak · oranlar {d['oddsAt']}", f"Seçili liglerde {T['futbol']} futbol maçı var (bültende {T['bulten']}); {T['aday']} aday; güven yüzünden {T['elenen']['pr düşük']}, MBS yüzünden {T['elenen']['MBS']} maç elendi.", d["note"]]
+    yay = oku(os.path.join(VERI, f"{d['date']}.json"), {}).get("coupons")
+    o = ["**BUGÜNÜN KUPONLARI YAYINDA: üç ajanı çalıştırma, kupon yazma; yalnızca biten maçların sonuçlarını işle.**\n"] if yay else []
+    o += [f"# {d['date']} taslak · oranlar {d['oddsAt']}", f"Seçili liglerde {T['futbol']} futbol maçı var (bültende {T['bulten']}); {T['aday']} aday; güven yüzünden {T['elenen']['pr düşük']}, MBS yüzünden {T['elenen']['MBS']} maç elendi.", d["note"]]
     for c in d["coupons"] + d["basket"]: o += [f"\n## {c['name']} · oran {c['odd']} · güven %{c['conf']} · {risk(c['odd'], c['conf'])}"] + st(c["items"])
     for t_, (ad, _) in (TUR | {"genel": (GENEL, 0)}).items():
         if (Y := [i for i in d["yedek"] if i.get("tur") == t_]): o += [f"\n## Yedek: {ad} (yalnızca bu türün kuponuna girer)"] + st(Y)

@@ -20,7 +20,7 @@ GitHub Actions veriyi toplar, kuralları uygular ve taslağı hazırlar; bu kıs
 Elle çalıştırma: `gh api -X POST repos/yusufbas34/kupon/actions/workflows/kupon.yml/dispatches -f ref=main -f 'inputs[is]=sabah'` (ya da `sonuc`).
 
 Ortak renk ve sekmeler `tema.css`, ofis resmi `img/ofis.webp` (928x1063; oda sınırları ve yazı yerleri `index.html` içindeki `YER`), yüzler `img/yuz.webp`.
-Sayfalar: `index.html` ajan ofisi (ilk sayfa), `kuponlar.html` kuponlar ve oylar, `istatistik.html`, `kaynaklar.html`.
+Sayfalar: `index.html` ajan ofisi (ilk sayfa; Kuponlar içinde Canlı ve Merdiven sekmeleri. Merdiven, cihazda "Bunu oynadım" denen kuponları localStorage'dan hesaplar. Maç kartındaki Analiz ile tartışma aynı ölçüleri kullanır: `tartisma.js` `olculer`), `kuponlar.html` kuponlar ve oylar, `istatistik.html`, `kaynaklar.html`.
 
 ## Dış görüşler (`engine/dis_gorus.py`)
 Football Analytics (açık veri, CC BY 4.0) ve The Odds API (GitHub Secrets: `ODDS_API_KEY`). API-Football (`API_FOOTBALL_KEY`) eksik oyuncuları verir; yüzdeye girmez, özette `eksik` satırında durur. Günde bir kez okunur, `data/auto/dis.json` içinde durur. Güveni düşürebilir, yükseltemez.
@@ -70,7 +70,7 @@ Ajanlar sırayla, birer kez çalışır; dosyaların tam yolu istemde verilir. A
 **Maç dosyası** (`engine/dosya.py` → `data/auto/dosya.json`, `oran.yml` yarım saatte bir): kupondaki maçların son 20 maçı, aralarındaki maçlar, puan durumu, açıklanan ilk 11 ve gün içi Nesine oranları. Tartışmayı `tartisma.js` bu dosyadan kurar: seçimi geçmiş maçlarda tek tek dener, eksik veriyi açıkça söyler. Ziyaretçinin tarayıcısı iddaa.com'a ulaşamazsa oran bu dosyadan, saatiyle gelir. iddaa.com yanıtındaki `wodd` alanı Nesine oranıyla aynıdır. Kupona ve yayındaki yüzdeye dokunmaz.
 
 ## Claude'un günlük işi
-1. `git pull`, `data/auto/ozet.md` oku. Tarih bugün değilse yukarıdaki komutla `sabah` çalıştır. Kupon ve basket yoksa ajanları çalıştırma: sonuçları işle (3–7), "bugün pas" de.
+1. `git pull`, `data/auto/ozet.md` oku. Tarih bugün değilse yukarıdaki komutla `sabah` çalıştır. Özetin başında "BUGÜNÜN KUPONLARI YAYINDA" yazıyorsa ajanları çalıştırma, yalnızca sonuçları işle (3–7; yeni basamak ekleme). Kupon ve basket yoksa ajanları çalıştırma: sonuçları işle (3–7), "bugün pas" de.
 2. `ladder/current` dosyasıyla `python3 engine/kupon.py kasa <ladder dosyası>` çalıştır, sonra üç ajanı sırayla çalıştır. Her ajandan hemen önce `sh engine/durum.sh arastirmaci` (sonra `analizci`, `risk`), 3. adımdan önce `sh engine/durum.sh sef`, 7. adımın commit'inden önce `sh engine/durum.sh bitti` çalıştır: ofis sayfası kimin çalıştığını buradan gösterir; hata verirse işe devam et. `yorum.json` biçimi (hepsi isteğe bağlı):
    `{"not":"…","cikar":["<kod>"],"risk":{"<kod>":"…"},"mac":{"<kod>":{"why":["Kadro: …"],"alt":"3,5 Alt","yedek":<yedek maç kodu>,"neden":"…"}}}`
    - `puan`: yukarıdaki çalışan puanı. Risk uzmanından sonra her kupona sen de `"sef":[puan,"neden"]` ekle; risk ve analizci puanlarını değiştirme. "PUAN EKSİK" yazarsa ilgili ajana tamamlat.

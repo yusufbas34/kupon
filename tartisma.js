@@ -19,9 +19,37 @@ const serit=L=>`<span class="srt" aria-hidden="true">${L.slice().reverse().map(x
 
 // Korner seçiminde "son maçlar" gol yerine korner sayısıdır; kural da aynı biçimde işler
 const kornerli=(i,F)=>/Korner/.test(i.p)&&F?{...F,g0:F.gec,gec:{h:(F.krn||{}).h||[],a:(F.krn||{}).a||[],ara:[]}}:F;
+/** Seçimin tutma ihtimalini veren bütün ölçüler, tartışma ve Analiz penceresi aynısını kullanır. Piyasa iki sayılır, ötekiler bir.
+ *  {L: [[ad, yüzde, ağırlık, açıklama]], ort} ; F: dosya.json maç kaydı, pm: varsa şu anki piyasa yüzdesi */
+function olculer(i,F0,pm){const W=i.why||[],bul=q=>W.find(w=>q.test(w))||"",krn=/Korner/.test(i.p),F=kornerli(i,F0),t=tutKural(i.p.replace("Korner ","")),basket=F&&F.sp===2,L=[],ek=(ad,v,k,not)=>{if(v!=null&&!isNaN(v))L.push([ad,v,k,not||""])};
+ ek("Piyasa",pm!=null?pm:sy(i.pm),2,"oran, site payı çıkınca");if(i.pl!=null)ek("iddaa·lab modeli",sy(i.pl),1);
+ const mg=sy((bul(/^Geçmiş maç istatistiği/).match(/%([\d,]+)\.?$/)||[])[1]);if(mg!=null)ek(krn?"Korner hesabı":"Gol hesabı",mg,1,"son 20 maç ve lig ortalaması");
+ else{const m=i.p.match(/^(Korner )?(\d+,5) (Alt|Üst)$/),g=((S.gun||{}).maclar||[]).find(x=>String(x.c)===String(i.code)),u=m&&g&&(g[m[1]?"korner":"gol"]||{}).ust,v=u&&u[m[2]];if(v!=null)ek("İstatistik sayfası",m[3]==="Üst"?v:100-v,1,"iki takımın birleşik yüzdesi")}
+ for(const m of bul(/^Dış görüş/).matchAll(/([^,:]+) %([\d,]+)/g))ek(m[1].trim(),sy(m[2]),1);
+ const T=F&&F.tablo;if(T&&!basket&&!krn&&T.h.p>4&&T.a.p>4&&t){const c=/^İY /.test(i.p)?.45:1,lh=(T.h.gf/T.h.p+T.a.ga/T.a.p)/2,la=(T.a.gf/T.a.p+T.h.ga/T.h.p)/2;let p=0,q=0;for(let x=0;x<9;x++)for(let y=0;y<9;y++){const w=pois(x,lh*c)*pois(y,la*c);q+=w;if(t(x,y,x,y))p+=w}ek("Bu sezonki goller",100*p/q,1,"puan durumundaki attığı ve yediği")}
+ if(F&&t){const R=F.gec.h.map(m=>t(m[3],m[4],m[5],m[6])).concat(F.gec.a.map(m=>t(m[4],m[3],m[6],m[5]))).filter(x=>x!=null),k=R.filter(Boolean).length;if(R.length>=10)ek("Son maçlar",100*(k+2)/(R.length+4),1,`${k}/${R.length} tutardı, az maç payı düşüldü`)}
+ const n=L.reduce((a,x)=>a+x[2],0);return{L,ort:n?L.reduce((a,x)=>a+x[1]*x[2],0)/n:null}}
+/** İki takımın yüzdeleri yan yana (İstatistik sayfasındaki sütunların aynısı) */
+function takimTablo(i,F){if(!F||!F.gec||!F.gec.h.length||!F.gec.a.length)return"";const basket=F.sp===2,G=[F.gec.h,F.gec.a],yb=(M,f)=>{const R=M.map(f).filter(x=>x!=null);return R.length?"%"+Math.round(100*R.filter(Boolean).length/R.length):"yok"},or=(M,q)=>bir(M.reduce((a,m)=>a+m[q],0)/M.length),
+  R=[["Maç sayısı",...G.map(M=>M.length)],["Attığı",...G.map(M=>or(M,3))],["Yediği",...G.map(M=>or(M,4))],["Kazandığı",...G.map(M=>yb(M,m=>m[3]>m[4]))]];
+ if(basket)R.push(["Toplam sayı",...G.map(M=>bir(M.reduce((a,m)=>a+m[3]+m[4],0)/M.length))]);
+ else{for(const c of[1.5,2.5,3.5])R.push([say(c)+" üst",...G.map(M=>yb(M,m=>m[3]+m[4]>c))]);R.push(["Karşılıklı gol",...G.map(M=>yb(M,m=>m[3]>0&&m[4]>0))],["İlk yarıda gol",...G.map(M=>yb(M,m=>m[5]==null?null:m[5]+m[6]>0))])}
+ const K=F.krn;if(K&&(K.h||[]).length&&(K.a||[]).length)R.push(["Korner, kullandığı",or(K.h,3),or(K.a,3)],["Korner, rakibin",or(K.h,4),or(K.a,4)]);
+ return`<table class="tb"><tr><th>Son maçlar</th><th>${e(F.h)}</th><th>${e(F.a)}</th></tr>${R.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join("")}</table>`}
+/** Bugünkü maç için beklenen gol, korner, kart ve üst yüzdeleri */
+function beklenen(i){const g=((S.gun||{}).maclar||[]).find(x=>String(x.c)===String(i.code)),A=g?[["gol","Gol"],["korner","Korner"],["sari","Sarı kart"]].filter(([k])=>g[k]):[];
+ return A.length?`<h3>Bu maçta ne bekleniyor?</h3><table class="tb">${A.map(([k,ad])=>`<tr><td>${ad}</td><td>${bir(g[k].toplam)}</td><td>${Object.entries(g[k].ust||{}).map(([c,p])=>`${c} üst %${p}`).join(", ")}</td></tr>`).join("")}</table>`:""}
+/** Analiz penceresinin içi: tartışmayı beklemeden bütün sayılar ve ortak hesap */
+function analizDetay(i,F){const o=F&&F.oran&&F.oran[i.p],h=hal(i),acik=h.res==="pending"&&!h.canli&&!h.ba,ko=acik&&o?o[0]:sy(i.o),Q=olculer(i,F,acik&&o?o[1]:null),ger=100/ko,V=Q.L.map(x=>x[1]),d=Q.ort-ger,T=F&&F.tablo,Y=yazdigi(i),kd=(i.why||[]).filter(w=>/^Kadro/.test(w)).pop(),R=F&&F.gec&&F.gec.ara||[],t=tutKural(i.p),sm=(ad,M,ev)=>M.length?`<p class="soft">${e(ad)}</p><ul class="yl">${M.slice(0,8).map(m=>`<li>${e(skr(m))}</li>`).join("")}</ul>`:"";
+ return`<p class="on">${e(i.m)}</p><p>${e(i.p)}${anlam(i)?", "+e(anlam(i)):""}. Oran ${od(ko)}${ko!==sy(i.o)?` (kuponda ${e(i.o)})`:""}.</p>${Q.ort==null?'<p class="uyari">Bu seçim için hesaplanabilen sayı yok.</p>':`<div class="ozt"><b>%${bir(Q.ort)}</b><span>bütün sayılarla tutma ihtimali</span><b>%${bir(ger)}</b><span>${od(ko)} oranın istediği</span></div><p><b class="${d>=0?"ok":"no"}">${bir(Math.abs(d))} puan ${d>=0?"artıda":"eksik"}.</b> ${d>=0?"Sayılar bu orana değdiğini söylüyor, yine de küçük kal.":"Tutabilir, ama oran bu riske göre düşük."}${V.length>1?` Ölçüler %${bir(Math.min(...V))} ile %${bir(Math.max(...V))} arasında.`:""}${Math.abs(Q.ort-i.pr)>=5?` Kupona yazılan güven %${say(i.pr)} idi, bu hesap ${Q.ort>i.pr?"daha yüksek":"daha düşük"} çıktı.`:""}</p>
+ <h3>Hesaba giren yüzdeler</h3><table class="tb">${Q.L.map(x=>`<tr><td>${e(x[0])}${x[3]?`<small>${e(x[3])}</small>`:""}</td><td>%${bir(x[1])}</td></tr>`).join("")}</table><p class="soft">Piyasa iki, ötekiler bir sayılarak ortalaması alınır.${/:/.test(i.p)?" Oyuncu seçiminde elimizde yalnızca piyasa var.":""}</p>`}
+ ${beklenen(i)}${takimTablo(i,F)?`<h3>Takımların yüzdeleri</h3>${takimTablo(i,F)}`:""}${T?`<h3>Puan durumu</h3><p>${e(F.h)} ${T.h.r}., ${e(F.a)} ${T.a.r}. sırada (${T.n} takım).${T.h.gf!=null?` ${e(F.h)} ${T.h.p} maçta ${T.h.gf} attı, ${T.h.ga} yedi. ${e(F.a)} ${T.a.p} maçta ${T.a.gf} attı, ${T.a.ga} yedi.`:""}</p>`:""}
+ ${kd?`<h3>Kadro</h3><p>${e(kd.replace(/^Kadro[^:]*: ?/,""))}</p>`:""}${Y.length?`<h3>Analizcinin notu</h3>${Y.map(w=>`<p>${e(w)}</p>`).join("")}`:""}
+ ${F&&F.gec&&F.gec.h.length?`<details><summary>Son maçların skorları</summary>${sm(F.h,F.gec.h)}${sm(F.a,F.gec.a)}${R.length?`<p class="soft">Aralarında, ${e(F.h)} gözünden</p><ul class="yl">${R.slice(0,6).map(m=>`<li>${trh(m[0])} ${m[0].slice(0,4)}: ${m[3]}-${m[4]}</li>`).join("")}</ul>`:""}</details>`:""}
+ ${acik?`<p><button class="ana" data-tr="${e(i.k||i.code)}">Ajanlar tartışsın</button></p>`:""}<p class="soft">Bu yüzdeler tahmindir, kupon değişmez. Kaybetmeyi göze alabileceğin kadarıyla oyna.</p>`}
 /** Konuşma satırları: {k: kim, kime, t: metin, oy, ek: html} */
 function konusma(i,g,bitti,F,Y){
- const krn=/Korner/.test(i.p);F=kornerli(i,F);const L=[],N={};let son=false;const de=(k,t,o={})=>{L.push({k,t,...o,son:son||o.son||k==="veri"});if(o.oy)N[k]=o.oy};
+ const krn=/Korner/.test(i.p),OL=olculer(i,F,g&&!g.sc&&!g.basladi?g.pm:null);F=kornerli(i,F);const L=[],N={};let son=false;const de=(k,t,o={})=>{L.push({k,t,...o,son:son||o.son||k==="veri"});if(o.oy)N[k]=o.oy};
  const W=i.why||[],bul=q=>W.find(w=>q.test(w))||"",O=sy(i.o),ko=g&&g.o?g.o:O,basa=100/ko,mg=sy((bul(/^Geçmiş maç istatistiği/).match(/%([\d,]+)\.?$/)||[])[1]),
   dg=[...bul(/^Dış görüş/).matchAll(/([^,:]+) %([\d,]+)/g)].map(m=>[m[1].trim(),sy(m[2])]),mdl=(i.pl!=null?[["iddaa·lab modeli",sy(i.pl)]]:[]).concat(mg!=null?[["gol hesabı",mg]]:[],dg),
   tut=tutKural(i.p.replace("Korner ","")),basket=F&&F.sp===2,gl=basket?"sayı":"gol",nm=anlam(i);
@@ -72,8 +100,8 @@ function konusma(i,g,bitti,F,Y){
   de("arastirmaci",`${F.h} son maçını ${dh} gün önce, ${F.a} ${da} gün önce oynadı.${F.az?"":` Son 14 günde ${s(G0.h)} ve ${s(G0.a)} maç yaptılar.`} ${Math.abs(dh-da)>=3?`${dh>da?F.h:F.a} daha dinlenmiş.`:Math.min(dh,da)<=(basket?1:3)?"Kısa arayla oynuyorlar, rotasyon olabilir.":"Dinlenmede belirgin fark yok."}`)}
  if(R.n)de("arastirmaci",`Aralarındaki son ${R.n} maçın ${R.k} tanesinde bu seçim tutardı.`,{ek:`<ul class="yl">${F.gec.ara.slice(0,R.n).map(m=>`<li>${trh(m[0])} ${m[0].slice(0,4)}: ${m[1]?`${e(F.h)} ${m[3]}-${m[4]} ${e(F.a)}`:`${e(F.a)} ${m[4]}-${m[3]} ${e(F.h)}`}</li>`).join("")}</ul>`});
  // --- analizci toplar
- const hep=mdl.concat(ist),or=hep.length?hep.reduce((x,q)=>x+q[1],0)/hep.length:null,yr=W.filter(w=>/^Yorum: /.test(w)).pop();
- if(or!=null){const en=hep.reduce((a,b)=>b[1]<a[1]?b:a);de("analizci",`Topluyorum. ${hep.length} ölçünün ortalaması ${yz(or)}, sabahki güven ${yz(i.pr)}. En zayıf halka ${en[0]}, ${yz(en[1])}. ${or>=i.pr?"Veri sabahki güveni taşıyor.":or<i.pr-5?"Veri sabahki güvenin belirgin altında, geri adım atıyorum.":"Veri sabahki güvene yakın ama altında."}${R.n>=4&&R.k/R.n<=.5?" Aralarındaki maçlar da beni rahatsız ediyor.":""}`,{oy:or>=i.pr?DES:or<i.pr-5?KAR:ARA})}
+ const hep=OL.L,or=OL.ort,yr=W.filter(w=>/^Yorum: /.test(w)).pop();
+ if(or!=null){const en=hep.reduce((a,b)=>b[1]<a[1]?b:a);de("analizci",`Topluyorum. ${hep.map(x=>`${x[0]} ${yz(x[1])}`).join(", ")}. Piyasayı iki sayınca ortalama ${yz(or)}, sabahki güven ${yz(i.pr)}. En zayıf halka ${en[0]}, ${yz(en[1])}. ${or>=i.pr?"Veri sabahki güveni taşıyor.":or<i.pr-5?"Veri sabahki güvenin belirgin altında, geri adım atıyorum.":"Veri sabahki güvene yakın ama altında."}${R.n>=4&&R.k/R.n<=.5?" Aralarındaki maçlar da beni rahatsız ediyor.":""}`,{oy:or>=i.pr?DES:or<i.pr-5?KAR:ARA})}
  else de("analizci","Hesap da geçmiş de yok. Bu maça oy vermiyorum.",{oy:ARA});
  if(yr)de("analizci","Sabahki notum: "+yr.slice(7));
  // --- karne
