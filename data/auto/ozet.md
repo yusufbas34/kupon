@@ -1,6 +1,6 @@
 **BUGÜNÜN KUPONLARI YAYINDA: üç ajanı çalıştırma, kupon yazma; yalnızca biten maçların sonuçlarını işle.**
 
-# 2026-12-27 taslak · oranlar 27 Ara 01.51 (Nesine)
+# 2026-12-27 taslak · oranlar 27 Ara 02.16 (Nesine)
 Seçili liglerde 9 futbol maçı var (bültende 86); 9 aday; güven yüzünden 0, MBS yüzünden 0 maç elendi.
 En güvenilir kupon %63,2; art arda 5 basamak ≈ %10,1. Şu türlerde 2 kupon çıkmadı, uyan maç az: 1,5 Üst, Maç Sonucu.
 
@@ -34,7 +34,7 @@ g3409860 | 15:30 Anderlecht – St. Truidense | Belçika Pro Lig | MS 2 3,28 | p
   birleşik: gol 2,8 (1,5Ü %77, 2,5Ü %53, 3,5Ü %31)
 g3409995 | 17:00 Coventry – Chelsea | İngiltere Premier Lig | Ev 1,5 Üst 2,62 | piyasa 31.8 model 35.8 geçmiş 42.2 bizim veri 40.6 · Football Analytics 50.6 · Avrupa piyasası 32.4 → %33 (başa baş %38,2) | alt: MS 1 4,12 (%21); 3,5 Üst 2,10 (%40); 4,5 Üst 3,74 (%22); İY 1,5 Üst 2,00 (%42); İY Korner 5,5 Üst 2,23 (%35); İY Korner 4,5 Üst 1,59 (%49); Dep Korner 5,5 Üst 1,59 (%48); Kaleci kurtarışı: Carl Rushworth 5+ 2,06 (%41); Kaleci kurtarışı: Emiliano Martinez 3+ 1,59 (%53); Kaleci kurtarışı: Emiliano Martinez 4+ 2,49 (%34); Kaleci kurtarışı: Carl Rushworth 6+ 3,07 (%27); Kaleci kurtarışı: Emiliano Martinez 5+ 3,74 (%22); Şut: Caleb Yirenkyi 1+ 1,91 (%44); Şut: Estevao 4+ 1,92 (%44); İsabetli şut: Gustavo Hamer 1+ 1,92 (%44); İsabetli şut: Jack Rudoni 1+ 1,92 (%44); İsabetli şut: Victor Torp 1+ 1,92 (%44); Şut: Joao Pedro 4+ 1,86 (%45); İsabetli şut: Joao Pedro 2+ 1,95 (%43); İsabetli şut: Danny Welbeck 2+ 1,95 (%43); Şut: Gustavo Hamer 2+ 1,97 (%43); Şut: Brandon Thomas-Asante 3+ 1,98 (%42); Şut: Valentin Barco 2+ 1,79 (%47)
   birleşik: gol 3,1 (1,5Ü %82, 2,5Ü %60, 3,5Ü %38) | korner 9,8 (7,5Ü %74, 8,5Ü %63, 9,5Ü %51, 10,5Ü %40) | sari 4,3 (3,5Ü %62, 4,5Ü %43)
-g3409994 | 22:00 Crystal Palace – Arsenal | İngiltere Premier Lig | Kaleci kurtarışı: Dean Henderson 5+ 1,93 | piyasa 44.0 model - geçmiş - → %44 (başa baş %51,8) | alt: KG Var 1,62 (%50); Ev 1,5 Üst 3,80 (%21); Ev Korner 3,5 Üst 1,62 (%49); Korner 10,5 Üst 1,90 (%41); İY Korner 4,5 Üst 1,61 (%48); Kaleci kurtarışı: David Raya 3+ 1,81 (%46); Kaleci kurtarışı: Dean Henderson 6+ 2,82 (%30); Kaleci kurtarışı: David Raya 4+ 3,03 (%28); Kaleci kurtarışı: Toplam 7+ 1,64 (%51); Şut: William Saliba 1+ 1,90 (%44); Şut: Myles Lewis-Skelly 2+ 1,88 (%45); Şut: Evann Guessand 2+ 1,94 (%43); Şut: Mikel Merino 3+ 2,04 (%41); Şut: Eddie Nketiah 3+ 1,73 (%49); İsabetli şut: Riccardo Calafiori 1+ 1,72 (%49); İsabetli şut: Yeremy Pino 1+ 1,72 (%49); Şut: Chris Richards 1+ 1,71 (%49); Şut: Anan Khalaili 2+ 2,12 (%40); İsabetli şut: Evann Guessand 1+ 2,12 (%40); İsabetli şut: Declan Rice 1+ 2,12 (%40); İsabetli şut: Jurrien Timber 1+ 2,12 (%40)
+g3409994 | 22:00 Crystal Palace – Arsenal | İngiltere Premier Lig | Kaleci kurtarışı: Dean Henderson 5+ 1,93 | piyasa 44.0 model - geçmiş - → %44 (başa baş %51,8) | alt: KG Var 1,64 (%50); Ev 1,5 Üst 3,85 (%21); Ev Korner 3,5 Üst 1,62 (%49); Korner 10,5 Üst 1,90 (%41); İY Korner 4,5 Üst 1,61 (%48); Kaleci kurtarışı: David Raya 3+ 1,81 (%46); Kaleci kurtarışı: Dean Henderson 6+ 2,82 (%30); Kaleci kurtarışı: David Raya 4+ 3,03 (%28); Kaleci kurtarışı: Toplam 7+ 1,64 (%51); Şut: William Saliba 1+ 1,90 (%44); Şut: Myles Lewis-Skelly 2+ 1,88 (%45); Şut: Evann Guessand 2+ 1,94 (%43); Şut: Mikel Merino 3+ 2,04 (%41); Şut: Eddie Nketiah 3+ 1,73 (%49); İsabetli şut: Riccardo Calafiori 1+ 1,72 (%49); İsabetli şut: Yeremy Pino 1+ 1,72 (%49); Şut: Chris Richards 1+ 1,71 (%49); Şut: Anan Khalaili 2+ 2,12 (%40); İsabetli şut: Evann Guessand 1+ 2,12 (%40); İsabetli şut: Declan Rice 1+ 2,12 (%40); İsabetli şut: Jurrien Timber 1+ 2,12 (%40)
   birleşik: gol 3,0 (1,5Ü %79, 2,5Ü %57, 3,5Ü %34) | korner 9,8 (7,5Ü %74, 8,5Ü %63, 9,5Ü %51, 10,5Ü %40) | sari 4,5 (3,5Ü %66, 4,5Ü %47)
 
 ## Yedek: Korner (yalnızca bu türün kuponuna girer)
@@ -59,7 +59,7 @@ g3409929 | 15:00 Hearts – Hibernian | İskoçya Premiership | Dep 1,5 Üst 2,9
   birleşik: gol 3,0 (1,5Ü %81, 2,5Ü %59, 3,5Ü %36) | korner 10,8 (7,5Ü %82, 8,5Ü %72, 9,5Ü %61, 10,5Ü %50) | sari 4,8 (3,5Ü %70, 4,5Ü %51)
 
 ## Bu sabahki kaynaklar
-Geldi: nesine_skor (0), nesine_bulten (257), iddaa_lab (163), arsiv (1154), iddaa_gecmis (9), football_analytics (4), odds_api (16), sportmonks (507), openligadb (144), sportmonks_oran (4), canli_oneri (15)
+Geldi: nesine_skor (0), nesine_bulten (256), iddaa_lab (163), arsiv (1154), iddaa_gecmis (9), football_analytics (4), odds_api (16), sportmonks (507), openligadb (144), sportmonks_oran (4), canli_oneri (15)
 Gelmedi: clubelo (URLError), api_football (anahtar geçersiz)
 Yoklanan açık kaynaklar: OpenLigaDB yanıt verdi, TheSportsDB yanıt verdi. Tüm liste ve nedenleri: data/kaynak_listesi.json
 
