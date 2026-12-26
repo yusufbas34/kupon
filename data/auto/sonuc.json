@@ -520,6 +520,20 @@
    "pr": 76,
    "res": "lost",
    "score": "İY 0-0, MS 0-1"
+  },
+  "3407304|Korner 7,5 Üst": {
+   "m": "Newcastle Utd – Man. City",
+   "p": "Korner 7,5 Üst",
+   "pr": 77,
+   "res": "won",
+   "score": "İY 1-2, MS 1-2, İY korner 3-1"
+  },
+  "3407304|Ev 1,5 Üst": {
+   "m": "Newcastle Utd – Man. City",
+   "p": "Ev 1,5 Üst",
+   "pr": 39,
+   "res": "lost",
+   "score": "İY 1-2, MS 1-2"
   }
  }
 }

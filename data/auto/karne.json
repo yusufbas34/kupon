@@ -1,10 +1,10 @@
 {
  "kupon": {
   "Futbol": {
-   "n": 6,
-   "tutan": 3,
-   "beklenen": 3.5,
-   "donus": 3.52
+   "n": 7,
+   "tutan": 4,
+   "beklenen": 4.1,
+   "donus": 4.82
   },
   "Basket": {
    "n": 1,
@@ -21,10 +21,10 @@
  },
  "kupon_7gun": {
   "Futbol": {
-   "n": 6,
-   "tutan": 3,
-   "beklenen": 3.5,
-   "donus": 3.52
+   "n": 7,
+   "tutan": 4,
+   "beklenen": 4.1,
+   "donus": 4.82
   },
   "Basket": {
    "n": 1,
@@ -41,10 +41,10 @@
  },
  "secim": {
   "Futbol": {
-   "n": 16,
-   "tutan": 11,
-   "beklenen": 11.1,
-   "donus": 12.75
+   "n": 17,
+   "tutan": 12,
+   "beklenen": 11.9,
+   "donus": 13.91
   },
   "Basket": {
    "n": 1,
@@ -79,10 +79,10 @@
    "donus": 4.07
   },
   "İngiltere Premier Lig": {
-   "n": 6,
-   "tutan": 4,
-   "beklenen": 4.4,
-   "donus": 4.4
+   "n": 7,
+   "tutan": 5,
+   "beklenen": 5.2,
+   "donus": 5.56
   },
   "İngiltere Championship": {
    "n": 1,
@@ -111,10 +111,10 @@
    "donus": 4.07
   },
   "Korner": {
-   "n": 4,
-   "tutan": 3,
-   "beklenen": 2.9,
-   "donus": 3.34
+   "n": 5,
+   "tutan": 4,
+   "beklenen": 3.7,
+   "donus": 4.5
   },
   "Maç sonucu": {
    "n": 1,
@@ -131,10 +131,10 @@
    "donus": 7.49
   },
   "1,10–1,19": {
-   "n": 4,
-   "tutan": 3,
-   "beklenen": 3.1,
-   "donus": 3.37
+   "n": 5,
+   "tutan": 4,
+   "beklenen": 3.9,
+   "donus": 4.53
   },
   "1,30 ve üstü": {
    "n": 3,
@@ -145,10 +145,10 @@
  },
  "model": {
   "Model yok": {
-   "n": 6,
-   "tutan": 5,
-   "beklenen": 4.3,
-   "donus": 5.49
+   "n": 7,
+   "tutan": 6,
+   "beklenen": 5.1,
+   "donus": 6.65
   },
   "Model görüşü var": {
    "n": 10,
@@ -158,17 +158,17 @@
   }
  },
  "olcum": {
-  "n": 16,
-  "brier": 0.1858,
-  "temel": 0.2148,
+  "n": 17,
+  "brier": 0.178,
+  "temel": 0.2076,
   "kapanis_n": 11,
   "dusen": 3,
   "kapanis_ort": 0.51,
   "aralik": [
-   44.4,
-   85.8
+   46.9,
+   86.7
   ],
-  "beklenen": 69.4
+  "beklenen": 69.9
  },
  "yaris": {
   "n": 10,
