@@ -12,7 +12,7 @@ export default {
     const ver = (d, s = 200) => new Response(JSON.stringify(d), { status: s, headers: bas });
     if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: { ...bas, "Access-Control-Allow-Methods": "GET, POST" } });
     if (!izin) return ver({ durum: "hata", neden: "izin" }, 403);
-    const [, tip, no] = /^\/(mac|kupon)\/(\d{1,12})$/.exec(new URL(req.url).pathname) || [], kod = no && (tip === "kupon" ? "k" : "") + no;
+    const [, tip, no] = /^\/(mac|kupon)\/(g?\d{1,12})$/.exec(new URL(req.url).pathname) || [], kod = no && (tip === "kupon" ? "k" : "") + no;
     if (!kod || !["GET", "POST"].includes(req.method)) return ver({ durum: "hata", neden: "adres" }, 404);
     const defter = env.DEFTER.get(env.DEFTER.idFromName("ana"));
     return ver(req.method === "GET" ? await defter.bak(kod) : await defter.sor(kod));

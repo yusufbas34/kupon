@@ -9,20 +9,23 @@ export function baslama(date, t, bas) {
   return Date.parse(date + "T00:00:00+03:00") + ((s < 7 ? 24 : 0) + s) * 36e5 + (d || 0) * 6e4;
 }
 
+/** Sürpriz kuponun maçı başka kuponda da olabilir; o yüzden kendi anahtarı ("g" + kod) vardır */
+const anahtar = i => String(i?.k || i?.code);
+
 /** Yalnızca yayındaki kuponda olan maç kabul edilir; oran tarayıcıdan değil sitenin dosyasından gelir */
 export function macBul(gun, dosya, ajan, kod) {
-  const i = (gun?.coupons || []).flatMap(c => c.items || []).find(x => String(x.code) === kod);
+  const i = (gun?.coupons || []).flatMap(c => c.items || []).find(x => anahtar(x) === kod);
   if (!i) return null;
-  const d = dosya?.mac?.[kod], o = d?.oran?.[i.p]?.[0];
+  const d = dosya?.mac?.[i.code], o = d?.oran?.[i.p]?.[0];
   return { i, gun: gun.date, bas: baslama(gun.date, i.t, d?.bas), oran: o || sayi(i.o), dosya: d,
     tartisma: ajan?.gun === gun.date ? ajan?.yorum?.tartisma?.[kod]?.s : undefined };
 }
 
 /** Kuponun tamamı: içindeki ilk maçın koduyla bulunur. Güven ve oran kuponun kendisidir. */
 export function kuponBul(gun, dosya, ajan, kod) {
-  const c = (gun?.coupons || []).find(c => String(c.items?.[0]?.code) === kod);
+  const c = (gun?.coupons || []).find(c => anahtar(c.items?.[0]) === kod);
   if (!c) return null;
-  const maclar = c.items.map(i => macBul(gun, dosya, ajan, String(i.code)));
+  const maclar = c.items.map(i => macBul(gun, dosya, ajan, anahtar(i)));
   return { kupon: c.name, maclar, i: { m: c.name, p: c.items.map(i => i.p).join(" + "), pr: sayi(c.conf), o: c.odd }, gun: gun.date,
     bas: Math.min(...maclar.map(m => m.bas)), oran: Math.round(maclar.reduce((x, m) => x * m.oran, 1) * 100) / 100, puanlar: c.puan };
 }

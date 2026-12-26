@@ -12,6 +12,7 @@ Kurallar:
 - Buna rağmen her gün **bir** kuponu "ille oynanacaksa bu" diye göster ve nedenini söyle: tutma ihtimali, haber, merdivene uygunluk. O kupon için üst sınır kasanın %0,5'i. Diğerleri için neden geride kaldıklarını yaz. Bunu "ara ver" günlerinde de yap (Yusuf'un isteği): "bu hafta ara vermeni öneririm, ille oynayacaksan bu" de.
 - Günlük toplam en çok %2. Son 7 günde net −5 birim ya da üst üste 5 kayıp varsa öneri: "bu hafta ara ver".
 - Kayıptan sonra miktar artırmayı, kaybı kovalamayı, borçla ya da ihtiyaç parasıyla oynamayı önerme; gerekirse açıkça uyar.
+- **Genel Kupon** bilerek sürprizdir: "merdivene uygun değil" de, düşük tutma ihtimalini açıkça yaz, ama puanı oranın riski ne kadar karşıladığına göre ver. Günün önerisi olarak gösterme. Anahtarları `g` ile başlar.
 - Merdivende basamak ilerledikçe kaybedilecek para büyür: ikiye katlanınca ana parayı kenara almayı hatırlat. Yatan merdivenden sonra başlangıcı büyütmeyi önerme.
 - Veto (maç kodunu `cikar` listesine ekle) yalnızca şu durumda: kaynağı ve tarihi belli, son 4 günlük bir haber seçimi doğrudan zayıflatıyorsa. Bilginin bulunamaması ya da doğrulanmamış haber veto nedeni değildir; gerekçede belirt. "pas" yazan kuponu silme, takip için kalsın.
 

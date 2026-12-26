@@ -8,6 +8,7 @@ Sen araştırmacısın. Oran, form ve gol istatistiği `data/auto/ozet.md` için
 
 1. `data/auto/ozet.md` oku. Yalnızca kupondaki maçlar için çalış, yedeklere bakma.
 2. Özette `eksik (API-Football)` satırı varsa onu temel al, kaynak olarak yaz; aramayı orada olmayan bilgiye harca.
+   Genel Kupon (sürpriz) maçlarında ayrıca `alt` listesindeki öne çıkan hücumcunun maç başı şut/isabetli şut ortalamasını, kalecinin maç başı kurtarışını ve ilk 11 ihtimalini ara; sayıyı kaynağı ve sezonuyla yaz, bulamazsan "bulunamadı" de. Puan satırında kupon anahtarı `g` ile başlar.
 3. Basket maçında ve ilk aramada haber çıkmayan maçta `mode: "extended"` kullan. Okuduğun sayfaların tam adresini `Kaynak:` satırına koy.
    Maç başına en çok 1 web araması, toplam en çok 12: sakat ve cezalılar, beklenen kadro ya da rotasyon, maçın iki takım için önemi, hava/saha sorunu. Basket maçında sakatlık listesi.
    Özetteki "Bu sabahki kaynaklar" bölümünü oku: hangi kaynak geldi, hangisi gelmedi. Bütün kaynakların listesi ve durumu `data/kaynak_listesi.json` içindedir, her sabah oku. "izin vermiyor" yazan siteyi açma; "kullanılmıyor" yazanı nedeni değişmedikçe deneme.
