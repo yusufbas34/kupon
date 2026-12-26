@@ -48,7 +48,7 @@ GK, GY, _ = K.genel_kur([_g(1, "MS 1", "2,40", 42), _g(1, "3,5 Üst", "2,10", 30
 esit([sorted(i["code"] for i in GK["items"]), len({K.g_grup(i["p"]) for i in GK["items"]}), GK["odd"], [i["code"] for i in GY]], [[1, 2, 3], 3, "8,64", [4]], "sürpriz kupon: 3 maç, 3 pazar grubu")
 esit(K.genel_kur([_g(1, "KG Var", "1,80", 58)], K.dt.date(2026, 12, 26))[0], None, "sürpriz kupon: 3 maç yoksa kurulmaz")
 _o = K.oyuncu_secim({"MA": [{"MTID": 714, "MBS": 1, "OCA": [{"N": 1, "ON": "Isak, Alexander 2+", "O": 1.95}, {"N": 2, "ON": "Isak, Alexander 4+", "O": 9}]}, {"MTID": 803, "MBS": 1, "OCA": [{"N": 1, "ON": "Alisson 3+", "O": 1.83}]}]})
-esit([[s["p"], s["pr"]] for s in _o], [["İsabetli şut: Alexander Isak 2+", 43], ["Kaleci kurtarışı: Alisson 3+", 46]], "oyuncu seçenekleri")
+esit([[s["p"], s["pr"]] for s in _o], [["Kaleci kurtarışı: Alisson 3+", 46], ["İsabetli şut: Alexander Isak 2+", 43]], "oyuncu seçenekleri")
 esit([K.sonucla(s["p"], "A – B", (2, 1), (1, 0)) for s in _o], [None, None], "oyuncu seçimi elle bakılır")
 esit(K.ank({"code": 5, "k": "g5"}) + K.ank({"code": 5}), "g55", "anahtar")
 C, Yd = K.kupon_kur({"gol": [pk(1, "1,5 Üst", 1.1, 78), pk(2, "1,5 Üst", 1.12, 76), pk(3, "1,5 Üst", 1.15, 72)], "korner": [pk(1, "Korner 8,5 Üst", 1.2, 75), pk(4, "İY Korner 3,5 Üst", 1.2, 75)], "sonuc": [pk(2, "ÇŞ 1-X", 1.1, 80)]}, dt.date(2026, 12, 27))
