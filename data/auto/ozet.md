@@ -1,5 +1,5 @@
-# 2026-12-26 taslak · oranlar 26 Ara 09.36 (Nesine)
-Seçili liglerde 29 futbol maçı var (bültende 227); 29 aday; güven yüzünden 0, MBS yüzünden 0 maç elendi.
+# 2026-12-26 taslak · oranlar 26 Ara 11.31 (Nesine)
+Seçili liglerde 29 futbol maçı var (bültende 225); 29 aday; güven yüzünden 0, MBS yüzünden 0 maç elendi.
 En güvenilir kupon %47,6; art arda 5 basamak ≈ %2,4.
 
 ## Kupon 1 · oran 1,36 · güven %47.6 · risk: pas (başa baş için güven %73,5 gerekir)
@@ -14,39 +14,39 @@ En güvenilir kupon %47,6; art arda 5 basamak ≈ %2,4.
 3407271 | 18:00 Lincoln City – W. Bromwich | İngiltere Championship | 1,5 Üst 1,21 | piyasa 68.9 model 70.4 geçmiş 73.8 · Football Analytics 67.9 → %69 (başa baş %82,6) | alt: ÇŞ 1-2 1,17 (%68); 3,5 Alt 1,09 (%76); ÇŞ X-2 1,11 (%74)
   birleşik: gol 2,6 (1,5Ü %74, 2,5Ü %49, 3,5Ü %27)
 
-## Kupon 3 · oran 1,56 · güven %46.9 · risk: pas (başa baş için güven %64,1 gerekir)
-3407303 | 15:30 Aston Villa – Leeds Utd | İngiltere Premier Lig | 3,5 Alt 1,22 | piyasa 68.2 model 71.2 geçmiş 67.4 · Football Analytics 70.9 → %69 (başa baş %82,0) | alt: ÇŞ 1-2 1,15 (%63); ÇŞ X-2 1,47 (%60); 1,5 Üst 1,09 (%75)
-  birleşik: gol 2,9 (1,5Ü %78, 2,5Ü %55, 3,5Ü %33)
-3407270 | 18:00 QPR – Bristol City | İngiltere Championship | 3,5 Alt 1,28 | piyasa 65.1 model 72.3 geçmiş 74.0 · Football Analytics 70.4 → %68 (başa baş %78,1) | alt: ÇŞ 1-2 1,09 (%65); 1,5 Üst 1,06 (%75); Dep 1,5 Alt 1,15 (%69)
-  birleşik: gol 2,6 (1,5Ü %73, 2,5Ü %48, 3,5Ü %26)
-
-## Kupon 4 · oran 1,39 · güven %46.2 · risk: pas (başa baş için güven %71,9 gerekir)
-3407302 | 18:00 Everton – Sunderland | İngiltere Premier Lig | 1,5 Üst 1,21 | piyasa 68.7 model 67.3 geçmiş 76.4 · Football Analytics 63.8 → %68 (başa baş %82,6) | alt: ÇŞ 1-2 1,17 (%61); 3,5 Alt 1,08 (%77); ÇŞ 1-X 1,09 (%75)
+## Kupon 3 · oran 1,43 · güven %47.6 · risk: pas (başa baş için güven %69,9 gerekir)
+3407302 | 18:00 Everton – Sunderland | İngiltere Premier Lig | 1,5 Üst 1,16 | piyasa 71.8 model 67.3 geçmiş 76.4 · Football Analytics 63.8 → %69 (başa baş %86,2) | alt: ÇŞ 1-2 1,16 (%62); 3,5 Alt 1,13 (%76); ÇŞ 1-X 1,09 (%75)
   birleşik: gol 2,8 (1,5Ü %76, 2,5Ü %52, 3,5Ü %30)
-3407042 | 18:00 Kortrijk – Cercle Brugge | Belçika Pro Lig | ÇŞ 1-2 1,15 | piyasa 73.1 model 64.7 geçmiş 74.9 → %68 (başa baş %87,0) | alt: 3,5 Alt 1,23 (%66); ÇŞ X-2 1,31 (%65); ÇŞ 1-X 1,30 (%61) | ⚠ piyasa-model farkı 8
+3407303 | 15:30 Aston Villa – Leeds Utd | İngiltere Premier Lig | 3,5 Alt 1,23 | piyasa 67.8 model 71.2 geçmiş 67.4 · Football Analytics 70.9 → %69 (başa baş %81,3) | alt: ÇŞ 1-2 1,15 (%63); ÇŞ X-2 1,49 (%60); 1,5 Üst 1,09 (%75)
+  birleşik: gol 2,9 (1,5Ü %78, 2,5Ü %55, 3,5Ü %33)
+
+## Kupon 4 · oran 1,47 · güven %46.2 · risk: pas (başa baş için güven %68,0 gerekir)
+3407270 | 18:00 QPR – Bristol City | İngiltere Championship | 3,5 Alt 1,28 | piyasa 65.1 model 72.3 geçmiş 74.0 · Football Analytics 70.4 → %68 (başa baş %78,1) | alt: ÇŞ 1-2 1,09 (%65); 1,5 Üst 1,06 (%75); Dep 0,5 Üst 1,31 (%65)
+  birleşik: gol 2,6 (1,5Ü %73, 2,5Ü %48, 3,5Ü %26)
+3407042 | 18:00 Kortrijk – Cercle Brugge | Belçika Pro Lig | ÇŞ 1-2 1,15 | piyasa 73.1 model 64.7 geçmiş 74.9 → %68 (başa baş %87,0) | alt: 3,5 Alt 1,23 (%66); ÇŞ X-2 1,29 (%65); ÇŞ 1-X 1,32 (%61) | ⚠ piyasa-model farkı 8
   birleşik: gol 2,8 (1,5Ü %77, 2,5Ü %54, 3,5Ü %32)
 
 ## Kupon 5 · oran 1,28 · güven %46.2 · risk: pas (başa baş için güven %78,1 gerekir)
-3407045 | 20:15 O. H. Leuven – Westerlo | Belçika Pro Lig | ÇŞ 1-2 1,11 | piyasa 75.2 model 61.1 geçmiş 75.6 → %68 (başa baş %90,1) | alt: ÇŞ 1-X 1,16 (%67); 3,5 Alt 1,37 (%64); ÇŞ X-2 1,55 (%61) | ⚠ piyasa-model farkı 14
+3407045 | 20:15 O. H. Leuven – Westerlo | Belçika Pro Lig | ÇŞ 1-2 1,11 | piyasa 75.1 model 61.1 geçmiş 75.6 → %68 (başa baş %90,1) | alt: ÇŞ 1-X 1,17 (%66); 3,5 Alt 1,37 (%64); ÇŞ X-2 1,53 (%61) | ⚠ piyasa-model farkı 14
   birleşik: gol 2,9 (1,5Ü %79, 2,5Ü %56, 3,5Ü %34)
 3407168 | 18:00 Dundee – St. Mirren | İskoçya Premiership | ÇŞ 1-2 1,15 | piyasa 72.9 model 64.1 geçmiş 76.0 → %68 (başa baş %87,0) | alt: 3,5 Alt 1,22 (%67); ÇŞ 1-X 1,29 (%63); ÇŞ X-2 1,32 (%61) | ⚠ piyasa-model farkı 9
   birleşik: gol 3,0 (1,5Ü %80, 2,5Ü %58, 3,5Ü %35)
 
-## Basket Kuponu · oran 1,26 · güven %62 · risk: pas (başa baş için güven %79,4 gerekir)
-3407458 | 01:00 Utah – Indiana | NBA | Hnd (7,5) 1: Utah +7,5 1,26 | piyasa 63.4 model - geçmiş - → %62 (başa baş %79,4) | alt: Dallas – Phoenix: Hnd (-7,5) 2: Phoenix +7,5 1,28 (%62); Brooklyn – New Orleans: Hnd (-6,5) 2: New Orleans +6,5 1,29 (%62); Denizli Basket – Fenerbahçe: Ev 75,5 Üst 1,35 (%60)
+## Basket Kuponu · oran 1,28 · güven %62 · risk: pas (başa baş için güven %78,1 gerekir)
+3407464 | 02:00 Brooklyn – New Orleans | NBA | Hnd (-6,5) 2: New Orleans +6,5 1,28 | piyasa 62.7 model - geçmiş - → %62 (başa baş %78,1) | alt: Dallas – Phoenix: Hnd (-7,5) 2: Phoenix +7,5 1,28 (%62); Utah – Indiana: Hnd (7,5) 1: Utah +7,5 1,26 (%62); Chicago – Detroit: Hnd (7,5) 1: Chicago +7,5 1,30 (%61)
 
 ## Yedek
 3407265 | 15:30 Bolton – Burnley | İngiltere Championship | ÇŞ 1-2 1,13 | piyasa 74.2 model 61.9 geçmiş 75.2 · Football Analytics 80.1 → %68 (başa baş %88,5) | alt: ÇŞ 1-X 1,26 (%64); ÇŞ X-2 1,38 (%60); 4,5 Alt 1,06 (%77) | ⚠ piyasa-model farkı 12
   birleşik: gol 2,9 (1,5Ü %79, 2,5Ü %55, 3,5Ü %33)
 3407268 | 15:30 Sheffield Utd – Middlesbrough | İngiltere Championship | ÇŞ 1-2 1,15 | piyasa 72.7 model 64.1 geçmiş 74.1 · Football Analytics 75.6 → %68 (başa baş %87,0) | alt: ÇŞ X-2 1,17 (%67); 1,5 Üst 1,12 (%74); 3,5 Alt 1,17 (%70) | ⚠ piyasa-model farkı 9
   birleşik: gol 2,7 (1,5Ü %75, 2,5Ü %50, 3,5Ü %28)
-3407306 | 18:00 Tottenham – Bournemouth | İngiltere Premier Lig | ÇŞ 1-2 1,15 | piyasa 72.9 model 63.0 geçmiş 75.3 · Football Analytics 73.2 → %67 (başa baş %87,0) | alt: 3,5 Alt 1,26 (%67); ÇŞ X-2 1,43 (%64); ÇŞ 1-X 1,20 (%64) | ⚠ piyasa-model farkı 10
+3407306 | 18:00 Tottenham – Bournemouth | İngiltere Premier Lig | ÇŞ 1-2 1,15 | piyasa 73.0 model 63.0 geçmiş 75.3 · Football Analytics 73.2 → %67 (başa baş %87,0) | alt: 3,5 Alt 1,26 (%67); ÇŞ X-2 1,42 (%64); ÇŞ 1-X 1,20 (%64) | ⚠ piyasa-model farkı 10
   birleşik: gol 2,9 (1,5Ü %79, 2,5Ü %56, 3,5Ü %34)
-3407167 | 18:00 St. Johnstone – Aberdeen | İskoçya Premiership | 3,5 Alt 1,26 | piyasa 65.9 model 69.8 geçmiş 65.4 → %66 (başa baş %79,4) | alt: ÇŞ X-2 1,37 (%65); ÇŞ 1-X 1,25 (%64); ÇŞ 1-2 1,14 (%63)
+3407167 | 18:00 St. Johnstone – Aberdeen | İskoçya Premiership | 3,5 Alt 1,26 | piyasa 65.9 model 69.8 geçmiş 65.4 → %66 (başa baş %79,4) | alt: ÇŞ X-2 1,40 (%65); ÇŞ 1-X 1,23 (%64); ÇŞ 1-2 1,14 (%63)
   birleşik: gol 3,0 (1,5Ü %80, 2,5Ü %57, 3,5Ü %35)
-3407164 | 18:00 Falkirk – Dundee Utd | İskoçya Premiership | ÇŞ 1-2 1,13 | piyasa 74.1 model 58.2 geçmiş 75.8 → %66 (başa baş %88,5) | alt: ÇŞ 1-X 1,34 (%63); ÇŞ X-2 1,29 (%62); 3,5 Alt 1,39 (%61) | ⚠ piyasa-model farkı 16
+3407164 | 18:00 Falkirk – Dundee Utd | İskoçya Premiership | ÇŞ 1-2 1,13 | piyasa 74.2 model 58.2 geçmiş 75.8 → %66 (başa baş %88,5) | alt: ÇŞ 1-X 1,32 (%64); ÇŞ X-2 1,31 (%62); 3,5 Alt 1,39 (%61) | ⚠ piyasa-model farkı 16
   birleşik: gol 3,0 (1,5Ü %79, 2,5Ü %57, 3,5Ü %34)
-3407274 | 18:00 Preston – Derby County | İngiltere Championship | ÇŞ 1-2 1,17 | piyasa 71.6 model 61.5 geçmiş 73.2 · Football Analytics 75.0 → %66 (başa baş %85,5) | alt: ÇŞ 1-X 1,27 (%65); ÇŞ X-2 1,31 (%64); 3,5 Alt 1,14 (%73) | ⚠ piyasa-model farkı 10
+3407274 | 18:00 Preston – Derby County | İngiltere Championship | ÇŞ 1-2 1,17 | piyasa 71.1 model 61.5 geçmiş 73.2 · Football Analytics 75.0 → %66 (başa baş %85,5) | alt: ÇŞ 1-X 1,28 (%65); ÇŞ X-2 1,29 (%64); 3,5 Alt 1,13 (%73) | ⚠ piyasa-model farkı 10
   birleşik: gol 2,5 (1,5Ü %72, 2,5Ü %46, 3,5Ü %25)
 
 ## Karne
@@ -78,7 +78,7 @@ Birleşik istatistiği olan maç: 29/29
 3407466 | Golden State – Denver | tablo (30 takım): 16. (15-15) / 11. (16-12) | son maç 2026-12-24, son 14 günde 7 maç / son maç 2026-12-24, son 14 günde 6 maç
 3407167 | St. Johnstone – Aberdeen | tablo (12 takım): 6. (18 maç, 5G 6B 7M, 29-35) / 11. (19 maç, 5G 3B 11M, 22-32) | son maç 2026-12-19, son 14 günde 1 maç / son maç 2026-12-20, son 14 günde 2 maç
 3407168 | Dundee – St. Mirren | tablo (12 takım): 9. (19 maç, 6G 2B 11M, 22-35) / 7. (19 maç, 6G 3B 10M, 22-38) | son maç 2026-12-19, son 14 günde 2 maç / son maç 2026-12-19, son 14 günde 2 maç
-3407458 | Utah – Indiana | tablo (30 takım): 26. (8-23) / 20. (13-17) | son maç 2026-12-24, son 14 günde 6 maç / son maç 2026-12-24, son 14 günde 6 maç
+3407464 | Brooklyn – New Orleans | tablo (30 takım): 24. (11-19) / 27. (8-24) | son maç 2026-12-24, son 14 günde 7 maç / son maç 2026-12-24, son 14 günde 7 maç
 
 ## Son maçlar (İ iç saha, D deplasman, sonda lig kısaltması; skor takımın gözünden)
 ### 3407044 RAAL La Louviere – SK Beveren
@@ -143,8 +143,8 @@ Aralarında: 10-11 D Aberdeen 1-0 PL · 03-15 İ Aberdeen 0-0 PL · 12-07 D Aber
 Dundee: 12-19 D Motherwell 0-2 PL · 12-12 D Kilmarnock 1-3 PL · 12-05 İ Falkirk 1-0 PL · 12-02 İ Celtic 1-3 PL · 11-28 D Aberdeen 0-2 PL · 11-24 D Hibernian 1-2 PL · 11-21 İ Hearts 0-8 PL · 11-07 D St Johnstone 1-2 PL · 10-28 İ Kilmarnock 3-1 PL · 10-24 D St Mirren 1-2 PL
 St. Mirren: 12-19 İ Falkirk 2-2 PL · 12-12 D Dundee Utd 2-0 PL · 12-05 İ Hearts 0-5 PL · 12-02 D St Johnstone 4-1 PL · 11-28 İ Kilmarnock 1-4 PL · 11-21 D Celtic 1-4 PL · 11-07 İ Rangers 0-2 PL · 10-31 D Motherwell 0-1 PL · 10-28 İ Hibernian 1-1 PL · 10-24 İ Dundee 2-1 PL
 Aralarında: 10-24 D St Mirren 1-2 PL · 05-02 İ St Mirren 1-0 PL · 01-31 D St Mirren 0-0 PL · 11-29 İ St Mirren 3-1 PL · 09-27 D St Mirren 0-1 PL
-### 3407458 Utah – Indiana
-Hnd (7,5) 1: Utah +7,5: Utah 11/20 (evinde 4/9), Indiana 12/20 (deplasmanda 7/11), aralarında 3/4
-Utah: 12-24 D New York 127-114 NBA · 12-21 D Cleveland 115-119 NBA · 12-19 D Boston 129-144 NBA · 12-17 D Chicago 96-131 NBA · 12-15 İ Minnesota 115-119 NBA · 12-13 İ Denver 123-137 NBA · 12-11 D LA Lakers 120-119 NBA · 12-07 İ Milwaukee 136-109 NBA · 12-04 D Portland 109-118 NBA · 12-02 D Golden State 114-110 NBA
-Indiana: 12-24 D Phoenix 111-82 NBA · 12-22 D LA Lakers 108-109 NBA · 12-21 D LA Clippers 132-124 NBA · 12-18 İ Portland 100-108 NBA · 12-17 İ Golden State 129-106 NBA · 12-14 İ Detroit 122-108 NBA · 12-11 D Washington 105-106 NBA · 12-08 İ Miami 138-110 NBA · 12-03 D Atlanta 127-119 NBA · 12-02 D Cleveland 124-107 NBA
-Aralarında: 02-04 D Indiana 131-122 NBA · 11-12 İ Indiana 152-128 NBA · 04-05 D Indiana 112-140 NBA · 02-04 İ Indiana 111-112 NBA
+### 3407464 Brooklyn – New Orleans
+Hnd (-6,5) 2: New Orleans +6,5: Brooklyn 15/20 (evinde 10/11), New Orleans 11/20 (deplasmanda 6/8), aralarında 4/6
+Brooklyn: 12-24 İ San Antonio 90-94 NBA · 12-22 İ Portland 112-95 NBA · 12-20 İ Washington 105-102 NBA · 12-19 İ Orlando 97-101 NBA · 12-17 İ Dallas 118-124 NBA · 12-15 D Detroit 108-106 NBA · 12-13 İ Boston 105-115 NBA · 12-11 İ New Orleans 121-116 NBA · 12-08 D Chicago 118-91 NBA · 12-03 D Oklahoma 119-111 NBA
+New Orleans: 12-24 İ Oklahoma 98-108 NBA · 12-22 İ Memphis 90-102 NBA · 12-21 İ San Antonio 96-109 NBA · 12-19 İ Sacramento 112-123 NBA · 12-17 İ New York 113-114 NBA · 12-15 D LA Lakers 103-111 NBA · 12-14 D Sacramento 122-110 NBA · 12-11 D Brooklyn 116-121 NBA · 12-08 İ Golden State 119-120 NBA · 12-03 İ LA Lakers 123-129 NBA
+Aralarında: 12-11 İ New Orleans 121-116 NBA · 11-12 D New Orleans 145-111 NBA · 01-15 D New Orleans 113-116 NBA · 12-07 İ New Orleans 119-101 NBA · 04-09 İ New Orleans 119-114 NBA

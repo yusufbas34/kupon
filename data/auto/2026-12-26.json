@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "oddsAt": "26 Ara 09.36 (Nesine)",
+ "oddsAt": "26 Ara 11.31 (Nesine)",
  "note": "En güvenilir kupon %47,6; art arda 5 basamak ≈ %2,4.",
  "coupons": [
   {
@@ -52,8 +52,8 @@
       "Güven: (%72,7 piyasa + %65,5 model) / 2 → %69."
      ],
      "src": [
-      "Nesine bülteni (26 Ara 09.36)",
-      "iddaa·lab modeli (26 Ara 09.36)",
+      "Nesine bülteni (26 Ara 11.31)",
+      "iddaa·lab modeli (26 Ara 11.31)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Kadro: otomatik kontrol edilmedi"
@@ -255,8 +255,8 @@
       "Güven: (%70,4 piyasa + %69,8 model) / 2, geçmiş maçlar ve dış görüşler daha düşük olduğu için aşağı çekildi → %69."
      ],
      "src": [
-      "Nesine bülteni (26 Ara 09.36)",
-      "iddaa·lab modeli (26 Ara 09.36)",
+      "Nesine bülteni (26 Ara 11.31)",
+      "iddaa·lab modeli (26 Ara 11.31)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Dış görüş: Football Analytics",
@@ -477,8 +477,8 @@
       "Güven: (%72,9 piyasa + %66,0 model) / 2 → %69."
      ],
      "src": [
-      "Nesine bülteni (26 Ara 09.36)",
-      "iddaa·lab modeli (26 Ara 09.36)",
+      "Nesine bülteni (26 Ara 11.31)",
+      "iddaa·lab modeli (26 Ara 11.31)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Dış görüş: Football Analytics",
@@ -688,8 +688,8 @@
       "Güven: (%68,9 piyasa + %70,4 model) / 2 → %69."
      ],
      "src": [
-      "Nesine bülteni (26 Ara 09.36)",
-      "iddaa·lab modeli (26 Ara 09.36)",
+      "Nesine bülteni (26 Ara 11.31)",
+      "iddaa·lab modeli (26 Ara 11.31)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Dış görüş: Football Analytics",
@@ -833,7 +833,7 @@
        "anlam": "maçta en fazla 3 gol olursa",
        "o": 1.09,
        "pm": 76.6,
-       "pl": 76.6,
+       "pl": 76.7,
        "pr": 76,
        "mbs": 1,
        "dn": false,
@@ -863,11 +863,223 @@
   {
    "id": "d26k3",
    "name": "Kupon 3",
-   "odd": "1,56",
-   "conf": 46.9,
+   "odd": "1,43",
+   "conf": 47.6,
    "status": "pending",
    "note": "",
    "items": [
+    {
+     "id": "3407302",
+     "code": 3407302,
+     "m": "Everton – Sunderland",
+     "l": "İngiltere Premier Lig",
+     "t": "18:00",
+     "mbs": 1,
+     "p": "1,5 Üst",
+     "o": "1,16",
+     "pm": 71.8,
+     "pl": 67.3,
+     "pf": null,
+     "px": null,
+     "xf": null,
+     "xo": null,
+     "dn": false,
+     "pr": 69,
+     "res": "pending",
+     "score": "",
+     "alt": [
+      "ÇŞ 1-2 1,16 (%62)",
+      "3,5 Alt 1,13 (%76)",
+      "ÇŞ 1-X 1,09 (%75)"
+     ],
+     "why": [
+      "Seçim: maçta en az 2 gol olursa tutar, aksi halde yatar.",
+      "Piyasa: Nesine oranı 1,16 → pay ayıklanınca %71,8.",
+      "Son maçlarda bu seçim: Everton 16/20 tutardı, Sunderland 14/20 tutardı.",
+      "iddaa·lab modeli: beklenen gol 1,39 – 0,93, bu seçim %67,3.",
+      "En olası skorlar (model): 1-0 (%14), 1-1 (%13), 0-0 (%10), 2-0 (%10).",
+      "Everton son 5 maç: Nottingham Forest 1-2 (D) · Fleetwood 4-0 (D) · Brighton 1-2 (D) · Fulham 2-2 (İ) · Aston Villa 1-2 (D) → maç başı 1,8 attı, 1,6 yedi; 2,5 üst 5/5, KG var 4/5.",
+      "Sunderland son 5 maç: Crystal Palace 2-2 (İ) · Crystal Palace 0-1 (D) · Nottingham Forest 2-2 (İ) · AC Milan 0-3 (D) · Newcastle United 1-0 (D) → maç başı 1,0 attı, 1,6 yedi; 2,5 üst 3/5, KG var 2/5.",
+      "Gol istatistiği: Everton maç başı genelde 1,8 attı / 1,6 rakip (son 5), iç sahada 1,8 attı / 1,4 rakip (son 5); Sunderland maç başı genelde 1,0 attı / 1,6 rakip (son 5), dış sahada 0,4 attı / 1,2 rakip (son 5).",
+      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,8 (1,6 + 1,1) → 1,5 üst %76, 2,5 üst %52, 3,5 üst %30.",
+      "Aralarındaki son 3 maç istatistiği: Everton 1-3 Sunderland · Everton 1-1 Sunderland · Sunderland 1-1 Everton; 2,5 üst 1/3.",
+      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %76,4.",
+      "Dış görüş: Football Analytics %63,8.",
+      "Risk: Seçimin yatma ihtimali %31.",
+      "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
+      "Güven: (%71,8 piyasa + %67,3 model) / 2 → %69."
+     ],
+     "src": [
+      "Nesine bülteni (26 Ara 11.31)",
+      "iddaa·lab modeli (26 Ara 11.31)",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner ve kart: arşivde yeterli maç yok",
+      "Dış görüş: Football Analytics",
+      "Kadro: otomatik kontrol edilmedi"
+     ],
+     "form": {
+      "h": {
+       "team": "Everton",
+       "side": "maç",
+       "last": [
+        {
+         "r": "M",
+         "d": "2026-12-20",
+         "opp": "Nottingham Forest (D)",
+         "ft": "1-2",
+         "ht": "0-1"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-17",
+         "opp": "Fleetwood (D)",
+         "ft": "4-0",
+         "ht": "1-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-13",
+         "opp": "Brighton (D)",
+         "ft": "1-2",
+         "ht": "0-1"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-06",
+         "opp": "Fulham (İ)",
+         "ft": "2-2",
+         "ht": "1-1"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-02",
+         "opp": "Aston Villa (D)",
+         "ft": "1-2",
+         "ht": "1-0"
+        }
+       ]
+      },
+      "a": {
+       "team": "Sunderland",
+       "side": "maç",
+       "last": [
+        {
+         "r": "B",
+         "d": "2026-12-20",
+         "opp": "Crystal Palace (İ)",
+         "ft": "2-2",
+         "ht": "0-2"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-16",
+         "opp": "Crystal Palace (D)",
+         "ft": "0-1",
+         "ht": "0-1"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-13",
+         "opp": "Nottingham Forest (İ)",
+         "ft": "2-2",
+         "ht": "1-1"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-10",
+         "opp": "AC Milan (D)",
+         "ft": "0-3",
+         "ht": "0-3"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-06",
+         "opp": "Newcastle United (D)",
+         "ft": "1-0",
+         "ht": "1-0"
+        }
+       ]
+      }
+     },
+     "_b": {
+      "gol": 2.77,
+      "ust": {
+       "gol": {
+        "1,5": 76,
+        "2,5": 52,
+        "3,5": 30
+       }
+      }
+     },
+     "_eksik": null,
+     "_s": [
+      {
+       "xo": null,
+       "dis": {
+        "Football Analytics": 63.8
+       },
+       "pa": 76.4,
+       "p": "1,5 Üst",
+       "anlam": "maçta en az 2 gol olursa",
+       "o": 1.16,
+       "pm": 71.8,
+       "pl": 67.3,
+       "pr": 69,
+       "mbs": 1,
+       "dn": false,
+       "tut": 0.75
+      },
+      {
+       "xo": null,
+       "dis": {
+        "Football Analytics": 71.7
+       },
+       "pa": 75.4,
+       "p": "ÇŞ 1-2",
+       "anlam": "maç berabere bitmezse",
+       "o": 1.16,
+       "pm": 72.4,
+       "pl": 52.1,
+       "pr": 62,
+       "mbs": 1,
+       "dn": false,
+       "tut": 0.7
+      },
+      {
+       "xo": null,
+       "dis": {
+        "Football Analytics": 82.5
+       },
+       "pa": 69.9,
+       "p": "3,5 Alt",
+       "anlam": "maçta en fazla 3 gol olursa",
+       "o": 1.13,
+       "pm": 73.7,
+       "pl": 79.6,
+       "pr": 76,
+       "mbs": 1,
+       "dn": false,
+       "tut": 0.675
+      },
+      {
+       "xo": null,
+       "dis": {
+        "Football Analytics": 76.0
+       },
+       "pa": 72.9,
+       "p": "ÇŞ 1-X",
+       "anlam": "deplasman kazanmazsa",
+       "o": 1.09,
+       "pm": 76.6,
+       "pl": 75.6,
+       "pr": 75,
+       "mbs": 1,
+       "dn": false,
+       "tut": 0.725
+      }
+     ],
+     "_uyari": []
+    },
     {
      "id": "3407303",
      "code": 3407303,
@@ -876,8 +1088,8 @@
      "t": "15:30",
      "mbs": 1,
      "p": "3,5 Alt",
-     "o": "1,22",
-     "pm": 68.2,
+     "o": "1,23",
+     "pm": 67.8,
      "pl": 71.2,
      "pf": null,
      "px": null,
@@ -889,12 +1101,12 @@
      "score": "",
      "alt": [
       "ÇŞ 1-2 1,15 (%63)",
-      "ÇŞ X-2 1,47 (%60)",
+      "ÇŞ X-2 1,49 (%60)",
       "1,5 Üst 1,09 (%75)"
      ],
      "why": [
       "Seçim: maçta en fazla 3 gol olursa tutar, aksi halde yatar.",
-      "Piyasa: Nesine oranı 1,22 → pay ayıklanınca %68,2.",
+      "Piyasa: Nesine oranı 1,23 → pay ayıklanınca %67,8.",
       "Son maçlarda bu seçim: Aston Villa 10/20 tutardı, Leeds Utd 16/20 tutardı.",
       "iddaa·lab modeli: beklenen gol 1,53 – 1,18, bu seçim %71,2.",
       "En olası skorlar (model): 1-1 (%12), 1-0 (%10), 2-1 (%9), 0-1 (%8).",
@@ -907,11 +1119,11 @@
       "Dış görüş: Football Analytics %70,9.",
       "Risk: Seçimin yatma ihtimali %31.",
       "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
-      "Güven: (%68,2 piyasa + %71,2 model) / 2 → %69."
+      "Güven: (%67,8 piyasa + %71,2 model) / 2 → %69."
      ],
      "src": [
-      "Nesine bülteni (26 Ara 09.36)",
-      "iddaa·lab modeli (26 Ara 09.36)",
+      "Nesine bülteni (26 Ara 11.31)",
+      "iddaa·lab modeli (26 Ara 11.31)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Dış görüş: Football Analytics",
@@ -1021,8 +1233,8 @@
        "pa": 67.4,
        "p": "3,5 Alt",
        "anlam": "maçta en fazla 3 gol olursa",
-       "o": 1.22,
-       "pm": 68.2,
+       "o": 1.23,
+       "pm": 67.8,
        "pl": 71.2,
        "pr": 69,
        "mbs": 1,
@@ -1053,8 +1265,8 @@
        "pa": 54.7,
        "p": "ÇŞ X-2",
        "anlam": "ev sahibi kazanmazsa",
-       "o": 1.47,
-       "pm": 55.9,
+       "o": 1.49,
+       "pm": 55.2,
        "pl": 74.3,
        "pr": 60,
        "mbs": 1,
@@ -1070,7 +1282,7 @@
        "p": "1,5 Üst",
        "anlam": "maçta en az 2 gol olursa",
        "o": 1.09,
-       "pm": 76.4,
+       "pm": 76.5,
        "pl": 75.3,
        "pr": 75,
        "mbs": 1,
@@ -1079,7 +1291,17 @@
       }
      ],
      "_uyari": []
-    },
+    }
+   ]
+  },
+  {
+   "id": "d26k4",
+   "name": "Kupon 4",
+   "odd": "1,47",
+   "conf": 46.2,
+   "status": "pending",
+   "note": "",
+   "items": [
     {
      "id": "3407270",
      "code": 3407270,
@@ -1102,7 +1324,7 @@
      "alt": [
       "ÇŞ 1-2 1,09 (%65)",
       "1,5 Üst 1,06 (%75)",
-      "Dep 1,5 Alt 1,15 (%69)"
+      "Dep 0,5 Üst 1,31 (%65)"
      ],
      "why": [
       "Seçim: maçta en fazla 3 gol olursa tutar, aksi halde yatar.",
@@ -1122,8 +1344,8 @@
       "Güven: (%65,1 piyasa + %72,3 model) / 2 → %68."
      ],
      "src": [
-      "Nesine bülteni (26 Ara 09.36)",
-      "iddaa·lab modeli (26 Ara 09.36)",
+      "Nesine bülteni (26 Ara 11.31)",
+      "iddaa·lab modeli (26 Ara 11.31)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Dış görüş: Football Analytics",
@@ -1276,240 +1498,18 @@
       {
        "xo": null,
        "dis": {
-        "Football Analytics": 69.5
+        "Football Analytics": 67.1
        },
-       "pa": 72.8,
-       "p": "Dep 1,5 Alt",
-       "anlam": "Bristol City en fazla 1 gol atarsa",
-       "o": 1.15,
-       "pm": 72.4,
-       "pl": 67.6,
-       "pr": 69,
-       "mbs": 1,
-       "dn": false,
-       "tut": 0.75
-      }
-     ],
-     "_uyari": []
-    }
-   ]
-  },
-  {
-   "id": "d26k4",
-   "name": "Kupon 4",
-   "odd": "1,39",
-   "conf": 46.2,
-   "status": "pending",
-   "note": "",
-   "items": [
-    {
-     "id": "3407302",
-     "code": 3407302,
-     "m": "Everton – Sunderland",
-     "l": "İngiltere Premier Lig",
-     "t": "18:00",
-     "mbs": 1,
-     "p": "1,5 Üst",
-     "o": "1,21",
-     "pm": 68.7,
-     "pl": 67.3,
-     "pf": null,
-     "px": null,
-     "xf": null,
-     "xo": null,
-     "dn": false,
-     "pr": 68,
-     "res": "pending",
-     "score": "",
-     "alt": [
-      "ÇŞ 1-2 1,17 (%61)",
-      "3,5 Alt 1,08 (%77)",
-      "ÇŞ 1-X 1,09 (%75)"
-     ],
-     "why": [
-      "Seçim: maçta en az 2 gol olursa tutar, aksi halde yatar.",
-      "Piyasa: Nesine oranı 1,21 → pay ayıklanınca %68,7.",
-      "Son maçlarda bu seçim: Everton 16/20 tutardı, Sunderland 14/20 tutardı.",
-      "iddaa·lab modeli: beklenen gol 1,39 – 0,93, bu seçim %67,3.",
-      "En olası skorlar (model): 1-0 (%14), 1-1 (%13), 0-0 (%10), 2-0 (%10).",
-      "Everton son 5 maç: Nottingham Forest 1-2 (D) · Fleetwood 4-0 (D) · Brighton 1-2 (D) · Fulham 2-2 (İ) · Aston Villa 1-2 (D) → maç başı 1,8 attı, 1,6 yedi; 2,5 üst 5/5, KG var 4/5.",
-      "Sunderland son 5 maç: Crystal Palace 2-2 (İ) · Crystal Palace 0-1 (D) · Nottingham Forest 2-2 (İ) · AC Milan 0-3 (D) · Newcastle United 1-0 (D) → maç başı 1,0 attı, 1,6 yedi; 2,5 üst 3/5, KG var 2/5.",
-      "Gol istatistiği: Everton maç başı genelde 1,8 attı / 1,6 rakip (son 5), iç sahada 1,8 attı / 1,4 rakip (son 5); Sunderland maç başı genelde 1,0 attı / 1,6 rakip (son 5), dış sahada 0,4 attı / 1,2 rakip (son 5).",
-      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,8 (1,6 + 1,1) → 1,5 üst %76, 2,5 üst %52, 3,5 üst %30.",
-      "Aralarındaki son 3 maç istatistiği: Everton 1-3 Sunderland · Everton 1-1 Sunderland · Sunderland 1-1 Everton; 2,5 üst 1/3.",
-      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %76,4.",
-      "Dış görüş: Football Analytics %63,8.",
-      "Risk: Seçimin yatma ihtimali %32.",
-      "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
-      "Güven: (%68,7 piyasa + %67,3 model) / 2 → %68."
-     ],
-     "src": [
-      "Nesine bülteni (26 Ara 09.36)",
-      "iddaa·lab modeli (26 Ara 09.36)",
-      "iddaa.com takım geçmişi (son 20 maç)",
-      "Korner ve kart: arşivde yeterli maç yok",
-      "Dış görüş: Football Analytics",
-      "Kadro: otomatik kontrol edilmedi"
-     ],
-     "form": {
-      "h": {
-       "team": "Everton",
-       "side": "maç",
-       "last": [
-        {
-         "r": "M",
-         "d": "2026-12-20",
-         "opp": "Nottingham Forest (D)",
-         "ft": "1-2",
-         "ht": "0-1"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-17",
-         "opp": "Fleetwood (D)",
-         "ft": "4-0",
-         "ht": "1-0"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-13",
-         "opp": "Brighton (D)",
-         "ft": "1-2",
-         "ht": "0-1"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-06",
-         "opp": "Fulham (İ)",
-         "ft": "2-2",
-         "ht": "1-1"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-02",
-         "opp": "Aston Villa (D)",
-         "ft": "1-2",
-         "ht": "1-0"
-        }
-       ]
-      },
-      "a": {
-       "team": "Sunderland",
-       "side": "maç",
-       "last": [
-        {
-         "r": "B",
-         "d": "2026-12-20",
-         "opp": "Crystal Palace (İ)",
-         "ft": "2-2",
-         "ht": "0-2"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-16",
-         "opp": "Crystal Palace (D)",
-         "ft": "0-1",
-         "ht": "0-1"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-13",
-         "opp": "Nottingham Forest (İ)",
-         "ft": "2-2",
-         "ht": "1-1"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-10",
-         "opp": "AC Milan (D)",
-         "ft": "0-3",
-         "ht": "0-3"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-06",
-         "opp": "Newcastle United (D)",
-         "ft": "1-0",
-         "ht": "1-0"
-        }
-       ]
-      }
-     },
-     "_b": {
-      "gol": 2.77,
-      "ust": {
-       "gol": {
-        "1,5": 76,
-        "2,5": 52,
-        "3,5": 30
-       }
-      }
-     },
-     "_eksik": null,
-     "_s": [
-      {
-       "xo": null,
-       "dis": {
-        "Football Analytics": 63.8
-       },
-       "pa": 76.4,
-       "p": "1,5 Üst",
-       "anlam": "maçta en az 2 gol olursa",
-       "o": 1.21,
-       "pm": 68.7,
-       "pl": 67.3,
-       "pr": 68,
-       "mbs": 1,
-       "dn": false,
-       "tut": 0.75
-      },
-      {
-       "xo": null,
-       "dis": {
-        "Football Analytics": 71.7
-       },
-       "pa": 75.4,
-       "p": "ÇŞ 1-2",
-       "anlam": "maç berabere bitmezse",
-       "o": 1.17,
-       "pm": 71.6,
-       "pl": 52.1,
-       "pr": 61,
+       "pa": 63.9,
+       "p": "Dep 0,5 Üst",
+       "anlam": "Bristol City en az 1 gol atarsa",
+       "o": 1.31,
+       "pm": 63.4,
+       "pl": 68.7,
+       "pr": 65,
        "mbs": 1,
        "dn": false,
        "tut": 0.7
-      },
-      {
-       "xo": null,
-       "dis": {
-        "Football Analytics": 82.5
-       },
-       "pa": 69.9,
-       "p": "3,5 Alt",
-       "anlam": "maçta en fazla 3 gol olursa",
-       "o": 1.08,
-       "pm": 76.9,
-       "pl": 79.6,
-       "pr": 77,
-       "mbs": 1,
-       "dn": false,
-       "tut": 0.675
-      },
-      {
-       "xo": null,
-       "dis": {
-        "Football Analytics": 76.0
-       },
-       "pa": 72.9,
-       "p": "ÇŞ 1-X",
-       "anlam": "deplasman kazanmazsa",
-       "o": 1.09,
-       "pm": 77.1,
-       "pl": 75.6,
-       "pr": 75,
-       "mbs": 1,
-       "dn": false,
-       "tut": 0.725
       }
      ],
      "_uyari": []
@@ -1535,8 +1535,8 @@
      "score": "",
      "alt": [
       "3,5 Alt 1,23 (%66)",
-      "ÇŞ X-2 1,31 (%65)",
-      "ÇŞ 1-X 1,30 (%61)"
+      "ÇŞ X-2 1,29 (%65)",
+      "ÇŞ 1-X 1,32 (%61)"
      ],
      "why": [
       "Seçim: maç berabere bitmezse tutar, aksi halde yatar.",
@@ -1555,8 +1555,8 @@
       "Güven: (%73,1 piyasa + %64,7 model) / 2 → %68."
      ],
      "src": [
-      "Nesine bülteni (26 Ara 09.36)",
-      "iddaa·lab modeli (26 Ara 09.36)",
+      "Nesine bülteni (26 Ara 11.31)",
+      "iddaa·lab modeli (26 Ara 11.31)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Kadro: otomatik kontrol edilmedi"
@@ -1691,8 +1691,8 @@
        "pa": 61.6,
        "p": "ÇŞ X-2",
        "anlam": "ev sahibi kazanmazsa",
-       "o": 1.31,
-       "pm": 63.3,
+       "o": 1.29,
+       "pm": 64.1,
        "pl": 75.3,
        "pr": 65,
        "mbs": 1,
@@ -1705,8 +1705,8 @@
        "pa": 63.4,
        "p": "ÇŞ 1-X",
        "anlam": "deplasman kazanmazsa",
-       "o": 1.3,
-       "pm": 63.6,
+       "o": 1.32,
+       "pm": 62.8,
        "pl": 60.0,
        "pr": 61,
        "mbs": 1,
@@ -1737,7 +1737,7 @@
      "mbs": 1,
      "p": "ÇŞ 1-2",
      "o": "1,11",
-     "pm": 75.2,
+     "pm": 75.1,
      "pl": 61.1,
      "pf": null,
      "px": null,
@@ -1748,13 +1748,13 @@
      "res": "pending",
      "score": "",
      "alt": [
-      "ÇŞ 1-X 1,16 (%67)",
+      "ÇŞ 1-X 1,17 (%66)",
       "3,5 Alt 1,37 (%64)",
-      "ÇŞ X-2 1,55 (%61)"
+      "ÇŞ X-2 1,53 (%61)"
      ],
      "why": [
       "Seçim: maç berabere bitmezse tutar, aksi halde yatar.",
-      "Piyasa: Nesine oranı 1,11 → pay ayıklanınca %75,2.",
+      "Piyasa: Nesine oranı 1,11 → pay ayıklanınca %75,1.",
       "Son maçlarda bu seçim: O. H. Leuven 16/20 tutardı, Westerlo 17/20 tutardı.",
       "iddaa·lab modeli: beklenen gol 1,45 – 1,38, bu seçim %61,1.",
       "En olası skorlar (model): 1-1 (%12), 2-1 (%9), 1-0 (%9), 1-2 (%8).",
@@ -1766,11 +1766,11 @@
       "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %75,6.",
       "Risk: Seçimin yatma ihtimali %32. Piyasa ile model arasında 14 puan fark var.",
       "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
-      "Güven: (%75,2 piyasa + %61,1 model) / 2 → %68."
+      "Güven: (%75,1 piyasa + %61,1 model) / 2 → %68."
      ],
      "src": [
-      "Nesine bülteni (26 Ara 09.36)",
-      "iddaa·lab modeli (26 Ara 09.36)",
+      "Nesine bülteni (26 Ara 11.31)",
+      "iddaa·lab modeli (26 Ara 11.31)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Kadro: otomatik kontrol edilmedi"
@@ -1878,7 +1878,7 @@
        "p": "ÇŞ 1-2",
        "anlam": "maç berabere bitmezse",
        "o": 1.11,
-       "pm": 75.2,
+       "pm": 75.1,
        "pl": 61.1,
        "pr": 68,
        "mbs": 1,
@@ -1891,10 +1891,10 @@
        "pa": 66.0,
        "p": "ÇŞ 1-X",
        "anlam": "deplasman kazanmazsa",
-       "o": 1.16,
-       "pm": 71.9,
+       "o": 1.17,
+       "pm": 71.1,
        "pl": 64.5,
-       "pr": 67,
+       "pr": 66,
        "mbs": 1,
        "dn": false,
        "tut": 0.65
@@ -1919,8 +1919,8 @@
        "pa": 58.5,
        "p": "ÇŞ X-2",
        "anlam": "ev sahibi kazanmazsa",
-       "o": 1.55,
-       "pm": 52.9,
+       "o": 1.53,
+       "pm": 53.8,
        "pl": 74.5,
        "pr": 61,
        "mbs": 1,
@@ -1973,8 +1973,8 @@
       "Güven: (%72,9 piyasa + %64,1 model) / 2 → %68."
      ],
      "src": [
-      "Nesine bülteni (26 Ara 09.36)",
-      "iddaa·lab modeli (26 Ara 09.36)",
+      "Nesine bülteni (26 Ara 11.31)",
+      "iddaa·lab modeli (26 Ara 11.31)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Kadro: otomatik kontrol edilmedi"
@@ -2144,44 +2144,44 @@
    "id": "d26k6",
    "name": "Basket Kuponu",
    "sport": "basketbol",
-   "odd": "1,26",
+   "odd": "1,28",
    "conf": 62,
    "status": "pending",
    "note": "Tek maç. Uzatmalar dahil.",
    "items": [
     {
-     "id": "3407458",
-     "code": 3407458,
-     "m": "Utah – Indiana",
+     "id": "3407464",
+     "code": 3407464,
+     "m": "Brooklyn – New Orleans",
      "l": "NBA",
-     "t": "01:00",
-     "p": "Hnd (7,5) 1: Utah +7,5",
-     "o": "1,26",
+     "t": "02:00",
+     "p": "Hnd (-6,5) 2: New Orleans +6,5",
+     "o": "1,28",
      "xo": null,
      "dn": false,
-     "pm": 63.4,
+     "pm": 62.7,
      "pr": 62,
      "mbs": 1,
      "res": "pending",
      "score": "",
      "alt": [
       "Dallas – Phoenix: Hnd (-7,5) 2: Phoenix +7,5 1,28 (%62)",
-      "Brooklyn – New Orleans: Hnd (-6,5) 2: New Orleans +6,5 1,29 (%62)",
-      "Denizli Basket – Fenerbahçe: Ev 75,5 Üst 1,35 (%60)"
+      "Utah – Indiana: Hnd (7,5) 1: Utah +7,5 1,26 (%62)",
+      "Chicago – Detroit: Hnd (7,5) 1: Chicago +7,5 1,30 (%61)"
      ],
      "src": [
-      "Nesine basket bülteni (26 Ara 09.36)",
+      "Nesine basket bülteni (26 Ara 11.31)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Sakatlık listesi: kontrol edilmedi"
      ],
      "why": [
-      "Seçim: Hnd (7,5) 1: Utah +7,5; uzatmalar dahil sonuca göre.",
-      "Piyasa: Nesine oranı 1,26 → pay ayıklanınca %63,4. 1,25 ve üstü maç sonucu, handikap ve sayı alt/üst seçenekleri birlikte tartıldı.",
-      "Sayı beklentisi (son 20 maç): Utah 113, Indiana 117; toplam 230 (maçtan maça ±18), fark 3 Indiana lehine (±14).",
-      "Son maçlarda bu seçim: Utah 11/20 tutardı, Indiana 12/20 tutardı.",
-      "Geçmiş maç istatistiği: son maçlardaki sayılara göre bu seçim %61,5.",
+      "Seçim: Hnd (-6,5) 2: New Orleans +6,5; uzatmalar dahil sonuca göre.",
+      "Piyasa: Nesine oranı 1,28 → pay ayıklanınca %62,7. 1,25 ve üstü maç sonucu, handikap ve sayı alt/üst seçenekleri birlikte tartıldı.",
+      "Sayı beklentisi (son 20 maç): Brooklyn 112, New Orleans 111; toplam 223 (maçtan maça ±19), fark 1 Brooklyn lehine (±14).",
+      "Son maçlarda bu seçim: Brooklyn 15/20 tutardı, New Orleans 11/20 tutardı.",
+      "Geçmiş maç istatistiği: son maçlardaki sayılara göre bu seçim %66,4.",
       "Risk: Yatma ihtimali %38; sakatlık bilgisini otomatik sistem kontrol etmedi.",
-      "Güven: %63,4 piyasa, geçmiş maçlar ve dış piyasa daha düşük olduğu için aşağı çekildi → %62."
+      "Güven: %62,7 piyasa → %62."
      ]
     }
    ]
@@ -2229,8 +2229,8 @@
     "Güven: (%74,2 piyasa + %61,9 model) / 2 → %68."
    ],
    "src": [
-    "Nesine bülteni (26 Ara 09.36)",
-    "iddaa·lab modeli (26 Ara 09.36)",
+    "Nesine bülteni (26 Ara 11.31)",
+    "iddaa·lab modeli (26 Ara 11.31)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner ve kart: arşivde yeterli maç yok",
     "Dış görüş: Football Analytics",
@@ -2443,8 +2443,8 @@
     "Güven: (%72,7 piyasa + %64,1 model) / 2 → %68."
    ],
    "src": [
-    "Nesine bülteni (26 Ara 09.36)",
-    "iddaa·lab modeli (26 Ara 09.36)",
+    "Nesine bülteni (26 Ara 11.31)",
+    "iddaa·lab modeli (26 Ara 11.31)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner ve kart: arşivde yeterli maç yok",
     "Dış görüş: Football Analytics",
@@ -2604,7 +2604,7 @@
      "anlam": "maçta en fazla 3 gol olursa",
      "o": 1.17,
      "pm": 71.0,
-     "pl": 72.4,
+     "pl": 72.5,
      "pr": 70,
      "mbs": 1,
      "dn": false,
@@ -2624,7 +2624,7 @@
    "mbs": 1,
    "p": "ÇŞ 1-2",
    "o": "1,15",
-   "pm": 72.9,
+   "pm": 73.0,
    "pl": 63.0,
    "pf": null,
    "px": null,
@@ -2636,12 +2636,12 @@
    "score": "",
    "alt": [
     "3,5 Alt 1,26 (%67)",
-    "ÇŞ X-2 1,43 (%64)",
+    "ÇŞ X-2 1,42 (%64)",
     "ÇŞ 1-X 1,20 (%64)"
    ],
    "why": [
     "Seçim: maç berabere bitmezse tutar, aksi halde yatar.",
-    "Piyasa: Nesine oranı 1,15 → pay ayıklanınca %72,9.",
+    "Piyasa: Nesine oranı 1,15 → pay ayıklanınca %73,0.",
     "Son maçlarda bu seçim: Tottenham 14/20 tutardı, Bournemouth 18/20 tutardı.",
     "iddaa·lab modeli: beklenen gol 1,38 – 1,38, bu seçim %63,0.",
     "En olası skorlar (model): 1-1 (%12), 1-0 (%9), 0-1 (%9), 2-1 (%8).",
@@ -2654,11 +2654,11 @@
     "Dış görüş: Football Analytics %73,2.",
     "Risk: Seçimin yatma ihtimali %33. Piyasa ile model arasında 10 puan fark var.",
     "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
-    "Güven: (%72,9 piyasa + %63,0 model) / 2 → %67."
+    "Güven: (%73,0 piyasa + %63,0 model) / 2 → %67."
    ],
    "src": [
-    "Nesine bülteni (26 Ara 09.36)",
-    "iddaa·lab modeli (26 Ara 09.36)",
+    "Nesine bülteni (26 Ara 11.31)",
+    "iddaa·lab modeli (26 Ara 11.31)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner ve kart: arşivde yeterli maç yok",
     "Dış görüş: Football Analytics",
@@ -2769,7 +2769,7 @@
      "p": "ÇŞ 1-2",
      "anlam": "maç berabere bitmezse",
      "o": 1.15,
-     "pm": 72.9,
+     "pm": 73.0,
      "pl": 63.0,
      "pr": 67,
      "mbs": 1,
@@ -2800,8 +2800,8 @@
      "pa": 60.5,
      "p": "ÇŞ X-2",
      "anlam": "ev sahibi kazanmazsa",
-     "o": 1.43,
-     "pm": 57.7,
+     "o": 1.42,
+     "pm": 58.0,
      "pl": 74.1,
      "pr": 64,
      "mbs": 1,
@@ -2817,7 +2817,7 @@
      "p": "ÇŞ 1-X",
      "anlam": "deplasman kazanmazsa",
      "o": 1.2,
-     "pm": 69.4,
+     "pm": 69.1,
      "pl": 63.0,
      "pr": 64,
      "mbs": 1,
@@ -2849,8 +2849,8 @@
    "res": "pending",
    "score": "",
    "alt": [
-    "ÇŞ X-2 1,37 (%65)",
-    "ÇŞ 1-X 1,25 (%64)",
+    "ÇŞ X-2 1,40 (%65)",
+    "ÇŞ 1-X 1,23 (%64)",
     "ÇŞ 1-2 1,14 (%63)"
    ],
    "why": [
@@ -2870,8 +2870,8 @@
     "Güven: (%65,9 piyasa + %69,8 model) / 2, geçmiş maçlar ve dış görüşler daha düşük olduğu için aşağı çekildi → %66."
    ],
    "src": [
-    "Nesine bülteni (26 Ara 09.36)",
-    "iddaa·lab modeli (26 Ara 09.36)",
+    "Nesine bülteni (26 Ara 11.31)",
+    "iddaa·lab modeli (26 Ara 11.31)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner ve kart: arşivde yeterli maç yok",
     "Kadro: otomatik kontrol edilmedi"
@@ -2992,8 +2992,8 @@
      "pa": 63.8,
      "p": "ÇŞ X-2",
      "anlam": "ev sahibi kazanmazsa",
-     "o": 1.37,
-     "pm": 60.2,
+     "o": 1.4,
+     "pm": 59.2,
      "pl": 74.6,
      "pr": 65,
      "mbs": 2,
@@ -3006,8 +3006,8 @@
      "pa": 60.7,
      "p": "ÇŞ 1-X",
      "anlam": "deplasman kazanmazsa",
-     "o": 1.25,
-     "pm": 66.3,
+     "o": 1.23,
+     "pm": 67.2,
      "pl": 71.1,
      "pr": 64,
      "mbs": 2,
@@ -3021,7 +3021,7 @@
      "p": "ÇŞ 1-2",
      "anlam": "maç berabere bitmezse",
      "o": 1.14,
-     "pm": 73.4,
+     "pm": 73.6,
      "pl": 54.3,
      "pr": 63,
      "mbs": 2,
@@ -3040,7 +3040,7 @@
    "mbs": 2,
    "p": "ÇŞ 1-2",
    "o": "1,13",
-   "pm": 74.1,
+   "pm": 74.2,
    "pl": 58.2,
    "pf": null,
    "px": null,
@@ -3051,13 +3051,13 @@
    "res": "pending",
    "score": "",
    "alt": [
-    "ÇŞ 1-X 1,34 (%63)",
-    "ÇŞ X-2 1,29 (%62)",
+    "ÇŞ 1-X 1,32 (%64)",
+    "ÇŞ X-2 1,31 (%62)",
     "3,5 Alt 1,39 (%61)"
    ],
    "why": [
     "Seçim: maç berabere bitmezse tutar, aksi halde yatar.",
-    "Piyasa: Nesine oranı 1,13 → pay ayıklanınca %74,1.",
+    "Piyasa: Nesine oranı 1,13 → pay ayıklanınca %74,2.",
     "Son maçlarda bu seçim: Falkirk 14/20 tutardı, Dundee Utd 15/19 tutardı.",
     "iddaa·lab modeli: beklenen gol 1,62 – 1,45, bu seçim %58,2.",
     "En olası skorlar (model): 1-1 (%11), 2-1 (%9), 1-2 (%8), 1-0 (%8).",
@@ -3068,11 +3068,11 @@
     "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %75,8.",
     "Risk: Seçimin yatma ihtimali %34. Piyasa ile model arasında 16 puan fark var.",
     "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
-    "Güven: (%74,1 piyasa + %58,2 model) / 2 → %66."
+    "Güven: (%74,2 piyasa + %58,2 model) / 2 → %66."
    ],
    "src": [
-    "Nesine bülteni (26 Ara 09.36)",
-    "iddaa·lab modeli (26 Ara 09.36)",
+    "Nesine bülteni (26 Ara 11.31)",
+    "iddaa·lab modeli (26 Ara 11.31)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner ve kart: arşivde yeterli maç yok",
     "Kadro: otomatik kontrol edilmedi"
@@ -3180,7 +3180,7 @@
      "p": "ÇŞ 1-2",
      "anlam": "maç berabere bitmezse",
      "o": 1.13,
-     "pm": 74.1,
+     "pm": 74.2,
      "pl": 58.2,
      "pr": 66,
      "mbs": 2,
@@ -3193,10 +3193,10 @@
      "pa": 69.4,
      "p": "ÇŞ 1-X",
      "anlam": "deplasman kazanmazsa",
-     "o": 1.34,
-     "pm": 61.8,
+     "o": 1.32,
+     "pm": 62.6,
      "pl": 66.1,
-     "pr": 63,
+     "pr": 64,
      "mbs": 2,
      "dn": false,
      "tut": 0.6666666666666666
@@ -3207,8 +3207,8 @@
      "pa": 54.8,
      "p": "ÇŞ X-2",
      "anlam": "ev sahibi kazanmazsa",
-     "o": 1.29,
-     "pm": 64.1,
+     "o": 1.31,
+     "pm": 63.1,
      "pl": 75.7,
      "pr": 62,
      "mbs": 2,
@@ -3243,7 +3243,7 @@
    "mbs": 1,
    "p": "ÇŞ 1-2",
    "o": "1,17",
-   "pm": 71.6,
+   "pm": 71.1,
    "pl": 61.5,
    "pf": null,
    "px": null,
@@ -3254,13 +3254,13 @@
    "res": "pending",
    "score": "",
    "alt": [
-    "ÇŞ 1-X 1,27 (%65)",
-    "ÇŞ X-2 1,31 (%64)",
-    "3,5 Alt 1,14 (%73)"
+    "ÇŞ 1-X 1,28 (%65)",
+    "ÇŞ X-2 1,29 (%64)",
+    "3,5 Alt 1,13 (%73)"
    ],
    "why": [
     "Seçim: maç berabere bitmezse tutar, aksi halde yatar.",
-    "Piyasa: Nesine oranı 1,17 → pay ayıklanınca %71,6.",
+    "Piyasa: Nesine oranı 1,17 → pay ayıklanınca %71,1.",
     "Son maçlarda bu seçim: Preston 14/20 tutardı, Derby County 14/20 tutardı.",
     "iddaa·lab modeli: beklenen gol 1,26 – 1,17, bu seçim %61,5.",
     "En olası skorlar (model): 1-1 (%13), 1-0 (%11), 0-1 (%10), 0-0 (%9).",
@@ -3273,11 +3273,11 @@
     "Dış görüş: Football Analytics %75,0.",
     "Risk: Seçimin yatma ihtimali %34. Piyasa ile model arasında 10 puan fark var.",
     "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
-    "Güven: (%71,6 piyasa + %61,5 model) / 2 → %66."
+    "Güven: (%71,1 piyasa + %61,5 model) / 2 → %66."
    ],
    "src": [
-    "Nesine bülteni (26 Ara 09.36)",
-    "iddaa·lab modeli (26 Ara 09.36)",
+    "Nesine bülteni (26 Ara 11.31)",
+    "iddaa·lab modeli (26 Ara 11.31)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner ve kart: arşivde yeterli maç yok",
     "Dış görüş: Football Analytics",
@@ -3388,7 +3388,7 @@
      "p": "ÇŞ 1-2",
      "anlam": "maç berabere bitmezse",
      "o": 1.17,
-     "pm": 71.6,
+     "pm": 71.1,
      "pl": 61.5,
      "pr": 66,
      "mbs": 1,
@@ -3403,9 +3403,9 @@
      "pa": 65.8,
      "p": "ÇŞ 1-X",
      "anlam": "deplasman kazanmazsa",
-     "o": 1.27,
-     "pm": 65.3,
-     "pl": 66.4,
+     "o": 1.28,
+     "pm": 65.0,
+     "pl": 66.3,
      "pr": 65,
      "mbs": 1,
      "dn": false,
@@ -3419,8 +3419,8 @@
      "pa": 61.0,
      "p": "ÇŞ X-2",
      "anlam": "ev sahibi kazanmazsa",
-     "o": 1.31,
-     "pm": 63.1,
+     "o": 1.29,
+     "pm": 63.9,
      "pl": 72.1,
      "pr": 64,
      "mbs": 1,
@@ -3435,8 +3435,8 @@
      "pa": 75.3,
      "p": "3,5 Alt",
      "anlam": "maçta en fazla 3 gol olursa",
-     "o": 1.14,
-     "pm": 72.9,
+     "o": 1.13,
+     "pm": 73.5,
      "pl": 77.2,
      "pr": 73,
      "mbs": 1,
@@ -4053,7 +4053,7 @@
     "Football Analytics"
    ],
    "bek": [
-    1.2,
+    1.19,
     1.45
    ],
    "t": "18:00",
@@ -4274,8 +4274,8 @@
  ],
  "tarama": {
   "futbol": 29,
-  "bulten": 227,
-  "basket": 34,
+  "bulten": 225,
+  "basket": 29,
   "gecmis": 29,
   "model": 29,
   "dis": {
