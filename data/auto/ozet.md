@@ -59,6 +59,10 @@ g3409859 | 18:00 KRC Genk – Lommel SK | Belçika Pro Lig | Dep 1,5 Üst 3,06 |
 g3409858 | 20:30 KAA Gent – Antwerp | Belçika Pro Lig | İY 1,5 Üst 2,18 | piyasa 38.2 model 35.9 geçmiş 34.6 · Avrupa piyasası 37.9 → %36 (başa baş %45,9) | alt: 3,5 Üst 2,42 (%31); İY Korner 5,5 Üst 2,37 (%33); Korner 10,5 Üst 2,00 (%39); Korner 9,5 Üst 1,59 (%49)
   birleşik: gol 2,7 (1,5Ü %76, 2,5Ü %51, 3,5Ü %29)
 
+## Yedek: Genel Kupon (yalnızca bu türün kuponuna girer)
+g3407166 | 20:45 Kilmarnock – Rangers | İskoçya Premiership | İY 1,5 Üst 1,83 | piyasa 45.5 model 44.2 geçmiş 39.4 · Avrupa piyasası 45.5 → %43 (başa baş %54,6) | alt: 3,5 Üst 1,89 (%41); İY 2,5 Üst 4,00 (%19); 4,5 Üst 3,17 (%23)
+  birleşik: gol 3,0 (1,5Ü %80, 2,5Ü %58, 3,5Ü %36) | korner 11,0 (7,5Ü %83, 8,5Ü %75, 9,5Ü %64, 10,5Ü %53) | sari 4,0 (3,5Ü %56, 4,5Ü %36)
+
 ## Bu sabahki kaynaklar
 Geldi: nesine_skor (0), nesine_bulten (257), iddaa_lab (163), arsiv (1154), iddaa_gecmis (9), football_analytics (4), odds_api (16), sportmonks (507), openligadb (144), sportmonks_oran (4), canli_oneri (15)
 Gelmedi: clubelo (URLError), api_football (anahtar geçersiz)
