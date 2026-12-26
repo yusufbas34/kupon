@@ -379,16 +379,16 @@
  },
  "kupon_7gun": {
   "Futbol": {
-   "n": 24,
-   "tutan": 12,
-   "beklenen": 12.8,
-   "donus": 14.43
+   "n": 19,
+   "tutan": 9,
+   "beklenen": 10.1,
+   "donus": 10.7
   },
   "Basket": {
-   "n": 5,
-   "tutan": 2,
-   "beklenen": 3.2,
-   "donus": 2.51
+   "n": 4,
+   "tutan": 1,
+   "beklenen": 2.5,
+   "donus": 1.25
   }
  },
  "olcum": {
@@ -412,6 +412,6 @@
   "pay": 0.1026
  },
  "pay": {
-  "n": 47
+  "n": 49
  }
 }
