@@ -478,6 +478,27 @@
    "pr": 31,
    "res": "lost",
    "score": "İY 0-0, MS 0-0"
+  },
+  "3407307|Korner 7,5 Üst": {
+   "m": "Hull City – Liverpool",
+   "p": "Korner 7,5 Üst",
+   "pr": 80,
+   "res": "won",
+   "score": "İY 0-1, MS 1-1, İY korner 1-7"
+  },
+  "3407307|Korner 10,5 Üst": {
+   "m": "Hull City – Liverpool",
+   "p": "Korner 10,5 Üst",
+   "pr": 49,
+   "res": "lost",
+   "score": "İY 0-1, MS 1-1, İY korner 1-7"
+  },
+  "3407307|Kaleci kurtarışı: Konstantinos Tzolakis 5+": {
+   "m": "Hull City – Liverpool",
+   "p": "Kaleci kurtarışı: Konstantinos Tzolakis 5+",
+   "pr": 40,
+   "res": "elle",
+   "score": "İY 0-1, MS 1-1"
   }
  }
 }

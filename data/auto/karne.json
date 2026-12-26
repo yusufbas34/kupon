@@ -41,10 +41,10 @@
  },
  "secim": {
   "Futbol": {
-   "n": 11,
-   "tutan": 8,
-   "beklenen": 7.9,
-   "donus": 8.68
+   "n": 13,
+   "tutan": 9,
+   "beklenen": 9.2,
+   "donus": 9.8
   },
   "Basket": {
    "n": 1,
@@ -79,10 +79,10 @@
    "donus": 2.18
   },
   "İngiltere Premier Lig": {
-   "n": 4,
-   "tutan": 3,
-   "beklenen": 3.1,
-   "donus": 3.28
+   "n": 6,
+   "tutan": 4,
+   "beklenen": 4.4,
+   "donus": 4.4
   },
   "İngiltere Championship": {
    "n": 1,
@@ -111,10 +111,10 @@
    "donus": 2.18
   },
   "Korner": {
-   "n": 2,
-   "tutan": 2,
-   "beklenen": 1.6,
-   "donus": 2.22
+   "n": 4,
+   "tutan": 3,
+   "beklenen": 2.9,
+   "donus": 3.34
   },
   "Maç sonucu": {
    "n": 1,
@@ -131,24 +131,24 @@
    "donus": 6.43
   },
   "1,10–1,19": {
-   "n": 2,
-   "tutan": 2,
-   "beklenen": 1.5,
-   "donus": 2.25
+   "n": 3,
+   "tutan": 3,
+   "beklenen": 2.3,
+   "donus": 3.37
   },
   "1,30 ve üstü": {
-   "n": 1,
+   "n": 2,
    "tutan": 0,
-   "beklenen": 0.3,
+   "beklenen": 0.8,
    "donus": 0.0
   }
  },
  "model": {
   "Model yok": {
-   "n": 4,
-   "tutan": 4,
-   "beklenen": 3.0,
-   "donus": 4.37
+   "n": 6,
+   "tutan": 5,
+   "beklenen": 4.3,
+   "donus": 5.49
   },
   "Model görüşü var": {
    "n": 7,
@@ -158,17 +158,17 @@
   }
  },
  "olcum": {
-  "n": 11,
-  "brier": 0.1572,
-  "temel": 0.1983,
-  "kapanis_n": 7,
+  "n": 13,
+  "brier": 0.1546,
+  "temel": 0.213,
+  "kapanis_n": 8,
   "dusen": 2,
-  "kapanis_ort": 0.54,
+  "kapanis_ort": 0.47,
   "aralik": [
-   43.4,
-   90.3
+   42.4,
+   87.3
   ],
-  "beklenen": 71.7
+  "beklenen": 70.6
  },
  "yaris": {
   "n": 7,
