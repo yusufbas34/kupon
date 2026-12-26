@@ -5,36 +5,5 @@
   "beklenen": 0.0,
   "donus": 0
  },
- "liste": [
-  {
-   "g": "2026-12-26",
-   "z": 1798293944604,
-   "kod": 3499423,
-   "br": 72221516,
-   "m": "Aston Villa – Leeds United",
-   "l": "İngiltere Premier Lig",
-   "p": "KG Yok",
-   "o": 1.11,
-   "pr": 71,
-   "dk": 77,
-   "sk": "2-0",
-   "res": "pending",
-   "score": ""
-  },
-  {
-   "g": "2026-12-26",
-   "z": 1798293944604,
-   "kod": 3499367,
-   "br": 72340216,
-   "m": "Sheffield United – Middlesbrough",
-   "l": "İngiltere Championship",
-   "p": "Dep 0,5 Alt",
-   "o": 1.16,
-   "pr": 68,
-   "dk": 78,
-   "sk": "1-0",
-   "res": "pending",
-   "score": ""
-  }
- ]
+ "liste": []
 }
