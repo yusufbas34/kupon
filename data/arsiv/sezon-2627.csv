@@ -27,6 +27,7 @@ tarih,kod,lig,ev,dep,iy_ev,iy_dep,ms_ev,ms_dep,hakem,goller,ist
 2026-08-08,D2|2026-08-08|VfL Wolfsburg|1. FC Kaiserslautern,Almanya Bundesliga 2,VfL Wolfsburg,1. FC Kaiserslautern,0,0,0,0,,,
 2026-08-08,SC0|2026-08-08|Dundee|Aberdeen,İskoçya Premiership,Dundee,Aberdeen,1,0,2,0,,,1:5/4 3:1/3 201:2/2
 2026-08-08,SC0|2026-08-08|St. Mirren|St. Johnstone,İskoçya Premiership,St. Mirren,St. Johnstone,0,0,1,0,,,1:5/2 3:2/1 201:3/0
+2026-08-08,i|2026-08-08|St. Truidense|Lommel SK,Belçika Pro Lig,St. Truidense,Lommel SK,0,1,1,1,,,
 2026-08-08,i|2026-08-08|Standard Liege|Cercle Brugge,Belçika Pro Lig,Standard Liege,Cercle Brugge,1,1,2,2,,,
 2026-08-08,i|2026-08-08|Westerlo|Union Saint Gilloise,Belçika Pro Lig,Westerlo,Union Saint Gilloise,1,1,1,5,,,
 2026-08-09,D2|2026-08-09|1. FC Nürnberg|Dynamo Dresden,Almanya Bundesliga 2,1. FC Nürnberg,Dynamo Dresden,2,0,3,0,,,
@@ -41,6 +42,8 @@ tarih,kod,lig,ev,dep,iy_ev,iy_dep,ms_ev,ms_dep,hakem,goller,ist
 2026-08-09,i|2026-08-09|Anderlecht|RAAL La Louviere,Belçika Pro Lig,Anderlecht,RAAL La Louviere,0,0,2,1,,,
 2026-08-09,i|2026-08-09|Antwerp|SK Beveren,Belçika Pro Lig,Antwerp,SK Beveren,0,1,2,1,,,
 2026-08-09,i|2026-08-09|Charleroi|O. H. Leuven,Belçika Pro Lig,Charleroi,O. H. Leuven,1,1,3,1,,,
+2026-08-09,i|2026-08-09|KAA Gent|Mechelen,Belçika Pro Lig,KAA Gent,Mechelen,2,0,2,0,,,
+2026-08-09,i|2026-08-09|Zulte Waregem|KRC Genk,Belçika Pro Lig,Zulte Waregem,KRC Genk,0,1,2,1,,,
 2026-08-10,DK|2026-08-10|Silkeborg IF|Odense BK,Danimarka Süper Lig,Silkeborg IF,Odense BK,0,0,1,0,,,1:6/3 3:1/3 201:3/2
 2026-08-14,D2|2026-08-14|Eintracht Braunschweig|VfL Bochum,Almanya Bundesliga 2,Eintracht Braunschweig,VfL Bochum,0,1,0,1,,,
 2026-08-14,D2|2026-08-14|Holstein Kiel|FC St. Pauli,Almanya Bundesliga 2,Holstein Kiel,FC St. Pauli,0,2,2,2,,,
@@ -53,6 +56,7 @@ tarih,kod,lig,ev,dep,iy_ev,iy_dep,ms_ev,ms_dep,hakem,goller,ist
 2026-08-15,i|2026-08-15|KRC Genk|Westerlo,Belçika Pro Lig,KRC Genk,Westerlo,2,2,3,2,,,
 2026-08-15,i|2026-08-15|Kortrijk|Antwerp,Belçika Pro Lig,Kortrijk,Antwerp,0,1,0,3,,,
 2026-08-15,i|2026-08-15|O. H. Leuven|Club Brugge,Belçika Pro Lig,O. H. Leuven,Club Brugge,0,1,0,3,,,
+2026-08-15,i|2026-08-15|Union Saint Gilloise|Zulte Waregem,Belçika Pro Lig,Union Saint Gilloise,Zulte Waregem,0,0,0,0,,,
 2026-08-16,D2|2026-08-16|DSC Arminia Bielefeld|Energie Cottbus,Almanya Bundesliga 2,DSC Arminia Bielefeld,Energie Cottbus,2,0,3,0,,,
 2026-08-16,D2|2026-08-16|Dynamo Dresden|SV Darmstadt 98,Almanya Bundesliga 2,Dynamo Dresden,SV Darmstadt 98,1,0,1,0,,,
 2026-08-16,D2|2026-08-16|Hannover 96|VfL Wolfsburg,Almanya Bundesliga 2,Hannover 96,VfL Wolfsburg,0,0,0,1,,,
@@ -65,14 +69,15 @@ tarih,kod,lig,ev,dep,iy_ev,iy_dep,ms_ev,ms_dep,hakem,goller,ist
 2026-08-16,i|2026-08-16|RAAL La Louviere|KAA Gent,Belçika Pro Lig,RAAL La Louviere,KAA Gent,1,1,1,2,,,
 2026-08-16,i|2026-08-16|SK Beveren|Anderlecht,Belçika Pro Lig,SK Beveren,Anderlecht,1,0,1,0,,,
 2026-08-17,DK|2026-08-17|Brøndby IF|Sønderjyske Fodbold,Danimarka Süper Lig,Brøndby IF,Sønderjyske Fodbold,3,0,3,2,,,1:10/1 3:2/4 201:8/0
-2026-08-21,E0|2026-08-21|Arsenal|Coventry City,İngiltere Premier Lig,Arsenal,Coventry City,2,0,3,0,,,1:8/2 3:1/1 201:5/1
+2026-08-21,E0|2026-08-21|Arsenal|Coventry City,İngiltere Premier Lig,Arsenal,Coventry,2,0,3,0,,,1:8/2 3:1/1 201:5/1
 2026-08-21,i|2026-08-21|Standard Liege|RAAL La Louviere,Belçika Pro Lig,Standard Liege,RAAL La Louviere,0,0,2,0,,,
 2026-08-22,E0|2026-08-22|Brentford|Tottenham Hotspur,İngiltere Premier Lig,Brentford,Tottenham,2,0,3,0,,,1:7/3 3:1/1 201:2/0
 2026-08-22,E0|2026-08-22|Everton|Crystal Palace,İngiltere Premier Lig,Everton,Crystal Palace,1,0,2,0,,,1:4/0 3:0/1 201:2/0
-2026-08-22,E0|2026-08-22|Hull City|Manchester United,İngiltere Premier Lig,Hull City,Manchester United,2,0,2,0,,,1:1/6 3:2/1 201:1/1
+2026-08-22,E0|2026-08-22|Hull City|Manchester United,İngiltere Premier Lig,Hull City,Man. Utd,2,0,2,0,,,1:1/6 3:2/1 201:1/1
 2026-08-22,E0|2026-08-22|Ipswich Town|Sunderland,İngiltere Premier Lig,Ipswich Town,Sunderland,1,1,2,1,,,1:3/5 3:0/3 201:0/4
-2026-08-22,E0|2026-08-22|Nottingham Forest|Leeds United,İngiltere Premier Lig,Nottingham Forest,Leeds Utd,0,0,0,1,,,1:3/2 3:2/1 201:1/1
+2026-08-22,E0|2026-08-22|Nottingham Forest|Leeds United,İngiltere Premier Lig,Nottingham F.,Leeds Utd,0,0,0,1,,,1:3/2 3:2/1 201:1/1
 2026-08-22,SC0|2026-08-22|Dundee United|Dundee,İskoçya Premiership,Dundee Utd,Dundee,0,1,0,2,,,1:6/6 3:4/3 201:2/3
+2026-08-22,i|2026-08-22|Antwerp|KRC Genk,Belçika Pro Lig,Antwerp,KRC Genk,1,1,4,4,,,
 2026-08-22,i|2026-08-22|Charleroi|Mechelen,Belçika Pro Lig,Charleroi,Mechelen,1,0,2,0,,,
 2026-08-22,i|2026-08-22|Zulte Waregem|SK Beveren,Belçika Pro Lig,Zulte Waregem,SK Beveren,2,0,4,0,,,
 2026-08-23,DK|2026-08-23|AGF|Odense BK,Danimarka Süper Lig,AGF,Odense BK,1,2,2,2,,,1:15/0 3:0/6 201:5/0
@@ -104,8 +109,8 @@ tarih,kod,lig,ev,dep,iy_ev,iy_dep,ms_ev,ms_dep,hakem,goller,ist
 2026-08-29,D2|2026-08-29|Energie Cottbus|SpVgg Greuther Fürth,Almanya Bundesliga 2,Energie Cottbus,SpVgg Greuther Fürth,1,1,3,4,,,
 2026-08-29,D2|2026-08-29|Karlsruher SC|VfL Wolfsburg,Almanya Bundesliga 2,Karlsruher SC,VfL Wolfsburg,2,3,2,5,,,
 2026-08-29,E0|2026-08-29|AFC Bournemouth|Everton,İngiltere Premier Lig,Bournemouth,Everton,1,0,1,1,,,1:10/7 3:3/2 201:3/4
-2026-08-29,E0|2026-08-29|Coventry City|Hull City,İngiltere Premier Lig,Coventry City,Hull City,0,0,0,1,,,1:6/2 3:1/4 201:2/2
-2026-08-29,E0|2026-08-29|Liverpool|Nottingham Forest,İngiltere Premier Lig,Liverpool,Nottingham Forest,0,1,2,2,,,1:3/5 3:4/2 201:2/4
+2026-08-29,E0|2026-08-29|Coventry City|Hull City,İngiltere Premier Lig,Coventry,Hull City,0,0,0,1,,,1:6/2 3:1/4 201:2/2
+2026-08-29,E0|2026-08-29|Liverpool|Nottingham Forest,İngiltere Premier Lig,Liverpool,Nottingham F.,0,1,2,2,,,1:3/5 3:4/2 201:2/4
 2026-08-29,E0|2026-08-29|Tottenham Hotspur|Newcastle United,İngiltere Premier Lig,Tottenham,Newcastle Utd,0,0,0,2,,,1:9/7 3:1/2 201:6/5
 2026-08-29,SC0|2026-08-29|Celtic|Falkirk,İskoçya Premiership,Celtic,Falkirk,2,0,2,1,,,1:6/3 3:1/4 201:3/2
 2026-08-29,SC0|2026-08-29|Hearts|St. Johnstone,İskoçya Premiership,Hearts,St. Johnstone,2,0,2,1,,,1:8/4 3:0/0 201:6/2
@@ -125,12 +130,14 @@ tarih,kod,lig,ev,dep,iy_ev,iy_dep,ms_ev,ms_dep,hakem,goller,ist
 2026-08-30,DK|2026-08-30|Silkeborg IF|FC Midtjylland,Danimarka Süper Lig,Silkeborg IF,FC Midtjylland,1,0,1,1,,,1:4/7 3:0/0 201:1/5
 2026-08-30,E0|2026-08-30|Chelsea|Brighton & Hove Albion,İngiltere Premier Lig,Chelsea,Brighton,3,1,4,3,,,1:4/7 3:1/3 201:2/4
 2026-08-30,E0|2026-08-30|Leeds United|Brentford,İngiltere Premier Lig,Leeds Utd,Brentford,0,1,1,1,,,1:5/6 3:0/4 201:0/4
-2026-08-30,E0|2026-08-30|Manchester United|Ipswich Town,İngiltere Premier Lig,Manchester United,Ipswich Town,1,1,5,2,,,1:8/4 3:1/3 201:4/2
+2026-08-30,E0|2026-08-30|Manchester United|Ipswich Town,İngiltere Premier Lig,Man. Utd,Ipswich Town,1,1,5,2,,,1:8/4 3:1/3 201:4/2
 2026-08-30,E0|2026-08-30|Sunderland|Fulham,İngiltere Premier Lig,Sunderland,Fulham,0,0,1,0,,,1:3/4 3:0/2 201:3/1
 2026-08-30,SC0|2026-08-30|Aberdeen|Rangers,İskoçya Premiership,Aberdeen,Rangers,0,0,0,1,,,1:6/6 3:6/3 201:2/3
 2026-08-30,SC0|2026-08-30|Dundee|Hibernian,İskoçya Premiership,Dundee,Hibernian,0,1,1,2,,,1:3/5 3:1/1 201:0/3
 2026-08-30,SC0|2026-08-30|St. Mirren|Motherwell,İskoçya Premiership,St. Mirren,Motherwell,3,2,3,3,,,1:7/7 3:2/2 201:4/3
+2026-08-30,i|2026-08-30|Antwerp|St. Truidense,Belçika Pro Lig,Antwerp,St. Truidense,0,1,1,4,,,
 2026-08-30,i|2026-08-30|KAA Gent|Club Brugge,Belçika Pro Lig,KAA Gent,Club Brugge,1,1,2,1,,,
+2026-08-30,i|2026-08-30|Union Saint Gilloise|Anderlecht,Belçika Pro Lig,Union Saint Gilloise,Anderlecht,2,0,3,0,,,
 2026-08-30,i|2026-08-30|Westerlo|Zulte Waregem,Belçika Pro Lig,Westerlo,Zulte Waregem,1,1,2,2,,,
 2026-08-31,DK|2026-08-31|FC København|Sønderjyske Fodbold,Danimarka Süper Lig,FC København,Sønderjyske Fodbold,2,1,3,1,,,1:7/3 3:1/1 201:6/0
 2026-08-31,E0|2026-08-31|Aston Villa|Arsenal,İngiltere Premier Lig,Aston Villa,Arsenal,0,0,0,1,,,1:2/4 3:3/1 201:1/3
@@ -140,11 +147,11 @@ tarih,kod,lig,ev,dep,iy_ev,iy_dep,ms_ev,ms_dep,hakem,goller,ist
 2026-09-02,SC0|2026-09-02|Falkirk|Rangers,İskoçya Premiership,Falkirk,Rangers,1,1,1,2,,,1:5/6 3:2/1 201:3/2
 2026-09-02,SC0|2026-09-02|Kilmarnock|St. Mirren,İskoçya Premiership,Kilmarnock,St. Mirren,0,1,0,1,,,1:7/3 3:2/2 201:3/2
 2026-09-02,SC0|2026-09-02|Motherwell|Dundee United,İskoçya Premiership,Motherwell,Dundee Utd,1,0,3,0,,,1:9/3 3:1/0 201:6/0
-2026-09-02,i|2026-09-02|St. Truidense|U. S. Gilloise,Belçika Pro Lig,St. Truidense,U. S. Gilloise,0,1,0,3,,,
+2026-09-02,i|2026-09-02|St. Truidense|Union Saint Gilloise,Belçika Pro Lig,St. Truidense,Union Saint Gilloise,0,1,0,3,,,
 2026-09-03,DK|2026-09-03|FC København|Nordsjælland,Danimarka Süper Lig,FC København,Nordsjælland,2,0,2,0,,,1:2/0 3:3/2 201:1/0
 2026-09-03,SC0|2026-09-03|Hibernian|Hearts,İskoçya Premiership,Hibernian,Hearts,0,2,1,3,,,1:7/8 3:3/0 201:1/5
 2026-09-03,i|2026-09-03|Anderlecht|Kortrijk,Belçika Pro Lig,Anderlecht,Kortrijk,1,0,1,0,,,
-2026-09-03,i|2026-09-03|KAA Gent|O. H. Leuven,Belçika Pro Lig,KAA Gent,O. H. Leuven,0,0,1,0,,,
+2026-09-03,i|2026-09-03|KAA Gent|O.H. Leuven,Belçika Pro Lig,KAA Gent,O.H. Leuven,0,0,1,0,,,
 2026-09-04,D1|2026-09-04|VfB Stuttgart|FC Köln,Almanya Bundesliga,VfB Stuttgart,FC Köln,1,0,4,1,,,1:10/8 3:1/3 201:5/3
 2026-09-04,D2|2026-09-04|DSC Arminia Bielefeld|FC St. Pauli,Almanya Bundesliga 2,DSC Arminia Bielefeld,FC St. Pauli,1,1,2,2,,,
 2026-09-04,D2|2026-09-04|Hannover 96|Karlsruher SC,Almanya Bundesliga 2,Hannover 96,Karlsruher SC,2,1,2,2,,,
@@ -166,9 +173,9 @@ tarih,kod,lig,ev,dep,iy_ev,iy_dep,ms_ev,ms_dep,hakem,goller,ist
 2026-09-05,E0|2026-09-05|Brighton & Hove Albion|Leeds United,İngiltere Premier Lig,Brighton,Leeds Utd,0,1,1,1,,,1:7/6 3:3/3 201:2/4
 2026-09-05,E0|2026-09-05|Fulham|Crystal Palace,İngiltere Premier Lig,Fulham,Crystal Palace,2,1,2,3,,,1:7/1 3:0/0 201:2/1
 2026-09-05,E0|2026-09-05|Hull City|Aston Villa,İngiltere Premier Lig,Hull City,Aston Villa,0,0,0,0,,,1:3/4 3:2/0 201:2/3
-2026-09-05,E0|2026-09-05|Manchester City|Coventry City,İngiltere Premier Lig,Manchester City,Coventry City,1,0,1,0,,,1:4/5 3:1/2 201:4/2
+2026-09-05,E0|2026-09-05|Manchester City|Coventry City,İngiltere Premier Lig,Manchester City,Coventry,1,0,1,0,,,1:4/5 3:1/2 201:4/2
 2026-09-05,E0|2026-09-05|Newcastle United|AFC Bournemouth,İngiltere Premier Lig,Newcastle Utd,Bournemouth,1,2,2,2,,,1:4/3 3:2/3 201:2/2
-2026-09-05,E0|2026-09-05|Nottingham Forest|Tottenham Hotspur,İngiltere Premier Lig,Nottingham Forest,Tottenham,0,0,0,0,,,1:2/10 3:2/2 201:2/5
+2026-09-05,E0|2026-09-05|Nottingham Forest|Tottenham Hotspur,İngiltere Premier Lig,Nottingham F.,Tottenham,0,0,0,0,,,1:2/10 3:2/2 201:2/5
 2026-09-05,SC0|2026-09-05|Aberdeen|Kilmarnock,İskoçya Premiership,Aberdeen,Kilmarnock,0,0,0,0,,,1:6/7 3:5/3 201:3/2
 2026-09-05,SC0|2026-09-05|Dundee United|Falkirk,İskoçya Premiership,Dundee Utd,Falkirk,0,1,1,1,,,1:14/5 3:3/2 201:7/5
 2026-09-05,SC0|2026-09-05|Rangers|Motherwell,İskoçya Premiership,Rangers,Motherwell,1,0,1,0,,,1:7/5 3:0/0 201:3/3
@@ -186,8 +193,9 @@ tarih,kod,lig,ev,dep,iy_ev,iy_dep,ms_ev,ms_dep,hakem,goller,ist
 2026-09-06,DK|2026-09-06|Odense BK|FC København,Danimarka Süper Lig,Odense BK,FC København,0,2,0,5,,,1:6/2 3:2/2 201:1/1
 2026-09-06,DK|2026-09-06|Sønderjyske Fodbold|Horsens,Danimarka Süper Lig,Sønderjyske Fodbold,Horsens,1,2,2,5,,,1:1/1 3:3/3 201:1/0
 2026-09-06,E0|2026-09-06|Arsenal|Chelsea,İngiltere Premier Lig,Arsenal,Chelsea,1,1,2,1,,,1:5/3 3:2/4 201:2/0
-2026-09-06,E0|2026-09-06|Everton|Manchester United,İngiltere Premier Lig,Everton,Manchester United,0,0,2,2,,,1:4/3 3:3/3 201:0/2
+2026-09-06,E0|2026-09-06|Everton|Manchester United,İngiltere Premier Lig,Everton,Man. Utd,0,0,2,2,,,1:4/3 3:3/3 201:0/2
 2026-09-06,SC0|2026-09-06|Hearts|Dundee,İskoçya Premiership,Hearts,Dundee,0,1,2,1,,,1:14/2 3:2/3 201:9/2
+2026-09-06,i|2026-09-06|Anderlecht|KRC Genk,Belçika Pro Lig,Anderlecht,KRC Genk,0,0,0,0,,,
 2026-09-06,i|2026-09-06|Cercle Brugge|KAA Gent,Belçika Pro Lig,Cercle Brugge,KAA Gent,0,1,0,3,,,
 2026-09-06,i|2026-09-06|Kortrijk|Zulte Waregem,Belçika Pro Lig,Kortrijk,Zulte Waregem,0,0,0,2,,,
 2026-09-06,i|2026-09-06|SK Beveren|O. H. Leuven,Belçika Pro Lig,SK Beveren,O. H. Leuven,0,0,3,0,,,
@@ -198,6 +206,7 @@ tarih,kod,lig,ev,dep,iy_ev,iy_dep,ms_ev,ms_dep,hakem,goller,ist
 2026-09-11,D2|2026-09-11|1. FC Nürnberg|Hannover 96,Almanya Bundesliga 2,1. FC Nürnberg,Hannover 96,1,1,2,1,,,
 2026-09-11,D2|2026-09-11|SV Darmstadt 98|DSC Arminia Bielefeld,Almanya Bundesliga 2,SV Darmstadt 98,DSC Arminia Bielefeld,1,0,2,1,,,
 2026-09-11,DK|2026-09-11|FC København|Horsens,Danimarka Süper Lig,FC København,Horsens,1,0,2,0,,,1:7/4 3:1/3 201:4/3
+2026-09-11,i|2026-09-11|Mechelen|Anderlecht,Belçika Pro Lig,Mechelen,Anderlecht,0,1,0,1,,,
 2026-09-12,D1|2026-09-12|Borussia Dortmund|Paderborn,Almanya Bundesliga,Borussia Dortmund,Paderborn,1,0,3,0,,,1:7/3 3:1/1 201:2/2
 2026-09-12,D1|2026-09-12|FC Augsburg|Bayer 04 Leverkusen,Almanya Bundesliga,FC Augsburg,Bayer 04 Leverkusen,0,1,2,2,,,1:2/14 3:1/1 201:1/5
 2026-09-12,D1|2026-09-12|FC Köln|Werder Bremen,Almanya Bundesliga,FC Köln,Werder Bremen,1,0,1,1,,,1:8/5 3:2/1 201:4/3
@@ -209,7 +218,7 @@ tarih,kod,lig,ev,dep,iy_ev,iy_dep,ms_ev,ms_dep,hakem,goller,ist
 2026-09-12,D2|2026-09-12|FC St. Pauli|VfL Wolfsburg,Almanya Bundesliga 2,FC St. Pauli,VfL Wolfsburg,0,0,1,0,,,
 2026-09-12,D2|2026-09-12|VfL Bochum|SpVgg Greuther Fürth,Almanya Bundesliga 2,VfL Bochum,SpVgg Greuther Fürth,1,0,1,1,,,
 2026-09-12,E0|2026-09-12|AFC Bournemouth|Brentford,İngiltere Premier Lig,Bournemouth,Brentford,1,1,2,2,,,1:2/1 3:5/1 201:1/0
-2026-09-12,E0|2026-09-12|Aston Villa|Nottingham Forest,İngiltere Premier Lig,Aston Villa,Nottingham Forest,0,0,1,2,,,1:6/1 3:2/5 201:5/0
+2026-09-12,E0|2026-09-12|Aston Villa|Nottingham Forest,İngiltere Premier Lig,Aston Villa,Nottingham F.,0,0,1,2,,,1:6/1 3:2/5 201:5/0
 2026-09-12,E0|2026-09-12|Chelsea|Hull City,İngiltere Premier Lig,Chelsea,Hull City,1,2,2,2,,,1:10/4 3:1/5 201:6/2
 2026-09-12,E0|2026-09-12|Crystal Palace|Ipswich Town,İngiltere Premier Lig,Crystal Palace,Ipswich Town,1,2,2,3,,,1:6/3 3:1/3 201:5/0
 2026-09-12,E0|2026-09-12|Liverpool|Fulham,İngiltere Premier Lig,Liverpool,Fulham,0,0,0,0,,,1:5/8 3:0/1 201:3/3
@@ -217,7 +226,7 @@ tarih,kod,lig,ev,dep,iy_ev,iy_dep,ms_ev,ms_dep,hakem,goller,ist
 2026-09-12,E0|2026-09-12|Tottenham Hotspur|Everton,İngiltere Premier Lig,Tottenham,Everton,0,0,0,0,,,1:5/6 3:0/2 201:2/3
 2026-09-12,i|2026-09-12|O. H. Leuven|Cercle Brugge,Belçika Pro Lig,O. H. Leuven,Cercle Brugge,1,0,1,1,,,
 2026-09-12,i|2026-09-12|SK Beveren|St. Truidense,Belçika Pro Lig,SK Beveren,St. Truidense,0,0,2,0,,,
-2026-09-12,i|2026-09-12|U. S. Gilloise|Lommel SK,Belçika Pro Lig,U. S. Gilloise,Lommel SK,2,0,5,0,,,
+2026-09-12,i|2026-09-12|Union Saint Gilloise|Lommel SK,Belçika Pro Lig,Union Saint Gilloise,Lommel SK,2,0,5,0,,,
 2026-09-12,i|2026-09-12|Westerlo|Standard Liege,Belçika Pro Lig,Westerlo,Standard Liege,1,0,4,2,,,
 2026-09-13,D1|2026-09-13|Elversberg|FC Bayern München,Almanya Bundesliga,Elversberg,FC Bayern München,0,1,1,2,,,1:3/9 3:2/0 201:2/1
 2026-09-13,D1|2026-09-13|RB Leipzig|Hamburger SV,Almanya Bundesliga,RB Leipzig,Hamburger SV,2,0,5,0,,,1:7/7 3:1/2 201:3/4
@@ -228,9 +237,10 @@ tarih,kod,lig,ev,dep,iy_ev,iy_dep,ms_ev,ms_dep,hakem,goller,ist
 2026-09-13,DK|2026-09-13|Nordsjælland|AGF,Danimarka Süper Lig,Nordsjælland,AGF,0,0,2,0,,,1:2/4 3:2/2 201:1/3
 2026-09-13,DK|2026-09-13|Randers FC|Odense BK,Danimarka Süper Lig,Randers FC,Odense BK,0,1,1,2,,,1:3/11 3:3/1 201:3/6
 2026-09-13,DK|2026-09-13|Silkeborg IF|Viborg FF,Danimarka Süper Lig,Silkeborg IF,Viborg FF,1,0,1,1,,,1:4/6 3:1/1 201:1/3
-2026-09-13,E0|2026-09-13|Coventry City|Brighton & Hove Albion,İngiltere Premier Lig,Coventry City,Brighton,0,1,0,5,,,1:5/3 3:0/0 201:4/3
-2026-09-13,E0|2026-09-13|Manchester United|Manchester City,İngiltere Premier Lig,Manchester United,Manchester City,0,0,0,1,,,1:6/7 3:1/2 201:1/4
+2026-09-13,E0|2026-09-13|Coventry City|Brighton & Hove Albion,İngiltere Premier Lig,Coventry,Brighton,0,1,0,5,,,1:5/3 3:0/0 201:4/3
+2026-09-13,E0|2026-09-13|Manchester United|Manchester City,İngiltere Premier Lig,Man. Utd,Manchester City,0,0,0,1,,,1:6/7 3:1/2 201:1/4
 2026-09-13,i|2026-09-13|Club Brugge|Antwerp,Belçika Pro Lig,Club Brugge,Antwerp,1,1,3,1,,,
+2026-09-13,i|2026-09-13|KRC Genk|KAA Gent,Belçika Pro Lig,KRC Genk,KAA Gent,0,1,1,1,,,
 2026-09-13,i|2026-09-13|RAAL La Louviere|Kortrijk,Belçika Pro Lig,RAAL La Louviere,Kortrijk,2,0,3,0,,,
 2026-09-13,i|2026-09-13|Zulte Waregem|Charleroi,Belçika Pro Lig,Zulte Waregem,Charleroi,0,1,0,1,,,
 2026-09-14,DK|2026-09-14|FC Midtjylland|Brøndby IF,Danimarka Süper Lig,FC Midtjylland,Brøndby IF,2,0,4,1,,,1:6/2 3:1/4 201:2/0
@@ -257,14 +267,16 @@ tarih,kod,lig,ev,dep,iy_ev,iy_dep,ms_ev,ms_dep,hakem,goller,ist
 2026-09-19,E0|2026-09-19|Brighton & Hove Albion|Arsenal,İngiltere Premier Lig,Brighton,Arsenal,2,0,3,0,,,1:5/6 3:4/1 201:2/0
 2026-09-19,E0|2026-09-19|Everton|Ipswich Town,İngiltere Premier Lig,Everton,Ipswich Town,1,0,1,0,,,1:4/4 3:2/2 201:0/3
 2026-09-19,E0|2026-09-19|Newcastle United|Hull City,İngiltere Premier Lig,Newcastle Utd,Hull City,2,0,2,1,,,1:4/7 3:1/5 201:2/2
-2026-09-19,E0|2026-09-19|Nottingham Forest|Coventry City,İngiltere Premier Lig,Nottingham Forest,Coventry City,0,0,0,1,,,1:6/2 3:2/0 201:1/1
+2026-09-19,E0|2026-09-19|Nottingham Forest|Coventry City,İngiltere Premier Lig,Nottingham F.,Coventry,0,0,0,1,,,1:6/2 3:2/0 201:1/1
 2026-09-19,E0|2026-09-19|Tottenham Hotspur|Aston Villa,İngiltere Premier Lig,Tottenham,Aston Villa,0,1,2,3,,,1:11/1 3:1/2 201:7/1
 2026-09-19,SC0|2026-09-19|Dundee|Motherwell,İskoçya Premiership,Dundee,Motherwell,2,1,2,1,,,1:9/9 3:1/1 201:3/1
 2026-09-19,SC0|2026-09-19|Hibernian|Aberdeen,İskoçya Premiership,Hibernian,Aberdeen,0,1,1,1,,,1:6/9 3:2/2 201:1/5
 2026-09-19,SC0|2026-09-19|Kilmarnock|Hearts,İskoçya Premiership,Kilmarnock,Hearts,1,0,1,1,,,1:2/6 3:2/2 201:1/2
 2026-09-19,SC0|2026-09-19|St. Johnstone|Falkirk,İskoçya Premiership,St. Johnstone,Falkirk,0,0,1,1,,,1:3/8 3:4/0 201:2/5
 2026-09-19,SC0|2026-09-19|St. Mirren|Dundee United,İskoçya Premiership,St. Mirren,Dundee Utd,0,3,0,3,,,1:4/7 3:2/2 201:1/1
+2026-09-19,i|2026-09-19|Anderlecht|Zulte Waregem,Belçika Pro Lig,Anderlecht,Zulte Waregem,1,0,3,0,,,
 2026-09-19,i|2026-09-19|Charleroi|Cercle Brugge,Belçika Pro Lig,Charleroi,Cercle Brugge,2,1,3,2,,,
+2026-09-19,i|2026-09-19|Lommel SK|Mechelen,Belçika Pro Lig,Lommel SK,Mechelen,0,0,0,0,,,
 2026-09-19,i|2026-09-19|O. H. Leuven|RAAL La Louviere,Belçika Pro Lig,O. H. Leuven,RAAL La Louviere,1,0,2,0,,,
 2026-09-20,D1|2026-09-20|Bayer 04 Leverkusen|RB Leipzig,Almanya Bundesliga,Bayer 04 Leverkusen,RB Leipzig,1,0,2,0,,,1:9/6 3:2/3 201:1/3
 2026-09-20,D1|2026-09-20|Paderborn|TSG Hoffenheim,Almanya Bundesliga,Paderborn,TSG Hoffenheim,2,0,3,1,,,1:6/5 3:0/1 201:5/0
@@ -277,11 +289,11 @@ tarih,kod,lig,ev,dep,iy_ev,iy_dep,ms_ev,ms_dep,hakem,goller,ist
 2026-09-20,DK|2026-09-20|Sønderjyske Fodbold|Randers FC,Danimarka Süper Lig,Sønderjyske Fodbold,Randers FC,2,1,4,2,,,1:4/4 3:3/0 201:2/3
 2026-09-20,DK|2026-09-20|Viborg FF|Nordsjælland,Danimarka Süper Lig,Viborg FF,Nordsjælland,3,1,4,1,,,1:4/5 3:0/2 201:3/1
 2026-09-20,E0|2026-09-20|AFC Bournemouth|Liverpool,İngiltere Premier Lig,Bournemouth,Liverpool,0,0,0,1,,,1:3/3 3:1/2 201:2/1
-2026-09-20,E0|2026-09-20|Fulham|Manchester United,İngiltere Premier Lig,Fulham,Manchester United,0,0,1,1,,,1:3/13 3:3/0 201:2/3
+2026-09-20,E0|2026-09-20|Fulham|Manchester United,İngiltere Premier Lig,Fulham,Man. Utd,0,0,1,1,,,1:3/13 3:3/0 201:2/3
 2026-09-20,E0|2026-09-20|Leeds United|Crystal Palace,İngiltere Premier Lig,Leeds Utd,Crystal Palace,0,0,0,0,,,1:4/3 3:2/3 201:4/1
 2026-09-20,E0|2026-09-20|Manchester City|Sunderland,İngiltere Premier Lig,Manchester City,Sunderland,3,2,5,3,,,1:6/5 3:0/1 201:2/3
 2026-09-20,SC0|2026-09-20|Celtic|Rangers,İskoçya Premiership,Celtic,Rangers,0,1,0,1,,,1:8/4 3:2/3 201:5/2
-2026-09-20,i|2026-09-20|Antwerp|U. S. Gilloise,Belçika Pro Lig,Antwerp,U. S. Gilloise,0,0,0,2,,,
+2026-09-20,i|2026-09-20|Antwerp|Union Saint Gilloise,Belçika Pro Lig,Antwerp,Union Saint Gilloise,0,0,0,2,,,
 2026-09-20,i|2026-09-20|Club Brugge|KRC Genk,Belçika Pro Lig,Club Brugge,KRC Genk,1,0,3,0,,,
 2026-09-20,i|2026-09-20|Kortrijk|SK Beveren,Belçika Pro Lig,Kortrijk,SK Beveren,0,0,1,0,,,
 2026-09-20,i|2026-09-20|St. Truidense|Westerlo,Belçika Pro Lig,St. Truidense,Westerlo,0,1,0,2,,,
@@ -304,7 +316,7 @@ tarih,kod,lig,ev,dep,iy_ev,iy_dep,ms_ev,ms_dep,hakem,goller,ist
 2026-10-10,E0|2026-10-10|Aston Villa|Brentford,İngiltere Premier Lig,Aston Villa,Brentford,1,1,2,2,,,1:2/2 3:0/0 201:0/1
 2026-10-10,E0|2026-10-10|Chelsea|AFC Bournemouth,İngiltere Premier Lig,Chelsea,Bournemouth,2,0,5,1,,,1:1/7 3:0/4 201:1/3
 2026-10-10,E0|2026-10-10|Ipswich Town|Fulham,İngiltere Premier Lig,Ipswich Town,Fulham,0,0,2,1,,,1:2/5 3:2/4 201:2/2
-2026-10-10,E0|2026-10-10|Manchester United|Tottenham Hotspur,İngiltere Premier Lig,Manchester United,Tottenham,0,0,1,1,,,1:4/4 3:4/3 201:0/1
+2026-10-10,E0|2026-10-10|Manchester United|Tottenham Hotspur,İngiltere Premier Lig,Man. Utd,Tottenham,0,0,1,1,,,1:4/4 3:4/3 201:0/1
 2026-10-10,E0|2026-10-10|Sunderland|Brighton & Hove Albion,İngiltere Premier Lig,Sunderland,Brighton,0,0,0,2,,,1:7/5 3:0/1 201:3/3
 2026-10-10,SC0|2026-10-10|Dundee United|Hibernian,İskoçya Premiership,Dundee Utd,Hibernian,1,0,1,0,,,1:8/3 3:4/2 201:3/0
 2026-10-10,SC0|2026-10-10|Falkirk|Dundee,İskoçya Premiership,Falkirk,Dundee,1,0,1,2,,,1:3/10 3:0/0 201:1/6
@@ -313,6 +325,7 @@ tarih,kod,lig,ev,dep,iy_ev,iy_dep,ms_ev,ms_dep,hakem,goller,ist
 2026-10-10,i|2026-10-10|Cercle Brugge|Anderlecht,Belçika Pro Lig,Cercle Brugge,Anderlecht,1,0,1,2,,,
 2026-10-10,i|2026-10-10|KRC Genk|Kortrijk,Belçika Pro Lig,KRC Genk,Kortrijk,2,0,3,0,,,
 2026-10-10,i|2026-10-10|RAAL La Louviere|Club Brugge,Belçika Pro Lig,RAAL La Louviere,Club Brugge,0,2,1,4,,,
+2026-10-10,i|2026-10-10|Zulte Waregem|KAA Gent,Belçika Pro Lig,Zulte Waregem,KAA Gent,0,1,0,2,,,
 2026-10-11,D1|2026-10-11|FC Köln|Borussia Mönchengladbach,Almanya Bundesliga,FC Köln,Borussia Mönchengladbach,1,1,2,1,,,1:6/6 3:1/3 201:0/3
 2026-10-11,D1|2026-10-11|SC Freiburg|Schalke 04,Almanya Bundesliga,SC Freiburg,Schalke 04,1,1,2,1,,,1:7/2 3:3/1 201:6/1
 2026-10-11,D2|2026-10-11|FC St. Pauli|Karlsruher SC,Almanya Bundesliga 2,FC St. Pauli,Karlsruher SC,1,0,2,0,,,
@@ -322,17 +335,18 @@ tarih,kod,lig,ev,dep,iy_ev,iy_dep,ms_ev,ms_dep,hakem,goller,ist
 2026-10-11,DK|2026-10-11|FC Midtjylland|FC København,Danimarka Süper Lig,FC Midtjylland,FC København,1,0,2,1,,,1:4/2 3:0/0 201:1/0
 2026-10-11,DK|2026-10-11|Randers FC|Viborg FF,Danimarka Süper Lig,Randers FC,Viborg FF,0,1,0,2,,,1:4/7 3:3/1 201:4/3
 2026-10-11,DK|2026-10-11|Silkeborg IF|Horsens,Danimarka Süper Lig,Silkeborg IF,Horsens,0,2,3,3,,,1:6/4 3:1/3 201:4/3
-2026-10-11,E0|2026-10-11|Crystal Palace|Nottingham Forest,İngiltere Premier Lig,Crystal Palace,Nottingham Forest,2,1,3,1,,,1:5/8 3:2/2 201:2/3
+2026-10-11,E0|2026-10-11|Crystal Palace|Nottingham Forest,İngiltere Premier Lig,Crystal Palace,Nottingham F.,2,1,3,1,,,1:5/8 3:2/2 201:2/3
 2026-10-11,E0|2026-10-11|Hull City|Everton,İngiltere Premier Lig,Hull City,Everton,0,0,2,2,,,1:7/6 3:2/0 201:5/5
 2026-10-11,E0|2026-10-11|Liverpool|Manchester City,İngiltere Premier Lig,Liverpool,Manchester City,0,0,0,3,,,1:5/6 3:3/2 201:4/2
 2026-10-11,SC0|2026-10-11|Aberdeen|St. Johnstone,İskoçya Premiership,Aberdeen,St. Johnstone,0,1,0,1,,,1:13/2 3:1/0 201:5/1
 2026-10-11,SC0|2026-10-11|Motherwell|Celtic,İskoçya Premiership,Motherwell,Celtic,0,1,0,2,,,1:2/9 3:0/0 201:1/3
+2026-10-11,i|2026-10-11|Mechelen|St. Truidense,Belçika Pro Lig,Mechelen,St. Truidense,3,1,4,3,,,
 2026-10-11,i|2026-10-11|Standard Liege|Charleroi,Belçika Pro Lig,Standard Liege,Charleroi,0,0,0,1,,,
 2026-10-11,i|2026-10-11|U. S. Gilloise|O.H. Leuven,Belçika Pro Lig,U. S. Gilloise,O.H. Leuven,0,1,1,1,,,
 2026-10-11,i|2026-10-11|Union Saint Gilloise|O. H. Leuven,Belçika Pro Lig,Union Saint Gilloise,O. H. Leuven,0,1,1,1,,,
 2026-10-11,i|2026-10-11|Westerlo|Antwerp,Belçika Pro Lig,Westerlo,Antwerp,1,1,5,1,,,
 2026-10-12,DK|2026-10-12|AGF|Sønderjyske Fodbold,Danimarka Süper Lig,AGF,Sønderjyske Fodbold,3,0,3,0,,,1:3/7 3:0/1 201:3/0
-2026-10-12,E0|2026-10-12|Coventry City|Newcastle United,İngiltere Premier Lig,Coventry City,Newcastle Utd,1,0,4,1,,,1:2/6 3:1/1 201:0/3
+2026-10-12,E0|2026-10-12|Coventry City|Newcastle United,İngiltere Premier Lig,Coventry,Newcastle Utd,1,0,4,1,,,1:2/6 3:1/1 201:0/3
 2026-10-16,D1|2026-10-16|Eintracht Frankfurt|FC Köln,Almanya Bundesliga,Eintracht Frankfurt,FC Köln,0,0,1,0,,,1:7/3 3:2/2 201:2/2
 2026-10-16,D2|2026-10-16|Energie Cottbus|1. FC Nürnberg,Almanya Bundesliga 2,Energie Cottbus,1. FC Nürnberg,0,0,1,1,,,
 2026-10-16,D2|2026-10-16|Holstein Kiel|Hertha BSC,Almanya Bundesliga 2,Holstein Kiel,Hertha BSC,0,0,0,0,,,
@@ -368,16 +382,16 @@ tarih,kod,lig,ev,dep,iy_ev,iy_dep,ms_ev,ms_dep,hakem,goller,ist
 2026-10-18,DK|2026-10-18|Sønderjyske Fodbold|Silkeborg IF,Danimarka Süper Lig,Sønderjyske Fodbold,Silkeborg IF,3,0,4,0,,,1:9/1 3:1/1 201:4/0
 2026-10-18,E0|2026-10-18|AFC Bournemouth|Sunderland,İngiltere Premier Lig,Bournemouth,Sunderland,1,0,2,0,,,1:5/3 3:3/2 201:4/1
 2026-10-18,E0|2026-10-18|Brighton & Hove Albion|Crystal Palace,İngiltere Premier Lig,Brighton,Crystal Palace,3,0,5,0,,,1:8/5 3:2/1 201:3/1
-2026-10-18,E0|2026-10-18|Leeds United|Manchester United,İngiltere Premier Lig,Leeds Utd,Manchester United,0,1,1,1,,,1:2/3 3:2/2 201:0/1
-2026-10-18,E0|2026-10-18|Nottingham Forest|Arsenal,İngiltere Premier Lig,Nottingham Forest,Arsenal,0,0,0,1,,,1:8/6 3:1/1 201:3/2
+2026-10-18,E0|2026-10-18|Leeds United|Manchester United,İngiltere Premier Lig,Leeds Utd,Man. Utd,0,1,1,1,,,1:2/3 3:2/2 201:0/1
+2026-10-18,E0|2026-10-18|Nottingham Forest|Arsenal,İngiltere Premier Lig,Nottingham F.,Arsenal,0,0,0,1,,,1:8/6 3:1/1 201:3/2
 2026-10-18,SC0|2026-10-18|Celtic|Hearts,İskoçya Premiership,Celtic,Hearts,5,1,7,1,,,1:6/3 3:3/1 201:3/2
 2026-10-19,DK|2026-10-19|Viborg FF|FC Midtjylland,Danimarka Süper Lig,Viborg FF,FC Midtjylland,0,0,1,2,,,1:3/3 3:3/3 201:1/1
-2026-10-19,E0|2026-10-19|Tottenham Hotspur|Coventry City,İngiltere Premier Lig,Tottenham,Coventry City,1,0,3,1,,,1:4/4 3:1/3 201:1/3
+2026-10-19,E0|2026-10-19|Tottenham Hotspur|Coventry City,İngiltere Premier Lig,Tottenham,Coventry,1,0,3,1,,,1:4/4 3:1/3 201:1/3
 2026-10-23,D1|2026-10-23|VfB Stuttgart|Borussia Mönchengladbach,Almanya Bundesliga,VfB Stuttgart,Borussia Mönchengladbach,1,1,2,3,,,1:6/5 3:2/4 201:3/2
 2026-10-23,D2|2026-10-23|SV Darmstadt 98|FC St. Pauli,Almanya Bundesliga 2,SV Darmstadt 98,FC St. Pauli,0,0,0,0,,,
 2026-10-23,D2|2026-10-23|VfL Bochum|VfL Wolfsburg,Almanya Bundesliga 2,VfL Bochum,VfL Wolfsburg,0,1,1,1,,,
 2026-10-23,DK|2026-10-23|Randers FC|Brøndby IF,Danimarka Süper Lig,Randers FC,Brøndby IF,1,1,1,3,,,1:6/6 3:0/1 201:2/3
-2026-10-23,E0|2026-10-23|Ipswich Town|Nottingham Forest,İngiltere Premier Lig,Ipswich Town,Nottingham Forest,1,1,1,1,,,1:0/5 3:1/1 201:0/2
+2026-10-23,E0|2026-10-23|Ipswich Town|Nottingham Forest,İngiltere Premier Lig,Ipswich Town,Nottingham F.,1,1,1,1,,,1:0/5 3:1/1 201:0/2
 2026-10-24,D1|2026-10-24|Borussia Dortmund|Eintracht Frankfurt,Almanya Bundesliga,Borussia Dortmund,Eintracht Frankfurt,0,0,1,0,,,1:13/1 3:0/2 201:8/0
 2026-10-24,D1|2026-10-24|FC Augsburg|FC Union Berlin,Almanya Bundesliga,FC Augsburg,FC Union Berlin,0,0,1,1,,,1:5/1 3:0/3 201:3/0
 2026-10-24,D1|2026-10-24|FC Köln|Schalke 04,Almanya Bundesliga,FC Köln,Schalke 04,0,0,0,0,,,1:6/5 3:2/3 201:5/2
@@ -391,13 +405,13 @@ tarih,kod,lig,ev,dep,iy_ev,iy_dep,ms_ev,ms_dep,hakem,goller,ist
 2026-10-24,E0|2026-10-24|Arsenal|Everton,İngiltere Premier Lig,Arsenal,Everton,1,0,2,0,,,1:12/3 3:1/3 201:10/3
 2026-10-24,E0|2026-10-24|Aston Villa|Manchester City,İngiltere Premier Lig,Aston Villa,Manchester City,1,0,2,1,,,1:4/7 3:4/4 201:3/5
 2026-10-24,E0|2026-10-24|Chelsea|Tottenham Hotspur,İngiltere Premier Lig,Chelsea,Tottenham,0,0,0,2,,,1:4/6 3:3/3 201:3/2
-2026-10-24,E0|2026-10-24|Coventry City|Fulham,İngiltere Premier Lig,Coventry City,Fulham,0,0,0,1,,,1:4/6 3:0/2 201:1/2
+2026-10-24,E0|2026-10-24|Coventry City|Fulham,İngiltere Premier Lig,Coventry,Fulham,0,0,0,1,,,1:4/6 3:0/2 201:1/2
 2026-10-24,SC0|2026-10-24|Dundee United|Aberdeen,İskoçya Premiership,Dundee Utd,Aberdeen,2,1,3,2,,,1:3/8 3:0/1 201:1/4
 2026-10-24,SC0|2026-10-24|Falkirk|Kilmarnock,İskoçya Premiership,Falkirk,Kilmarnock,2,0,3,0,,,1:9/7 3:0/2 201:2/2
 2026-10-24,SC0|2026-10-24|Rangers|St. Johnstone,İskoçya Premiership,Rangers,St. Johnstone,1,0,4,0,,,1:12/2 3:1/1 201:9/0
 2026-10-24,SC0|2026-10-24|St. Mirren|Dundee,İskoçya Premiership,St. Mirren,Dundee,1,0,2,1,,,1:2/5 3:4/3 201:2/1
 2026-10-24,i|2026-10-24|Antwerp|Charleroi,Belçika Pro Lig,Antwerp,Charleroi,2,0,3,0,,,
-2026-10-24,i|2026-10-24|O. H. Leuven|Lommel SK,Belçika Pro Lig,O. H. Leuven,Lommel SK,0,1,2,2,,,
+2026-10-24,i|2026-10-24|O.H. Leuven|Lommel SK,Belçika Pro Lig,O.H. Leuven,Lommel SK,0,1,2,2,,,
 2026-10-24,i|2026-10-24|RAAL La Louviere|Zulte Waregem,Belçika Pro Lig,RAAL La Louviere,Zulte Waregem,1,0,3,0,,,
 2026-10-24,i|2026-10-24|Westerlo|SK Beveren,Belçika Pro Lig,Westerlo,SK Beveren,2,1,4,4,,,
 2026-10-25,D1|2026-10-25|SC Freiburg|FC Bayern München,Almanya Bundesliga,SC Freiburg,FC Bayern München,0,2,1,3,,,1:5/6 3:3/1 201:1/2
@@ -411,11 +425,12 @@ tarih,kod,lig,ev,dep,iy_ev,iy_dep,ms_ev,ms_dep,hakem,goller,ist
 2026-10-25,E0|2026-10-25|Crystal Palace|Newcastle United,İngiltere Premier Lig,Crystal Palace,Newcastle Utd,0,0,0,2,,,1:7/4 3:3/3 201:1/1
 2026-10-25,E0|2026-10-25|Hull City|Brentford,İngiltere Premier Lig,Hull City,Brentford,1,0,1,1,,,1:5/6 3:0/1 201:4/3
 2026-10-25,E0|2026-10-25|Liverpool|Brighton & Hove Albion,İngiltere Premier Lig,Liverpool,Brighton,2,0,2,0,,,1:4/2 3:0/2 201:1/0
-2026-10-25,E0|2026-10-25|Manchester United|AFC Bournemouth,İngiltere Premier Lig,Manchester United,Bournemouth,0,2,0,3,,,1:5/4 3:4/1 201:1/4
+2026-10-25,E0|2026-10-25|Manchester United|AFC Bournemouth,İngiltere Premier Lig,Man. Utd,Bournemouth,0,2,0,3,,,1:5/4 3:4/1 201:1/4
 2026-10-25,E0|2026-10-25|Sunderland|Leeds United,İngiltere Premier Lig,Sunderland,Leeds Utd,0,0,0,0,,,1:4/5 3:1/2 201:1/1
 2026-10-25,SC0|2026-10-25|Hibernian|Celtic,İskoçya Premiership,Hibernian,Celtic,1,2,1,2,,,1:2/6 3:2/3 201:1/2
 2026-10-25,SC0|2026-10-25|Motherwell|Hearts,İskoçya Premiership,Motherwell,Hearts,0,1,0,2,,,1:6/5 3:3/5 201:3/3
 2026-10-25,i|2026-10-25|Club Brugge|St. Truidense,Belçika Pro Lig,Club Brugge,St. Truidense,2,0,3,2,,,
+2026-10-25,i|2026-10-25|KAA Gent|Anderlecht,Belçika Pro Lig,KAA Gent,Anderlecht,1,0,4,0,,,
 2026-10-25,i|2026-10-25|KRC Genk|Standard Liege,Belçika Pro Lig,KRC Genk,Standard Liege,1,0,2,1,,,
 2026-10-25,i|2026-10-25|U. S. Gilloise|Cercle Brugge,Belçika Pro Lig,U. S. Gilloise,Cercle Brugge,0,1,5,2,,,
 2026-10-26,DK|2026-10-26|FC København|Odense BK,Danimarka Süper Lig,FC København,Odense BK,0,1,1,1,,,1:4/2 3:0/2 201:3/0
@@ -442,15 +457,16 @@ tarih,kod,lig,ev,dep,iy_ev,iy_dep,ms_ev,ms_dep,hakem,goller,ist
 2026-10-31,D2|2026-10-31|VfL Wolfsburg|VfL Osnabrück,Almanya Bundesliga 2,VfL Wolfsburg,VfL Osnabrück,1,0,2,0,,,
 2026-10-31,E0|2026-10-31|AFC Bournemouth|Leeds United,İngiltere Premier Lig,Bournemouth,Leeds Utd,1,0,2,0,,,1:4/4 3:2/2 201:2/1
 2026-10-31,E0|2026-10-31|Aston Villa|Fulham,İngiltere Premier Lig,Aston Villa,Fulham,1,0,1,1,,,1:7/7 3:1/3 201:5/2
-2026-10-31,E0|2026-10-31|Brentford|Nottingham Forest,İngiltere Premier Lig,Brentford,Nottingham Forest,1,0,2,0,,,1:3/4 3:1/3 201:2/2
-2026-10-31,E0|2026-10-31|Chelsea|Manchester United,İngiltere Premier Lig,Chelsea,Manchester United,0,0,2,0,,,1:8/7 3:1/5 201:3/6
-2026-10-31,E0|2026-10-31|Coventry City|Sunderland,İngiltere Premier Lig,Coventry City,Sunderland,2,0,3,1,,,1:4/4 3:2/1 201:3/1
+2026-10-31,E0|2026-10-31|Brentford|Nottingham Forest,İngiltere Premier Lig,Brentford,Nottingham F.,1,0,2,0,,,1:3/4 3:1/3 201:2/2
+2026-10-31,E0|2026-10-31|Chelsea|Manchester United,İngiltere Premier Lig,Chelsea,Man. Utd,0,0,2,0,,,1:8/7 3:1/5 201:3/6
+2026-10-31,E0|2026-10-31|Coventry City|Sunderland,İngiltere Premier Lig,Coventry,Sunderland,2,0,3,1,,,1:4/4 3:2/1 201:3/1
 2026-10-31,E0|2026-10-31|Hull City|Ipswich Town,İngiltere Premier Lig,Hull City,Ipswich Town,0,1,2,2,,,1:6/3 3:3/3 201:3/3
 2026-10-31,E0|2026-10-31|Manchester City|Brighton & Hove Albion,İngiltere Premier Lig,Manchester City,Brighton,0,1,0,1,,,1:8/2 3:0/3 201:3/1
 2026-10-31,E0|2026-10-31|Tottenham Hotspur|Crystal Palace,İngiltere Premier Lig,Tottenham,Crystal Palace,1,0,2,0,,,1:19/0 3:1/1 201:6/0
 2026-10-31,SC0|2026-10-31|Kilmarnock|St. Johnstone,İskoçya Premiership,Kilmarnock,St. Johnstone,2,1,2,2,,,1:10/2 3:3/2 201:6/1
 2026-10-31,SC0|2026-10-31|Motherwell|St. Mirren,İskoçya Premiership,Motherwell,St. Mirren,0,0,1,0,,,1:6/3 3:4/5 201:3/2
 2026-10-31,i|2026-10-31|Anderlecht|Westerlo,Belçika Pro Lig,Anderlecht,Westerlo,3,0,4,1,,,
+2026-10-31,i|2026-10-31|Mechelen|KRC Genk,Belçika Pro Lig,Mechelen,KRC Genk,1,0,1,0,,,
 2026-10-31,i|2026-10-31|SK Beveren|U. S. Gilloise,Belçika Pro Lig,SK Beveren,U. S. Gilloise,0,1,1,2,,,
 2026-10-31,i|2026-10-31|Standard Liege|Kortrijk,Belçika Pro Lig,Standard Liege,Kortrijk,0,1,1,1,,,
 2026-11-01,D1|2026-11-01|Eintracht Frankfurt|Hamburger SV,Almanya Bundesliga,Eintracht Frankfurt,Hamburger SV,1,1,3,1,,,1:6/6 3:2/4 201:5/3
@@ -466,14 +482,15 @@ tarih,kod,lig,ev,dep,iy_ev,iy_dep,ms_ev,ms_dep,hakem,goller,ist
 2026-11-01,SC0|2026-11-01|Falkirk|Celtic,İskoçya Premiership,Falkirk,Celtic,2,0,2,0,,,1:0/14 3:1/3 201:0/4
 2026-11-01,i|2026-11-01|Cercle Brugge|Antwerp,Belçika Pro Lig,Cercle Brugge,Antwerp,0,0,2,1,,,
 2026-11-01,i|2026-11-01|Charleroi|RAAL La Louviere,Belçika Pro Lig,Charleroi,RAAL La Louviere,2,0,5,2,,,
-2026-11-01,i|2026-11-01|St. Truidense|O. H. Leuven,Belçika Pro Lig,St. Truidense,O. H. Leuven,0,0,1,2,,,
+2026-11-01,i|2026-11-01|Lommel SK|KAA Gent,Belçika Pro Lig,Lommel SK,KAA Gent,0,0,2,0,,,
+2026-11-01,i|2026-11-01|St. Truidense|O.H. Leuven,Belçika Pro Lig,St. Truidense,O.H. Leuven,0,0,1,2,,,
 2026-11-02,DK|2026-11-02|Sønderjyske Fodbold|FC København,Danimarka Süper Lig,Sønderjyske Fodbold,FC København,0,2,0,2,,,1:1/5 3:3/1 201:0/1
 2026-11-02,E0|2026-11-02|Newcastle United|Everton,İngiltere Premier Lig,Newcastle Utd,Everton,0,0,0,1,,,1:4/5 3:3/2 201:2/0
 2026-11-04,i|2026-11-04|Kortrijk|Mechelen,Belçika Pro Lig,Kortrijk,Mechelen,0,0,1,3,,,
 2026-11-06,D1|2026-11-06|Hamburger SV|Borussia Mönchengladbach,Almanya Bundesliga,Hamburger SV,Borussia Mönchengladbach,1,1,3,1,,,1:5/3 3:1/3 201:3/3
 2026-11-06,D2|2026-11-06|Dynamo Dresden|SpVgg Greuther Fürth,Almanya Bundesliga 2,Dynamo Dresden,SpVgg Greuther Fürth,2,0,3,0,,,
 2026-11-06,D2|2026-11-06|Eintracht Braunschweig|Energie Cottbus,Almanya Bundesliga 2,Eintracht Braunschweig,Energie Cottbus,0,0,0,0,,,
-2026-11-06,E0|2026-11-06|Everton|Coventry City,İngiltere Premier Lig,Everton,Coventry City,0,0,3,1,,,1:2/2 3:1/1 201:1/1
+2026-11-06,E0|2026-11-06|Everton|Coventry City,İngiltere Premier Lig,Everton,Coventry,0,0,3,1,,,1:2/2 3:1/1 201:1/1
 2026-11-06,i|2026-11-06|Standard Liege|SK Beveren,Belçika Pro Lig,Standard Liege,SK Beveren,1,0,3,0,,,
 2026-11-07,D1|2026-11-07|Borussia Dortmund|Elversberg,Almanya Bundesliga,Borussia Dortmund,Elversberg,0,0,2,1,,,1:6/6 3:3/1 201:2/1
 2026-11-07,D1|2026-11-07|FSV Mainz 05|FC Bayern München,Almanya Bundesliga,FSV Mainz 05,FC Bayern München,0,1,1,2,,,1:7/8 3:0/1 201:4/5
@@ -488,12 +505,13 @@ tarih,kod,lig,ev,dep,iy_ev,iy_dep,ms_ev,ms_dep,hakem,goller,ist
 2026-11-07,E0|2026-11-07|Arsenal|Hull City,İngiltere Premier Lig,Arsenal,Hull City,0,0,1,0,,,1:7/4 3:0/5 201:1/3
 2026-11-07,E0|2026-11-07|Fulham|Newcastle United,İngiltere Premier Lig,Fulham,Newcastle Utd,0,0,1,1,,,1:3/3 3:0/2 201:2/3
 2026-11-07,E0|2026-11-07|Leeds United|Tottenham Hotspur,İngiltere Premier Lig,Leeds Utd,Tottenham,0,0,1,0,,,1:6/4 3:2/3 201:1/2
-2026-11-07,E0|2026-11-07|Nottingham Forest|Manchester City,İngiltere Premier Lig,Nottingham Forest,Manchester City,2,0,3,1,,,1:3/7 3:4/0 201:2/4
+2026-11-07,E0|2026-11-07|Nottingham Forest|Manchester City,İngiltere Premier Lig,Nottingham F.,Manchester City,2,0,3,1,,,1:3/7 3:4/0 201:2/4
 2026-11-07,SC0|2026-11-07|Aberdeen|Hibernian,İskoçya Premiership,Aberdeen,Hibernian,0,0,0,4,,,1:8/6 3:1/1 201:8/5
 2026-11-07,SC0|2026-11-07|Dundee United|Motherwell,İskoçya Premiership,Dundee Utd,Motherwell,1,1,1,1,,,1:13/7 3:2/2 201:5/5
 2026-11-07,SC0|2026-11-07|St. Johnstone|Dundee,İskoçya Premiership,St. Johnstone,Dundee,1,0,2,1,,,1:4/5 3:1/3 201:1/2
 2026-11-07,SC0|2026-11-07|St. Mirren|Rangers,İskoçya Premiership,St. Mirren,Rangers,0,1,0,2,,,1:7/4 3:3/2 201:4/3
-2026-11-07,i|2026-11-07|O. H. Leuven|Mechelen,Belçika Pro Lig,O. H. Leuven,Mechelen,0,0,2,0,,,
+2026-11-07,i|2026-11-07|Antwerp|Lommel SK,Belçika Pro Lig,Antwerp,Lommel SK,1,0,2,2,,,
+2026-11-07,i|2026-11-07|O.H. Leuven|Mechelen,Belçika Pro Lig,O.H. Leuven,Mechelen,0,0,2,0,,,
 2026-11-07,i|2026-11-07|RAAL La Louviere|Cercle Brugge,Belçika Pro Lig,RAAL La Louviere,Cercle Brugge,0,1,0,1,,,
 2026-11-07,i|2026-11-07|Westerlo|Charleroi,Belçika Pro Lig,Westerlo,Charleroi,0,0,1,5,,,
 2026-11-08,D1|2026-11-08|FC Köln|Bayer 04 Leverkusen,Almanya Bundesliga,FC Köln,Bayer 04 Leverkusen,0,1,1,2,,,1:2/6 3:6/5 201:1/4
@@ -508,13 +526,14 @@ tarih,kod,lig,ev,dep,iy_ev,iy_dep,ms_ev,ms_dep,hakem,goller,ist
 2026-11-08,E0|2026-11-08|Brighton & Hove Albion|Brentford,İngiltere Premier Lig,Brighton,Brentford,2,0,2,0,,,1:7/3 3:4/2 201:3/1
 2026-11-08,E0|2026-11-08|Crystal Palace|Liverpool,İngiltere Premier Lig,Crystal Palace,Liverpool,0,1,1,3,,,1:4/7 3:2/4 201:2/5
 2026-11-08,E0|2026-11-08|Ipswich Town|AFC Bournemouth,İngiltere Premier Lig,Ipswich Town,Bournemouth,0,1,1,2,,,1:2/7 3:2/3 201:0/4
-2026-11-08,E0|2026-11-08|Manchester United|Aston Villa,İngiltere Premier Lig,Manchester United,Aston Villa,2,2,4,4,,,1:8/1 3:1/1 201:4/1
+2026-11-08,E0|2026-11-08|Manchester United|Aston Villa,İngiltere Premier Lig,Man. Utd,Aston Villa,2,2,4,4,,,1:8/1 3:1/1 201:4/1
 2026-11-08,E0|2026-11-08|Sunderland|Chelsea,İngiltere Premier Lig,Sunderland,Chelsea,1,0,1,0,,,1:2/2 3:5/4 201:0/1
 2026-11-08,SC0|2026-11-08|Celtic|Kilmarnock,İskoçya Premiership,Celtic,Kilmarnock,1,0,1,0,,,1:8/3 3:1/5 201:6/2
 2026-11-08,SC0|2026-11-08|Hearts|Falkirk,İskoçya Premiership,Hearts,Falkirk,0,4,2,5,,,1:4/5 3:1/6 201:0/4
 2026-11-08,i|2026-11-08|Club Brugge|Anderlecht,Belçika Pro Lig,Club Brugge,Anderlecht,1,0,1,1,,,
 2026-11-08,i|2026-11-08|KAA Gent|Kortrijk,Belçika Pro Lig,KAA Gent,Kortrijk,1,0,1,0,,,
-2026-11-08,i|2026-11-08|U. S. Gilloise|KRC Genk,Belçika Pro Lig,U. S. Gilloise,KRC Genk,0,0,1,0,,,
+2026-11-08,i|2026-11-08|St. Truidense|Zulte Waregem,Belçika Pro Lig,St. Truidense,Zulte Waregem,2,1,4,1,,,
+2026-11-08,i|2026-11-08|Union Saint Gilloise|KRC Genk,Belçika Pro Lig,Union Saint Gilloise,KRC Genk,0,0,1,0,,,
 2026-11-20,D1|2026-11-20|FC Bayern München|FC Köln,Almanya Bundesliga,FC Bayern München,FC Köln,1,1,1,1,,,1:5/0 3:1/2 201:2/0
 2026-11-20,D2|2026-11-20|DSC Arminia Bielefeld|1. FC Magdeburg,Almanya Bundesliga 2,DSC Arminia Bielefeld,1. FC Magdeburg,0,2,1,2,,,
 2026-11-20,D2|2026-11-20|SV Darmstadt 98|1. FC Heidenheim 1846,Almanya Bundesliga 2,SV Darmstadt 98,1. FC Heidenheim 1846,2,1,3,1,,,
@@ -530,10 +549,10 @@ tarih,kod,lig,ev,dep,iy_ev,iy_dep,ms_ev,ms_dep,hakem,goller,ist
 2026-11-21,D2|2026-11-21|FC St. Pauli|VfL Bochum,Almanya Bundesliga 2,FC St. Pauli,VfL Bochum,1,0,2,0,,,
 2026-11-21,D2|2026-11-21|Hannover 96|SpVgg Greuther Fürth,Almanya Bundesliga 2,Hannover 96,SpVgg Greuther Fürth,0,1,2,1,,,
 2026-11-21,D2|2026-11-21|VfL Wolfsburg|Holstein Kiel,Almanya Bundesliga 2,VfL Wolfsburg,Holstein Kiel,0,0,3,0,,,
-2026-11-21,E0|2026-11-21|AFC Bournemouth|Nottingham Forest,İngiltere Premier Lig,Bournemouth,Nottingham Forest,2,0,2,0,,,1:6/4 3:1/3 201:4/1
+2026-11-21,E0|2026-11-21|AFC Bournemouth|Nottingham Forest,İngiltere Premier Lig,Bournemouth,Nottingham F.,2,0,2,0,,,1:6/4 3:1/3 201:4/1
 2026-11-21,E0|2026-11-21|Aston Villa|Sunderland,İngiltere Premier Lig,Aston Villa,Sunderland,0,0,0,0,,,1:7/2 3:2/2 201:5/0
 2026-11-21,E0|2026-11-21|Chelsea|Leeds United,İngiltere Premier Lig,Chelsea,Leeds Utd,1,1,1,4,,,1:3/2 3:1/3 201:0/1
-2026-11-21,E0|2026-11-21|Coventry City|Crystal Palace,İngiltere Premier Lig,Coventry City,Crystal Palace,2,2,3,2,,,1:4/6 3:1/2 201:1/1
+2026-11-21,E0|2026-11-21|Coventry City|Crystal Palace,İngiltere Premier Lig,Coventry,Crystal Palace,2,2,3,2,,,1:4/6 3:1/2 201:1/1
 2026-11-21,E0|2026-11-21|Manchester City|Fulham,İngiltere Premier Lig,Manchester City,Fulham,0,1,1,1,,,1:8/6 3:1/3 201:5/2
 2026-11-21,E0|2026-11-21|Newcastle United|Arsenal,İngiltere Premier Lig,Newcastle Utd,Arsenal,0,1,2,2,,,1:6/3 3:3/3 201:0/1
 2026-11-21,E0|2026-11-21|Tottenham Hotspur|Ipswich Town,İngiltere Premier Lig,Tottenham,Ipswich Town,1,0,2,0,,,1:8/6 3:4/1 201:5/2
@@ -546,6 +565,7 @@ tarih,kod,lig,ev,dep,iy_ev,iy_dep,ms_ev,ms_dep,hakem,goller,ist
 2026-11-21,i|2026-11-21|Charleroi|St. Truidense,Belçika Pro Lig,Charleroi,St. Truidense,1,1,2,2,,,
 2026-11-21,i|2026-11-21|KRC Genk|RAAL La Louviere,Belçika Pro Lig,KRC Genk,RAAL La Louviere,3,0,3,0,,,
 2026-11-21,i|2026-11-21|Mechelen|Club Brugge,Belçika Pro Lig,Mechelen,Club Brugge,0,2,1,5,,,
+2026-11-21,i|2026-11-21|Zulte Waregem|Antwerp,Belçika Pro Lig,Zulte Waregem,Antwerp,0,2,2,2,,,
 2026-11-22,D1|2026-11-22|FC Augsburg|FSV Mainz 05,Almanya Bundesliga,FC Augsburg,FSV Mainz 05,2,0,3,1,,,1:6/0 3:1/3 201:3/0
 2026-11-22,D1|2026-11-22|Werder Bremen|Hamburger SV,Almanya Bundesliga,Werder Bremen,Hamburger SV,0,0,4,0,,,1:1/8 3:3/3 201:0/3
 2026-11-22,D2|2026-11-22|1. FC Kaiserslautern|Dynamo Dresden,Almanya Bundesliga 2,1. FC Kaiserslautern,Dynamo Dresden,1,2,2,2,,,
@@ -556,8 +576,8 @@ tarih,kod,lig,ev,dep,iy_ev,iy_dep,ms_ev,ms_dep,hakem,goller,ist
 2026-11-22,DK|2026-11-22|Sønderjyske Fodbold|Odense BK,Danimarka Süper Lig,Sønderjyske Fodbold,Odense BK,0,0,1,2,,,1:6/7 3:2/1 201:2/3
 2026-11-22,DK|2026-11-22|Viborg FF|Randers FC,Danimarka Süper Lig,Viborg FF,Randers FC,0,0,0,0,,,1:2/4 3:1/2 201:1/2
 2026-11-22,E0|2026-11-22|Hull City|Brighton & Hove Albion,İngiltere Premier Lig,Hull City,Brighton,0,0,2,0,,,1:3/4 3:2/3 201:1/3
-2026-11-22,E0|2026-11-22|Liverpool|Manchester United,İngiltere Premier Lig,Liverpool,Manchester United,2,0,4,0,,,1:15/5 3:1/0 201:6/3
-2026-11-22,i|2026-11-22|Anderlecht|O. H. Leuven,Belçika Pro Lig,Anderlecht,O. H. Leuven,0,0,1,0,,,
+2026-11-22,E0|2026-11-22|Liverpool|Manchester United,İngiltere Premier Lig,Liverpool,Man. Utd,2,0,4,0,,,1:15/5 3:1/0 201:6/3
+2026-11-22,i|2026-11-22|Anderlecht|O.H. Leuven,Belçika Pro Lig,Anderlecht,O.H. Leuven,0,0,1,0,,,
 2026-11-22,i|2026-11-22|Kortrijk|U. S. Gilloise,Belçika Pro Lig,Kortrijk,U. S. Gilloise,0,0,0,1,,,
 2026-11-22,i|2026-11-22|Lommel SK|Standard Liege,Belçika Pro Lig,Lommel SK,Standard Liege,0,1,1,2,,,
 2026-11-22,i|2026-11-22|SK Beveren|KAA Gent,Belçika Pro Lig,SK Beveren,KAA Gent,0,0,1,0,,,
@@ -569,7 +589,7 @@ tarih,kod,lig,ev,dep,iy_ev,iy_dep,ms_ev,ms_dep,hakem,goller,ist
 2026-11-27,D2|2026-11-27|1. FC Heidenheim 1846|1. FC Nürnberg,Almanya Bundesliga 2,1. FC Heidenheim 1846,1. FC Nürnberg,1,1,3,1,,,
 2026-11-27,D2|2026-11-27|VfL Bochum|SV Darmstadt 98,Almanya Bundesliga 2,VfL Bochum,SV Darmstadt 98,0,0,2,0,,,
 2026-11-27,DK|2026-11-27|Sønderjyske Fodbold|Brøndby IF,Danimarka Süper Lig,Sønderjyske Fodbold,Brøndby IF,1,0,1,1,,,1:4/4 3:1/1 201:1/1
-2026-11-27,E0|2026-11-27|Nottingham Forest|Chelsea,İngiltere Premier Lig,Nottingham Forest,Chelsea,1,0,3,2,,,1:1/2 3:2/3 201:1/1
+2026-11-27,E0|2026-11-27|Nottingham Forest|Chelsea,İngiltere Premier Lig,Nottingham F.,Chelsea,1,0,3,2,,,1:1/2 3:2/3 201:1/1
 2026-11-27,i|2026-11-27|O. H. Leuven|Kortrijk,Belçika Pro Lig,O. H. Leuven,Kortrijk,1,0,2,2,,,
 2026-11-28,D1|2026-11-28|FC Köln|Elversberg,Almanya Bundesliga,FC Köln,Elversberg,3,0,5,0,,,1:5/9 3:1/1 201:3/5
 2026-11-28,D1|2026-11-28|FSV Mainz 05|FC Union Berlin,Almanya Bundesliga,FSV Mainz 05,FC Union Berlin,0,1,2,1,,,1:6/4 3:2/1 201:3/3
@@ -581,8 +601,8 @@ tarih,kod,lig,ev,dep,iy_ev,iy_dep,ms_ev,ms_dep,hakem,goller,ist
 2026-11-28,D2|2026-11-28|Holstein Kiel|1. FC Kaiserslautern,Almanya Bundesliga 2,Holstein Kiel,1. FC Kaiserslautern,0,0,3,0,,,
 2026-11-28,D2|2026-11-28|VfL Osnabrück|Hannover 96,Almanya Bundesliga 2,VfL Osnabrück,Hannover 96,0,0,0,1,,,
 2026-11-28,E0|2026-11-28|Ipswich Town|Aston Villa,İngiltere Premier Lig,Ipswich Town,Aston Villa,1,2,2,2,,,1:4/7 3:2/5 201:2/3
-2026-11-28,E0|2026-11-28|Leeds United|Coventry City,İngiltere Premier Lig,Leeds Utd,Coventry City,2,0,3,0,,,1:9/3 3:1/1 201:7/1
-2026-11-28,E0|2026-11-28|Manchester United|Brentford,İngiltere Premier Lig,Manchester United,Brentford,0,2,0,4,,,1:5/5 3:3/1 201:3/1
+2026-11-28,E0|2026-11-28|Leeds United|Coventry City,İngiltere Premier Lig,Leeds Utd,Coventry,2,0,3,0,,,1:9/3 3:1/1 201:7/1
+2026-11-28,E0|2026-11-28|Manchester United|Brentford,İngiltere Premier Lig,Man. Utd,Brentford,0,2,0,4,,,1:5/5 3:3/1 201:3/1
 2026-11-28,SC0|2026-11-28|Aberdeen|Dundee,İskoçya Premiership,Aberdeen,Dundee,1,0,2,0,,,1:6/6 3:2/2 201:6/2
 2026-11-28,SC0|2026-11-28|Dundee United|St. Johnstone,İskoçya Premiership,Dundee Utd,St. Johnstone,1,4,2,7,,,1:12/10 3:0/1 201:7/6
 2026-11-28,SC0|2026-11-28|Motherwell|Hibernian,İskoçya Premiership,Motherwell,Hibernian,2,0,3,0,,,1:5/2 3:0/1 201:2/1
@@ -590,6 +610,7 @@ tarih,kod,lig,ev,dep,iy_ev,iy_dep,ms_ev,ms_dep,hakem,goller,ist
 2026-11-28,SC0|2026-11-28|St. Mirren|Kilmarnock,İskoçya Premiership,St. Mirren,Kilmarnock,1,1,1,4,,,1:2/6 3:2/2 201:1/3
 2026-11-28,i|2026-11-28|Cercle Brugge|Mechelen,Belçika Pro Lig,Cercle Brugge,Mechelen,2,1,3,1,,,
 2026-11-28,i|2026-11-28|Charleroi|SK Beveren,Belçika Pro Lig,Charleroi,SK Beveren,0,0,0,0,,,
+2026-11-28,i|2026-11-28|Lommel SK|Zulte Waregem,Belçika Pro Lig,Lommel SK,Zulte Waregem,0,0,0,1,,,
 2026-11-28,i|2026-11-28|Westerlo|RAAL La Louviere,Belçika Pro Lig,Westerlo,RAAL La Louviere,0,0,0,2,,,
 2026-11-29,D1|2026-11-29|Borussia Dortmund|Bayer 04 Leverkusen,Almanya Bundesliga,Borussia Dortmund,Bayer 04 Leverkusen,1,0,1,2,,,1:2/5 3:2/1 201:0/3
 2026-11-29,D1|2026-11-29|SC Freiburg|RB Leipzig,Almanya Bundesliga,SC Freiburg,RB Leipzig,2,0,2,2,,,1:4/4 3:0/3 201:3/2
@@ -608,18 +629,20 @@ tarih,kod,lig,ev,dep,iy_ev,iy_dep,ms_ev,ms_dep,hakem,goller,ist
 2026-11-29,E0|2026-11-29|Fulham|AFC Bournemouth,İngiltere Premier Lig,Fulham,Bournemouth,1,1,1,2,,,1:3/2 3:2/4 201:0/1
 2026-11-29,E0|2026-11-29|Sunderland|Tottenham Hotspur,İngiltere Premier Lig,Sunderland,Tottenham,0,1,0,2,,,1:1/5 3:2/2 201:0/1
 2026-11-29,SC0|2026-11-29|Hearts|Celtic,İskoçya Premiership,Hearts,Celtic,0,0,3,1,,,1:3/4 3:3/5 201:2/1
+2026-11-29,i|2026-11-29|Antwerp|Anderlecht,Belçika Pro Lig,Antwerp,Anderlecht,0,0,0,1,,,
+2026-11-29,i|2026-11-29|St. Truidense|KRC Genk,Belçika Pro Lig,St. Truidense,KRC Genk,1,0,3,3,,,
 2026-11-29,i|2026-11-29|Standard Liege|Club Brugge,Belçika Pro Lig,Standard Liege,Club Brugge,1,0,3,1,,,
-2026-11-29,i|2026-11-29|U. S. Gilloise|KAA Gent,Belçika Pro Lig,U. S. Gilloise,KAA Gent,1,0,3,1,,,
+2026-11-29,i|2026-11-29|Union Saint Gilloise|KAA Gent,Belçika Pro Lig,Union Saint Gilloise,KAA Gent,1,0,3,1,,,
 2026-11-30,DK|2026-11-30|Odense BK|Nordsjælland,Danimarka Süper Lig,Odense BK,Nordsjælland,1,1,2,1,,,1:5/7 3:5/1 201:4/5
-2026-12-01,E0|2026-12-01|Coventry City|Ipswich Town,İngiltere Premier Lig,Coventry City,Ipswich Town,1,0,2,0,,,1:4/7 3:0/2 201:3/1
+2026-12-01,E0|2026-12-01|Coventry City|Ipswich Town,İngiltere Premier Lig,Coventry,Ipswich Town,1,0,2,0,,,1:4/7 3:0/2 201:3/1
 2026-12-02,E0|2026-12-02|AFC Bournemouth|Brighton & Hove Albion,İngiltere Premier Lig,Bournemouth,Brighton,0,0,0,0,,,1:1/7 3:1/2 201:0/2
 2026-12-02,E0|2026-12-02|Aston Villa|Everton,İngiltere Premier Lig,Aston Villa,Everton,0,1,2,1,,,1:9/6 3:0/0 201:4/3
 2026-12-02,E0|2026-12-02|Brentford|Arsenal,İngiltere Premier Lig,Brentford,Arsenal,0,1,1,1,,,1:3/3 3:1/2 201:1/1
 2026-12-02,E0|2026-12-02|Chelsea|Crystal Palace,İngiltere Premier Lig,Chelsea,Crystal Palace,0,0,2,1,,,1:12/1 3:1/4 201:2/0
-2026-12-02,E0|2026-12-02|Hull City|Nottingham Forest,İngiltere Premier Lig,Hull City,Nottingham Forest,1,1,1,1,,,1:8/2 3:3/1 201:6/2
+2026-12-02,E0|2026-12-02|Hull City|Nottingham Forest,İngiltere Premier Lig,Hull City,Nottingham F.,1,1,1,1,,,1:8/2 3:3/1 201:6/2
 2026-12-02,E0|2026-12-02|Liverpool|Sunderland,İngiltere Premier Lig,Liverpool,Sunderland,1,1,2,1,,,1:10/2 3:1/1 201:4/1
 2026-12-02,E0|2026-12-02|Manchester City|Leeds United,İngiltere Premier Lig,Manchester City,Leeds Utd,2,0,2,0,,,1:5/5 3:0/0 201:1/1
-2026-12-02,E0|2026-12-02|Newcastle United|Manchester United,İngiltere Premier Lig,Newcastle Utd,Manchester United,1,0,2,1,,,1:4/3 3:3/3 201:1/0
+2026-12-02,E0|2026-12-02|Newcastle United|Manchester United,İngiltere Premier Lig,Newcastle Utd,Man. Utd,1,0,2,1,,,1:4/3 3:3/3 201:1/0
 2026-12-02,SC0|2026-12-02|Dundee|Celtic,İskoçya Premiership,Dundee,Celtic,1,1,1,3,,,1:1/8 3:0/1 201:1/3
 2026-12-02,SC0|2026-12-02|Falkirk|Motherwell,İskoçya Premiership,Falkirk,Motherwell,0,0,1,1,,,1:4/8 3:1/3 201:1/6
 2026-12-02,SC0|2026-12-02|Hearts|Aberdeen,İskoçya Premiership,Hearts,Aberdeen,3,1,4,1,,,1:9/4 3:2/4 201:6/3
@@ -647,8 +670,8 @@ tarih,kod,lig,ev,dep,iy_ev,iy_dep,ms_ev,ms_dep,hakem,goller,ist
 2026-12-05,E0|2026-12-05|Brentford|Manchester City,İngiltere Premier Lig,Brentford,Manchester City,0,1,1,1,,,1:7/4 3:1/1 201:5/2
 2026-12-05,E0|2026-12-05|Chelsea|Liverpool,İngiltere Premier Lig,Chelsea,Liverpool,1,0,3,0,,,1:7/3 3:4/4 201:5/2
 2026-12-05,E0|2026-12-05|Leeds United|Ipswich Town,İngiltere Premier Lig,Leeds Utd,Ipswich Town,1,0,2,1,,,1:3/2 3:2/3 201:3/0
-2026-12-05,E0|2026-12-05|Manchester United|Coventry City,İngiltere Premier Lig,Manchester United,Coventry City,3,0,3,1,,,1:4/5 3:1/2 201:2/1
-2026-12-05,E0|2026-12-05|Nottingham Forest|Brighton & Hove Albion,İngiltere Premier Lig,Nottingham Forest,Brighton,0,0,0,0,,,1:5/4 3:1/2 201:2/1
+2026-12-05,E0|2026-12-05|Manchester United|Coventry City,İngiltere Premier Lig,Man. Utd,Coventry,3,0,3,1,,,1:4/5 3:1/2 201:2/1
+2026-12-05,E0|2026-12-05|Nottingham Forest|Brighton & Hove Albion,İngiltere Premier Lig,Nottingham F.,Brighton,0,0,0,0,,,1:5/4 3:1/2 201:2/1
 2026-12-05,SC0|2026-12-05|Aberdeen|Dundee United,İskoçya Premiership,Aberdeen,Dundee Utd,1,0,1,2,,,1:8/9 3:1/1 201:4/6
 2026-12-05,SC0|2026-12-05|Celtic|St. Johnstone,İskoçya Premiership,Celtic,St. Johnstone,0,0,5,1,,,1:12/2 3:0/0 201:7/1
 2026-12-05,SC0|2026-12-05|Dundee|Falkirk,İskoçya Premiership,Dundee,Falkirk,0,0,1,0,,,1:7/6 3:1/1 201:4/4
@@ -671,7 +694,7 @@ tarih,kod,lig,ev,dep,iy_ev,iy_dep,ms_ev,ms_dep,hakem,goller,ist
 2026-12-11,D1|2026-12-11|Hamburger SV|Schalke 04,Almanya Bundesliga,Hamburger SV,Schalke 04,0,3,1,3,,,1:7/1 3:3/2 201:2/1
 2026-12-11,D2|2026-12-11|1. FC Magdeburg|1. FC Nürnberg,Almanya Bundesliga 2,1. FC Magdeburg,1. FC Nürnberg,0,0,1,1,,,
 2026-12-11,D2|2026-12-11|DSC Arminia Bielefeld|1. FC Kaiserslautern,Almanya Bundesliga 2,DSC Arminia Bielefeld,1. FC Kaiserslautern,1,1,2,2,,,
-2026-12-11,i|2026-12-11|KRC Genk|O. H. Leuven,Belçika Pro Lig,KRC Genk,O. H. Leuven,0,0,0,2,,,
+2026-12-11,i|2026-12-11|KRC Genk|O.H. Leuven,Belçika Pro Lig,KRC Genk,O.H. Leuven,0,0,0,2,,,
 2026-12-12,D1|2026-12-12|Borussia Dortmund|FC Augsburg,Almanya Bundesliga,Borussia Dortmund,FC Augsburg,4,0,4,2,,,1:10/8 3:2/2 201:9/1
 2026-12-12,D1|2026-12-12|Borussia Mönchengladbach|Eintracht Frankfurt,Almanya Bundesliga,Borussia Mönchengladbach,Eintracht Frankfurt,1,1,2,2,,,1:2/12 3:5/5 201:2/6
 2026-12-12,D1|2026-12-12|FC Köln|RB Leipzig,Almanya Bundesliga,FC Köln,RB Leipzig,3,1,4,1,,,1:4/13 3:2/1 201:3/5
@@ -700,18 +723,19 @@ tarih,kod,lig,ev,dep,iy_ev,iy_dep,ms_ev,ms_dep,hakem,goller,ist
 2026-12-13,D2|2026-12-13|VfL Osnabrück|FC St. Pauli,Almanya Bundesliga 2,VfL Osnabrück,FC St. Pauli,0,0,0,0,,,
 2026-12-13,E0|2026-12-13|Arsenal|AFC Bournemouth,İngiltere Premier Lig,Arsenal,Bournemouth,1,1,4,1,,,1:5/6 3:0/1 201:2/4
 2026-12-13,E0|2026-12-13|Brighton & Hove Albion|Everton,İngiltere Premier Lig,Brighton,Everton,1,0,2,1,,,1:1/6 3:2/2 201:1/1
-2026-12-13,E0|2026-12-13|Coventry City|Aston Villa,İngiltere Premier Lig,Coventry City,Aston Villa,0,2,0,6,,,1:4/6 3:2/2 201:3/4
-2026-12-13,E0|2026-12-13|Crystal Palace|Manchester United,İngiltere Premier Lig,Crystal Palace,Manchester United,1,0,2,1,,,1:0/10 3:2/1 201:0/1
-2026-12-13,E0|2026-12-13|Sunderland|Nottingham Forest,İngiltere Premier Lig,Sunderland,Nottingham Forest,1,1,2,2,,,1:3/2 3:2/3 201:1/2
+2026-12-13,E0|2026-12-13|Coventry City|Aston Villa,İngiltere Premier Lig,Coventry,Aston Villa,0,2,0,6,,,1:4/6 3:2/2 201:3/4
+2026-12-13,E0|2026-12-13|Crystal Palace|Manchester United,İngiltere Premier Lig,Crystal Palace,Man. Utd,1,0,2,1,,,1:0/10 3:2/1 201:0/1
+2026-12-13,E0|2026-12-13|Sunderland|Nottingham Forest,İngiltere Premier Lig,Sunderland,Nottingham F.,1,1,2,2,,,1:3/2 3:2/3 201:1/2
 2026-12-13,SC0|2026-12-13|Hearts|Motherwell,İskoçya Premiership,Hearts,Motherwell,2,0,3,0,,,1:6/8 3:2/2 201:2/4
 2026-12-13,i|2026-12-13|Anderlecht|Charleroi,Belçika Pro Lig,Anderlecht,Charleroi,0,0,3,0,,,
 2026-12-13,i|2026-12-13|Club Brugge|Westerlo,Belçika Pro Lig,Club Brugge,Westerlo,2,0,2,1,,,
-2026-12-13,i|2026-12-13|Mechelen|U. S. Gilloise,Belçika Pro Lig,Mechelen,U. S. Gilloise,0,2,0,4,,,
+2026-12-13,i|2026-12-13|KAA Gent|St. Truidense,Belçika Pro Lig,KAA Gent,St. Truidense,0,1,2,2,,,
+2026-12-13,i|2026-12-13|Mechelen|Union Saint Gilloise,Belçika Pro Lig,Mechelen,Union Saint Gilloise,0,2,0,4,,,
 2026-12-14,E0|2026-12-14|Hull City|Tottenham Hotspur,İngiltere Premier Lig,Hull City,Tottenham,2,0,2,0,,,1:5/12 3:4/3 201:2/2
 2026-12-18,D1|2026-12-18|FC Bayern München|Werder Bremen,Almanya Bundesliga,FC Bayern München,Werder Bremen,1,0,2,0,,,1:8/1 3:0/0 201:4/1
 2026-12-18,D2|2026-12-18|1. FC Nürnberg|VfL Osnabrück,Almanya Bundesliga 2,1. FC Nürnberg,VfL Osnabrück,1,0,2,2,,,
 2026-12-18,D2|2026-12-18|Energie Cottbus|Holstein Kiel,Almanya Bundesliga 2,Energie Cottbus,Holstein Kiel,0,0,1,0,,,
-2026-12-18,i|2026-12-18|Antwerp|O. H. Leuven,Belçika Pro Lig,Antwerp,O. H. Leuven,1,0,1,0,,,
+2026-12-18,i|2026-12-18|Antwerp|O.H. Leuven,Belçika Pro Lig,Antwerp,O.H. Leuven,1,0,1,0,,,
 2026-12-19,D1|2026-12-19|Bayer 04 Leverkusen|Eintracht Frankfurt,Almanya Bundesliga,Bayer 04 Leverkusen,Eintracht Frankfurt,1,0,4,1,,,1:6/5 3:1/2 201:3/2
 2026-12-19,D1|2026-12-19|Elversberg|Hamburger SV,Almanya Bundesliga,Elversberg,Hamburger SV,0,0,1,1,,,1:6/5 3:2/5 201:3/4
 2026-12-19,D1|2026-12-19|FC Augsburg|Paderborn,Almanya Bundesliga,FC Augsburg,Paderborn,0,1,3,2,,,1:6/0 3:2/1 201:2/0
@@ -721,7 +745,7 @@ tarih,kod,lig,ev,dep,iy_ev,iy_dep,ms_ev,ms_dep,hakem,goller,ist
 2026-12-19,D2|2026-12-19|Karlsruher SC|Dynamo Dresden,Almanya Bundesliga 2,Karlsruher SC,Dynamo Dresden,1,2,3,4,,,
 2026-12-19,D2|2026-12-19|VfL Bochum|1. FC Magdeburg,Almanya Bundesliga 2,VfL Bochum,1. FC Magdeburg,0,0,2,3,,,
 2026-12-19,D2|2026-12-19|VfL Wolfsburg|DSC Arminia Bielefeld,Almanya Bundesliga 2,VfL Wolfsburg,DSC Arminia Bielefeld,1,1,1,1,,,
-2026-12-19,E0|2026-12-19|AFC Bournemouth|Coventry City,İngiltere Premier Lig,Bournemouth,Coventry City,1,0,1,1,,,1:14/3 3:1/1 201:6/0
+2026-12-19,E0|2026-12-19|AFC Bournemouth|Coventry City,İngiltere Premier Lig,Bournemouth,Coventry,1,0,1,1,,,1:14/3 3:1/1 201:6/0
 2026-12-19,E0|2026-12-19|Brentford|Newcastle United,İngiltere Premier Lig,Brentford,Newcastle Utd,1,1,1,4,,,1:3/8 3:0/4 201:0/4
 2026-12-19,E0|2026-12-19|Leeds United|Fulham,İngiltere Premier Lig,Leeds Utd,Fulham,0,0,3,0,,,1:5/1 3:3/2 201:1/1
 2026-12-19,E0|2026-12-19|Liverpool|Tottenham Hotspur,İngiltere Premier Lig,Liverpool,Tottenham,1,0,2,1,,,1:7/5 3:4/3 201:2/1
@@ -740,9 +764,9 @@ tarih,kod,lig,ev,dep,iy_ev,iy_dep,ms_ev,ms_dep,hakem,goller,ist
 2026-12-20,D2|2026-12-20|1. FC Heidenheim 1846|Eintracht Braunschweig,Almanya Bundesliga 2,1. FC Heidenheim 1846,Eintracht Braunschweig,1,1,3,2,,,
 2026-12-20,D2|2026-12-20|Hannover 96|1. FC Kaiserslautern,Almanya Bundesliga 2,Hannover 96,1. FC Kaiserslautern,2,1,3,1,,,
 2026-12-20,D2|2026-12-20|SV Darmstadt 98|SpVgg Greuther Fürth,Almanya Bundesliga 2,SV Darmstadt 98,SpVgg Greuther Fürth,2,0,2,0,,,
-2026-12-20,E0|2026-12-20|Arsenal|Manchester United,İngiltere Premier Lig,Arsenal,Manchester United,2,1,3,2,,,1:4/6 3:2/4 201:2/1
+2026-12-20,E0|2026-12-20|Arsenal|Manchester United,İngiltere Premier Lig,Arsenal,Man. Utd,2,1,3,2,,,1:4/6 3:2/4 201:2/1
 2026-12-20,E0|2026-12-20|Brighton & Hove Albion|Ipswich Town,İngiltere Premier Lig,Brighton,Ipswich Town,1,0,4,0,,,1:12/1 3:1/2 201:6/0
-2026-12-20,E0|2026-12-20|Nottingham Forest|Everton,İngiltere Premier Lig,Nottingham Forest,Everton,1,0,2,1,,,1:4/3 3:2/3 201:3/1
+2026-12-20,E0|2026-12-20|Nottingham Forest|Everton,İngiltere Premier Lig,Nottingham F.,Everton,1,0,2,1,,,1:4/3 3:2/3 201:3/1
 2026-12-20,E0|2026-12-20|Sunderland|Crystal Palace,İngiltere Premier Lig,Sunderland,Crystal Palace,0,2,2,2,,,1:7/2 3:2/2 201:0/1
 2026-12-20,SC0|2026-12-20|Aberdeen|Celtic,İskoçya Premiership,Aberdeen,Celtic,0,2,0,3,,,1:5/10 3:0/0 201:1/5
 2026-12-20,SC0|2026-12-20|Rangers|Hearts,İskoçya Premiership,Rangers,Hearts,2,0,4,1,,,1:5/5 3:2/4 201:3/2
@@ -751,3 +775,15 @@ tarih,kod,lig,ev,dep,iy_ev,iy_dep,ms_ev,ms_dep,hakem,goller,ist
 2026-12-20,i|2026-12-20|U. S. Gilloise|Club Brugge,Belçika Pro Lig,U. S. Gilloise,Club Brugge,2,1,2,2,,,
 2026-12-20,i|2026-12-20|Westerlo|KAA Gent,Belçika Pro Lig,Westerlo,KAA Gent,2,0,3,2,,,
 2026-12-21,E0|2026-12-21|Chelsea|Aston Villa,İngiltere Premier Lig,Chelsea,Aston Villa,0,2,0,2,,,1:8/0 3:2/4 201:5/0
+2026-12-26,E0|2026-12-26|Aston Villa|Leeds United,İngiltere Premier Lig,Aston Villa,Leeds Utd,2,0,2,0,,,1:5/5 3:3/2 201:2/1
+2026-12-26,E0|2026-12-26|Everton|Sunderland,İngiltere Premier Lig,Everton,Sunderland,0,1,0,2,,,1:11/4 3:3/2 201:4/1
+2026-12-26,E0|2026-12-26|Fulham|Brighton & Hove Albion,İngiltere Premier Lig,Fulham,Brighton,0,1,0,4,,,1:4/11 3:3/3 201:2/7
+2026-12-26,E0|2026-12-26|Hull City|Liverpool,İngiltere Premier Lig,Hull City,Liverpool,0,1,1,1,,,1:2/8 3:3/1 201:1/7
+2026-12-26,E0|2026-12-26|Ipswich Town|Brentford,İngiltere Premier Lig,Ipswich Town,Brentford,0,0,0,0,,,1:2/3 3:1/0 201:2/1
+2026-12-26,E0|2026-12-26|Newcastle United|Manchester City,İngiltere Premier Lig,Newcastle Utd,Manchester City,1,2,1,2,,,1:6/4 3:0/1 201:3/1
+2026-12-26,E0|2026-12-26|Tottenham Hotspur|AFC Bournemouth,İngiltere Premier Lig,Tottenham,Bournemouth,1,0,1,0,,,1:5/4 3:2/2 201:2/1
+2026-12-26,SC0|2026-12-26|Celtic|Motherwell,İskoçya Premiership,Celtic,Motherwell,0,0,1,1,,,1:7/4 3:1/1 201:3/3
+2026-12-26,SC0|2026-12-26|Dundee|St. Mirren,İskoçya Premiership,Dundee,St. Mirren,1,1,3,2,,,1:4/5 3:0/6 201:2/2
+2026-12-26,SC0|2026-12-26|Falkirk|Dundee United,İskoçya Premiership,Falkirk,Dundee Utd,0,1,0,1,,,1:4/9 3:3/3 201:1/8
+2026-12-26,SC0|2026-12-26|Kilmarnock|Rangers,İskoçya Premiership,Kilmarnock,Rangers,0,2,1,4,,,1:7/13 3:2/0 201:3/8
+2026-12-26,SC0|2026-12-26|St. Johnstone|Aberdeen,İskoçya Premiership,St. Johnstone,Aberdeen,2,1,2,3,,,1:6/5 3:2/0 201:1/2
