@@ -1,21 +1,21 @@
-# 2026-12-26 taslak · oranlar 26 Ara 11.31 (Nesine)
-Seçili liglerde 29 futbol maçı var (bültende 225); 29 aday; güven yüzünden 0, MBS yüzünden 0 maç elendi.
+# 2026-12-26 taslak · oranlar 26 Ara 12.42 (Nesine)
+Seçili liglerde 29 futbol maçı var (bültende 223); 29 aday; güven yüzünden 0, MBS yüzünden 0 maç elendi.
 En güvenilir kupon %47,6; art arda 5 basamak ≈ %2,4.
 
-## Kupon 1 · oran 1,36 · güven %47.6 · risk: pas (başa baş için güven %73,5 gerekir)
+## Kupon 1 · oran 1,35 · güven %47.6 · risk: pas (başa baş için güven %74,1 gerekir)
 3407044 | 22:45 RAAL La Louviere – SK Beveren | Belçika Pro Lig | ÇŞ 1-2 1,15 | piyasa 72.7 model 65.5 geçmiş 75.5 → %69 (başa baş %87,0) | alt: 3,5 Alt 1,21 (%68); ÇŞ X-2 1,26 (%63); ÇŞ 1-X 1,35 (%61)
   birleşik: gol 2,9 (1,5Ü %79, 2,5Ü %56, 3,5Ü %33)
-3407266 | 18:00 Cardiff City – Millwall | İngiltere Championship | ÇŞ 1-X 1,18 | piyasa 70.4 model 69.8 geçmiş 73.5 · Football Analytics 63.8 → %69 (başa baş %84,7) | alt: ÇŞ 1-2 1,11 (%65); 4,5 Alt 1,15 (%76); KG Var 1,23 (%63)
+3407266 | 18:00 Cardiff City – Millwall | İngiltere Championship | ÇŞ 1-X 1,17 | piyasa 71.1 model 69.8 geçmiş 73.5 · Football Analytics 63.8 → %69 (başa baş %85,5) | alt: ÇŞ 1-2 1,10 (%65); 4,5 Alt 1,17 (%76); KG Var 1,23 (%63)
   birleşik: gol 2,9 (1,5Ü %78, 2,5Ü %55, 3,5Ü %33)
 
 ## Kupon 2 · oran 1,39 · güven %47.6 · risk: pas (başa baş için güven %71,9 gerekir)
-3407267 | 18:00 Blackburn R. – Birmingham | İngiltere Championship | ÇŞ 1-2 1,15 | piyasa 72.9 model 66.0 geçmiş 74.0 · Football Analytics 73.1 → %69 (başa baş %87,0) | alt: 3,5 Alt 1,19 (%73); 1,5 Üst 1,11 (%72); ÇŞ X-2 1,16 (%70)
+3407267 | 18:00 Blackburn R. – Birmingham | İngiltere Championship | ÇŞ 1-2 1,15 | piyasa 72.9 model 66.0 geçmiş 74.0 · Football Analytics 73.1 → %69 (başa baş %87,0) | alt: 3,5 Alt 1,18 (%74); 1,5 Üst 1,11 (%72); ÇŞ X-2 1,16 (%70)
   birleşik: gol 2,6 (1,5Ü %74, 2,5Ü %49, 3,5Ü %27)
 3407271 | 18:00 Lincoln City – W. Bromwich | İngiltere Championship | 1,5 Üst 1,21 | piyasa 68.9 model 70.4 geçmiş 73.8 · Football Analytics 67.9 → %69 (başa baş %82,6) | alt: ÇŞ 1-2 1,17 (%68); 3,5 Alt 1,09 (%76); ÇŞ X-2 1,11 (%74)
   birleşik: gol 2,6 (1,5Ü %74, 2,5Ü %49, 3,5Ü %27)
 
-## Kupon 3 · oran 1,43 · güven %47.6 · risk: pas (başa baş için güven %69,9 gerekir)
-3407302 | 18:00 Everton – Sunderland | İngiltere Premier Lig | 1,5 Üst 1,16 | piyasa 71.8 model 67.3 geçmiş 76.4 · Football Analytics 63.8 → %69 (başa baş %86,2) | alt: ÇŞ 1-2 1,16 (%62); 3,5 Alt 1,13 (%76); ÇŞ 1-X 1,09 (%75)
+## Kupon 3 · oran 1,44 · güven %47.6 · risk: pas (başa baş için güven %69,4 gerekir)
+3407302 | 18:00 Everton – Sunderland | İngiltere Premier Lig | 1,5 Üst 1,17 | piyasa 71.0 model 67.3 geçmiş 76.4 · Football Analytics 63.8 → %69 (başa baş %85,5) | alt: ÇŞ 1-2 1,16 (%62); 3,5 Alt 1,11 (%76); ÇŞ 1-X 1,09 (%75)
   birleşik: gol 2,8 (1,5Ü %76, 2,5Ü %52, 3,5Ü %30)
 3407303 | 15:30 Aston Villa – Leeds Utd | İngiltere Premier Lig | 3,5 Alt 1,23 | piyasa 67.8 model 71.2 geçmiş 67.4 · Football Analytics 70.9 → %69 (başa baş %81,3) | alt: ÇŞ 1-2 1,15 (%63); ÇŞ X-2 1,49 (%60); 1,5 Üst 1,09 (%75)
   birleşik: gol 2,9 (1,5Ü %78, 2,5Ü %55, 3,5Ü %33)
@@ -23,13 +23,13 @@ En güvenilir kupon %47,6; art arda 5 basamak ≈ %2,4.
 ## Kupon 4 · oran 1,47 · güven %46.2 · risk: pas (başa baş için güven %68,0 gerekir)
 3407270 | 18:00 QPR – Bristol City | İngiltere Championship | 3,5 Alt 1,28 | piyasa 65.1 model 72.3 geçmiş 74.0 · Football Analytics 70.4 → %68 (başa baş %78,1) | alt: ÇŞ 1-2 1,09 (%65); 1,5 Üst 1,06 (%75); Dep 0,5 Üst 1,31 (%65)
   birleşik: gol 2,6 (1,5Ü %73, 2,5Ü %48, 3,5Ü %26)
-3407042 | 18:00 Kortrijk – Cercle Brugge | Belçika Pro Lig | ÇŞ 1-2 1,15 | piyasa 73.1 model 64.7 geçmiş 74.9 → %68 (başa baş %87,0) | alt: 3,5 Alt 1,23 (%66); ÇŞ X-2 1,29 (%65); ÇŞ 1-X 1,32 (%61) | ⚠ piyasa-model farkı 8
+3407042 | 18:00 Kortrijk – Cercle Brugge | Belçika Pro Lig | ÇŞ 1-2 1,15 | piyasa 73.1 model 64.7 geçmiş 74.9 → %68 (başa baş %87,0) | alt: 3,5 Alt 1,22 (%66); ÇŞ X-2 1,29 (%65); ÇŞ 1-X 1,32 (%61) | ⚠ piyasa-model farkı 8
   birleşik: gol 2,8 (1,5Ü %77, 2,5Ü %54, 3,5Ü %32)
 
-## Kupon 5 · oran 1,28 · güven %46.2 · risk: pas (başa baş için güven %78,1 gerekir)
+## Kupon 5 · oran 1,29 · güven %46.2 · risk: pas (başa baş için güven %77,5 gerekir)
 3407045 | 20:15 O. H. Leuven – Westerlo | Belçika Pro Lig | ÇŞ 1-2 1,11 | piyasa 75.1 model 61.1 geçmiş 75.6 → %68 (başa baş %90,1) | alt: ÇŞ 1-X 1,17 (%66); 3,5 Alt 1,37 (%64); ÇŞ X-2 1,53 (%61) | ⚠ piyasa-model farkı 14
   birleşik: gol 2,9 (1,5Ü %79, 2,5Ü %56, 3,5Ü %34)
-3407168 | 18:00 Dundee – St. Mirren | İskoçya Premiership | ÇŞ 1-2 1,15 | piyasa 72.9 model 64.1 geçmiş 76.0 → %68 (başa baş %87,0) | alt: 3,5 Alt 1,22 (%67); ÇŞ 1-X 1,29 (%63); ÇŞ X-2 1,32 (%61) | ⚠ piyasa-model farkı 9
+3407168 | 18:00 Dundee – St. Mirren | İskoçya Premiership | ÇŞ 1-2 1,16 | piyasa 72.4 model 64.1 geçmiş 76.0 → %68 (başa baş %86,2) | alt: 3,5 Alt 1,22 (%67); ÇŞ X-2 1,30 (%62); ÇŞ 1-X 1,30 (%62) | ⚠ piyasa-model farkı 8
   birleşik: gol 3,0 (1,5Ü %80, 2,5Ü %58, 3,5Ü %35)
 
 ## Basket Kuponu · oran 1,28 · güven %62 · risk: pas (başa baş için güven %78,1 gerekir)
@@ -40,13 +40,13 @@ En güvenilir kupon %47,6; art arda 5 basamak ≈ %2,4.
   birleşik: gol 2,9 (1,5Ü %79, 2,5Ü %55, 3,5Ü %33)
 3407268 | 15:30 Sheffield Utd – Middlesbrough | İngiltere Championship | ÇŞ 1-2 1,15 | piyasa 72.7 model 64.1 geçmiş 74.1 · Football Analytics 75.6 → %68 (başa baş %87,0) | alt: ÇŞ X-2 1,17 (%67); 1,5 Üst 1,12 (%74); 3,5 Alt 1,17 (%70) | ⚠ piyasa-model farkı 9
   birleşik: gol 2,7 (1,5Ü %75, 2,5Ü %50, 3,5Ü %28)
-3407306 | 18:00 Tottenham – Bournemouth | İngiltere Premier Lig | ÇŞ 1-2 1,15 | piyasa 73.0 model 63.0 geçmiş 75.3 · Football Analytics 73.2 → %67 (başa baş %87,0) | alt: 3,5 Alt 1,26 (%67); ÇŞ X-2 1,42 (%64); ÇŞ 1-X 1,20 (%64) | ⚠ piyasa-model farkı 10
+3407306 | 18:00 Tottenham – Bournemouth | İngiltere Premier Lig | ÇŞ 1-2 1,15 | piyasa 73.0 model 63.0 geçmiş 75.3 · Football Analytics 73.2 → %67 (başa baş %87,0) | alt: 3,5 Alt 1,27 (%67); ÇŞ X-2 1,42 (%64); ÇŞ 1-X 1,20 (%64) | ⚠ piyasa-model farkı 10
   birleşik: gol 2,9 (1,5Ü %79, 2,5Ü %56, 3,5Ü %34)
 3407167 | 18:00 St. Johnstone – Aberdeen | İskoçya Premiership | 3,5 Alt 1,26 | piyasa 65.9 model 69.8 geçmiş 65.4 → %66 (başa baş %79,4) | alt: ÇŞ X-2 1,40 (%65); ÇŞ 1-X 1,23 (%64); ÇŞ 1-2 1,14 (%63)
   birleşik: gol 3,0 (1,5Ü %80, 2,5Ü %57, 3,5Ü %35)
-3407164 | 18:00 Falkirk – Dundee Utd | İskoçya Premiership | ÇŞ 1-2 1,13 | piyasa 74.2 model 58.2 geçmiş 75.8 → %66 (başa baş %88,5) | alt: ÇŞ 1-X 1,32 (%64); ÇŞ X-2 1,31 (%62); 3,5 Alt 1,39 (%61) | ⚠ piyasa-model farkı 16
+3407164 | 18:00 Falkirk – Dundee Utd | İskoçya Premiership | ÇŞ 1-2 1,13 | piyasa 74.2 model 58.2 geçmiş 75.8 → %66 (başa baş %88,5) | alt: ÇŞ 1-X 1,32 (%64); ÇŞ X-2 1,31 (%62); 3,5 Alt 1,41 (%61) | ⚠ piyasa-model farkı 16
   birleşik: gol 3,0 (1,5Ü %79, 2,5Ü %57, 3,5Ü %34)
-3407274 | 18:00 Preston – Derby County | İngiltere Championship | ÇŞ 1-2 1,17 | piyasa 71.1 model 61.5 geçmiş 73.2 · Football Analytics 75.0 → %66 (başa baş %85,5) | alt: ÇŞ 1-X 1,28 (%65); ÇŞ X-2 1,29 (%64); 3,5 Alt 1,13 (%73) | ⚠ piyasa-model farkı 10
+3407274 | 18:00 Preston – Derby County | İngiltere Championship | ÇŞ 1-2 1,17 | piyasa 71.2 model 61.5 geçmiş 73.2 · Football Analytics 75.0 → %66 (başa baş %85,5) | alt: ÇŞ X-2 1,29 (%64); ÇŞ 1-X 1,29 (%64); 3,5 Alt 1,13 (%73) | ⚠ piyasa-model farkı 10
   birleşik: gol 2,5 (1,5Ü %72, 2,5Ü %46, 3,5Ü %25)
 
 ## Karne
