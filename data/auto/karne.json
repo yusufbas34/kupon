@@ -41,10 +41,10 @@
  },
  "secim": {
   "Futbol": {
-   "n": 13,
-   "tutan": 9,
-   "beklenen": 9.2,
-   "donus": 9.8
+   "n": 14,
+   "tutan": 10,
+   "beklenen": 9.6,
+   "donus": 11.69
   },
   "Basket": {
    "n": 1,
@@ -73,10 +73,10 @@
    "donus": 0.0
   },
   "İskoçya Premiership": {
-   "n": 2,
-   "tutan": 2,
-   "beklenen": 1.5,
-   "donus": 2.18
+   "n": 3,
+   "tutan": 3,
+   "beklenen": 1.9,
+   "donus": 4.07
   },
   "İngiltere Premier Lig": {
    "n": 6,
@@ -105,10 +105,10 @@
    "donus": 3.2
   },
   "Üst": {
-   "n": 3,
-   "tutan": 2,
-   "beklenen": 2.3,
-   "donus": 2.18
+   "n": 4,
+   "tutan": 3,
+   "beklenen": 2.7,
+   "donus": 4.07
   },
   "Korner": {
    "n": 4,
@@ -137,10 +137,10 @@
    "donus": 3.37
   },
   "1,30 ve üstü": {
-   "n": 2,
-   "tutan": 0,
-   "beklenen": 0.8,
-   "donus": 0.0
+   "n": 3,
+   "tutan": 1,
+   "beklenen": 1.2,
+   "donus": 1.89
   }
  },
  "model": {
@@ -151,31 +151,31 @@
    "donus": 5.49
   },
   "Model görüşü var": {
-   "n": 7,
-   "tutan": 4,
-   "beklenen": 4.8,
-   "donus": 4.31
+   "n": 8,
+   "tutan": 5,
+   "beklenen": 5.2,
+   "donus": 6.2
   }
  },
  "olcum": {
-  "n": 13,
-  "brier": 0.1546,
-  "temel": 0.213,
-  "kapanis_n": 8,
+  "n": 14,
+  "brier": 0.1684,
+  "temel": 0.2041,
+  "kapanis_n": 9,
   "dusen": 2,
-  "kapanis_ort": 0.47,
+  "kapanis_ort": 0.42,
   "aralik": [
-   42.4,
-   87.3
+   45.4,
+   88.3
   ],
-  "beklenen": 70.6
+  "beklenen": 68.5
  },
  "yaris": {
-  "n": 7,
-  "piyasa": 0.6081,
-  "model": 0.6599,
-  "fark": 0.0518,
-  "pay": 0.0611
+  "n": 8,
+  "piyasa": 0.6344,
+  "model": 0.6838,
+  "fark": 0.0493,
+  "pay": 0.0531
  },
  "pay": {
   "n": 249,
