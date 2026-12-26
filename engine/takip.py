@@ -13,7 +13,7 @@ TEKRAR, OMUR, TAZELE, VAZGEC = 5, 5.3 * 3600, 1800, 5 * 3600      # dakika; sani
 DEVRE = os.path.join(K.AUTO, "devre.json")
 U_CANLI = "https://sportsbookv2.iddaa.com/sportsbook/events?st=1&type=1&version=0"
 
-def tur(c, i): return "futbol" if c.get("sport") != "basketbol" else "nba" if "NBA" in i.get("l", "") else "basket"
+def tur(c, i): return "futbol" if "basketbol" not in (c.get("sport"), i.get("sport")) else "nba" if "NBA" in i.get("l", "") else "basket"
 
 def isler(simdi):
     """[(saat, "devre" | "bitis", kod)]: yayındaki, sonucu yazılmamış maçların bakılacak saatleri"""
