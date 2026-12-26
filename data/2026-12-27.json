@@ -1,0 +1,1988 @@
+{
+ "date": "2026-12-27",
+ "n": 1,
+ "attempt": 2,
+ "oddsAt": "27 Ara 01.40 (Nesine)",
+ "note": "Merdivenin 1. basamağı (2. deneme). Bugün pas; ille oynanacaksa 1,5 Üst Kuponu 1 (3409857 + 3409858), kasanın en çok %0,5'i kadar; kayıptan sonra miktar artırılmaz. En güvenilir kupon %63,2; art arda 5 basamak ≈ %10,1. Şu türlerde 2 kupon çıkmadı, uyan maç az: 1,5 Üst, Maç Sonucu. Kaybetmeyi göze alabileceğin kadarıyla oyna kral.",
+ "status": "pending",
+ "coupons": [
+  {
+   "tur": "gol",
+   "name": "1,5 Üst Kuponu 1",
+   "odd": "1,16",
+   "conf": 59.3,
+   "status": "pending",
+   "note": "Risk: pas (başa baş için güven %86,2 gerekir). Nesine'de iki bacağı da oynanabilir en iyi ihtimalli kupon; tutma %59,3, oran 1,16 başa başı (%86,2) karşılamıyor ve kadro haberi güncel değil.",
+   "items": [
+    {
+     "id": "3409857",
+     "code": 3409857,
+     "m": "Mechelen – Zulte Waregem",
+     "l": "Belçika Pro Lig",
+     "t": "21:15",
+     "mbs": 1,
+     "p": "1,5 Üst",
+     "o": "1,09",
+     "pm": 76.5,
+     "pl": 79.1,
+     "pf": null,
+     "px": null,
+     "xf": "1,29",
+     "xo": null,
+     "dn": false,
+     "pr": 77,
+     "vt": 77.2,
+     "res": "pending",
+     "score": "",
+     "alt": [],
+     "why": [
+      "Seçim: maçta en az 2 gol olursa tutar, aksi halde yatar.",
+      "Piyasa: Nesine oranı 1,09 → pay ayıklanınca %76,5.",
+      "Son maçlarda bu seçim: Mechelen 14/20 tutardı, Zulte Waregem 17/20 tutardı.",
+      "iddaa·lab modeli: beklenen gol 1,42 – 1,52, bu seçim %79,1.",
+      "En olası skorlar (model): 1-1 (%11), 1-2 (%9), 2-1 (%8), 0-1 (%8).",
+      "Mechelen son 5 maç: SK Beveren 1-1 (D) · Union Saint Gilloise 0-4 (İ) · Rochefort 0-1 (D) · Cercle Brugge 1-3 (D) · Club Brugge 1-5 (İ) → maç başı 0,6 attı, 2,8 yedi; 2,5 üst 3/5, KG var 3/5.",
+      "Zulte Waregem son 5 maç: Cercle Brugge 3-3 (D) · Standard Liege 4-2 (İ) · Cercle Brugge 3-0 (İ) · Lommel SK 1-0 (D) · Antwerp 2-2 (İ) → maç başı 2,6 attı, 1,4 yedi; 2,5 üst 4/5, KG var 3/5.",
+      "Gol istatistiği: Mechelen maç başı genelde 0,6 attı / 2,8 rakip (son 5), iç sahada 2,2 attı / 2,6 rakip (son 5); Zulte Waregem maç başı genelde 2,6 attı / 1,4 rakip (son 5), dış sahada 1,0 attı / 2,6 rakip (son 5).",
+      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 3,0 (1,4 + 1,6) → 1,5 üst %81, 2,5 üst %58, 3,5 üst %36.",
+      "Aralarındaki son 2 maç istatistiği: Mechelen 2-1 Zulte Waregem · Zulte Waregem 1-1 Mechelen; 2,5 üst 1/2.",
+      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %80,5.",
+      "Dış görüş: Avrupa piyasası %77,3.",
+      "Risk: Seçimin yatma ihtimali %23.",
+      "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
+      "Güven: (%76,5 piyasa + %79,1 model) / 2 → %77.",
+      "Yorum: Güven %77, bizim veri %77,2, piyasa 76,5 ve model 79,1 aynı yönde; beklenen gol 3,0 ile 1,5 çizgisinin 1,5 üstünde. Son 20 maçta Mechelen 14, Zulte 17 kez tuttu; Avrupa piyasası 77,3. Başa baş %91,7 olduğu için fiyat zayıf.",
+      "Kadro: güncel haber bulunamadı. Eksik veri: eldeki sakat listesi Şubat 2026'dan kalma."
+     ],
+     "src": [
+      "Nesine bülteni (27 Ara 01.40)",
+      "iddaa·lab modeli (27 Ara 01.40)",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner ve kart: arşivde yeterli maç yok",
+      "Dış görüş: Avrupa piyasası",
+      "Kadro: otomatik kontrol edilmedi"
+     ],
+     "form": {
+      "h": {
+       "team": "Mechelen",
+       "side": "maç",
+       "last": [
+        {
+         "r": "B",
+         "d": "2026-12-19",
+         "opp": "SK Beveren (D)",
+         "ft": "1-1",
+         "ht": "1-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-13",
+         "opp": "Union Saint Gilloise (İ)",
+         "ft": "0-4",
+         "ht": "0-2"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-06",
+         "opp": "Rochefort (D)",
+         "ft": "0-1",
+         "ht": "0-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-11-28",
+         "opp": "Cercle Brugge (D)",
+         "ft": "1-3",
+         "ht": "1-2"
+        },
+        {
+         "r": "M",
+         "d": "2026-11-21",
+         "opp": "Club Brugge (İ)",
+         "ft": "1-5",
+         "ht": "0-2"
+        }
+       ]
+      },
+      "a": {
+       "team": "Zulte Waregem",
+       "side": "maç",
+       "last": [
+        {
+         "r": "B",
+         "d": "2026-12-19",
+         "opp": "Cercle Brugge (D)",
+         "ft": "3-3",
+         "ht": "1-1"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-12",
+         "opp": "Standard Liege (İ)",
+         "ft": "4-2",
+         "ht": "3-1"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-05",
+         "opp": "Cercle Brugge (İ)",
+         "ft": "3-0",
+         "ht": "1-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-11-28",
+         "opp": "Lommel SK (D)",
+         "ft": "1-0",
+         "ht": "0-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-11-21",
+         "opp": "Antwerp (İ)",
+         "ft": "2-2",
+         "ht": "0-2"
+        }
+       ]
+      }
+     },
+     "ham": {
+      "ev": [
+       "12-19 dep SK Beveren 1-1 PL",
+       "12-13 iç Union Saint Gilloise 0-4 PL",
+       "12-06 dep Rochefort 0-1 BVB",
+       "11-28 dep Cercle Brugge 1-3 PL",
+       "11-21 iç Club Brugge 1-5 PL",
+       "11-07 dep O.H. Leuven 0-2 PL",
+       "11-04 dep Kortrijk 3-1 PL",
+       "10-31 iç KRC Genk 1-0 PL",
+       "10-18 iç Eupen 5-1 BVB",
+       "10-11 iç St. Truidense 4-3 PL"
+      ],
+      "dep": [
+       "12-19 dep Cercle Brugge 3-3 PL",
+       "12-12 iç Standard Liege 4-2 PL",
+       "12-05 iç Cercle Brugge 3-0 BVB",
+       "11-28 dep Lommel SK 1-0 PL",
+       "11-21 iç Antwerp 2-2 PL",
+       "11-08 dep St. Truidense 1-4 PL",
+       "10-30 iç Club Brugge 2-4 PL",
+       "10-24 dep RAAL La Louviere 0-3 PL",
+       "10-17 iç RFC Seraing 3-0 BVB",
+       "10-10 iç KAA Gent 0-2 PL"
+      ],
+      "aralarinda": [
+       "02-28 iç Zulte Waregem 2-1 PL",
+       "07-26 dep Zulte Waregem 1-1 PL"
+      ],
+      "tablo": {
+       "lig": "Pro League 26/27",
+       "n": 18,
+       "h": {
+        "r": 16,
+        "p": 15,
+        "w": 3,
+        "d": 4,
+        "l": 8,
+        "gf": 16,
+        "ga": 33,
+        "pt": 13
+       },
+       "a": {
+        "r": 8,
+        "p": 15,
+        "w": 5,
+        "d": 4,
+        "l": 6,
+        "gf": 23,
+        "ga": 27,
+        "pt": 19
+       }
+      }
+     }
+    },
+    {
+     "id": "3409858",
+     "code": 3409858,
+     "m": "KAA Gent – Antwerp",
+     "l": "Belçika Pro Lig",
+     "t": "20:30",
+     "mbs": 1,
+     "p": "1,5 Üst",
+     "o": "1,06",
+     "pm": 78.2,
+     "pl": 76.9,
+     "pf": null,
+     "px": null,
+     "xf": "1,27",
+     "xo": null,
+     "dn": false,
+     "pr": 77,
+     "vt": 76.1,
+     "res": "pending",
+     "score": "",
+     "alt": [],
+     "why": [
+      "Seçim: maçta en az 2 gol olursa tutar, aksi halde yatar.",
+      "Piyasa: Nesine oranı 1,06 → pay ayıklanınca %78,2.",
+      "Son maçlarda bu seçim: KAA Gent 15/20 tutardı, Antwerp 15/20 tutardı.",
+      "iddaa·lab modeli: beklenen gol 1,55 – 1,25, bu seçim %76,9.",
+      "En olası skorlar (model): 1-1 (%12), 1-0 (%9), 2-1 (%9), 0-1 (%8).",
+      "KAA Gent son 5 maç: Westerlo 2-3 (D) · Brann 2-0 (İ) · St. Truidense 2-2 (İ) · FC Thun 3-2 (D) · Union Saint Gilloise 1-3 (D) → maç başı 2,0 attı, 2,0 yedi; 2,5 üst 4/5, KG var 4/5.",
+      "Antwerp son 5 maç: O.H. Leuven 1-0 (İ) · RAAL La Louviere 2-2 (D) · O.H. Leuven 1-2 (İ) · Anderlecht 0-1 (İ) · Zulte Waregem 2-2 (D) → maç başı 1,2 attı, 1,4 yedi; 2,5 üst 3/5, KG var 3/5.",
+      "Gol istatistiği: KAA Gent maç başı genelde 2,0 attı / 2,0 rakip (son 5), iç sahada 2,0 attı / 0,6 rakip (son 5); Antwerp maç başı genelde 1,2 attı / 1,4 rakip (son 5), dış sahada 1,4 attı / 2,2 rakip (son 5).",
+      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,7 (1,5 + 1,2) → 1,5 üst %76, 2,5 üst %51, 3,5 üst %29.",
+      "Aralarındaki son 5 maç istatistiği: KAA Gent 0-2 Antwerp · Antwerp 1-2 KAA Gent · KAA Gent 0-3 Antwerp · Antwerp 0-1 KAA Gent · Antwerp 0-1 KAA Gent; 2,5 üst 2/5.",
+      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %75,5.",
+      "Dış görüş: Avrupa piyasası %78,9.",
+      "Risk: Seçimin yatma ihtimali %23.",
+      "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
+      "Güven: (%78,2 piyasa + %76,9 model) / 2, geçmiş maçlar ve dış görüşler daha düşük olduğu için aşağı çekildi → %77.",
+      "Yorum: Güven %77, bizim veri %76,1, piyasa 78,2 ve model 76,9 uyumlu; beklenen gol 2,7. İki takımda da son 20 maçta 15 kez tuttu, aralarında 4/6. Gent 14 günde 3 maç oynadı; başa baş %94,3 güvenin çok üstünde.",
+      "Kadro: güncel haber bulunamadı. Eksik veri: bulunan sakat ve ceza listesi Aralık 2025'e ait."
+     ],
+     "src": [
+      "Nesine bülteni (27 Ara 01.40)",
+      "iddaa·lab modeli (27 Ara 01.40)",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner ve kart: arşivde yeterli maç yok",
+      "Dış görüş: Avrupa piyasası",
+      "Kadro: otomatik kontrol edilmedi"
+     ],
+     "form": {
+      "h": {
+       "team": "KAA Gent",
+       "side": "maç",
+       "last": [
+        {
+         "r": "M",
+         "d": "2026-12-20",
+         "opp": "Westerlo (D)",
+         "ft": "2-3",
+         "ht": "0-2"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-17",
+         "opp": "Brann (İ)",
+         "ft": "2-0",
+         "ht": "1-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-13",
+         "opp": "St. Truidense (İ)",
+         "ft": "2-2",
+         "ht": "0-1"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-10",
+         "opp": "FC Thun (D)",
+         "ft": "3-2",
+         "ht": "2-2"
+        },
+        {
+         "r": "M",
+         "d": "2026-11-29",
+         "opp": "Union Saint Gilloise (D)",
+         "ft": "1-3",
+         "ht": "0-1"
+        }
+       ]
+      },
+      "a": {
+       "team": "Antwerp",
+       "side": "maç",
+       "last": [
+        {
+         "r": "G",
+         "d": "2026-12-18",
+         "opp": "O.H. Leuven (İ)",
+         "ft": "1-0",
+         "ht": "1-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-12",
+         "opp": "RAAL La Louviere (D)",
+         "ft": "2-2",
+         "ht": "0-1"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-06",
+         "opp": "O.H. Leuven (İ)",
+         "ft": "1-2",
+         "ht": "0-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-11-29",
+         "opp": "Anderlecht (İ)",
+         "ft": "0-1",
+         "ht": "0-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-11-21",
+         "opp": "Zulte Waregem (D)",
+         "ft": "2-2",
+         "ht": "2-0"
+        }
+       ]
+      }
+     },
+     "ham": {
+      "ev": [
+       "12-20 dep Westerlo 2-3 PL",
+       "12-17 iç Brann 2-0 UAK",
+       "12-13 iç St. Truidense 2-2 PL",
+       "12-10 dep FC Thun 3-2 UAK",
+       "11-29 dep Union Saint Gilloise 1-3 PL",
+       "11-26 iç Kızıl Yıldız 1-1 UAK",
+       "11-22 dep SK Beveren 0-1 PL",
+       "11-08 iç Kortrijk 1-0 PL",
+       "11-05 dep Kuopion 0-0 UAK",
+       "11-01 dep Lommel SK 0-2 PL"
+      ],
+      "dep": [
+       "12-18 iç O.H. Leuven 1-0 PL",
+       "12-12 dep RAAL La Louviere 2-2 PL",
+       "12-06 iç O.H. Leuven 1-2 BVB",
+       "11-29 iç Anderlecht 0-1 PL",
+       "11-21 dep Zulte Waregem 2-2 PL",
+       "11-07 iç Lommel SK 2-2 PL",
+       "11-01 dep Cercle Brugge 1-2 PL",
+       "10-24 iç Charleroi 3-0 PL",
+       "10-17 dep KSK Heist 1-0 BVB",
+       "10-11 dep Westerlo 1-5 PL"
+      ],
+      "aralarinda": [
+       "12-14 iç Antwerp 0-2 PL",
+       "09-14 dep Antwerp 2-1 PL",
+       "05-11 iç Antwerp 0-3 PL",
+       "04-13 dep Antwerp 1-0 PL",
+       "03-09 dep Antwerp 1-0 PL",
+       "09-01 iç Antwerp 1-1 PL"
+      ],
+      "tablo": {
+       "lig": "Pro League 26/27",
+       "n": 18,
+       "h": {
+        "r": 5,
+        "p": 15,
+        "w": 9,
+        "d": 2,
+        "l": 4,
+        "gf": 25,
+        "ga": 15,
+        "pt": 29
+       },
+       "a": {
+        "r": 15,
+        "p": 15,
+        "w": 4,
+        "d": 4,
+        "l": 7,
+        "gf": 23,
+        "ga": 29,
+        "pt": 16
+       }
+      }
+     }
+    }
+   ],
+   "id": "d27k1",
+   "puan": {
+    "sef": [
+     5.0,
+     "İki maç da Nesine'de var ve bütün ölçüler %75-81 arasında birbirini tutuyor; oran ise riski karşılamıyor.",
+     "ajan"
+    ],
+    "arastirmaci": [
+     3.0,
+     "1,5 Üst kuponunda iki maçın da güncel kadro haberi yok, bulunan listeler eski.",
+     "ajan"
+    ],
+    "analizci": [
+     5.5,
+     "İki seçimde dört ölçü de 75-81 arasında, ama kadro haberi yok ve 1,16 oran bu güveni karşılamıyor.",
+     "ajan"
+    ],
+    "risk": [
+     4.5,
+     "Nesine'de iki bacağı da oynanabilir; bizim veri (77,2 / 76,1) piyasa ile uyumlu; oran riskin yaklaşık %69'unu karşılıyor.",
+     "ajan"
+    ],
+    "veri": [
+     1,
+     "2 seçimin 2 tanesinde dış oranla karşılaştırdım, Nesine ortalama %16 az veriyor.",
+     "hesap"
+    ],
+    "skor": [
+     5,
+     "Karnede bu türden 5 seçim var, yorum için az.",
+     "hesap"
+    ]
+   }
+  },
+  {
+   "tur": "korner",
+   "name": "Korner Kuponu 1",
+   "odd": "1,22",
+   "conf": 63.2,
+   "status": "pending",
+   "note": "Nesine'de olmayan seçim: Crystal Palace – Arsenal (Korner 13,5 Alt), Hearts – Hibernian (Korner 7,5 Üst). Bu maçta yazan oran Avrupa ortalamasıdır, kupon bu haliyle Nesine'de oynanamaz. Risk: pas (başa baş için güven %82,0 gerekir). Tutma %63,2 ile en yüksek, ama iki bacağı da Nesine'de yok (dış oran) ve oran başa başın (%82,0) altında; oynanamaz.",
+   "items": [
+    {
+     "id": "3409994",
+     "code": 3409994,
+     "m": "Crystal Palace – Arsenal",
+     "l": "İngiltere Premier Lig",
+     "t": "22:00",
+     "mbs": 1,
+     "p": "Korner 13,5 Alt",
+     "o": "1,10",
+     "pm": 82.1,
+     "pl": null,
+     "pf": null,
+     "px": null,
+     "xf": null,
+     "xo": "1,10",
+     "dn": true,
+     "pr": 81,
+     "vt": 87.3,
+     "res": "pending",
+     "score": "",
+     "alt": [
+      "Korner 6,5 Üst 1,09 (Nesine yok) (%81)",
+      "Korner 7,5 Üst 1,10 (%72)",
+      "Korner 12,5 Alt 1,19 (Nesine yok) (%74)"
+     ],
+     "why": [
+      "Seçim: maçta toplam en fazla 13 korner olursa tutar, aksi halde yatar.",
+      "Piyasa: Nesine bu seçime oran vermiyor. Avrupa bahis şirketlerinin ortalama oranı 1,10 → pay ayıklanınca %82,1.",
+      "Son maçlarda bu seçim: Crystal Palace 15/16 tutardı, Arsenal 14/16 tutardı.",
+      "Korner beklentisi: Crystal Palace 4,5, Arsenal 5,3, maç geneli 9,8, ilk yarı 4,7.",
+      "Crystal Palace son 5 maç: Sunderland 2-2 (D) · Sunderland 1-0 (İ) · Manchester United 2-1 (İ) · Jagiellonia Bialystok 2-2 (D) · Aston Villa 3-3 (D) → maç başı 2,0 attı, 1,6 yedi; 2,5 üst 4/5, KG var 4/5.",
+      "Arsenal son 5 maç: Manchester United 3-2 (İ) · Bournemouth 4-1 (İ) · Real Madrid 2-4 (İ) · Tottenham  1-1 (D) · Brentford 1-1 (D) → maç başı 2,2 attı, 1,8 yedi; 2,5 üst 3/5, KG var 5/5.",
+      "Gol istatistiği: Crystal Palace maç başı genelde 2,0 attı / 1,6 rakip (son 5), iç sahada 1,6 attı / 1,6 rakip (son 5); Arsenal maç başı genelde 2,2 attı / 1,8 rakip (son 5), dış sahada 1,4 attı / 1,0 rakip (son 5).",
+      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 3,0 (1,2 + 1,8) → 1,5 üst %79, 2,5 üst %57, 3,5 üst %34.",
+      "Korner istatistiği: Crystal Palace maç başı genelde 1,6 kullandı / 9,2 rakip (son 5), iç sahada 4,2 kullandı / 6,8 rakip (son 5); Arsenal maç başı genelde 4,2 kullandı / 4,2 rakip (son 5), dış sahada 3,8 kullandı / 5,4 rakip (son 5).",
+      "Korner birleşik: beklenen toplam 9,8 (4,5 + 5,3) → 7,5 üst %74, 8,5 üst %63, 9,5 üst %51, 10,5 üst %40.",
+      "Sarı kart istatistiği: Crystal Palace maç başı genelde 2,8 gördü / 1,8 rakip (son 5), iç sahada 2,0 gördü / 2,8 rakip (son 5); Arsenal maç başı genelde 1,8 gördü / 2,4 rakip (son 5), dış sahada 2,2 gördü / 2,2 rakip (son 5).",
+      "Sarı kart birleşik: beklenen toplam 4,5 (2,4 + 2,1) → 3,5 üst %66, 4,5 üst %47.",
+      "Aralarındaki son 5 maç istatistiği: Crystal Palace 1-2 Arsenal · Arsenal 1-1 Crystal Palace · Arsenal 1-0 Crystal Palace · Arsenal 2-2 Crystal Palace · Crystal Palace 1-5 Arsenal; 2,5 üst 3/5.",
+      "Geçmiş maç istatistiği: iki takımın birleşik korner beklentisine göre bu seçim %85,6.",
+      "Dış görüş: Avrupa piyasası %82,1.",
+      "Risk: Seçimin yatma ihtimali %19.",
+      "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
+      "Güven: %82,1 piyasa − 1 puan (model yok) → %81.",
+      "Yorum: Güven %81, bizim veri %87,3, piyasa 82,1; korner beklentisi 9,8 ile 13,5 çizgisinin 3,7 altında. Son maçlarda Palace 15/16, Arsenal 14/16 tuttu. Nesine'de yok, dış oran (1,10); başa baş %90,9.",
+      "Kadro: güncel haber doğrulanamadı. Tarihsiz habere göre Mateta yok, Strand Larsen belirsiz. Eksik veri: güncel ilk 11 ve sakat listesi."
+     ],
+     "src": [
+      "Nesine bülteni (27 Ara 01.40)",
+      "iddaa·lab modeli (27 Ara 01.40)",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
+      "Dış görüş: Avrupa piyasası",
+      "Kadro: otomatik kontrol edilmedi"
+     ],
+     "form": {
+      "h": {
+       "team": "Crystal Palace",
+       "side": "maç",
+       "last": [
+        {
+         "r": "B",
+         "d": "2026-12-20",
+         "opp": "Sunderland (D)",
+         "ft": "2-2",
+         "ht": "2-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-16",
+         "opp": "Sunderland (İ)",
+         "ft": "1-0",
+         "ht": "1-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-13",
+         "opp": "Manchester United (İ)",
+         "ft": "2-1",
+         "ht": "1-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-10",
+         "opp": "Jagiellonia Bialystok (D)",
+         "ft": "2-2",
+         "ht": "1-2"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-05",
+         "opp": "Aston Villa (D)",
+         "ft": "3-3",
+         "ht": "3-0"
+        }
+       ]
+      },
+      "a": {
+       "team": "Arsenal",
+       "side": "maç",
+       "last": [
+        {
+         "r": "G",
+         "d": "2026-12-20",
+         "opp": "Manchester United (İ)",
+         "ft": "3-2",
+         "ht": "2-1"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-13",
+         "opp": "Bournemouth (İ)",
+         "ft": "4-1",
+         "ht": "1-1"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-09",
+         "opp": "Real Madrid (İ)",
+         "ft": "2-4",
+         "ht": "2-4"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-06",
+         "opp": "Tottenham  (D)",
+         "ft": "1-1",
+         "ht": "0-1"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-02",
+         "opp": "Brentford (D)",
+         "ft": "1-1",
+         "ht": "1-0"
+        }
+       ]
+      }
+     },
+     "ham": {
+      "ev": [
+       "12-20 dep Sunderland 2-2 PL",
+       "12-16 iç Sunderland 1-0 İLK",
+       "12-13 iç Manchester United 2-1 PL",
+       "12-10 dep Jagiellonia Bialystok 2-2 UAL",
+       "12-05 dep Aston Villa 3-3 PL",
+       "12-02 dep Chelsea 1-2 PL",
+       "11-29 iç Hull City 2-3 PL",
+       "11-26 iç Real Sociedad 2-1 UAL",
+       "11-21 dep Coventry 2-3 PL",
+       "11-08 iç Liverpool 1-3 PL"
+      ],
+      "dep": [
+       "12-20 iç Manchester United 3-2 PL",
+       "12-13 iç Bournemouth 4-1 PL",
+       "12-09 iç Real Madrid 2-4 UŞL",
+       "12-06 dep Tottenham  1-1 PL",
+       "12-02 dep Brentford 1-1 PL",
+       "11-29 iç Manchester City 2-2 PL",
+       "11-24 iç B. Dortmund 1-1 UŞL",
+       "11-21 dep Newcastle United 2-2 PL",
+       "11-07 iç Hull City 1-0 PL",
+       "11-04 dep Slavia Prag 2-1 UŞL"
+      ],
+      "aralarinda": [
+       "05-24 iç Arsenal 1-2 PL",
+       "12-23 dep Arsenal 1-1 İLK",
+       "10-26 dep Arsenal 0-1 PL",
+       "04-23 dep Arsenal 2-2 PL",
+       "12-21 iç Arsenal 1-5 PL",
+       "12-18 dep Arsenal 2-3 İLK"
+      ],
+      "tablo": {
+       "lig": "Premier Lig 26/27",
+       "n": 20,
+       "h": {
+        "r": 19,
+        "p": 16,
+        "w": 3,
+        "d": 3,
+        "l": 10,
+        "gf": 22,
+        "ga": 38,
+        "pt": 12,
+        "f": "Düşme"
+       },
+       "a": {
+        "r": 1,
+        "p": 16,
+        "w": 11,
+        "d": 4,
+        "l": 1,
+        "gf": 28,
+        "ga": 14,
+        "pt": 37,
+        "f": "Şampiyonlar Ligi"
+       }
+      }
+     }
+    },
+    {
+     "id": "3409929",
+     "code": 3409929,
+     "m": "Hearts – Hibernian",
+     "l": "İskoçya Premiership",
+     "t": "15:00",
+     "mbs": 1,
+     "p": "Korner 7,5 Üst",
+     "o": "1,11",
+     "pm": 79.9,
+     "pl": null,
+     "pf": null,
+     "px": null,
+     "xf": null,
+     "xo": "1,11",
+     "dn": true,
+     "pr": 78,
+     "vt": 87.2,
+     "res": "pending",
+     "score": "",
+     "alt": [
+      "Korner 13,5 Alt 1,17 (Nesine yok) (%75)",
+      "Korner 14,5 Alt 1,10 (Nesine yok) (%79)",
+      "Korner 8,5 Üst 1,25 (Nesine yok) (%70)"
+     ],
+     "why": [
+      "Seçim: maçta toplam en az 8 korner olursa tutar, aksi halde yatar.",
+      "Piyasa: Nesine bu seçime oran vermiyor. Avrupa bahis şirketlerinin ortalama oranı 1,11 → pay ayıklanınca %79,9.",
+      "Son maçlarda bu seçim: Hearts 16/18 tutardı, Hibernian 16/17 tutardı.",
+      "Korner beklentisi: Hearts 6,1, Hibernian 4,7, maç geneli 10,8, ilk yarı 5,1.",
+      "Hearts son 5 maç: Rangers 1-4 (D) · Pafos FC 2-0 (D) · Motherwell 3-0 (İ) · Banja Luka 1-0 (İ) · St Mirren 5-0 (D) → maç başı 2,4 attı, 0,8 yedi; 2,5 üst 3/5, KG var 1/5.",
+      "Hibernian son 5 maç: St Johnstone 2-2 (İ) · Rangers 1-3 (İ) · Rangers 1-2 (İ) · Kilmarnock 2-1 (D) · Motherwell 0-3 (D) → maç başı 1,2 attı, 2,2 yedi; 2,5 üst 5/5, KG var 4/5.",
+      "Gol istatistiği: Hearts maç başı genelde 2,4 attı / 0,8 rakip (son 5), iç sahada 2,6 attı / 1,0 rakip (son 5); Hibernian maç başı genelde 1,2 attı / 2,2 rakip (son 5), dış sahada 1,8 attı / 1,2 rakip (son 5).",
+      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 3,0 (1,7 + 1,3) → 1,5 üst %81, 2,5 üst %59, 3,5 üst %36.",
+      "Korner istatistiği: Hearts maç başı genelde 5,6 kullandı / 5,0 rakip (son 5), iç sahada 5,2 kullandı / 5,0 rakip (son 5); Hibernian maç başı genelde 5,0 kullandı / 3,8 rakip (son 5), dış sahada 4,4 kullandı / 5,4 rakip (son 5).",
+      "Korner birleşik: beklenen toplam 10,8 (6,1 + 4,7) → 7,5 üst %82, 8,5 üst %72, 9,5 üst %61, 10,5 üst %50.",
+      "Sarı kart istatistiği: Hearts maç başı genelde 2,6 gördü / 3,4 rakip (son 5), iç sahada 2,0 gördü / 4,2 rakip (son 5); Hibernian maç başı genelde 2,0 gördü / 1,2 rakip (son 5), dış sahada 1,6 gördü / 2,0 rakip (son 5).",
+      "Sarı kart birleşik: beklenen toplam 4,8 (1,9 + 2,8) → 3,5 üst %70, 4,5 üst %51.",
+      "Aralarındaki son 5 maç istatistiği: Hearts 1-2 Hibernian · Hibernian 1-3 Hearts · Hibernian 1-2 Hearts · Hearts 1-0 Hibernian · Hibernian 3-2 Hearts; 2,5 üst 4/5.",
+      "Geçmiş maç istatistiği: iki takımın birleşik korner beklentisine göre bu seçim %81,5.",
+      "Dış görüş: Avrupa piyasası %79,9.",
+      "Risk: Seçimin yatma ihtimali %22.",
+      "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
+      "Güven: %79,9 piyasa − 1 puan (model yok) → %78.",
+      "Yorum: Güven %78, bizim veri %87,2, piyasa 79,9; korner beklentisi 10,8 ile 7,5 çizgisinin 3,3 üstünde. Son maçlarda Hearts 16/18, Hibernian 16/17 tuttu. Nesine'de yok, dış oran (1,11); başa baş %90,1.",
+      "Kadro: güncel haber bulunamadı. Tarihsiz habere göre Hibernian'da O'Hora ve Newell izleniyor. Eksik veri: güncel kadro."
+     ],
+     "src": [
+      "Nesine bülteni (27 Ara 01.40)",
+      "iddaa·lab modeli (27 Ara 01.40)",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
+      "Dış görüş: Avrupa piyasası",
+      "Kadro: otomatik kontrol edilmedi"
+     ],
+     "form": {
+      "h": {
+       "team": "Hearts",
+       "side": "maç",
+       "last": [
+        {
+         "r": "M",
+         "d": "2026-12-20",
+         "opp": "Rangers (D)",
+         "ft": "1-4",
+         "ht": "0-2"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-17",
+         "opp": "Pafos FC (D)",
+         "ft": "2-0",
+         "ht": "1-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-13",
+         "opp": "Motherwell (İ)",
+         "ft": "3-0",
+         "ht": "2-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-10",
+         "opp": "Banja Luka (İ)",
+         "ft": "1-0",
+         "ht": "0-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-05",
+         "opp": "St Mirren (D)",
+         "ft": "5-0",
+         "ht": "1-0"
+        }
+       ]
+      },
+      "a": {
+       "team": "Hibernian",
+       "side": "maç",
+       "last": [
+        {
+         "r": "B",
+         "d": "2026-12-19",
+         "opp": "St Johnstone (İ)",
+         "ft": "2-2",
+         "ht": "2-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-13",
+         "opp": "Rangers (İ)",
+         "ft": "1-3",
+         "ht": "1-1"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-07",
+         "opp": "Rangers (İ)",
+         "ft": "1-2",
+         "ht": "0-1"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-02",
+         "opp": "Kilmarnock (D)",
+         "ft": "2-1",
+         "ht": "0-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-11-28",
+         "opp": "Motherwell (D)",
+         "ft": "0-3",
+         "ht": "0-2"
+        }
+       ]
+      }
+     },
+     "ham": {
+      "ev": [
+       "12-20 dep Rangers 1-4 PL",
+       "12-17 dep Pafos FC 2-0 UAK",
+       "12-13 iç Motherwell 3-0 PL",
+       "12-10 iç Banja Luka 1-0 UAK",
+       "12-05 dep St Mirren 5-0 PL",
+       "12-02 iç Aberdeen 4-1 PL",
+       "11-29 iç Celtic 3-1 PL",
+       "11-26 iç Monaco 2-3 UAK",
+       "11-21 dep Dundee 8-0 PL",
+       "11-08 iç Falkirk 2-5 PL"
+      ],
+      "dep": [
+       "12-19 iç St Johnstone 2-2 PL",
+       "12-13 iç Rangers 1-3 LK",
+       "12-07 iç Rangers 1-2 PL",
+       "12-02 dep Kilmarnock 2-1 PL",
+       "11-28 dep Motherwell 0-3 PL",
+       "11-24 iç Dundee 2-1 PL",
+       "11-21 iç Dundee United 0-4 PL",
+       "11-07 dep Aberdeen 4-0 PL",
+       "11-01 dep Hearts 2-1 LK",
+       "10-28 dep St Mirren 1-1 PL"
+      ],
+      "aralarinda": [
+       "11-01 iç Hibernian 1-2 LK",
+       "09-03 dep Hibernian 3-1 PL",
+       "04-26 dep Hibernian 2-1 PL",
+       "02-10 iç Hibernian 1-0 PL",
+       "12-27 dep Hibernian 2-3 PL",
+       "10-04 iç Hibernian 1-0 PL"
+      ],
+      "tablo": {
+       "lig": "Premier Lig 26/27",
+       "n": 12,
+       "h": {
+        "r": 3,
+        "p": 18,
+        "w": 11,
+        "d": 2,
+        "l": 5,
+        "gf": 50,
+        "ga": 28,
+        "pt": 35,
+        "f": "Şampiyonluk Turu"
+       },
+       "a": {
+        "r": 11,
+        "p": 18,
+        "w": 5,
+        "d": 3,
+        "l": 10,
+        "gf": 22,
+        "ga": 30,
+        "pt": 18,
+        "f": "Küme Düşme Turu"
+       }
+      }
+     }
+    }
+   ],
+   "id": "d27k2",
+   "puan": {
+    "sef": [
+     4.5,
+     "Korner sayılarımız çok iyi (%87), ama Nesine'de oran olmadığı için bu haliyle oynanamıyor.",
+     "ajan"
+    ],
+    "arastirmaci": [
+     3.0,
+     "Crystal Palace ve Hearts–Hibernian için yalnızca tarihsiz haber var, kadrolar doğrulanamadı.",
+     "ajan"
+    ],
+    "analizci": [
+     6.5,
+     "Bizim veri iki maçta da %87 ve çizgiler beklentiden uzak; dış oran olduğu için Nesine'de bu haliyle oynanamıyor.",
+     "ajan"
+    ],
+    "risk": [
+     3.0,
+     "Güven en yüksek (%63), ama iki bacağı Nesine'de yok; oran riskin yaklaşık %77'sini karşılıyor ama oynanamıyor.",
+     "ajan"
+    ],
+    "veri": [
+     4,
+     "Karşılaştıracak dış oran yok.",
+     "hesap"
+    ],
+    "skor": [
+     5,
+     "Karnede bu türden 5 seçim var, yorum için az.",
+     "hesap"
+    ]
+   }
+  },
+  {
+   "tur": "sonuc",
+   "name": "Maç Sonucu Kuponu 1",
+   "odd": "1,19",
+   "conf": 57.8,
+   "status": "pending",
+   "note": "Risk: pas (başa baş için güven %84,0 gerekir). Tutma %57,8; bizim veri piyasanın 8 puan üstünde, haber tarihleri yazılmamış ve oran başa başın (%84,0) altında.",
+   "items": [
+    {
+     "id": "3409995",
+     "code": 3409995,
+     "m": "Coventry – Chelsea",
+     "l": "İngiltere Premier Lig",
+     "t": "17:00",
+     "mbs": 1,
+     "p": "ÇŞ 1-2",
+     "o": "1,08",
+     "pm": 77.4,
+     "pl": 78.0,
+     "pf": null,
+     "px": null,
+     "xf": null,
+     "xo": "1,23",
+     "dn": false,
+     "pr": 77,
+     "vt": 85.8,
+     "res": "pending",
+     "score": "",
+     "alt": [
+      "ÇŞ X-2 1,19 (Nesine yok) (%74)"
+     ],
+     "why": [
+      "Seçim: maç berabere bitmezse tutar, aksi halde yatar.",
+      "Piyasa: Nesine oranı 1,08 → pay ayıklanınca %77,4.",
+      "Son maçlarda bu seçim: Coventry 19/20 tutardı, Chelsea 17/20 tutardı.",
+      "iddaa·lab modeli: beklenen gol 1,26 – 1,98, bu seçim %78,0.",
+      "En olası skorlar (model): 1-1 (%10), 1-2 (%10), 0-1 (%8), 0-2 (%8).",
+      "Coventry son 5 maç: Bournemouth 1-1 (D) · Aston Villa 0-6 (İ) · Manchester United 1-3 (D) · Ipswich Town 2-0 (İ) · Leeds United 0-3 (D) → maç başı 0,8 attı, 2,6 yedi; 2,5 üst 3/5, KG var 2/5.",
+      "Chelsea son 5 maç: Aston Villa 0-2 (İ) · Manchester City 3-3 (D) · Liverpool 3-0 (İ) · Crystal Palace 2-1 (İ) · Nottingham Forest 2-3 (D) → maç başı 2,0 attı, 1,8 yedi; 2,5 üst 4/5, KG var 3/5.",
+      "Gol istatistiği: Coventry maç başı genelde 0,8 attı / 2,6 rakip (son 5), iç sahada 1,6 attı / 2,0 rakip (son 5); Chelsea maç başı genelde 2,0 attı / 1,8 rakip (son 5), dış sahada 1,6 attı / 1,6 rakip (son 5).",
+      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 3,1 (1,4 + 1,7) → 1,5 üst %82, 2,5 üst %60, 3,5 üst %38.",
+      "Korner istatistiği: Coventry maç başı genelde 3,8 kullandı / 8,0 rakip (son 5), iç sahada 4,0 kullandı / 5,8 rakip (son 5); Chelsea maç başı genelde 6,8 kullandı / 3,6 rakip (son 5), dış sahada 5,6 kullandı / 5,0 rakip (son 5).",
+      "Korner birleşik: beklenen toplam 9,8 (4,9 + 5,0) → 7,5 üst %74, 8,5 üst %63, 9,5 üst %51, 10,5 üst %40.",
+      "Sarı kart istatistiği: Coventry maç başı genelde 1,2 gördü / 1,4 rakip (son 5), iç sahada 1,0 gördü / 1,8 rakip (son 5); Chelsea maç başı genelde 2,8 gördü / 3,2 rakip (son 5), dış sahada 3,0 gördü / 2,8 rakip (son 5).",
+      "Sarı kart birleşik: beklenen toplam 4,3 (2,0 + 2,2) → 3,5 üst %62, 4,5 üst %43.",
+      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %76,4.",
+      "Dış piyasa: Avrupa bahis şirketlerinin ortalama oranı 1,23, Nesine 1,08.",
+      "Dış görüş: Football Analytics %79,3, Avrupa piyasası %77,6.",
+      "Risk: Seçimin yatma ihtimali %23.",
+      "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
+      "Güven: (%77,4 piyasa + %78,0 model) / 2 → %77.",
+      "Yorum: Güven %77, bizim veri %85,8; piyasa 77,4, model 78,0, Football Analytics 79,3 ve Avrupa 77,6 aynı yönde. Beraberliksiz biten maç: Coventry 19/20 (evinde 11/11), Chelsea 17/20. Başa baş %92,6.",
+      "Kadro: Chelsea'de Colwill cezalı, James ve Hato yok; Coventry'de Awoniyi ve Eccles yok. Haberlerin tarihi yazmıyor."
+     ],
+     "src": [
+      "Nesine bülteni (27 Ara 01.40)",
+      "iddaa·lab modeli (27 Ara 01.40)",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
+      "Dış görüş: Football Analytics",
+      "Dış görüş: Avrupa piyasası",
+      "Kadro: otomatik kontrol edilmedi"
+     ],
+     "form": {
+      "h": {
+       "team": "Coventry",
+       "side": "maç",
+       "last": [
+        {
+         "r": "B",
+         "d": "2026-12-19",
+         "opp": "Bournemouth (D)",
+         "ft": "1-1",
+         "ht": "0-1"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-13",
+         "opp": "Aston Villa (İ)",
+         "ft": "0-6",
+         "ht": "0-2"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-05",
+         "opp": "Manchester United (D)",
+         "ft": "1-3",
+         "ht": "0-3"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-01",
+         "opp": "Ipswich Town (İ)",
+         "ft": "2-0",
+         "ht": "1-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-11-28",
+         "opp": "Leeds United (D)",
+         "ft": "0-3",
+         "ht": "0-2"
+        }
+       ]
+      },
+      "a": {
+       "team": "Chelsea",
+       "side": "maç",
+       "last": [
+        {
+         "r": "M",
+         "d": "2026-12-21",
+         "opp": "Aston Villa (İ)",
+         "ft": "0-2",
+         "ht": "0-2"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-12",
+         "opp": "Manchester City (D)",
+         "ft": "3-3",
+         "ht": "1-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-05",
+         "opp": "Liverpool (İ)",
+         "ft": "3-0",
+         "ht": "1-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-02",
+         "opp": "Crystal Palace (İ)",
+         "ft": "2-1",
+         "ht": "0-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-11-27",
+         "opp": "Nottingham Forest (D)",
+         "ft": "2-3",
+         "ht": "0-1"
+        }
+       ]
+      }
+     },
+     "ham": {
+      "ev": [
+       "12-19 dep Bournemouth 1-1 PL",
+       "12-13 iç Aston Villa 0-6 PL",
+       "12-05 dep Manchester United 1-3 PL",
+       "12-01 iç Ipswich Town 2-0 PL",
+       "11-28 dep Leeds United 0-3 PL",
+       "11-21 iç Crystal Palace 3-2 PL",
+       "11-06 dep Everton 1-3 PL",
+       "10-31 iç Sunderland 3-1 PL",
+       "10-24 iç Fulham 0-1 PL",
+       "10-19 dep Tottenham  1-3 PL"
+      ],
+      "dep": [
+       "12-21 iç Aston Villa 0-2 PL",
+       "12-12 dep Manchester City 3-3 PL",
+       "12-05 iç Liverpool 3-0 PL",
+       "12-02 iç Crystal Palace 2-1 PL",
+       "11-27 dep Nottingham Forest 2-3 PL",
+       "11-21 iç Leeds United 1-4 PL",
+       "11-08 dep Sunderland 0-1 PL",
+       "10-31 iç Manchester United 2-0 PL",
+       "10-28 dep Liverpool 1-1 İLK",
+       "10-24 iç Tottenham  0-2 PL"
+      ],
+      "aralarinda": [],
+      "tablo": {
+       "lig": "Premier Lig 26/27",
+       "n": 20,
+       "h": {
+        "r": 16,
+        "p": 16,
+        "w": 5,
+        "d": 1,
+        "l": 10,
+        "gf": 17,
+        "ga": 34,
+        "pt": 16
+       },
+       "a": {
+        "r": 10,
+        "p": 16,
+        "w": 7,
+        "d": 2,
+        "l": 7,
+        "gf": 30,
+        "ga": 29,
+        "pt": 23
+       }
+      }
+     }
+    },
+    {
+     "id": "3409860",
+     "code": 3409860,
+     "m": "Anderlecht – St. Truidense",
+     "l": "Belçika Pro Lig",
+     "t": "15:30",
+     "mbs": 1,
+     "p": "ÇŞ 1-2",
+     "o": "1,10",
+     "pm": 76.1,
+     "pl": 75.7,
+     "pf": null,
+     "px": null,
+     "xf": null,
+     "xo": "1,22",
+     "dn": false,
+     "pr": 75,
+     "vt": 82.0,
+     "res": "pending",
+     "score": "",
+     "alt": [
+      "ÇŞ 1-X 1,11 (%72)"
+     ],
+     "why": [
+      "Seçim: maç berabere bitmezse tutar, aksi halde yatar.",
+      "Piyasa: Nesine oranı 1,10 → pay ayıklanınca %76,1.",
+      "Son maçlarda bu seçim: Anderlecht 18/20 tutardı, St. Truidense 16/20 tutardı.",
+      "iddaa·lab modeli: beklenen gol 1,68 – 1,30, bu seçim %75,7.",
+      "En olası skorlar (model): 1-1 (%11), 2-1 (%9), 1-0 (%9), 1-2 (%7).",
+      "Anderlecht son 5 maç: Standard Liege 2-0 (D) · Charleroi 3-0 (İ) · Hoffenheim 1-4 (İ) · Antwerp 1-0 (D) · OFI Crete 3-1 (D) → maç başı 2,0 attı, 1,0 yedi; 2,5 üst 3/5, KG var 2/5.",
+      "St. Truidense son 5 maç: Kortrijk 5-1 (İ) · FC Lugano 0-2 (D) · KAA Gent 2-2 (D) · Ajax 2-0 (İ) · Charleroi 1-2 (D) → maç başı 2,0 attı, 1,4 yedi; 2,5 üst 3/5, KG var 3/5.",
+      "Gol istatistiği: Anderlecht maç başı genelde 2,0 attı / 1,0 rakip (son 5), iç sahada 2,2 attı / 1,0 rakip (son 5); St. Truidense maç başı genelde 2,0 attı / 1,4 rakip (son 5), dış sahada 1,4 attı / 1,6 rakip (son 5).",
+      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,8 (1,6 + 1,2) → 1,5 üst %77, 2,5 üst %53, 3,5 üst %31.",
+      "Aralarındaki son 5 maç istatistiği: Anderlecht 3-1 St. Truidense · St. Truidense 2-0 Anderlecht · Anderlecht 2-1 St. Truidense · St. Truidense 2-2 Anderlecht · St. Truidense 0-2 Anderlecht; 2,5 üst 3/5.",
+      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %75,5.",
+      "Dış piyasa: Avrupa bahis şirketlerinin ortalama oranı 1,22, Nesine 1,10.",
+      "Dış görüş: Avrupa piyasası %75,9.",
+      "Risk: Seçimin yatma ihtimali %25.",
+      "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
+      "Güven: (%76,1 piyasa + %75,7 model) / 2 → %75.",
+      "Yorum: Güven %75, bizim veri %82,0; piyasa 76,1, model 75,7, Avrupa 75,9 uyumlu. Beraberliksiz biten maç: Anderlecht 18/20, St. Truiden 16/20, aralarında 5/6. St. Truiden'in son 10 maçında 4 beraberlik uyarıdır; başa baş %90,9.",
+      "Kadro: güncel haber bulunamadı. Eksik veri: eldeki liste Aralık 2025'ten."
+     ],
+     "src": [
+      "Nesine bülteni (27 Ara 01.40)",
+      "iddaa·lab modeli (27 Ara 01.40)",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner ve kart: arşivde yeterli maç yok",
+      "Dış görüş: Avrupa piyasası",
+      "Kadro: otomatik kontrol edilmedi"
+     ],
+     "form": {
+      "h": {
+       "team": "Anderlecht",
+       "side": "maç",
+       "last": [
+        {
+         "r": "G",
+         "d": "2026-12-20",
+         "opp": "Standard Liege (D)",
+         "ft": "2-0",
+         "ht": "1-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-13",
+         "opp": "Charleroi (İ)",
+         "ft": "3-0",
+         "ht": "0-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-10",
+         "opp": "Hoffenheim (İ)",
+         "ft": "1-4",
+         "ht": "0-3"
+        },
+        {
+         "r": "G",
+         "d": "2026-11-29",
+         "opp": "Antwerp (D)",
+         "ft": "1-0",
+         "ht": "0-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-11-26",
+         "opp": "OFI Crete (D)",
+         "ft": "3-1",
+         "ht": "2-0"
+        }
+       ]
+      },
+      "a": {
+       "team": "St. Truidense",
+       "side": "maç",
+       "last": [
+        {
+         "r": "G",
+         "d": "2026-12-20",
+         "opp": "Kortrijk (İ)",
+         "ft": "5-1",
+         "ht": "2-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-17",
+         "opp": "FC Lugano (D)",
+         "ft": "0-2",
+         "ht": "0-2"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-13",
+         "opp": "KAA Gent (D)",
+         "ft": "2-2",
+         "ht": "1-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-10",
+         "opp": "Ajax (İ)",
+         "ft": "2-0",
+         "ht": "0-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-05",
+         "opp": "Charleroi (D)",
+         "ft": "1-2",
+         "ht": "0-1"
+        }
+       ]
+      }
+     },
+     "ham": {
+      "ev": [
+       "12-20 dep Standard Liege 2-0 PL",
+       "12-13 iç Charleroi 3-0 PL",
+       "12-10 iç Hoffenheim 1-4 UAL",
+       "11-29 dep Antwerp 1-0 PL",
+       "11-26 dep OFI Crete 3-1 UAL",
+       "11-22 iç O.H. Leuven 1-0 PL",
+       "11-08 dep Club Brugge 1-1 PL",
+       "11-05 iç FC Red Bull Salzburg 2-0 UAL",
+       "10-31 iç Westerlo 4-1 PL",
+       "10-25 dep KAA Gent 0-4 PL"
+      ],
+      "dep": [
+       "12-20 iç Kortrijk 5-1 PL",
+       "12-17 dep FC Lugano 0-2 UAK",
+       "12-13 dep KAA Gent 2-2 PL",
+       "12-10 iç Ajax 2-0 UAK",
+       "12-05 dep Charleroi 1-2 BVB",
+       "11-29 iç KRC Genk 3-3 PL",
+       "11-26 dep Hajduk Split 2-0 UAK",
+       "11-21 dep Charleroi 2-2 PL",
+       "11-08 iç Zulte Waregem 4-1 PL",
+       "11-05 iç Brann 1-1 UAK"
+      ],
+      "aralarinda": [
+       "05-21 iç St. Truidense 3-1 PL",
+       "04-23 dep St. Truidense 0-2 PL",
+       "12-13 iç St. Truidense 2-1 PL",
+       "10-19 dep St. Truidense 2-2 PL",
+       "12-15 dep St. Truidense 2-0 PL",
+       "07-27 iç St. Truidense 1-0 PL"
+      ],
+      "tablo": {
+       "lig": "Pro League 26/27",
+       "n": 18,
+       "h": {
+        "r": 3,
+        "p": 15,
+        "w": 10,
+        "d": 2,
+        "l": 3,
+        "gf": 21,
+        "ga": 12,
+        "pt": 31,
+        "f": "UEFA Avrupa Ligi Ön Elemeleri"
+       },
+       "a": {
+        "r": 13,
+        "p": 15,
+        "w": 4,
+        "d": 5,
+        "l": 6,
+        "gf": 34,
+        "ga": 30,
+        "pt": 17
+       }
+      }
+     }
+    }
+   ],
+   "id": "d27k3",
+   "puan": {
+    "sef": [
+     5.5,
+     "Kendi verimizin piyasadan en çok ayrıldığı kupon (%86 ve %82); beraberlik tek düşmanı.",
+     "ajan"
+    ],
+    "arastirmaci": [
+     5.0,
+     "Coventry ve Chelsea eksikleri üç kaynakta uyumlu ama haberlerin tarihi yazmıyor; Anderlecht için güncel kadro yok.",
+     "ajan"
+    ],
+    "analizci": [
+     6.0,
+     "Bizim veri iki maçta da piyasanın 6 puandan fazla üstünde; 1,19 oran yine de başa başın altında.",
+     "ajan"
+    ],
+    "risk": [
+     3.5,
+     "Oran riskin yaklaşık %69'unu karşılıyor; bizim veri piyasanın 8 puan üstünde ve haber tarihleri yazılmamış.",
+     "ajan"
+    ],
+    "veri": [
+     2.1,
+     "2 seçimin 2 tanesinde dış oranla karşılaştırdım, Nesine ortalama %11 az veriyor.",
+     "hesap"
+    ],
+    "skor": [
+     5,
+     "Karnede bu türden 5 seçim var, yorum için az.",
+     "hesap"
+    ]
+   }
+  },
+  {
+   "id": "d27g1",
+   "tur": "genel",
+   "name": "Genel Kupon",
+   "odd": "14,24",
+   "conf": 3.8,
+   "status": "pending",
+   "note": "Sürpriz kupon: 3 maç, yüksek oran, güven sınırı yok. Risk: pas (başa baş için güven %7,0 gerekir). Sürpriz kupon: tutma %3,8, 14,24 oranın başa başı %7,0. Merdivene uygun değil, eğlencelik ve en küçük payla.",
+   "items": [
+    {
+     "id": "g3409993",
+     "code": 3409993,
+     "m": "Man. Utd – Nottingham F.",
+     "l": "İngiltere Premier Lig",
+     "t": "19:30",
+     "mbs": 1,
+     "p": "MS 2",
+     "o": "2,86",
+     "pm": 29.1,
+     "pl": 28.8,
+     "pf": null,
+     "px": null,
+     "xf": null,
+     "xo": "3,35",
+     "dn": false,
+     "pr": 28,
+     "vt": 38.0,
+     "res": "pending",
+     "score": "",
+     "alt": [
+      "MS 1 1,84 (%43)",
+      "Dep 1,5 Üst 2,08 (%37)",
+      "İY 1,5 Üst 2,03 (%39)",
+      "3,5 Üst 2,14 (%35)",
+      "İY Korner 4,5 Üst 1,65 (%47)",
+      "Ev Korner 5,5 Üst 1,67 (%46)",
+      "Korner 9,5 Üst 1,58 (%49)",
+      "Kaleci kurtarışı: Senne Lammens 4+ 1,99 (%42)",
+      "Kaleci kurtarışı: Matz Sels 5+ 2,01 (%42)",
+      "Kaleci kurtarışı: Matz Sels 6+ 2,99 (%28)",
+      "Kaleci kurtarışı: Senne Lammens 5+ 3,15 (%26)",
+      "Takım isabetli şutu: Nottingham Forest 5+ 1,68 (%50)",
+      "Şut: Youri Tielemans 2+ 1,90 (%44)",
+      "Şut: Morgan Gibbs-White 3+ 1,89 (%44)",
+      "İsabetli şut: Ryan Yates 1+ 1,92 (%44)",
+      "Şut: Mason Mount 3+ 1,94 (%43)",
+      "Şut: Dan Ndoye 3+ 1,94 (%43)",
+      "Şut: Matheus Cunha 3+ 1,84 (%46)",
+      "Şut: Joshua Zirkzee 4+ 2,00 (%42)",
+      "Şut: Diogo Dalot 2+ 2,02 (%42)",
+      "Şut: Jair Cunha 1+ 2,03 (%41)",
+      "Şut: Luke Shaw 1+ 2,03 (%41)",
+      "Şut: Ryan Yates 2+ 1,77 (%48)"
+     ],
+     "why": [
+      "Seçim: deplasman kazanırsa tutar, aksi halde yatar.",
+      "Piyasa: Nesine oranı 2,86 → pay ayıklanınca %29,1.",
+      "Son maçlarda bu seçim: Man. Utd 11/20 tutardı, Nottingham F. 6/20 tutardı.",
+      "iddaa·lab modeli: beklenen gol 1,63 – 1,25, bu seçim %28,8.",
+      "En olası skorlar (model): 1-1 (%11), 2-1 (%9), 1-0 (%9), 2-0 (%7).",
+      "Man. Utd son 5 maç: Arsenal 2-3 (D) · Crystal Palace 1-2 (D) · Leipzig 1-1 (İ) · Coventry 3-1 (İ) · Newcastle United 1-2 (D) → maç başı 1,6 attı, 1,8 yedi; 2,5 üst 4/5, KG var 5/5.",
+      "Nottingham F. son 5 maç: Everton 2-1 (İ) · Sunderland 2-2 (D) · Brighton & Hove Albion 0-0 (İ) · Hull City 1-1 (D) · Chelsea 3-2 (İ) → maç başı 1,6 attı, 1,2 yedi; 2,5 üst 3/5, KG var 4/5.",
+      "Gol istatistiği: Man. Utd maç başı genelde 1,6 attı / 1,8 rakip (son 5), iç sahada 2,2 attı / 2,4 rakip (son 5); Nottingham F. maç başı genelde 1,6 attı / 1,2 rakip (son 5), dış sahada 0,8 attı / 1,6 rakip (son 5).",
+      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 3,0 (1,5 + 1,5) → 1,5 üst %80, 2,5 üst %58, 3,5 üst %35.",
+      "Korner istatistiği: Man. Utd maç başı genelde 5,6 kullandı / 3,6 rakip (son 5), iç sahada 5,2 kullandı / 3,8 rakip (son 5); Nottingham F. maç başı genelde 2,8 kullandı / 4,0 rakip (son 5), dış sahada 3,4 kullandı / 4,0 rakip (son 5).",
+      "Korner birleşik: beklenen toplam 9,5 (5,6 + 3,9) → 7,5 üst %71, 8,5 üst %59, 9,5 üst %47, 10,5 üst %36.",
+      "Sarı kart istatistiği: Man. Utd maç başı genelde 2,4 gördü / 2,0 rakip (son 5), iç sahada 2,6 gördü / 1,6 rakip (son 5); Nottingham F. maç başı genelde 1,8 gördü / 2,6 rakip (son 5), dış sahada 2,2 gördü / 1,6 rakip (son 5).",
+      "Sarı kart birleşik: beklenen toplam 4,2 (2,3 + 1,9) → 3,5 üst %60, 4,5 üst %41.",
+      "Aralarındaki son 4 maç istatistiği: Man. Utd 3-2 Nottingham F. · Nottingham F. 2-2 Man. Utd · Nottingham F. 1-0 Man. Utd · Man. Utd 2-3 Nottingham F.; 2,5 üst 3/4.",
+      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %38,9.",
+      "Dış piyasa: Avrupa bahis şirketlerinin ortalama oranı 3,35, Nesine 2,86.",
+      "Dış görüş: Football Analytics %28,5, Avrupa piyasası %28,4.",
+      "Risk: Seçimin yatma ihtimali %72.",
+      "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
+      "Güven: (%29,1 piyasa + %28,8 model) / 2 → %28.",
+      "Yorum: Güven %28 ama bizim veri %38,0, 2,86 oranın başa baş %35,0 değerinin üstünde; piyasa 29,1, model 28,8 ve Football Analytics 28,5 daha temkinli. Man. Utd 20. sırada (2G 5B 9M, 21-35), Forest 13. sırada. Son maçlardaki son 5 deplasmanında Forest galibiyet alamadı.",
+      "Kadro: 23 Aralık haberine göre Man. Utd'da Mbeumo şüpheli, Yoro, Baleba ve Ugarte yok, De Ligt belirsiz. Eksik veri: Forest sakat bilgisi."
+     ],
+     "src": [
+      "Nesine bülteni (27 Ara 01.40)",
+      "iddaa·lab modeli (27 Ara 01.40)",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
+      "Dış görüş: Football Analytics",
+      "Dış görüş: Avrupa piyasası",
+      "Kadro: otomatik kontrol edilmedi"
+     ],
+     "form": {
+      "h": {
+       "team": "Man. Utd",
+       "side": "maç",
+       "last": [
+        {
+         "r": "M",
+         "d": "2026-12-20",
+         "opp": "Arsenal (D)",
+         "ft": "2-3",
+         "ht": "1-2"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-13",
+         "opp": "Crystal Palace (D)",
+         "ft": "1-2",
+         "ht": "0-1"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-08",
+         "opp": "Leipzig (İ)",
+         "ft": "1-1",
+         "ht": "1-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-05",
+         "opp": "Coventry (İ)",
+         "ft": "3-1",
+         "ht": "3-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-02",
+         "opp": "Newcastle United (D)",
+         "ft": "1-2",
+         "ht": "0-1"
+        }
+       ]
+      },
+      "a": {
+       "team": "Nottingham F.",
+       "side": "maç",
+       "last": [
+        {
+         "r": "G",
+         "d": "2026-12-20",
+         "opp": "Everton (İ)",
+         "ft": "2-1",
+         "ht": "1-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-13",
+         "opp": "Sunderland (D)",
+         "ft": "2-2",
+         "ht": "1-1"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-05",
+         "opp": "Brighton & Hove Albion (İ)",
+         "ft": "0-0",
+         "ht": "0-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-02",
+         "opp": "Hull City (D)",
+         "ft": "1-1",
+         "ht": "1-1"
+        },
+        {
+         "r": "G",
+         "d": "2026-11-27",
+         "opp": "Chelsea (İ)",
+         "ft": "3-2",
+         "ht": "1-0"
+        }
+       ]
+      }
+     },
+     "k": "g3409993",
+     "ham": {
+      "ev": [
+       "12-20 dep Arsenal 2-3 PL",
+       "12-13 dep Crystal Palace 1-2 PL",
+       "12-08 iç Leipzig 1-1 UŞL",
+       "12-05 iç Coventry 3-1 PL",
+       "12-02 dep Newcastle United 1-2 PL",
+       "11-28 iç Brentford 0-4 PL",
+       "11-25 dep Sporting Lizbon 2-2 UŞL",
+       "11-22 dep Liverpool 0-4 PL",
+       "11-08 iç Aston Villa 4-4 PL",
+       "11-03 iç AS Roma 3-2 UŞL"
+      ],
+      "dep": [
+       "12-20 iç Everton 2-1 PL",
+       "12-13 dep Sunderland 2-2 PL",
+       "12-05 iç Brighton & Hove Albion 0-0 PL",
+       "12-02 dep Hull City 1-1 PL",
+       "11-27 iç Chelsea 3-2 PL",
+       "11-21 dep Bournemouth 0-2 PL",
+       "11-07 iç Manchester City 3-1 PL",
+       "10-31 dep Brentford 0-2 PL",
+       "10-23 dep Ipswich Town 1-1 PL",
+       "10-18 iç Arsenal 0-1 PL"
+      ],
+      "aralarinda": [
+       "05-17 iç Nottingham Forest 3-2 PL",
+       "11-01 dep Nottingham Forest 2-2 PL",
+       "04-01 dep Nottingham Forest 0-1 PL",
+       "12-07 iç Nottingham Forest 2-3 PL"
+      ],
+      "tablo": {
+       "lig": "Premier Lig 26/27",
+       "n": 20,
+       "h": {
+        "r": 20,
+        "p": 16,
+        "w": 2,
+        "d": 5,
+        "l": 9,
+        "gf": 21,
+        "ga": 35,
+        "pt": 11,
+        "f": "Düşme"
+       },
+       "a": {
+        "r": 13,
+        "p": 16,
+        "w": 4,
+        "d": 6,
+        "l": 6,
+        "gf": 17,
+        "ga": 21,
+        "pt": 18
+       }
+      }
+     }
+    },
+    {
+     "id": "g3409995",
+     "code": 3409995,
+     "m": "Coventry – Chelsea",
+     "l": "İngiltere Premier Lig",
+     "t": "17:00",
+     "mbs": 1,
+     "p": "Ev 1,5 Üst",
+     "o": "2,62",
+     "pm": 31.8,
+     "pl": 35.8,
+     "pf": null,
+     "px": null,
+     "xf": null,
+     "xo": "2,89",
+     "dn": false,
+     "pr": 33,
+     "vt": 40.6,
+     "res": "pending",
+     "score": "",
+     "alt": [
+      "MS 1 4,12 (%21)",
+      "3,5 Üst 2,10 (%40)",
+      "4,5 Üst 3,74 (%22)",
+      "İY 1,5 Üst 2,00 (%42)",
+      "İY Korner 5,5 Üst 2,23 (%35)",
+      "İY Korner 4,5 Üst 1,59 (%49)",
+      "Dep Korner 5,5 Üst 1,59 (%48)",
+      "Kaleci kurtarışı: Carl Rushworth 5+ 2,06 (%41)",
+      "Kaleci kurtarışı: Emiliano Martinez 3+ 1,59 (%53)",
+      "Kaleci kurtarışı: Emiliano Martinez 4+ 2,49 (%34)",
+      "Kaleci kurtarışı: Carl Rushworth 6+ 3,07 (%27)",
+      "Kaleci kurtarışı: Emiliano Martinez 5+ 3,74 (%22)",
+      "Şut: Caleb Yirenkyi 1+ 1,91 (%44)",
+      "Şut: Estevao 4+ 1,92 (%44)",
+      "İsabetli şut: Gustavo Hamer 1+ 1,92 (%44)",
+      "İsabetli şut: Jack Rudoni 1+ 1,92 (%44)",
+      "İsabetli şut: Victor Torp 1+ 1,92 (%44)",
+      "Şut: Joao Pedro 4+ 1,86 (%45)",
+      "İsabetli şut: Joao Pedro 2+ 1,95 (%43)",
+      "İsabetli şut: Danny Welbeck 2+ 1,95 (%43)",
+      "Şut: Gustavo Hamer 2+ 1,97 (%43)",
+      "Şut: Brandon Thomas-Asante 3+ 1,98 (%42)",
+      "Şut: Valentin Barco 2+ 1,79 (%47)"
+     ],
+     "why": [
+      "Seçim: Coventry en az 2 gol atarsa tutar, aksi halde yatar.",
+      "Piyasa: Nesine oranı 2,62 → pay ayıklanınca %31,8.",
+      "Son maçlarda bu seçim: Coventry 7/20 tutardı, Chelsea 11/20 tutardı.",
+      "iddaa·lab modeli: beklenen gol 1,26 – 1,98, bu seçim %35,8.",
+      "En olası skorlar (model): 1-1 (%10), 1-2 (%10), 0-1 (%8), 0-2 (%8).",
+      "Coventry son 5 maç: Bournemouth 1-1 (D) · Aston Villa 0-6 (İ) · Manchester United 1-3 (D) · Ipswich Town 2-0 (İ) · Leeds United 0-3 (D) → maç başı 0,8 attı, 2,6 yedi; 2,5 üst 3/5, KG var 2/5.",
+      "Chelsea son 5 maç: Aston Villa 0-2 (İ) · Manchester City 3-3 (D) · Liverpool 3-0 (İ) · Crystal Palace 2-1 (İ) · Nottingham Forest 2-3 (D) → maç başı 2,0 attı, 1,8 yedi; 2,5 üst 4/5, KG var 3/5.",
+      "Gol istatistiği: Coventry maç başı genelde 0,8 attı / 2,6 rakip (son 5), iç sahada 1,6 attı / 2,0 rakip (son 5); Chelsea maç başı genelde 2,0 attı / 1,8 rakip (son 5), dış sahada 1,6 attı / 1,6 rakip (son 5).",
+      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 3,1 (1,4 + 1,7) → 1,5 üst %82, 2,5 üst %60, 3,5 üst %38.",
+      "Korner istatistiği: Coventry maç başı genelde 3,8 kullandı / 8,0 rakip (son 5), iç sahada 4,0 kullandı / 5,8 rakip (son 5); Chelsea maç başı genelde 6,8 kullandı / 3,6 rakip (son 5), dış sahada 5,6 kullandı / 5,0 rakip (son 5).",
+      "Korner birleşik: beklenen toplam 9,8 (4,9 + 5,0) → 7,5 üst %74, 8,5 üst %63, 9,5 üst %51, 10,5 üst %40.",
+      "Sarı kart istatistiği: Coventry maç başı genelde 1,2 gördü / 1,4 rakip (son 5), iç sahada 1,0 gördü / 1,8 rakip (son 5); Chelsea maç başı genelde 2,8 gördü / 3,2 rakip (son 5), dış sahada 3,0 gördü / 2,8 rakip (son 5).",
+      "Sarı kart birleşik: beklenen toplam 4,3 (2,0 + 2,2) → 3,5 üst %62, 4,5 üst %43.",
+      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %42,2.",
+      "Dış piyasa: Avrupa bahis şirketlerinin ortalama oranı 2,89, Nesine 2,62.",
+      "Dış görüş: Football Analytics %50,6, Avrupa piyasası %32,4.",
+      "Risk: Seçimin yatma ihtimali %67.",
+      "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
+      "Güven: (%31,8 piyasa + %35,8 model) / 2 → %33.",
+      "Yorum: Güven %33, bizim veri %40,6, başa baş %38,2; Football Analytics 50,6, piyasa 31,8 ve model 35,8 ile 8 puandan fazla ayrılıyor, bu yüzden şüpheli. Coventry son 20 maçta yalnızca 7 kez 2+ gol attı (evinde 6/11). Chelsea son 10 maçın 5'inde 2 ya da daha çok gol yedi.",
+      "Kadro: Chelsea'de Colwill cezalı, James ve Hato yok; Coventry'de Awoniyi yok. Haberlerin tarihi yazmıyor."
+     ],
+     "src": [
+      "Nesine bülteni (27 Ara 01.40)",
+      "iddaa·lab modeli (27 Ara 01.40)",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
+      "Dış görüş: Football Analytics",
+      "Dış görüş: Avrupa piyasası",
+      "Kadro: otomatik kontrol edilmedi"
+     ],
+     "form": {
+      "h": {
+       "team": "Coventry",
+       "side": "maç",
+       "last": [
+        {
+         "r": "B",
+         "d": "2026-12-19",
+         "opp": "Bournemouth (D)",
+         "ft": "1-1",
+         "ht": "0-1"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-13",
+         "opp": "Aston Villa (İ)",
+         "ft": "0-6",
+         "ht": "0-2"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-05",
+         "opp": "Manchester United (D)",
+         "ft": "1-3",
+         "ht": "0-3"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-01",
+         "opp": "Ipswich Town (İ)",
+         "ft": "2-0",
+         "ht": "1-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-11-28",
+         "opp": "Leeds United (D)",
+         "ft": "0-3",
+         "ht": "0-2"
+        }
+       ]
+      },
+      "a": {
+       "team": "Chelsea",
+       "side": "maç",
+       "last": [
+        {
+         "r": "M",
+         "d": "2026-12-21",
+         "opp": "Aston Villa (İ)",
+         "ft": "0-2",
+         "ht": "0-2"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-12",
+         "opp": "Manchester City (D)",
+         "ft": "3-3",
+         "ht": "1-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-05",
+         "opp": "Liverpool (İ)",
+         "ft": "3-0",
+         "ht": "1-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-02",
+         "opp": "Crystal Palace (İ)",
+         "ft": "2-1",
+         "ht": "0-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-11-27",
+         "opp": "Nottingham Forest (D)",
+         "ft": "2-3",
+         "ht": "0-1"
+        }
+       ]
+      }
+     },
+     "k": "g3409995",
+     "ham": {
+      "ev": [
+       "12-19 dep Bournemouth 1-1 PL",
+       "12-13 iç Aston Villa 0-6 PL",
+       "12-05 dep Manchester United 1-3 PL",
+       "12-01 iç Ipswich Town 2-0 PL",
+       "11-28 dep Leeds United 0-3 PL",
+       "11-21 iç Crystal Palace 3-2 PL",
+       "11-06 dep Everton 1-3 PL",
+       "10-31 iç Sunderland 3-1 PL",
+       "10-24 iç Fulham 0-1 PL",
+       "10-19 dep Tottenham  1-3 PL"
+      ],
+      "dep": [
+       "12-21 iç Aston Villa 0-2 PL",
+       "12-12 dep Manchester City 3-3 PL",
+       "12-05 iç Liverpool 3-0 PL",
+       "12-02 iç Crystal Palace 2-1 PL",
+       "11-27 dep Nottingham Forest 2-3 PL",
+       "11-21 iç Leeds United 1-4 PL",
+       "11-08 dep Sunderland 0-1 PL",
+       "10-31 iç Manchester United 2-0 PL",
+       "10-28 dep Liverpool 1-1 İLK",
+       "10-24 iç Tottenham  0-2 PL"
+      ],
+      "aralarinda": [],
+      "tablo": {
+       "lig": "Premier Lig 26/27",
+       "n": 20,
+       "h": {
+        "r": 16,
+        "p": 16,
+        "w": 5,
+        "d": 1,
+        "l": 10,
+        "gf": 17,
+        "ga": 34,
+        "pt": 16
+       },
+       "a": {
+        "r": 10,
+        "p": 16,
+        "w": 7,
+        "d": 2,
+        "l": 7,
+        "gf": 30,
+        "ga": 29,
+        "pt": 23
+       }
+      }
+     }
+    },
+    {
+     "id": "g3409994",
+     "code": 3409994,
+     "m": "Crystal Palace – Arsenal",
+     "l": "İngiltere Premier Lig",
+     "t": "22:00",
+     "mbs": 1,
+     "p": "Korner 10,5 Üst",
+     "o": "1,90",
+     "pm": 42.6,
+     "pl": null,
+     "pf": null,
+     "px": null,
+     "xf": null,
+     "xo": "2,17",
+     "dn": false,
+     "pr": 41,
+     "vt": null,
+     "res": "pending",
+     "score": "",
+     "alt": [
+      "KG Var 1,63 (%50)",
+      "Ev 1,5 Üst 3,83 (%21)",
+      "Ev Korner 3,5 Üst 1,62 (%49)",
+      "Korner 10,5 Üst 1,90 (%41)",
+      "İY Korner 4,5 Üst 1,61 (%48)",
+      "Kaleci kurtarışı: David Raya 3+ 1,81 (%46)",
+      "Kaleci kurtarışı: Dean Henderson 6+ 2,82 (%30)",
+      "Kaleci kurtarışı: David Raya 4+ 3,03 (%28)",
+      "Kaleci kurtarışı: Toplam 7+ 1,64 (%51)",
+      "Şut: William Saliba 1+ 1,90 (%44)",
+      "Şut: Myles Lewis-Skelly 2+ 1,88 (%45)",
+      "Şut: Evann Guessand 2+ 1,94 (%43)",
+      "Şut: Mikel Merino 3+ 2,04 (%41)",
+      "Şut: Eddie Nketiah 3+ 1,73 (%49)",
+      "İsabetli şut: Riccardo Calafiori 1+ 1,72 (%49)",
+      "İsabetli şut: Yeremy Pino 1+ 1,72 (%49)",
+      "Şut: Chris Richards 1+ 1,71 (%49)",
+      "Şut: Anan Khalaili 2+ 2,12 (%40)",
+      "İsabetli şut: Evann Guessand 1+ 2,12 (%40)",
+      "İsabetli şut: Declan Rice 1+ 2,12 (%40)",
+      "İsabetli şut: Jurrien Timber 1+ 2,12 (%40)"
+     ],
+     "why": [
+      "Seçim: maçta toplam en az 11 korner olursa tutar, aksi halde yatar.",
+      "Piyasa: Nesine oranı 1,90 → pay ayıklanınca %42,6.",
+      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 3,0 (1,2 + 1,8) → 1,5 üst %79, 2,5 üst %57, 3,5 üst %34.",
+      "Korner istatistiği: Crystal Palace maç başı genelde 1,6 kullandı / 9,2 rakip (son 5), iç sahada 4,2 kullandı / 6,8 rakip (son 5); Arsenal maç başı genelde 4,2 kullandı / 4,2 rakip (son 5), dış sahada 3,8 kullandı / 5,4 rakip (son 5).",
+      "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
+      "Dış piyasa: Avrupa bahis şirketlerinin ortalama oranı 2,17, Nesine 1,90.",
+      "Güven: %41.",
+      "Yorum: Güven %41, başa baş %52,6; korner beklentisi 9,8 ile çizginin altında, yani bu bir sürpriz seçimi. Bu pazar için bizim veri yüzdesi özette yok; listedeki son 10 maçlarda 11+ korner Palace'ta 6, Arsenal'de 5 kez oldu (11/20). Henderson kurtarışı, maç başı ortalama bulunamadığı için alınmadı.",
+      "Kadro: güncel haber doğrulanamadı. Eksik veri: ilk 11 ve sakat listesi."
+     ],
+     "src": [
+      "Nesine bülteni (27 Ara 01.40)",
+      "iddaa·lab modeli (27 Ara 01.40)",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
+      "Kadro: otomatik kontrol edilmedi"
+     ],
+     "form": {
+      "h": {
+       "team": "Crystal Palace",
+       "side": "maç",
+       "last": [
+        {
+         "r": "B",
+         "d": "2026-12-20",
+         "opp": "Sunderland (D)",
+         "ft": "2-2",
+         "ht": "2-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-16",
+         "opp": "Sunderland (İ)",
+         "ft": "1-0",
+         "ht": "1-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-13",
+         "opp": "Manchester United (İ)",
+         "ft": "2-1",
+         "ht": "1-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-10",
+         "opp": "Jagiellonia Bialystok (D)",
+         "ft": "2-2",
+         "ht": "1-2"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-05",
+         "opp": "Aston Villa (D)",
+         "ft": "3-3",
+         "ht": "3-0"
+        }
+       ]
+      },
+      "a": {
+       "team": "Arsenal",
+       "side": "maç",
+       "last": [
+        {
+         "r": "G",
+         "d": "2026-12-20",
+         "opp": "Manchester United (İ)",
+         "ft": "3-2",
+         "ht": "2-1"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-13",
+         "opp": "Bournemouth (İ)",
+         "ft": "4-1",
+         "ht": "1-1"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-09",
+         "opp": "Real Madrid (İ)",
+         "ft": "2-4",
+         "ht": "2-4"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-06",
+         "opp": "Tottenham  (D)",
+         "ft": "1-1",
+         "ht": "0-1"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-02",
+         "opp": "Brentford (D)",
+         "ft": "1-1",
+         "ht": "1-0"
+        }
+       ]
+      }
+     },
+     "k": "g3409994",
+     "ham": {
+      "ev": [
+       "12-20 dep Sunderland 2-2 PL",
+       "12-16 iç Sunderland 1-0 İLK",
+       "12-13 iç Manchester United 2-1 PL",
+       "12-10 dep Jagiellonia Bialystok 2-2 UAL",
+       "12-05 dep Aston Villa 3-3 PL",
+       "12-02 dep Chelsea 1-2 PL",
+       "11-29 iç Hull City 2-3 PL",
+       "11-26 iç Real Sociedad 2-1 UAL",
+       "11-21 dep Coventry 2-3 PL",
+       "11-08 iç Liverpool 1-3 PL"
+      ],
+      "dep": [
+       "12-20 iç Manchester United 3-2 PL",
+       "12-13 iç Bournemouth 4-1 PL",
+       "12-09 iç Real Madrid 2-4 UŞL",
+       "12-06 dep Tottenham  1-1 PL",
+       "12-02 dep Brentford 1-1 PL",
+       "11-29 iç Manchester City 2-2 PL",
+       "11-24 iç B. Dortmund 1-1 UŞL",
+       "11-21 dep Newcastle United 2-2 PL",
+       "11-07 iç Hull City 1-0 PL",
+       "11-04 dep Slavia Prag 2-1 UŞL"
+      ],
+      "aralarinda": [
+       "05-24 iç Arsenal 1-2 PL",
+       "12-23 dep Arsenal 1-1 İLK",
+       "10-26 dep Arsenal 0-1 PL",
+       "04-23 dep Arsenal 2-2 PL",
+       "12-21 iç Arsenal 1-5 PL",
+       "12-18 dep Arsenal 2-3 İLK"
+      ],
+      "tablo": {
+       "lig": "Premier Lig 26/27",
+       "n": 20,
+       "h": {
+        "r": 19,
+        "p": 16,
+        "w": 3,
+        "d": 3,
+        "l": 10,
+        "gf": 22,
+        "ga": 38,
+        "pt": 12,
+        "f": "Düşme"
+       },
+       "a": {
+        "r": 1,
+        "p": 16,
+        "w": 11,
+        "d": 4,
+        "l": 1,
+        "gf": 28,
+        "ga": 14,
+        "pt": 37,
+        "f": "Şampiyonlar Ligi"
+       }
+      }
+     }
+    }
+   ],
+   "puan": {
+    "sef": [
+     4.0,
+     "Üç ayrı fikir, 14,24 oran; Forest'in son 5 deplasmanda kazanamaması en zayıf yanı.",
+     "ajan"
+    ],
+    "arastirmaci": [
+     3.0,
+     "Man. Utd ve Coventry–Chelsea eksikleri haberle destekleniyor; Crystal Palace–Arsenal kadrosu doğrulanamadı.",
+     "ajan"
+    ],
+    "analizci": [
+     5.5,
+     "Forest ve Coventry ayaklarında bizim veri başa başı geçiyor; korner ayağı zayıf ve üçlünün tutma ihtimali %4 civarında.",
+     "ajan"
+    ],
+    "risk": [
+     2.0,
+     "Tutma %3,8 civarında, 14,24 oranın istediği %7,0; sürpriz, merdivene uygun değil.",
+     "ajan"
+    ],
+    "veri": [
+     1.6,
+     "3 seçimin 3 tanesinde dış oranla karşılaştırdım, Nesine ortalama %12 az veriyor.",
+     "hesap"
+    ],
+    "skor": [
+     4.7,
+     "Bu tür seçimlerimiz 7/11 tuttu, beklediğimiz 7,5.",
+     "hesap"
+    ]
+   }
+  }
+ ]
+}

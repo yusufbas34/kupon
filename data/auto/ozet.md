@@ -34,9 +34,6 @@ g3409995 | 17:00 Coventry – Chelsea | İngiltere Premier Lig | Ev 1,5 Üst 2,6
   birleşik: gol 3,1 (1,5Ü %82, 2,5Ü %60, 3,5Ü %38) | korner 9,8 (7,5Ü %74, 8,5Ü %63, 9,5Ü %51, 10,5Ü %40) | sari 4,3 (3,5Ü %62, 4,5Ü %43)
 g3409994 | 22:00 Crystal Palace – Arsenal | İngiltere Premier Lig | Kaleci kurtarışı: Dean Henderson 5+ 1,93 | piyasa 44.0 model - geçmiş - → %44 (başa baş %51,8) | alt: KG Var 1,63 (%50); Ev 1,5 Üst 3,83 (%21); Ev Korner 3,5 Üst 1,62 (%49); Korner 10,5 Üst 1,90 (%41); İY Korner 4,5 Üst 1,61 (%48); Kaleci kurtarışı: David Raya 3+ 1,81 (%46); Kaleci kurtarışı: Dean Henderson 6+ 2,82 (%30); Kaleci kurtarışı: David Raya 4+ 3,03 (%28); Kaleci kurtarışı: Toplam 7+ 1,64 (%51); Şut: William Saliba 1+ 1,90 (%44); Şut: Myles Lewis-Skelly 2+ 1,88 (%45); Şut: Evann Guessand 2+ 1,94 (%43); Şut: Mikel Merino 3+ 2,04 (%41); Şut: Eddie Nketiah 3+ 1,73 (%49); İsabetli şut: Riccardo Calafiori 1+ 1,72 (%49); İsabetli şut: Yeremy Pino 1+ 1,72 (%49); Şut: Chris Richards 1+ 1,71 (%49); Şut: Anan Khalaili 2+ 2,12 (%40); İsabetli şut: Evann Guessand 1+ 2,12 (%40); İsabetli şut: Declan Rice 1+ 2,12 (%40); İsabetli şut: Jurrien Timber 1+ 2,12 (%40)
   birleşik: gol 3,0 (1,5Ü %79, 2,5Ü %57, 3,5Ü %34) | korner 9,8 (7,5Ü %74, 8,5Ü %63, 9,5Ü %51, 10,5Ü %40) | sari 4,5 (3,5Ü %66, 4,5Ü %47)
-g3409913 | 18:30 Santa Clara – Estrela | Portekiz Premier Lig | Şut: Brenner Santos 3+ 1,90 | piyasa 44.7 model - geçmiş - → %44 (başa baş %52,6) | alt: MS 2 3,64 (%22); MS 1 1,65 (%48); Dep 1,5 Üst 3,22 (%23); KG Var 1,68 (%46); 3,5 Üst 3,22 (%21); Ev Korner 5,5 Üst 1,83 (%43); İY Korner 4,5 Üst 1,81 (%43); İY Korner 5,5 Üst 2,67 (%29); Şut: Jose Luis Rocha Tavares 2+ 1,89 (%44); Şut: Leandro Antonetti 3+ 1,94 (%43); Şut: Emanuel Moreira Fernandes 1+ 1,84 (%46); Şut: Rafa Soares 1+ 1,84 (%46); Şut: Pedro Pacheco 2+ 1,97 (%43); Şut: Fernando 3+ 1,82 (%46); Şut: Stefan Lekovic 1+ 1,79 (%47); Şut: Tiago Duarte 4+ 1,78 (%47); Şut: Atanas Chernev 1+ 2,02 (%42); Şut: Lucas Mincarelli 1+ 2,02 (%42); Şut: Luan Patrick 1+ 2,02 (%42); İsabetli şut: Tiago Ribeiro 1+ 1,72 (%49); İsabetli şut: Jose Luis Rocha Tavares 1+ 1,72 (%49)
-  birleşik: gol 2,7 (1,5Ü %75, 2,5Ü %50, 3,5Ü %28)
-  oran hareketi: MS 1 1,77→1,65, Dep 0,5 Alt 2,30→2,16, Ev 1,5 Üst 1,87→1,79, Ev 0,5 Alt 3,61→3,80
 
 ## Yedek: Korner (yalnızca bu türün kuponuna girer)
 3409859 | 18:00 KRC Genk – Lommel SK | Belçika Pro Lig | Korner 8,5 Üst 1,10 | piyasa 73.4 model - geçmiş - → %72 (başa baş %90,9) | alt: - | ⚠ korner geçmişi yok, yalnızca piyasa, güven %75 altında, model yok
@@ -126,7 +123,7 @@ Man. Utd: 12-20 D Arsenal 2-3 PL · 12-13 D Crystal Palace 1-2 PL · 12-08 İ Le
 Nottingham F.: 12-20 İ Everton 2-1 PL · 12-13 D Sunderland 2-2 PL · 12-05 İ Brighton & Hove Albion 0-0 PL · 12-02 D Hull City 1-1 PL · 11-27 İ Chelsea 3-2 PL · 11-21 D Bournemouth 0-2 PL · 11-07 İ Manchester City 3-1 PL · 10-31 D Brentford 0-2 PL · 10-23 D Ipswich Town 1-1 PL · 10-18 İ Arsenal 0-1 PL
 Aralarında: 05-17 İ Nottingham Forest 3-2 PL · 11-01 D Nottingham Forest 2-2 PL · 04-01 D Nottingham Forest 0-1 PL · 12-07 İ Nottingham Forest 2-3 PL
 ### 3409994 Crystal Palace – Arsenal
-Ev 1,5 Üst: Crystal Palace 10/20 (evinde 4/9), Arsenal 7/20 (deplasmanda 4/11), aralarında 2/6
+Kaleci kurtarışı: Dean Henderson 5+: Crystal Palace 0/0 (evinde 0/0), Arsenal 0/0 (deplasmanda 0/0), aralarında 0/0
 Korner 13,5 Alt: Crystal Palace 15/16, Arsenal 14/16 maçta tutardı
 Crystal Palace korner (kendi-rakip): 12-20 D Sunderland 2-7 (İY 1-0) · 12-13 İ Man. Utd 0-10 (İY 0-1) · 12-05 D Aston Villa 0-12 (İY 0-4) · 12-02 D Chelsea 1-12 (İY 0-2) · 11-29 İ Hull City 5-5 (İY 2-3) · 11-21 D Coventry 6-4 (İY 1-1) · 11-08 İ Liverpool 4-7 (İY 2-5) · 10-31 D Tottenham 0-19 (İY 0-6) · 10-25 İ Newcastle Utd 7-4 (İY 1-1) · 10-18 D Brighton 5-8 (İY 1-3)
 Arsenal korner (kendi-rakip): 12-20 İ Man. Utd 4-6 (İY 2-1) · 12-13 İ Bournemouth 5-6 (İY 2-4) · 12-06 D Tottenham 3-3 (İY 1-2) · 12-02 D Brentford 3-3 (İY 1-1) · 11-29 İ Manchester City 6-3 (İY 1-2) · 11-21 D Newcastle Utd 3-6 (İY 1-0) · 11-07 İ Hull City 7-4 (İY 1-3) · 11-01 D Liverpool 4-7 (İY 1-6) · 10-24 İ Everton 12-3 (İY 10-3) · 10-18 D Nottingham F. 6-8 (İY 2-3)
@@ -142,7 +139,6 @@ Hibernian: 12-19 İ St Johnstone 2-2 PL · 12-13 İ Rangers 1-3 LK · 12-07 İ R
 Aralarında: 11-01 İ Hibernian 1-2 LK · 09-03 D Hibernian 3-1 PL · 04-26 D Hibernian 2-1 PL · 02-10 İ Hibernian 1-0 PL · 12-27 D Hibernian 2-3 PL
 ### 3409913 Santa Clara – Estrela
 Korner 11,5 Alt: geçmişi yok maçta tutardı
-Şut: Brenner Santos 3+: Santa Clara 0/0 (evinde 0/0), Estrela 0/0 (deplasmanda 0/0), aralarında 0/0
 Santa Clara korner (kendi-rakip): 
 Estrela korner (kendi-rakip): 
 Santa Clara: 12-20 İ Vitoria de Guimaraes 1-1 LP · 12-12 D Estoril-Praia 0-2 LP · 12-05 İ FC Porto 2-2 LP · 11-28 D Moreirense FC 2-0 LP · 11-08 İ Gil Vicente 1-2 LP · 11-01 D Marítimo 2-0 LP · 10-26 İ Benfica 1-2 LP · 10-18 D CD Mafra 2-3 TDP · 10-10 D Casa Pia 1-0 LP · 09-20 İ Sporting de Braga 0-0 LP

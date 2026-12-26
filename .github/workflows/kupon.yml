@@ -42,7 +42,8 @@ jobs:
           git add data/auto data/arsiv
           git diff --cached --quiet && exit 0
           git commit -qm "Kupon verisi $(TZ=Europe/Istanbul date '+%F %H.%M')"
-          for i in 1 2 3; do git push && exit 0; git pull --rebase -X theirs; done; exit 1
+          B=$(git rev-parse HEAD)      # iki çalışma çakışırsa üretilen dosyalar satır satır karışmasın: bütün hâliyle bizimki kalır
+          for i in 1 2 3; do git push && exit 0; git pull --rebase -X theirs; git diff --name-only --diff-filter=d $B^ $B -- data/auto | xargs -r git checkout $B --; git diff --cached --quiet || git commit -q --amend --no-edit; done; exit 1
       - if: always() && github.ref == 'refs/heads/main'
         run: gh workflow run takip.yml --ref main -R "$GITHUB_REPOSITORY"
         env: {GH_TOKEN: '${{ github.token }}'}
