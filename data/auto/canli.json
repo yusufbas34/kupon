@@ -200,6 +200,36 @@
    "sk": "0-0",
    "res": "pending",
    "score": ""
+  },
+  {
+   "g": "2026-12-26",
+   "z": 1798317467964,
+   "kod": 3499429,
+   "br": 72221532,
+   "m": "Newcastle United – Manchester City",
+   "l": "İngiltere Premier Lig",
+   "p": "3,5 Alt",
+   "o": 1.22,
+   "pr": 67,
+   "dk": 36,
+   "sk": "0-1",
+   "res": "pending",
+   "score": ""
+  },
+  {
+   "g": "2026-12-26",
+   "z": 1798317467964,
+   "kod": 3499361,
+   "br": 72366538,
+   "m": "Standard Liege – Union Saint Gilloise",
+   "l": "Belçika Pro Lig",
+   "p": "Dep 1,5 Alt",
+   "o": 1.35,
+   "pr": 68,
+   "dk": 45,
+   "sk": "0-0",
+   "res": "pending",
+   "score": ""
   }
  ]
 }
