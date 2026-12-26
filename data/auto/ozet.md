@@ -1,9 +1,11 @@
-# 2026-12-27 taslak · oranlar 27 Ara 01.40 (Nesine)
+**BUGÜNÜN KUPONLARI YAYINDA: üç ajanı çalıştırma, kupon yazma; yalnızca biten maçların sonuçlarını işle.**
+
+# 2026-12-27 taslak · oranlar 27 Ara 01.49 (Nesine)
 Seçili liglerde 9 futbol maçı var (bültende 86); 9 aday; güven yüzünden 0, MBS yüzünden 0 maç elendi.
 En güvenilir kupon %63,2; art arda 5 basamak ≈ %10,1. Şu türlerde 2 kupon çıkmadı, uyan maç az: 1,5 Üst, Maç Sonucu.
 
 ## 1,5 Üst Kuponu 1 · oran 1,16 · güven %59.3 · risk: pas (başa baş için güven %86,2 gerekir)
-3409857 | 21:15 Mechelen – Zulte Waregem | Belçika Pro Lig | 1,5 Üst 1,09 | piyasa 76.5 model 79.1 geçmiş 80.5 bizim veri 77.2 · Avrupa piyasası 77.3 → %77 (başa baş %91,7) | alt: -
+3409857 | 21:15 Mechelen – Zulte Waregem | Belçika Pro Lig | 1,5 Üst 1,09 | piyasa 76.5 model 79.2 geçmiş 80.5 bizim veri 77.2 · Avrupa piyasası 77.3 → %77 (başa baş %91,7) | alt: -
   birleşik: gol 3,0 (1,5Ü %81, 2,5Ü %58, 3,5Ü %36)
 3409858 | 20:30 KAA Gent – Antwerp | Belçika Pro Lig | 1,5 Üst 1,06 | piyasa 78.2 model 76.9 geçmiş 75.5 bizim veri 76.1 · Avrupa piyasası 78.9 → %77 (başa baş %94,3) | alt: -
   birleşik: gol 2,7 (1,5Ü %76, 2,5Ü %51, 3,5Ü %29)
@@ -117,6 +119,7 @@ Antwerp: 12-18 İ O.H. Leuven 1-0 PL · 12-12 D RAAL La Louviere 2-2 PL · 12-06
 Aralarında: 12-14 İ Antwerp 0-2 PL · 09-14 D Antwerp 2-1 PL · 05-11 İ Antwerp 0-3 PL · 04-13 D Antwerp 1-0 PL · 03-09 D Antwerp 1-0 PL
 ### 3409993 Man. Utd – Nottingham F.
 Korner 13,5 Alt: Man. Utd 13/16, Nottingham F. 15/16 maçta tutardı
+MS 2: Man. Utd 11/20 (evinde 4/10), Nottingham F. 6/20 (deplasmanda 1/9), aralarında 2/4
 Man. Utd korner (kendi-rakip): 12-20 D Arsenal 6-4 (İY 1-2) · 12-13 D Crystal Palace 10-0 (İY 1-0) · 12-05 İ Coventry 4-5 (İY 2-1) · 12-02 D Newcastle Utd 3-4 (İY 0-1) · 11-28 İ Brentford 5-5 (İY 3-1) · 11-22 D Liverpool 5-15 (İY 3-6) · 11-08 İ Aston Villa 8-1 (İY 4-1) · 10-31 D Chelsea 7-8 (İY 6-3) · 10-25 İ Bournemouth 5-4 (İY 1-4) · 10-18 D Leeds Utd 3-2 (İY 1-0)
 Nottingham F. korner (kendi-rakip): 12-20 İ Everton 4-3 (İY 3-1) · 12-13 D Sunderland 2-3 (İY 2-1) · 12-05 İ Brighton 5-4 (İY 2-1) · 12-02 D Hull City 2-8 (İY 2-6) · 11-27 İ Chelsea 1-2 (İY 1-1) · 11-21 D Bournemouth 4-6 (İY 1-4) · 11-07 İ Manchester City 3-7 (İY 2-4) · 10-31 D Brentford 4-3 (İY 2-2) · 10-23 D Ipswich Town 5-0 (İY 2-0) · 10-18 İ Arsenal 8-6 (İY 3-2)
 Man. Utd: 12-20 D Arsenal 2-3 PL · 12-13 D Crystal Palace 1-2 PL · 12-08 İ Leipzig 1-1 UŞL · 12-05 İ Coventry 3-1 PL · 12-02 D Newcastle United 1-2 PL · 11-28 İ Brentford 0-4 PL · 11-25 D Sporting Lizbon 2-2 UŞL · 11-22 D Liverpool 0-4 PL · 11-08 İ Aston Villa 4-4 PL · 11-03 İ AS Roma 3-2 UŞL
@@ -124,6 +127,7 @@ Nottingham F.: 12-20 İ Everton 2-1 PL · 12-13 D Sunderland 2-2 PL · 12-05 İ 
 Aralarında: 05-17 İ Nottingham Forest 3-2 PL · 11-01 D Nottingham Forest 2-2 PL · 04-01 D Nottingham Forest 0-1 PL · 12-07 İ Nottingham Forest 2-3 PL
 ### 3409994 Crystal Palace – Arsenal
 Kaleci kurtarışı: Dean Henderson 5+: Crystal Palace 0/0 (evinde 0/0), Arsenal 0/0 (deplasmanda 0/0), aralarında 0/0
+Korner 10,5 Üst: Crystal Palace 7/16, Arsenal 6/16 maçta tutardı
 Korner 13,5 Alt: Crystal Palace 15/16, Arsenal 14/16 maçta tutardı
 Crystal Palace korner (kendi-rakip): 12-20 D Sunderland 2-7 (İY 1-0) · 12-13 İ Man. Utd 0-10 (İY 0-1) · 12-05 D Aston Villa 0-12 (İY 0-4) · 12-02 D Chelsea 1-12 (İY 0-2) · 11-29 İ Hull City 5-5 (İY 2-3) · 11-21 D Coventry 6-4 (İY 1-1) · 11-08 İ Liverpool 4-7 (İY 2-5) · 10-31 D Tottenham 0-19 (İY 0-6) · 10-25 İ Newcastle Utd 7-4 (İY 1-1) · 10-18 D Brighton 5-8 (İY 1-3)
 Arsenal korner (kendi-rakip): 12-20 İ Man. Utd 4-6 (İY 2-1) · 12-13 İ Bournemouth 5-6 (İY 2-4) · 12-06 D Tottenham 3-3 (İY 1-2) · 12-02 D Brentford 3-3 (İY 1-1) · 11-29 İ Manchester City 6-3 (İY 1-2) · 11-21 D Newcastle Utd 3-6 (İY 1-0) · 11-07 İ Hull City 7-4 (İY 1-3) · 11-01 D Liverpool 4-7 (İY 1-6) · 10-24 İ Everton 12-3 (İY 10-3) · 10-18 D Nottingham F. 6-8 (İY 2-3)
