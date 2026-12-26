@@ -41,6 +41,8 @@ esit([D.yazilan_oran(a, "3,5 Alt")[0], 1.2 < D.yazilan_oran(a, "3,5 Alt")[1] < 1
 esit([sonucla("Korner 9,5 Üst", "A – B", (1, 0), (0, 0), None, (6, 4)), sonucla("Dep Korner 4,5 Üst", "A – B", (1, 0), (0, 0), None, (6, 4)), sonucla("Ev Korner 4,5 Üst", "A – B", (1, 0), (0, 0), None, (6, 4)), sonucla("Korner 9,5 Üst", "A – B", (1, 0), (0, 0))], [True, False, True, None], "maç korneri")
 def pk(kod, p, o, pr): return dict(code=kod, p=p, o=K.tr(o), pr=pr, m=f"T{kod} – R{kod}", t="18:00", l="x", why=[])
 import datetime as dt
+_l = K.lab_duzelt({"lambda_home": 2.03, "lambda_away": 1.19, "ms": {"1": .573, "0": .21, "2": .217}})
+esit([round(K.model_p(_l, "ms", 0, "1"), 1), round(K.model_p(_l, "ms", 0, "X"), 1), round(K.model_p(_l, "cs", 0, "X-2"), 1), K.lab_duzelt({"a": 1})], [57.3, 21.0, 42.7, {"a": 1}], "iddaa-lab ms anahtarları")
 _g = lambda c, p, o, pr, xo: dict(code=c, p=p, o=o, pr=pr, xo=xo, xf=None, dn=False)
 GK, GY, _ = K.genel_kur([_g(1, "KG Var", "1,80", 58, "1,70"), _g(1, "1,5 Üst", "1,20", 70, "1,25"), _g(2, "MS 1", "2,00", 52, "1,95"), _g(3, "2,5 Alt", "1,50", 68, "1,48"), _g(4, "MS 2", "3,00", 20, "3,60")], K.dt.date(2026, 12, 26), {})
 esit([sorted(i["code"] for i in GK["items"]), GK["items"][0]["p"] != "1,5 Üst", GK["odd"], {i["code"] for i in GY}], [[1, 2, 3], True, "5,40", {4}], "genel kupon: ayrı 3 maç, en yüksek puan")

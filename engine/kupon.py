@@ -89,6 +89,10 @@ def bulten():
     kaynak("nesine_bulten", ok=True, durum="HTTP 200", adet=len(out))
     return out
 
+def lab_duzelt(x):
+    """iddaa·lab "ms" anahtarları iddaa sırasında: "1" ev, "0" beraberlik, "2" deplasman. Bizde "0" ev, "1" beraberlik, "2" deplasman."""
+    m = x.get("ms") or {}; return x | {"ms": {"0": m["1"], "1": m["0"], "2": m["2"]}} if {"0", "1", "2"} <= set(m) else x
+
 def lab():
     """iddaa·lab bülten sayfasındaki gömülü model verisi (tek istek, bütün maçlar)."""
     b = cek("iddaa_lab", U_LAB)
@@ -97,7 +101,7 @@ def lab():
         s = "".join(json.loads('"' + x + '"') for x in
                     re.findall(r'self\.__next_f\.push\(\[1,"(.*?)"\]\)', b.decode("utf8"), re.S))
         d, _ = json.JSONDecoder().raw_decode(s[s.index('{"items":[{"match"'):])
-        kaynak("iddaa_lab", ok=True, durum="HTTP 200", adet=len(d["items"])); return d["items"]
+        kaynak("iddaa_lab", ok=True, durum="HTTP 200", adet=len(d["items"])); return [lab_duzelt(x) for x in d["items"]]
     except (ValueError, KeyError) as e:
         kaynak("iddaa_lab", ok=False, durum="sayfa biçimi değişmiş", adet=0); print("iddaa_lab:", e); return []
 
@@ -535,9 +539,9 @@ def kupon_kur(T, gun):
 GENEL = "Genel Kupon"
 
 def genel_kur(ADAY, gun, K):
-    """Serbest kupon: ayrı 3 maç, pazar, oran ve güven sınırı yok; hesap puanlarının ortalaması en yüksek üçlü. ADAY: ayrı maçların her seçimi (item)."""
+    """Serbest kupon: ayrı 3 maç, pazar, oran ve güven sınırı yok; hesap puanlarının ortalaması ve en düşüğü birlikte en yüksek üçlü. ADAY: ayrı maçların her seçimi (item)."""
     def kp(I): return dict(tur="genel", name=GENEL, odd=tr(math.prod(sayi(i["o"]) for i in I)), conf=round(100 * math.prod(i["pr"] / 100 for i in I), 1), items=I)
-    pu = lambda I: puan_ort_ham(kural_puani(kp(I), K))
+    def pu(I): P = kural_puani(kp(I), K); return (puan_ort_ham(P) + min(v[0] for v in P.values())) / 2      # herkes yüksek versin: en düşük puan da sayılır
     MAC = {}
     for i in ADAY: MAC.setdefault(i["code"], []).append((pu([i]), i))
     MAC = {k: sorted(v, key=lambda x: -x[0]) for k, v in MAC.items()}
@@ -556,7 +560,7 @@ def genel_kur(ADAY, gun, K):
 
 def genel_adaylari(e, x, g, dg, kor):
     """Bir futbol maçının Nesine'de oynanabilen bütün seçimleri."""
-    return [dict(code=e["C"], _s0=s, p=s["p"], o=tr(s["o"]), pr=s["pr"], xo=s["xo"], xf=s["xf"], dn=False) for s in secenekler(e, x, g, dg, kor) if not s["dn"] and s["mbs"] <= 3]
+    return [dict(code=e["C"], _s0=s, p=s["p"], o=tr(s["o"]), pr=s["pr"], xo=s["xo"], xf=s["xf"], dn=False) for s in secenekler(e, x, g, dg, kor) if not s["dn"] and s["mbs"] <= 3 and (s["pl"] is None or abs(s["pm"] - s["pl"]) <= KURAL["fark"])]
 
 def dis_notu(c):
     """Nesine'de olmayan seçim varsa kuponun oranı dış orandır; kupon olduğu gibi Nesine'de oynanamaz."""
