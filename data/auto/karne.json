@@ -1,9 +1,9 @@
 {
  "kupon": {
   "Futbol": {
-   "n": 5,
+   "n": 6,
    "tutan": 3,
-   "beklenen": 2.9,
+   "beklenen": 3.5,
    "donus": 3.52
   },
   "Basket": {
@@ -21,9 +21,9 @@
  },
  "kupon_7gun": {
   "Futbol": {
-   "n": 5,
+   "n": 6,
    "tutan": 3,
-   "beklenen": 2.9,
+   "beklenen": 3.5,
    "donus": 3.52
   },
   "Basket": {
@@ -41,9 +41,9 @@
  },
  "secim": {
   "Futbol": {
-   "n": 15,
+   "n": 16,
    "tutan": 11,
-   "beklenen": 10.4,
+   "beklenen": 11.1,
    "donus": 12.75
   },
   "Basket": {
@@ -67,9 +67,9 @@
    "donus": 1.07
   },
   "Belçika Pro Lig": {
-   "n": 3,
+   "n": 4,
    "tutan": 1,
-   "beklenen": 1.9,
+   "beklenen": 2.6,
    "donus": 1.06
   },
   "İskoçya Premiership": {
@@ -105,9 +105,9 @@
    "donus": 4.26
   },
   "Üst": {
-   "n": 4,
+   "n": 5,
    "tutan": 3,
-   "beklenen": 2.7,
+   "beklenen": 3.5,
    "donus": 4.07
   },
   "Korner": {
@@ -131,9 +131,9 @@
    "donus": 7.49
   },
   "1,10–1,19": {
-   "n": 3,
+   "n": 4,
    "tutan": 3,
-   "beklenen": 2.3,
+   "beklenen": 3.1,
    "donus": 3.37
   },
   "1,30 ve üstü": {
@@ -151,31 +151,31 @@
    "donus": 5.49
   },
   "Model görüşü var": {
-   "n": 9,
+   "n": 10,
    "tutan": 6,
-   "beklenen": 6.0,
+   "beklenen": 6.8,
    "donus": 7.26
   }
  },
  "olcum": {
-  "n": 15,
-  "brier": 0.1607,
-  "temel": 0.1956,
-  "kapanis_n": 10,
-  "dusen": 2,
-  "kapanis_ort": 0.38,
+  "n": 16,
+  "brier": 0.1858,
+  "temel": 0.2148,
+  "kapanis_n": 11,
+  "dusen": 3,
+  "kapanis_ort": 0.51,
   "aralik": [
-   48.0,
-   89.1
+   44.4,
+   85.8
   ],
-  "beklenen": 69.1
+  "beklenen": 69.4
  },
  "yaris": {
-  "n": 9,
-  "piyasa": 0.5904,
-  "model": 0.6376,
-  "fark": 0.0471,
-  "pay": 0.0471
+  "n": 10,
+  "piyasa": 0.6729,
+  "model": 0.7132,
+  "fark": 0.0404,
+  "pay": 0.0441
  },
  "pay": {
   "n": 249,

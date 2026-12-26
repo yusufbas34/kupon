@@ -1,9 +1,9 @@
 {
  "ozet": {
-  "n": 12,
-  "tutan": 10,
-  "beklenen": 7.9,
-  "donus": 12.29
+  "n": 13,
+  "tutan": 11,
+  "beklenen": 8.6,
+  "donus": 13.57
  },
  "liste": [
   {
@@ -198,8 +198,8 @@
    "pr": 63,
    "dk": 32,
    "sk": "0-0",
-   "res": "pending",
-   "score": ""
+   "res": "won",
+   "score": "MS 0-1"
   },
   {
    "g": "2026-12-26",
