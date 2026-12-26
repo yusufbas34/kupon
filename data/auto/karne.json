@@ -29,10 +29,10 @@
  },
  "secim": {
   "Futbol": {
-   "n": 2,
-   "tutan": 2,
-   "beklenen": 1.4,
-   "donus": 2.15
+   "n": 3,
+   "tutan": 3,
+   "beklenen": 2.3,
+   "donus": 3.23
   },
   "Basket": {
    "n": 1,
@@ -53,6 +53,12 @@
    "tutan": 1,
    "beklenen": 0.7,
    "donus": 1.07
+  },
+  "İngiltere Premier Lig": {
+   "n": 1,
+   "tutan": 1,
+   "beklenen": 0.8,
+   "donus": 1.08
   }
  },
  "tur": {
@@ -67,36 +73,42 @@
    "tutan": 1,
    "beklenen": 0.7,
    "donus": 1.07
+  },
+  "Korner": {
+   "n": 1,
+   "tutan": 1,
+   "beklenen": 0.8,
+   "donus": 1.08
   }
  },
  "oran": {
   "1,10 altı": {
-   "n": 2,
-   "tutan": 2,
-   "beklenen": 1.4,
-   "donus": 2.15
+   "n": 3,
+   "tutan": 3,
+   "beklenen": 2.3,
+   "donus": 3.23
   }
  },
  "model": {
   "Model yok": {
-   "n": 2,
-   "tutan": 2,
-   "beklenen": 1.4,
-   "donus": 2.15
+   "n": 3,
+   "tutan": 3,
+   "beklenen": 2.3,
+   "donus": 3.23
   }
  },
  "olcum": {
-  "n": 2,
-  "brier": 0.0757,
+  "n": 3,
+  "brier": 0.0612,
   "temel": 0.0,
   "kapanis_n": 0,
   "dusen": 0,
   "kapanis_ort": null,
   "aralik": [
-   34.2,
+   43.8,
    100.0
   ],
-  "beklenen": 72.5
+  "beklenen": 75.7
  },
  "pay": {
   "n": 65,
