@@ -1,10 +1,10 @@
 {
  "kupon": {
   "Futbol": {
-   "n": 1,
-   "tutan": 1,
-   "beklenen": 0.5,
-   "donus": 1.16
+   "n": 5,
+   "tutan": 3,
+   "beklenen": 2.9,
+   "donus": 3.52
   },
   "Basket": {
    "n": 1,
@@ -15,10 +15,10 @@
  },
  "kupon_7gun": {
   "Futbol": {
-   "n": 1,
-   "tutan": 1,
-   "beklenen": 0.5,
-   "donus": 1.16
+   "n": 5,
+   "tutan": 3,
+   "beklenen": 2.9,
+   "donus": 3.52
   },
   "Basket": {
    "n": 1,
@@ -29,10 +29,10 @@
  },
  "secim": {
   "Futbol": {
-   "n": 4,
-   "tutan": 4,
-   "beklenen": 3.0,
-   "donus": 4.34
+   "n": 10,
+   "tutan": 8,
+   "beklenen": 7.6,
+   "donus": 8.68
   },
   "Basket": {
    "n": 1,
@@ -54,17 +54,29 @@
    "beklenen": 0.7,
    "donus": 1.07
   },
-  "İskoçya Premiership": {
+  "Belçika Pro Lig": {
    "n": 1,
-   "tutan": 1,
+   "tutan": 0,
    "beklenen": 0.8,
-   "donus": 1.11
+   "donus": 0.0
+  },
+  "İskoçya Premiership": {
+   "n": 2,
+   "tutan": 2,
+   "beklenen": 1.5,
+   "donus": 2.18
   },
   "İngiltere Premier Lig": {
+   "n": 4,
+   "tutan": 3,
+   "beklenen": 3.1,
+   "donus": 3.28
+  },
+  "İngiltere Championship": {
    "n": 1,
    "tutan": 1,
    "beklenen": 0.8,
-   "donus": 1.08
+   "donus": 1.07
   }
  },
  "tur": {
@@ -75,64 +87,71 @@
    "donus": 1.08
   },
   "Çifte şans": {
-   "n": 1,
-   "tutan": 1,
-   "beklenen": 0.7,
-   "donus": 1.07
+   "n": 4,
+   "tutan": 3,
+   "beklenen": 3.0,
+   "donus": 3.2
   },
   "Üst": {
-   "n": 1,
-   "tutan": 1,
-   "beklenen": 0.8,
-   "donus": 1.11
+   "n": 3,
+   "tutan": 2,
+   "beklenen": 2.3,
+   "donus": 2.18
   },
   "Korner": {
-   "n": 1,
-   "tutan": 1,
-   "beklenen": 0.8,
-   "donus": 1.08
+   "n": 2,
+   "tutan": 2,
+   "beklenen": 1.6,
+   "donus": 2.22
   }
  },
  "oran": {
   "1,10 altı": {
-   "n": 3,
-   "tutan": 3,
-   "beklenen": 2.3,
-   "donus": 3.23
+   "n": 8,
+   "tutan": 6,
+   "beklenen": 6.0,
+   "donus": 6.43
   },
   "1,10–1,19": {
-   "n": 1,
-   "tutan": 1,
-   "beklenen": 0.8,
-   "donus": 1.11
+   "n": 2,
+   "tutan": 2,
+   "beklenen": 1.5,
+   "donus": 2.25
   }
  },
  "model": {
   "Model yok": {
-   "n": 3,
-   "tutan": 3,
-   "beklenen": 2.3,
-   "donus": 3.23
+   "n": 4,
+   "tutan": 4,
+   "beklenen": 3.0,
+   "donus": 4.37
   },
   "Model görüşü var": {
-   "n": 1,
-   "tutan": 1,
-   "beklenen": 0.8,
-   "donus": 1.11
+   "n": 6,
+   "tutan": 4,
+   "beklenen": 4.5,
+   "donus": 4.31
   }
  },
  "olcum": {
-  "n": 4,
-  "brier": 0.0616,
-  "temel": 0.0,
-  "kapanis_n": 1,
-  "dusen": 0,
-  "kapanis_ort": 0.0,
+  "n": 10,
+  "brier": 0.1633,
+  "temel": 0.16,
+  "kapanis_n": 6,
+  "dusen": 2,
+  "kapanis_ort": 0.63,
   "aralik": [
-   51.0,
-   100.0
+   49.0,
+   94.3
   ],
-  "beklenen": 75.5
+  "beklenen": 75.8
+ },
+ "yaris": {
+  "n": 6,
+  "piyasa": 0.6559,
+  "model": 0.6968,
+  "fark": 0.0409,
+  "pay": 0.0678
  },
  "pay": {
   "n": 65,

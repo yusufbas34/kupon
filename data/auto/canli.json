@@ -1,9 +1,9 @@
 {
  "ozet": {
-  "n": 5,
-  "tutan": 5,
-  "beklenen": 3.3,
-  "donus": 5.96
+  "n": 10,
+  "tutan": 9,
+  "beklenen": 6.6,
+  "donus": 11.07
  },
  "liste": [
   {
@@ -93,8 +93,8 @@
    "pr": 64,
    "dk": 60,
    "sk": "0-1",
-   "res": "pending",
-   "score": ""
+   "res": "won",
+   "score": "MS 0-1"
   },
   {
    "g": "2026-12-26",
@@ -108,8 +108,8 @@
    "pr": 63,
    "dk": 62,
    "sk": "0-0",
-   "res": "pending",
-   "score": ""
+   "res": "lost",
+   "score": "MS 1-1"
   },
   {
    "g": "2026-12-26",
@@ -123,8 +123,8 @@
    "pr": 69,
    "dk": 60,
    "sk": "1-0",
-   "res": "pending",
-   "score": ""
+   "res": "won",
+   "score": "MS 1-0"
   },
   {
    "g": "2026-12-26",
@@ -138,8 +138,8 @@
    "pr": 66,
    "dk": 59,
    "sk": "0-0",
-   "res": "pending",
-   "score": ""
+   "res": "won",
+   "score": "MS 0-0"
   },
   {
    "g": "2026-12-26",
@@ -153,8 +153,8 @@
    "pr": 67,
    "dk": 58,
    "sk": "1-2",
-   "res": "pending",
-   "score": ""
+   "res": "won",
+   "score": "MS 1-2"
   }
  ]
 }

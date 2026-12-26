@@ -387,6 +387,90 @@
    "pr": 75,
    "res": "lost",
    "score": "İY 0-0, MS 1-1"
+  },
+  "3407042|1,5 Üst": {
+   "m": "Kortrijk – Cercle Brugge",
+   "p": "1,5 Üst",
+   "pr": 77,
+   "res": "lost",
+   "score": "İY 0-0, MS 0-1"
+  },
+  "3407167|1,5 Üst": {
+   "m": "St. Johnstone – Aberdeen",
+   "p": "1,5 Üst",
+   "pr": 77,
+   "res": "won",
+   "score": "İY 2-1, MS 2-3"
+  },
+  "3407306|Korner 13,5 Alt": {
+   "m": "Tottenham – Bournemouth",
+   "p": "Korner 13,5 Alt",
+   "pr": 78,
+   "res": "won",
+   "score": "İY 1-0, MS 1-0, İY korner 2-1"
+  },
+  "3407302|ÇŞ 1-X": {
+   "m": "Everton – Sunderland",
+   "p": "ÇŞ 1-X",
+   "pr": 75,
+   "res": "lost",
+   "score": "İY 0-1, MS 0-2"
+  },
+  "3407301|ÇŞ X-2": {
+   "m": "Ipswich Town – Brentford",
+   "p": "ÇŞ X-2",
+   "pr": 74,
+   "res": "won",
+   "score": "İY 0-0, MS 0-0"
+  },
+  "3407273|ÇŞ 1-X": {
+   "m": "West Ham – Norwich City",
+   "p": "ÇŞ 1-X",
+   "pr": 75,
+   "res": "won",
+   "score": "İY 1-1, MS 1-1"
+  },
+  "3407306|1,5 Üst": {
+   "m": "Tottenham – Bournemouth",
+   "p": "1,5 Üst",
+   "pr": 76,
+   "res": "lost",
+   "score": "İY 1-0, MS 1-0"
+  },
+  "3407302|Korner 13,5 Alt": {
+   "m": "Everton – Sunderland",
+   "p": "Korner 13,5 Alt",
+   "pr": 83,
+   "res": "lost",
+   "score": "İY 0-1, MS 0-2, İY korner 4-1"
+  },
+  "3407301|Korner 12,5 Alt": {
+   "m": "Ipswich Town – Brentford",
+   "p": "Korner 12,5 Alt",
+   "pr": 75,
+   "res": "won",
+   "score": "İY 0-0, MS 0-0, İY korner 2-1"
+  },
+  "3407273|ÇŞ 1-2": {
+   "m": "West Ham – Norwich City",
+   "p": "ÇŞ 1-2",
+   "pr": 77,
+   "res": "lost",
+   "score": "İY 1-1, MS 1-1"
+  },
+  "3407272|ÇŞ 1-2": {
+   "m": "Charlton – Southampton",
+   "p": "ÇŞ 1-2",
+   "pr": 75,
+   "res": "won",
+   "score": "İY 1-1, MS 2-1"
+  },
+  "3407266|ÇŞ 1-2": {
+   "m": "Cardiff City – Millwall",
+   "p": "ÇŞ 1-2",
+   "pr": 76,
+   "res": "won",
+   "score": "İY 0-1, MS 0-1"
   }
  }
 }
