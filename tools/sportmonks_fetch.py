@@ -1,40 +1,15 @@
-"""Sportmonks verisini çeker, data/sportmonks/ altına JSON yazar. Anahtar sadece SPORTMONKS_TOKEN ortam değişkeninden okunur, dosyaya yazılmaz."""
-import json, os, sys, datetime, urllib.request, urllib.error, urllib.parse
-TOKEN = os.environ.get("SPORTMONKS_TOKEN", "")
-BASE = "https://api.sportmonks.com/v3"
-out_dir = "data/sportmonks"; os.makedirs(out_dir, exist_ok=True)
-tz = datetime.timezone(datetime.timedelta(hours=3))
-today = datetime.datetime.now(tz).date()
-def get(path, params):
-    q = dict(params); q["api_token"] = TOKEN
-    url = f"{BASE}{path}?{urllib.parse.urlencode(q)}"
+import json, os, urllib.request, urllib.error, urllib.parse, collections
+T = os.environ["SPORTMONKS_TOKEN"]
+def get(p, **q):
     try:
-        with urllib.request.urlopen(url, timeout=40) as r:
-            return r.status, json.loads(r.read().decode())
-    except urllib.error.HTTPError as e:
-        try: body = json.loads(e.read().decode())
-        except Exception: body = {}
-        return e.code, {"error": body.get("message", str(e))}
-    except Exception as e:
-        return 0, {"error": str(e)}
-report = {"generated": datetime.datetime.now(tz).isoformat(), "token_present": bool(TOKEN), "calls": {}}
-if not TOKEN:
-    report["error"] = "SPORTMONKS_TOKEN secret bulunamadı"
-else:
-    st, leagues = get("/football/leagues", {"per_page": 50})
-    report["calls"]["leagues"] = st
-    report["leagues"] = [{"id": l.get("id"), "name": l.get("name")} for l in (leagues.get("data") or [])] or leagues.get("error")
-    for d in (today, today + datetime.timedelta(days=1)):
-        inc = ["participants", "league", "scores", "statistics", "predictions", "odds", "xGFixture"]
-        while True:
-            st, fx = get(f"/football/fixtures/date/{d.isoformat()}", {"include": ";".join(inc), "per_page": 50})
-            msg = str(fx.get("error", ""))
-            bad = [i for i in inc if st == 403 and f"'{i.lower()}'" in msg.lower()]
-            if not bad: break
-            inc = [i for i in inc if i not in bad]
-            report.setdefault("dropped_includes", []).extend(bad)
-        report["calls"][f"fixtures_{d}"] = st
-        json.dump(fx, open(f"{out_dir}/fixtures_{d}.json", "w"), ensure_ascii=False)
-        report[f"fixtures_{d}_count"] = len(fx.get("data") or []) if isinstance(fx.get("data"), list) else fx.get("error")
-json.dump(report, open(f"{out_dir}/status.json", "w"), ensure_ascii=False, indent=1)
-print(json.dumps(report, ensure_ascii=False)[:2000])
+        with urllib.request.urlopen("https://api.sportmonks.com/v3" + p + "?" + urllib.parse.urlencode(q | {"api_token": T}), timeout=60) as r: b = r.read(); return len(b), json.loads(b)
+    except urllib.error.HTTPError as e: return e.code, {"hata": e.read().decode()[:300].replace(T, "***")}
+for inc in ("participants;scores;periods.statistics", "participants;scores;statistics"):
+    n, d = get("/football/fixtures/between/2026-12-18/2026-12-21", include=inc, per_page=50)
+    print(inc, n, d.get("hata"), len(d.get("data") or []), d.get("pagination"), d.get("rate_limit"))
+    for x in (d.get("data") or [])[:2]:
+        print(x["name"], x["league_id"], x["starting_at"], [(p.get("type_id"), p.get("description"), [s for s in p.get("statistics", []) if s["type_id"] == 34], len(p.get("statistics", []))) for p in x.get("periods", [])], [s for s in x.get("statistics", []) if s["type_id"] in (34, 33)][:4], x["scores"][:2])
+n, d = get("/football/fixtures/date/2026-12-27", include="participants;odds", filters="markets:1,2,14,80,81,28,20,21,60,63,67,69,74", per_page=50)
+print("oran", n, d.get("hata"), [(x["name"], len(x["odds"])) for x in d.get("data") or []])
+for x in (d.get("data") or [])[:1]:
+    for k in (28, 20, 21, 74, 63, 60, 67, 2, 14, 80, 81): print(k, [(o["bookmaker_id"], o["market_description"], o["label"], o["total"], o["name"], o["value"], o["stopped"]) for o in x["odds"] if o["market_id"] == k][:8])
