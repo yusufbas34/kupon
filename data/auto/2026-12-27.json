@@ -2,8 +2,8 @@
  "date": "2026-12-27",
  "puan": {},
  "disOran": {},
- "oddsAt": "27 Ara 01.37 (Nesine)",
- "note": "En güvenilir kupon %66,4; art arda 5 basamak ≈ %12,9. Şu türlerde 2 kupon çıkmadı, uyan maç az: 1,5 Üst, Maç Sonucu.",
+ "oddsAt": "27 Ara 01.39 (Nesine)",
+ "note": "En güvenilir kupon %63,2; art arda 5 basamak ≈ %10,1. Şu türlerde 2 kupon çıkmadı, uyan maç az: 1,5 Üst, Maç Sonucu.",
  "coupons": [
   {
    "tur": "gol",
@@ -30,6 +30,7 @@
      "xo": null,
      "dn": false,
      "pr": 77,
+     "vt": 77.2,
      "res": "pending",
      "score": "",
      "alt": [],
@@ -51,8 +52,8 @@
       "Güven: (%76,5 piyasa + %79,1 model) / 2 → %77."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 01.37)",
-      "iddaa·lab modeli (27 Ara 01.37)",
+      "Nesine bülteni (27 Ara 01.39)",
+      "iddaa·lab modeli (27 Ara 01.39)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Dış görüş: Avrupa piyasası",
@@ -155,6 +156,7 @@
      "_eksik": null,
      "_s": [
       {
+       "vt": 77.2,
        "xo": null,
        "xf": "1,29",
        "dis": {
@@ -190,6 +192,7 @@
      "xo": null,
      "dn": false,
      "pr": 77,
+     "vt": 76.1,
      "res": "pending",
      "score": "",
      "alt": [],
@@ -208,11 +211,11 @@
       "Dış görüş: Avrupa piyasası %78,9.",
       "Risk: Seçimin yatma ihtimali %23.",
       "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
-      "Güven: (%78,2 piyasa + %76,9 model) / 2 → %77."
+      "Güven: (%78,2 piyasa + %76,9 model) / 2, geçmiş maçlar ve dış görüşler daha düşük olduğu için aşağı çekildi → %77."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 01.37)",
-      "iddaa·lab modeli (27 Ara 01.37)",
+      "Nesine bülteni (27 Ara 01.39)",
+      "iddaa·lab modeli (27 Ara 01.39)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Dış görüş: Avrupa piyasası",
@@ -315,6 +318,7 @@
      "_eksik": null,
      "_s": [
       {
+       "vt": 76.1,
        "xo": null,
        "xf": "1,27",
        "dis": {
@@ -339,240 +343,11 @@
   {
    "tur": "korner",
    "name": "Korner Kuponu 1",
-   "odd": "1,20",
-   "conf": 66.4,
+   "odd": "1,22",
+   "conf": 63.2,
    "status": "pending",
-   "note": "Nesine'de olmayan seçim: Man. Utd – Nottingham F. (Korner 13,5 Alt), Crystal Palace – Arsenal (Korner 13,5 Alt). Bu maçta yazan oran Avrupa ortalamasıdır, kupon bu haliyle Nesine'de oynanamaz.",
+   "note": "Nesine'de olmayan seçim: Crystal Palace – Arsenal (Korner 13,5 Alt), Hearts – Hibernian (Korner 7,5 Üst). Bu maçta yazan oran Avrupa ortalamasıdır, kupon bu haliyle Nesine'de oynanamaz.",
    "items": [
-    {
-     "id": "3409993",
-     "code": 3409993,
-     "m": "Man. Utd – Nottingham F.",
-     "l": "İngiltere Premier Lig",
-     "t": "19:30",
-     "mbs": 1,
-     "p": "Korner 13,5 Alt",
-     "o": "1,09",
-     "pm": 83.1,
-     "pl": null,
-     "pf": null,
-     "px": null,
-     "xf": null,
-     "xo": "1,09",
-     "dn": true,
-     "pr": 82,
-     "res": "pending",
-     "score": "",
-     "alt": [
-      "Korner 6,5 Üst 1,09 (Nesine yok) (%81)",
-      "Korner 7,5 Üst 1,11 (%71)",
-      "Korner 12,5 Alt 1,19 (Nesine yok) (%74)"
-     ],
-     "why": [
-      "Seçim: maçta toplam en fazla 13 korner olursa tutar, aksi halde yatar.",
-      "Piyasa: Nesine bu seçime oran vermiyor. Avrupa bahis şirketlerinin ortalama oranı 1,09 → pay ayıklanınca %83,1.",
-      "Son maçlarda bu seçim: Man. Utd 13/16 tutardı, Nottingham F. 15/16 tutardı.",
-      "Korner beklentisi: Man. Utd 5,6, Nottingham F. 3,9, maç geneli 9,5, ilk yarı 4,5.",
-      "Man. Utd son 5 maç: Arsenal 2-3 (D) · Crystal Palace 1-2 (D) · Leipzig 1-1 (İ) · Coventry 3-1 (İ) · Newcastle United 1-2 (D) → maç başı 1,6 attı, 1,8 yedi; 2,5 üst 4/5, KG var 5/5.",
-      "Nottingham F. son 5 maç: Everton 2-1 (İ) · Sunderland 2-2 (D) · Brighton & Hove Albion 0-0 (İ) · Hull City 1-1 (D) · Chelsea 3-2 (İ) → maç başı 1,6 attı, 1,2 yedi; 2,5 üst 3/5, KG var 4/5.",
-      "Gol istatistiği: Man. Utd maç başı genelde 1,6 attı / 1,8 rakip (son 5), iç sahada 2,2 attı / 2,4 rakip (son 5); Nottingham F. maç başı genelde 1,6 attı / 1,2 rakip (son 5), dış sahada 0,8 attı / 1,6 rakip (son 5).",
-      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 3,0 (1,5 + 1,5) → 1,5 üst %80, 2,5 üst %58, 3,5 üst %35.",
-      "Korner istatistiği: Man. Utd maç başı genelde 5,6 kullandı / 3,6 rakip (son 5), iç sahada 5,2 kullandı / 3,8 rakip (son 5); Nottingham F. maç başı genelde 2,8 kullandı / 4,0 rakip (son 5), dış sahada 3,4 kullandı / 4,0 rakip (son 5).",
-      "Korner birleşik: beklenen toplam 9,5 (5,6 + 3,9) → 7,5 üst %71, 8,5 üst %59, 9,5 üst %47, 10,5 üst %36.",
-      "Sarı kart istatistiği: Man. Utd maç başı genelde 2,4 gördü / 2,0 rakip (son 5), iç sahada 2,6 gördü / 1,6 rakip (son 5); Nottingham F. maç başı genelde 1,8 gördü / 2,6 rakip (son 5), dış sahada 2,2 gördü / 1,6 rakip (son 5).",
-      "Sarı kart birleşik: beklenen toplam 4,2 (2,3 + 1,9) → 3,5 üst %60, 4,5 üst %41.",
-      "Aralarındaki son 4 maç istatistiği: Man. Utd 3-2 Nottingham F. · Nottingham F. 2-2 Man. Utd · Nottingham F. 1-0 Man. Utd · Man. Utd 2-3 Nottingham F.; 2,5 üst 3/4.",
-      "Geçmiş maç istatistiği: iki takımın birleşik korner beklentisine göre bu seçim %87,9.",
-      "Dış görüş: Avrupa piyasası %83,1.",
-      "Risk: Seçimin yatma ihtimali %18.",
-      "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
-      "Güven: %83,1 piyasa − 1 puan (model yok) → %82."
-     ],
-     "src": [
-      "Nesine bülteni (27 Ara 01.37)",
-      "iddaa·lab modeli (27 Ara 01.37)",
-      "iddaa.com takım geçmişi (son 20 maç)",
-      "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
-      "Dış görüş: Avrupa piyasası",
-      "Kadro: otomatik kontrol edilmedi"
-     ],
-     "form": {
-      "h": {
-       "team": "Man. Utd",
-       "side": "maç",
-       "last": [
-        {
-         "r": "M",
-         "d": "2026-12-20",
-         "opp": "Arsenal (D)",
-         "ft": "2-3",
-         "ht": "1-2"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-13",
-         "opp": "Crystal Palace (D)",
-         "ft": "1-2",
-         "ht": "0-1"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-08",
-         "opp": "Leipzig (İ)",
-         "ft": "1-1",
-         "ht": "1-0"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-05",
-         "opp": "Coventry (İ)",
-         "ft": "3-1",
-         "ht": "3-0"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-02",
-         "opp": "Newcastle United (D)",
-         "ft": "1-2",
-         "ht": "0-1"
-        }
-       ]
-      },
-      "a": {
-       "team": "Nottingham F.",
-       "side": "maç",
-       "last": [
-        {
-         "r": "G",
-         "d": "2026-12-20",
-         "opp": "Everton (İ)",
-         "ft": "2-1",
-         "ht": "1-0"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-13",
-         "opp": "Sunderland (D)",
-         "ft": "2-2",
-         "ht": "1-1"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-05",
-         "opp": "Brighton & Hove Albion (İ)",
-         "ft": "0-0",
-         "ht": "0-0"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-02",
-         "opp": "Hull City (D)",
-         "ft": "1-1",
-         "ht": "1-1"
-        },
-        {
-         "r": "G",
-         "d": "2026-11-27",
-         "opp": "Chelsea (İ)",
-         "ft": "3-2",
-         "ht": "1-0"
-        }
-       ]
-      }
-     },
-     "_b": {
-      "gol": 2.99,
-      "korner": 9.5,
-      "sari": 4.2,
-      "ust": {
-       "gol": {
-        "1,5": 80,
-        "2,5": 58,
-        "3,5": 35
-       },
-       "korner": {
-        "7,5": 71,
-        "8,5": 59,
-        "9,5": 47,
-        "10,5": 36
-       },
-       "sari": {
-        "3,5": 60,
-        "4,5": 41
-       }
-      }
-     },
-     "_eksik": null,
-     "_s": [
-      {
-       "xo": "1,09",
-       "xf": null,
-       "dis": {
-        "Avrupa piyasası": 83.1
-       },
-       "pa": 87.9,
-       "p": "Korner 13,5 Alt",
-       "anlam": "maçta toplam en fazla 13 korner olursa",
-       "o": 1.09,
-       "pm": 83.1,
-       "pl": null,
-       "pr": 82,
-       "mbs": 1,
-       "dn": true
-      },
-      {
-       "xo": "1,09",
-       "xf": null,
-       "dis": {
-        "Avrupa piyasası": 82.6
-       },
-       "pa": 81.0,
-       "p": "Korner 6,5 Üst",
-       "anlam": "maçta toplam en az 7 korner olursa",
-       "o": 1.0933,
-       "pm": 82.6,
-       "pl": null,
-       "pr": 81,
-       "mbs": 1,
-       "dn": true
-      },
-      {
-       "xo": "1,22",
-       "xf": null,
-       "dis": {
-        "Avrupa piyasası": 74.4
-       },
-       "pa": 70.8,
-       "p": "Korner 7,5 Üst",
-       "anlam": "maçta toplam en az 8 korner olursa",
-       "o": 1.11,
-       "pm": 72.6,
-       "pl": null,
-       "pr": 71,
-       "mbs": 1,
-       "dn": false
-      },
-      {
-       "xo": "1,19",
-       "xf": null,
-       "dis": {
-        "Avrupa piyasası": 75.9
-       },
-       "pa": 81.8,
-       "p": "Korner 12,5 Alt",
-       "anlam": "maçta toplam en fazla 12 korner olursa",
-       "o": 1.19,
-       "pm": 75.9,
-       "pl": null,
-       "pr": 74,
-       "mbs": 1,
-       "dn": true
-      }
-     ],
-     "_uyari": [
-      "Nesine'de yok, dış oran"
-     ]
-    },
     {
      "id": "3409994",
      "code": 3409994,
@@ -590,6 +365,7 @@
      "xo": "1,10",
      "dn": true,
      "pr": 81,
+     "vt": 87.3,
      "res": "pending",
      "score": "",
      "alt": [
@@ -618,8 +394,8 @@
       "Güven: %82,1 piyasa − 1 puan (model yok) → %81."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 01.37)",
-      "iddaa·lab modeli (27 Ara 01.37)",
+      "Nesine bülteni (27 Ara 01.39)",
+      "iddaa·lab modeli (27 Ara 01.39)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
       "Dış görüş: Avrupa piyasası",
@@ -734,6 +510,7 @@
      "_eksik": null,
      "_s": [
       {
+       "vt": 87.3,
        "xo": "1,10",
        "xf": null,
        "dis": {
@@ -750,6 +527,7 @@
        "dn": true
       },
       {
+       "vt": 81.8,
        "xo": "1,09",
        "xf": null,
        "dis": {
@@ -766,6 +544,7 @@
        "dn": true
       },
       {
+       "vt": 76.5,
        "xo": "1,20",
        "xf": null,
        "dis": {
@@ -782,6 +561,7 @@
        "dn": false
       },
       {
+       "vt": 79.1,
        "xo": "1,19",
        "xf": null,
        "dis": {
@@ -801,18 +581,7 @@
      "_uyari": [
       "Nesine'de yok, dış oran"
      ]
-    }
-   ],
-   "id": "d27k2"
-  },
-  {
-   "tur": "korner",
-   "name": "Korner Kuponu 2",
-   "odd": "1,28",
-   "conf": 54.8,
-   "status": "pending",
-   "note": "Nesine'de olmayan seçim: Hearts – Hibernian (Korner 13,5 Alt). Bu maçta yazan oran Avrupa ortalamasıdır, kupon bu haliyle Nesine'de oynanamaz.",
-   "items": [
+    },
     {
      "id": "3409929",
      "code": 3409929,
@@ -820,27 +589,28 @@
      "l": "İskoçya Premiership",
      "t": "15:00",
      "mbs": 1,
-     "p": "Korner 13,5 Alt",
-     "o": "1,17",
-     "pm": 76.3,
+     "p": "Korner 7,5 Üst",
+     "o": "1,11",
+     "pm": 79.9,
      "pl": null,
      "pf": null,
      "px": null,
      "xf": null,
-     "xo": "1,17",
+     "xo": "1,11",
      "dn": true,
-     "pr": 75,
+     "pr": 78,
+     "vt": 87.2,
      "res": "pending",
      "score": "",
      "alt": [
-      "Korner 7,5 Üst 1,11 (Nesine yok) (%78)",
+      "Korner 13,5 Alt 1,17 (Nesine yok) (%75)",
       "Korner 14,5 Alt 1,10 (Nesine yok) (%79)",
       "Korner 8,5 Üst 1,25 (Nesine yok) (%70)"
      ],
      "why": [
-      "Seçim: maçta toplam en fazla 13 korner olursa tutar, aksi halde yatar.",
-      "Piyasa: Nesine bu seçime oran vermiyor. Avrupa bahis şirketlerinin ortalama oranı 1,17 → pay ayıklanınca %76,3.",
-      "Son maçlarda bu seçim: Hearts 15/18 tutardı, Hibernian 13/17 tutardı.",
+      "Seçim: maçta toplam en az 8 korner olursa tutar, aksi halde yatar.",
+      "Piyasa: Nesine bu seçime oran vermiyor. Avrupa bahis şirketlerinin ortalama oranı 1,11 → pay ayıklanınca %79,9.",
+      "Son maçlarda bu seçim: Hearts 16/18 tutardı, Hibernian 16/17 tutardı.",
       "Korner beklentisi: Hearts 6,1, Hibernian 4,7, maç geneli 10,8, ilk yarı 5,1.",
       "Hearts son 5 maç: Rangers 1-4 (D) · Pafos FC 2-0 (D) · Motherwell 3-0 (İ) · Banja Luka 1-0 (İ) · St Mirren 5-0 (D) → maç başı 2,4 attı, 0,8 yedi; 2,5 üst 3/5, KG var 1/5.",
       "Hibernian son 5 maç: St Johnstone 2-2 (İ) · Rangers 1-3 (İ) · Rangers 1-2 (İ) · Kilmarnock 2-1 (D) · Motherwell 0-3 (D) → maç başı 1,2 attı, 2,2 yedi; 2,5 üst 5/5, KG var 4/5.",
@@ -851,15 +621,15 @@
       "Sarı kart istatistiği: Hearts maç başı genelde 2,6 gördü / 3,4 rakip (son 5), iç sahada 2,0 gördü / 4,2 rakip (son 5); Hibernian maç başı genelde 2,0 gördü / 1,2 rakip (son 5), dış sahada 1,6 gördü / 2,0 rakip (son 5).",
       "Sarı kart birleşik: beklenen toplam 4,8 (1,9 + 2,8) → 3,5 üst %70, 4,5 üst %51.",
       "Aralarındaki son 5 maç istatistiği: Hearts 1-2 Hibernian · Hibernian 1-3 Hearts · Hibernian 1-2 Hearts · Hearts 1-0 Hibernian · Hibernian 3-2 Hearts; 2,5 üst 4/5.",
-      "Geçmiş maç istatistiği: iki takımın birleşik korner beklentisine göre bu seçim %78,7.",
-      "Dış görüş: Avrupa piyasası %76,3.",
-      "Risk: Seçimin yatma ihtimali %25.",
+      "Geçmiş maç istatistiği: iki takımın birleşik korner beklentisine göre bu seçim %81,5.",
+      "Dış görüş: Avrupa piyasası %79,9.",
+      "Risk: Seçimin yatma ihtimali %22.",
       "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
-      "Güven: %76,3 piyasa − 1 puan (model yok) → %75."
+      "Güven: %79,9 piyasa − 1 puan (model yok) → %78."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 01.37)",
-      "iddaa·lab modeli (27 Ara 01.37)",
+      "Nesine bülteni (27 Ara 01.39)",
+      "iddaa·lab modeli (27 Ara 01.39)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
       "Dış görüş: Avrupa piyasası",
@@ -974,22 +744,7 @@
      "_eksik": null,
      "_s": [
       {
-       "xo": "1,17",
-       "xf": null,
-       "dis": {
-        "Avrupa piyasası": 76.3
-       },
-       "pa": 78.7,
-       "p": "Korner 13,5 Alt",
-       "anlam": "maçta toplam en fazla 13 korner olursa",
-       "o": 1.17,
-       "pm": 76.3,
-       "pl": null,
-       "pr": 75,
-       "mbs": 1,
-       "dn": true
-      },
-      {
+       "vt": 87.2,
        "xo": "1,11",
        "xf": null,
        "dis": {
@@ -1006,6 +761,24 @@
        "dn": true
       },
       {
+       "vt": 78.7,
+       "xo": "1,17",
+       "xf": null,
+       "dis": {
+        "Avrupa piyasası": 76.3
+       },
+       "pa": 78.7,
+       "p": "Korner 13,5 Alt",
+       "anlam": "maçta toplam en fazla 13 korner olursa",
+       "o": 1.17,
+       "pm": 76.3,
+       "pl": null,
+       "pr": 75,
+       "mbs": 1,
+       "dn": true
+      },
+      {
+       "vt": 83.7,
        "xo": "1,10",
        "xf": null,
        "dis": {
@@ -1022,6 +795,7 @@
        "dn": true
       },
       {
+       "vt": 69.6,
        "xo": "1,25",
        "xf": null,
        "dis": {
@@ -1034,6 +808,251 @@
        "pm": 71.5,
        "pl": null,
        "pr": 70,
+       "mbs": 1,
+       "dn": true
+      }
+     ],
+     "_uyari": [
+      "Nesine'de yok, dış oran"
+     ]
+    }
+   ],
+   "id": "d27k2"
+  },
+  {
+   "tur": "korner",
+   "name": "Korner Kuponu 2",
+   "odd": "1,19",
+   "conf": 59.9,
+   "status": "pending",
+   "note": "Nesine'de olmayan seçim: Man. Utd – Nottingham F. (Korner 13,5 Alt). Bu maçta yazan oran Avrupa ortalamasıdır, kupon bu haliyle Nesine'de oynanamaz.",
+   "items": [
+    {
+     "id": "3409993",
+     "code": 3409993,
+     "m": "Man. Utd – Nottingham F.",
+     "l": "İngiltere Premier Lig",
+     "t": "19:30",
+     "mbs": 1,
+     "p": "Korner 13,5 Alt",
+     "o": "1,09",
+     "pm": 83.1,
+     "pl": null,
+     "pf": null,
+     "px": null,
+     "xf": null,
+     "xo": "1,09",
+     "dn": true,
+     "pr": 82,
+     "vt": 85.8,
+     "res": "pending",
+     "score": "",
+     "alt": [
+      "Korner 6,5 Üst 1,09 (Nesine yok) (%81)",
+      "Korner 7,5 Üst 1,11 (%71)",
+      "Korner 12,5 Alt 1,19 (Nesine yok) (%74)"
+     ],
+     "why": [
+      "Seçim: maçta toplam en fazla 13 korner olursa tutar, aksi halde yatar.",
+      "Piyasa: Nesine bu seçime oran vermiyor. Avrupa bahis şirketlerinin ortalama oranı 1,09 → pay ayıklanınca %83,1.",
+      "Son maçlarda bu seçim: Man. Utd 13/16 tutardı, Nottingham F. 15/16 tutardı.",
+      "Korner beklentisi: Man. Utd 5,6, Nottingham F. 3,9, maç geneli 9,5, ilk yarı 4,5.",
+      "Man. Utd son 5 maç: Arsenal 2-3 (D) · Crystal Palace 1-2 (D) · Leipzig 1-1 (İ) · Coventry 3-1 (İ) · Newcastle United 1-2 (D) → maç başı 1,6 attı, 1,8 yedi; 2,5 üst 4/5, KG var 5/5.",
+      "Nottingham F. son 5 maç: Everton 2-1 (İ) · Sunderland 2-2 (D) · Brighton & Hove Albion 0-0 (İ) · Hull City 1-1 (D) · Chelsea 3-2 (İ) → maç başı 1,6 attı, 1,2 yedi; 2,5 üst 3/5, KG var 4/5.",
+      "Gol istatistiği: Man. Utd maç başı genelde 1,6 attı / 1,8 rakip (son 5), iç sahada 2,2 attı / 2,4 rakip (son 5); Nottingham F. maç başı genelde 1,6 attı / 1,2 rakip (son 5), dış sahada 0,8 attı / 1,6 rakip (son 5).",
+      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 3,0 (1,5 + 1,5) → 1,5 üst %80, 2,5 üst %58, 3,5 üst %35.",
+      "Korner istatistiği: Man. Utd maç başı genelde 5,6 kullandı / 3,6 rakip (son 5), iç sahada 5,2 kullandı / 3,8 rakip (son 5); Nottingham F. maç başı genelde 2,8 kullandı / 4,0 rakip (son 5), dış sahada 3,4 kullandı / 4,0 rakip (son 5).",
+      "Korner birleşik: beklenen toplam 9,5 (5,6 + 3,9) → 7,5 üst %71, 8,5 üst %59, 9,5 üst %47, 10,5 üst %36.",
+      "Sarı kart istatistiği: Man. Utd maç başı genelde 2,4 gördü / 2,0 rakip (son 5), iç sahada 2,6 gördü / 1,6 rakip (son 5); Nottingham F. maç başı genelde 1,8 gördü / 2,6 rakip (son 5), dış sahada 2,2 gördü / 1,6 rakip (son 5).",
+      "Sarı kart birleşik: beklenen toplam 4,2 (2,3 + 1,9) → 3,5 üst %60, 4,5 üst %41.",
+      "Aralarındaki son 4 maç istatistiği: Man. Utd 3-2 Nottingham F. · Nottingham F. 2-2 Man. Utd · Nottingham F. 1-0 Man. Utd · Man. Utd 2-3 Nottingham F.; 2,5 üst 3/4.",
+      "Geçmiş maç istatistiği: iki takımın birleşik korner beklentisine göre bu seçim %87,9.",
+      "Dış görüş: Avrupa piyasası %83,1.",
+      "Risk: Seçimin yatma ihtimali %18.",
+      "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
+      "Güven: %83,1 piyasa − 1 puan (model yok) → %82."
+     ],
+     "src": [
+      "Nesine bülteni (27 Ara 01.39)",
+      "iddaa·lab modeli (27 Ara 01.39)",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
+      "Dış görüş: Avrupa piyasası",
+      "Kadro: otomatik kontrol edilmedi"
+     ],
+     "form": {
+      "h": {
+       "team": "Man. Utd",
+       "side": "maç",
+       "last": [
+        {
+         "r": "M",
+         "d": "2026-12-20",
+         "opp": "Arsenal (D)",
+         "ft": "2-3",
+         "ht": "1-2"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-13",
+         "opp": "Crystal Palace (D)",
+         "ft": "1-2",
+         "ht": "0-1"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-08",
+         "opp": "Leipzig (İ)",
+         "ft": "1-1",
+         "ht": "1-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-05",
+         "opp": "Coventry (İ)",
+         "ft": "3-1",
+         "ht": "3-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-02",
+         "opp": "Newcastle United (D)",
+         "ft": "1-2",
+         "ht": "0-1"
+        }
+       ]
+      },
+      "a": {
+       "team": "Nottingham F.",
+       "side": "maç",
+       "last": [
+        {
+         "r": "G",
+         "d": "2026-12-20",
+         "opp": "Everton (İ)",
+         "ft": "2-1",
+         "ht": "1-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-13",
+         "opp": "Sunderland (D)",
+         "ft": "2-2",
+         "ht": "1-1"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-05",
+         "opp": "Brighton & Hove Albion (İ)",
+         "ft": "0-0",
+         "ht": "0-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-02",
+         "opp": "Hull City (D)",
+         "ft": "1-1",
+         "ht": "1-1"
+        },
+        {
+         "r": "G",
+         "d": "2026-11-27",
+         "opp": "Chelsea (İ)",
+         "ft": "3-2",
+         "ht": "1-0"
+        }
+       ]
+      }
+     },
+     "_b": {
+      "gol": 2.99,
+      "korner": 9.5,
+      "sari": 4.2,
+      "ust": {
+       "gol": {
+        "1,5": 80,
+        "2,5": 58,
+        "3,5": 35
+       },
+       "korner": {
+        "7,5": 71,
+        "8,5": 59,
+        "9,5": 47,
+        "10,5": 36
+       },
+       "sari": {
+        "3,5": 60,
+        "4,5": 41
+       }
+      }
+     },
+     "_eksik": null,
+     "_s": [
+      {
+       "vt": 85.8,
+       "xo": "1,09",
+       "xf": null,
+       "dis": {
+        "Avrupa piyasası": 83.1
+       },
+       "pa": 87.9,
+       "p": "Korner 13,5 Alt",
+       "anlam": "maçta toplam en fazla 13 korner olursa",
+       "o": 1.09,
+       "pm": 83.1,
+       "pl": null,
+       "pr": 82,
+       "mbs": 1,
+       "dn": true
+      },
+      {
+       "vt": 83.7,
+       "xo": "1,09",
+       "xf": null,
+       "dis": {
+        "Avrupa piyasası": 82.6
+       },
+       "pa": 81.0,
+       "p": "Korner 6,5 Üst",
+       "anlam": "maçta toplam en az 7 korner olursa",
+       "o": 1.0933,
+       "pm": 82.6,
+       "pl": null,
+       "pr": 81,
+       "mbs": 1,
+       "dn": true
+      },
+      {
+       "vt": 68.3,
+       "xo": "1,22",
+       "xf": null,
+       "dis": {
+        "Avrupa piyasası": 74.4
+       },
+       "pa": 70.8,
+       "p": "Korner 7,5 Üst",
+       "anlam": "maçta toplam en az 8 korner olursa",
+       "o": 1.11,
+       "pm": 72.6,
+       "pl": null,
+       "pr": 71,
+       "mbs": 1,
+       "dn": false
+      },
+      {
+       "vt": 79.2,
+       "xo": "1,19",
+       "xf": null,
+       "dis": {
+        "Avrupa piyasası": 75.9
+       },
+       "pa": 81.8,
+       "p": "Korner 12,5 Alt",
+       "anlam": "maçta toplam en fazla 12 korner olursa",
+       "o": 1.19,
+       "pm": 75.9,
+       "pl": null,
+       "pr": 74,
        "mbs": 1,
        "dn": true
       }
@@ -1059,6 +1078,7 @@
      "xo": null,
      "dn": false,
      "pr": 73,
+     "vt": null,
      "res": "pending",
      "score": "",
      "alt": [],
@@ -1076,8 +1096,8 @@
       "Güven: %74,0 piyasa − 1 puan (model yok) → %73."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 01.37)",
-      "iddaa·lab modeli (27 Ara 01.37)",
+      "Nesine bülteni (27 Ara 01.39)",
+      "iddaa·lab modeli (27 Ara 01.39)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Kadro: otomatik kontrol edilmedi"
@@ -1179,6 +1199,7 @@
      "_eksik": null,
      "_s": [
       {
+       "vt": null,
        "xo": null,
        "xf": null,
        "dis": {},
@@ -1227,10 +1248,11 @@
      "xo": "1,23",
      "dn": false,
      "pr": 77,
+     "vt": 85.8,
      "res": "pending",
      "score": "",
      "alt": [
-      "ÇŞ X-2 1,19 (Nesine yok) (%75)"
+      "ÇŞ X-2 1,19 (Nesine yok) (%74)"
      ],
      "why": [
       "Seçim: maç berabere bitmezse tutar, aksi halde yatar.",
@@ -1254,8 +1276,8 @@
       "Güven: (%77,4 piyasa + %78,0 model) / 2 → %77."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 01.37)",
-      "iddaa·lab modeli (27 Ara 01.37)",
+      "Nesine bülteni (27 Ara 01.39)",
+      "iddaa·lab modeli (27 Ara 01.39)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
       "Dış görüş: Football Analytics",
@@ -1371,6 +1393,7 @@
      "_eksik": null,
      "_s": [
       {
+       "vt": 85.8,
        "xo": "1,23",
        "xf": null,
        "dis": {
@@ -1388,6 +1411,7 @@
        "dn": false
       },
       {
+       "vt": 68.3,
        "xo": "1,19",
        "xf": null,
        "dis": {
@@ -1400,7 +1424,7 @@
        "o": 1.192,
        "pm": 79.8,
        "pl": 76.6,
-       "pr": 75,
+       "pr": 74,
        "mbs": 1,
        "dn": true
       }
@@ -1424,6 +1448,7 @@
      "xo": "1,22",
      "dn": false,
      "pr": 75,
+     "vt": 82.0,
      "res": "pending",
      "score": "",
      "alt": [
@@ -1448,8 +1473,8 @@
       "Güven: (%76,1 piyasa + %75,7 model) / 2 → %75."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 01.37)",
-      "iddaa·lab modeli (27 Ara 01.37)",
+      "Nesine bülteni (27 Ara 01.39)",
+      "iddaa·lab modeli (27 Ara 01.39)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Dış görüş: Avrupa piyasası",
@@ -1552,6 +1577,7 @@
      "_eksik": null,
      "_s": [
       {
+       "vt": 82.0,
        "xo": "1,22",
        "xf": null,
        "dis": {
@@ -1568,6 +1594,7 @@
        "dn": false
       },
       {
+       "vt": 68.2,
        "xo": "1,22",
        "xf": null,
        "dis": {
@@ -1595,8 +1622,8 @@
    "id": "d27g1",
    "tur": "genel",
    "name": "Genel Kupon",
-   "odd": "12,48",
-   "conf": 5.1,
+   "odd": "29,98",
+   "conf": 1.9,
    "status": "pending",
    "note": "Sürpriz kupon: 3 maç, yüksek oran, güven sınırı yok.",
    "items": [
@@ -1617,15 +1644,16 @@
      "xo": "4,72",
      "dn": false,
      "pr": 21,
+     "vt": 31.8,
      "res": "pending",
      "score": "",
      "alt": [
       "Ev 1,5 Üst 2,62 (%33)",
-      "İY 1,5 Üst 2,00 (%42)",
+      "4,5 Üst 3,74 (%22)",
       "3,5 Üst 2,10 (%40)",
+      "İY Korner 5,5 Üst 2,23 (%35)",
       "İY Korner 4,5 Üst 1,59 (%49)",
-      "Ev Korner 4,5 Üst 1,90 (%41)",
-      "Korner 10,5 Üst 1,85 (%42)",
+      "Dep Korner 5,5 Üst 1,59 (%48)",
       "Kaleci kurtarışı: Carl Rushworth 5+ 2,06 (%41)",
       "Kaleci kurtarışı: Emiliano Martinez 3+ 1,59 (%53)",
       "Kaleci kurtarışı: Emiliano Martinez 4+ 2,49 (%34)",
@@ -1665,8 +1693,8 @@
       "Güven: (%20,3 piyasa + %23,4 model) / 2 → %21."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 01.37)",
-      "iddaa·lab modeli (27 Ara 01.37)",
+      "Nesine bülteni (27 Ara 01.39)",
+      "iddaa·lab modeli (27 Ara 01.39)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
       "Dış görüş: Football Analytics",
@@ -1782,6 +1810,7 @@
      "_eksik": null,
      "_s": [
       {
+       "vt": 31.8,
        "xo": "4,72",
        "xf": null,
        "dis": {
@@ -1799,6 +1828,7 @@
        "dn": false
       },
       {
+       "vt": 40.6,
        "xo": "2,89",
        "xf": null,
        "dis": {
@@ -1816,23 +1846,25 @@
        "dn": false
       },
       {
-       "xo": "2,24",
+       "vt": 27.4,
+       "xo": "4,08",
        "xf": null,
        "dis": {
-        "Football Analytics": 51.6,
-        "Avrupa piyasası": 42.0
+        "Football Analytics": 34.0,
+        "Avrupa piyasası": 22.9
        },
-       "pa": 40.8,
-       "p": "İY 1,5 Üst",
-       "anlam": "ilk yarıda en az 2 gol olursa",
-       "o": 2,
-       "pm": 41.7,
-       "pl": 42.8,
-       "pr": 42,
+       "pa": 20.4,
+       "p": "4,5 Üst",
+       "anlam": "maçta en az 5 gol olursa",
+       "o": 3.74,
+       "pm": 22.2,
+       "pl": 22.7,
+       "pr": 22,
        "mbs": 1,
        "dn": false
       },
       {
+       "vt": 46.6,
        "xo": "2,37",
        "xf": null,
        "dis": {
@@ -1850,6 +1882,22 @@
        "dn": false
       },
       {
+       "vt": 39.0,
+       "xo": null,
+       "xf": null,
+       "dis": {},
+       "pa": 32.8,
+       "p": "İY Korner 5,5 Üst",
+       "anlam": "ilk yarıda iki takım toplam en az 6 korner olursa",
+       "o": 2.23,
+       "pm": 36.3,
+       "pl": null,
+       "pr": 35,
+       "mbs": 1,
+       "dn": false
+      },
+      {
+       "vt": 50.4,
        "xo": "1,85",
        "xf": null,
        "dis": {
@@ -1866,32 +1914,19 @@
        "dn": false
       },
       {
-       "xo": null,
-       "xf": null,
-       "dis": {},
-       "pa": 51.2,
-       "p": "Ev Korner 4,5 Üst",
-       "anlam": "Coventry en az 5 korner kullanırsa",
-       "o": 1.9,
-       "pm": 42.6,
-       "pl": null,
-       "pr": 41,
-       "mbs": 1,
-       "dn": false
-      },
-      {
-       "xo": "2,09",
+       "vt": 50.4,
+       "xo": "1,80",
        "xf": null,
        "dis": {
-        "Avrupa piyasası": 44.5
+        "Avrupa piyasası": 51.3
        },
-       "pa": 39.7,
-       "p": "Korner 10,5 Üst",
-       "anlam": "maçta toplam en az 11 korner olursa",
-       "o": 1.85,
-       "pm": 43.6,
+       "pa": 37.5,
+       "p": "Dep Korner 5,5 Üst",
+       "anlam": "Chelsea en az 6 korner kullanırsa",
+       "o": 1.59,
+       "pm": 50.9,
        "pl": null,
-       "pr": 42,
+       "pr": 48,
        "mbs": 1,
        "dn": false
       },
@@ -2140,323 +2175,31 @@
      "k": "g3409995"
     },
     {
-     "id": "g3409857",
-     "code": 3409857,
-     "m": "Mechelen – Zulte Waregem",
-     "l": "Belçika Pro Lig",
-     "t": "21:15",
-     "mbs": 1,
-     "p": "2,5 Üst",
-     "o": "1,57",
-     "pm": 53.1,
-     "pl": 57.5,
-     "pf": null,
-     "px": null,
-     "xf": null,
-     "xo": "1,75",
-     "dn": false,
-     "pr": 55,
-     "res": "pending",
-     "score": "",
-     "alt": [
-      "MS 1 2,59 (%33)",
-      "MS 2 2,04 (%40)",
-      "İY 1,5 Üst 2,32 (%37)",
-      "3,5 Üst 2,59 (%33)",
-      "Ev 1,5 Üst 2,19 (%39)",
-      "İY Korner 5,5 Üst 2,08 (%38)",
-      "Ev Korner 5,5 Üst 1,64 (%48)",
-      "Dep Korner 4,5 Üst 1,60 (%49)"
-     ],
-     "why": [
-      "Seçim: maçta en az 3 gol olursa tutar, aksi halde yatar.",
-      "Piyasa: Nesine oranı 1,57 → pay ayıklanınca %53,1.",
-      "Son maçlarda bu seçim: Mechelen 10/20 tutardı, Zulte Waregem 15/20 tutardı.",
-      "iddaa·lab modeli: beklenen gol 1,42 – 1,52, bu seçim %57,5.",
-      "En olası skorlar (model): 1-1 (%11), 1-2 (%9), 2-1 (%8), 0-1 (%8).",
-      "Mechelen son 5 maç: SK Beveren 1-1 (D) · Union Saint Gilloise 0-4 (İ) · Rochefort 0-1 (D) · Cercle Brugge 1-3 (D) · Club Brugge 1-5 (İ) → maç başı 0,6 attı, 2,8 yedi; 2,5 üst 3/5, KG var 3/5.",
-      "Zulte Waregem son 5 maç: Cercle Brugge 3-3 (D) · Standard Liege 4-2 (İ) · Cercle Brugge 3-0 (İ) · Lommel SK 1-0 (D) · Antwerp 2-2 (İ) → maç başı 2,6 attı, 1,4 yedi; 2,5 üst 4/5, KG var 3/5.",
-      "Gol istatistiği: Mechelen maç başı genelde 0,6 attı / 2,8 rakip (son 5), iç sahada 2,2 attı / 2,6 rakip (son 5); Zulte Waregem maç başı genelde 2,6 attı / 1,4 rakip (son 5), dış sahada 1,0 attı / 2,6 rakip (son 5).",
-      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 3,0 (1,4 + 1,6) → 1,5 üst %81, 2,5 üst %58, 3,5 üst %36.",
-      "Aralarındaki son 2 maç istatistiği: Mechelen 2-1 Zulte Waregem · Zulte Waregem 1-1 Mechelen; 2,5 üst 1/2.",
-      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %58,3.",
-      "Dış piyasa: Avrupa bahis şirketlerinin ortalama oranı 1,75, Nesine 1,57.",
-      "Dış görüş: Avrupa piyasası %53,7.",
-      "Risk: Seçimin yatma ihtimali %45.",
-      "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
-      "Güven: (%53,1 piyasa + %57,5 model) / 2 → %55."
-     ],
-     "src": [
-      "Nesine bülteni (27 Ara 01.37)",
-      "iddaa·lab modeli (27 Ara 01.37)",
-      "iddaa.com takım geçmişi (son 20 maç)",
-      "Korner ve kart: arşivde yeterli maç yok",
-      "Dış görüş: Avrupa piyasası",
-      "Kadro: otomatik kontrol edilmedi"
-     ],
-     "form": {
-      "h": {
-       "team": "Mechelen",
-       "side": "maç",
-       "last": [
-        {
-         "r": "B",
-         "d": "2026-12-19",
-         "opp": "SK Beveren (D)",
-         "ft": "1-1",
-         "ht": "1-0"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-13",
-         "opp": "Union Saint Gilloise (İ)",
-         "ft": "0-4",
-         "ht": "0-2"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-06",
-         "opp": "Rochefort (D)",
-         "ft": "0-1",
-         "ht": "0-0"
-        },
-        {
-         "r": "M",
-         "d": "2026-11-28",
-         "opp": "Cercle Brugge (D)",
-         "ft": "1-3",
-         "ht": "1-2"
-        },
-        {
-         "r": "M",
-         "d": "2026-11-21",
-         "opp": "Club Brugge (İ)",
-         "ft": "1-5",
-         "ht": "0-2"
-        }
-       ]
-      },
-      "a": {
-       "team": "Zulte Waregem",
-       "side": "maç",
-       "last": [
-        {
-         "r": "B",
-         "d": "2026-12-19",
-         "opp": "Cercle Brugge (D)",
-         "ft": "3-3",
-         "ht": "1-1"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-12",
-         "opp": "Standard Liege (İ)",
-         "ft": "4-2",
-         "ht": "3-1"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-05",
-         "opp": "Cercle Brugge (İ)",
-         "ft": "3-0",
-         "ht": "1-0"
-        },
-        {
-         "r": "G",
-         "d": "2026-11-28",
-         "opp": "Lommel SK (D)",
-         "ft": "1-0",
-         "ht": "0-0"
-        },
-        {
-         "r": "B",
-         "d": "2026-11-21",
-         "opp": "Antwerp (İ)",
-         "ft": "2-2",
-         "ht": "0-2"
-        }
-       ]
-      }
-     },
-     "_b": {
-      "gol": 3.04,
-      "ust": {
-       "gol": {
-        "1,5": 81,
-        "2,5": 58,
-        "3,5": 36
-       }
-      }
-     },
-     "_eksik": null,
-     "_s": [
-      {
-       "xo": "1,75",
-       "xf": null,
-       "dis": {
-        "Avrupa piyasası": 53.7
-       },
-       "pa": 58.3,
-       "p": "2,5 Üst",
-       "anlam": "maçta en az 3 gol olursa",
-       "o": 1.57,
-       "pm": 53.1,
-       "pl": 57.5,
-       "pr": 55,
-       "mbs": 1,
-       "dn": false
-      },
-      {
-       "xo": "2,87",
-       "xf": null,
-       "dis": {
-        "Avrupa piyasası": 32.3
-       },
-       "pa": 32.6,
-       "p": "MS 1",
-       "anlam": "ev sahibi kazanırsa",
-       "o": 2.59,
-       "pm": 32.1,
-       "pl": 35.3,
-       "pr": 33,
-       "mbs": 1,
-       "dn": false
-      },
-      {
-       "xo": "2,29",
-       "xf": null,
-       "dis": {
-        "Avrupa piyasası": 40.4
-       },
-       "pa": 43.5,
-       "p": "MS 2",
-       "anlam": "deplasman kazanırsa",
-       "o": 2.04,
-       "pm": 40.8,
-       "pl": 39.7,
-       "pr": 40,
-       "mbs": 1,
-       "dn": false
-      },
-      {
-       "xo": null,
-       "xf": "2,76",
-       "dis": {
-        "Avrupa piyasası": 36.3
-       },
-       "pa": 39.6,
-       "p": "İY 1,5 Üst",
-       "anlam": "ilk yarıda en az 2 gol olursa",
-       "o": 2.32,
-       "pm": 35.9,
-       "pl": 38.1,
-       "pr": 37,
-       "mbs": 1,
-       "dn": false
-      },
-      {
-       "xo": null,
-       "xf": "3,19",
-       "dis": {
-        "Avrupa piyasası": 31.4
-       },
-       "pa": 35.9,
-       "p": "3,5 Üst",
-       "anlam": "maçta en az 4 gol olursa",
-       "o": 2.59,
-       "pm": 32.2,
-       "pl": 33.9,
-       "pr": 33,
-       "mbs": 1,
-       "dn": false
-      },
-      {
-       "xo": null,
-       "xf": "2,62",
-       "dis": {
-        "Avrupa piyasası": 38.2
-       },
-       "pa": 40.5,
-       "p": "Ev 1,5 Üst",
-       "anlam": "Mechelen en az 2 gol atarsa",
-       "o": 2.19,
-       "pm": 38.1,
-       "pl": 41.6,
-       "pr": 39,
-       "mbs": 1,
-       "dn": false
-      },
-      {
-       "xo": null,
-       "xf": null,
-       "dis": {},
-       "pa": null,
-       "p": "İY Korner 5,5 Üst",
-       "anlam": "ilk yarıda iki takım toplam en az 6 korner olursa",
-       "o": 2.08,
-       "pm": 39.0,
-       "pl": null,
-       "pr": 38,
-       "mbs": 1,
-       "dn": false
-      },
-      {
-       "xo": null,
-       "xf": null,
-       "dis": {},
-       "pa": null,
-       "p": "Ev Korner 5,5 Üst",
-       "anlam": "Mechelen en az 6 korner kullanırsa",
-       "o": 1.64,
-       "pm": 49.2,
-       "pl": null,
-       "pr": 48,
-       "mbs": 1,
-       "dn": false
-      },
-      {
-       "xo": null,
-       "xf": null,
-       "dis": {},
-       "pa": null,
-       "p": "Dep Korner 4,5 Üst",
-       "anlam": "Zulte Waregem en az 5 korner kullanırsa",
-       "o": 1.6,
-       "pm": 50.5,
-       "pl": null,
-       "pr": 49,
-       "mbs": 1,
-       "dn": false
-      }
-     ],
-     "_uyari": [],
-     "k": "g3409857"
-    },
-    {
      "id": "g3409994",
      "code": 3409994,
      "m": "Crystal Palace – Arsenal",
      "l": "İngiltere Premier Lig",
      "t": "22:00",
      "mbs": 1,
-     "p": "Kaleci kurtarışı: Dean Henderson 5+",
-     "o": "1,93",
-     "pm": 44.0,
-     "pl": null,
+     "p": "Ev 1,5 Üst",
+     "o": "3,83",
+     "pm": 21.7,
+     "pl": 22.1,
      "pf": null,
      "px": null,
      "xf": null,
-     "xo": null,
+     "xo": "4,14",
      "dn": false,
-     "pr": 44,
+     "pr": 21,
+     "vt": 35.6,
      "res": "pending",
      "score": "",
      "alt": [
       "KG Var 1,63 (%50)",
-      "Ev 1,5 Üst 3,83 (%21)",
       "Ev Korner 3,5 Üst 1,62 (%49)",
-      "İY Korner 4,5 Üst 1,61 (%49)",
       "Korner 10,5 Üst 1,90 (%41)",
+      "İY Korner 4,5 Üst 1,61 (%48)",
+      "Kaleci kurtarışı: Dean Henderson 5+ 1,93 (%44)",
       "Kaleci kurtarışı: David Raya 3+ 1,81 (%46)",
       "Kaleci kurtarışı: Dean Henderson 6+ 2,82 (%30)",
       "Kaleci kurtarışı: David Raya 4+ 3,03 (%28)",
@@ -2471,12 +2214,14 @@
       "Şut: Chris Richards 1+ 1,71 (%49)",
       "Şut: Anan Khalaili 2+ 2,12 (%40)",
       "İsabetli şut: Evann Guessand 1+ 2,12 (%40)",
-      "İsabetli şut: Declan Rice 1+ 2,12 (%40)",
-      "İsabetli şut: Jurrien Timber 1+ 2,12 (%40)"
+      "İsabetli şut: Declan Rice 1+ 2,12 (%40)"
      ],
      "why": [
-      "Seçim: Dean Henderson en az 5 kurtarış yaparsa tutar, aksi halde yatar.",
-      "Piyasa: Nesine oranı 1,93. Karşı seçenek yazılmadığı için şirket payı ayıklanamıyor; %15 pay varsayımıyla yaklaşık %44,0.",
+      "Seçim: Crystal Palace en az 2 gol atarsa tutar, aksi halde yatar.",
+      "Piyasa: Nesine oranı 3,83 → pay ayıklanınca %21,7.",
+      "Son maçlarda bu seçim: Crystal Palace 10/20 tutardı, Arsenal 7/20 tutardı.",
+      "iddaa·lab modeli: beklenen gol 0,88 – 1,70, bu seçim %22,1.",
+      "En olası skorlar (model): 0-1 (%13), 1-1 (%11), 0-2 (%11), 1-2 (%10).",
       "Crystal Palace son 5 maç: Sunderland 2-2 (D) · Sunderland 1-0 (İ) · Manchester United 2-1 (İ) · Jagiellonia Bialystok 2-2 (D) · Aston Villa 3-3 (D) → maç başı 2,0 attı, 1,6 yedi; 2,5 üst 4/5, KG var 4/5.",
       "Arsenal son 5 maç: Manchester United 3-2 (İ) · Bournemouth 4-1 (İ) · Real Madrid 2-4 (İ) · Tottenham  1-1 (D) · Brentford 1-1 (D) → maç başı 2,2 attı, 1,8 yedi; 2,5 üst 3/5, KG var 5/5.",
       "Gol istatistiği: Crystal Palace maç başı genelde 2,0 attı / 1,6 rakip (son 5), iç sahada 1,6 attı / 1,6 rakip (son 5); Arsenal maç başı genelde 2,2 attı / 1,8 rakip (son 5), dış sahada 1,4 attı / 1,0 rakip (son 5).",
@@ -2486,16 +2231,20 @@
       "Sarı kart istatistiği: Crystal Palace maç başı genelde 2,8 gördü / 1,8 rakip (son 5), iç sahada 2,0 gördü / 2,8 rakip (son 5); Arsenal maç başı genelde 1,8 gördü / 2,4 rakip (son 5), dış sahada 2,2 gördü / 2,2 rakip (son 5).",
       "Sarı kart birleşik: beklenen toplam 4,5 (2,4 + 2,1) → 3,5 üst %66, 4,5 üst %47.",
       "Aralarındaki son 5 maç istatistiği: Crystal Palace 1-2 Arsenal · Arsenal 1-1 Crystal Palace · Arsenal 1-0 Crystal Palace · Arsenal 2-2 Crystal Palace · Crystal Palace 1-5 Arsenal; 2,5 üst 3/5.",
-      "Risk: Seçimin yatma ihtimali %56.",
+      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %32,3.",
+      "Dış piyasa: Avrupa bahis şirketlerinin ortalama oranı 4,14, Nesine 3,83.",
+      "Dış görüş: Football Analytics %16,7, Avrupa piyasası %22,8.",
+      "Risk: Seçimin yatma ihtimali %79.",
       "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
-      "Eksik veri: oyuncu istatistiği otomatik gelmiyor. Oyuncu ilk 11'de başlamazsa seçim zayıflar.",
-      "Güven: yaklaşık %44, yalnızca Nesine oranından."
+      "Güven: (%21,7 piyasa + %22,1 model) / 2 → %21."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 01.37)",
-      "iddaa·lab modeli (27 Ara 01.37)",
+      "Nesine bülteni (27 Ara 01.39)",
+      "iddaa·lab modeli (27 Ara 01.39)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
+      "Dış görüş: Football Analytics",
+      "Dış görüş: Avrupa piyasası",
       "Kadro: otomatik kontrol edilmedi"
      ],
      "form": {
@@ -2607,38 +2356,7 @@
      "_eksik": null,
      "_s": [
       {
-       "p": "Kaleci kurtarışı: Dean Henderson 5+",
-       "anlam": "Dean Henderson en az 5 kurtarış yaparsa",
-       "o": 1.93,
-       "pm": 44.0,
-       "pl": null,
-       "pr": 44,
-       "pa": null,
-       "dis": {},
-       "xo": null,
-       "xf": null,
-       "mbs": 1,
-       "dn": false,
-       "oy": true
-      },
-      {
-       "xo": "1,76",
-       "xf": null,
-       "dis": {
-        "Football Analytics": 44.6,
-        "Avrupa piyasası": 52.8
-       },
-       "pa": 57.2,
-       "p": "KG Var",
-       "anlam": "iki takım da gol atarsa",
-       "o": 1.63,
-       "pm": 51.1,
-       "pl": 49.2,
-       "pr": 50,
-       "mbs": 1,
-       "dn": false
-      },
-      {
+       "vt": 35.6,
        "xo": "4,14",
        "xf": null,
        "dis": {
@@ -2656,6 +2374,25 @@
        "dn": false
       },
       {
+       "vt": 60.4,
+       "xo": "1,76",
+       "xf": null,
+       "dis": {
+        "Football Analytics": 44.6,
+        "Avrupa piyasası": 52.8
+       },
+       "pa": 57.2,
+       "p": "KG Var",
+       "anlam": "iki takım da gol atarsa",
+       "o": 1.63,
+       "pm": 51.1,
+       "pl": 49.2,
+       "pr": 50,
+       "mbs": 1,
+       "dn": false
+      },
+      {
+       "vt": 50.0,
        "xo": "2,00",
        "xf": null,
        "dis": {
@@ -2672,22 +2409,7 @@
        "dn": false
       },
       {
-       "xo": "1,85",
-       "xf": null,
-       "dis": {
-        "Avrupa piyasası": 51.3
-       },
-       "pa": 48.7,
-       "p": "İY Korner 4,5 Üst",
-       "anlam": "ilk yarıda iki takım toplam en az 5 korner olursa",
-       "o": 1.61,
-       "pm": 50.3,
-       "pl": null,
-       "pr": 49,
-       "mbs": 1,
-       "dn": false
-      },
-      {
+       "vt": 41.4,
        "xo": "2,17",
        "xf": null,
        "dis": {
@@ -2702,6 +2424,38 @@
        "pr": 41,
        "mbs": 1,
        "dn": false
+      },
+      {
+       "vt": 40.5,
+       "xo": "1,85",
+       "xf": null,
+       "dis": {
+        "Avrupa piyasası": 51.3
+       },
+       "pa": 48.7,
+       "p": "İY Korner 4,5 Üst",
+       "anlam": "ilk yarıda iki takım toplam en az 5 korner olursa",
+       "o": 1.61,
+       "pm": 50.3,
+       "pl": null,
+       "pr": 48,
+       "mbs": 1,
+       "dn": false
+      },
+      {
+       "p": "Kaleci kurtarışı: Dean Henderson 5+",
+       "anlam": "Dean Henderson en az 5 kurtarış yaparsa",
+       "o": 1.93,
+       "pm": 44.0,
+       "pl": null,
+       "pr": 44,
+       "pa": null,
+       "dis": {},
+       "xo": null,
+       "xf": null,
+       "mbs": 1,
+       "dn": false,
+       "oy": true
       },
       {
        "p": "Kaleci kurtarışı: David Raya 3+",
@@ -2927,14 +2681,507 @@
        "mbs": 1,
        "dn": false,
        "oy": true
+      }
+     ],
+     "_uyari": [],
+     "k": "g3409994"
+    },
+    {
+     "id": "g3409913",
+     "code": 3409913,
+     "m": "Santa Clara – Estrela",
+     "l": "Portekiz Premier Lig",
+     "t": "18:30",
+     "mbs": 1,
+     "p": "Şut: Brenner Santos 3+",
+     "o": "1,90",
+     "pm": 44.7,
+     "pl": null,
+     "pf": null,
+     "px": null,
+     "xf": null,
+     "xo": null,
+     "dn": false,
+     "pr": 44,
+     "vt": null,
+     "res": "pending",
+     "score": "",
+     "alt": [
+      "MS 2 3,64 (%22)",
+      "MS 1 1,65 (%48)",
+      "Dep 1,5 Üst 3,22 (%23)",
+      "KG Var 1,68 (%46)",
+      "3,5 Üst 3,22 (%21)",
+      "Ev Korner 5,5 Üst 1,83 (%43)",
+      "İY Korner 4,5 Üst 1,81 (%43)",
+      "İY Korner 5,5 Üst 2,67 (%29)",
+      "Şut: Jose Luis Rocha Tavares 2+ 1,89 (%44)",
+      "Şut: Leandro Antonetti 3+ 1,94 (%43)",
+      "Şut: Emanuel Moreira Fernandes 1+ 1,84 (%46)",
+      "Şut: Rafa Soares 1+ 1,84 (%46)",
+      "Şut: Pedro Pacheco 2+ 1,97 (%43)",
+      "Şut: Fernando 3+ 1,82 (%46)",
+      "Şut: Stefan Lekovic 1+ 1,79 (%47)",
+      "Şut: Tiago Duarte 4+ 1,78 (%47)",
+      "Şut: Atanas Chernev 1+ 2,02 (%42)",
+      "Şut: Lucas Mincarelli 1+ 2,02 (%42)",
+      "Şut: Luan Patrick 1+ 2,02 (%42)",
+      "İsabetli şut: Tiago Ribeiro 1+ 1,72 (%49)",
+      "İsabetli şut: Jose Luis Rocha Tavares 1+ 1,72 (%49)"
+     ],
+     "why": [
+      "Seçim: Brenner Santos en az 3 şut çekerse tutar, aksi halde yatar.",
+      "Piyasa: Nesine oranı 1,90. Karşı seçenek yazılmadığı için şirket payı ayıklanamıyor; %15 pay varsayımıyla yaklaşık %44,7.",
+      "Santa Clara son 5 maç: Vitoria de Guimaraes 1-1 (İ) · Estoril-Praia 0-2 (D) · FC Porto 2-2 (İ) · Moreirense FC 2-0 (D) · Gil Vicente 1-2 (İ) → maç başı 1,2 attı, 1,4 yedi; 2,5 üst 2/5, KG var 3/5.",
+      "Estrela son 5 maç: Maritimo 1-1 (İ) · Porto 2-3 (D) · Gil Vicente 1-0 (İ) · Vitoria de Guimaraes 1-1 (D) · Portimonense 1-0 (İ) → maç başı 1,2 attı, 1,0 yedi; 2,5 üst 1/5, KG var 3/5.",
+      "Gol istatistiği: Santa Clara maç başı genelde 1,2 attı / 1,4 rakip (son 5), iç sahada 1,0 attı / 1,4 rakip (son 5); Estrela maç başı genelde 1,2 attı / 1,0 rakip (son 5), dış sahada 1,2 attı / 1,6 rakip (son 5).",
+      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,7 (1,5 + 1,2) → 1,5 üst %75, 2,5 üst %50, 3,5 üst %28.",
+      "Aralarındaki son 4 maç istatistiği: Estrela 1-0 Santa Clara · Santa Clara 0-0 Estrela · Estrela 0-0 Santa Clara · Santa Clara 1-0 Estrela; 2,5 üst 0/4.",
+      "Risk: Seçimin yatma ihtimali %56.",
+      "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
+      "Eksik veri: oyuncu istatistiği otomatik gelmiyor. Oyuncu ilk 11'de başlamazsa seçim zayıflar.",
+      "Güven: yaklaşık %44, yalnızca Nesine oranından."
+     ],
+     "src": [
+      "Nesine bülteni (27 Ara 01.39)",
+      "iddaa·lab modeli (27 Ara 01.39)",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner ve kart: arşivde yeterli maç yok",
+      "Kadro: otomatik kontrol edilmedi"
+     ],
+     "form": {
+      "h": {
+       "team": "Santa Clara",
+       "side": "maç",
+       "last": [
+        {
+         "r": "B",
+         "d": "2026-12-20",
+         "opp": "Vitoria de Guimaraes (İ)",
+         "ft": "1-1",
+         "ht": "0-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-12",
+         "opp": "Estoril-Praia (D)",
+         "ft": "0-2",
+         "ht": "0-1"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-05",
+         "opp": "FC Porto (İ)",
+         "ft": "2-2",
+         "ht": "0-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-11-28",
+         "opp": "Moreirense FC (D)",
+         "ft": "2-0",
+         "ht": "1-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-11-08",
+         "opp": "Gil Vicente (İ)",
+         "ft": "1-2",
+         "ht": "1-0"
+        }
+       ]
+      },
+      "a": {
+       "team": "Estrela",
+       "side": "maç",
+       "last": [
+        {
+         "r": "B",
+         "d": "2026-12-20",
+         "opp": "Maritimo (İ)",
+         "ft": "1-1",
+         "ht": "0-1"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-13",
+         "opp": "Porto (D)",
+         "ft": "2-3",
+         "ht": "1-1"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-06",
+         "opp": "Gil Vicente (İ)",
+         "ft": "1-0",
+         "ht": "1-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-11-28",
+         "opp": "Vitoria de Guimaraes (D)",
+         "ft": "1-1",
+         "ht": "1-1"
+        },
+        {
+         "r": "G",
+         "d": "2026-11-22",
+         "opp": "Portimonense (İ)",
+         "ft": "1-0",
+         "ht": "0-0"
+        }
+       ]
+      }
+     },
+     "_b": {
+      "gol": 2.67,
+      "ust": {
+       "gol": {
+        "1,5": 75,
+        "2,5": 50,
+        "3,5": 28
+       }
+      }
+     },
+     "_eksik": null,
+     "_s": [
+      {
+       "p": "Şut: Brenner Santos 3+",
+       "anlam": "Brenner Santos en az 3 şut çekerse",
+       "o": 1.9,
+       "pm": 44.7,
+       "pl": null,
+       "pr": 44,
+       "pa": null,
+       "dis": {},
+       "xo": null,
+       "xf": null,
+       "mbs": 1,
+       "dn": false,
+       "oy": true
       },
       {
-       "p": "İsabetli şut: Jurrien Timber 1+",
-       "anlam": "Jurrien Timber en az 1 isabetli şut çekerse",
-       "o": 2.12,
-       "pm": 40.1,
+       "vt": 25.9,
+       "xo": "3,99",
+       "xf": null,
+       "dis": {
+        "Football Analytics": 22.1,
+        "Avrupa piyasası": 23.2
+       },
+       "pa": 30.5,
+       "p": "MS 2",
+       "anlam": "deplasman kazanırsa",
+       "o": 3.64,
+       "pm": 22.8,
+       "pl": 22.6,
+       "pr": 22,
+       "mbs": 1,
+       "dn": false
+      },
+      {
+       "vt": 40.1,
+       "xo": "1,86",
+       "xf": null,
+       "dis": {
+        "Football Analytics": 53.7,
+        "Avrupa piyasası": 49.8
+       },
+       "pa": 43.9,
+       "p": "MS 1",
+       "anlam": "ev sahibi kazanırsa",
+       "o": 1.65,
+       "pm": 50.4,
+       "pl": 49.1,
+       "pr": 48,
+       "mbs": 1,
+       "dn": false
+      },
+      {
+       "vt": 38.6,
+       "xo": null,
+       "xf": "3,92",
+       "dis": {
+        "Football Analytics": 26.1,
+        "Avrupa piyasası": 25.5
+       },
+       "pa": 33.4,
+       "p": "Dep 1,5 Üst",
+       "anlam": "Estrela en az 2 gol atarsa",
+       "o": 3.22,
+       "pm": 25.8,
+       "pl": 20.7,
+       "pr": 23,
+       "mbs": 1,
+       "dn": false
+      },
+      {
+       "vt": 56.5,
+       "xo": null,
+       "xf": "2,04",
+       "dis": {
+        "Football Analytics": 51.2,
+        "Avrupa piyasası": 49.1
+       },
+       "pa": 53.7,
+       "p": "KG Var",
+       "anlam": "iki takım da gol atarsa",
+       "o": 1.68,
+       "pm": 49.5,
+       "pl": 43.5,
+       "pr": 46,
+       "mbs": 1,
+       "dn": false
+      },
+      {
+       "vt": 31.9,
+       "xo": null,
+       "xf": "4,04",
+       "dis": {
+        "Football Analytics": 28.1,
+        "Avrupa piyasası": 24.8
+       },
+       "pa": 27.9,
+       "p": "3,5 Üst",
+       "anlam": "maçta en az 4 gol olursa",
+       "o": 3.22,
+       "pm": 25.8,
+       "pl": 18.1,
+       "pr": 21,
+       "mbs": 1,
+       "dn": false
+      },
+      {
+       "vt": null,
+       "xo": null,
+       "xf": null,
+       "dis": {},
+       "pa": null,
+       "p": "Ev Korner 5,5 Üst",
+       "anlam": "Santa Clara en az 6 korner kullanırsa",
+       "o": 1.83,
+       "pm": 44.4,
        "pl": null,
-       "pr": 40,
+       "pr": 43,
+       "mbs": 1,
+       "dn": false
+      },
+      {
+       "vt": null,
+       "xo": null,
+       "xf": null,
+       "dis": {},
+       "pa": null,
+       "p": "İY Korner 4,5 Üst",
+       "anlam": "ilk yarıda iki takım toplam en az 5 korner olursa",
+       "o": 1.81,
+       "pm": 44.6,
+       "pl": null,
+       "pr": 43,
+       "mbs": 1,
+       "dn": false
+      },
+      {
+       "vt": null,
+       "xo": null,
+       "xf": null,
+       "dis": {},
+       "pa": null,
+       "p": "İY Korner 5,5 Üst",
+       "anlam": "ilk yarıda iki takım toplam en az 6 korner olursa",
+       "o": 2.67,
+       "pm": 30.3,
+       "pl": null,
+       "pr": 29,
+       "mbs": 1,
+       "dn": false
+      },
+      {
+       "p": "Şut: Jose Luis Rocha Tavares 2+",
+       "anlam": "Jose Luis Rocha Tavares en az 2 şut çekerse",
+       "o": 1.89,
+       "pm": 45.0,
+       "pl": null,
+       "pr": 44,
+       "pa": null,
+       "dis": {},
+       "xo": null,
+       "xf": null,
+       "mbs": 1,
+       "dn": false,
+       "oy": true
+      },
+      {
+       "p": "Şut: Leandro Antonetti 3+",
+       "anlam": "Leandro Antonetti en az 3 şut çekerse",
+       "o": 1.94,
+       "pm": 43.8,
+       "pl": null,
+       "pr": 43,
+       "pa": null,
+       "dis": {},
+       "xo": null,
+       "xf": null,
+       "mbs": 1,
+       "dn": false,
+       "oy": true
+      },
+      {
+       "p": "Şut: Emanuel Moreira Fernandes 1+",
+       "anlam": "Emanuel Moreira Fernandes en az 1 şut çekerse",
+       "o": 1.84,
+       "pm": 46.2,
+       "pl": null,
+       "pr": 46,
+       "pa": null,
+       "dis": {},
+       "xo": null,
+       "xf": null,
+       "mbs": 1,
+       "dn": false,
+       "oy": true
+      },
+      {
+       "p": "Şut: Rafa Soares 1+",
+       "anlam": "Rafa Soares en az 1 şut çekerse",
+       "o": 1.84,
+       "pm": 46.2,
+       "pl": null,
+       "pr": 46,
+       "pa": null,
+       "dis": {},
+       "xo": null,
+       "xf": null,
+       "mbs": 1,
+       "dn": false,
+       "oy": true
+      },
+      {
+       "p": "Şut: Pedro Pacheco 2+",
+       "anlam": "Pedro Pacheco en az 2 şut çekerse",
+       "o": 1.97,
+       "pm": 43.1,
+       "pl": null,
+       "pr": 43,
+       "pa": null,
+       "dis": {},
+       "xo": null,
+       "xf": null,
+       "mbs": 1,
+       "dn": false,
+       "oy": true
+      },
+      {
+       "p": "Şut: Fernando 3+",
+       "anlam": "Fernando en az 3 şut çekerse",
+       "o": 1.82,
+       "pm": 46.7,
+       "pl": null,
+       "pr": 46,
+       "pa": null,
+       "dis": {},
+       "xo": null,
+       "xf": null,
+       "mbs": 1,
+       "dn": false,
+       "oy": true
+      },
+      {
+       "p": "Şut: Stefan Lekovic 1+",
+       "anlam": "Stefan Lekovic en az 1 şut çekerse",
+       "o": 1.79,
+       "pm": 47.5,
+       "pl": null,
+       "pr": 47,
+       "pa": null,
+       "dis": {},
+       "xo": null,
+       "xf": null,
+       "mbs": 1,
+       "dn": false,
+       "oy": true
+      },
+      {
+       "p": "Şut: Tiago Duarte 4+",
+       "anlam": "Tiago Duarte en az 4 şut çekerse",
+       "o": 1.78,
+       "pm": 47.8,
+       "pl": null,
+       "pr": 47,
+       "pa": null,
+       "dis": {},
+       "xo": null,
+       "xf": null,
+       "mbs": 1,
+       "dn": false,
+       "oy": true
+      },
+      {
+       "p": "Şut: Atanas Chernev 1+",
+       "anlam": "Atanas Chernev en az 1 şut çekerse",
+       "o": 2.02,
+       "pm": 42.1,
+       "pl": null,
+       "pr": 42,
+       "pa": null,
+       "dis": {},
+       "xo": null,
+       "xf": null,
+       "mbs": 1,
+       "dn": false,
+       "oy": true
+      },
+      {
+       "p": "Şut: Lucas Mincarelli 1+",
+       "anlam": "Lucas Mincarelli en az 1 şut çekerse",
+       "o": 2.02,
+       "pm": 42.1,
+       "pl": null,
+       "pr": 42,
+       "pa": null,
+       "dis": {},
+       "xo": null,
+       "xf": null,
+       "mbs": 1,
+       "dn": false,
+       "oy": true
+      },
+      {
+       "p": "Şut: Luan Patrick 1+",
+       "anlam": "Luan Patrick en az 1 şut çekerse",
+       "o": 2.02,
+       "pm": 42.1,
+       "pl": null,
+       "pr": 42,
+       "pa": null,
+       "dis": {},
+       "xo": null,
+       "xf": null,
+       "mbs": 1,
+       "dn": false,
+       "oy": true
+      },
+      {
+       "p": "İsabetli şut: Tiago Ribeiro 1+",
+       "anlam": "Tiago Ribeiro en az 1 isabetli şut çekerse",
+       "o": 1.72,
+       "pm": 49.4,
+       "pl": null,
+       "pr": 49,
+       "pa": null,
+       "dis": {},
+       "xo": null,
+       "xf": null,
+       "mbs": 1,
+       "dn": false,
+       "oy": true
+      },
+      {
+       "p": "İsabetli şut: Jose Luis Rocha Tavares 1+",
+       "anlam": "Jose Luis Rocha Tavares en az 1 isabetli şut çekerse",
+       "o": 1.72,
+       "pm": 49.4,
+       "pl": null,
+       "pr": 49,
        "pa": null,
        "dis": {},
        "xo": null,
@@ -2945,7 +3192,7 @@
       }
      ],
      "_uyari": [],
-     "k": "g3409994"
+     "k": "g3409913"
     }
    ]
   }
@@ -2968,6 +3215,7 @@
    "xo": null,
    "dn": false,
    "pr": 72,
+   "vt": null,
    "res": "pending",
    "score": "",
    "alt": [],
@@ -2984,8 +3232,8 @@
     "Güven: %73,4 piyasa − 1 puan (model yok) → %72."
    ],
    "src": [
-    "Nesine bülteni (27 Ara 01.37)",
-    "iddaa·lab modeli (27 Ara 01.37)",
+    "Nesine bülteni (27 Ara 01.39)",
+    "iddaa·lab modeli (27 Ara 01.39)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner ve kart: arşivde yeterli maç yok",
     "Kadro: otomatik kontrol edilmedi"
@@ -3087,6 +3335,7 @@
    "_eksik": null,
    "_s": [
     {
+     "vt": null,
      "xo": null,
      "xf": null,
      "dis": {},
@@ -3125,10 +3374,11 @@
    "xo": "1,12",
    "dn": true,
    "pr": 79,
+   "vt": 77.4,
    "res": "pending",
    "score": "",
    "alt": [
-    "ÇŞ 1-X 1,07 (Nesine yok) (%82)"
+    "ÇŞ 1-X 1,07 (Nesine yok) (%81)"
    ],
    "why": [
     "Seçim: maç berabere bitmezse tutar, aksi halde yatar.",
@@ -3144,11 +3394,11 @@
     "Dış görüş: Avrupa piyasası %82,3.",
     "Risk: Seçimin yatma ihtimali %21.",
     "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
-    "Güven: (%82,3 piyasa + %77,4 model) / 2 → %79."
+    "Güven: (%82,3 piyasa + %77,4 model) / 2, geçmiş maçlar ve dış görüşler daha düşük olduğu için aşağı çekildi → %79."
    ],
    "src": [
-    "Nesine bülteni (27 Ara 01.37)",
-    "iddaa·lab modeli (27 Ara 01.37)",
+    "Nesine bülteni (27 Ara 01.39)",
+    "iddaa·lab modeli (27 Ara 01.39)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner ve kart: arşivde yeterli maç yok",
     "Dış görüş: Avrupa piyasası",
@@ -3251,6 +3501,7 @@
    "_eksik": null,
    "_s": [
     {
+     "vt": 77.4,
      "xo": "1,12",
      "xf": null,
      "dis": {
@@ -3267,6 +3518,7 @@
      "dn": true
     },
     {
+     "vt": 75.6,
      "xo": "1,07",
      "xf": null,
      "dis": {
@@ -3278,7 +3530,7 @@
      "o": 1.066,
      "pm": 86.8,
      "pl": 80.6,
-     "pr": 82,
+     "pr": 81,
      "mbs": 1,
      "dn": true
     }
@@ -3287,6 +3539,309 @@
     "Nesine'de yok, dış oran"
    ],
    "tur": "sonuc"
+  },
+  {
+   "id": "g3409857",
+   "code": 3409857,
+   "m": "Mechelen – Zulte Waregem",
+   "l": "Belçika Pro Lig",
+   "t": "21:15",
+   "mbs": 1,
+   "p": "3,5 Üst",
+   "o": "2,59",
+   "pm": 32.2,
+   "pl": 33.9,
+   "pf": null,
+   "px": null,
+   "xf": "3,19",
+   "xo": null,
+   "dn": false,
+   "pr": 33,
+   "vt": 44.1,
+   "res": "pending",
+   "score": "",
+   "alt": [
+    "MS 2 2,04 (%40)",
+    "MS 1 2,59 (%32)",
+    "İY 1,5 Üst 2,32 (%37)",
+    "Dep 1,5 Üst 1,87 (%44)",
+    "2,5 Üst 1,57 (%55)",
+    "İY Korner 5,5 Üst 2,08 (%38)",
+    "Ev Korner 5,5 Üst 1,64 (%48)",
+    "Dep Korner 4,5 Üst 1,60 (%49)"
+   ],
+   "why": [
+    "Seçim: maçta en az 4 gol olursa tutar, aksi halde yatar.",
+    "Piyasa: Nesine oranı 2,59 → pay ayıklanınca %32,2.",
+    "Son maçlarda bu seçim: Mechelen 10/20 tutardı, Zulte Waregem 10/20 tutardı.",
+    "iddaa·lab modeli: beklenen gol 1,42 – 1,52, bu seçim %33,9.",
+    "En olası skorlar (model): 1-1 (%11), 1-2 (%9), 2-1 (%8), 0-1 (%8).",
+    "Mechelen son 5 maç: SK Beveren 1-1 (D) · Union Saint Gilloise 0-4 (İ) · Rochefort 0-1 (D) · Cercle Brugge 1-3 (D) · Club Brugge 1-5 (İ) → maç başı 0,6 attı, 2,8 yedi; 2,5 üst 3/5, KG var 3/5.",
+    "Zulte Waregem son 5 maç: Cercle Brugge 3-3 (D) · Standard Liege 4-2 (İ) · Cercle Brugge 3-0 (İ) · Lommel SK 1-0 (D) · Antwerp 2-2 (İ) → maç başı 2,6 attı, 1,4 yedi; 2,5 üst 4/5, KG var 3/5.",
+    "Gol istatistiği: Mechelen maç başı genelde 0,6 attı / 2,8 rakip (son 5), iç sahada 2,2 attı / 2,6 rakip (son 5); Zulte Waregem maç başı genelde 2,6 attı / 1,4 rakip (son 5), dış sahada 1,0 attı / 2,6 rakip (son 5).",
+    "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 3,0 (1,4 + 1,6) → 1,5 üst %81, 2,5 üst %58, 3,5 üst %36.",
+    "Aralarındaki son 2 maç istatistiği: Mechelen 2-1 Zulte Waregem · Zulte Waregem 1-1 Mechelen; 2,5 üst 1/2.",
+    "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %35,9.",
+    "Dış görüş: Avrupa piyasası %31,4.",
+    "Risk: Seçimin yatma ihtimali %67.",
+    "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
+    "Güven: (%32,2 piyasa + %33,9 model) / 2 → %33."
+   ],
+   "src": [
+    "Nesine bülteni (27 Ara 01.39)",
+    "iddaa·lab modeli (27 Ara 01.39)",
+    "iddaa.com takım geçmişi (son 20 maç)",
+    "Korner ve kart: arşivde yeterli maç yok",
+    "Dış görüş: Avrupa piyasası",
+    "Kadro: otomatik kontrol edilmedi"
+   ],
+   "form": {
+    "h": {
+     "team": "Mechelen",
+     "side": "maç",
+     "last": [
+      {
+       "r": "B",
+       "d": "2026-12-19",
+       "opp": "SK Beveren (D)",
+       "ft": "1-1",
+       "ht": "1-0"
+      },
+      {
+       "r": "M",
+       "d": "2026-12-13",
+       "opp": "Union Saint Gilloise (İ)",
+       "ft": "0-4",
+       "ht": "0-2"
+      },
+      {
+       "r": "M",
+       "d": "2026-12-06",
+       "opp": "Rochefort (D)",
+       "ft": "0-1",
+       "ht": "0-0"
+      },
+      {
+       "r": "M",
+       "d": "2026-11-28",
+       "opp": "Cercle Brugge (D)",
+       "ft": "1-3",
+       "ht": "1-2"
+      },
+      {
+       "r": "M",
+       "d": "2026-11-21",
+       "opp": "Club Brugge (İ)",
+       "ft": "1-5",
+       "ht": "0-2"
+      }
+     ]
+    },
+    "a": {
+     "team": "Zulte Waregem",
+     "side": "maç",
+     "last": [
+      {
+       "r": "B",
+       "d": "2026-12-19",
+       "opp": "Cercle Brugge (D)",
+       "ft": "3-3",
+       "ht": "1-1"
+      },
+      {
+       "r": "G",
+       "d": "2026-12-12",
+       "opp": "Standard Liege (İ)",
+       "ft": "4-2",
+       "ht": "3-1"
+      },
+      {
+       "r": "G",
+       "d": "2026-12-05",
+       "opp": "Cercle Brugge (İ)",
+       "ft": "3-0",
+       "ht": "1-0"
+      },
+      {
+       "r": "G",
+       "d": "2026-11-28",
+       "opp": "Lommel SK (D)",
+       "ft": "1-0",
+       "ht": "0-0"
+      },
+      {
+       "r": "B",
+       "d": "2026-11-21",
+       "opp": "Antwerp (İ)",
+       "ft": "2-2",
+       "ht": "0-2"
+      }
+     ]
+    }
+   },
+   "_b": {
+    "gol": 3.04,
+    "ust": {
+     "gol": {
+      "1,5": 81,
+      "2,5": 58,
+      "3,5": 36
+     }
+    }
+   },
+   "_eksik": null,
+   "_s": [
+    {
+     "vt": 44.1,
+     "xo": null,
+     "xf": "3,19",
+     "dis": {
+      "Avrupa piyasası": 31.4
+     },
+     "pa": 35.9,
+     "p": "3,5 Üst",
+     "anlam": "maçta en az 4 gol olursa",
+     "o": 2.59,
+     "pm": 32.2,
+     "pl": 33.9,
+     "pr": 33,
+     "mbs": 1,
+     "dn": false
+    },
+    {
+     "vt": 46.9,
+     "xo": "2,29",
+     "xf": null,
+     "dis": {
+      "Avrupa piyasası": 40.4
+     },
+     "pa": 43.5,
+     "p": "MS 2",
+     "anlam": "deplasman kazanırsa",
+     "o": 2.04,
+     "pm": 40.8,
+     "pl": 39.7,
+     "pr": 40,
+     "mbs": 1,
+     "dn": false
+    },
+    {
+     "vt": 27.4,
+     "xo": "2,87",
+     "xf": null,
+     "dis": {
+      "Avrupa piyasası": 32.3
+     },
+     "pa": 32.6,
+     "p": "MS 1",
+     "anlam": "ev sahibi kazanırsa",
+     "o": 2.59,
+     "pm": 32.1,
+     "pl": 35.3,
+     "pr": 32,
+     "mbs": 1,
+     "dn": false
+    },
+    {
+     "vt": 43.6,
+     "xo": null,
+     "xf": "2,76",
+     "dis": {
+      "Avrupa piyasası": 36.3
+     },
+     "pa": 39.6,
+     "p": "İY 1,5 Üst",
+     "anlam": "ilk yarıda en az 2 gol olursa",
+     "o": 2.32,
+     "pm": 35.9,
+     "pl": 38.1,
+     "pr": 37,
+     "mbs": 1,
+     "dn": false
+    },
+    {
+     "vt": 54.8,
+     "xo": null,
+     "xf": "2,26",
+     "dis": {
+      "Avrupa piyasası": 44.2
+     },
+     "pa": 48.8,
+     "p": "Dep 1,5 Üst",
+     "anlam": "Zulte Waregem en az 2 gol atarsa",
+     "o": 1.87,
+     "pm": 44.5,
+     "pl": 44.8,
+     "pr": 44,
+     "mbs": 1,
+     "dn": false
+    },
+    {
+     "vt": 59.4,
+     "xo": "1,75",
+     "xf": null,
+     "dis": {
+      "Avrupa piyasası": 53.7
+     },
+     "pa": 58.3,
+     "p": "2,5 Üst",
+     "anlam": "maçta en az 3 gol olursa",
+     "o": 1.57,
+     "pm": 53.1,
+     "pl": 57.5,
+     "pr": 55,
+     "mbs": 1,
+     "dn": false
+    },
+    {
+     "vt": null,
+     "xo": null,
+     "xf": null,
+     "dis": {},
+     "pa": null,
+     "p": "İY Korner 5,5 Üst",
+     "anlam": "ilk yarıda iki takım toplam en az 6 korner olursa",
+     "o": 2.08,
+     "pm": 39.0,
+     "pl": null,
+     "pr": 38,
+     "mbs": 1,
+     "dn": false
+    },
+    {
+     "vt": null,
+     "xo": null,
+     "xf": null,
+     "dis": {},
+     "pa": null,
+     "p": "Ev Korner 5,5 Üst",
+     "anlam": "Mechelen en az 6 korner kullanırsa",
+     "o": 1.64,
+     "pm": 49.2,
+     "pl": null,
+     "pr": 48,
+     "mbs": 1,
+     "dn": false
+    },
+    {
+     "vt": null,
+     "xo": null,
+     "xf": null,
+     "dis": {},
+     "pa": null,
+     "p": "Dep Korner 4,5 Üst",
+     "anlam": "Zulte Waregem en az 5 korner kullanırsa",
+     "o": 1.6,
+     "pm": 50.5,
+     "pl": null,
+     "pr": 49,
+     "mbs": 1,
+     "dn": false
+    }
+   ],
+   "_uyari": [],
+   "k": "g3409857",
+   "tur": "genel"
   },
   {
    "id": "g3409860",
@@ -3304,13 +3859,14 @@
    "xf": null,
    "xo": "3,77",
    "dn": false,
-   "pr": 26,
+   "pr": 27,
+   "vt": 31.8,
    "res": "pending",
    "score": "",
    "alt": [
     "MS 1 1,64 (%48)",
-    "Dep 1,5 Üst 2,21 (%36)",
-    "İY 1,5 Üst 1,98 (%39)",
+    "Dep 1,5 Üst 2,21 (%37)",
+    "4,5 Üst 3,61 (%20)",
     "3,5 Üst 2,05 (%36)",
     "Ev Korner 5,5 Üst 1,59 (%49)",
     "Korner 10,5 Üst 1,77 (%44)",
@@ -3330,13 +3886,13 @@
     "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %27,4.",
     "Dış piyasa: Avrupa bahis şirketlerinin ortalama oranı 3,77, Nesine 3,28.",
     "Dış görüş: Avrupa piyasası %24,6.",
-    "Risk: Seçimin yatma ihtimali %74.",
+    "Risk: Seçimin yatma ihtimali %73.",
     "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
-    "Güven: (%25,4 piyasa + %29,3 model) / 2 → %26."
+    "Güven: (%25,4 piyasa + %29,3 model) / 2 → %27."
    ],
    "src": [
-    "Nesine bülteni (27 Ara 01.37)",
-    "iddaa·lab modeli (27 Ara 01.37)",
+    "Nesine bülteni (27 Ara 01.39)",
+    "iddaa·lab modeli (27 Ara 01.39)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner ve kart: arşivde yeterli maç yok",
     "Dış görüş: Avrupa piyasası",
@@ -3439,6 +3995,7 @@
    "_eksik": null,
    "_s": [
     {
+     "vt": 31.8,
      "xo": "3,77",
      "xf": null,
      "dis": {
@@ -3450,11 +4007,12 @@
      "o": 3.28,
      "pm": 25.4,
      "pl": 29.3,
-     "pr": 26,
+     "pr": 27,
      "mbs": 1,
      "dn": false
     },
     {
+     "vt": 50.3,
      "xo": "1,80",
      "xf": null,
      "dis": {
@@ -3471,6 +4029,7 @@
      "dn": false
     },
     {
+     "vt": 40.9,
      "xo": null,
      "xf": "2,68",
      "dis": {
@@ -3482,27 +4041,29 @@
      "o": 2.21,
      "pm": 37.7,
      "pl": 37.4,
-     "pr": 36,
+     "pr": 37,
      "mbs": 1,
      "dn": false
     },
     {
+     "vt": 21.0,
      "xo": null,
-     "xf": "2,34",
+     "xf": "4,42",
      "dis": {
-      "Avrupa piyasası": 42.8
+      "Avrupa piyasası": 22.6
      },
-     "pa": 35.9,
-     "p": "İY 1,5 Üst",
-     "anlam": "ilk yarıda en az 2 gol olursa",
-     "o": 1.98,
-     "pm": 42.1,
-     "pl": 38.7,
-     "pr": 39,
+     "pa": 15.2,
+     "p": "4,5 Üst",
+     "anlam": "maçta en az 5 gol olursa",
+     "o": 3.61,
+     "pm": 23.0,
+     "pl": 18.1,
+     "pr": 20,
      "mbs": 1,
      "dn": false
     },
     {
+     "vt": 35.2,
      "xo": "2,30",
      "xf": null,
      "dis": {
@@ -3519,6 +4080,7 @@
      "dn": false
     },
     {
+     "vt": null,
      "xo": null,
      "xf": null,
      "dis": {},
@@ -3533,6 +4095,7 @@
      "dn": false
     },
     {
+     "vt": null,
      "xo": null,
      "xf": null,
      "dis": {},
@@ -3547,6 +4110,7 @@
      "dn": false
     },
     {
+     "vt": null,
      "xo": null,
      "xf": null,
      "dis": {},
@@ -3566,34 +4130,483 @@
    "tur": "genel"
   },
   {
+   "id": "g3409859",
+   "code": 3409859,
+   "m": "KRC Genk – Lommel SK",
+   "l": "Belçika Pro Lig",
+   "t": "18:00",
+   "mbs": 1,
+   "p": "Dep 1,5 Üst",
+   "o": "3,06",
+   "pm": 27.1,
+   "pl": 26.9,
+   "pf": null,
+   "px": null,
+   "xf": "3,48",
+   "xo": null,
+   "dn": false,
+   "pr": 27,
+   "vt": 35.7,
+   "res": "pending",
+   "score": "",
+   "alt": [
+    "İY 2,5 Üst 3,82 (%17)",
+    "Korner 12,5 Üst 2,37 (%33)",
+    "Korner 11,5 Üst 1,86 (%42)",
+    "İY Korner 6,5 Üst 2,68 (%29)"
+   ],
+   "why": [
+    "Seçim: Lommel SK en az 2 gol atarsa tutar, aksi halde yatar.",
+    "Piyasa: Nesine oranı 3,06 → pay ayıklanınca %27,1.",
+    "Son maçlarda bu seçim: KRC Genk 8/20 tutardı, Lommel SK 8/20 tutardı.",
+    "iddaa·lab modeli: beklenen gol 1,88 – 1,01, bu seçim %26,9.",
+    "En olası skorlar (model): 1-1 (%11), 1-0 (%10), 2-1 (%10), 2-0 (%10).",
+    "KRC Genk son 5 maç: Charleroi 3-2 (D) · O.H. Leuven 0-2 (İ) · Beerschot 4-0 (D) · St. Truidense 3-3 (D) · RAAL La Louviere 3-0 (İ) → maç başı 2,6 attı, 1,4 yedi; 2,5 üst 4/5, KG var 2/5.",
+    "Lommel SK son 5 maç: RAAL La Louviere 3-3 (İ) · Kortrijk 1-1 (D) · Zulte Waregem 0-1 (İ) · Standard Liege 1-2 (İ) · Antwerp 2-2 (D) → maç başı 1,4 attı, 1,8 yedi; 2,5 üst 3/5, KG var 4/5.",
+    "Gol istatistiği: KRC Genk maç başı genelde 2,6 attı / 1,4 rakip (son 5), iç sahada 1,8 attı / 1,0 rakip (son 5); Lommel SK maç başı genelde 1,4 attı / 1,8 rakip (son 5), dış sahada 1,8 attı / 2,0 rakip (son 5).",
+    "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,9 (1,8 + 1,1) → 1,5 üst %79, 2,5 üst %56, 3,5 üst %34.",
+    "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %29,7.",
+    "Dış görüş: Avrupa piyasası %28,7.",
+    "Risk: Seçimin yatma ihtimali %73.",
+    "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
+    "Güven: (%27,1 piyasa + %26,9 model) / 2 → %27."
+   ],
+   "src": [
+    "Nesine bülteni (27 Ara 01.39)",
+    "iddaa·lab modeli (27 Ara 01.39)",
+    "iddaa.com takım geçmişi (son 20 maç)",
+    "Korner ve kart: arşivde yeterli maç yok",
+    "Dış görüş: Avrupa piyasası",
+    "Kadro: otomatik kontrol edilmedi"
+   ],
+   "form": {
+    "h": {
+     "team": "KRC Genk",
+     "side": "maç",
+     "last": [
+      {
+       "r": "G",
+       "d": "2026-12-19",
+       "opp": "Charleroi (D)",
+       "ft": "3-2",
+       "ht": "1-1"
+      },
+      {
+       "r": "M",
+       "d": "2026-12-11",
+       "opp": "O.H. Leuven (İ)",
+       "ft": "0-2",
+       "ht": "0-0"
+      },
+      {
+       "r": "G",
+       "d": "2026-12-05",
+       "opp": "Beerschot (D)",
+       "ft": "4-0",
+       "ht": "4-0"
+      },
+      {
+       "r": "B",
+       "d": "2026-11-29",
+       "opp": "St. Truidense (D)",
+       "ft": "3-3",
+       "ht": "0-1"
+      },
+      {
+       "r": "G",
+       "d": "2026-11-21",
+       "opp": "RAAL La Louviere (İ)",
+       "ft": "3-0",
+       "ht": "3-0"
+      }
+     ]
+    },
+    "a": {
+     "team": "Lommel SK",
+     "side": "maç",
+     "last": [
+      {
+       "r": "B",
+       "d": "2026-12-19",
+       "opp": "RAAL La Louviere (İ)",
+       "ft": "3-3",
+       "ht": "1-1"
+      },
+      {
+       "r": "B",
+       "d": "2026-12-12",
+       "opp": "Kortrijk (D)",
+       "ft": "1-1",
+       "ht": "1-0"
+      },
+      {
+       "r": "M",
+       "d": "2026-11-28",
+       "opp": "Zulte Waregem (İ)",
+       "ft": "0-1",
+       "ht": "0-0"
+      },
+      {
+       "r": "M",
+       "d": "2026-11-22",
+       "opp": "Standard Liege (İ)",
+       "ft": "1-2",
+       "ht": "0-1"
+      },
+      {
+       "r": "B",
+       "d": "2026-11-07",
+       "opp": "Antwerp (D)",
+       "ft": "2-2",
+       "ht": "0-1"
+      }
+     ]
+    }
+   },
+   "_b": {
+    "gol": 2.92,
+    "ust": {
+     "gol": {
+      "1,5": 79,
+      "2,5": 56,
+      "3,5": 34
+     }
+    }
+   },
+   "_eksik": null,
+   "_s": [
+    {
+     "vt": 35.7,
+     "xo": null,
+     "xf": "3,48",
+     "dis": {
+      "Avrupa piyasası": 28.7
+     },
+     "pa": 29.7,
+     "p": "Dep 1,5 Üst",
+     "anlam": "Lommel SK en az 2 gol atarsa",
+     "o": 3.06,
+     "pm": 27.1,
+     "pl": 26.9,
+     "pr": 27,
+     "mbs": 1,
+     "dn": false
+    },
+    {
+     "vt": 15.6,
+     "xo": null,
+     "xf": "4,51",
+     "dis": {
+      "Avrupa piyasası": 22.2
+     },
+     "pa": 14.6,
+     "p": "İY 2,5 Üst",
+     "anlam": "ilk yarıda en az 3 gol olursa",
+     "o": 3.82,
+     "pm": 21.7,
+     "pl": 14.3,
+     "pr": 17,
+     "mbs": 1,
+     "dn": false
+    },
+    {
+     "vt": null,
+     "xo": null,
+     "xf": null,
+     "dis": {},
+     "pa": null,
+     "p": "Korner 12,5 Üst",
+     "anlam": "maçta toplam en az 13 korner olursa",
+     "o": 2.37,
+     "pm": 34.2,
+     "pl": null,
+     "pr": 33,
+     "mbs": 1,
+     "dn": false
+    },
+    {
+     "vt": null,
+     "xo": null,
+     "xf": null,
+     "dis": {},
+     "pa": null,
+     "p": "Korner 11,5 Üst",
+     "anlam": "maçta toplam en az 12 korner olursa",
+     "o": 1.86,
+     "pm": 43.5,
+     "pl": null,
+     "pr": 42,
+     "mbs": 1,
+     "dn": false
+    },
+    {
+     "vt": null,
+     "xo": null,
+     "xf": null,
+     "dis": {},
+     "pa": null,
+     "p": "İY Korner 6,5 Üst",
+     "anlam": "ilk yarıda iki takım toplam en az 7 korner olursa",
+     "o": 2.68,
+     "pm": 30.2,
+     "pl": null,
+     "pr": 29,
+     "mbs": 1,
+     "dn": false
+    }
+   ],
+   "_uyari": [],
+   "k": "g3409859",
+   "tur": "genel"
+  },
+  {
+   "id": "g3409929",
+   "code": 3409929,
+   "m": "Hearts – Hibernian",
+   "l": "İskoçya Premiership",
+   "t": "15:00",
+   "mbs": 2,
+   "p": "Dep 1,5 Üst",
+   "o": "2,98",
+   "pm": 28.0,
+   "pl": 24.8,
+   "pf": null,
+   "px": null,
+   "xf": null,
+   "xo": "3,16",
+   "dn": false,
+   "pr": 26,
+   "vt": 37.7,
+   "res": "pending",
+   "score": "",
+   "alt": [
+    "İY 1,5 Üst 2,06 (%37)",
+    "4,5 Üst 3,99 (%17)"
+   ],
+   "why": [
+    "Seçim: Hibernian en az 2 gol atarsa tutar, aksi halde yatar.",
+    "Piyasa: Nesine oranı 2,98 → pay ayıklanınca %28,0.",
+    "Son maçlarda bu seçim: Hearts 9/20 tutardı, Hibernian 8/20 tutardı.",
+    "iddaa·lab modeli: beklenen gol 1,74 – 0,96, bu seçim %24,8.",
+    "En olası skorlar (model): 1-0 (%12), 1-1 (%11), 2-0 (%10), 2-1 (%10).",
+    "Hearts son 5 maç: Rangers 1-4 (D) · Pafos FC 2-0 (D) · Motherwell 3-0 (İ) · Banja Luka 1-0 (İ) · St Mirren 5-0 (D) → maç başı 2,4 attı, 0,8 yedi; 2,5 üst 3/5, KG var 1/5.",
+    "Hibernian son 5 maç: St Johnstone 2-2 (İ) · Rangers 1-3 (İ) · Rangers 1-2 (İ) · Kilmarnock 2-1 (D) · Motherwell 0-3 (D) → maç başı 1,2 attı, 2,2 yedi; 2,5 üst 5/5, KG var 4/5.",
+    "Gol istatistiği: Hearts maç başı genelde 2,4 attı / 0,8 rakip (son 5), iç sahada 2,6 attı / 1,0 rakip (son 5); Hibernian maç başı genelde 1,2 attı / 2,2 rakip (son 5), dış sahada 1,8 attı / 1,2 rakip (son 5).",
+    "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 3,0 (1,7 + 1,3) → 1,5 üst %81, 2,5 üst %59, 3,5 üst %36.",
+    "Korner istatistiği: Hearts maç başı genelde 5,6 kullandı / 5,0 rakip (son 5), iç sahada 5,2 kullandı / 5,0 rakip (son 5); Hibernian maç başı genelde 5,0 kullandı / 3,8 rakip (son 5), dış sahada 4,4 kullandı / 5,4 rakip (son 5).",
+    "Korner birleşik: beklenen toplam 10,8 (6,1 + 4,7) → 7,5 üst %82, 8,5 üst %72, 9,5 üst %61, 10,5 üst %50.",
+    "Sarı kart istatistiği: Hearts maç başı genelde 2,6 gördü / 3,4 rakip (son 5), iç sahada 2,0 gördü / 4,2 rakip (son 5); Hibernian maç başı genelde 2,0 gördü / 1,2 rakip (son 5), dış sahada 1,6 gördü / 2,0 rakip (son 5).",
+    "Sarı kart birleşik: beklenen toplam 4,8 (1,9 + 2,8) → 3,5 üst %70, 4,5 üst %51.",
+    "Aralarındaki son 5 maç istatistiği: Hearts 1-2 Hibernian · Hibernian 1-3 Hearts · Hibernian 1-2 Hearts · Hearts 1-0 Hibernian · Hibernian 3-2 Hearts; 2,5 üst 4/5.",
+    "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %38,0.",
+    "Dış piyasa: Avrupa bahis şirketlerinin ortalama oranı 3,16, Nesine 2,98.",
+    "Dış görüş: Avrupa piyasası %29,4.",
+    "Risk: Seçimin yatma ihtimali %74.",
+    "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
+    "Güven: (%28,0 piyasa + %24,8 model) / 2 → %26."
+   ],
+   "src": [
+    "Nesine bülteni (27 Ara 01.39)",
+    "iddaa·lab modeli (27 Ara 01.39)",
+    "iddaa.com takım geçmişi (son 20 maç)",
+    "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
+    "Dış görüş: Avrupa piyasası",
+    "Kadro: otomatik kontrol edilmedi"
+   ],
+   "form": {
+    "h": {
+     "team": "Hearts",
+     "side": "maç",
+     "last": [
+      {
+       "r": "M",
+       "d": "2026-12-20",
+       "opp": "Rangers (D)",
+       "ft": "1-4",
+       "ht": "0-2"
+      },
+      {
+       "r": "G",
+       "d": "2026-12-17",
+       "opp": "Pafos FC (D)",
+       "ft": "2-0",
+       "ht": "1-0"
+      },
+      {
+       "r": "G",
+       "d": "2026-12-13",
+       "opp": "Motherwell (İ)",
+       "ft": "3-0",
+       "ht": "2-0"
+      },
+      {
+       "r": "G",
+       "d": "2026-12-10",
+       "opp": "Banja Luka (İ)",
+       "ft": "1-0",
+       "ht": "0-0"
+      },
+      {
+       "r": "G",
+       "d": "2026-12-05",
+       "opp": "St Mirren (D)",
+       "ft": "5-0",
+       "ht": "1-0"
+      }
+     ]
+    },
+    "a": {
+     "team": "Hibernian",
+     "side": "maç",
+     "last": [
+      {
+       "r": "B",
+       "d": "2026-12-19",
+       "opp": "St Johnstone (İ)",
+       "ft": "2-2",
+       "ht": "2-0"
+      },
+      {
+       "r": "M",
+       "d": "2026-12-13",
+       "opp": "Rangers (İ)",
+       "ft": "1-3",
+       "ht": "1-1"
+      },
+      {
+       "r": "M",
+       "d": "2026-12-07",
+       "opp": "Rangers (İ)",
+       "ft": "1-2",
+       "ht": "0-1"
+      },
+      {
+       "r": "G",
+       "d": "2026-12-02",
+       "opp": "Kilmarnock (D)",
+       "ft": "2-1",
+       "ht": "0-0"
+      },
+      {
+       "r": "M",
+       "d": "2026-11-28",
+       "opp": "Motherwell (D)",
+       "ft": "0-3",
+       "ht": "0-2"
+      }
+     ]
+    }
+   },
+   "_b": {
+    "gol": 3.04,
+    "korner": 10.75,
+    "sari": 4.75,
+    "ust": {
+     "gol": {
+      "1,5": 81,
+      "2,5": 59,
+      "3,5": 36
+     },
+     "korner": {
+      "7,5": 82,
+      "8,5": 72,
+      "9,5": 61,
+      "10,5": 50
+     },
+     "sari": {
+      "3,5": 70,
+      "4,5": 51
+     }
+    }
+   },
+   "_eksik": null,
+   "_s": [
+    {
+     "vt": 37.7,
+     "xo": "3,16",
+     "xf": null,
+     "dis": {
+      "Avrupa piyasası": 29.4
+     },
+     "pa": 38.0,
+     "p": "Dep 1,5 Üst",
+     "anlam": "Hibernian en az 2 gol atarsa",
+     "o": 2.98,
+     "pm": 28.0,
+     "pl": 24.8,
+     "pr": 26,
+     "mbs": 2,
+     "dn": false
+    },
+    {
+     "vt": 50.2,
+     "xo": "2,26",
+     "xf": null,
+     "dis": {
+      "Avrupa piyasası": 41.3
+     },
+     "pa": 39.7,
+     "p": "İY 1,5 Üst",
+     "anlam": "ilk yarıda en az 2 gol olursa",
+     "o": 2.06,
+     "pm": 40.5,
+     "pl": 34.2,
+     "pr": 37,
+     "mbs": 2,
+     "dn": false
+    },
+    {
+     "vt": 21.9,
+     "xo": "4,29",
+     "xf": null,
+     "dis": {
+      "Avrupa piyasası": 21.7
+     },
+     "pa": 19.2,
+     "p": "4,5 Üst",
+     "anlam": "maçta en az 5 gol olursa",
+     "o": 3.99,
+     "pm": 20.8,
+     "pl": 13.6,
+     "pr": 17,
+     "mbs": 2,
+     "dn": false
+    }
+   ],
+   "_uyari": [],
+   "k": "g3409929",
+   "tur": "genel"
+  },
+  {
    "id": "g3409993",
    "code": 3409993,
    "m": "Man. Utd – Nottingham F.",
    "l": "İngiltere Premier Lig",
    "t": "19:30",
    "mbs": 1,
-   "p": "Kaleci kurtarışı: Matz Sels 5+",
-   "o": "2,01",
-   "pm": 42.3,
-   "pl": null,
+   "p": "MS 2",
+   "o": "2,86",
+   "pm": 29.1,
+   "pl": 28.8,
    "pf": null,
    "px": null,
    "xf": null,
-   "xo": null,
+   "xo": "3,35",
    "dn": false,
-   "pr": 42,
+   "pr": 28,
+   "vt": 38.0,
    "res": "pending",
    "score": "",
    "alt": [
-    "MS 1 1,84 (%44)",
-    "MS 2 2,86 (%28)",
-    "İY 1,5 Üst 2,03 (%39)",
-    "Ev 1,5 Üst 1,59 (%49)",
+    "MS 1 1,84 (%43)",
     "Dep 1,5 Üst 2,08 (%37)",
-    "Korner 9,5 Üst 1,58 (%50)",
-    "Ev Korner 5,5 Üst 1,67 (%47)",
-    "Korner 10,5 Üst 1,99 (%39)",
+    "İY 1,5 Üst 2,03 (%39)",
+    "3,5 Üst 2,14 (%35)",
+    "İY Korner 4,5 Üst 1,65 (%47)",
+    "Ev Korner 5,5 Üst 1,67 (%46)",
+    "Korner 9,5 Üst 1,58 (%49)",
     "Kaleci kurtarışı: Senne Lammens 4+ 1,99 (%42)",
+    "Kaleci kurtarışı: Matz Sels 5+ 2,01 (%42)",
     "Kaleci kurtarışı: Matz Sels 6+ 2,99 (%28)",
     "Kaleci kurtarışı: Senne Lammens 5+ 3,15 (%26)",
     "Takım isabetli şutu: Nottingham Forest 5+ 1,68 (%50)",
@@ -3607,12 +4620,14 @@
     "Şut: Diogo Dalot 2+ 2,02 (%42)",
     "Şut: Jair Cunha 1+ 2,03 (%41)",
     "Şut: Luke Shaw 1+ 2,03 (%41)",
-    "Şut: Ryan Yates 2+ 1,77 (%48)",
-    "Şut: Igor Jesus 3+ 1,75 (%48)"
+    "Şut: Ryan Yates 2+ 1,77 (%48)"
    ],
    "why": [
-    "Seçim: Matz Sels en az 5 kurtarış yaparsa tutar, aksi halde yatar.",
-    "Piyasa: Nesine oranı 2,01. Karşı seçenek yazılmadığı için şirket payı ayıklanamıyor; %15 pay varsayımıyla yaklaşık %42,3.",
+    "Seçim: deplasman kazanırsa tutar, aksi halde yatar.",
+    "Piyasa: Nesine oranı 2,86 → pay ayıklanınca %29,1.",
+    "Son maçlarda bu seçim: Man. Utd 11/20 tutardı, Nottingham F. 6/20 tutardı.",
+    "iddaa·lab modeli: beklenen gol 1,63 – 1,25, bu seçim %28,8.",
+    "En olası skorlar (model): 1-1 (%11), 2-1 (%9), 1-0 (%9), 2-0 (%7).",
     "Man. Utd son 5 maç: Arsenal 2-3 (D) · Crystal Palace 1-2 (D) · Leipzig 1-1 (İ) · Coventry 3-1 (İ) · Newcastle United 1-2 (D) → maç başı 1,6 attı, 1,8 yedi; 2,5 üst 4/5, KG var 5/5.",
     "Nottingham F. son 5 maç: Everton 2-1 (İ) · Sunderland 2-2 (D) · Brighton & Hove Albion 0-0 (İ) · Hull City 1-1 (D) · Chelsea 3-2 (İ) → maç başı 1,6 attı, 1,2 yedi; 2,5 üst 3/5, KG var 4/5.",
     "Gol istatistiği: Man. Utd maç başı genelde 1,6 attı / 1,8 rakip (son 5), iç sahada 2,2 attı / 2,4 rakip (son 5); Nottingham F. maç başı genelde 1,6 attı / 1,2 rakip (son 5), dış sahada 0,8 attı / 1,6 rakip (son 5).",
@@ -3622,16 +4637,20 @@
     "Sarı kart istatistiği: Man. Utd maç başı genelde 2,4 gördü / 2,0 rakip (son 5), iç sahada 2,6 gördü / 1,6 rakip (son 5); Nottingham F. maç başı genelde 1,8 gördü / 2,6 rakip (son 5), dış sahada 2,2 gördü / 1,6 rakip (son 5).",
     "Sarı kart birleşik: beklenen toplam 4,2 (2,3 + 1,9) → 3,5 üst %60, 4,5 üst %41.",
     "Aralarındaki son 4 maç istatistiği: Man. Utd 3-2 Nottingham F. · Nottingham F. 2-2 Man. Utd · Nottingham F. 1-0 Man. Utd · Man. Utd 2-3 Nottingham F.; 2,5 üst 3/4.",
-    "Risk: Seçimin yatma ihtimali %58.",
+    "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %38,9.",
+    "Dış piyasa: Avrupa bahis şirketlerinin ortalama oranı 3,35, Nesine 2,86.",
+    "Dış görüş: Football Analytics %28,5, Avrupa piyasası %28,4.",
+    "Risk: Seçimin yatma ihtimali %72.",
     "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
-    "Eksik veri: oyuncu istatistiği otomatik gelmiyor. Oyuncu ilk 11'de başlamazsa seçim zayıflar.",
-    "Güven: yaklaşık %42, yalnızca Nesine oranından."
+    "Güven: (%29,1 piyasa + %28,8 model) / 2 → %28."
    ],
    "src": [
-    "Nesine bülteni (27 Ara 01.37)",
-    "iddaa·lab modeli (27 Ara 01.37)",
+    "Nesine bülteni (27 Ara 01.39)",
+    "iddaa·lab modeli (27 Ara 01.39)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
+    "Dış görüş: Football Analytics",
+    "Dış görüş: Avrupa piyasası",
     "Kadro: otomatik kontrol edilmedi"
    ],
    "form": {
@@ -3743,38 +4762,7 @@
    "_eksik": null,
    "_s": [
     {
-     "p": "Kaleci kurtarışı: Matz Sels 5+",
-     "anlam": "Matz Sels en az 5 kurtarış yaparsa",
-     "o": 2.01,
-     "pm": 42.3,
-     "pl": null,
-     "pr": 42,
-     "pa": null,
-     "dis": {},
-     "xo": null,
-     "xf": null,
-     "mbs": 1,
-     "dn": false,
-     "oy": true
-    },
-    {
-     "xo": "2,06",
-     "xf": null,
-     "dis": {
-      "Football Analytics": 47.7,
-      "Avrupa piyasası": 46.1
-     },
-     "pa": 36.7,
-     "p": "MS 1",
-     "anlam": "ev sahibi kazanırsa",
-     "o": 1.84,
-     "pm": 45.3,
-     "pl": 46.4,
-     "pr": 44,
-     "mbs": 1,
-     "dn": false
-    },
-    {
+     "vt": 38.0,
      "xo": "3,35",
      "xf": null,
      "dis": {
@@ -3792,40 +4780,25 @@
      "dn": false
     },
     {
-     "xo": "2,31",
+     "vt": 33.4,
+     "xo": "2,06",
      "xf": null,
      "dis": {
-      "Football Analytics": 38.6,
-      "Avrupa piyasası": 40.7
+      "Football Analytics": 47.7,
+      "Avrupa piyasası": 46.1
      },
-     "pa": 38.9,
-     "p": "İY 1,5 Üst",
-     "anlam": "ilk yarıda en az 2 gol olursa",
-     "o": 2.03,
-     "pm": 41.0,
-     "pl": 37.1,
-     "pr": 39,
+     "pa": 36.7,
+     "p": "MS 1",
+     "anlam": "ev sahibi kazanırsa",
+     "o": 1.84,
+     "pm": 45.3,
+     "pl": 46.4,
+     "pr": 43,
      "mbs": 1,
      "dn": false
     },
     {
-     "xo": "1,78",
-     "xf": null,
-     "dis": {
-      "Football Analytics": 50.8,
-      "Avrupa piyasası": 53.0
-     },
-     "pa": 43.2,
-     "p": "Ev 1,5 Üst",
-     "anlam": "Man. Utd en az 2 gol atarsa",
-     "o": 1.59,
-     "pm": 52.4,
-     "pl": 48.5,
-     "pr": 49,
-     "mbs": 1,
-     "dn": false
-    },
-    {
+     "vt": 48.4,
      "xo": "2,35",
      "xf": null,
      "dis": {
@@ -3843,22 +4816,60 @@
      "dn": false
     },
     {
-     "xo": "1,76",
+     "vt": 42.0,
+     "xo": "2,31",
      "xf": null,
      "dis": {
-      "Avrupa piyasası": 52.8
+      "Football Analytics": 38.6,
+      "Avrupa piyasası": 40.7
      },
-     "pa": 47.2,
-     "p": "Korner 9,5 Üst",
-     "anlam": "maçta toplam en az 10 korner olursa",
-     "o": 1.58,
-     "pm": 51.2,
-     "pl": null,
-     "pr": 50,
+     "pa": 38.9,
+     "p": "İY 1,5 Üst",
+     "anlam": "ilk yarıda en az 2 gol olursa",
+     "o": 2.03,
+     "pm": 41.0,
+     "pl": 37.1,
+     "pr": 39,
      "mbs": 1,
      "dn": false
     },
     {
+     "vt": 38.0,
+     "xo": "2,46",
+     "xf": null,
+     "dis": {
+      "Football Analytics": 34.5,
+      "Avrupa piyasası": 38.4
+     },
+     "pa": 35.1,
+     "p": "3,5 Üst",
+     "anlam": "maçta en az 4 gol olursa",
+     "o": 2.14,
+     "pm": 38.9,
+     "pl": 32.6,
+     "pr": 35,
+     "mbs": 1,
+     "dn": false
+    },
+    {
+     "vt": 47.7,
+     "xo": "2,00",
+     "xf": null,
+     "dis": {
+      "Avrupa piyasası": 47.4
+     },
+     "pa": 45.8,
+     "p": "İY Korner 4,5 Üst",
+     "anlam": "ilk yarıda iki takım toplam en az 5 korner olursa",
+     "o": 1.65,
+     "pm": 49.1,
+     "pl": null,
+     "pr": 47,
+     "mbs": 1,
+     "dn": false
+    },
+    {
+     "vt": 45.5,
      "xo": "2,00",
      "xf": null,
      "dis": {
@@ -3870,23 +4881,24 @@
      "o": 1.67,
      "pm": 48.3,
      "pl": null,
-     "pr": 47,
+     "pr": 46,
      "mbs": 1,
      "dn": false
     },
     {
-     "xo": "2,19",
+     "vt": 46.6,
+     "xo": "1,76",
      "xf": null,
      "dis": {
-      "Avrupa piyasası": 42.2
+      "Avrupa piyasası": 52.8
      },
-     "pa": 36.0,
-     "p": "Korner 10,5 Üst",
-     "anlam": "maçta toplam en az 11 korner olursa",
-     "o": 1.99,
-     "pm": 40.6,
+     "pa": 47.2,
+     "p": "Korner 9,5 Üst",
+     "anlam": "maçta toplam en az 10 korner olursa",
+     "o": 1.58,
+     "pm": 51.2,
      "pl": null,
-     "pr": 39,
+     "pr": 49,
      "mbs": 1,
      "dn": false
     },
@@ -3895,6 +4907,21 @@
      "anlam": "Senne Lammens en az 4 kurtarış yaparsa",
      "o": 1.99,
      "pm": 42.7,
+     "pl": null,
+     "pr": 42,
+     "pa": null,
+     "dis": {},
+     "xo": null,
+     "xf": null,
+     "mbs": 1,
+     "dn": false,
+     "oy": true
+    },
+    {
+     "p": "Kaleci kurtarışı: Matz Sels 5+",
+     "anlam": "Matz Sels en az 5 kurtarış yaparsa",
+     "o": 2.01,
+     "pm": 42.3,
      "pl": null,
      "pr": 42,
      "pa": null,
@@ -4114,974 +5141,10 @@
      "mbs": 1,
      "dn": false,
      "oy": true
-    },
-    {
-     "p": "Şut: Igor Jesus 3+",
-     "anlam": "Igor Jesus en az 3 şut çekerse",
-     "o": 1.75,
-     "pm": 48.6,
-     "pl": null,
-     "pr": 48,
-     "pa": null,
-     "dis": {},
-     "xo": null,
-     "xf": null,
-     "mbs": 1,
-     "dn": false,
-     "oy": true
     }
    ],
    "_uyari": [],
    "k": "g3409993",
-   "tur": "genel"
-  },
-  {
-   "id": "g3409913",
-   "code": 3409913,
-   "m": "Santa Clara – Estrela",
-   "l": "Portekiz Premier Lig",
-   "t": "18:30",
-   "mbs": 1,
-   "p": "Şut: Brenner Santos 3+",
-   "o": "1,90",
-   "pm": 44.7,
-   "pl": null,
-   "pf": null,
-   "px": null,
-   "xf": null,
-   "xo": null,
-   "dn": false,
-   "pr": 44,
-   "res": "pending",
-   "score": "",
-   "alt": [
-    "MS 1 1,65 (%49)",
-    "MS 2 3,64 (%22)",
-    "KG Var 1,68 (%46)",
-    "2,5 Üst 1,80 (%42)",
-    "Ev 1,5 Üst 1,79 (%42)",
-    "Ev Korner 5,5 Üst 1,83 (%43)",
-    "İY Korner 4,5 Üst 1,81 (%43)",
-    "İY Korner 5,5 Üst 2,67 (%29)",
-    "Şut: Jose Luis Rocha Tavares 2+ 1,89 (%44)",
-    "Şut: Leandro Antonetti 3+ 1,94 (%43)",
-    "Şut: Emanuel Moreira Fernandes 1+ 1,84 (%46)",
-    "Şut: Rafa Soares 1+ 1,84 (%46)",
-    "Şut: Pedro Pacheco 2+ 1,97 (%43)",
-    "Şut: Fernando 3+ 1,82 (%46)",
-    "Şut: Stefan Lekovic 1+ 1,79 (%47)",
-    "Şut: Tiago Duarte 4+ 1,78 (%47)",
-    "Şut: Atanas Chernev 1+ 2,02 (%42)",
-    "Şut: Lucas Mincarelli 1+ 2,02 (%42)",
-    "Şut: Luan Patrick 1+ 2,02 (%42)",
-    "İsabetli şut: Tiago Ribeiro 1+ 1,72 (%49)",
-    "İsabetli şut: Jose Luis Rocha Tavares 1+ 1,72 (%49)"
-   ],
-   "why": [
-    "Seçim: Brenner Santos en az 3 şut çekerse tutar, aksi halde yatar.",
-    "Piyasa: Nesine oranı 1,90. Karşı seçenek yazılmadığı için şirket payı ayıklanamıyor; %15 pay varsayımıyla yaklaşık %44,7.",
-    "Santa Clara son 5 maç: Vitoria de Guimaraes 1-1 (İ) · Estoril-Praia 0-2 (D) · FC Porto 2-2 (İ) · Moreirense FC 2-0 (D) · Gil Vicente 1-2 (İ) → maç başı 1,2 attı, 1,4 yedi; 2,5 üst 2/5, KG var 3/5.",
-    "Estrela son 5 maç: Maritimo 1-1 (İ) · Porto 2-3 (D) · Gil Vicente 1-0 (İ) · Vitoria de Guimaraes 1-1 (D) · Portimonense 1-0 (İ) → maç başı 1,2 attı, 1,0 yedi; 2,5 üst 1/5, KG var 3/5.",
-    "Gol istatistiği: Santa Clara maç başı genelde 1,2 attı / 1,4 rakip (son 5), iç sahada 1,0 attı / 1,4 rakip (son 5); Estrela maç başı genelde 1,2 attı / 1,0 rakip (son 5), dış sahada 1,2 attı / 1,6 rakip (son 5).",
-    "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,7 (1,5 + 1,2) → 1,5 üst %75, 2,5 üst %50, 3,5 üst %28.",
-    "Aralarındaki son 4 maç istatistiği: Estrela 1-0 Santa Clara · Santa Clara 0-0 Estrela · Estrela 0-0 Santa Clara · Santa Clara 1-0 Estrela; 2,5 üst 0/4.",
-    "Risk: Seçimin yatma ihtimali %56.",
-    "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
-    "Eksik veri: oyuncu istatistiği otomatik gelmiyor. Oyuncu ilk 11'de başlamazsa seçim zayıflar.",
-    "Güven: yaklaşık %44, yalnızca Nesine oranından."
-   ],
-   "src": [
-    "Nesine bülteni (27 Ara 01.37)",
-    "iddaa·lab modeli (27 Ara 01.37)",
-    "iddaa.com takım geçmişi (son 20 maç)",
-    "Korner ve kart: arşivde yeterli maç yok",
-    "Kadro: otomatik kontrol edilmedi"
-   ],
-   "form": {
-    "h": {
-     "team": "Santa Clara",
-     "side": "maç",
-     "last": [
-      {
-       "r": "B",
-       "d": "2026-12-20",
-       "opp": "Vitoria de Guimaraes (İ)",
-       "ft": "1-1",
-       "ht": "0-0"
-      },
-      {
-       "r": "M",
-       "d": "2026-12-12",
-       "opp": "Estoril-Praia (D)",
-       "ft": "0-2",
-       "ht": "0-1"
-      },
-      {
-       "r": "B",
-       "d": "2026-12-05",
-       "opp": "FC Porto (İ)",
-       "ft": "2-2",
-       "ht": "0-0"
-      },
-      {
-       "r": "G",
-       "d": "2026-11-28",
-       "opp": "Moreirense FC (D)",
-       "ft": "2-0",
-       "ht": "1-0"
-      },
-      {
-       "r": "M",
-       "d": "2026-11-08",
-       "opp": "Gil Vicente (İ)",
-       "ft": "1-2",
-       "ht": "1-0"
-      }
-     ]
-    },
-    "a": {
-     "team": "Estrela",
-     "side": "maç",
-     "last": [
-      {
-       "r": "B",
-       "d": "2026-12-20",
-       "opp": "Maritimo (İ)",
-       "ft": "1-1",
-       "ht": "0-1"
-      },
-      {
-       "r": "M",
-       "d": "2026-12-13",
-       "opp": "Porto (D)",
-       "ft": "2-3",
-       "ht": "1-1"
-      },
-      {
-       "r": "G",
-       "d": "2026-12-06",
-       "opp": "Gil Vicente (İ)",
-       "ft": "1-0",
-       "ht": "1-0"
-      },
-      {
-       "r": "B",
-       "d": "2026-11-28",
-       "opp": "Vitoria de Guimaraes (D)",
-       "ft": "1-1",
-       "ht": "1-1"
-      },
-      {
-       "r": "G",
-       "d": "2026-11-22",
-       "opp": "Portimonense (İ)",
-       "ft": "1-0",
-       "ht": "0-0"
-      }
-     ]
-    }
-   },
-   "_b": {
-    "gol": 2.67,
-    "ust": {
-     "gol": {
-      "1,5": 75,
-      "2,5": 50,
-      "3,5": 28
-     }
-    }
-   },
-   "_eksik": null,
-   "_s": [
-    {
-     "p": "Şut: Brenner Santos 3+",
-     "anlam": "Brenner Santos en az 3 şut çekerse",
-     "o": 1.9,
-     "pm": 44.7,
-     "pl": null,
-     "pr": 44,
-     "pa": null,
-     "dis": {},
-     "xo": null,
-     "xf": null,
-     "mbs": 1,
-     "dn": false,
-     "oy": true
-    },
-    {
-     "xo": "1,86",
-     "xf": null,
-     "dis": {
-      "Football Analytics": 53.7,
-      "Avrupa piyasası": 49.8
-     },
-     "pa": 43.9,
-     "p": "MS 1",
-     "anlam": "ev sahibi kazanırsa",
-     "o": 1.65,
-     "pm": 50.4,
-     "pl": 49.1,
-     "pr": 49,
-     "mbs": 1,
-     "dn": false
-    },
-    {
-     "xo": "3,99",
-     "xf": null,
-     "dis": {
-      "Football Analytics": 22.1,
-      "Avrupa piyasası": 23.2
-     },
-     "pa": 30.5,
-     "p": "MS 2",
-     "anlam": "deplasman kazanırsa",
-     "o": 3.64,
-     "pm": 22.8,
-     "pl": 22.6,
-     "pr": 22,
-     "mbs": 1,
-     "dn": false
-    },
-    {
-     "xo": null,
-     "xf": "2,04",
-     "dis": {
-      "Football Analytics": 51.2,
-      "Avrupa piyasası": 49.1
-     },
-     "pa": 53.7,
-     "p": "KG Var",
-     "anlam": "iki takım da gol atarsa",
-     "o": 1.68,
-     "pm": 49.5,
-     "pl": 43.5,
-     "pr": 46,
-     "mbs": 1,
-     "dn": false
-    },
-    {
-     "xo": "2,00",
-     "xf": null,
-     "dis": {
-      "Football Analytics": 50.1,
-      "Avrupa piyasası": 46.4
-     },
-     "pa": 49.9,
-     "p": "2,5 Üst",
-     "anlam": "maçta en az 3 gol olursa",
-     "o": 1.8,
-     "pm": 46.3,
-     "pl": 38.3,
-     "pr": 42,
-     "mbs": 1,
-     "dn": false
-    },
-    {
-     "xo": null,
-     "xf": "2,18",
-     "dis": {
-      "Football Analytics": 50.3,
-      "Avrupa piyasası": 45.9
-     },
-     "pa": 43.5,
-     "p": "Ev 1,5 Üst",
-     "anlam": "Santa Clara en az 2 gol atarsa",
-     "o": 1.79,
-     "pm": 46.4,
-     "pl": 39.3,
-     "pr": 42,
-     "mbs": 1,
-     "dn": false
-    },
-    {
-     "xo": null,
-     "xf": null,
-     "dis": {},
-     "pa": null,
-     "p": "Ev Korner 5,5 Üst",
-     "anlam": "Santa Clara en az 6 korner kullanırsa",
-     "o": 1.83,
-     "pm": 44.4,
-     "pl": null,
-     "pr": 43,
-     "mbs": 1,
-     "dn": false
-    },
-    {
-     "xo": null,
-     "xf": null,
-     "dis": {},
-     "pa": null,
-     "p": "İY Korner 4,5 Üst",
-     "anlam": "ilk yarıda iki takım toplam en az 5 korner olursa",
-     "o": 1.81,
-     "pm": 44.6,
-     "pl": null,
-     "pr": 43,
-     "mbs": 1,
-     "dn": false
-    },
-    {
-     "xo": null,
-     "xf": null,
-     "dis": {},
-     "pa": null,
-     "p": "İY Korner 5,5 Üst",
-     "anlam": "ilk yarıda iki takım toplam en az 6 korner olursa",
-     "o": 2.67,
-     "pm": 30.3,
-     "pl": null,
-     "pr": 29,
-     "mbs": 1,
-     "dn": false
-    },
-    {
-     "p": "Şut: Jose Luis Rocha Tavares 2+",
-     "anlam": "Jose Luis Rocha Tavares en az 2 şut çekerse",
-     "o": 1.89,
-     "pm": 45.0,
-     "pl": null,
-     "pr": 44,
-     "pa": null,
-     "dis": {},
-     "xo": null,
-     "xf": null,
-     "mbs": 1,
-     "dn": false,
-     "oy": true
-    },
-    {
-     "p": "Şut: Leandro Antonetti 3+",
-     "anlam": "Leandro Antonetti en az 3 şut çekerse",
-     "o": 1.94,
-     "pm": 43.8,
-     "pl": null,
-     "pr": 43,
-     "pa": null,
-     "dis": {},
-     "xo": null,
-     "xf": null,
-     "mbs": 1,
-     "dn": false,
-     "oy": true
-    },
-    {
-     "p": "Şut: Emanuel Moreira Fernandes 1+",
-     "anlam": "Emanuel Moreira Fernandes en az 1 şut çekerse",
-     "o": 1.84,
-     "pm": 46.2,
-     "pl": null,
-     "pr": 46,
-     "pa": null,
-     "dis": {},
-     "xo": null,
-     "xf": null,
-     "mbs": 1,
-     "dn": false,
-     "oy": true
-    },
-    {
-     "p": "Şut: Rafa Soares 1+",
-     "anlam": "Rafa Soares en az 1 şut çekerse",
-     "o": 1.84,
-     "pm": 46.2,
-     "pl": null,
-     "pr": 46,
-     "pa": null,
-     "dis": {},
-     "xo": null,
-     "xf": null,
-     "mbs": 1,
-     "dn": false,
-     "oy": true
-    },
-    {
-     "p": "Şut: Pedro Pacheco 2+",
-     "anlam": "Pedro Pacheco en az 2 şut çekerse",
-     "o": 1.97,
-     "pm": 43.1,
-     "pl": null,
-     "pr": 43,
-     "pa": null,
-     "dis": {},
-     "xo": null,
-     "xf": null,
-     "mbs": 1,
-     "dn": false,
-     "oy": true
-    },
-    {
-     "p": "Şut: Fernando 3+",
-     "anlam": "Fernando en az 3 şut çekerse",
-     "o": 1.82,
-     "pm": 46.7,
-     "pl": null,
-     "pr": 46,
-     "pa": null,
-     "dis": {},
-     "xo": null,
-     "xf": null,
-     "mbs": 1,
-     "dn": false,
-     "oy": true
-    },
-    {
-     "p": "Şut: Stefan Lekovic 1+",
-     "anlam": "Stefan Lekovic en az 1 şut çekerse",
-     "o": 1.79,
-     "pm": 47.5,
-     "pl": null,
-     "pr": 47,
-     "pa": null,
-     "dis": {},
-     "xo": null,
-     "xf": null,
-     "mbs": 1,
-     "dn": false,
-     "oy": true
-    },
-    {
-     "p": "Şut: Tiago Duarte 4+",
-     "anlam": "Tiago Duarte en az 4 şut çekerse",
-     "o": 1.78,
-     "pm": 47.8,
-     "pl": null,
-     "pr": 47,
-     "pa": null,
-     "dis": {},
-     "xo": null,
-     "xf": null,
-     "mbs": 1,
-     "dn": false,
-     "oy": true
-    },
-    {
-     "p": "Şut: Atanas Chernev 1+",
-     "anlam": "Atanas Chernev en az 1 şut çekerse",
-     "o": 2.02,
-     "pm": 42.1,
-     "pl": null,
-     "pr": 42,
-     "pa": null,
-     "dis": {},
-     "xo": null,
-     "xf": null,
-     "mbs": 1,
-     "dn": false,
-     "oy": true
-    },
-    {
-     "p": "Şut: Lucas Mincarelli 1+",
-     "anlam": "Lucas Mincarelli en az 1 şut çekerse",
-     "o": 2.02,
-     "pm": 42.1,
-     "pl": null,
-     "pr": 42,
-     "pa": null,
-     "dis": {},
-     "xo": null,
-     "xf": null,
-     "mbs": 1,
-     "dn": false,
-     "oy": true
-    },
-    {
-     "p": "Şut: Luan Patrick 1+",
-     "anlam": "Luan Patrick en az 1 şut çekerse",
-     "o": 2.02,
-     "pm": 42.1,
-     "pl": null,
-     "pr": 42,
-     "pa": null,
-     "dis": {},
-     "xo": null,
-     "xf": null,
-     "mbs": 1,
-     "dn": false,
-     "oy": true
-    },
-    {
-     "p": "İsabetli şut: Tiago Ribeiro 1+",
-     "anlam": "Tiago Ribeiro en az 1 isabetli şut çekerse",
-     "o": 1.72,
-     "pm": 49.4,
-     "pl": null,
-     "pr": 49,
-     "pa": null,
-     "dis": {},
-     "xo": null,
-     "xf": null,
-     "mbs": 1,
-     "dn": false,
-     "oy": true
-    },
-    {
-     "p": "İsabetli şut: Jose Luis Rocha Tavares 1+",
-     "anlam": "Jose Luis Rocha Tavares en az 1 isabetli şut çekerse",
-     "o": 1.72,
-     "pm": 49.4,
-     "pl": null,
-     "pr": 49,
-     "pa": null,
-     "dis": {},
-     "xo": null,
-     "xf": null,
-     "mbs": 1,
-     "dn": false,
-     "oy": true
-    }
-   ],
-   "_uyari": [],
-   "k": "g3409913",
-   "tur": "genel"
-  },
-  {
-   "id": "g3409859",
-   "code": 3409859,
-   "m": "KRC Genk – Lommel SK",
-   "l": "Belçika Pro Lig",
-   "t": "18:00",
-   "mbs": 1,
-   "p": "Dep 1,5 Üst",
-   "o": "3,06",
-   "pm": 27.1,
-   "pl": 26.9,
-   "pf": null,
-   "px": null,
-   "xf": "3,48",
-   "xo": null,
-   "dn": false,
-   "pr": 27,
-   "res": "pending",
-   "score": "",
-   "alt": [
-    "İY 2,5 Üst 3,82 (%17)",
-    "Korner 12,5 Üst 2,37 (%33)",
-    "Korner 11,5 Üst 1,86 (%42)",
-    "İY Korner 6,5 Üst 2,68 (%29)"
-   ],
-   "why": [
-    "Seçim: Lommel SK en az 2 gol atarsa tutar, aksi halde yatar.",
-    "Piyasa: Nesine oranı 3,06 → pay ayıklanınca %27,1.",
-    "Son maçlarda bu seçim: KRC Genk 8/20 tutardı, Lommel SK 8/20 tutardı.",
-    "iddaa·lab modeli: beklenen gol 1,88 – 1,01, bu seçim %26,9.",
-    "En olası skorlar (model): 1-1 (%11), 1-0 (%10), 2-1 (%10), 2-0 (%10).",
-    "KRC Genk son 5 maç: Charleroi 3-2 (D) · O.H. Leuven 0-2 (İ) · Beerschot 4-0 (D) · St. Truidense 3-3 (D) · RAAL La Louviere 3-0 (İ) → maç başı 2,6 attı, 1,4 yedi; 2,5 üst 4/5, KG var 2/5.",
-    "Lommel SK son 5 maç: RAAL La Louviere 3-3 (İ) · Kortrijk 1-1 (D) · Zulte Waregem 0-1 (İ) · Standard Liege 1-2 (İ) · Antwerp 2-2 (D) → maç başı 1,4 attı, 1,8 yedi; 2,5 üst 3/5, KG var 4/5.",
-    "Gol istatistiği: KRC Genk maç başı genelde 2,6 attı / 1,4 rakip (son 5), iç sahada 1,8 attı / 1,0 rakip (son 5); Lommel SK maç başı genelde 1,4 attı / 1,8 rakip (son 5), dış sahada 1,8 attı / 2,0 rakip (son 5).",
-    "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,9 (1,8 + 1,1) → 1,5 üst %79, 2,5 üst %56, 3,5 üst %34.",
-    "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %29,7.",
-    "Dış görüş: Avrupa piyasası %28,7.",
-    "Risk: Seçimin yatma ihtimali %73.",
-    "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
-    "Güven: (%27,1 piyasa + %26,9 model) / 2 → %27."
-   ],
-   "src": [
-    "Nesine bülteni (27 Ara 01.37)",
-    "iddaa·lab modeli (27 Ara 01.37)",
-    "iddaa.com takım geçmişi (son 20 maç)",
-    "Korner ve kart: arşivde yeterli maç yok",
-    "Dış görüş: Avrupa piyasası",
-    "Kadro: otomatik kontrol edilmedi"
-   ],
-   "form": {
-    "h": {
-     "team": "KRC Genk",
-     "side": "maç",
-     "last": [
-      {
-       "r": "G",
-       "d": "2026-12-19",
-       "opp": "Charleroi (D)",
-       "ft": "3-2",
-       "ht": "1-1"
-      },
-      {
-       "r": "M",
-       "d": "2026-12-11",
-       "opp": "O.H. Leuven (İ)",
-       "ft": "0-2",
-       "ht": "0-0"
-      },
-      {
-       "r": "G",
-       "d": "2026-12-05",
-       "opp": "Beerschot (D)",
-       "ft": "4-0",
-       "ht": "4-0"
-      },
-      {
-       "r": "B",
-       "d": "2026-11-29",
-       "opp": "St. Truidense (D)",
-       "ft": "3-3",
-       "ht": "0-1"
-      },
-      {
-       "r": "G",
-       "d": "2026-11-21",
-       "opp": "RAAL La Louviere (İ)",
-       "ft": "3-0",
-       "ht": "3-0"
-      }
-     ]
-    },
-    "a": {
-     "team": "Lommel SK",
-     "side": "maç",
-     "last": [
-      {
-       "r": "B",
-       "d": "2026-12-19",
-       "opp": "RAAL La Louviere (İ)",
-       "ft": "3-3",
-       "ht": "1-1"
-      },
-      {
-       "r": "B",
-       "d": "2026-12-12",
-       "opp": "Kortrijk (D)",
-       "ft": "1-1",
-       "ht": "1-0"
-      },
-      {
-       "r": "M",
-       "d": "2026-11-28",
-       "opp": "Zulte Waregem (İ)",
-       "ft": "0-1",
-       "ht": "0-0"
-      },
-      {
-       "r": "M",
-       "d": "2026-11-22",
-       "opp": "Standard Liege (İ)",
-       "ft": "1-2",
-       "ht": "0-1"
-      },
-      {
-       "r": "B",
-       "d": "2026-11-07",
-       "opp": "Antwerp (D)",
-       "ft": "2-2",
-       "ht": "0-1"
-      }
-     ]
-    }
-   },
-   "_b": {
-    "gol": 2.92,
-    "ust": {
-     "gol": {
-      "1,5": 79,
-      "2,5": 56,
-      "3,5": 34
-     }
-    }
-   },
-   "_eksik": null,
-   "_s": [
-    {
-     "xo": null,
-     "xf": "3,48",
-     "dis": {
-      "Avrupa piyasası": 28.7
-     },
-     "pa": 29.7,
-     "p": "Dep 1,5 Üst",
-     "anlam": "Lommel SK en az 2 gol atarsa",
-     "o": 3.06,
-     "pm": 27.1,
-     "pl": 26.9,
-     "pr": 27,
-     "mbs": 1,
-     "dn": false
-    },
-    {
-     "xo": null,
-     "xf": "4,51",
-     "dis": {
-      "Avrupa piyasası": 22.2
-     },
-     "pa": 14.6,
-     "p": "İY 2,5 Üst",
-     "anlam": "ilk yarıda en az 3 gol olursa",
-     "o": 3.82,
-     "pm": 21.7,
-     "pl": 14.3,
-     "pr": 17,
-     "mbs": 1,
-     "dn": false
-    },
-    {
-     "xo": null,
-     "xf": null,
-     "dis": {},
-     "pa": null,
-     "p": "Korner 12,5 Üst",
-     "anlam": "maçta toplam en az 13 korner olursa",
-     "o": 2.37,
-     "pm": 34.2,
-     "pl": null,
-     "pr": 33,
-     "mbs": 1,
-     "dn": false
-    },
-    {
-     "xo": null,
-     "xf": null,
-     "dis": {},
-     "pa": null,
-     "p": "Korner 11,5 Üst",
-     "anlam": "maçta toplam en az 12 korner olursa",
-     "o": 1.86,
-     "pm": 43.5,
-     "pl": null,
-     "pr": 42,
-     "mbs": 1,
-     "dn": false
-    },
-    {
-     "xo": null,
-     "xf": null,
-     "dis": {},
-     "pa": null,
-     "p": "İY Korner 6,5 Üst",
-     "anlam": "ilk yarıda iki takım toplam en az 7 korner olursa",
-     "o": 2.68,
-     "pm": 30.2,
-     "pl": null,
-     "pr": 29,
-     "mbs": 1,
-     "dn": false
-    }
-   ],
-   "_uyari": [],
-   "k": "g3409859",
-   "tur": "genel"
-  },
-  {
-   "id": "g3409858",
-   "code": 3409858,
-   "m": "KAA Gent – Antwerp",
-   "l": "Belçika Pro Lig",
-   "t": "20:30",
-   "mbs": 1,
-   "p": "İY 1,5 Üst",
-   "o": "2,18",
-   "pm": 38.2,
-   "pl": 35.9,
-   "pf": null,
-   "px": null,
-   "xf": "2,64",
-   "xo": null,
-   "dn": false,
-   "pr": 36,
-   "res": "pending",
-   "score": "",
-   "alt": [
-    "3,5 Üst 2,42 (%31)",
-    "İY Korner 5,5 Üst 2,37 (%33)",
-    "Korner 10,5 Üst 2,00 (%39)",
-    "Korner 9,5 Üst 1,59 (%49)"
-   ],
-   "why": [
-    "Seçim: ilk yarıda en az 2 gol olursa tutar, aksi halde yatar.",
-    "Piyasa: Nesine oranı 2,18 → pay ayıklanınca %38,2.",
-    "Son maçlarda bu seçim: KAA Gent 5/20 tutardı, Antwerp 5/20 tutardı.",
-    "iddaa·lab modeli: beklenen gol 1,55 – 1,25, bu seçim %35,9.",
-    "En olası skorlar (model): 1-1 (%12), 1-0 (%9), 2-1 (%9), 0-1 (%8).",
-    "KAA Gent son 5 maç: Westerlo 2-3 (D) · Brann 2-0 (İ) · St. Truidense 2-2 (İ) · FC Thun 3-2 (D) · Union Saint Gilloise 1-3 (D) → maç başı 2,0 attı, 2,0 yedi; 2,5 üst 4/5, KG var 4/5.",
-    "Antwerp son 5 maç: O.H. Leuven 1-0 (İ) · RAAL La Louviere 2-2 (D) · O.H. Leuven 1-2 (İ) · Anderlecht 0-1 (İ) · Zulte Waregem 2-2 (D) → maç başı 1,2 attı, 1,4 yedi; 2,5 üst 3/5, KG var 3/5.",
-    "Gol istatistiği: KAA Gent maç başı genelde 2,0 attı / 2,0 rakip (son 5), iç sahada 2,0 attı / 0,6 rakip (son 5); Antwerp maç başı genelde 1,2 attı / 1,4 rakip (son 5), dış sahada 1,4 attı / 2,2 rakip (son 5).",
-    "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,7 (1,5 + 1,2) → 1,5 üst %76, 2,5 üst %51, 3,5 üst %29.",
-    "Aralarındaki son 5 maç istatistiği: KAA Gent 0-2 Antwerp · Antwerp 1-2 KAA Gent · KAA Gent 0-3 Antwerp · Antwerp 0-1 KAA Gent · Antwerp 0-1 KAA Gent; 2,5 üst 2/5.",
-    "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %34,6.",
-    "Dış görüş: Avrupa piyasası %37,9.",
-    "Risk: Seçimin yatma ihtimali %64.",
-    "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
-    "Güven: (%38,2 piyasa + %35,9 model) / 2 → %36."
-   ],
-   "src": [
-    "Nesine bülteni (27 Ara 01.37)",
-    "iddaa·lab modeli (27 Ara 01.37)",
-    "iddaa.com takım geçmişi (son 20 maç)",
-    "Korner ve kart: arşivde yeterli maç yok",
-    "Dış görüş: Avrupa piyasası",
-    "Kadro: otomatik kontrol edilmedi"
-   ],
-   "form": {
-    "h": {
-     "team": "KAA Gent",
-     "side": "maç",
-     "last": [
-      {
-       "r": "M",
-       "d": "2026-12-20",
-       "opp": "Westerlo (D)",
-       "ft": "2-3",
-       "ht": "0-2"
-      },
-      {
-       "r": "G",
-       "d": "2026-12-17",
-       "opp": "Brann (İ)",
-       "ft": "2-0",
-       "ht": "1-0"
-      },
-      {
-       "r": "B",
-       "d": "2026-12-13",
-       "opp": "St. Truidense (İ)",
-       "ft": "2-2",
-       "ht": "0-1"
-      },
-      {
-       "r": "G",
-       "d": "2026-12-10",
-       "opp": "FC Thun (D)",
-       "ft": "3-2",
-       "ht": "2-2"
-      },
-      {
-       "r": "M",
-       "d": "2026-11-29",
-       "opp": "Union Saint Gilloise (D)",
-       "ft": "1-3",
-       "ht": "0-1"
-      }
-     ]
-    },
-    "a": {
-     "team": "Antwerp",
-     "side": "maç",
-     "last": [
-      {
-       "r": "G",
-       "d": "2026-12-18",
-       "opp": "O.H. Leuven (İ)",
-       "ft": "1-0",
-       "ht": "1-0"
-      },
-      {
-       "r": "B",
-       "d": "2026-12-12",
-       "opp": "RAAL La Louviere (D)",
-       "ft": "2-2",
-       "ht": "0-1"
-      },
-      {
-       "r": "M",
-       "d": "2026-12-06",
-       "opp": "O.H. Leuven (İ)",
-       "ft": "1-2",
-       "ht": "0-0"
-      },
-      {
-       "r": "M",
-       "d": "2026-11-29",
-       "opp": "Anderlecht (İ)",
-       "ft": "0-1",
-       "ht": "0-0"
-      },
-      {
-       "r": "B",
-       "d": "2026-11-21",
-       "opp": "Zulte Waregem (D)",
-       "ft": "2-2",
-       "ht": "2-0"
-      }
-     ]
-    }
-   },
-   "_b": {
-    "gol": 2.72,
-    "ust": {
-     "gol": {
-      "1,5": 76,
-      "2,5": 51,
-      "3,5": 29
-     }
-    }
-   },
-   "_eksik": null,
-   "_s": [
-    {
-     "xo": null,
-     "xf": "2,64",
-     "dis": {
-      "Avrupa piyasası": 37.9
-     },
-     "pa": 34.6,
-     "p": "İY 1,5 Üst",
-     "anlam": "ilk yarıda en az 2 gol olursa",
-     "o": 2.18,
-     "pm": 38.2,
-     "pl": 35.9,
-     "pr": 36,
-     "mbs": 1,
-     "dn": false
-    },
-    {
-     "xo": null,
-     "xf": "2,98",
-     "dis": {
-      "Avrupa piyasası": 33.6
-     },
-     "pa": 29.0,
-     "p": "3,5 Üst",
-     "anlam": "maçta en az 4 gol olursa",
-     "o": 2.42,
-     "pm": 34.4,
-     "pl": 30.9,
-     "pr": 31,
-     "mbs": 1,
-     "dn": false
-    },
-    {
-     "xo": null,
-     "xf": null,
-     "dis": {},
-     "pa": null,
-     "p": "İY Korner 5,5 Üst",
-     "anlam": "ilk yarıda iki takım toplam en az 6 korner olursa",
-     "o": 2.37,
-     "pm": 34.2,
-     "pl": null,
-     "pr": 33,
-     "mbs": 1,
-     "dn": false
-    },
-    {
-     "xo": null,
-     "xf": null,
-     "dis": {},
-     "pa": null,
-     "p": "Korner 10,5 Üst",
-     "anlam": "maçta toplam en az 11 korner olursa",
-     "o": 2,
-     "pm": 40.3,
-     "pl": null,
-     "pr": 39,
-     "mbs": 1,
-     "dn": false
-    },
-    {
-     "xo": null,
-     "xf": null,
-     "dis": {},
-     "pa": null,
-     "p": "Korner 9,5 Üst",
-     "anlam": "maçta toplam en az 10 korner olursa",
-     "o": 1.59,
-     "pm": 50.9,
-     "pl": null,
-     "pr": 49,
-     "mbs": 1,
-     "dn": false
-    }
-   ],
-   "_uyari": [],
-   "k": "g3409858",
    "tur": "genel"
   }
  ],
