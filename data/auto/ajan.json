@@ -1,171 +1,769 @@
 {
- "gun": "2026-12-25",
- "zaman": "2026-12-25T10:59+03:00",
+ "gun": "2026-12-26",
+ "zaman": "2026-12-26T06:19+03:00",
  "prova": false,
- "arastirma": "3407461 New York – San Antonio\nEksik: (doğrulanmadı, yalnızca arama özeti) San Antonio: Fox, Harris, K. Johnson, Quaintance yok; Harper ve Wembanyama belirsiz. New York: McBride, Clarkson yok.\nMotivasyon: bulunamadı (San Antonio 20-5, New York 13-11)\nKaynak: sportbusy.com (sayfa açılamadı), haber tarihi doğrulanamadı; resmi NBA raporu bulunamadı\n\n3407463 Minnesota – Oklahoma (sabah yayınlanan basket kuponu)\nEksik: (doğrulanmadı, kaynaklar çelişkili) Oklahoma: Jalen Williams, Sorber, Wallace, Holmgren yok; Hartenstein belirsiz. Minnesota: Edwards, DiVincenzo, Ball yok.\nMotivasyon: bulunamadı (Minnesota 18-7, Oklahoma 12-12)\nKaynak: sportbusy.com (sayfa açılamadı), ClutchPoints (tarihsiz)\n",
+ "arastirma": "### 3407466 Golden State – Denver\n- Eksik: Denver: Rui Hachimura (hastalık), Spencer Jones, Trevon Brazile (baş parmak), DeMar DeRozan (kişisel). Golden State: De'Anthony Melton (diz yönetimi), Moses Moody (diz), Jimmy Butler III (ACL), Porzingis (hastalık). Curry (dirsek) ve Draymond Green için kaynaklar çelişkili: doğrulanmadı.\n- Motivasyon: GSW 16. (15-15), Denver 11. (16-12).\n- Kaynak: https://athlonsports.com/nba/golden-state-warriors/denver-nuggets-vs-golden-state-warriors-injury-report-december-25-2026 (25 Ara), https://www.espn.com/nba/game/_/gameId/401909101/nuggets-warriors (yalnızca arama özeti, sayfa açılmadı)\n\n### 3407044 RAAL La Louviere – SK Beveren\n- Eksik: bulunamadı.\n- Motivasyon: RAAL 17. (20-32), alt sıra baskısı; Beveren 9. (18-24).\n\n### 3407266 Cardiff City – Millwall\n- Eksik: bulunamadı (çıkanlar 2019–2024 yazıları, kullanılmadı).\n- Motivasyon: Cardiff 16. (40-41), Millwall 18. (30-36); ikisi de alt-orta sıra.\n\n### 3407267 Blackburn R. – Birmingham\n- Eksik: Blackburn'de Andri Gudjohnsen ve Kristi Montgomery için son dakika kararı yazıyor; haber tarihi yok, bu sezona ait olduğu doğrulanmadı.\n- Motivasyon: Blackburn 15. (31-34), Birmingham 5. (37-26).\n- Kaynak: https://www.livescore.com/en/news/football/england-championship/johnson-gives-updates-on-several-blackburn-rovers-injury-concerns-hayters/ (tarihsiz)\n\n### 3407271 Lincoln City – W. Bromwich\n- Eksik: bulunamadı (önizleme listesi \"TBC\").\n- Motivasyon: Lincoln 19. (22-37), düşme hattına yakın; WBA 3. (34-20), terfi yarışı.\n- Kaynak: https://www.squawka.com/en/news/previews/lincoln-vs-west-brom-predictions-betting-tips-26-12-26/\n\n### 3407303 Aston Villa – Leeds Utd\n- Eksik: bulunamadı (sakat bölümü açılamadı).\n- Motivasyon: Villa 7. (29-23), Leeds 5. (22-12). Villa 30 Aralık'ta Liverpool'u ağırlıyor; rotasyon haberi yok.\n- Kaynak: https://www.rotowire.com/soccer/article/aston-villa-vs-leeds-prediction-predicted-lineups-team-news-152949 (tarih belirsiz)\n\n### 3407042 Kortrijk – Cercle Brugge\n- Eksik: bulunamadı (çıkan listeler 2025'e ait, kullanılmadı).\n- Motivasyon: Kortrijk 18. (8-32), Cercle 15. (21-29).\n\n### 3407270 QPR – Bristol City\n- Eksik: Bristol City'de Sinclair Armstrong sakat yazan tarihsiz haber var; güncelliği doğrulanmadı.\n- Motivasyon: QPR 11. (31-26), Bristol City 22. (20-41), düşme bölgesinde.\n\n### 3407302 Everton – Sunderland\n- Eksik: bulunamadı (çıkan bilgiler Mayıs 2026'ya ait ya da tarihsiz).\n- Motivasyon: Everton 14. (18-23), Sunderland 16. (14-25).\n\n### 3407306 Tottenham – Bournemouth\n- Eksik: Tosin Adarabioyo (baldır) yazıyor; haber tarihi belirsiz, bu sezona ait olduğu doğrulanmadı.\n- Motivasyon: Tottenham 12. (17-17), Bournemouth 11. (22-22).\n\n### 3407045 O. H. Leuven – Westerlo\n- Eksik: bulunamadı (çıkan sayfalar 2025'e ait, kullanılmadı).\n- Motivasyon: Leuven 13. (16-21), Westerlo 11. (30-37).\n\n## Ulaşılamayan kaynaklar\nsports.yahoo.com açılamadı. Diğer bilgiler arama sonucu özetlerinden; sayfaların tam metni okunamadı.\n",
  "yorum": {
-  "not": "Bugün seçili liglerde futbol maçı yok. New York – San Antonio adayı eklenmedi: bugünün basket kuponu sabah yayınlanmıştı ve adayın riski pas. Sabah yayınlanan Minnesota – Oklahoma (MS 1, 1,26, %63) değişmiyor; o maçta da iki takım için doğrulanmamış ve çelişkili eksik haberleri var. Bugün pas: futbol maçı yok, tek aday basket kuponunun tavanı pas ve yalnızca doğrulanmamış haber var, bu yüzden oran payı çıkmaz ve kayıp kovalanmaz.",
-  "cikar": [],
+  "not": "İki seçim değişti (Blackburn maçı 3,5 Alt, Kortrijk maçı ÇŞ X-2), Leuven maçının yerine yedekten St. Johnstone – Aberdeen geldi. Hiçbir kuponda güven başa baş yüzdesine ulaşmıyor. Günün önerisi: tüm kuponlar pas, son 7 günde tahmini net kayıp eşiği aşıldığı için bu hafta ara ver.",
   "risk": {
-   "3407461": "Kaynak ve tarih doğrulanmadı, kadro bilgisi yalnızca arama özetinde; veto nedeni sayılmadığı için cikar boşaltıldı ve tavan pas olduğundan oran payı çıkmaz."
+   "3407044": "Pas: güven %47,6, başa baş için %73 gerekir; geçmiş ile model arasında 10 puan fark var ve kadro bilgisi doğrulanmadı.",
+   "3407267": "Pas: seçim 3,5 Alt'a (oran 1,19) döndü; kupon oranı yaklaşık 1,44, başa baş %69, güven yaklaşık %50 ile hâlâ altında.",
+   "3407303": "Pas: 3407042 ÇŞ X-2'ye (1,33) dönünce kupon oranı yaklaşık 1,62, başa baş %62; güven yaklaşık %45 ile altında kalıyor.",
+   "3407270": "Pas: güven %46,2, başa baş %64,9; Bristol City'deki sakatlık haberi tarihsiz ve kadro doğrulanmadı.",
+   "3407167": "Pas: 3407045 yerine yedek 3407167 girdi; kupon oranı yaklaşık 1,59, başa baş %63, güven yaklaşık %45; yedek maç araştırmadan geçmedi.",
+   "3407466": "Pas: güven %61, başa baş %76,3; model ve geçmiş yüzdesi yok, Curry durumu çelişkili; 06.30 başlangıçta maç başlamışsa girilmez."
   },
   "mac": {
-   "3407461": {
+   "3407044": {
     "why": [
-     "MS 2 oranı 1,26: piyasa %63,4, güven %63, başa baş %79,4 (fark 16,4 puan); model ve geçmiş görüşü yok.",
-     "Kadro: doğrulanmamış arama özetine göre San Antonio'da Fox, Harris, K. Johnson ve Quaintance yok, Harper ile Wembanyama belirsiz; New York'ta McBride ve Clarkson yok. Resmi NBA raporu bulunamadı."
-    ],
-    "neden": "Seçilen takımda önemli eksik ve belirsizlik haberi var; doğrulanamadığı için seçim güvenli sayılmadı."
+     "Yorum: ÇŞ 1-2 %69; piyasa %72,7 ve geçmiş %75,5, model %65,5. Geçmiş ile model 10 puan ayrıldığı için seçim şüpheli, başa baş %87.",
+     "Kadro: güncel haber bulunamadı. Eksik veri: iki takımın eksik listesi yok.",
+     "3,5 Alt (%68) tercih edilmedi: La Louviere'in listedeki son 10 maçının 5'i 4 gol ve üstü.",
+     "Tablo: La Louviere 17., Beveren 9.; ikisi de son 14 günde 2 maç oynadı."
+    ]
+   },
+   "3407266": {
+    "why": [
+     "Yorum: ÇŞ 1-X %69; piyasa %69,9, model %69,8, geçmiş %73,5, dış görüş %63,8 aynı yönde. Cardiff evinde 10 maçın 9'unda yenilmedi; başa baş %84.",
+     "Kadro: güncel haber bulunamadı. Eksik veri: eksik oyuncu bilgisi yok.",
+     "Millwall'un listedeki son 5 deplasmanı 1 galibiyet, 1 beraberlik, 3 yenilgi.",
+     "Tablo yakın: Cardiff 16., Millwall 18.; ikisi de son 14 günde 2 maç oynadı."
+    ]
+   },
+   "3407267": {
+    "alt": "3,5 Alt",
+    "neden": "3,5 Alt'ın güveni daha yüksek (%73, ÇŞ 1-2 %69) ve başa baş yüzdesine daha yakın.",
+    "why": [
+     "Yorum: 3,5 Alt %73; beklenen gol 2,6 ve 3,5 üstü olasılığı %27. Blackburn'ün listedeki son 5 iç saha, Birmingham'ın son 5 deplasman maçının 4'er tanesi 3 gol ve altı.",
+     "Kadro: güncel haber bulunamadı. Eksik veri: Blackburn'de Gudjohnsen ve Montgomery haberi tarihsiz, doğrulanmadı.",
+     "Karşı işaret: Blackburn'ün listedeki son 10 maçının 5'i 4 gol ve üstü; çoğu deplasmanda.",
+     "Tablo: Blackburn 15. (31-34), Birmingham 5. (37-26)."
+    ]
+   },
+   "3407271": {
+    "why": [
+     "Yorum: 1,5 Üst %69; beklenen gol 2,6, piyasa %68,9, model %70,4, geçmiş %73,8. Listedeki son 10 maçta Lincoln 7, West Brom 8 kez 2 gol ve üstü gördü.",
+     "Kadro: güncel haber bulunamadı. Eksik veri: maç önizlemesinde kadrolar henüz belli değil.",
+     "Tablo: Lincoln 19. (22-37), West Brom 3. (34-20); ikisi de son 14 günde 2 maç oynadı."
+    ]
+   },
+   "3407303": {
+    "why": [
+     "Yorum: 3,5 Alt %69; piyasa %68,4, model %71,2, geçmiş %67,4, dış görüş %70,9 uyumlu. Beklenen gol 2,9, 3,5 üstü olasılığı %33.",
+     "Kadro: güncel haber bulunamadı. Eksik veri: sakat listesi açılamadı; Villa için rotasyon haberi yok.",
+     "Leeds son 20 maçın 16'sında, Villa 10'unda 3,5 altında kaldı; risk Villa tarafında.",
+     "Takvim: Villa 30 Aralık'ta Liverpool'u ağırlıyor; iki takım da son 14 günde 2 maç oynadı."
+    ]
+   },
+   "3407042": {
+    "alt": "ÇŞ X-2",
+    "neden": "ÇŞ 1-2'de piyasa-model farkı 9 puan ve Kortrijk çok berabere kalıyor; X-2 başa baş yüzdesine daha yakın.",
+    "why": [
+     "Yorum: ÇŞ X-2 %65; yalnızca Kortrijk galibiyetinde yatar. Kortrijk ligde 15 maçta 1 kez kazandı (8-32), listedeki son 10 maçında da 1 galibiyeti var.",
+     "Kadro: güncel haber bulunamadı. Eksik veri: eksik listesi yok; X-2 için 20 maçlık tutma sayısı ve ayrı model yüzdesi özette yok.",
+     "ÇŞ 1-2'den vazgeçildi: piyasa %73,7, model %64,7; Kortrijk'in listedeki son 10 maçının 4'ü berabere.",
+     "Karşı işaret: aralarındaki son 5 maçın 2'sini Kortrijk kazandı. Tablo: Kortrijk 18., Cercle 15. (21-29); ikisi de son 14 günde 2 maç oynadı."
+    ]
+   },
+   "3407270": {
+    "why": [
+     "Yorum: 3,5 Alt %68; beklenen gol 2,6, 3,5 üstü olasılığı %26. Model %72,3, geçmiş %74, piyasa %65,1; aralarındaki son 4 maçın 4'ü de tuttu.",
+     "Kadro: güncel haber bulunamadı. Eksik veri: Bristol City'de Sinclair Armstrong haberi tarihsiz, doğrulanmadı.",
+     "QPR son 20 maçın 15'inde, Bristol City 14'ünde 3,5 altında kaldı.",
+     "Tablo: QPR 11. (31-26), Bristol City 22. (20-41)."
+    ]
+   },
+   "3407302": {
+    "why": [
+     "Yorum: 1,5 Üst %68; beklenen gol 2,8, piyasa %69,5, model %67,3. Geçmiş %76,4 ile dış görüş %63,8 arasında 12 puandan fazla fark var.",
+     "Kadro: güncel haber bulunamadı. Eksik veri: eksik listesi yok.",
+     "Listedeki son 10 maçta Everton 9, Sunderland 6 kez 2 gol ve üstü gördü; zayıf halka Sunderland.",
+     "Tablo: Everton 14. (18-23), Sunderland 16. (14-25); ikisi de son 14 günde 3 maç oynadı."
+    ]
+   },
+   "3407306": {
+    "why": [
+     "Yorum: 3,5 Alt %68; piyasa %66, model %70, geçmiş %66,5, dış görüş %75,2. Beklenen gol 2,9, 3,5 üstü olasılığı %34.",
+     "Kadro: güncel haber bulunamadı. Eksik veri: Tosin Adarabioyo haberinin tarihi belirsiz, doğrulanmadı.",
+     "Tottenham'ın listedeki son 10 maçının 9'u, Bournemouth'un 7'si 3 gol ve altı.",
+     "Tablo: Tottenham 12. (17-17), Bournemouth 11. (22-22); son 14 günde 2 ve 3 maç."
+    ]
+   },
+   "3407045": {
+    "yedek": 3407167,
+    "neden": "Leuven – Westerlo çıkarıldı (ÇŞ 1-2'de piyasa-model farkı 14 puan, seçenekleri de zayıf); yerine yedekten St. Johnstone – Aberdeen 3,5 Alt geldi.",
+    "why": [
+     "Yorum: ÇŞ 1-2 şüpheli (piyasa %75,2, model %61,1). ÇŞ 1-X aralarındaki son 5 maçın 4'ünde yatardı; 3,5 Alt ise Westerlo'nun listedeki son 10 maçının yalnızca 4'ünde tuttu.",
+     "Kadro: güncel haber bulunamadı."
+    ]
+   },
+   "3407167": {
+    "why": [
+     "Yorum: 3,5 Alt %66; piyasa %65,9, model %69,8, geçmiş %65,4 birbirine yakın. Beklenen gol 3,0, 3,5 üstü olasılığı %35; başa baş %79,4.",
+     "Kadro: güncel haber bulunamadı. Eksik veri: yedekten geldiği için bu maçta kadro araştırması yapılmadı.",
+     "Eksik veri: özette son maç listesi, puan durumu ve maç sıklığı yok. Beklenen gol çizgiye yakın, güvenli sayılmaz."
+    ]
+   },
+   "3407466": {
+    "why": [
+     "Yorum: Golden State +7,5 için piyasa %61, başa baş %76,3. Golden State listedeki son 10 maçın 8'inde bu çizgiyi geçti, evinde 7 maçın 6'sında tuttu.",
+     "Kadro: Denver'da Hachimura, Spencer Jones, Brazile ve DeRozan; Golden State'te Melton, Moody, Butler ve Porzingis eksik yazıyor. Curry ve Draymond Green'in durumu doğrulanmadı.",
+     "Eksik veri: model ve geçmiş yüzdesi yok, güven yalnızca piyasaya dayanıyor. Curry'nin oynamadığı açıklanırsa bu seçim geçilmeli.",
+     "Aralarındaki 6 maçın 4'ünde tuttu; Golden State son 14 günde 7, Denver 6 maç oynadı."
+    ]
    }
   },
   "tartisma": {
-   "3407191": {
-    "z": "2026-12-25T15:28+03:00",
+   "3407044": {
     "s": [
      {
-      "k": "analizci",
-      "t": "Bu maçta skora değil, tek bir şeye bakıyorum: Al Ahli Dubai üç gol atar mı? Son 20 maçta üç kez attı. Ama ortalamaya aldanmayalım, içinde Asya maçları da var.",
-      "kime": "arastirmaci"
-     },
-     {
       "k": "arastirmaci",
-      "t": "Doğru, ayırdım. Lig ve kupada Ajman'a, Baniyas'a ve AL Ain'e üç attılar. Üç gollü maçların hiçbiri Asya'da değil. Asya'da Suudi rakiplerden 4 ve 5 yedikleri iki maçta ise toplam bir gol buldular.",
-      "kime": "analizci"
-     },
-     {
-      "k": "analizci",
-      "t": "Yani saldırı gücü sayının gösterdiğinden iyi. Bu sezon ligde 10 maçta 19 gol atmışlar, maç başı 1,9. Hazır gol hesabımızın %82'si bana iyimser geliyor, piyasanın %73'ü daha gerçekçi.",
-      "oy": "0"
-     },
-     {
-      "k": "arastirmaci",
-      "t": "Diğer tarafta AL Wahda kolay dağılan bir takım değil. Son 20 maçta yalnızca bir kez üç gol yedi, o da Baniyas'tan. Doğrulanmış bir eksik listesi bulamadım; bir ön izleme Al Ahli'de Azmoun'u, AL Wahda'da Benteke'yi ilk 11'de bekliyor, ama bu tahmin.",
-      "kime": "analizci",
+      "t": "İki taraf için de eksik haberi bulamadım. La Louviere 17. sırada, puan baskısı onlarda.",
       "oy": "0"
      },
      {
       "k": "analizci",
-      "t": "Seçimi yatıracak senaryo belli: Al Ahli erken öne geçer, AL Wahda açılır, maç kopar. Aralarındaki 5-4 böyle bir maçtı. Son üç karşılaşma ise 2-2, 0-0 ve 1-1 bitti, denge daha olağan görünüyor.",
+      "t": "La Louviere'in son iki maçı 3-3 ve 2-2, ikisi de beraberlik. Gol yiyip karşılık veren bir takım görüntüsü var; bu seçim için hoş değil.",
+      "oy": "-"
+     },
+     {
+      "k": "analizci",
+      "t": "Beveren son haftalarda Cercle'yi 3-0, Gent'i 1-0 yendi, kupada Club Brugge'ü de geçti. Deplasmanda 11 maçın 9'unda beraberlik çıkmamış.",
       "oy": "+"
      },
      {
-      "k": "risk",
-      "t": "Mantık fena değil, fiyat kötü. Sen kendi hesabını bile iyimser buldun, üstüne ev sahibi iyi hücum ediyor diyorsun. O zaman bu kadar düşük orana neden girelim?",
+      "k": "arastirmaci",
       "kime": "analizci",
+      "t": "La Louviere'in 3-0 ve 4-0'lık galibiyetlerinden biri kupada. Ligde 20 gol atıp 32 yemişler.",
+      "oy": "0"
+     },
+     {
+      "k": "analizci",
+      "t": "Beklentim açık, gollü bir maç. Seçimi yatıracak senaryo karşılıklı gollerle gelen 1-1 ya da 2-2.",
+      "oy": "0"
+     },
+     {
+      "k": "risk",
+      "kime": "analizci",
+      "t": "Beveren'in deplasman özeti tutarsız: listedeki dört deplasman maçının ikisi beraberlik (0-0, 4-4), '9/11 beraberlik yok' savı bunu açıklamıyor. Seçim La Louviere'in dalgalı son maçlarına ve bu zayıf veriye dayanıyor.",
       "oy": "-"
      },
      {
       "k": "sef",
-      "t": "Seçim makul: AL Wahda az gol yiyor, son maçlar dengeli geçti. Ama kolay bir maç değil, Al Ahli evinde üç gol atabiliyor. İlk 11'de Azmoun ve Benteke'ye bakın: AL Wahda gol tehdidini kaybederse Al Ahli daha rahat yüklenir."
+      "t": "Kral, seçim yalnızca beraberlikte yatar ama model piyasadan daha temkinli, risk uzmanı da haklı olarak beraberliklere dikkat çekiyor. Kadro haberi yok. İlk 11'lere bak; bu oranla pas."
      }
     ],
-    "src": [
-     "https://www.shababalahli.ae/?go=news&more=147",
-     "https://ratingbet.com/predictions/shabab-al-ahli-vs-al-wahda-prediction-teams-form-analysis-possible-lineups-on-december-25-2026/"
-    ]
+    "src": [],
+    "z": "2026-12-26T06:19+03:00"
    },
-   "3407118": {
-    "z": "2026-12-25T15:28+03:00",
+   "3407266": {
     "s": [
      {
-      "k": "analizci",
-      "t": "F. Khuzestan'ı tek kelimeyle anlatırım: inatçı. Ligde 16 maçta bir kez yenilmişler ama 9 kez berabere kalmışlar. Kazanamıyorlar, kaybetmiyorlar da. Biz de zaten kaybetmemesine oynuyoruz.",
-      "oy": "+"
-     },
-     {
       "k": "arastirmaci",
-      "t": "Rakibin sorunu gol. GOL Gohar son 20 maçın 13'ünde gol atamadı. Ama ligde deplasmanda üç galibiyeti var: Abadan, Malavan ve Shams Azar. Yani dışarıda her maça teslim çıkmıyorlar.",
-      "kime": "analizci"
-     },
-     {
-      "k": "analizci",
-      "t": "O üç maça baktım, hepsinde gol de yemişler: 2-1, 2-1, 3-2. Kazanmak için iki gol atmaları gerekmiş. F. Khuzestan son 10 iç saha maçında hiç yenilmedi ve son 20 maçın yarısında gol yemedi. Burada iki gol bulmak zor iş.",
-      "kime": "arastirmaci",
-      "oy": "+"
-     },
-     {
-      "k": "arastirmaci",
-      "t": "Kadro tarafında elim zayıf. Bir site F. Khuzestan'da Ali Nemati'yi sakat gösteriyor ama sayfada tarih yok. GOL Gohar için hiç liste bulamadım.",
-      "kime": "analizci",
+      "t": "Güncel eksik haberi yok; bulduklarım eski sezonlara aitti, kullanmadım. İki takım da alt-orta sırada.",
       "oy": "0"
      },
      {
       "k": "analizci",
-      "t": "Benim beklentim 0-0 ya da 1-0 gibi kapalı bir maç. Zaten risk de burada: bu kadar az gollü maçta tek bir duran top sonucu çevirir. 0-1 biterse şaşırmam.",
+      "t": "Cardiff'in maçları gürültülü: 5-4, 3-3, 4-1, 3-2. Son dört maçında yenilmedi ama evinde Preston'a 4-0 kaybettiği gün de var.",
+      "oy": "+"
+     },
+     {
+      "k": "analizci",
+      "t": "Millwall son üç maçını berabere bitirdi. Deplasmanda West Brom ve Birmingham'da üçer gol yedi.",
+      "oy": "0"
+     },
+     {
+      "k": "arastirmaci",
+      "kime": "analizci",
+      "t": "Millwall'un beraberlikleri bu seçime yarar. Sorun yalnızca deplasman galibiyeti.",
+      "oy": "+"
+     },
+     {
+      "k": "analizci",
+      "t": "Cardiff'in oyunu açmasını, Millwall'un sabırlı kalmasını bekliyorum. Cardiff savunma açığı verip geride kalır ve dönemezse seçim yatar.",
       "oy": "0"
      },
      {
       "k": "risk",
-      "t": "İşte ona takılıyorum. Hem \"rakip gol atamıyor\" diyorsun hem \"0-1 şaşırtmaz\". Gol az olunca üstün olan takım da farkı açamıyor, tek hata kuponu yakar. Bu oran o hatayı ödemiyor.",
       "kime": "analizci",
+      "t": "Gürültülü skorlar (5-4, 3-3) 1-X için destek değil; Millwall'un gollü bir baskı yapması seçimi bozabilir. Yenilmezlik serisi dört maçlık bir pencereye dayanıyor; 11-24'teki evinde 0-4 yenilgi aynı listede.",
       "oy": "-"
      },
      {
       "k": "sef",
-      "t": "Bugünkü üç seçim içinde gerekçesi en sağlam olan bu. İç sahada yenilmeyen takım, gol bulmakta zorlanan rakiple oynuyor. Zayıf yanı, maçın tek golle dönebilecek kadar kapalı olması."
+      "t": "Cardiff'in evindeki yenilmezliği iyi, savunması ise açık veriyor. Millwall yalnızca kazanırsa seçim yatar. Kadrolar açıklanınca Cardiff savunmasına bak; karar pas."
      }
     ],
-    "src": [
-     "https://www.football.com/gh/news/186567",
-     "https://footystats.org/iran/foolad-khuzestan-fc-vs-gol-gohar-fc-sirjan-h2h-stats"
-    ]
+    "src": [],
+    "z": "2026-12-26T06:19+03:00"
    },
-   "3407463": {
-    "z": "2026-12-25T15:28+03:00",
+   "3407267": {
     "s": [
      {
       "k": "arastirmaci",
-      "t": "Bu maçta haber sayılardan önemli, o yüzden önce ben konuşayım. Minnesota'da Anthony Edwards dizinden sakat, oynamıyor. DiVincenzo'nun durumu kaynaktan kaynağa değişiyor.",
-      "kime": "analizci"
-     },
-     {
-      "k": "arastirmaci",
-      "t": "Oklahoma daha da eksik: Holmgren, Jalen Williams, Wallace, Sorber ve Mitchell yok. Bir habere göre Jaylin Williams da hasta. Alex Caruso oynayabilecek görünüyor.",
-      "kime": "analizci"
-     },
-     {
-      "k": "analizci",
-      "t": "O zaman son 20 maçın yüzdeleri iki takım için de yarı yarıya anlamsız, o kadroların bir kısmı bu gece sahada yok. Oklahoma'nın uzunları eksik, Minnesota'nın pota altında üstün olmasını beklerim. Favori olması bana mantıklı geliyor.",
+      "t": "Blackburn'de iki oyuncu için son dakika kararı yazan bir haber var. Tarihi olmadığı için bu sezona ait olduğunu söyleyemem.",
       "oy": "0"
      },
      {
       "k": "analizci",
-      "t": "Ama beni durduran bir şey var: Minnesota evinde üst üste üç maç kaybetti. Phoenix'e 6, Lakers'a 3 ve 15 sayıyla. Son üç galibiyeti deplasmanda geldi. Oklahoma ise dışarıda son dört maçının üçünü çift haneli farkla kazandı.",
-      "kime": "arastirmaci",
-      "oy": "-"
+      "t": "Sonuç yerine gol sayısına döndüm. Blackburn'ün gollü maçları çoğunlukla deplasmanda; kendi sahasında 0-1, 1-0, 2-1, 1-2 gibi dar skorlar ağırlıkta.",
+      "oy": "+"
      },
      {
       "k": "arastirmaci",
-      "t": "Dinlenmede fark yok, ikisi de iki gün önce oynadı. Kasım'da Oklahoma deplasmanında Minnesota 113-106 kazanmıştı. O gece kimlerin eksik olduğunu bilmiyorum, bu yüzden o sonuca fazla yaslanma.",
-      "kime": "analizci"
+      "kime": "analizci",
+      "t": "Birmingham evinde 3-3 ve 2-4'lük maçlar oynadı. Bunu yok sayamayız.",
+      "oy": "-"
+     },
+     {
+      "k": "analizci",
+      "t": "O iki skor iç sahada geldi. Deplasmanda 1-0, 0-1, 2-0 gibi daha kontrollü oynamışlar.",
+      "oy": "+"
+     },
+     {
+      "k": "analizci",
+      "t": "Tek farklı bir maç bekliyorum. Erken gelen gol oyunu açar ve 2-2'den sonra bir gol daha çıkarsa seçim yatar.",
+      "oy": "0"
      },
      {
       "k": "risk",
-      "t": "İki takımın da asıl oyuncuları yokken bu maç normalden daha belirsiz. Belirsizlik favorinin aleyhinedir, çünkü düşük oranı biz alıyoruz. Üstelik sakat listesi maç saatine kadar değişebilir.",
       "kime": "analizci",
+      "t": "Gol sayısı tezi beş iç saha maçına dayanıyor ve bu beşte 2-2'lik (4 gol) bir maç var, anlatıda atlanmış. Birmingham'ın deplasman örneği de beş maç; iki takımın 3,5 Alt eğilimi küçük örneklere dayanıyor, güven için yetersiz.",
       "oy": "-"
      },
      {
       "k": "sef",
-      "t": "Minnesota favori ama ben bu seçimi günün en zayıfı sayıyorum. Edwards yok, evde üç yenilgi var, oran bunları karşılamıyor. Maçtan önce DiVincenzo'nun son durumuna mutlaka bakılmalı."
+      "t": "Analizci 3,5 Alt'a döndü, beklenen gol 2,6 bunu destekliyor; risk uzmanı örneğin küçüklüğüne itiraz ediyor. Blackburn'deki sakatlık haberi tarihsiz, ona yaslanma. Erken gol bu seçimin düşmanı; karar pas."
      }
     ],
     "src": [
-     "https://sportsradio957.iheart.com/content/2026-12-25-thunder-vs-timberwolves-injury-report-dec-25/",
-     "https://www.espn.com/nba/game/_/gameId/401909100/thunder-timberwolves",
-     "https://sports.yahoo.com/nba/articles/thunder-injury-report-good-sign-230938298.html"
-    ]
+     "https://www.livescore.com/en/news/football/england-championship/johnson-gives-updates-on-several-blackburn-rovers-injury-concerns-hayters/"
+    ],
+    "z": "2026-12-26T06:19+03:00"
+   },
+   "3407271": {
+    "s": [
+     {
+      "k": "arastirmaci",
+      "t": "Kadrolar belli değil. Motivasyon iki uçta: Lincoln alt sıralardan kaçıyor, West Brom terfi yarışında.",
+      "oy": "0"
+     },
+     {
+      "k": "analizci",
+      "t": "Lincoln'ün son maçlarında gol geri gelmiş: 2-2, 1-1, 2-0, deplasmanda 2-3. Öncesinde ise gol bulmakta zorlandığı bir dönem var.",
+      "oy": "+"
+     },
+     {
+      "k": "analizci",
+      "t": "West Brom son dönemde az yiyor; 1-0, 0-1, 2-0 gibi skorlar var. Seçim için asıl fren bu.",
+      "oy": "-"
+     },
+     {
+      "k": "arastirmaci",
+      "kime": "analizci",
+      "t": "Yine de West Brom deplasmanda West Ham ve Bolton'a üçer gol attı. Gol yükünü tek başına da taşıyabilir.",
+      "oy": "+"
+     },
+     {
+      "k": "analizci",
+      "t": "West Brom'un öne geçip Lincoln'ü açılmaya zorladığı bir maç seçime yarar. 1-0'da kilitlenirse ya da golsüz biterse yatar.",
+      "oy": "0"
+     },
+     {
+      "k": "risk",
+      "kime": "analizci",
+      "t": "Lincoln'ün 'gol geri geldi' tezi son dört maça dayanıyor; aynı listede 0-0, 0-4 ve 0-1 gibi golsüz maçlar da var. West Brom'un 1-0 ve 0-1 gibi dar skorları, seçimi tek golde bırakabilecek bir senaryo.",
+      "oy": "-"
+     },
+     {
+      "k": "sef",
+      "t": "West Brom'un gol gücü seçimi taşıyor, Lincoln'ün golsüz günleri ise bozuyor. Kadro listesi henüz yok. West Brom'un ilk 11'ine bak; karar pas."
+     }
+    ],
+    "src": [
+     "https://www.squawka.com/en/news/previews/lincoln-vs-west-brom-predictions-betting-tips-26-12-26/"
+    ],
+    "z": "2026-12-26T06:19+03:00"
+   },
+   "3407303": {
+    "s": [
+     {
+      "k": "arastirmaci",
+      "t": "Sakat listesine ulaşamadım. Villa'nın 30 Aralık'ta Liverpool maçı var ama rotasyon haberi görmedim.",
+      "oy": "0"
+     },
+     {
+      "k": "analizci",
+      "t": "Villa'da uçlar büyük: 6-0, 4-4, 3-3 var, yanında 0-0 da. Coventry ve Chelsea galibiyetlerinde gol yemediler.",
+      "oy": "0"
+     },
+     {
+      "k": "analizci",
+      "t": "Leeds maçları çok daha kapalı; Liverpool deplasmanı 0-0, Fulham 3-0. Listedeki son 10 maçında yalnızca Chelsea'deki 4-1 çizgiyi aştı.",
+      "oy": "+"
+     },
+     {
+      "k": "arastirmaci",
+      "kime": "analizci",
+      "t": "Aralarındaki iki maç da az gollüydü. Tabloda 5. ile 7. sıra oynuyor.",
+      "oy": "+"
+     },
+     {
+      "k": "analizci",
+      "t": "Temponun Leeds'in istediği yerde kalmasını bekliyorum. Erken goller gelip maç karşılıklı hücuma dönerse Villa'nın 3-3'lük senaryosu seçimi yatırır.",
+      "oy": "0"
+     },
+     {
+      "k": "risk",
+      "kime": "analizci",
+      "t": "Villa'nın son on maçında 6-0, 3-3, 2-2 ve 4-4 ile dört maçta dört ve üzeri gol var; analizci bunu 'uçlar' diye geçiyor, oysa 3,5 Alt'ın sınırı tam da burada. Leeds'in az gollü eğilimi güçlü, ama Villa'nın bu dağılımı seçimi tek bir yüksek skorla bozabilecek kadar yakın tutuyor.",
+      "oy": "-"
+     },
+     {
+      "k": "sef",
+      "t": "Leeds az gollü, Villa ise dört maçta dört ve üzeri gol gördü; iki taraf da haklı. Villa'nın 30 Aralık'taki Liverpool maçı yüzünden ilk 11'ine bak. Karar pas."
+     }
+    ],
+    "src": [
+     "https://www.rotowire.com/soccer/article/aston-villa-vs-leeds-prediction-predicted-lineups-team-news-152949"
+    ],
+    "z": "2026-12-26T06:19+03:00"
+   },
+   "3407042": {
+    "s": [
+     {
+      "k": "arastirmaci",
+      "t": "Güncel eksik haberi bulamadım. Kortrijk son sırada, iki takım da aşağıda.",
+      "oy": "0"
+     },
+     {
+      "k": "analizci",
+      "t": "Kortrijk kaybetmediği günlerde de çoğunlukla berabere kalıyor: Lommel 1-1, Leuven 2-2, Standard 1-1. Bu yüzden 'biri kazanır' yerine 'Kortrijk kazanamaz' tarafına geçtim.",
+      "oy": "+"
+     },
+     {
+      "k": "arastirmaci",
+      "kime": "analizci",
+      "t": "Cercle de güven vermiyor; Beveren'de 3-0 kaybetti, Zulte ile 3-3 kaldı. Aralarındaki son beş maçın ikisini de Kortrijk almış.",
+      "oy": "-"
+     },
+     {
+      "k": "analizci",
+      "t": "Doğru, Cercle dalgalı. Ama bu seçimde kazanması şart değil, kaybetmemesi yeterli.",
+      "oy": "+"
+     },
+     {
+      "k": "analizci",
+      "t": "İki savunmanın da açık verdiği bir maç bekliyorum. Alt sıra baskısıyla Kortrijk öne geçip skoru korursa seçim yatar.",
+      "oy": "0"
+     },
+     {
+      "k": "risk",
+      "kime": "analizci",
+      "t": "X-2'nin bozulma koşulu tek: Kortrijk galibiyeti. Kortrijk 15 maçta yalnızca bir kez kazanmış; bu tablo X-2'nin çok sık tutması gerektiğini söylüyor, ama analizci %65 güveni açıklamadan bırakıyor. Bu tutarsızlık çözülmeden %65 güvenilir görünmüyor.",
+      "oy": "-"
+     },
+     {
+      "k": "sef",
+      "t": "Kortrijk 15 maçta bir kez kazandı, seçim de yalnızca Kortrijk kazanırsa yatar. Cercle de dalgalı, piyasa bu yüzden yüksek yüzde vermiyor. Kadro haberi bulunamadı; karar pas."
+     }
+    ],
+    "src": [],
+    "z": "2026-12-26T06:19+03:00"
+   },
+   "3407270": {
+    "s": [
+     {
+      "k": "arastirmaci",
+      "t": "Bristol City'de bir oyuncu için sakatlık haberi var ama tarihsiz; doğrulayamadım. Düşme bölgesindeler.",
+      "oy": "0"
+     },
+     {
+      "k": "analizci",
+      "t": "QPR dar skorların takımı: 0-1, 1-1, 1-0, 2-1. Sert yenildiği örnek Southampton deplasmanı.",
+      "oy": "+"
+     },
+     {
+      "k": "analizci",
+      "t": "Bristol City savunması dağınık; Cardiff'ten dört, Norwich'ten beş gol yedi. Gol yükü büyük ölçüde rakibe kalıyor.",
+      "oy": "-"
+     },
+     {
+      "k": "arastirmaci",
+      "kime": "analizci",
+      "t": "Aralarındaki son dört maçın hepsi az gollüydü, üçü berabere bitti.",
+      "oy": "+"
+     },
+     {
+      "k": "analizci",
+      "t": "QPR'ın kontrol ettiği, Bristol'un az ürettiği bir maç bekliyorum. Bristol erken çözülürse 4-0 ya da 3-1 gibi bir skor seçimi yatırır.",
+      "oy": "0"
+     },
+     {
+      "k": "risk",
+      "kime": "analizci",
+      "t": "Bristol City'nin dağınık savunması 3,5 Alt için eksi; analizci bunu 'gol yükü rakibe' diye yazıp yine de seçimi tutuyor. QPR listesinde 3-2 (Watford) ve 1-4 (Southampton) gibi iki maçta beş gol var; 'dar skorların takımı' tezi tam değil.",
+      "oy": "-"
+     },
+     {
+      "k": "sef",
+      "t": "Beklenen gol 2,6 ve aralarındaki maçlar seçimi destekliyor. Bristol City savunması erken dağılırsa 3,5 çizgisi zorlanır. Armstrong haberi tarihsiz, ona yaslanma; karar pas."
+     }
+    ],
+    "src": [],
+    "z": "2026-12-26T06:19+03:00"
+   },
+   "3407302": {
+    "s": [
+     {
+      "k": "arastirmaci",
+      "t": "Eksik haberi bulamadım; çıkanlar eskiydi. İki takım da alt yarıda.",
+      "oy": "0"
+     },
+     {
+      "k": "analizci",
+      "t": "Everton'ın maçları gol görüyor; Fulham 2-2, Liverpool 1-1, Coventry 3-1. Kupadaki 4-0 lig maçı değil, ona fazla ağırlık vermiyorum.",
+      "oy": "+"
+     },
+     {
+      "k": "analizci",
+      "t": "Sunderland deplasmanda 0-0 ve 1-0'lık maçlar da oynadı. Son iki lig maçı 2-2 bitti, savunma bir miktar gevşemiş görünüyor.",
+      "oy": "0"
+     },
+     {
+      "k": "arastirmaci",
+      "kime": "analizci",
+      "t": "Sunderland'in yoğun bir takvimi var; Avrupa maçı da oynadılar. Yorgunluk iki yöne de çekebilir.",
+      "oy": "0"
+     },
+     {
+      "k": "analizci",
+      "t": "Everton'ın baskı kurduğu bir maç bekliyorum. Sunderland kapanır ve maç 1-0 ya da 0-0 kalırsa seçim yatar.",
+      "oy": "0"
+     },
+     {
+      "k": "risk",
+      "kime": "analizci",
+      "t": "Sunderland'in deplasman 0-0 ve 1-0'ları 1,5 Üst için tek golde kalmak demek; analizci bu kapanma riskini son iki 2-2'ye bakarak küçümsüyor. Kupa maçını dışarıda tutması da seçici bir örneklem, Everton'ın gol eğilimi bu yüzden daha az sağlam.",
+      "oy": "-"
+     },
+     {
+      "k": "sef",
+      "t": "İki gol çok değil ama Sunderland kapanırsa maç tek golde kalabilir. Geçmiş ile dış görüş de epey ayrı. İlk 11'lerde hücumculara bak; karar pas."
+     }
+    ],
+    "src": [],
+    "z": "2026-12-26T06:19+03:00"
+   },
+   "3407306": {
+    "s": [
+     {
+      "k": "arastirmaci",
+      "t": "Bir oyuncu için baldır sakatlığı yazıyor ama tarihi belirsiz. Bunu doğrulanmış saymıyorum.",
+      "oy": "0"
+     },
+     {
+      "k": "analizci",
+      "t": "Tottenham maçları sakin: Arsenal ve Fulham 1-1, son iki deplasman yenilgisi de az gollü. Hücumda çok üretmiyorlar, 16 lig maçında 17 gol.",
+      "oy": "+"
+     },
+     {
+      "k": "analizci",
+      "t": "Bournemouth'un gollü maçları Liverpool, Arsenal ve Avrupa karşılaşmasında. Diğer son lig maçları 1-1, 0-2, 0-0 gibi daha sakin.",
+      "oy": "+"
+     },
+     {
+      "k": "arastirmaci",
+      "kime": "analizci",
+      "t": "Aralarındaki maçların yarısında çizgi aşılmış. Bournemouth hafta içi kupada da altı gollü maç oynadı.",
+      "oy": "-"
+     },
+     {
+      "k": "analizci",
+      "t": "Orta sıra temposunda bir maç bekliyorum. Tottenham geride kalıp savunmayı boşaltırsa 2-2'den ileri giden bir skor seçimi yatırır.",
+      "oy": "0"
+     },
+     {
+      "k": "risk",
+      "kime": "analizci",
+      "t": "Analizci Tottenham'ın sakin olduğunu söylüyor, ama aralarındaki dört maçın ikisi 4 ve üzeri gollü (2-3, 2-2). 3,5 Alt'ın asıl riski bu eşleşme; 'orta sıra temposu' bu veriyi açıklamıyor.",
+      "oy": "-"
+     },
+     {
+      "k": "sef",
+      "t": "Piyasa ve model aynı yönde, ama aralarındaki maçların yarısı dört gol ve üzeri bitti. Sakatlık bilgisi doğrulanmadı. Kadrolara bak; karar pas."
+     }
+    ],
+    "src": [],
+    "z": "2026-12-26T06:19+03:00"
+   },
+   "3407045": {
+    "s": [
+     {
+      "k": "arastirmaci",
+      "t": "Güncel eksik haberi yok; bulduklarım geçen yıla aitti. Leuven bir haftadan uzun süredir dinleniyor.",
+      "oy": "0"
+     },
+     {
+      "k": "analizci",
+      "t": "Westerlo'nun son deplasman yenilgileri Club Brugge, Union, Cercle ve Anderlecht'te. Güçlü rakipler de var, seriyi tek başına okumak yanıltır.",
+      "oy": "0"
+     },
+     {
+      "k": "arastirmaci",
+      "kime": "analizci",
+      "t": "Aralarındaki son beş maçın dördünü Westerlo kazanmış, biri 3-3. Leuven bu eşleşmede zorlanıyor.",
+      "oy": "-"
+     },
+     {
+      "k": "analizci",
+      "t": "Bu yüzden Leuven'i kollayan seçime geçmiyorum. Gol sayısında da Westerlo'nun 4-4 ve 1-5'lik maçları var.",
+      "oy": "-"
+     },
+     {
+      "k": "analizci",
+      "t": "Açık ve yönü belirsiz bir maç bekliyorum. Kupona almıyorum, yerine yedekten başka maç öneriyorum.",
+      "oy": "-"
+     },
+     {
+      "k": "risk",
+      "kime": "analizci",
+      "t": "Kupondan çıkarma gerekçesi haber değil, piyasa-model farkı ve 'açık ama yönü belirsiz' bir senaryo; veto için kaynak ve tarih yok, bu yüzden cikar listesine eklenmedi. Yerine konan 3407167 de aynı araştırma sürecinden geçmeden seçildi.",
+      "oy": "-"
+     },
+     {
+      "k": "sef",
+      "t": "Piyasa ile model 14 puan ayrı ve öteki seçenekler de zayıf. Bu yüzden maç kupondan çıktı, yerine St. Johnstone – Aberdeen geldi."
+     }
+    ],
+    "src": [],
+    "z": "2026-12-26T06:19+03:00"
+   },
+   "3407167": {
+    "s": [
+     {
+      "k": "arastirmaci",
+      "t": "Bu maç yedekten geldi, kadro araştırması yapmadım. Eksik ve motivasyon bilgisi elimizde yok.",
+      "oy": "0"
+     },
+     {
+      "k": "analizci",
+      "t": "Seçilme nedeni uyum: piyasa, model ve geçmiş birbirine yakın. Çıkarılan maçta bu yoktu.",
+      "oy": "+"
+     },
+     {
+      "k": "analizci",
+      "t": "Beklenen gol 3,0 ile çizgiye yakın, 3,5 üstü olasılığı %35. Rahat bir alt seçimi değil.",
+      "oy": "-"
+     },
+     {
+      "k": "arastirmaci",
+      "kime": "analizci",
+      "t": "Son maç listesi de yok. Gollerin kime karşı geldiğini kontrol edemiyoruz.",
+      "oy": "-"
+     },
+     {
+      "k": "analizci",
+      "t": "Orta tempolu, tek farklı bir maç varsayıyorum. İlk yarıda iki gol gelirse seçim zora girer, dördüncü golle yatar.",
+      "oy": "0"
+     },
+     {
+      "k": "risk",
+      "kime": "analizci",
+      "t": "Yedek maç kadro, motivasyon ve son maç araştırması olmadan seçildi; 'uyum' tek dayanak. Beklenen gol 3,0 ile çizgiye yakın, 3,5 altını yalnızca piyasa ve model yakınlığına bağlamak yetmez.",
+      "oy": "-"
+     },
+     {
+      "k": "sef",
+      "t": "Bu maç yedekten geldi, kadro araştırması yapılmadı. Sayılar birbirine yakın ama beklenen gol 3,0 ile çizgiye uzak değil. İlk 11'lere bak; karar pas."
+     }
+    ],
+    "src": [],
+    "z": "2026-12-26T06:19+03:00"
+   },
+   "3407466": {
+    "s": [
+     {
+      "k": "arastirmaci",
+      "t": "İki tarafta da eksik listesi uzun. Curry ve Green için kaynaklar çelişiyor, oynayıp oynamayacaklarını doğrulayamadım.",
+      "oy": "-"
+     },
+     {
+      "k": "analizci",
+      "t": "Golden State yenildiğinde de sık sık yakın kalıyor; Clippers'a beş, Toronto'ya üç sayıyla kaybetti. Indiana'daki ağır yenilgi istisna gibi duruyor.",
+      "oy": "+"
+     },
+     {
+      "k": "analizci",
+      "t": "Denver son iki maçını Los Angeles'ta farklı kazandı, Clippers karşısında fark 38 sayıydı. Öncesinde ise evinde iki maç kaybetmişti.",
+      "oy": "-"
+     },
+     {
+      "k": "arastirmaci",
+      "kime": "analizci",
+      "t": "Aralık ayındaki son karşılaşmayı Golden State farklı kazandı. O günkü kadrolarla bugünküler aynı olmayabilir.",
+      "oy": "0"
+     },
+     {
+      "k": "analizci",
+      "t": "Son bölüme kadar temaslı bir maç bekliyorum. Curry oynamazsa ya da Denver farkı ikinci yarıda çift haneye taşırsa seçim yatar.",
+      "oy": "0"
+     },
+     {
+      "k": "risk",
+      "kime": "analizci",
+      "t": "Seçimin ana koşulu Curry'nin oynaması, ama kaynaklar çelişiyor ve bu bilgi doğrulanmadan 'oynamazsa yatar' cümlesi dayanak olamaz. Denver'ın LA'daki 38 sayılık farklı galibiyeti de GSW +7,5 için bir uyarı; bunu 'son iki maç farklı' diye geçmek eksik.",
+      "oy": "-"
+     },
+     {
+      "k": "sef",
+      "t": "Curry ve Green için haberler çelişkili, seçim de büyük ölçüde onlara bağlı. Maç 06.30'da başlıyor. Karar pas; maç başladıysa girilmez."
+     }
+    ],
+    "src": [
+     "https://athlonsports.com/nba/golden-state-warriors/denver-nuggets-vs-golden-state-warriors-injury-report-december-25-2026"
+    ],
+    "z": "2026-12-26T06:19+03:00"
    }
   }
  },
  "maclar": {
-  "3407461": {
-   "m": "New York – San Antonio",
-   "l": "NBA",
-   "t": "20:00",
-   "p": "MS 2 (San Antonio kazanır)",
+  "3407044": {
+   "m": "RAAL La Louviere – SK Beveren",
+   "l": "Belçika Pro Lig",
+   "t": "22:45",
+   "p": "ÇŞ 1-2",
+   "o": "1,15",
+   "pr": 69
+  },
+  "3407266": {
+   "m": "Cardiff City – Millwall",
+   "l": "İngiltere Championship",
+   "t": "18:00",
+   "p": "ÇŞ 1-X",
+   "o": "1,19",
+   "pr": 69
+  },
+  "3407267": {
+   "m": "Blackburn R. – Birmingham",
+   "l": "İngiltere Championship",
+   "t": "18:00",
+   "p": "ÇŞ 1-2",
+   "o": "1,15",
+   "pr": 69
+  },
+  "3407271": {
+   "m": "Lincoln City – W. Bromwich",
+   "l": "İngiltere Championship",
+   "t": "18:00",
+   "p": "1,5 Üst",
+   "o": "1,21",
+   "pr": 69
+  },
+  "3407303": {
+   "m": "Aston Villa – Leeds Utd",
+   "l": "İngiltere Premier Lig",
+   "t": "15:30",
+   "p": "3,5 Alt",
+   "o": "1,22",
+   "pr": 69
+  },
+  "3407042": {
+   "m": "Kortrijk – Cercle Brugge",
+   "l": "Belçika Pro Lig",
+   "t": "18:00",
+   "p": "ÇŞ 1-2",
+   "o": "1,14",
+   "pr": 69
+  },
+  "3407270": {
+   "m": "QPR – Bristol City",
+   "l": "İngiltere Championship",
+   "t": "18:00",
+   "p": "3,5 Alt",
+   "o": "1,28",
+   "pr": 68
+  },
+  "3407302": {
+   "m": "Everton – Sunderland",
+   "l": "İngiltere Premier Lig",
+   "t": "18:00",
+   "p": "1,5 Üst",
+   "o": "1,20",
+   "pr": 68
+  },
+  "3407306": {
+   "m": "Tottenham – Bournemouth",
+   "l": "İngiltere Premier Lig",
+   "t": "18:00",
+   "p": "3,5 Alt",
    "o": "1,26",
-   "pr": 63
+   "pr": 68
+  },
+  "3407045": {
+   "m": "O. H. Leuven – Westerlo",
+   "l": "Belçika Pro Lig",
+   "t": "20:15",
+   "p": "ÇŞ 1-2",
+   "o": "1,11",
+   "pr": 68
+  },
+  "3407466": {
+   "m": "Golden State – Denver",
+   "l": "NBA",
+   "t": "06:30",
+   "p": "Hnd (7,5) 1: Golden State +7,5",
+   "o": "1,31",
+   "pr": 61
+  },
+  "3407168": {
+   "m": "Dundee – St. Mirren",
+   "l": "İskoçya Premiership",
+   "t": "18:00",
+   "p": "ÇŞ 1-2",
+   "o": "1,15",
+   "pr": 68
+  },
+  "3407265": {
+   "m": "Bolton – Burnley",
+   "l": "İngiltere Championship",
+   "t": "15:30",
+   "p": "ÇŞ 1-2",
+   "o": "1,13",
+   "pr": 68
+  },
+  "3407268": {
+   "m": "Sheffield Utd – Middlesbrough",
+   "l": "İngiltere Championship",
+   "t": "15:30",
+   "p": "ÇŞ 1-2",
+   "o": "1,15",
+   "pr": 68
+  },
+  "3407167": {
+   "m": "St. Johnstone – Aberdeen",
+   "l": "İskoçya Premiership",
+   "t": "18:00",
+   "p": "3,5 Alt",
+   "o": "1,26",
+   "pr": 66
+  },
+  "3407164": {
+   "m": "Falkirk – Dundee Utd",
+   "l": "İskoçya Premiership",
+   "t": "18:00",
+   "p": "ÇŞ 1-2",
+   "o": "1,13",
+   "pr": 66
+  },
+  "3407274": {
+   "m": "Preston – Derby County",
+   "l": "İngiltere Championship",
+   "t": "18:00",
+   "p": "ÇŞ 1-2",
+   "o": "1,17",
+   "pr": 66
   }
  }
 }

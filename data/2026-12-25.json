@@ -4,7 +4,7 @@
  "attempt": 2,
  "oddsAt": "25 Ara 05.21 (Nesine)",
  "note": "Merdivenin 1. basamağı (2. deneme). Bugün tek kupon var kral; kalan maçlar güven ya da MBS kuralına takıldı. Basket: Minnesota dış piyasada da favori (yaklaşık -5,5); Edwards sakat, Oklahoma'da da birden çok eksik yazılıyor. En güvenilir kupon %52,6; art arda 5 basamak ≈ %4,0. Bugün 5 yerine 1 kupon var: kalan maçlar güven ya da MBS kuralına takıldı. Kaybetmeyi göze alabileceğin kadarıyla oyna kral.",
- "status": "pending",
+ "status": "skipped",
  "coupons": [
   {
    "conf": 52.6,
@@ -111,8 +111,8 @@
      "pm": 74.2,
      "pr": 73,
      "px": null,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 0-0, MS 1-2",
      "src": [
       "Nesine bülteni (25 Ara 05.21)",
       "iddaa·lab: bu maç yok",
@@ -238,8 +238,8 @@
      "pm": 76,
      "pr": 72,
      "px": null,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 0-0, MS 0-0",
      "src": [
       "Nesine bülteni (25 Ara 05.21)",
       "iddaa·lab: bu maç yok",
@@ -271,7 +271,7 @@
    "name": "Kupon 1",
    "note": "",
    "odd": "1,16",
-   "status": "pending"
+   "status": "won"
   },
   {
    "conf": 63,
