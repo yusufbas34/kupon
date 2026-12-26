@@ -1,4 +1,4 @@
-# 2026-12-26 taslak · oranlar 26 Ara 14.05 (Nesine)
+# 2026-12-26 taslak · oranlar 26 Ara 14.23 (Nesine)
 Seçili liglerde 29 futbol maçı var (bültende 220); 29 aday; güven yüzünden 0, MBS yüzünden 0 maç elendi.
 En güvenilir kupon %64,0; art arda 5 basamak ≈ %10,7.
 
@@ -8,17 +8,17 @@ En güvenilir kupon %64,0; art arda 5 basamak ≈ %10,7.
 3407168 | 18:00 Dundee – St. Mirren | İskoçya Premiership | 1,5 Üst 1,11 | piyasa 75.1 model 75.1 geçmiş 80.1 · Avrupa piyasası 74.7 → %75 (başa baş %90,1) | alt: -
   birleşik: gol 3,0 (1,5Ü %80, 2,5Ü %58, 3,5Ü %35) | korner 10,5 (7,5Ü %80, 8,5Ü %70, 9,5Ü %59, 10,5Ü %48) | sari 3,5 (3,5Ü %45, 4,5Ü %27)
 
-## 1,5 Üst Kuponu 2 · oran 1,18 · güven %57.8 · risk: pas (başa baş için güven %84,7 gerekir)
+## 1,5 Üst Kuponu 2 · oran 1,21 · güven %56.2 · risk: pas (başa baş için güven %82,6 gerekir)
 3407044 | 22:45 RAAL La Louviere – SK Beveren | Belçika Pro Lig | 1,5 Üst 1,10 | piyasa 75.7 model 75.2 geçmiş 78.7 · Avrupa piyasası 76.0 → %75 (başa baş %90,9) | alt: -
   birleşik: gol 2,9 (1,5Ü %79, 2,5Ü %56, 3,5Ü %33)
-3407167 | 18:00 St. Johnstone – Aberdeen | İskoçya Premiership | 1,5 Üst 1,07 | piyasa 77.8 model 76.4 geçmiş 79.6 · Avrupa piyasası 77.5 → %77 (başa baş %93,5) | alt: -
-  birleşik: gol 3,0 (1,5Ü %80, 2,5Ü %57, 3,5Ü %35) | korner 11,6 (7,5Ü %87, 8,5Ü %79, 9,5Ü %69, 10,5Ü %59) | sari 3,2 (3,5Ü %41, 4,5Ü %23)
+3407303 | 15:30 Aston Villa – Leeds Utd | İngiltere Premier Lig | 1,5 Üst 1,10 | piyasa 76.0 model 75.3 geçmiş 78.2 · Football Analytics 75.5 · Avrupa piyasası 76.0 → %75 (başa baş %90,9) | alt: -
+  birleşik: gol 2,9 (1,5Ü %78, 2,5Ü %55, 3,5Ü %33) | korner 9,2 (7,5Ü %67, 8,5Ü %55, 9,5Ü %43, 10,5Ü %32) | sari 3,7 (3,5Ü %51, 4,5Ü %31)
 
 ## Korner Kuponu 1 · oran 1,23 · güven %64.0 · risk: pas (başa baş için güven %81,3 gerekir)
 3407306 | 18:00 Tottenham – Bournemouth | İngiltere Premier Lig | Korner 13,5 Alt 1,14 | piyasa 79.1 model - geçmiş 83.6 · Avrupa piyasası 79.1 → %78 (başa baş %87,7) | alt: Korner 14,5 Alt 1,07 (Nesine yok) (%83); Korner 7,5 Üst 1,14 (Nesine yok) (%77); Korner 12,5 Alt 1,14 (%70) | ⚠ Nesine'de yok, dış oran
   birleşik: gol 2,9 (1,5Ü %79, 2,5Ü %56, 3,5Ü %34) | korner 10,1 (7,5Ü %77, 8,5Ü %66, 9,5Ü %54, 10,5Ü %43) | sari 3,9 (3,5Ü %54, 4,5Ü %34)
-3407303 | 15:30 Aston Villa – Leeds Utd | İngiltere Premier Lig | Korner 13,5 Alt 1,08 | piyasa 83.8 model - geçmiş 89.9 · Avrupa piyasası 83.8 → %82 (başa baş %92,6) | alt: Korner 12,5 Alt 1,16 (Nesine yok) (%76); Korner 6,5 Üst 1,10 (Nesine yok) (%80); Korner 7,5 Üst 1,11 (%70) | ⚠ Nesine'de yok, dış oran
-  birleşik: gol 2,9 (1,5Ü %78, 2,5Ü %55, 3,5Ü %33) | korner 9,2 (7,5Ü %67, 8,5Ü %55, 9,5Ü %43, 10,5Ü %32) | sari 3,7 (3,5Ü %51, 4,5Ü %31)
+3407305 | 18:00 Fulham – Brighton | İngiltere Premier Lig | Korner 13,5 Alt 1,08 | piyasa 83.3 model - geçmiş 85.7 · Avrupa piyasası 83.3 → %82 (başa baş %92,6) | alt: Korner 6,5 Üst 1,09 (Nesine yok) (%81); Korner 12,5 Alt 1,18 (Nesine yok) (%75); Korner 7,5 Üst 1,12 (%70) | ⚠ Nesine'de yok, dış oran
+  birleşik: gol 2,7 (1,5Ü %74, 2,5Ü %50, 3,5Ü %28) | korner 9,8 (7,5Ü %74, 8,5Ü %63, 9,5Ü %51, 10,5Ü %40) | sari 3,8 (3,5Ü %52, 4,5Ü %32)
 
 ## Korner Kuponu 2 · oran 1,30 · güven %61.6 · risk: pas (başa baş için güven %76,9 gerekir)
 3407307 | 20:30 Hull City – Liverpool | İngiltere Premier Lig | Korner 7,5 Üst 1,12 | piyasa 81.0 model - geçmiş 79.2 · Avrupa piyasası 81.0 → %80 (başa baş %89,3) | alt: Korner 13,5 Alt 1,19 (Nesine yok) (%75); Korner 14,5 Alt 1,10 (Nesine yok) (%81); Korner 8,5 Üst 1,11 (%71) | ⚠ Nesine'de yok, dış oran
@@ -26,10 +26,10 @@ En güvenilir kupon %64,0; art arda 5 basamak ≈ %10,7.
 3407304 | 23:00 Newcastle Utd – Man. City | İngiltere Premier Lig | Korner 7,5 Üst 1,16 | piyasa 78.0 model - geçmiş - · Avrupa piyasası 78.0 → %77 (başa baş %86,2) | alt: Korner 6,5 Üst 1,06 (Nesine yok) (%84); Korner 13,5 Alt 1,12 (Nesine yok) (%78); Korner 12,5 Alt 1,11 (%71) | ⚠ korner geçmişi yok, yalnızca piyasa, Nesine'de yok, dış oran
   birleşik: gol 3,0 (1,5Ü %80, 2,5Ü %58, 3,5Ü %36)
 
-## Maç Sonucu Kuponu 1 · oran 1,16 · güven %59.2 · risk: pas (başa baş için güven %86,2 gerekir)
+## Maç Sonucu Kuponu 1 · oran 1,14 · güven %60.0 · risk: pas (başa baş için güven %87,7 gerekir)
 3407046 | 22:45 Standard Liege – U. S. Gilloise | Belçika Pro Lig | ÇŞ 1-2 1,06 | piyasa 78.8 model 85.3 geçmiş 75.9 · Avrupa piyasası 78.5 → %79 (başa baş %94,3) | alt: ÇŞ X-2 1,11 (Nesine yok) (%80)
   birleşik: gol 2,7 (1,5Ü %76, 2,5Ü %51, 3,5Ü %29)
-3407302 | 18:00 Everton – Sunderland | İngiltere Premier Lig | ÇŞ 1-X 1,09 | piyasa 77.1 model 75.6 geçmiş 72.9 · Football Analytics 76.0 · Avrupa piyasası 77.7 → %75 (başa baş %91,7) | alt: -
+3407302 | 18:00 Everton – Sunderland | İngiltere Premier Lig | ÇŞ 1-X 1,08 | piyasa 77.4 model 75.6 geçmiş 72.9 · Football Analytics 76.0 · Avrupa piyasası 77.7 → %76 (başa baş %92,6) | alt: -
   birleşik: gol 2,8 (1,5Ü %76, 2,5Ü %52, 3,5Ü %30) | korner 9,6 (7,5Ü %72, 8,5Ü %60, 9,5Ü %48, 10,5Ü %37) | sari 3,6 (3,5Ü %50, 4,5Ü %30)
 
 ## Maç Sonucu Kuponu 2 · oran 1,13 · güven %57.8 · risk: pas (başa baş için güven %88,5 gerekir)
@@ -41,38 +41,58 @@ En güvenilir kupon %64,0; art arda 5 basamak ≈ %10,7.
 ## Basket Kuponu · oran 1,08 · güven %72 · risk: pas (başa baş için güven %92,6 gerekir)
 3410164 | 06:30 LA Clippers – Memphis | NBA | MS 2 (Memphis kazanır) 1,08 | piyasa 74.0 model - geçmiş 67.7 → %72 (başa baş %92,6) | alt: -
 
+## Genel Kupon · oran 22,40 · güven %6.2 · risk: en çok kasanın %0,5'i
+3407166 | 20:45 Kilmarnock – Rangers | İskoçya Premiership | 4,5 Alt 1,13 | piyasa 73.7 model 75.6 geçmiş 81.2 · Avrupa piyasası 73.9 → %74 (başa baş %88,5) | alt: Dep 3,5 Alt 1,11 (%78); İY 0,5 Üst 1,07 (%76); Ev 1,5 Alt 1,09 (%71) | ⚠ güven %75 altında
+  birleşik: gol 3,0 (1,5Ü %80, 2,5Ü %58, 3,5Ü %36) | korner 11,0 (7,5Ü %83, 8,5Ü %75, 9,5Ü %64, 10,5Ü %53) | sari 4,0 (3,5Ü %56, 4,5Ü %36)
+3407043 | 15:30 Club Brugge – Charleroi | Belçika Pro Lig | MS X 5,11 | piyasa 16.3 model 57.3 geçmiş 24.6 · Avrupa piyasası 16.7 → %28 (başa baş %19,6) | alt: Ev 3,5 Alt 1,16 (%78); İY 2,5 Alt 1,09 (%79); 4,5 Alt 1,21 (%73) | ⚠ güven %75 altında, piyasa-model farkı 41
+  birleşik: gol 2,9 (1,5Ü %79, 2,5Ü %56, 3,5Ü %34)
+3407276 | 18:00 Wolverhampton – Swansea City | İngiltere Championship | MS X 3,88 | piyasa 21.5 model 54.7 geçmiş 24.8 · Football Analytics 23.4 · Avrupa piyasası 21.9 → %30 (başa baş %25,8) | alt: Ev 2,5 Alt 1,28 (%69); Korner 12,5 Alt 1,14 (%69); İY Korner 3,5 Üst 1,17 (%68) | ⚠ güven %75 altında, piyasa-model farkı 33
+  birleşik: gol 2,7 (1,5Ü %76, 2,5Ü %51, 3,5Ü %29)
+
 ## Yedek: 1,5 Üst (yalnızca bu türün kuponuna girer)
+3407167 | 18:00 St. Johnstone – Aberdeen | İskoçya Premiership | 1,5 Üst 1,07 | piyasa 77.9 model 76.4 geçmiş 79.6 · Avrupa piyasası 77.5 → %77 (başa baş %93,5) | alt: -
+  birleşik: gol 3,0 (1,5Ü %80, 2,5Ü %57, 3,5Ü %35) | korner 11,6 (7,5Ü %87, 8,5Ü %79, 9,5Ü %69, 10,5Ü %59) | sari 3,2 (3,5Ü %41, 4,5Ü %23)
 3407270 | 18:00 QPR – Bristol City | İngiltere Championship | 1,5 Üst 1,06 | piyasa 78.4 model 74.4 geçmiş 72.9 · Football Analytics 76.0 · Avrupa piyasası 78.5 → %76 (başa baş %94,3) | alt: -
   birleşik: gol 2,6 (1,5Ü %73, 2,5Ü %48, 3,5Ü %26)
 3407166 | 20:45 Kilmarnock – Rangers | İskoçya Premiership | 1,5 Üst 1,12 | piyasa 83.3 model 84.6 geçmiş 80.4 · Avrupa piyasası 83.3 → %82 (başa baş %89,3) | alt: - | ⚠ Nesine'de yok, dış oran
   birleşik: gol 3,0 (1,5Ü %80, 2,5Ü %58, 3,5Ü %36) | korner 11,0 (7,5Ü %83, 8,5Ü %75, 9,5Ü %64, 10,5Ü %53) | sari 4,0 (3,5Ü %56, 4,5Ü %36)
 3407164 | 18:00 Falkirk – Dundee Utd | İskoçya Premiership | 1,5 Üst 1,14 | piyasa 81.8 model 81.1 geçmiş 79.2 · Avrupa piyasası 81.8 → %80 (başa baş %87,7) | alt: - | ⚠ Nesine'de yok, dış oran
   birleşik: gol 2,9 (1,5Ü %79, 2,5Ü %56, 3,5Ü %34) | korner 11,9 (7,5Ü %89, 8,5Ü %81, 9,5Ü %73, 10,5Ü %62) | sari 3,4 (3,5Ü %44, 4,5Ü %26)
-3407268 | 15:30 Sheffield Utd – Middlesbrough | İngiltere Championship | 1,5 Üst 1,12 | piyasa 74.1 model 74.3 geçmiş 74.8 · Football Analytics 79.4 · Avrupa piyasası 74.9 → %74 (başa baş %89,3) | alt: - | ⚠ güven %75 altında
-  birleşik: gol 2,7 (1,5Ü %75, 2,5Ü %50, 3,5Ü %28)
 
 ## Yedek: Korner (yalnızca bu türün kuponuna girer)
-3407305 | 18:00 Fulham – Brighton | İngiltere Premier Lig | Korner 13,5 Alt 1,08 | piyasa 83.3 model - geçmiş 85.7 · Avrupa piyasası 83.3 → %82 (başa baş %92,6) | alt: Korner 6,5 Üst 1,09 (Nesine yok) (%81); Korner 12,5 Alt 1,18 (Nesine yok) (%75); Korner 7,5 Üst 1,12 (%70) | ⚠ Nesine'de yok, dış oran
-  birleşik: gol 2,7 (1,5Ü %74, 2,5Ü %50, 3,5Ü %28) | korner 9,8 (7,5Ü %74, 8,5Ü %63, 9,5Ü %51, 10,5Ü %40) | sari 3,8 (3,5Ü %52, 4,5Ü %32)
 3407165 | 18:00 Celtic – Motherwell | İskoçya Premiership | Korner 8,5 Üst 1,17 | piyasa 76.6 model - geçmiş 78.2 · Avrupa piyasası 76.6 → %75 (başa baş %85,5) | alt: Korner 14,5 Alt 1,15 (Nesine yok) (%76); Korner 7,5 Üst 1,08 (Nesine yok) (%80); Korner 15,5 Alt 1,08 (Nesine yok) (%80) | ⚠ Nesine'de yok, dış oran
   birleşik: gol 3,1 (1,5Ü %82, 2,5Ü %61, 3,5Ü %39) | korner 11,5 (7,5Ü %86, 8,5Ü %78, 9,5Ü %69, 10,5Ü %58) | sari 3,0 (3,5Ü %35, 4,5Ü %18)
+3407167 | 18:00 St. Johnstone – Aberdeen | İskoçya Premiership | Korner 7,5 Üst 1,11 | piyasa 80.0 model - geçmiş 86.6 · Avrupa piyasası 80.0 → %79 (başa baş %90,1) | alt: Korner 14,5 Alt 1,11 (Nesine yok) (%78); Korner 8,5 Üst 1,25 (Nesine yok) (%70); Korner 13,5 Alt 1,17 (Nesine yok) (%74) | ⚠ Nesine'de yok, dış oran
+  birleşik: gol 3,0 (1,5Ü %80, 2,5Ü %57, 3,5Ü %35) | korner 11,6 (7,5Ü %87, 8,5Ü %79, 9,5Ü %69, 10,5Ü %59) | sari 3,2 (3,5Ü %41, 4,5Ü %23)
 3407166 | 20:45 Kilmarnock – Rangers | İskoçya Premiership | Korner 7,5 Üst 1,10 | piyasa 80.8 model - geçmiş 83.5 · Avrupa piyasası 80.8 → %79 (başa baş %90,9) | alt: Korner 14,5 Alt 1,10 (Nesine yok) (%78); Korner 13,5 Alt 1,20 (Nesine yok) (%73); Korner 8,5 Üst 1,23 (Nesine yok) (%71) | ⚠ Nesine'de yok, dış oran
   birleşik: gol 3,0 (1,5Ü %80, 2,5Ü %58, 3,5Ü %36) | korner 11,0 (7,5Ü %83, 8,5Ü %75, 9,5Ü %64, 10,5Ü %53) | sari 4,0 (3,5Ü %56, 4,5Ü %36)
 3407164 | 18:00 Falkirk – Dundee Utd | İskoçya Premiership | Korner 15,5 Alt 1,07 | piyasa 82.2 model - geçmiş 83.1 · Avrupa piyasası 82.2 → %81 (başa baş %93,5) | alt: Korner 14,5 Alt 1,12 (Nesine yok) (%77); Korner 7,5 Üst 1,09 (Nesine yok) (%79); Korner 8,5 Üst 1,18 (Nesine yok) (%74) | ⚠ Nesine'de yok, dış oran
   birleşik: gol 2,9 (1,5Ü %79, 2,5Ü %56, 3,5Ü %34) | korner 11,9 (7,5Ü %89, 8,5Ü %81, 9,5Ü %73, 10,5Ü %62) | sari 3,4 (3,5Ü %44, 4,5Ü %26)
 
 ## Yedek: Maç Sonucu (yalnızca bu türün kuponuna girer)
-3407305 | 18:00 Fulham – Brighton | İngiltere Premier Lig | ÇŞ X-2 1,07 | piyasa 78.2 model 73.7 geçmiş 68.9 · Football Analytics 77.1 · Avrupa piyasası 78.1 → %75 (başa baş %93,5) | alt: ÇŞ 1-2 1,13 (%71)
-  birleşik: gol 2,7 (1,5Ü %74, 2,5Ü %50, 3,5Ü %28) | korner 9,8 (7,5Ü %74, 8,5Ü %63, 9,5Ü %51, 10,5Ü %40) | sari 3,8 (3,5Ü %52, 4,5Ü %32)
 3407166 | 20:45 Kilmarnock – Rangers | İskoçya Premiership | ÇŞ 1-2 1,12 | piyasa 83.0 model 80.7 geçmiş 79.0 · Avrupa piyasası 83.0 → %81 (başa baş %89,3) | alt: - | ⚠ Nesine'de yok, dış oran
   birleşik: gol 3,0 (1,5Ü %80, 2,5Ü %58, 3,5Ü %36) | korner 11,0 (7,5Ü %83, 8,5Ü %75, 9,5Ü %64, 10,5Ü %53) | sari 4,0 (3,5Ü %56, 4,5Ü %36)
 3407276 | 18:00 Wolverhampton – Swansea City | İngiltere Championship | ÇŞ 1-X 1,13 | piyasa 82.7 model 78.5 geçmiş 73.8 · Football Analytics 76.8 · Avrupa piyasası 82.7 → %79 (başa baş %88,5) | alt: - | ⚠ Nesine'de yok, dış oran
   birleşik: gol 2,7 (1,5Ü %76, 2,5Ü %51, 3,5Ü %29)
 3407270 | 18:00 QPR – Bristol City | İngiltere Championship | ÇŞ 1-X 1,16 | piyasa 80.8 model 71.0 geçmiş 75.2 · Football Analytics 74.1 · Avrupa piyasası 80.8 → %75 (başa baş %86,2) | alt: - | ⚠ Nesine'de yok, dış oran, piyasa-model farkı 10
   birleşik: gol 2,6 (1,5Ü %73, 2,5Ü %48, 3,5Ü %26)
+3407271 | 18:00 Lincoln City – W. Bromwich | İngiltere Championship | ÇŞ X-2 1,11 | piyasa 75.9 model 72.3 geçmiş 73.5 · Football Analytics 77.0 · Avrupa piyasası 76.0 → %74 (başa baş %90,1) | alt: - | ⚠ güven %75 altında
+  birleşik: gol 2,6 (1,5Ü %74, 2,5Ü %49, 3,5Ü %27)
+
+## Yedek: Genel Kupon (yalnızca bu türün kuponuna girer)
+3407164 | 18:00 Falkirk – Dundee Utd | İskoçya Premiership | Dep 2,5 Alt 1,08 | piyasa 77.0 model 82.2 geçmiş 86.2 · Avrupa piyasası 75.4 → %79 (başa baş %92,6) | alt: 4,5 Alt 1,09 (%78); Ev 2,5 Alt 1,08 (%76); İY 0,5 Üst 1,11 (%74)
+  birleşik: gol 2,9 (1,5Ü %79, 2,5Ü %56, 3,5Ü %34) | korner 11,9 (7,5Ü %89, 8,5Ü %81, 9,5Ü %73, 10,5Ü %62) | sari 3,4 (3,5Ü %44, 4,5Ü %26)
+3407165 | 18:00 Celtic – Motherwell | İskoçya Premiership | İY 2,5 Alt 1,12 | piyasa 74.1 model 81.0 geçmiş 82.9 · Avrupa piyasası 73.6 → %77 (başa baş %89,3) | alt: Ev 3,5 Alt 1,29 (%72); 4,5 Alt 1,27 (%70); Dep 1,5 Alt 1,06 (%74)
+  birleşik: gol 3,1 (1,5Ü %82, 2,5Ü %61, 3,5Ü %39) | korner 11,5 (7,5Ü %86, 8,5Ü %78, 9,5Ü %69, 10,5Ü %58) | sari 3,0 (3,5Ü %35, 4,5Ü %18)
+3407271 | 18:00 Lincoln City – W. Bromwich | İngiltere Championship | 3,5 Alt 1,09 | piyasa 76.6 model 76.6 geçmiş 72.9 · Football Analytics 79.0 · Avrupa piyasası 77.6 → %76 (başa baş %91,7) | alt: Korner 12,5 Alt 1,11 (%72); ÇŞ X-2 1,11 (%74); Dep 0,5 Üst 1,10 (%73)
+  birleşik: gol 2,6 (1,5Ü %74, 2,5Ü %49, 3,5Ü %27)
+3407272 | 18:00 Charlton – Southampton | İngiltere Championship | Dep 2,5 Alt 1,17 | piyasa 71.4 model 78.7 geçmiş 82.6 · Football Analytics 73.4 · Avrupa piyasası 73.7 → %75 (başa baş %85,5) | alt: Korner 8,5 Üst 1,11 (%72); İY Korner 6,5 Alt 1,16 (%68); ÇŞ X-2 1,11 (%74)
+  birleşik: gol 2,6 (1,5Ü %73, 2,5Ü %48, 3,5Ü %27)
+3407268 | 15:30 Sheffield Utd – Middlesbrough | İngiltere Championship | Korner 12,5 Alt 1,10 | piyasa 73.5 model - geçmiş - → %72 (başa baş %90,9) | alt: Dep 0,5 Üst 1,07 (%75); 1,5 Üst 1,11 (%74); 3,5 Alt 1,18 (%70) | ⚠ korner geçmişi yok, yalnızca piyasa, güven %75 altında, model yok
+  birleşik: gol 2,7 (1,5Ü %75, 2,5Ü %50, 3,5Ü %28)
 
 ## Bu sabahki kaynaklar
-Geldi: nesine_skor (0), nesine_bulten (480), iddaa_lab (171), arsiv (941), iddaa_gecmis (29), football_analytics (19), odds_api (37), sportmonks (495), openligadb (144), sportmonks_oran (12)
+Geldi: nesine_skor (0), nesine_bulten (487), iddaa_lab (171), arsiv (941), iddaa_gecmis (29), football_analytics (19), odds_api (37), sportmonks (495), openligadb (144), sportmonks_oran (12)
 Gelmedi: clubelo (URLError), api_football (anahtar geçersiz)
 Yoklanan açık kaynaklar: OpenLigaDB yanıt verdi, TheSportsDB yanıt verdi. Tüm liste ve nedenleri: data/kaynak_listesi.json
 
@@ -106,6 +126,10 @@ Birleşik istatistiği olan maç: 29/29
 3410164 | LA Clippers – Memphis | tablo (30 takım): 28. (6-23) / 5. (21-11) | son maç 2026-12-24, son 14 günde 6 maç / son maç 2026-12-24, son 14 günde 7 maç
 3407307 | Hull City – Liverpool | tablo (20 takım): 9. (16 maç, 6G 6B 4M, 22-16) / 4. (16 maç, 8G 5B 3M, 23-16) | son maç 2026-12-19, son 14 günde 2 maç / son maç 2026-12-19, son 14 günde 3 maç
 3407304 | Newcastle Utd – Man. City | tablo (20 takım): 8. (16 maç, 7G 4B 5M, 25-21) / 2. (16 maç, 9G 4B 3M, 32-21) | son maç 2026-12-19, son 14 günde 2 maç / son maç 2026-12-19, son 14 günde 3 maç
+3407305 | Fulham – Brighton | tablo (20 takım): 17. (16 maç, 2G 7B 7M, 15-23) / 3. (16 maç, 9G 3B 4M, 32-11) | son maç 2026-12-19, son 14 günde 2 maç / son maç 2026-12-20, son 14 günde 3 maç
+3407166 | Kilmarnock – Rangers | tablo (12 takım): 12. (19 maç, 5G 3B 11M, 24-38) / 1. (18 maç, 14G 3B 1M, 37-15) | son maç 2026-12-19, son 14 günde 2 maç / son maç 2026-12-20, son 14 günde 2 maç
+3407043 | Club Brugge – Charleroi | tablo (18 takım): 2. (15 maç, 11G 2B 2M, 37-16) / 5. (15 maç, 9G 2B 4M, 30-21) | son maç 2026-12-20, son 14 günde 2 maç / son maç 2026-12-19, son 14 günde 2 maç
+3407276 | Wolverhampton – Swansea City | tablo (24 takım): 2. (22 maç, 12G 6B 4M, 38-24) / 7. (22 maç, 10G 5B 7M, 35-28) | son maç 2026-12-19, son 14 günde 2 maç / son maç 2026-12-19, son 14 günde 2 maç
 
 ## Son maçlar (İ iç saha, D deplasman, sonda lig kısaltması; skor takımın gözünden)
 ### 3407044 RAAL La Louviere – SK Beveren
@@ -114,6 +138,7 @@ RAAL La Louviere: 12-19 D Lommel SK 3-3 PL · 12-12 İ Antwerp 2-2 PL · 12-05 �
 SK Beveren: 12-19 İ Mechelen 1-1 PL · 12-12 İ Cercle Brugge 3-0 PL · 12-04 D Club Brugge 2-1 BVB · 11-28 D Charleroi 0-0 PL · 11-22 İ KAA Gent 1-0 PL · 11-06 D Standard Liege 0-3 PL · 10-31 İ Union Saint Gilloise 1-2 PL · 10-24 D Westerlo 4-4 PL · 10-16 İ Habay-la-Neuve 3-0 BVB · 10-09 İ Lommel SK 1-3 PL
 Aralarında: 01-12 D SK Beveren 0-0 CPL · 10-18 İ SK Beveren 2-0 CPL
 ### 3407303 Aston Villa – Leeds Utd
+1,5 Üst: Aston Villa 17/20 (evinde 8/9), Leeds Utd 15/20 (deplasmanda 8/11), aralarında 2/2
 Korner 13,5 Alt: Aston Villa 14/16, Leeds Utd 16/16 maçta tutardı
 Aston Villa korner (kendi-rakip): 12-21 D Chelsea 0-8 (İY 0-5) · 12-13 D Coventry City 6-4 (İY 4-3) · 12-05 İ Crystal Palace 12-0 (İY 4-0) · 12-02 İ Everton 9-6 (İY 4-3) · 11-28 D Ipswich Town 7-4 (İY 3-2) · 11-21 İ Sunderland 7-2 (İY 5-0) · 11-08 D Manchester United 1-8 (İY 1-4) · 10-31 İ Fulham 7-7 (İY 5-2) · 10-24 İ Manchester City 4-7 (İY 3-5) · 10-17 D Newcastle Utd 5-4 (İY 3-2)
 Leeds Utd korner (kendi-rakip): 12-19 İ Fulham 5-1 (İY 1-1) · 12-12 D Liverpool 3-9 (İY 1-4) · 12-05 İ Ipswich Town 3-2 (İY 3-0) · 12-02 D Manchester City 5-5 (İY 1-1) · 11-28 İ Coventry City 9-3 (İY 7-1) · 11-21 D Chelsea 2-3 (İY 1-0) · 11-07 İ Tottenham 6-4 (İY 1-2) · 10-31 D Bournemouth 4-4 (İY 1-2) · 10-25 D Sunderland 5-4 (İY 1-1) · 10-18 İ Manchester United 2-3 (İY 0-1)
@@ -181,3 +206,25 @@ Man. City korner (kendi-rakip):
 Newcastle Utd: 12-19 D Brentford 4-1 PL · 12-12 D Ipswich Town 3-0 PL · 12-06 İ Sunderland 0-1 PL · 12-02 İ Manchester United 2-1 PL · 11-29 D Brighton 1-0 PL · 11-21 İ Arsenal 2-2 PL · 11-07 D Fulham 1-1 PL · 11-02 İ Everton 0-1 PL · 10-29 D Everton 1-3 İLK · 10-25 D Crystal Palace 2-0 PL
 Man. City: 12-19 İ Hull City 2-1 PL · 12-15 İ Bradford 5-0 İLK · 12-12 İ Chelsea 3-3 PL · 12-08 D Barcelona 1-2 UŞL · 12-05 D Brentford 1-1 PL · 12-02 İ Leeds United 2-0 PL · 11-29 D Arsenal 2-2 PL · 11-24 İ Napoli 2-2 UŞL · 11-21 İ Fulham 1-1 PL · 11-07 D Nottingham Forest 1-3 PL
 Aralarında: 03-07 İ Manchester City 1-3 FK · 02-21 D Manchester City 1-2 PL · 02-04 D Manchester City 1-3 İLK · 01-13 İ Manchester City 0-2 İLK · 11-22 İ Manchester City 2-1 PL
+### 3407305 Fulham – Brighton
+Korner 13,5 Alt: Fulham 12/16, Brighton 17/17 maçta tutardı
+Fulham korner (kendi-rakip): 12-19 D Leeds Utd 1-5 (İY 1-1) · 12-12 İ Brentford 8-2 (İY 3-0) · 12-06 D Everton 5-11 (İY 0-7) · 12-03 D Tottenham 1-5 (İY 1-2) · 11-29 İ Bournemouth 3-2 (İY 0-1) · 11-21 D Manchester City 6-8 (İY 2-5) · 11-07 İ Newcastle Utd 3-3 (İY 2-3) · 10-31 D Aston Villa 7-7 (İY 2-5) · 10-24 D Coventry City 6-4 (İY 2-1) · 10-17 İ Hull City 10-2 (İY 7-1)
+Brighton korner (kendi-rakip): 12-20 İ Ipswich Town 12-1 (İY 6-0) · 12-17 D Panathinaikos 6-6 · 12-13 İ Everton 1-6 (İY 1-1) · 12-05 D Nottingham Forest 4-5 (İY 1-2) · 12-02 D Bournemouth 7-1 (İY 2-0) · 11-29 İ Newcastle Utd 3-5 (İY 1-1) · 11-22 D Hull City 4-3 (İY 3-1) · 11-08 İ Brentford 7-3 (İY 3-1) · 10-31 D Manchester City 2-8 (İY 1-3) · 10-25 D Liverpool 2-4 (İY 0-1)
+Fulham: 12-19 D Leeds United 0-3 PL · 12-12 İ Brentford 0-2 PL · 12-06 D Everton 2-2 PL · 12-03 D Tottenham 1-1 PL · 11-29 İ Bournemouth 1-2 PL · 11-21 D Manchester City 1-1 PL · 11-07 İ Newcastle United 1-1 PL · 10-31 D Aston Villa 1-1 PL · 10-28 İ Crystal Palace 0-1 İLK · 10-24 D Coventry 1-0 PL
+Brighton: 12-20 İ Ipswich Town 4-0 PL · 12-17 D Panathinaikos 1-1 UAK · 12-13 İ Everton 2-1 PL · 12-10 İ Monaco 2-2 UAK · 12-05 D Nottingham Forest 0-0 PL · 12-02 D Bournemouth 0-0 PL · 11-29 İ Newcastle United 0-1 PL · 11-26 İ CS Universitatea Craiova 4-0 UAK · 11-22 D Hull City 0-2 PL · 11-08 İ Brentford 2-0 PL
+Aralarında: 01-24 İ Brighton 2-1 PL · 08-16 D Brighton 1-1 PL · 03-08 D Brighton 1-2 PL · 12-05 İ Brighton 3-1 PL
+### 3407166 Kilmarnock – Rangers
+4,5 Alt: Kilmarnock 15/20 (evinde 7/11), Rangers 18/20 (deplasmanda 10/10), aralarında 3/6
+Kilmarnock: 12-19 D Dundee Utd 0-1 PL · 12-12 İ Dundee 3-1 PL · 12-05 D Motherwell 1-0 PL · 12-02 İ Hibernian 1-2 PL · 11-28 D St Mirren 4-1 PL · 11-21 İ Aberdeen 2-4 PL · 11-08 D Celtic 0-1 PL · 10-31 İ St Johnstone 2-2 PL · 10-28 D Dundee 1-3 PL · 10-24 D Falkirk 0-3 PL
+Rangers: 12-20 İ Hearts 4-1 PL · 12-13 D Hibernian 3-1 LK · 12-07 D Hibernian 2-1 PL · 12-02 İ Dundee Utd 3-0 PL · 11-28 İ Falkirk 2-1 PL · 11-24 İ Aberdeen 3-2 PL · 11-21 D Motherwell 2-1 PL · 11-07 D St Mirren 2-0 PL · 10-31 İ Aberdeen 1-0 LK · 10-28 D Hearts 2-2 PL
+Aralarında: 10-10 D Rangers 1-3 PL · 02-04 D Rangers 1-5 PL · 12-06 İ Rangers 0-3 PL · 10-26 D Rangers 1-3 PL · 02-26 İ Rangers 2-4 PL
+### 3407043 Club Brugge – Charleroi
+MS X: Club Brugge 2/20 (evinde 1/10), Charleroi 3/20 (deplasmanda 1/10), aralarında 1/5
+Club Brugge: 12-20 D Union Saint Gilloise 2-2 PL · 12-13 İ Westerlo 2-1 PL · 12-08 D Napoli 1-2 UŞL · 12-04 İ SK Beveren 1-2 BVB · 11-29 D Standard Liege 1-3 PL · 11-25 İ Liverpool 0-3 UŞL · 11-21 D Mechelen 5-1 PL · 11-08 İ Anderlecht 1-1 PL · 11-04 D PSV 2-1 UŞL · 10-30 D Zulte Waregem 4-2 PL
+Charleroi: 12-19 İ KRC Genk 2-3 PL · 12-13 D Anderlecht 0-3 PL · 12-05 İ St. Truidense 2-1 BVB · 11-28 İ SK Beveren 0-0 PL · 11-21 İ St. Truidense 2-2 PL · 11-07 D Westerlo 5-1 PL · 11-01 İ RAAL La Louviere 5-2 PL · 10-24 D Antwerp 0-3 PL · 10-17 D R AEC Mons 1-0 BVB · 10-11 D Standard Liege 1-0 PL
+Aralarında: 03-01 D Charleroi 2-1 PL · 01-13 D Charleroi 0-2 BVB · 11-22 İ Charleroi 1-0 PL · 03-16 İ Charleroi 4-2 PL · 09-27 D Charleroi 1-1 PL
+### 3407276 Wolverhampton – Swansea City
+MS X: Wolverhampton 5/20 (evinde 2/10), Swansea City 4/20 (deplasmanda 1/10), aralarında 0/0
+Wolverhampton: 12-19 D Norwich City 1-3 ŞAM · 12-12 İ Millwall 1-1 ŞAM · 12-08 D Queens Park Rangers 1-0 ŞAM · 12-05 İ Southampton 4-1 ŞAM · 11-28 D Lincoln City 0-0 ŞAM · 11-24 İ Derby County 3-0 ŞAM · 11-21 İ Charlton 2-1 ŞAM · 11-07 D Wrexham 1-1 ŞAM · 11-04 D Bristol City 2-1 ŞAM · 10-31 İ Cardiff City 3-0 ŞAM
+Swansea City: 12-19 İ Preston 1-1 ŞAM · 12-12 D Charlton 1-1 ŞAM · 12-08 İ Bolton 1-2 ŞAM · 12-05 D Bristol City 4-2 ŞAM · 11-29 İ Cardiff City 3-0 ŞAM · 11-24 D Middlesbrough 1-2 ŞAM · 11-21 İ West Bromwich 2-2 ŞAM · 11-07 D Birmingham 1-2 ŞAM · 11-03 D Portsmouth 1-3 ŞAM · 10-31 İ Blackburn Rovers 4-0 ŞAM
+Aralarında: 
