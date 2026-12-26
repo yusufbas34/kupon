@@ -1,4 +1,4 @@
-# 2026-12-27 taslak · oranlar 27 Ara 01.32 (Nesine)
+# 2026-12-27 taslak · oranlar 27 Ara 01.37 (Nesine)
 Seçili liglerde 9 futbol maçı var (bültende 86); 9 aday; güven yüzünden 0, MBS yüzünden 0 maç elendi.
 En güvenilir kupon %66,4; art arda 5 basamak ≈ %12,9. Şu türlerde 2 kupon çıkmadı, uyan maç az: 1,5 Üst, Maç Sonucu.
 
@@ -26,9 +26,6 @@ En güvenilir kupon %66,4; art arda 5 basamak ≈ %12,9. Şu türlerde 2 kupon �
   birleşik: gol 3,1 (1,5Ü %82, 2,5Ü %60, 3,5Ü %38) | korner 9,8 (7,5Ü %74, 8,5Ü %63, 9,5Ü %51, 10,5Ü %40) | sari 4,3 (3,5Ü %62, 4,5Ü %43)
 3409860 | 15:30 Anderlecht – St. Truidense | Belçika Pro Lig | ÇŞ 1-2 1,10 | piyasa 76.1 model 75.7 geçmiş 75.5 · Avrupa piyasası 75.9 → %75 (başa baş %90,9) | alt: ÇŞ 1-X 1,11 (%72)
   birleşik: gol 2,8 (1,5Ü %77, 2,5Ü %53, 3,5Ü %31)
-
-## Basket Kuponu · oran 1,07 · güven %74 · risk: pas (başa baş için güven %93,5 gerekir)
-3410164 | 06:30 LA Clippers – Memphis | NBA | MS 2 (Memphis kazanır) 1,07 | piyasa 74.9 model - geçmiş - → %74 (başa baş %93,5) | alt: -
 
 ## Genel Kupon · oran 12,48 · güven %5.1 · risk: pas (başa baş için güven %8,0 gerekir)
 g3409995 | 17:00 Coventry – Chelsea | İngiltere Premier Lig | MS 1 4,12 | piyasa 20.3 model 23.4 geçmiş 33.2 · Football Analytics 31.0 · Avrupa piyasası 20.2 → %21 (başa baş %24,3) | alt: Ev 1,5 Üst 2,62 (%33); İY 1,5 Üst 2,00 (%42); 3,5 Üst 2,10 (%40); İY Korner 4,5 Üst 1,59 (%49); Ev Korner 4,5 Üst 1,90 (%41); Korner 10,5 Üst 1,85 (%42); Kaleci kurtarışı: Carl Rushworth 5+ 2,06 (%41); Kaleci kurtarışı: Emiliano Martinez 3+ 1,59 (%53); Kaleci kurtarışı: Emiliano Martinez 4+ 2,49 (%34); Kaleci kurtarışı: Carl Rushworth 6+ 3,07 (%27); Kaleci kurtarışı: Emiliano Martinez 5+ 3,74 (%22); Şut: Caleb Yirenkyi 1+ 1,91 (%44); Şut: Estevao 4+ 1,92 (%44); İsabetli şut: Gustavo Hamer 1+ 1,92 (%44); İsabetli şut: Jack Rudoni 1+ 1,92 (%44); İsabetli şut: Victor Torp 1+ 1,92 (%44); Şut: Joao Pedro 4+ 1,86 (%45); İsabetli şut: Joao Pedro 2+ 1,95 (%43); İsabetli şut: Danny Welbeck 2+ 1,95 (%43); Şut: Gustavo Hamer 2+ 1,97 (%43); Şut: Brandon Thomas-Asante 3+ 1,98 (%42); Şut: Valentin Barco 2+ 1,79 (%47)
@@ -59,17 +56,13 @@ g3409859 | 18:00 KRC Genk – Lommel SK | Belçika Pro Lig | Dep 1,5 Üst 3,06 |
 g3409858 | 20:30 KAA Gent – Antwerp | Belçika Pro Lig | İY 1,5 Üst 2,18 | piyasa 38.2 model 35.9 geçmiş 34.6 · Avrupa piyasası 37.9 → %36 (başa baş %45,9) | alt: 3,5 Üst 2,42 (%31); İY Korner 5,5 Üst 2,37 (%33); Korner 10,5 Üst 2,00 (%39); Korner 9,5 Üst 1,59 (%49)
   birleşik: gol 2,7 (1,5Ü %76, 2,5Ü %51, 3,5Ü %29)
 
-## Yedek: Genel Kupon (yalnızca bu türün kuponuna girer)
-g3407166 | 20:45 Kilmarnock – Rangers | İskoçya Premiership | İY 1,5 Üst 1,83 | piyasa 45.5 model 44.2 geçmiş 39.4 · Avrupa piyasası 45.5 → %43 (başa baş %54,6) | alt: 3,5 Üst 1,89 (%41); İY 2,5 Üst 4,00 (%19); 4,5 Üst 3,17 (%23)
-  birleşik: gol 3,0 (1,5Ü %80, 2,5Ü %58, 3,5Ü %36) | korner 11,0 (7,5Ü %83, 8,5Ü %75, 9,5Ü %64, 10,5Ü %53) | sari 4,0 (3,5Ü %56, 4,5Ü %36)
-
 ## Bu sabahki kaynaklar
 Geldi: nesine_skor (0), nesine_bulten (257), iddaa_lab (163), arsiv (1154), iddaa_gecmis (9), football_analytics (4), odds_api (16), sportmonks (507), openligadb (144), sportmonks_oran (4), canli_oneri (15)
 Gelmedi: clubelo (URLError), api_football (anahtar geçersiz)
 Yoklanan açık kaynaklar: OpenLigaDB yanıt verdi, TheSportsDB yanıt verdi. Tüm liste ve nedenleri: data/kaynak_listesi.json
 
 ## Karne
-Ölçüm: Brier 0,178 (hep ortalama yazsak 0,208; düşük iyi) · kapanışta oranı düşen 3/11, ortalama fark %0,5
+Ölçüm: Brier 0,178 (hep ortalama yazsak 0,208; düşük iyi) · kapanışta oranı düşen 4/11, ortalama fark %0,6
 Seçimler: beklenen %69,9, gerçekte %95 aralık %47–%87
 Piyasa mı model mi (10 seçim, log kaybı düşük iyi): piyasa 0,673, model 0,713 → fark henüz şanstan ayırt edilemiyor
 Pay ayıklama (265 maç): oransal 0,7689, üs 0,7658, shin 0,7651 · üs için karar erken · shin için karar erken
