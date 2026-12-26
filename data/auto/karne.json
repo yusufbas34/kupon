@@ -7,9 +7,9 @@
    "donus": 32.24
   },
   "Basket": {
-   "n": 8,
+   "n": 9,
    "tutan": 4,
-   "beklenen": 5.1,
+   "beklenen": 5.7,
    "donus": 5.03
   }
  },
@@ -21,9 +21,9 @@
    "donus": 87.87
   },
   "Basket": {
-   "n": 8,
+   "n": 9,
    "tutan": 4,
-   "beklenen": 5.1,
+   "beklenen": 5.7,
    "donus": 5.03
   }
  },
@@ -385,9 +385,9 @@
    "donus": 10.7
   },
   "Basket": {
-   "n": 5,
+   "n": 6,
    "tutan": 1,
-   "beklenen": 3.2,
+   "beklenen": 3.8,
    "donus": 1.25
   }
  },
