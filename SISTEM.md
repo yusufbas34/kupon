@@ -12,6 +12,9 @@ GitHub Actions veriyi toplar, kuralları uygular ve taslağı hazırlar; bu kıs
 | `data/auto/oran.json` | Kupondaki seçimlerin ilk ve maç öncesi son oranı (kapanış karşılaştırması için) |
 | `data/auto/sonuc.json` | Biten maçların skorları ve tuttu/yattı sonucu |
 | `data/arsiv/<yıl-ay>.csv` | Bültendeki bütün futbol maçlarının skoru, hakemi, gol dakikaları ve ham istatistikleri (kodlar: `engine/kupon.py` içindeki `IST`). `istatistik.html` bunu gösterir |
+| `data/arsiv/sezon-2627.csv` | Bu sezonun maçları (`engine/sezon.py`): iddaa.com geçmişi, Sportmonks (korner, ilk yarı korneri), OpenLigaDB. `adlar.json` takım adı eşleşmeleri, sonuçlardan öğrenilir |
+| `data/auto/hareket.json` | Seçili liglerdeki bütün gelecek maçların ilk ve son oranı, %7 ve üstü düşenler (`engine/hareket.py`, yarım saatte bir) |
+| `data/kaynak_listesi.json` | Yusuf'un verdiği bütün siteler, durumu ve nedeni. `deneme` adresi olanlar her sabah yoklanır (`data/auto/deneme.json`). Yeni site önerilirse buraya eklenir |
 | `data/auto/kaynaklar.json` | Kaynakların durumu (`kaynaklar.html` gösterir) |
 
 Elle çalıştırma: `gh api -X POST repos/yusufbas34/kupon/actions/workflows/kupon.yml/dispatches -f ref=main -f 'inputs[is]=sabah'` (ya da `sonuc`).
@@ -21,6 +24,8 @@ Sayfalar: `index.html` ajan ofisi (ilk sayfa), `kuponlar.html` kuponlar ve oylar
 
 ## Dış görüşler (`engine/dis_gorus.py`)
 Football Analytics (açık veri, CC BY 4.0) ve The Odds API (GitHub Secrets: `ODDS_API_KEY`). API-Football (`API_FOOTBALL_KEY`) eksik oyuncuları verir; yüzdeye girmez, özette `eksik` satırında durur. Günde bir kez okunur, `data/auto/dis.json` içinde durur. Güveni düşürebilir, yükseltemez.
+Sportmonks (`SPORTMONKS_TOKEN`) planı İngiltere Premier Lig, Bundesliga, İskoçya Premiership ve Danimarka'yı kapsar; gol, takım golü, ilk yarı ve korner oranları The Odds API'nin eksiklerini tamamlar.
+İzin vermeyenler: istatistik.nesine.com (robots.txt), football-data.co.uk (Claude'u adıyla engelliyor). Kullanma.
 
 ## Ligler
 Yalnızca `engine/kupon.py` içindeki `LIG` listesi: Türkiye Süper Lig ve 1. Lig; İngiltere Premier Lig ve Championship; La Liga, Serie A, Bundesliga, 2. Bundesliga, Ligue 1, Ligue 2; Portekiz, Belçika, Hollanda, İskoçya Premiership, Danimarka, İsveç, Suudi Arabistan; Brezilya Serie A, Arjantin, MLS; UEFA'nın üç kupası. Basket: NBA, WNBA, EuroLeague, EuroCup, FIBA kupaları (BCL), Türkiye, İspanya, İtalya, Fransa, Yunanistan, Almanya, ABA, Litvanya, İsrail, Avustralya NBL, Çin CBA, Japonya B.Lig. Brezilya, Arjantin, MLS, WNBA, Litvanya ve İsrail'in Nesine'deki yazılışı henüz görülmedi; uymayan ad `sabah` kaydında "listeye uymayan lig adları" diye çıkar. Uygun maç yoksa o gün kupon olmaz; başka ligden doldurulmaz.
@@ -44,7 +49,13 @@ Ajanlar sırayla, birer kez çalışır; dosyaların tam yolu istemde verilir. A
 
 **Maç nöbetçisi** (`engine/takip.py`, `takip.yml`): yayındaki her maça kendi saatine göre iki kez bakar. Devre arasında (futbol +50 dk, NBA +68, diğer basket +52) ilk yarı skorunu ve korneri `devre.json`'a yazar, "İY" seçimlerini hemen sonuçlar. Bitişte (futbol +111, NBA +142, diğer basket +118) sonucu `sonuc.json`'a yazar. Maç sürüyorsa 5 dakika arayla yeniden bakar. Bekleyen maç varken uyur, yarım saatte bir yalnızca depoyu tazeler. Nesine korneri yalnızca toplam verir, o yüzden ilk yarı korneri devre arasında ("D.A.") okunur; kaçarsa iddaa.com'un `hco` alanına bakılır, o da yoksa seçim `elle` kalır. iddaa.com maç geçmişi sonucu 45 dakikadan geç yazabildiği için asıl kaynak budur. Saatler `index.html` içindeki `bakis` ile aynı olmalı.
 
-**Pazar önceliği** (Yusuf, 25.12.2026; `ONCELIK`): futbolda 1,5 Üst, çifte şans, 3,5/4,5 maç ve takım golü, maç sonucu, ilk yarı toplam korner. Seçim önce bu gruptan, hedef aralıkta en yüksek güvenle yapılır; gruptan uygun çıkmazsa diğer pazarlara bakılır. Nesine'de ilk yarı takım korneri pazarı yoktur (yalnızca maç geneli takım korneri var, MST 822/823). Korner (MST 49) için iki takımın da arşivde en az 3 kornerli maçı gerekir. Basketbolda maç sonucu, handikap, toplam ve takım sayısı birlikte tartılır; son 20 maçın sayıları güveni yalnızca düşürür.
+**Kupon türleri** (Yusuf, 26.12.2026; `TUR`): günde en çok 2 tane 1,5 Üst, 2 tane korner, 2 tane maç sonucu/çifte şans kuponu (2'şer maç) ve 1 basket kuponu. Bir maç günde tek kupona girer, seçeneği az olan tür önce seçer; uygun maç yoksa kupon sayısı düşer. Yedek ve alternatif aynı türden olmalıdır.
+
+**Korner hesabı**: MST 48 maç, 49 ilk yarı, 822/823 takım korneri. Beklenti lig ortalaması artı iki takımın son 20 maçtaki sapmasının %70'i (1.358 maçta sınandı: son 5 maç hesabı düz lig ortalamasından bile kötü). İki takımın 5 kornerli maçı yoksa yalnızca piyasaya bakılır ve uyarı yazılır. Aynı ölçümde piyasa oranı, geçmiş gol ve xG'den daha isabetliydi; bu yüzden geçmiş güveni yalnızca düşürür. Nesine'de ilk yarı takım korneri pazarı yok.
+
+**Çalışan puanı** (`puanla`): her kuponda 10 üzerinden puan. Araştırmacı, analizci, risk uzmanı ve koordinatör `yorum.json` içindeki `puan` alanıyla verir; yazmazlarsa analizci ve risk için hesapla bulunan puan kullanılır. Veri toplayıcı (dış oranla kıyas) ve skor (karne) her zaman hesaplıdır. Danışman, sitede dokununca `/kupon/<ilk maç kodu>` üzerinden puanlar ve ortalamaya girer. En yüksek ortalama "günün önerisi" olur.
+
+**Merdiven**: `kasa` komutu basamağı ve bugünkü kuponlarla ulaşma ihtimallerini yazar (tutar yok). Üç ajana da ver. Sitedeki merdiven hesabında başlangıç parası yalnızca ziyaretçinin tarayıcısında durur.
 
 **Dış oran** (`xo`): kaynağı The Odds API, anahtarı (`ODDS_API_KEY`) GitHub Secrets'ta durur; anahtar yokken alan boş kalır. Şirketlerin yazmadığı çizgi (`xf`, sitede ~) maç sonucu ve toplam gol oranlarından çözülen gol beklentisiyle hesaplanır (`gol_coz`), payı olmayan adil orandır. Yayındaki kuponun dış oranları `data/auto/<gün>.json` içindeki `disOran` alanındadır. Nesine'nin oran vermediği ama Avrupa'nın verdiği seçim `dn: true` ile adaya girer, Nesine'de olan seçenek varken öne geçmez; kuponda "Nesine'de yok" yazar.
 
@@ -54,6 +65,7 @@ Ajanlar sırayla, birer kez çalışır; dosyaların tam yolu istemde verilir. A
 1. `git pull`, `data/auto/ozet.md` oku. Tarih bugün değilse yukarıdaki komutla `sabah` çalıştır. Kupon ve basket yoksa ajanları çalıştırma: sonuçları işle (3–7), "bugün pas" de.
 2. `ladder/current` dosyasıyla `python3 engine/kupon.py kasa <ladder dosyası>` çalıştır, sonra üç ajanı sırayla çalıştır. Her ajandan hemen önce `sh engine/durum.sh arastirmaci` (sonra `analizci`, `risk`), 3. adımdan önce `sh engine/durum.sh sef`, 7. adımın commit'inden önce `sh engine/durum.sh bitti` çalıştır: ofis sayfası kimin çalıştığını buradan gösterir; hata verirse işe devam et. `yorum.json` biçimi (hepsi isteğe bağlı):
    `{"not":"…","cikar":["<kod>"],"risk":{"<kod>":"…"},"mac":{"<kod>":{"why":["Kadro: …"],"alt":"3,5 Alt","yedek":<yedek maç kodu>,"neden":"…"}}}`
+   - `puan`: yukarıdaki çalışan puanı. Risk uzmanından sonra her kupona sen de `"sef":[puan,"neden"]` ekle; risk ve analizci puanlarını değiştirme. "PUAN EKSİK" yazarsa ilgili ajana tamamlat.
    - `tartisma`: ajanların maç yorumu, "Ajanlar tartışsın" bunu gösterir (biçimi `analizci.md` içinde). Risk satırından sonra her maça sen `{"k":"sef","t":"…"}` satırı ekle: tarafları dinleyip maçı en çok 3 cümlede bağla, neye bakılacağını söyle. "TARTIŞMA EKSİK" yazarsa analizciye tamamlat.
    - `alt`, o maçın özetteki alternatiflerinden biri; `yedek`, özetin Yedek bölümündeki bir maç olmalı. `cikar`, o maçın bulunduğu kuponu tümden kaldırır.
    - Goller iddaa.com takım geçmişinden, korner ve kart kendi arşivimizden gelir.
@@ -73,6 +85,6 @@ Ajanlar sırayla, birer kez çalışır; dosyaların tam yolu istemde verilir. A
 ## Değişmez kurallar
 - Bahis oynanmaz, siteye giriş yapılmaz, para tutarı yazılmaz. `played` alanı ve oylar değiştirilmez.
 - 403/429 veren sitenin etrafından dolanılmaz.
-- 2 maçlık kupona MBS 3 maç konmaz. Seçim güveni en az %60, hedef %60–69 (25.12.2026'da %70'ten indirildi); kupon oranı 1,10–1,80. Yeterli maç yoksa kupon sayısı düşer, kural esnemez.
+- 2 maçlık kupona MBS 3 maç konmaz. Seçim güveni hedefi %75, zorlanınca en az %70 (Yusuf, 26.12.2026); kupon oranı 1,10–1,80. Yeterli maç yoksa kupon sayısı düşer, kural esnemez.
 
 Test: `python3 engine/test_kupon.py`

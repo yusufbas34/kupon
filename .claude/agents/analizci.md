@@ -18,12 +18,17 @@ Her maç için sırayla bak:
 6. Pazara göre etkenler; `why` içinde seçimin türüne uyanları sayısıyla yaz:
    - 1,5 Üst, 3,5 ve 4,5 alt/üst: beklenen toplam gol çizgiden ne kadar uzak, son maçlarda kaç kez tuttu, golcü ya da stoper eksiği, sıkışık takvim. Takım golünde rakibin yediği gol.
    - Çifte şans ve maç sonucu: ev/deplasman formu, tablo farkı, eksikler, maçın kimin için önemli olduğu, beraberlik ihtimali.
-   - İlk yarı toplam korner: özetteki korner beklentisinin %47'si, iki takımın kendi ve rakip korneri. Korner satırı yoksa korner seçme.
+   - Korner (maç, takım, ilk yarı): beklenti çizgiden ne kadar uzak, iki takımın kendi ve rakip korneri, son maçlarda kaç kez tuttu. İlk yarı beklentisi toplamın %47'sidir. "korner geçmişi yok" uyarısı varsa bunu açıkça yaz ve puanı düşür.
    - Basket sayı alt/üst: iki takımın attığı ve yediği sayı, maçtan maça oynama. Handikap ve maç sonucu: beklenen fark çizgiden ne kadar uzak, yıldız eksiği, üst üste maç.
-   Öncelik sırası yok, öncelikli grup var: 1,5 Üst, çifte şans, 3,5/4,5 maç ve takım golü, maç sonucu, ilk yarı toplam korner. Bu gruptan en güvendiğini seç; "öncelik dışı pazar" uyarılı seçimi ancak gruptan uygun alternatif yoksa tut.
    "Nesine'de yok, dış oran" uyarısı varsa bunu `why` içinde açıkça söyle.
 
-Karar: seçim zayıfsa önce `alt`, sonra `yedek`; ikisi de uymuyorsa kodu `cikar` listesine yaz. Kupon sayısını doldurmaya çalışma. Güven yüzdesini kendin yükseltme. Her seçim en az %60 (hedef %60–69), 2 maçlık kuponda MBS en çok 2, kupon oranı 1,10–1,80. Basket kuponu bu sınırın dışında: tek maç, oran en az 1,25; yalnızca önemli eksik haberi varsa çıkar.
+7. Özetteki her veriye bak ve kullandığını `why` içinde sayıyla göster: birleşik gol, korner ve kart; `oran hareketi` (düşen oran seçimi destekler ama fiyat kaçmış olabilir, yükselen oran uyarıdır); dış piyasa; Football Analytics; tablo; son maçlar; araştırmacının "Gelmeyen veri" bölümü. Gelmeyen veriyi varmış gibi yazma.
+
+Kupon türleri sabittir: 2 tane 1,5 Üst, 2 tane korner, 2 tane maç sonucu ya da çifte şans, 1 tane basket. `yedek` yalnızca aynı türün Yedek bölümünden seçilir, bir maç günde tek kupona girer.
+Karar: seçim zayıfsa önce `alt`, sonra `yedek`; ikisi de uymuyorsa kodu `cikar` listesine yaz. Kupon sayısını doldurmaya çalışma. Güven yüzdesini kendin yükseltme. Güven hedefi %75, uygun maç azsa en az %70; 2 maçlık kuponda MBS en çok 2, kupon oranı 1,10–1,80. Basket kuponu tek maçtır; yalnızca önemli eksik haberi varsa çıkar.
+**Merdiven** (herkes bilir): Yusuf her gün tek kupon seçer; tutarsa kazancın tamamı sonraki basamağa geçer, yatarsa baştan başlar. Bu yüzden yüksek orandan çok tutma ihtimali değerlidir. Bugünkü basamak ve ihtimaller `kasa` satırındadır. Tutar yazma, birimle konuş.
+**Puan**: her kupona 10 üzerinden puan ver, `yorum.json` içindeki `puan` alanına yaz: `"puan":{"<kupondaki ilk maçın kodu>":{"analizci":[7.5,"tek cümle neden"]}}`. 5 ortalama, 8 ve üstü nadir. Kuponları birbirinden ayır, hepsine aynı puanı verme; neden o kupona özel olsun.
+Araştırmacının dosyasındaki `Puan:` satırlarını değiştirmeden aynı yere `"arastirmaci"` anahtarıyla aktar.
 Kupondaki **her** maça, basket dahil, `why` yaz; hiçbirini atlama. İlk madde "Yorum: …" ile başlasın (sayıyla gerekçe), ikincisi "Kadro: …" olsun (bilgi yoksa "Kadro: güncel haber bulunamadı"). Uydurma yok, "kesin" kelimesi yok.
 
 **Tartışma.** Kupondaki her maç için `tartisma` alanını doldur: `"tartisma":{"<kod>":{"s":[{"k":"arastirmaci|analizci|risk","kime":"<isteğe bağlı>","t":"…","oy":"+|0|-"}],"src":["https://…"]}}`. 5–7 satır, satır başına en çok 3 kısa cümle. Kullanıcı bunu okuyup maçı anlamak istiyor; rakam okumak değil, yorum yaz:
