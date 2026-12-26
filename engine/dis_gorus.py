@@ -129,6 +129,41 @@ def dis_oran(x, tur, cizgi, yon):
     if tur == "cs":
         a, b = (F.get(k) for k in yon.split("-")); return round(1 / (1 / a + 1 / b), 3) if a and b else None
 
+def gol_coz(x):
+    """Avrupa'nın maç sonucu ve toplam gol oranlarına en iyi uyan gol beklentisi (ev, dep). Şirketlerin yazmadığı çizgiler bundan hesaplanır."""
+    m, au = x.get("ms") or {}, x.get("au") or {}
+    if len(m) != 3 or not au: return None
+    c = min(au, key=lambda k: abs(au[k] - .5)); N = range(11); f = [math.factorial(k) for k in N]
+    def hata(h, a):
+        p, q = [math.exp(-h) * h ** k / f[k] for k in N], [math.exp(-a) * a ** k / f[k] for k in N]
+        e = d = u = 0
+        for i in N:
+            for j in N:
+                v = p[i] * q[j]; e += v * (i > j); d += v * (i < j); u += v * (i + j > float(c))
+        return (e - m["0"]) ** 2 + (d - m["2"]) ** 2 + (u - au[c]) ** 2
+    b, s = (1.4, 1.2), .8
+    while s > .01:      # örüntü araması: iyileştikçe ilerler, iyileşmeyince adımı yarılar
+        y = min(((max(b[0] + i * s, .05), max(b[1] + j * s, .05)) for i in (-1, 0, 1) for j in (-1, 0, 1)), key=lambda z: hata(*z))
+        if hata(*y) < hata(*b) - 1e-12: b = y
+        else: s /= 2
+    return [round(v, 3) for v in b]
+
+def secim_coz(p):
+    """'3,5 Alt' -> ('ust', 3.5, 'Alt'); tanımadığı seçimde None"""
+    s = lambda v: float(v.replace(",", "."))
+    if k := re.match(r"MS ([1X2])", p): return "ms", 0, k[1]
+    if k := re.match(r"ÇŞ (\S-\S)", p): return "cs", 0, k[1]
+    if k := re.match(r"KG (Var|Yok)", p): return "kg", 0, k[1]
+    if k := re.match(r"Hnd \((-?[\d,]+)\) ([12])", p): return "hnd", s(k[1]), k[2]
+    if k := re.match(r"(Ev |Dep |İY |Toplam )?([\d,]+) (Alt|Üst)", p): return {"Ev ": "ev", "Dep ": "dep", "İY ": "iy"}.get(k[1], "ust"), s(k[2]), k[3]
+
+def yazilan_oran(x, p):
+    """Seçimin dış oranı: (şirket ortalaması, None), yoksa (None, hesaplanan adil oran), o da yoksa (None, None)."""
+    z = secim_coz(p)
+    if not x or not z: return None, None
+    if o := dis_oran(x, *z): return o, None
+    q = ihtimal(x, *z); return None, round(100 / q, 2) if q and x.get("plam") else None
+
 # ---------- API-Football: eksik oyuncular (görüş değil bilgi; yüzdeye girmez, Araştırmacı ajan okur) ----------
 def eksik(cek, fut, gun):
     K = os.environ.get("API_FOOTBALL_KEY", "").strip()
@@ -136,7 +171,9 @@ def eksik(cek, fut, gun):
     b = cek("api_football", f"https://v3.football.api-sports.io/injuries?date={gun}", {"x-apisports-key": K})
     if b is None: return None
     d = json.loads(b)
-    if d.get("errors"): raise ValueError("plan ya da anahtar hatası")
+    if d.get("errors"):
+        print("api_football yanıtı:", str(d["errors"]).replace(K, "***")[:300])
+        raise ValueError("anahtar geçersiz" if "token" in d["errors"] else "ücretsiz plan izin vermiyor" if "plan" in d["errors"] else "plan ya da anahtar hatası")
     F = defaultdict(lambda: defaultdict(dict))
     for x in d["response"]:
         F[x["fixture"]["id"], x["fixture"]["date"]][x["team"]["name"]][x["player"]["name"]] = (x["player"].get("type") or "", x["player"].get("reason") or "")
@@ -160,12 +197,12 @@ def topla(ev, gun, cek, kaynak, oku, yaz, yol):
         E = ev if k == "odds_api" else [e for e in ev if e["GT"] == 1]
         try: O = f(cek, E, gun)
         except (ValueError, KeyError, TypeError) as h:
-            print(f"{k}: {h}"); kaynak(k, ok=False, durum=str(h) if str(h) in ("anahtar bekliyor", "plan ya da anahtar hatası") else "veri biçimi değişmiş", adet=0); continue
+            print(f"{k}: {h}"); kaynak(k, ok=False, durum=str(h) if str(h) in ("anahtar bekliyor", "anahtar geçersiz", "ücretsiz plan izin vermiyor", "plan ya da anahtar hatası") else "veri biçimi değişmiş", adet=0); continue
         if O is None: continue      # cek hatayı zaten kaydetti
         D["kaynak"][k] = O; kaynak(k, ok=True, durum="HTTP 200", adet=len(O))
     yaz(yol, D); R = defaultdict(dict)
     for k, O in D["kaynak"].items():
-        for c, x in O.items(): R[c][KAYNAK[k][0]] = x
+        for c, x in O.items(): R[c][KAYNAK[k][0]] = x | ({"plam": g} if k == "odds_api" and (g := gol_coz(x)) else {})
     return R
 
 def ihtimal(x, tur, cizgi, yon, iy=.45):
@@ -181,4 +218,5 @@ def ihtimal(x, tur, cizgi, yon, iy=.45):
     if tur == "hnd" and str(float(cizgi)) in x.get("hnd", {}): q = 100 * x["hnd"][str(float(cizgi))]; return q if yon == "1" else 100 - q
     m = x.get("ms") or {}
     if tur == "ms" and {"1": "0", "X": "1", "2": "2"}[yon] in m: return 100 * m[{"1": "0", "X": "1", "2": "2"}[yon]]
+    if x.get("plam") and tur in ("ust", "iy", "ev", "dep", "kg"): return ihtimal({"lam": x["plam"]}, tur, cizgi, yon, iy)      # şirketlerin yazmadığı çizgi
     if tur == "cs" and len(m) == 3: return 100 * sum(m[k] for k in {"1-X": "01", "1-2": "02", "X-2": "12"}[yon])
