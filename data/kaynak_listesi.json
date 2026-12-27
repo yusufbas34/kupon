@@ -169,8 +169,8 @@
   "ad": "KickoffAPI",
   "adres": "https://kickoffapi.com/pricing.html",
   "ne": "Sakat ve cezalı oyuncular, fikstür, kadro",
-  "durum": "kullanılıyor",
-  "neden": "Ücretsiz plan günde 100 istek. BSD gelmezse yedek sakat listesi"
+  "durum": "kullanılmıyor",
+  "neden": "28.12.2026 anahtarla denendi: sakat listesi takım süzgecini uygulamıyor, Portekiz takımlarına da aynı genel listeyi verdi; ayrıca sitede bağlantı şartı var. Kaldırıldı"
  },
  {
   "ad": "Fantasy Premier League",
@@ -293,6 +293,6 @@
   "adres": "https://www.api-football.com",
   "ne": "Sakat, cezalı ve şüpheli oyuncular",
   "durum": "kullanılmıyor",
-  "neden": "Anahtar çalışmadı; Yusuf 28.12.2026'da kaldırttı. Yerine KickoffAPI yedek"
+  "neden": "Anahtar çalışmadı; Yusuf 28.12.2026'da kaldırttı"
  }
 ]

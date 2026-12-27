@@ -95,12 +95,12 @@ function konusma(i,g,bitti,F,Y){
  else if(veriVar)de("arastirmaci","Puan durumunu bulamadım; kupa maçı ya da farklı ligler olabilir. Rakip gücünü rakamla söyleyemem.",{oy:ARA});
  // --- kadro
  de("analizci","Kadro tarafı? Sakat, cezalı, dinlendirilen oyuncu var mı?",{kime:"arastirmaci"});
- const kd=(W.filter(w=>/^Kadro/.test(w)).pop()||"").replace(/^Kadro[^:]*: ?/,""),K=(bloklar().find(b=>b.kod===String(i.code))||{s:[]}).s.filter(x=>/^Eksik/i.test(x)&&!bos(x)),ap=((S.kay||{}).kickoff||{}).durum||"";
+ const kd=(W.filter(w=>/^Kadro/.test(w)).pop()||"").replace(/^Kadro[^:]*: ?/,""),K=(bloklar().find(b=>b.kod===String(i.code))||{s:[]}).s.filter(x=>/^Eksik/i.test(x)&&!bos(x));
  let bosluk=false;
  if(K.length){const sp=/doğrulanmadı|çelişkili|belirsiz/i.test(K.join(" "));de("arastirmaci",K.join(" "),sp?{oy:ARA}:{});
   de("analizci",sp?"Doğrulanmamış ya da çelişkili haberi hesaba katmam, güveni ona göre yükseltmem. Maçtan önce resmî listeye bakılmalı.":"Bunu not aldım. Hesaptaki geçmiş maçlar bu eksikleri bilmiyor, o yüzden sonucu olduğundan iyi gösterebilir.");bosluk=sp}
  else if(kd&&!/kontrol etmedi|kontrol edilmedi|bulunamadı/.test(kd))de("arastirmaci",kd);
- else{bosluk=true;de("arastirmaci",`${kd&&/arandı|bulunamadı/.test(kd)?"Sabah aradım, bu maça ait güncel haber bulamadım.":"Doğrulanmış haberim yok."} ${/bekliyor/.test(ap)&&!basket?"Sakat listesini veren yedek kaynağın anahtarı da henüz eklenmedi. ":""}${F&&F.kadro?"İlk 11 açıklandı ama eksikleri göstermiyor.":bitti||basket?"":"İlk 11 maça bir saat kala belli olur."}`,{oy:ARA})}
+ else{bosluk=true;de("arastirmaci",`${kd&&/arandı|bulunamadı/.test(kd)?"Sabah aradım, bu maça ait güncel haber bulamadım.":"Doğrulanmış haberim yok."} ${F&&F.kadro?"İlk 11 açıklandı ama eksikleri göstermiyor.":bitti||basket?"":"İlk 11 maça bir saat kala belli olur."}`,{oy:ARA})}
  // --- dinlenme
  if(F&&(F.g0||F.gec).h.length&&(F.g0||F.gec).a.length){const G0=F.g0||F.gec,g0=(F.bas||S.yayin.date),d=X=>gunFark(X[0][0],g0),s=X=>X.filter(m=>gunFark(m[0],g0)<=14).length,dh=d(G0.h),da=d(G0.a);
   if(bosluk&&!K.length)de("analizci","\"Bilmiyorum\" ile kapatamayız. En azından yorgunluğu söyle: son maçlarını ne zaman oynadılar?",{kime:"arastirmaci"});

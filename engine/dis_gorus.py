@@ -241,10 +241,7 @@ def yazilan_oran(x, p):
 def bsd_eksik(cek, fut, gun):
     import bsd; return bsd.eksikler(cek, fut, gun)
 
-def kickoff_eksik(cek, fut, gun):
-    import kickoff; return kickoff.eksik(cek, fut, gun)
-
-KAYNAK = {"bsd": ("BSD", bsd_eksik), "kickoff": ("KickoffAPI", kickoff_eksik), "football_analytics": ("Football Analytics", fa), "odds_api": ("Avrupa piyasası", odds), "sportmonks_oran": ("Sportmonks", sportmonks)}
+KAYNAK = {"bsd": ("BSD", bsd_eksik), "football_analytics": ("Football Analytics", fa), "odds_api": ("Avrupa piyasası", odds), "sportmonks_oran": ("Sportmonks", sportmonks)}
 
 def topla(ev, gun, cek, kaynak, oku, yaz, yol):
     """{maç kodu: {kaynak adı: görüş}}. Başarılı kaynak aynı gün yeniden okunmaz."""
@@ -252,14 +249,7 @@ def topla(ev, gun, cek, kaynak, oku, yaz, yol):
     for k, (ad, f) in KAYNAK.items():
         if k in D["kaynak"]: continue
         E = ev if k == "odds_api" else [e for e in ev if e["GT"] == 1]
-        yedek = k == "kickoff" and "bsd" in D["kaynak"]
-        if yedek and D.get("kickoff"): continue
-        try:
-            if yedek:      # asıl kaynak geldi: günde bir kez yalnızca hazır mı diye bakılır
-                import kickoff
-                if (n := kickoff.yokla(cek, E)) is not None: D["kickoff"] = True; kaynak(k, ok=True, durum="yedek", adet=n)
-                continue
-            O = f(cek, E, gun)
+        try: O = f(cek, E, gun)
         except (ValueError, KeyError, TypeError) as h:
             print(f"{k}: {h}"); kaynak(k, ok=False, durum=str(h) if str(h) in ("anahtar bekliyor", "anahtar geçersiz", "ücretsiz plan izin vermiyor", "plan ya da anahtar hatası") else "veri biçimi değişmiş", adet=0); continue
         if O is None: continue      # cek hatayı zaten kaydetti

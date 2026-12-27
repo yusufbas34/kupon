@@ -33,7 +33,6 @@ jobs:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
           SPORTMONKS_TOKEN: ${{ secrets.SPORTMONKS_TOKEN }}
           BSD_KEY: ${{ secrets.BSD_KEY }}
-          KICKOFF_KEY: ${{ secrets.KICKOFF_KEY }}
       - if: github.event_name == 'push' || inputs.is == 'sabah' || (github.event_name == 'schedule' && github.event.schedule != '23 12-21/2 * * *')
         run: python3 engine/dosya.py ozet
         env: {BSD_KEY: '${{ secrets.BSD_KEY }}', RSA_KEY: '${{ secrets.RSA_KEY }}'}

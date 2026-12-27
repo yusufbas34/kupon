@@ -15,7 +15,6 @@ GitHub Actions veriyi toplar, kuralları uygular ve taslağı hazırlar; bu kıs
 | `data/arsiv/sezon-2627.csv` | Bu sezonun maçları (`engine/sezon.py`): iddaa.com geçmişi, Sportmonks (korner, ilk yarı korneri), OpenLigaDB. `adlar.json` takım adı eşleşmeleri, sonuçlardan öğrenilir |
 | `data/auto/hareket.json` | Seçili liglerdeki bütün gelecek maçların ilk ve son oranı, %7 ve üstü düşenler (`engine/hareket.py`). GitHub zamanlaması günde 4-5 kez çalıştığı için asıl turu maç nöbetçisi yapar: yarım saatte bir ve maçlardan 8 dakika önce |
 | `data/arsiv/kapanis-*.csv` | Başlayan her maçın bütün pazarlarında ilk ve son oran; `dk` son bakışın maçtan kaç dakika önce olduğu. Kapanışa yakın saymak için `dk` ≤ 45 süz |
-| `engine/kickoff.py` | KickoffAPI, yedek sakat listesi (`KICKOFF_KEY`): BSD gelmediyse çalışır, yoksa günde bir kez yoklanır. Ücretsiz plan şartı: "Powered by KickoffAPI" bağlantısı sitede kalmalı |
 | `data/auto/nba.json` | NBA eksik oyuncu listesi (`engine/nba.py`, `RSA_KEY`; ayda 125 istek, yalnızca kuponda NBA varken) |
 | `data/kaynak_listesi.json` | Yusuf'un verdiği bütün siteler, durumu ve nedeni. Sayfada yalnızca `ihtiyac` alanı olanlar görünür; ötekiler ajanlar yeniden denemesin diye burada durur. `deneme` adresi olanlar her sabah yoklanır (`data/auto/deneme.json`). Yeni site önerilirse buraya eklenir |
 | `data/auto/kaynaklar.json` | Kaynakların durumu (`kaynaklar.html` gösterir) |
@@ -26,7 +25,7 @@ Elle çalıştırma: `gh api -X POST repos/yusufbas34/kupon/actions/workflows/ku
 Sayfalar: `index.html` ajan ofisi (ilk sayfa; Kuponlar içinde Canlı sekmesi, alt menüde ayrı Merdiven sayfası `#merdiven`. Merdiven, cihazda "Bunu oynadım" denen kuponları localStorage'dan hesaplar. Maç kartındaki Analiz ile tartışma aynı ölçüleri kullanır: `tartisma.js` `olculer`), `kuponlar.html` kuponlar ve oylar, `istatistik.html`, `kaynaklar.html`.
 
 ## Dış görüşler (`engine/dis_gorus.py`)
-Football Analytics (açık veri, CC BY 4.0) ve The Odds API (GitHub Secrets: `ODDS_API_KEY`). BSD (`BSD_KEY`, `engine/bsd.py`, 27.12.2026) sakat ve cezalıyı, tahmini ve açıklanan ilk 11'i, hakemi ve son 10 maçın korner, kart, xG ortalamasını verir; `dosya.json` içinde `bsd` alanında durur, 3 saatte bir, son 90 dakikada her turda yenilenir, yüzdeye girmez. KickoffAPI (`KICKOFF_KEY`) yedektir, eksik oyuncuları verir; yüzdeye girmez, özette `eksik` satırında durur. Günde bir kez okunur, `data/auto/dis.json` içinde durur. Güveni düşürebilir, yükseltemez.
+Football Analytics (açık veri, CC BY 4.0) ve The Odds API (GitHub Secrets: `ODDS_API_KEY`). BSD (`BSD_KEY`, `engine/bsd.py`, 27.12.2026) sakat ve cezalıyı, tahmini ve açıklanan ilk 11'i, hakemi ve son 10 maçın korner, kart, xG ortalamasını verir; `dosya.json` içinde `bsd` alanında durur, 3 saatte bir, son 90 dakikada her turda yenilenir, yüzdeye girmez. Günde bir kez okunur, `data/auto/dis.json` içinde durur. Güveni düşürebilir, yükseltemez.
 Sportmonks (`SPORTMONKS_TOKEN`) planı İngiltere Premier Lig, Bundesliga, İskoçya Premiership ve Danimarka'yı kapsar; gol, takım golü, ilk yarı ve korner oranları The Odds API'nin eksiklerini tamamlar.
 İzin vermeyenler: istatistik.nesine.com (robots.txt), football-data.co.uk (Claude'u adıyla engelliyor). Kullanma.
 
