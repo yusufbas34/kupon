@@ -1,5 +1,5 @@
 {
- "zaman": "2026-12-27T18:53+03:00",
+ "zaman": "2026-12-27T21:09+03:00",
  "esik": {
   "n": 20,
   "z": -2,
@@ -57,14 +57,14 @@
    "ad": "Korner"
   },
   "sonuc": {
-   "n": 5,
-   "tutan": 3,
-   "beklenen": 3.8,
+   "n": 6,
+   "tutan": 4,
+   "beklenen": 4.5,
    "cesit": {
     "ÇŞ 1-2": {
-     "n": 2,
-     "tutan": 1,
-     "beklenen": 1.5,
+     "n": 3,
+     "tutan": 2,
+     "beklenen": 2.3,
      "okuma": 1,
      "ders": null
     },
@@ -213,32 +213,32 @@
   ]
  ],
  "kapanis": {
-  "n": 11,
+  "n": 13,
   "dustu": {
    "n": 4,
    "tutan": 1
   },
   "ayni": {
-   "n": 6,
-   "tutan": 4
+   "n": 7,
+   "tutan": 5
   },
   "cikti": {
-   "n": 1,
+   "n": 2,
    "tutan": 0
   },
-  "ort": 0.55,
+  "ort": -0.33,
   "tur": {
    "gol": [
     4,
     0.46
    ],
    "sonuc": [
-    4,
-    0.72
+    5,
+    0.57
    ],
    "genel": [
-    3,
-    0.43
+    4,
+    -2.24
    ]
   }
  },
@@ -250,18 +250,32 @@
   "3409994|Korner 13,5 Alt": [
    "dn"
   ],
-  "3409995|ÇŞ 1-2": [],
   "g3409993|MS 2": [],
-  "g3409995|Ev 1,5 Üst": [],
   "g3409994|Korner 10,5 Üst": []
  },
  "sayim": {
   "sans": 5,
   "okuma": 8,
   "arada": 4,
-  "belirsiz": 22
+  "belirsiz": 23
  },
  "yatan": [
+  {
+   "tur": "genel",
+   "gun": "2026-12-27",
+   "kupon": "Genel Kupon",
+   "kod": "g3409995",
+   "m": "Coventry – Chelsea",
+   "l": "İngiltere Premier Lig",
+   "p": "Ev 1,5 Üst",
+   "o": "2,62",
+   "pr": 33,
+   "skor": "İY 0-1, MS 1-3",
+   "karar": "belirsiz",
+   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "isaret": [],
+   "kapanis": 2.92
+  },
   {
    "tur": "sonuc",
    "gun": "2026-12-27",
