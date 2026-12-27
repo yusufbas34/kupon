@@ -171,7 +171,7 @@ async function danisman(i,gec,canli){const s=document.getElementById("sonk");if(
  const u=((await j("ayar.json"))||{}).danisman;if(!canli())return;
  if(!/^https?:\/\//.test(u||"")){if(!gec)s.innerHTML='<p class="soft">Danışman henüz bağlanmadı. Bağlanınca son sözü burada söyleyecek.</p>';return}
  const cagir=m=>fetch(`${u.replace(/\/$/,"")}/mac/${i.k||i.code}`,{method:m,cache:"no-store"}).then(r=>r.json()).catch(()=>({durum:"hata",neden:"ag"})),
-  bal=h=>{s.innerHTML=`<div class="dns"><span class="yz" aria-hidden="true">D</span><div class="bal" role="status"><b>Danışman</b>${h}</div></div>`},
+  bal=h=>{s.innerHTML=`<div class="dns">${yuz("danisman")}<div class="bal" role="status"><b>Danışman</b>${h}</div></div>`},
   dugme=not=>{s.innerHTML=`${not?`<p class="no" role="status">${e(not)}</p>`:""}${gec?"":'<button class="ana" id="dsor">Danışmana sor</button><small>Son haberlere bakar, cevabı burada verir. Maç başına bir kez.</small>'}`;const b=document.getElementById("dsor");if(b)b.onclick=()=>izle(cagir("POST"))},
   goster=d=>{bal(`<p class="krr"><b>${e(KARAR[d.karar]||KARAR.pas)}</b> · güven ${yz(d.guven)} · oran ${od(d.oran)}</p>${d.cevap.map(x=>`<p>${e(x)}</p>`).join("")}${d.degistirir?`<p><b>Fikrimi ne değiştirir?</b> ${e(d.degistirir)}</p>`:""}<p class="soft">${zaman(d.z)}${d.kaynak.length?" · Kaynaklar: "+d.kaynak.filter(x=>/^https:\/\//.test(x)).map(x=>`<a href="${e(x)}" rel="noopener">${e(x.split("/")[2].replace(/^www\./,""))}</a>`).join(", "):" · Web'den doğrulanmış kaynak gelmedi"}</p>`)},
   izle=async ilk=>{bal('<p>Haberlere bakıyorum, bir iki dakika sürebilir. Pencereyi kapatsan da cevap kaybolmaz.</p><div class="yaz" aria-hidden="true"><i></i><i></i><i></i></div>');let c=await ilk,ag=0;
