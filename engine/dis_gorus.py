@@ -237,36 +237,14 @@ def yazilan_oran(x, p):
     if o := dis_oran(x, *z): return o, None
     q = ihtimal(x, *z); return None, round(100 / q, 2) if q and x.get("plam") else None
 
-# ---------- API-Football: eksik oyuncular (görüş değil bilgi; yüzdeye girmez, Araştırmacı ajan okur) ----------
-def eksik(cek, fut, gun):
-    K = os.environ.get("API_FOOTBALL_KEY", "").strip()
-    if not K: raise ValueError("anahtar bekliyor")
-    b = cek("api_football", f"https://v3.football.api-sports.io/injuries?date={gun}", {"x-apisports-key": K})
-    if b is None: return None
-    d = json.loads(b)
-    if d.get("errors"):
-        print("api_football yanıtı:", str(d["errors"]).replace(K, "***")[:300])
-        raise ValueError("anahtar geçersiz" if "token" in d["errors"] else "ücretsiz plan izin vermiyor" if "plan" in d["errors"] else "plan ya da anahtar hatası")
-    F = defaultdict(lambda: defaultdict(dict))
-    for x in d["response"]:
-        F[x["fixture"]["id"], x["fixture"]["date"]][x["team"]["name"]][x["player"]["name"]] = (x["player"].get("type") or "", x["player"].get("reason") or "")
-    O = {}
-    for e in fut:
-        Y = [t for (_, z), t in F.items() if abs((dt.datetime.fromisoformat(z.replace("Z", "+00:00")) - e["_t"]).total_seconds()) <= 900]
-        ad = {n for t in Y for n in t}; R = {}
-        for k in ("HN", "AN"):
-            n = esle(e[k], ad)
-            if n: R[e[k]] = [f"{o} ({'şüpheli' if 'Question' in t else 'yok'}{', ' + s if s else ''})" for q in Y if n in q for o, (t, s) in q[n].items()]
-        if R: O[str(e["C"])] = {"eksik": R}
-    return O
-
+# ---------- eksik oyuncular (görüş değil bilgi; yüzdeye girmez, Araştırmacı ajan okur) ----------
 def bsd_eksik(cek, fut, gun):
     import bsd; return bsd.eksikler(cek, fut, gun)
 
 def kickoff_eksik(cek, fut, gun):
     import kickoff; return kickoff.eksik(cek, fut, gun)
 
-KAYNAK = {"bsd": ("BSD", bsd_eksik), "api_football": ("API-Football", eksik), "kickoff": ("KickoffAPI", kickoff_eksik), "football_analytics": ("Football Analytics", fa), "odds_api": ("Avrupa piyasası", odds), "sportmonks_oran": ("Sportmonks", sportmonks)}
+KAYNAK = {"bsd": ("BSD", bsd_eksik), "kickoff": ("KickoffAPI", kickoff_eksik), "football_analytics": ("Football Analytics", fa), "odds_api": ("Avrupa piyasası", odds), "sportmonks_oran": ("Sportmonks", sportmonks)}
 
 def topla(ev, gun, cek, kaynak, oku, yaz, yol):
     """{maç kodu: {kaynak adı: görüş}}. Başarılı kaynak aynı gün yeniden okunmaz."""
@@ -274,7 +252,7 @@ def topla(ev, gun, cek, kaynak, oku, yaz, yol):
     for k, (ad, f) in KAYNAK.items():
         if k in D["kaynak"]: continue
         E = ev if k == "odds_api" else [e for e in ev if e["GT"] == 1]
-        yedek = k == "kickoff" and any(z in D["kaynak"] for z in ("bsd", "api_football"))
+        yedek = k == "kickoff" and "bsd" in D["kaynak"]
         if yedek and D.get("kickoff"): continue
         try:
             if yedek:      # asıl kaynak geldi: günde bir kez yalnızca hazır mı diye bakılır

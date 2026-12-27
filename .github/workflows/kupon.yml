@@ -31,7 +31,6 @@ jobs:
         run: python3 engine/kupon.py sabah
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
-          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
           SPORTMONKS_TOKEN: ${{ secrets.SPORTMONKS_TOKEN }}
           BSD_KEY: ${{ secrets.BSD_KEY }}
           KICKOFF_KEY: ${{ secrets.KICKOFF_KEY }}

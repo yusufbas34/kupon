@@ -30,7 +30,7 @@ def isaretler(i):
     if len(L) > 1 and max(L) - min(L) >= 8: R.append("ayrisma")
     if s("vt") is not None and s("vt") <= i["pr"] - 5: R.append("veri")
     H = [w for w in W if w.startswith("Kadro")]
-    if H and not any("BSD" in w or "API-Football" in w for w in H) and (re.search("bulunamadı|kontrol edil|kontrol etmedi", H[-1])): R.append("haber")
+    if H and not any(re.search("BSD|KickoffAPI|API-Football", w) for w in H) and (re.search("bulunamadı|kontrol edil|kontrol etmedi", H[-1])): R.append("haber")
     if (m := re.search(r"Korner (\d+,\d) ", i["p"] + " ")) and not re.match("İY|Ev|Dep", i["p"]) and (b := next((x[1] for w in W if (x := re.search(r"maç geneli (\d+,\d)", w))), None)) and abs(K.sayi(b) - K.sayi(m[1])) < 1: R.append("korner")
     if K.sayi(i["o"]) <= 1.07: R.append("oran")
     if i.get("dn"): R.append("dn")

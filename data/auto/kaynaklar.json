@@ -54,12 +54,6 @@
   "denendi": "2026-12-28T00:00+03:00",
   "basarili": "2026-12-28T00:00+03:00"
  },
- "api_football": {
-  "ok": false,
-  "durum": "anahtar geçersiz",
-  "adet": 0,
-  "denendi": "2026-12-28T01:51+03:00"
- },
  "sportmonks": {
   "ok": true,
   "durum": "HTTP 200",

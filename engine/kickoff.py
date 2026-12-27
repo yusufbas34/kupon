@@ -1,4 +1,4 @@
-"""KickoffAPI (kickoffapi.com): yedek sakat ve cezalı listesi. Yalnızca BSD ve API-Football ikisi de gelmediyse kullanılır; bilgidir, yüzdeye girmez.
+"""KickoffAPI (kickoffapi.com): yedek sakat ve cezalı listesi. Yalnızca BSD gelmediyse kullanılır; bilgidir, yüzdeye girmez.
 Ücretsiz plan günde 100, dakikada 30 istek (anahtar: KICKOFF_KEY). Şart: sitede bağlantılı "Powered by KickoffAPI" yazısı dursun."""
 import datetime as dt, json, os, time
 from dis_gorus import esle
@@ -34,12 +34,14 @@ def maclar(cek, fut):
 def eksik(cek, fut, gun, bekle=2.1):
     fut = sorted(fut, key=lambda e: e["_t"])[:MAC]; M = maclar(cek, fut)
     if M is None: return None
-    O = {}
+    print(f"kickoff: {len(M)}/{len(fut)} maç eşleşti"); O = {}
     for e in fut:
         m = M.get(str(e["C"])); R = {}
         for k, z in (("HN", "home"), ("AN", "away")) if m else ():
             time.sleep(bekle); d = al(cek, f"/injuries?team={m[z]['id']}&season={m['league']['season']}")
             if d is None: return None
+            F = [str((x.get("fixture") or {}).get("date") or "tarihsiz")[:10] for x in d]
+            print(f"kickoff {e[k]}: {len(d)} kayıt, bu maça bağlı {len(oyuncular(d, m['id']))}, son maç tarihleri {sorted(set(F))[-3:]}, alanlar {sorted(d[0]) if d else []} / {sorted(d[0].get('fixture') or {}) if d else []}")
             if (y := oyuncular(d, m["id"])): R[e[k]] = y      # boş liste "eksik yok" demek değildir, yazılmaz
         if R: O[str(e["C"])] = {"eksik": R}
     return O

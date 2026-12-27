@@ -170,7 +170,7 @@
   "adres": "https://kickoffapi.com/pricing.html",
   "ne": "Sakat ve cezalı oyuncular, fikstür, kadro",
   "durum": "kullanılıyor",
-  "neden": "Ücretsiz plan günde 100 istek. BSD ve API-Football ikisi de gelmezse yedek sakat listesi"
+  "neden": "Ücretsiz plan günde 100 istek. BSD gelmezse yedek sakat listesi"
  },
  {
   "ad": "Fantasy Premier League",
@@ -287,5 +287,12 @@
   "durum": "kullanılmıyor",
   "neden": "Bir bölümünün football-data.co.uk verisi olduğu belirtiliyor; o site yapay zekâ araçlarına izin vermiyor",
   "ihtiyac": "Bütün liglerde ilk yarı korneri"
+ },
+ {
+  "ad": "API-Football",
+  "adres": "https://www.api-football.com",
+  "ne": "Sakat, cezalı ve şüpheli oyuncular",
+  "durum": "kullanılmıyor",
+  "neden": "Anahtar çalışmadı; Yusuf 28.12.2026'da kaldırttı. Yerine KickoffAPI yedek"
  }
 ]

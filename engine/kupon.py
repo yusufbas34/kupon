@@ -543,8 +543,8 @@ def piyasa_satiri(s):
     return f"Piyasa: Nesine bu seçime oran vermiyor. Avrupa bahis şirketlerinin ortalama oranı {tr(s['o'])} → pay ayıklanınca %{tr(s['pm'],1)}." if s.get("dn") else f"Piyasa: Nesine oranı {tr(s['o'])} → pay ayıklanınca %{tr(s['pm'],1)}."
 
 def eksik_bul(D):
-    """(kaynak adı, {takım: [oyuncu]}) ya da None: önce BSD, yoksa API-Football, o da yoksa KickoffAPI"""
-    return next(((ad, D[ad]["eksik"]) for ad in ("BSD", "API-Football", "KickoffAPI") if D.get(ad, {}).get("eksik")), None)
+    """(kaynak adı, {takım: [oyuncu]}) ya da None: önce BSD, yoksa KickoffAPI"""
+    return next(((ad, D[ad]["eksik"]) for ad in ("BSD", "KickoffAPI") if D.get(ad, {}).get("eksik")), None)
 def eksik_yazi(E): return f"({E[0]}): " + "; ".join(f"{ad}: {', '.join(L[:8]) or 'bildirilen eksik yok'}" for ad, L in E[1].items())
 def futbol_item(e, x, S, t, A, B, G, eksik=None):
     F = [(takim(G or A, e[k])[-5:], e[k]) for k in ("HN", "AN")]
