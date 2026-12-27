@@ -121,6 +121,7 @@ def guncelle():
         d = K.oku(y, {}); g = d.get("date", ""); C = d.get("coupons", []); K.uygula(C, S.get(g, {})); I = {k: [] for k in ISARET}
         for c in C:
             bk = "Basket" in c["name"]; gn = c["name"] == K.GENEL; t = "basket" if bk else c.get("tur")
+            if t == "tek": t = K.secim_tur(c["items"][0]["p"])      # tek maç, seçiminin türünde sayılır
             for i in c["items"]:
                 if i["res"] == "pending" and g == gun and not bk: UY[f"{K.ank(i)}|{i['p']}"] = isaretler(i)
                 if i["res"] not in ("won", "lost") or not i.get("pr"): continue
