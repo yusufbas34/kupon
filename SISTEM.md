@@ -77,6 +77,10 @@ Ajanlar sırayla, birer kez çalışır; dosyaların tam yolu istemde verilir. A
    - `ust_guclu`: aynı maçta 1,5 Üst en az o kadar güvenliyse ÇŞ 1-2 aday olmaz (12.166 maçta %76,2 yerine %79,6).
    - `sira`: güven x oran yerine güven. Nesine'de çarpım her güven düzeyinde 0,83; sıralamaya bilgi katmıyordu.
 
+**Maç önü kontrolü** (`engine/onu.py` → `data/auto/onu.json`, Yusuf 28.12.2026): yayındaki seçime maçtan 50 dakika önce, kadro çıkmadıysa 20 dakika önce bir daha bakılır (`takip.py`; ayrıca `dosya.py` her turda). Dikkat: tahmini 11'den 4+ oyuncu yok (1-3 olağan), kupondan sonra eksik listesine giren var ya da oran, ihtimali 3+ puan düşürecek kadar yükseldi. Yalnızca uyarır; kupon ve yüzde değişmez, yeni kupon üretilmez.
+
+**Geçmiş oranlar** (`engine/gecmis_oran.py` → `data/auto/gecmis_oran.json`, `gecmis_oran.yml` 03.37 ve 09.47): BSD'den bu ve geçen sezonun biten maçlarının maç öncesi oranı, sonuçla karşılaştırılır; günde en çok 3.000 istek. Lisans gereği oran saklanmaz, yalnızca 5 puanlık kovaların sayısı. `once`: son güncelleme maçtan önce; `sonra`: maç başladıktan sonra, canlı oran karışmış olabilir, güven ayarında kullanma. Güven yüzdesine henüz bağlı değil: ölçüm birikince kendi verisiyle sınanıp bağlanır.
+
 **Eksik kalan veriler** (`kaynaklar.html`, Yusuf 27.12.2026: "sürekli sormayayım"): açıklamalar `data/eksik_veri.json`, güncel sayılar `eksik_olc` → `data/auto/eksik.json`. Yeni bir eksik bulunca ya da biri çözülünce bu dosyayı güncelle.
 
 **Taslak karnesi** (Yusuf, 27.12.2026: "tekrarlı iş olmasın, taslak tutarsa daha fazla dikkate alalım"): `yayinla` ajanlardan önceki taslağı `data/auto/taslak.json` içine saklar; kuponlar yayına girdikten sonra `sabah` yeniden çalışsa da taslak değişmez, yalnızca veriler yenilenir. `karne.json` → `taslak`: ajanların taslaktan çıkardığı, koyduğu ve ortak kalan seçimlerin tutması (Genel Kupon hariç). Çıkarılan 20 seçim sonuçlanınca bunlar beklenen kadar tutuyorsa özet "TASLAK ÖNDE" yazar ve analizci taslağı yalnızca somut nedenle değiştirir. Bu karşılaştırma sitede gösterilmez (Yusuf: "yayınlama, kendi içinde karşılaştır").

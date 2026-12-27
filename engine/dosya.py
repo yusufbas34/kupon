@@ -4,7 +4,7 @@ Kullanım: python3 engine/dosya.py          (oran.yml yarım saatte bir, kupon.y
 Site bu dosyayı "Ajanlar tartışsın" için okur; ziyaretçinin tarayıcısı iddaa.com'a ulaşamazsa güncel oran da buradan gelir.
 Takım verisi maç başına günde bir kez çekilir, oran her seferinde yenilenir. Kuponu ve yüzdeyi değiştirmez."""
 import datetime as dt, json, os, re, sys, time
-import bsd, hareket, kupon as K
+import bsd, hareket, kupon as K, onu
 
 YOL = os.path.join(K.AUTO, "dosya.json"); S = "https://statisticsv2.iddaa.com/statistics/"
 K.kaynak = lambda *a, **k: None      # kaynaklar.json yalnızca kupon.yml işine ait: iki iş aynı dosyaya yazmasın
@@ -129,6 +129,8 @@ def main():
     for k, m in D.items():
         if any("Korner" in p for p in P.get(k, ())) and m.get("h"): m["krn"] = dict(h=kornerler(A, m["h"]), a=kornerler(A, m["a"]))
     K.yaz(YOL, dict(zaman=t.isoformat(timespec="minutes"), mac=D))
+    try: onu.guncelle(D, t)
+    except (KeyError, TypeError, ValueError) as h: print("maç önü:", type(h).__name__, h)
     y = os.path.join(K.AUTO, "ozet.md")
     if sys.argv[1:] == ["ozet"] and D and os.path.exists(y):
         with open(y, encoding="utf8") as f: s = f.read()

@@ -743,13 +743,13 @@ LIG_AD = {14: "Belçika", 2: "Portekiz", 10: "Hollanda", 13: "İskoçya", 84: "D
           12: "Championship", 3: "İspanya", 4: "İtalya", 5: "Bundesliga", 94: "2. Bundesliga", 6: "Fransa Ligue 1", 89: "Fransa Ligue 2"}
 def eksik_olc(t):
     """Kaynaklar sayfasındaki 'Eksik kalan veriler' için güncel sayılar -> data/auto/eksik.json"""
-    L = korner.oku().get("lig", {}); yok = [LIG_AD[l] for l, _ in korner.LIG if (L.get(str(l)) or {"ort": [0]})["ort"][0] < 30]; g = oku(os.path.join(AUTO, "guc.json"), {}); n = len(korner.LIG)
+    L = korner.oku().get("lig", {}); yok = [LIG_AD[l] for l, _ in korner.LIG if (L.get(str(l)) or {"ort": [0]})["ort"][0] < 30]; g = oku(os.path.join(AUTO, "guc.json"), {}); n = len(korner.LIG); GO = oku(os.path.join(AUTO, "gecmis_oran.json"), {}); gs = sum(GO.get("mac", {}).values())
     F = [m for m in oku(os.path.join(AUTO, "dosya.json"), {}).get("mac", {}).values() if m.get("sp") != 2 and m.get("bas", "") >= t.isoformat()[:10]]; S = {r["kod"] for r in arsiv_oku()}; o = 0
     for f in glob.glob(ARSIV + "/oran-*.csv"):
         with open(f, encoding="utf8", newline="") as h: o += sum(r["kod"] in S for r in csv.DictReader(h))
     yaz(os.path.join(AUTO, "eksik.json"), dict(zaman=t.isoformat(timespec="minutes"), korner=f"{n} ligin {n - len(yok)} tanesi hazır." + (f" Beklenen: {', '.join(yok)}." if yok else ""),
-        guc=f"{n} ligin {len(g['lig'])} tanesi hazır, son hesap {g['gun']}." if g else "Henüz ilk veri gelmedi.", oran=f"Sonucu belli {o} maçın oranı birikti, hedef 1.000.",
-        kadro=f"Bugünün {len(F)} futbol maçının {sum(bool(m.get('bsd')) for m in F)} tanesinde kadro bilgisi var." if F else "Bugün için kadro bekleyen maç yok.", tamam=[k for k, v in (("korner", not yok), ("guc", bool(g) and len(g["lig"]) >= n - 2), ("oran", o >= 1000)) if v]))
+        guc=f"{n} ligin {len(g['lig'])} tanesi hazır, son hesap {g['gun']}." if g else "Henüz ilk veri gelmedi.", oran=f"Dış oranı ve sonucu karşılaştırılan geçmiş maç: {tr(gs, 0)}." if gs else "Geçmiş maçların toplanması henüz başlamadı.", nesine=f"Sonucu belli {o} maçın Nesine oranı birikti, hedef 1.000.",
+        kadro=f"Bugünün {len(F)} futbol maçının {sum(bool(m.get('bsd')) for m in F)} tanesinde kadro bilgisi var." if F else "Bugün için kadro bekleyen maç yok.", tamam=[k for k, v in (("korner", not yok), ("guc", bool(g) and len(g["lig"]) >= n - 2), ("oran", bool(GO.get("bitti")) and gs >= 1000), ("nesine", o >= 1000)) if v]))
 
 def taslak_sabit(eski, t, verildi):
     """Taslak günde bir kez Analizci'ye verilir; sonra gün içinde yeni kupon üretilmez. 06.00'da ajanlar başlar: hazır taslak o saatten sonra, bugün pas olsa da, değişmez."""

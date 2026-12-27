@@ -3,7 +3,7 @@ on:
   workflow_dispatch:   # kupon.yml ve oran.yml her turda uyandırır; bekleyen maç yoksa hemen kapanır
   push:
     branches: [main]
-    paths: ['data/20*.json', 'engine/takip.py', 'engine/kupon.py', '.github/workflows/takip.yml']
+    paths: ['data/20*.json', 'engine/takip.py', 'engine/onu.py', 'engine/kupon.py', '.github/workflows/takip.yml']
   schedule:
     - cron: '52 * * * *'
 permissions:
@@ -19,6 +19,7 @@ jobs:
         with: {ref: main}
       - id: n
         run: python3 -u engine/takip.py
+        env: {BSD_KEY: '${{ secrets.BSD_KEY }}'}
       - if: steps.n.outputs.devam == 'evet'
         run: gh workflow run takip.yml --ref main -R "$GITHUB_REPOSITORY"
         env: {GH_TOKEN: '${{ github.token }}'}

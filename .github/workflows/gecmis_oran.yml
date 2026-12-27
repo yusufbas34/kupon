@@ -1,0 +1,22 @@
+name: Geçmiş oranlar
+on:
+  workflow_dispatch:
+  schedule:   # UTC; BSD günlük hakkı 00.00 UTC'de yenilenir. İkinci çalışma, gecikme ya da kesinti olduysa günün bütçesini tamamlar.
+    - cron: '37 0 * * *'
+    - cron: '47 6 * * *'
+permissions:
+  contents: write
+concurrency: gecmis-oran
+jobs:
+  topla:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 engine/gecmis_oran.py
+        env: {BSD_KEY: '${{ secrets.BSD_KEY }}'}
+      - run: |
+          git config user.name "kupon-bot"; git config user.email "kupon-bot@users.noreply.github.com"
+          git add data/auto/gecmis_oran.json; git diff --cached --quiet && exit 0
+          git commit -qm "Geçmiş oranlar $(TZ=Europe/Istanbul date '+%F %H.%M')"
+          for i in 1 2 3 4; do git push && exit 0; git pull -q --rebase; done; exit 1

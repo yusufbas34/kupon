@@ -137,5 +137,17 @@ esit([hata.say(_g(19, 3), "2027-01-20", 14)["dinlenme"], (_s := hata.say(_g(20, 
 _O = lambda s: ({"2026-12-27": {"5|1,5 Üst": dict(son=1.08, zaman=f"2026-12-27T{s}+03:00")}}, {"2026-12-27": {"5|1,5 Üst": [1.05, "2026-12-27T09:00+03:00"]}})
 esit([hata.kapanis("2026-12-27", _i("1,5 Üst"), *_O("15:11")), hata.kapanis("2026-12-27", _i("1,5 Üst"), *_O("11:00")), hata.kapanis("2026-12-27", _i("1,5 Üst", t="01:30"), *_O("23:41")), hata.kapanis("2026-12-27", _i("KG Var"), *_O("15:11"))], [1.08, None, 1.08, None], "kapanış oranı")
 esit([i["n"] for i in sorted([dict(n=1, pr=80, o="1,10", _hata=["ders"]), dict(n=2, pr=71, o="1,10"), dict(n=3, pr=77, o="1,10", _hata=["haber"]), dict(n=4, pr=76, o="1,10")], key=K.sira)], [4, 3, 2, 1], "ek kontrolden geçmeyen en sona")
+import onu, gecmis_oran as GO, datetime as dt
+_z = lambda s: dt.datetime.fromisoformat(f"2026-12-27T{s}:00+03:00"); _s = dict(code=5, p="1,5 Üst", o="1,10")
+_m = lambda o=1.1, sp=(), ek=(), durum="açıklandı": dict(h="A", a="B", sp=1, bas="2026-12-27T20:00+03:00", oran={"1,5 Üst": [o, 80]}, bsd=dict(zaman="x", durum=durum, eksik={"h": list(ek), "a": []}, surpriz={"h": list(sp), "a": []}))
+_d = lambda *a, t="19:15", eski={}, **k: onu.bak(_s, _m(*a, **k), eski, _z(t))["durum"]
+esit([_d(), _d(1.15), _d(1.12), _d(sp="abc"), _d(sp="abcd"), _d(ek=["X (sakat)"]), _d(ek=["X (sakat)"], eski={"eksik0": {"h": [], "a": []}}), _d(durum="tahmini"), _d(durum="tahmini", t="19:45"), _d(t="12:00")],
+     ["tamam", "dikkat", "tamam", "tamam", "dikkat", "tamam", "dikkat", "bekliyor", "tamam", "bekliyor"], "maç önü kontrolü")
+_o = lambda **x: {"2026-12-27": {"5|1,5 Üst": x}}; _b = _z("20:00")
+esit([onu.isler(5, "1,5 Üst", "2026-12-27", _b, _z("12:00"), O) for O in ({}, _o(zaman="2026-12-27T12:00+03:00"), _o(zaman="2026-12-27T19:11+03:00"), _o(zaman="2026-12-27T19:11+03:00", hazir=True), _o(zaman="2026-12-27T19:41+03:00"))] + [onu.isler(5, "1,5 Üst", "2026-12-27", _b, _b, {})],
+     [_z("19:10"), _z("19:10"), _z("19:40"), None, None, None], "maç önü bakış saatleri")
+_g = {"mac": {}, "kova": {}}; _x = dict(home_score=2, away_score=0, event_date="2026-12-20T20:30:00+00:00"); _q = dict(home_win=2, draw=4, away_win=4, over_15_goals=1.25, under_15_goals=5, over_25_goals=None)
+esit([GO.isle(_g, _x, dict(odds=_q, last_update_at="2026-12-20T20:15:16Z")), GO.isle(_g, _x, dict(odds=_q, last_update_at="2026-12-20T21:15:16Z")), GO.isle(_g, _x, {}), _g["mac"], _g["kova"]["once"]["ms"], _g["kova"]["once"]["ust15"], _g["kova"]["once"]["cs"]],
+     [True, True, False, {"once": 1, "sonra": 1}, {"50": [1, 1, 50.0], "25": [2, 0, 50.0]}, {"80": [1, 1, 80.0]}, {"50": [1, 0, 50.0], "75": [2, 2, 150.0]}], "geçmiş oran kovaları")
 print("kural testleri tamam" if not kotu else f"{kotu} hata")
 sys.exit(bool(kotu))
