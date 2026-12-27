@@ -178,20 +178,20 @@
   "pay": 0.0412
  },
  "pay": {
-  "n": 291,
+  "n": 304,
   "kayip": {
-   "oransal": 0.7703,
-   "üs": 0.7676,
-   "shin": 0.7668
+   "oransal": 0.77,
+   "üs": 0.768,
+   "shin": 0.7667
   },
   "fark": {
    "üs": [
-    -0.0027,
-    0.0082
+    -0.002,
+    0.0081
    ],
    "shin": [
-    -0.0035,
-    0.0042
+    -0.0033,
+    0.0041
    ]
   }
  },
@@ -265,5 +265,60 @@
   "tutan": 0,
   "beklenen": 0.6,
   "donus": 0.0
+ },
+ "taslak": {
+  "secim": {
+   "ortak": {
+    "n": 2,
+    "tutan": 1,
+    "beklenen": 1.5,
+    "bekleyen": 4
+   },
+   "cikan": {
+    "n": 0,
+    "tutan": 0,
+    "beklenen": 0,
+    "bekleyen": 2
+   },
+   "giren": {
+    "n": 0,
+    "tutan": 0,
+    "beklenen": 0,
+    "bekleyen": 0
+   }
+  },
+  "kupon": {
+   "taslak": {
+    "n": 1,
+    "tutan": 0,
+    "beklenen": 0.6,
+    "bekleyen": 3
+   },
+   "yayin": {
+    "n": 1,
+    "tutan": 0,
+    "beklenen": 0.6,
+    "bekleyen": 2
+   }
+  },
+  "gun": [
+   {
+    "gun": "2026-12-27",
+    "taslak": {
+     "n": 1,
+     "tutan": 0,
+     "beklenen": 0.6,
+     "bekleyen": 3
+    },
+    "yayin": {
+     "n": 1,
+     "tutan": 0,
+     "beklenen": 0.6,
+     "bekleyen": 2
+    }
+   }
+  ],
+  "esik": 20,
+  "onde": false
  }
 }

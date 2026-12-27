@@ -260,6 +260,36 @@
    "sk": "1-0",
    "res": "lost",
    "score": "MS 2-2"
+  },
+  {
+   "g": "2026-12-27",
+   "z": 1798385399325,
+   "kod": 3499430,
+   "br": 72221518,
+   "m": "Coventry – Chelsea",
+   "l": "İngiltere Premier Lig",
+   "p": "Dep 3,5 Alt",
+   "o": 1.25,
+   "pr": 63,
+   "dk": 72,
+   "sk": "0-3",
+   "res": "pending",
+   "score": ""
+  },
+  {
+   "g": "2026-12-27",
+   "z": 1798385399325,
+   "kod": 3409859,
+   "br": 72366534,
+   "m": "KRC Genk – Lommel SK",
+   "l": "Belçika Pro Lig",
+   "p": "KG Yok",
+   "o": 1.35,
+   "pr": 62,
+   "dk": 26,
+   "sk": "0-0",
+   "res": "pending",
+   "score": ""
   }
  ]
 }

@@ -1,0 +1,173 @@
+{
+ "2026-12-27": {
+  "oddsAt": "27 Ara 03.53 (Nesine)",
+  "coupons": [
+   {
+    "name": "1,5 Üst Kuponu 1",
+    "tur": "gol",
+    "odd": "1,16",
+    "conf": 59.3,
+    "status": "pending",
+    "items": [
+     {
+      "code": 3409857,
+      "m": "Mechelen – Zulte Waregem",
+      "l": "Belçika Pro Lig",
+      "t": "21:15",
+      "p": "1,5 Üst",
+      "o": "1,09",
+      "pr": 77,
+      "res": "pending",
+      "score": ""
+     },
+     {
+      "code": 3409858,
+      "m": "KAA Gent – Antwerp",
+      "l": "Belçika Pro Lig",
+      "t": "20:30",
+      "p": "1,5 Üst",
+      "o": "1,06",
+      "pr": 77,
+      "res": "pending",
+      "score": ""
+     }
+    ]
+   },
+   {
+    "name": "Korner Kuponu 1",
+    "tur": "korner",
+    "odd": "1,22",
+    "conf": 63.2,
+    "status": "pending",
+    "items": [
+     {
+      "code": 3409994,
+      "m": "Crystal Palace – Arsenal",
+      "l": "İngiltere Premier Lig",
+      "t": "22:00",
+      "p": "Korner 13,5 Alt",
+      "o": "1,10",
+      "pr": 81,
+      "res": "pending",
+      "score": ""
+     },
+     {
+      "code": 3409929,
+      "m": "Hearts – Hibernian",
+      "l": "İskoçya Premiership",
+      "t": "15:00",
+      "p": "Korner 7,5 Üst",
+      "o": "1,11",
+      "pr": 78,
+      "res": "pending",
+      "score": ""
+     }
+    ]
+   },
+   {
+    "name": "Korner Kuponu 2",
+    "tur": "korner",
+    "odd": "1,19",
+    "conf": 59.9,
+    "status": "pending",
+    "items": [
+     {
+      "code": 3409993,
+      "m": "Man. Utd – Nottingham F.",
+      "l": "İngiltere Premier Lig",
+      "t": "19:30",
+      "p": "Korner 13,5 Alt",
+      "o": "1,09",
+      "pr": 82,
+      "res": "pending",
+      "score": ""
+     },
+     {
+      "code": 3409913,
+      "m": "Santa Clara – Estrela",
+      "l": "Portekiz Premier Lig",
+      "t": "18:30",
+      "p": "Korner 11,5 Alt",
+      "o": "1,09",
+      "pr": 73,
+      "res": "pending",
+      "score": ""
+     }
+    ]
+   },
+   {
+    "name": "Maç Sonucu Kuponu 1",
+    "tur": "sonuc",
+    "odd": "1,19",
+    "conf": 57.8,
+    "status": "pending",
+    "items": [
+     {
+      "code": 3409995,
+      "m": "Coventry – Chelsea",
+      "l": "İngiltere Premier Lig",
+      "t": "17:00",
+      "p": "ÇŞ 1-2",
+      "o": "1,08",
+      "pr": 77,
+      "res": "pending",
+      "score": ""
+     },
+     {
+      "code": 3409860,
+      "m": "Anderlecht – St. Truidense",
+      "l": "Belçika Pro Lig",
+      "t": "15:30",
+      "p": "ÇŞ 1-2",
+      "o": "1,10",
+      "pr": 75,
+      "res": "pending",
+      "score": ""
+     }
+    ]
+   },
+   {
+    "name": "Genel Kupon",
+    "tur": "genel",
+    "odd": "16,65",
+    "conf": 3.9,
+    "status": "pending",
+    "items": [
+     {
+      "code": 3409860,
+      "m": "Anderlecht – St. Truidense",
+      "l": "Belçika Pro Lig",
+      "t": "15:30",
+      "p": "MS 2",
+      "o": "3,28",
+      "pr": 27,
+      "res": "pending",
+      "score": ""
+     },
+     {
+      "code": 3409995,
+      "m": "Coventry – Chelsea",
+      "l": "İngiltere Premier Lig",
+      "t": "17:00",
+      "p": "Ev 1,5 Üst",
+      "o": "2,63",
+      "pr": 33,
+      "res": "pending",
+      "score": ""
+     },
+     {
+      "code": 3409994,
+      "m": "Crystal Palace – Arsenal",
+      "l": "İngiltere Premier Lig",
+      "t": "22:00",
+      "p": "Kaleci kurtarışı: Dean Henderson 5+",
+      "o": "1,93",
+      "pr": 44,
+      "res": "pending",
+      "score": ""
+     }
+    ]
+   }
+  ]
+ }
+}

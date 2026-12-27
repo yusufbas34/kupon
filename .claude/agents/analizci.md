@@ -13,7 +13,7 @@ Her maç için sırayla bak:
    Araştırmacı "bulunamadı" ya da "doğrulanmadı" dediyse bunu eksik veri say: `why` içine "Eksik veri: …" yaz, güveni yükseltmek için kullanma. İki seçim yakınsa verisi tam olanı seç.
    Puan durumu ve maç sıklığını (özetin sonu) seçimle karşılaştır; çelişiyorsa sayısıyla yaz.
 4. Güven ile başa baş yüzdesi arasındaki fark. Güveni benzer iki seçimden başa başa daha yakın olanı seç.
-5. Karnede beklenenin belirgin altında kalan tür için daha seçici ol; 30'dan az örnekten sonuç çıkarma.
+5. Karnede beklenenin belirgin altında kalan tür için daha seçici ol; 30'dan az örnekten sonuç çıkarma. Aynı işi baştan yapma: taslak hazır, sen yalnızca onu denetle ve gerekirse düzelt. Taslaktaki seçimi değiştirirsen ya da çıkarırsan `neden` içine somut nedeni yaz. Karnedeki "Taslak karnesi" satırına uy: "TASLAK ÖNDE" yazıyorsa taslağı yalnızca doğrulanmış haber ya da kaçmış oran yüzünden değiştir.
 
 6. Pazara göre etkenler; `why` içinde seçimin türüne uyanları sayısıyla yaz:
    - 1,5 Üst, 3,5 ve 4,5 alt/üst: beklenen toplam gol çizgiden ne kadar uzak, son maçlarda kaç kez tuttu, golcü ya da stoper eksiği, sıkışık takvim. Takım golünde rakibin yediği gol.
