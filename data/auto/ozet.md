@@ -18,20 +18,21 @@ En güvenilir kupon %66,4; art arda 5 basamak ≈ %12,9. Şu türlerde 2 kupon �
 3409994 | 22:00 Crystal Palace – Arsenal | İngiltere Premier Lig | Korner 13,5 Alt 1,10 | piyasa 82.1 model - geçmiş 85.6 bizim veri 87.3 · Avrupa piyasası 82.1 → %81 (başa baş %90,9) | alt: Korner 6,5 Üst 1,09 (Nesine yok) (%81); Korner 7,5 Üst 1,09 (%73); Korner 12,5 Alt 1,19 (Nesine yok) (%74) | ⚠ Nesine'de yok, dış oran
   birleşik: gol 3,0 (1,5Ü %79, 2,5Ü %57, 3,5Ü %34) | korner 9,8 (7,5Ü %74, 8,5Ü %63, 9,5Ü %51, 10,5Ü %40) | sari 4,5 (3,5Ü %66, 4,5Ü %47)
   eksik (BSD): Crystal Palace: Ben Chilwell (sakat), Chadi Riad (sakat), Cheick Doucouré (sakat), Honest Ahanor (sakat), Ismaïla Sarr (sakat), Jean-Philippe Mateta (sakat), Jørgen Strand Larsen (sakat), Quinten Timber (sakat); Arsenal: Bukayo Saka (sakat)
-  oran hareketi: Ev 1,5 Üst 3,72→3,89
+  oran hareketi: Ev 1,5 Üst 3,72→3,96, MS 1 6,34→6,75
 3409993 | 19:30 Man. Utd – Nottingham F. | İngiltere Premier Lig | Korner 13,5 Alt 1,09 | piyasa 83.1 model - geçmiş 87.9 bizim veri 85.8 · Avrupa piyasası 83.1 → %82 (başa baş %91,7) | alt: Korner 6,5 Üst 1,09 (Nesine yok) (%81); Korner 7,5 Üst 1,09 (%72); Korner 12,5 Alt 1,19 (Nesine yok) (%74) | ⚠ Nesine'de yok, dış oran
   birleşik: gol 3,0 (1,5Ü %80, 2,5Ü %58, 3,5Ü %35) | korner 9,5 (7,5Ü %71, 8,5Ü %59, 9,5Ü %47, 10,5Ü %36) | sari 4,2 (3,5Ü %60, 4,5Ü %41)
   eksik (BSD): Man. Utd: Benjamin Šeško (sakat), Carlos Baleba (sakat), Leny Yoro (sakat), Manuel Ugarte (sakat); Nottingham F.: Chris Wood (sakat), James McAtee (sakat), Nicolás Domínguez (sakat), Nicolò Savona (sakat)
-  oran hareketi: 4,5 Üst 3,95→3,78, 3,5 Üst 2,19→2,28
+  oran hareketi: 2,5 Alt 2,04→1,95, 4,5 Üst 3,95→3,78, İY 0,5 Alt 3,14→3,01, 3,5 Üst 2,19→2,31
 
 ## Maç Sonucu Kuponu 1 · oran 1,23 · güven %59.2 · risk: pas (başa baş için güven %81,3 gerekir)
 3409913 | 18:30 Santa Clara – Estrela | Portekiz Premier Lig | ÇŞ 1-X 1,10 | piyasa 76.1 model 77.3 geçmiş 69.5 · Football Analytics 77.9 · Avrupa piyasası 76.8 → %75 (başa baş %90,9) | alt: ÇŞ 1-2 1,16 (%71)
   birleşik: gol 2,7 (1,5Ü %75, 2,5Ü %50, 3,5Ü %28)
   eksik (BSD): Santa Clara: Gonçalo Paciência (sakat), Lucas Soares (sakat); Estrela: Abraham Marcus (sakat), Eddy Doué (cezalı), Jefferson Encada (sakat), Max Scholze (sakat)
-  oran hareketi: Dep 0,5 Alt 2,30→2,14, MS 1 1,77→1,69, 1,5 Alt 2,92→2,79, Dep 1,5 Alt 1,16→1,11
+  oran hareketi: MS 2 3,33→3,47, Dep 1,5 Üst 2,98→3,13
 3409859 | 18:00 KRC Genk – Lommel SK | Belçika Pro Lig | ÇŞ 1-2 1,12 | piyasa 82.3 model 77.4 geçmiş 77.1 · Avrupa piyasası 82.3 → %79 (başa baş %89,3) | alt: ÇŞ 1-X 1,07 (Nesine yok) (%82) | ⚠ Nesine'de yok, dış oran
   birleşik: gol 2,9 (1,5Ü %79, 2,5Ü %56, 3,5Ü %34)
   eksik (BSD): KRC Genk: bildirilen eksik yok; Lommel SK: bildirilen eksik yok
+  oran hareketi: Dep 0,5 Alt 2,24→2,10, MS 1 1,21→1,14, 4,5 Üst 2,98→2,82, 2,5 Alt 2,52→2,64
 
 ## Basket Kuponu · oran 1,11 · güven %70 · risk: pas (başa baş için güven %90,1 gerekir)
 3410161 | 02:00 Orlando – Milwaukee | NBA | MS 1 (Orlando kazanır) 1,11 | piyasa 72.1 model - geçmiş 69.3 → %70 (başa baş %90,1) | alt: -
@@ -44,11 +45,11 @@ g3409857 | 21:15 Mechelen – Zulte Waregem | Belçika Pro Lig | 2,5 Üst 1,64 |
 g3409994 | 22:00 Crystal Palace – Arsenal | İngiltere Premier Lig | Kaleci kurtarışı: Dean Henderson 5+ 1,93 | piyasa 44.0 model - geçmiş - → %44 (başa baş %51,8) | alt: Ev 1,5 Üst 3,96 (%21); KG Var 1,65 (%49); Ev Korner 3,5 Üst 1,64 (%48); Korner 10,5 Üst 1,90 (%41); Dep Korner 6,5 Üst 1,84 (%40); Kaleci kurtarışı: David Raya 3+ 1,81 (%46); Kaleci kurtarışı: Dean Henderson 6+ 2,82 (%30); Kaleci kurtarışı: David Raya 4+ 3,03 (%28); Takım isabetli şutu: Crystal Palace 4+ 1,67 (%50); Şut: William Saliba 1+ 1,90 (%44); Şut: Myles Lewis-Skelly 2+ 1,88 (%45); Şut: Evann Guessand 2+ 1,94 (%43); Şut: Mikel Merino 3+ 2,04 (%41); Şut: Eddie Nketiah 3+ 1,73 (%49); İsabetli şut: Riccardo Calafiori 1+ 1,72 (%49); İsabetli şut: Yeremy Pino 1+ 1,72 (%49); Şut: Chris Richards 1+ 1,71 (%49); Şut: Anan Khalaili 2+ 2,12 (%40); İsabetli şut: Evann Guessand 1+ 2,12 (%40); İsabetli şut: Declan Rice 1+ 2,12 (%40); İsabetli şut: Jurrien Timber 1+ 2,12 (%40)
   birleşik: gol 3,0 (1,5Ü %79, 2,5Ü %57, 3,5Ü %34) | korner 9,8 (7,5Ü %74, 8,5Ü %63, 9,5Ü %51, 10,5Ü %40) | sari 4,5 (3,5Ü %66, 4,5Ü %47)
   eksik (BSD): Crystal Palace: Ben Chilwell (sakat), Chadi Riad (sakat), Cheick Doucouré (sakat), Honest Ahanor (sakat), Ismaïla Sarr (sakat), Jean-Philippe Mateta (sakat), Jørgen Strand Larsen (sakat), Quinten Timber (sakat); Arsenal: Bukayo Saka (sakat)
-  oran hareketi: Ev 1,5 Üst 3,72→3,89
+  oran hareketi: Ev 1,5 Üst 3,72→3,96, MS 1 6,34→6,75
 g3409993 | 19:30 Man. Utd – Nottingham F. | İngiltere Premier Lig | MS 2 2,92 | piyasa 28.5 model 28.8 geçmiş 38.9 · Football Analytics 28.5 · Avrupa piyasası 28.4 → %28 (başa baş %34,2) | alt: MS 1 1,82 (%44); Ev 1,5 Üst 1,65 (%49); Dep 1,5 Üst 2,21 (%36); İY 1,5 Üst 2,14 (%37); İY Korner 4,5 Üst 1,60 (%48); Ev Korner 5,5 Üst 1,64 (%47); Dep Korner 4,5 Üst 1,89 (%39); Kaleci kurtarışı: Senne Lammens 4+ 1,99 (%42); Kaleci kurtarışı: Matz Sels 5+ 2,01 (%42); Kaleci kurtarışı: Matz Sels 6+ 2,99 (%28); Kaleci kurtarışı: Senne Lammens 5+ 3,15 (%26); Takım isabetli şutu: Nottingham Forest 5+ 1,68 (%50); Şut: Youri Tielemans 2+ 1,90 (%44); Şut: Morgan Gibbs-White 3+ 1,89 (%44); İsabetli şut: Ryan Yates 1+ 1,92 (%44); Şut: Mason Mount 3+ 1,94 (%43); Şut: Dan Ndoye 3+ 1,94 (%43); Şut: Matheus Cunha 3+ 1,84 (%46); Şut: Joshua Zirkzee 4+ 2,00 (%42); Şut: Diogo Dalot 2+ 2,02 (%42); Şut: Jair Cunha 1+ 2,03 (%41); Şut: Luke Shaw 1+ 2,03 (%41); Şut: Ryan Yates 2+ 1,77 (%48)
   birleşik: gol 3,0 (1,5Ü %80, 2,5Ü %58, 3,5Ü %35) | korner 9,5 (7,5Ü %71, 8,5Ü %59, 9,5Ü %47, 10,5Ü %36) | sari 4,2 (3,5Ü %60, 4,5Ü %41)
   eksik (BSD): Man. Utd: Benjamin Šeško (sakat), Carlos Baleba (sakat), Leny Yoro (sakat), Manuel Ugarte (sakat); Nottingham F.: Chris Wood (sakat), James McAtee (sakat), Nicolás Domínguez (sakat), Nicolò Savona (sakat)
-  oran hareketi: 4,5 Üst 3,95→3,78, 3,5 Üst 2,19→2,28
+  oran hareketi: 2,5 Alt 2,04→1,95, 4,5 Üst 3,95→3,78, İY 0,5 Alt 3,14→3,01, 3,5 Üst 2,19→2,31
 
 ## Yedek: Genel Kupon (yalnızca bu türün kuponuna girer)
 g3409858 | 20:30 KAA Gent – Antwerp | Belçika Pro Lig | İY Korner 5,5 Üst 2,37 | piyasa 34.2 model - geçmiş - → %33 (başa baş %42,2) | alt: İY 1,5 Üst 2,16 (%36); 3,5 Üst 2,38 (%32); Korner 10,5 Üst 2,00 (%39); Korner 9,5 Üst 1,59 (%49); Ev Korner 5,5 Üst 1,62 (%48)
@@ -57,15 +58,16 @@ g3409858 | 20:30 KAA Gent – Antwerp | Belçika Pro Lig | İY Korner 5,5 Üst 2
   oran hareketi: 3,5 Üst 2,48→2,38, 1,5 Alt 3,71→3,88
 
 ## Bu sabahki kaynaklar
-Geldi: nesine_skor (13), nesine_bulten (205), iddaa_lab (170), arsiv (1205), iddaa_gecmis (9), football_analytics (4), odds_api (16), sportmonks (507), openligadb (144), sportmonks_oran (4), canli_oneri (17), bsd (9)
+Geldi: nesine_skor (0), nesine_bulten (178), iddaa_lab (172), arsiv (1205), iddaa_gecmis (9), football_analytics (4), odds_api (16), sportmonks (507), openligadb (144), sportmonks_oran (4), canli_oneri (19), bsd (9)
 Gelmedi: clubelo (URLError), api_football (anahtar geçersiz)
 Yoklanan açık kaynaklar: OpenLigaDB yanıt verdi, TheSportsDB yanıt verdi. Tüm liste ve nedenleri: data/kaynak_listesi.json
 
 ## Karne
 Ölçüm: Brier 0,191 (hep ortalama yazsak 0,216; düşük iyi) · kapanışta oranı düşen 4/11, ortalama fark %0,6
 Seçimler: beklenen %70,6, gerçekte %95 aralık %46–%85
+Taslak karnesi: ajanların çıkardığı seçimler 0/0 (beklenen 0,0), koydukları 0/0 (beklenen 0,0), ortak olanlar 1/2 (beklenen 1,5) → karar erken, 20 çıkarılmış seçim gerekir
 Piyasa mı model mi (11 seçim, log kaybı düşük iyi): piyasa 0,742, model 0,777 → fark henüz şanstan ayırt edilemiyor
-Pay ayıklama (291 maç): oransal 0,7703, üs 0,7676, shin 0,7668 · üs için karar erken · shin için karar erken
+Pay ayıklama (304 maç): oransal 0,7700, üs 0,7680, shin 0,7667 · üs için karar erken · shin için karar erken
 Kuponlar: Futbol 4/8 (beklenen 4,6, 1 birimlik oyunda 8 → 4,8) · Basket 1/2 (beklenen 1,4, 1 birimlik oyunda 2 → 1,1) · Genel 0/1 (beklenen 0,1, 1 birimlik oyunda 1 → 0,0)
 Son 7 gün: Futbol 4/8 (beklenen 4,6, 1 birimlik oyunda 8 → 4,8) · Basket 1/2 (beklenen 1,4, 1 birimlik oyunda 2 → 1,1) · Genel 0/1 (beklenen 0,1, 1 birimlik oyunda 1 → 0,0)
 Seçim türü: Alt 1/1 (beklenen 0,7, 1 birimlik oyunda 1 → 1,1) · Çifte şans 4/6 (beklenen 4,5, 1 birimlik oyunda 6 → 4,3) · Üst 3/5 (beklenen 3,5, 1 birimlik oyunda 5 → 4,1) · Korner 5/6 (beklenen 4,4, 1 birimlik oyunda 6 → 5,6) · Maç sonucu 0/1 (beklenen 0,3, 1 birimlik oyunda 1 → 0,0)
@@ -110,7 +112,6 @@ Birleşik istatistiği olan maç: 6/6
 3409858 | KAA Gent eksik: Christian Burgess (sakat), Mouhamed El Ngom (sakat), Tibe De Vlieger (sakat) | Antwerp eksik: Arthur Vermeeren (cezalı), Daam Foulon (sakat), Luca Schelfhout (cezalı), Youssef Hamdaoui (sakat) | ilk 11 tahmini | hakem Jan Boterberg (67 maç: 3.75 sarı, 21.6 faul, 2.82 gol) | KAA Gent son 10: kendi kullandığı korner (rakibinki hariç) 5.7, gördüğü sarı 2.0, ürettiği xG 1.7 | Antwerp son 10: kendi kullandığı korner (rakibinki hariç) 4.0, gördüğü sarı 3.8, ürettiği xG 1.5
 3409993 | Man. Utd eksik: Benjamin Šeško (sakat), Carlos Baleba (sakat), Leny Yoro (sakat), Lisandro Martínez (sakat), Manuel Ugarte (sakat), Matthijs de Ligt (sakat) | Nottingham F. eksik: Chris Wood (sakat), James McAtee (sakat), Nicolás Domínguez (sakat), Nicolò Savona (sakat) | ilk 11 tahmini | hakem Andy Madley (91 maç: 3.59 sarı, 22.8 faul, 3.19 gol) | Man. Utd son 10: kendi kullandığı korner (rakibinki hariç) 4.8, gördüğü sarı 2.3, ürettiği xG 2.1 | Nottingham F. son 10: kendi kullandığı korner (rakibinki hariç) 3.8, gördüğü sarı 2.1, ürettiği xG 1.6
 3409994 | Crystal Palace eksik: Ben Chilwell (sakat), Chadi Riad (sakat), Cheick Doucouré (sakat), Honest Ahanor (sakat), Ismaïla Sarr (sakat), Jean-Philippe Mateta (sakat), Jørgen Strand Larsen (sakat), Quinten Timber (sakat) | Arsenal eksik: Bukayo Saka (sakat) | ilk 11 tahmini | hakem Paul Tierney (51 maç: 3.8 sarı, 23.2 faul, 2.8 gol) | Crystal Palace son 10: kendi kullandığı korner (rakibinki hariç) 3.0, gördüğü sarı 2.5, ürettiği xG 1.7 | Arsenal son 10: kendi kullandığı korner (rakibinki hariç) 5.0, gördüğü sarı 1.7, ürettiği xG 1.9
-3409913 | Santa Clara eksik: Gonçalo Paciência (sakat), Lucas Soares (sakat) | Estrela eksik: Abraham Marcus (sakat), Eddy Doué (cezalı), Jefferson Encada (sakat), Max Scholze (sakat) | ilk 11 tahmini | hakem Miguel Nogueira (74 maç: 4.49 sarı, 26.0 faul, 2.54 gol) | Santa Clara son 10: kendi kullandığı korner (rakibinki hariç) 5.3, gördüğü sarı 3.1, ürettiği xG 1.1 | Estrela son 10: kendi kullandığı korner (rakibinki hariç) 3.6, gördüğü sarı 2.0, ürettiği xG 1.1
 
 ## Son maçlar (İ iç saha, D deplasman, sonda lig kısaltması; skor takımın gözünden)
 ### 3409857 Mechelen – Zulte Waregem
@@ -141,18 +142,8 @@ Arsenal korner (kendi-rakip): 12-20 İ Man. Utd 4-6 (İY 2-1) · 12-13 İ Bourne
 Crystal Palace: 12-20 D Sunderland 2-2 PL · 12-16 İ Sunderland 1-0 İLK · 12-13 İ Manchester United 2-1 PL · 12-10 D Jagiellonia Bialystok 2-2 UAL · 12-05 D Aston Villa 3-3 PL · 12-02 D Chelsea 1-2 PL · 11-29 İ Hull City 2-3 PL · 11-26 İ Real Sociedad 2-1 UAL · 11-21 D Coventry 2-3 PL · 11-08 İ Liverpool 1-3 PL
 Arsenal: 12-20 İ Manchester United 3-2 PL · 12-13 İ Bournemouth 4-1 PL · 12-09 İ Real Madrid 2-4 UŞL · 12-06 D Tottenham  1-1 PL · 12-02 D Brentford 1-1 PL · 11-29 İ Manchester City 2-2 PL · 11-24 İ B. Dortmund 1-1 UŞL · 11-21 D Newcastle United 2-2 PL · 11-07 İ Hull City 1-0 PL · 11-04 D Slavia Prag 2-1 UŞL
 Aralarında: 05-24 İ Arsenal 1-2 PL · 12-23 D Arsenal 1-1 İLK · 10-26 D Arsenal 0-1 PL · 04-23 D Arsenal 2-2 PL · 12-21 İ Arsenal 1-5 PL
-### 3409913 Santa Clara – Estrela
-ÇŞ 1-X: Santa Clara 15/20 (evinde 7/9), Estrela 14/20 (deplasmanda 7/9), aralarında 3/4
-Santa Clara: 12-20 İ Vitoria de Guimaraes 1-1 LP · 12-12 D Estoril-Praia 0-2 LP · 12-05 İ FC Porto 2-2 LP · 11-28 D Moreirense FC 2-0 LP · 11-08 İ Gil Vicente 1-2 LP · 11-01 D Marítimo 2-0 LP · 10-26 İ Benfica 1-2 LP · 10-18 D CD Mafra 2-3 TDP · 10-10 D Casa Pia 1-0 LP · 09-20 İ Sporting de Braga 0-0 LP
-Estrela: 12-20 İ Maritimo 1-1 LP · 12-13 D Porto 2-3 LP · 12-06 İ Gil Vicente 1-0 LP · 11-28 D Vitoria de Guimaraes 1-1 LP · 11-22 İ Portimonense 1-0 TDP · 11-08 İ Benfica 2-3 LP · 10-31 D Moreirense FC 1-2 LP · 10-24 İ Casa Pia 0-2 LP · 10-17 D Fazendense 2-1 TDP · 10-11 D FC Arouca 0-1 LP
-Aralarında: 02-07 D CF Estrela 0-1 LP · 08-31 İ CF Estrela 0-0 LP · 02-23 D CF Estrela 0-0 LP · 09-21 İ CF Estrela 1-0 LP
 ### 3410161 Orlando – Milwaukee
 MS 1 (Orlando kazanır): Orlando 13/20 (evinde 3/8), Milwaukee 16/20 (deplasmanda 9/10), aralarında 4/6
 Orlando: 12-24 İ Charlotte 114-129 NBA · 12-22 İ Sacramento 136-103 NBA · 12-20 D Atlanta 91-99 NBA · 12-19 D Brooklyn 101-97 NBA · 12-17 İ Cleveland 112-130 NBA · 12-15 İ Philadelphia 133-101 NBA · 12-13 D Philadelphia 118-100 NBA · 12-11 İ Chicago 101-106 NBA · 12-07 D Cleveland 118-105 NBA · 12-03 D Dallas 104-96 NBA
 Milwaukee: 12-24 İ Minnesota 96-104 NBA · 12-22 D San Antonio 103-118 NBA · 12-21 İ Golden State 101-116 NBA · 12-19 İ Phoenix 113-119 NBA · 12-17 D Houston 111-122 NBA · 12-15 D Dallas 104-119 NBA · 12-13 D Memphis 103-136 NBA · 12-11 İ Toronto 119-130 NBA · 12-07 D Utah 109-136 NBA · 12-03 İ New York 114-103 NBA
 Aralarında: 11-14 İ Milwaukee 107-99 NBA · 03-09 D Milwaukee 130-91 NBA · 02-12 İ Milwaukee 108-116 NBA · 02-10 İ Milwaukee 118-99 NBA · 03-09 D Milwaukee 111-109 NBA
-### 3409859 KRC Genk – Lommel SK
-ÇŞ 1-2: KRC Genk 16/20 (evinde 9/10), Lommel SK 14/20 (deplasmanda 6/10), aralarında 0/0
-KRC Genk: 12-19 D Charleroi 3-2 PL · 12-11 İ O.H. Leuven 0-2 PL · 12-05 D Beerschot 4-0 BVB · 11-29 D St. Truidense 3-3 PL · 11-21 İ RAAL La Louviere 3-0 PL · 11-08 D Union Saint Gilloise 0-1 PL · 10-31 D Mechelen 0-1 PL · 10-25 İ Standard Liege 2-1 PL · 10-17 D RE Virton 2-0 BVB · 10-10 İ Kortrijk 3-0 PL
-Lommel SK: 12-19 İ RAAL La Louviere 3-3 PL · 12-12 D Kortrijk 1-1 PL · 11-28 İ Zulte Waregem 0-1 PL · 11-22 İ Standard Liege 1-2 PL · 11-07 D Antwerp 2-2 PL · 11-01 İ KAA Gent 2-0 PL · 10-24 D O.H. Leuven 2-2 PL · 10-18 D St. Truidense 1-4 BVB · 10-09 D SK Beveren 3-1 PL · 09-26 D KSV Diksmuide 2-0 BVB
-Aralarında: 
