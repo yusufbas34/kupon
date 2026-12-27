@@ -1,4 +1,4 @@
-# 2026-12-28 taslak · oranlar 28 Ara 01.23 (Nesine)
+# 2026-12-28 taslak · oranlar 28 Ara 01.36 (Nesine)
 Seçili liglerde 3 futbol maçı var (bültende 76); 2 aday; güven yüzünden 1, MBS yüzünden 0 maç elendi.
 En güvenilir kupon %54,0; art arda 5 basamak ≈ %4,6. Şu türlerde 2 kupon çıkmadı, uyan maç az: 1,5 Üst, Korner, Maç Sonucu. Ek hata kontrolü: Maçta 1,5 Üst; 0 aday geçti.
 
@@ -7,7 +7,7 @@ En güvenilir kupon %54,0; art arda 5 basamak ≈ %4,6. Şu türlerde 2 kupon ç
   birleşik: gol 2,5 (1,5Ü %72, 2,5Ü %46, 3,5Ü %25)
 3409911 | 21:00 Maritimo – Braga | Portekiz Premier Lig | Korner 6,5 Üst 1,11 | piyasa 73.1 model - geçmiş - → %72 (başa baş %90,1) | alt: İY Korner 5,5 Alt 1,11 (%72) | ⚠ korner geçmişi yok, yalnızca piyasa, güven %75 altında, model yok
   birleşik: gol 2,6 (1,5Ü %74, 2,5Ü %49, 3,5Ü %27)
-  oran hareketi: Ev 1,5 Üst 3,62→3,31, MS 1 4,58→4,25, Ev 0,5 Üst 1,42→1,36, ÇŞ 1-X 1,92→1,84
+  oran hareketi: Ev 1,5 Üst 3,62→3,31, MS 1 4,58→4,25, Korner 10,5 Üst 2,95→2,74, Korner 9,5 Üst 2,20→2,06
 
 ## Basket Kuponu · oran 1,10 · güven %72 · risk: pas (başa baş için güven %90,9 gerekir)
 3410161 | 02:00 Orlando – Milwaukee | NBA | MS 1 (Orlando kazanır) 1,10 | piyasa 72.9 model - geçmiş 70.0 → %72 (başa baş %90,9) | alt: LA Clippers – Philadelphia: MS 2 (Philadelphia kazanır) 1,06 (%71); Cleveland – Washington: MS 1 (Cleveland kazanır) 1,06 (%70)
@@ -15,14 +15,14 @@ En güvenilir kupon %54,0; art arda 5 basamak ≈ %4,6. Şu türlerde 2 kupon ç
 ## Genel Kupon · oran 8,69 · güven %6.3 · risk: pas (başa baş için güven %11,5 gerekir)
 g3409911 | 21:00 Maritimo – Braga | Portekiz Premier Lig | 2,5 Üst 1,64 | piyasa 50.8 model 55.7 geçmiş 48.4 · Football Analytics 62.6 · Avrupa piyasası 49.9 → %53 (başa baş %61,0) | alt: MS 1 4,25 (%19); KG Var 1,63 (%53); Ev 1,5 Üst 3,31 (%26); Dep 1,5 Üst 1,59 (%53); Ev Korner 3,5 Üst 1,71 (%46); Korner 8,5 Üst 1,60 (%49); Korner 9,5 Üst 2,06 (%38); Şut: Vitor Carvalho 2+ 1,91 (%44); Şut: Rafael Fernandes 1+ 1,89 (%44); Şut: Igor Juliao 1+ 1,89 (%44); İsabetli şut: Ricardo Horta 2+ 1,95 (%43); Şut: Denis Huseinbasic 3+ 1,84 (%46); Şut: Vladan Danilovic 1+ 1,82 (%46); Şut: Nilton 1+ 1,82 (%46); Şut: Tomas Tavares 1+ 1,82 (%46); Şut: Maxime Dominguez 2+ 2,00 (%42); Şut: Fran Navarro 4+ 1,79 (%47); İsabetli şut: Fran Navarro 2+ 1,74 (%48); İsabetli şut: Raphael Guzzo 1+ 1,71 (%49); İsabetli şut: Joao Moutinho 1+ 1,71 (%49); Şut: Gabor Szalai 1+ 1,70 (%50)
   birleşik: gol 2,6 (1,5Ü %74, 2,5Ü %49, 3,5Ü %27)
-  oran hareketi: Ev 1,5 Üst 3,62→3,31, MS 1 4,58→4,25, Ev 0,5 Üst 1,42→1,36, ÇŞ 1-X 1,92→1,84
+  oran hareketi: Ev 1,5 Üst 3,62→3,31, MS 1 4,58→4,25, Korner 10,5 Üst 2,95→2,74, Korner 9,5 Üst 2,20→2,06
 g3409916 | 21:45 Gil Vicente – Arouca | Portekiz Premier Lig | MS 2 3,10 | piyasa 26.8 model 25.4 geçmiş 37.7 · Football Analytics 30.4 · Avrupa piyasası 26.3 → %26 (başa baş %32,3) | alt: MS 1 1,86 (%43); 2,5 Üst 1,84 (%44); KG Var 1,65 (%49); Dep 1,5 Üst 2,89 (%27); Ev Korner 5,5 Üst 1,87 (%42); Dep Korner 3,5 Üst 1,56 (%50); Korner 9,5 Üst 1,85 (%42); Şut: Barbero 3+ 1,89 (%44); İsabetli şut: Nais Djouahra 1+ 1,92 (%44); İsabetli şut: Mateo Flores 1+ 1,92 (%44); İsabetli şut: Pablo Gozalbez 1+ 1,92 (%44); İsabetli şut: Agustín Moreira 1+ 1,92 (%44); İsabetli şut: Diogo Prioste 1+ 1,92 (%44); İsabetli şut: Alfonso Trezza 1+ 1,92 (%44); Şut: Dylan Nandin 4+ 1,95 (%43); Şut: Jose Fontán 1+ 1,83 (%46); Şut: Diogo Monteiro 1+ 1,83 (%46); Şut: Leo Shahar 1+ 1,83 (%46); Şut: Walace Franca 3+ 1,81 (%46); Şut: Mateo Flores 2+ 1,79 (%47); Şut: Pablo Gozalbez 2+ 1,79 (%47)
   birleşik: gol 2,5 (1,5Ü %72, 2,5Ü %46, 3,5Ü %25)
 g3409910 | 23:45 Porto – N. Madeira | Portekiz Premier Lig | Dep Korner 2,5 Üst 1,71 | piyasa 47.2 model - geçmiş - → %46 (başa baş %58,5) | alt: Dep 0,5 Üst 2,06 (%39); KG Var 2,15 (%37); İY 1,5 Üst 1,66 (%41); İY Korner 5,5 Üst 2,00 (%39); Korner 10,5 Üst 1,62 (%48); Korner 11,5 Üst 2,03 (%38)
   birleşik: gol 2,6 (1,5Ü %74, 2,5Ü %49, 3,5Ü %27)
 
 ## Bu sabahki kaynaklar
-Geldi: nesine_skor (4), nesine_bulten (122), iddaa_lab (170), arsiv (1265), iddaa_gecmis (3), football_analytics (2), odds_api (13), sportmonks (511), openligadb (144), sportmonks_oran (0), canli_oneri (22)
+Geldi: nesine_skor (0), nesine_bulten (122), iddaa_lab (170), arsiv (1266), iddaa_gecmis (3), football_analytics (2), odds_api (13), sportmonks (511), openligadb (144), sportmonks_oran (0), canli_oneri (22)
 Gelmedi: clubelo (URLError), api_football (anahtar geçersiz), bsd (günlük hak doldu, 03.00'te yenilenir)
 Yoklanan açık kaynaklar: OpenLigaDB yanıt verdi, TheSportsDB yanıt verdi. Tüm liste ve nedenleri: data/kaynak_listesi.json
 
@@ -31,7 +31,7 @@ Yoklanan açık kaynaklar: OpenLigaDB yanıt verdi, TheSportsDB yanıt verdi. T�
 Seçimler: beklenen %67,5, gerçekte %95 aralık %46–%81
 Taslak karnesi: ajanların çıkardığı seçimler 2/2 (beklenen 1,5), koydukları 0/0 (beklenen 0,0), ortak olanlar 5/6 (beklenen 4,7) → karar erken, 20 çıkarılmış seçim gerekir
 Piyasa mı model mi (16 seçim, log kaybı düşük iyi): piyasa 0,604, model 0,630 → fark henüz şanstan ayırt edilemiyor
-Pay ayıklama (351 maç): oransal 0,7784, üs 0,7788, shin 0,7766 · üs daha iyi değil · shin için karar erken
+Pay ayıklama (352 maç): oransal 0,7785, üs 0,7789, shin 0,7768 · üs daha iyi değil · shin için karar erken
 Kuponlar: Futbol 6/10 (beklenen 5,9, 1 birimlik oyunda 10 → 7,2) · Basket 1/2 (beklenen 1,4, 1 birimlik oyunda 2 → 1,1) · Genel 0/2 (beklenen 0,1, 1 birimlik oyunda 2 → 0,0)
 Son 7 gün: Futbol 6/10 (beklenen 5,9, 1 birimlik oyunda 10 → 7,2) · Basket 1/2 (beklenen 1,4, 1 birimlik oyunda 2 → 1,1) · Genel 0/2 (beklenen 0,1, 1 birimlik oyunda 2 → 0,0)
 Seçim türü: Alt 1/1 (beklenen 0,7, 1 birimlik oyunda 1 → 1,1) · Çifte şans 5/7 (beklenen 5,2, 1 birimlik oyunda 7 → 5,3) · Üst 5/8 (beklenen 5,3, 1 birimlik oyunda 8 → 6,2) · Korner 6/8 (beklenen 5,7, 1 birimlik oyunda 8 → 6,7) · Maç sonucu 0/2 (beklenen 0,6, 1 birimlik oyunda 2 → 0,0)
