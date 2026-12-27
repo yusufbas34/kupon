@@ -1,5 +1,5 @@
 {
- "zaman": "2026-12-27T21:15+03:00",
+ "zaman": "2026-12-27T23:53+03:00",
  "esik": {
   "n": 20,
   "z": -2,
@@ -9,14 +9,14 @@
  },
  "tur": {
   "gol": {
-   "n": 4,
-   "tutan": 2,
-   "beklenen": 3.0,
+   "n": 6,
+   "tutan": 4,
+   "beklenen": 4.6,
    "cesit": {
     "Maçta 1,5 Üst": {
-     "n": 4,
-     "tutan": 2,
-     "beklenen": 3.0,
+     "n": 6,
+     "tutan": 4,
+     "beklenen": 4.6,
      "okuma": 2,
      "ders": "beklenen toplam gol hem modelde hem bizim veride en az 2,9 olmalı"
     },
@@ -34,9 +34,9 @@
    "ad": "1,5 Üst"
   },
   "korner": {
-   "n": 5,
-   "tutan": 5,
-   "beklenen": 4.0,
+   "n": 6,
+   "tutan": 6,
+   "beklenen": 4.8,
    "cesit": {
     "Korner Üst": {
      "n": 3,
@@ -46,9 +46,9 @@
      "ders": null
     },
     "Korner Alt": {
-     "n": 2,
-     "tutan": 2,
-     "beklenen": 1.6,
+     "n": 3,
+     "tutan": 3,
+     "beklenen": 2.4,
      "okuma": 0,
      "ders": null
     }
@@ -164,21 +164,21 @@
    "ad": "Korner beklentisi çizgiye 1 kornerden yakın"
   },
   "oran": {
-   "n": 15,
-   "tutan": 13,
-   "beklenen": 11.2,
-   "son_n": 15,
-   "z": 1.08,
+   "n": 16,
+   "tutan": 14,
+   "beklenen": 11.9,
+   "son_n": 16,
+   "z": 1.18,
    "dinlenme": null,
    "suphe": false,
    "ad": "Oran 1,07 ve altı"
   },
   "dn": {
-   "n": 5,
-   "tutan": 5,
-   "beklenen": 4.0,
-   "son_n": 5,
-   "z": 1.15,
+   "n": 6,
+   "tutan": 6,
+   "beklenen": 4.8,
+   "son_n": 6,
+   "z": 1.25,
    "dinlenme": null,
    "suphe": false,
    "ad": "Nesine'nin oran vermediği seçim"
@@ -213,53 +213,59 @@
   ]
  ],
  "kapanis": {
-  "n": 13,
+  "n": 17,
   "dustu": {
    "n": 4,
    "tutan": 1
   },
   "ayni": {
-   "n": 7,
+   "n": 8,
    "tutan": 5
   },
   "cikti": {
-   "n": 2,
-   "tutan": 0
+   "n": 5,
+   "tutan": 2
   },
-  "ort": -0.33,
+  "ort": -0.99,
   "tur": {
    "gol": [
-    4,
-    0.46
+    6,
+    -0.3
    ],
    "sonuc": [
     5,
     0.57
    ],
    "genel": [
-    4,
-    -2.24
+    6,
+    -2.98
    ]
   }
  },
- "uyari": {
-  "3409857|1,5 Üst": [],
-  "3409858|1,5 Üst": [
-   "oran"
-  ],
-  "3409994|Korner 13,5 Alt": [
-   "dn"
-  ],
-  "g3409993|MS 2": [],
-  "g3409994|Korner 10,5 Üst": []
- },
+ "uyari": {},
  "sayim": {
-  "sans": 5,
+  "sans": 6,
   "okuma": 8,
   "arada": 4,
-  "belirsiz": 23
+  "belirsiz": 24
  },
  "yatan": [
+  {
+   "tur": "genel",
+   "gun": "2026-12-27",
+   "kupon": "Genel Kupon",
+   "kod": "g3409994",
+   "m": "Crystal Palace – Arsenal",
+   "l": "İngiltere Premier Lig",
+   "p": "Korner 10,5 Üst",
+   "o": "1,90",
+   "pr": 41,
+   "skor": "İY 0-0, MS 1-1, İY korner 0-4",
+   "karar": "belirsiz",
+   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "isaret": [],
+   "kapanis": 1.9
+  },
   {
    "tur": "genel",
    "gun": "2026-12-27",
@@ -275,6 +281,22 @@
    "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
    "isaret": [],
    "kapanis": 2.92
+  },
+  {
+   "tur": "genel",
+   "gun": "2026-12-27",
+   "kupon": "Genel Kupon",
+   "kod": "g3409993",
+   "m": "Man. Utd – Nottingham F.",
+   "l": "İngiltere Premier Lig",
+   "p": "MS 2",
+   "o": "2,86",
+   "pr": 28,
+   "skor": "İY 0-0, MS 2-0",
+   "karar": "sans",
+   "neden": "Seçtiğimiz taraf daha çok pozisyon buldu (xG 0,58–1,01 · isabetli şut 3–4).",
+   "isaret": [],
+   "kapanis": 3.14
   },
   {
    "tur": "sonuc",
