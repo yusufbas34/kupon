@@ -1,9 +1,9 @@
 {
  "ozet": {
-  "n": 18,
-  "tutan": 15,
-  "beklenen": 11.8,
-  "donus": 18.44
+  "n": 19,
+  "tutan": 16,
+  "beklenen": 12.5,
+  "donus": 19.79
  },
  "liste": [
   {
@@ -287,6 +287,36 @@
    "o": 1.35,
    "pr": 62,
    "dk": 26,
+   "sk": "0-0",
+   "res": "won",
+   "score": "MS 0-1"
+  },
+  {
+   "g": "2026-12-27",
+   "z": 1798390887724,
+   "kod": 3499449,
+   "br": 72531102,
+   "m": "Santa Clara – CF Estrela",
+   "l": "Portekiz Premier Lig",
+   "p": "Ev 3,5 Alt",
+   "o": 1.17,
+   "pr": 68,
+   "dk": 71,
+   "sk": "3-0",
+   "res": "pending",
+   "score": ""
+  },
+  {
+   "g": "2026-12-27",
+   "z": 1798390887724,
+   "kod": 3499431,
+   "br": 72221530,
+   "m": "Manchester United – Nottingham Forest",
+   "l": "İngiltere Premier Lig",
+   "p": "2,5 Alt",
+   "o": 1.33,
+   "pr": 67,
+   "dk": 30,
    "sk": "0-0",
    "res": "pending",
    "score": ""
