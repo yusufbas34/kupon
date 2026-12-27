@@ -383,14 +383,25 @@ def piyasa_beklenti(e):
         x = [min(max(v + min(max(s, -.4), .4), -2), 1.6) for v, s in zip(x, ((bb * ga - ab * gb) / d, (aa * gb - ab * ga) / d))]
     return [round(math.exp(v), 2) for v in x]
 
+BERABERE = 1.1      # Poisson beraberliği eksik sayar: 45.857 maçta beklenen %24,3, olan %26,1; ayrı tutulan 2.268 maçta da log kaybını düşürdü (27.12.2026)
+def sonuc_p(h, a):
+    """Beklenen gollerden maç sonucu olasılıkları {0: ev, 1: beraberlik, 2: deplasman}, beraberlik düzeltilmiş."""
+    p = [(i, j, pois(i, h) * pois(j, a) * (BERABERE if i == j else 1)) for i in range(11) for j in range(11)]; t = sum(v for *_, v in p)
+    return {k: sum(v for i, j, v in p if f(i, j)) / t for k, f in (("0", lambda i, j: i > j), ("1", lambda i, j: i == j), ("2", lambda i, j: i < j))}
+
+def ust_guclu(S):
+    """Aynı maçta 1,5 Üst en az o kadar güvenliyse ÇŞ 1-2 aday olmaz. 12.166 maçta ÇŞ 1-2 %76,2, yerine 1,5 Üst %79,6 tuttu (SISTEM.md)."""
+    u = max((s["pr"] for s in S if s["p"] == "1,5 Üst"), default=0)
+    return [s for s in S if s["p"] != "ÇŞ 1-2" or s["pr"] > u]
+
 def arsiv_gorus(B):
-    """Birleşik gol beklentisinden Poisson görüşü; iki takımın da en az ARSIV_MIN maçı gerekir."""
+    """Birleşik gol beklentisinden Poisson görüşü; iki takımın da en az ARSIV_MIN maçı gerekir. Maç sonucu, varsa takım gücü puanından (guc.py) hesaplanır."""
     g = B.get("gol")
     if not g or min(g["n"][0], g["n"][2]) < ARSIV_MIN: return None
     h, a = g["ev"], g["dep"]
     p = [(i, j, pois(i, h) * pois(j, a)) for i in range(11) for j in range(11)]; T = lambda f: sum(v for i, j, v in p if f(i, j))
     alt = T(lambda i, j: i + j < 3); var = T(lambda i, j: i and j)
-    return dict(lambda_home=h, lambda_away=a, ms={"0": T(lambda i, j: i > j), "1": T(lambda i, j: i == j), "2": T(lambda i, j: i < j)},
+    return dict(lambda_home=h, lambda_away=a, ms=sonuc_p(*(g.get("guc") or (h, a))),
                 au25={"Alt": alt, "Üst": 1 - alt}, kg={"Var": var, "Yok": 1 - var})
 
 def birlesik_satirlar(B, e):
@@ -549,6 +560,7 @@ def futbol_item(e, x, S, t, A, B, G, eksik=None):
     else: why.append("Model: iddaa·lab bu maçı kapsamıyor" + ("." if s["dis"] else ", ikinci görüş yok."))
     why += [form_satiri(T, ad_) for T, ad_ in F if len(T) >= 3]
     why += birlesik_satirlar(B, e) + aralarinda(G, e) + xg_satiri(A, e)
+    if (q := B.get("gol", {}).get("guc")) and re.match("MS |ÇŞ ", s["p"]): why.append(f"Takım gücü (rakibe göre düzeltilmiş): beklenen gol {tr(q[0],1)} – {tr(q[1],1)}.")
     if s["pa"] is not None: why.append(f"Geçmiş maç istatistiği: iki takımın birleşik {'korner' if kr else 'gol'} beklentisine göre bu seçim %{tr(s['pa'],1)}.")
     if s["xo"] and not s["dn"]: why.append(f"Dış piyasa: Avrupa bahis şirketlerinin ortalama oranı {s['xo']}, Nesine {tr(s['o'])}.")
     if s["dis"]: why.append("Dış görüş: " + ", ".join(f"{ad} %{tr(v,1)}" for ad, v in s["dis"].items()) + ".")
@@ -564,8 +576,8 @@ def futbol_item(e, x, S, t, A, B, G, eksik=None):
                 form=dict(h=form_kutu(*F[0]), a=form_kutu(*F[1])), _b={k: v["toplam"] for k, v in B.items()} | {"ust": {k: v["ust"] for k, v in B.items()}}, _eksik=eksik, _s=S[:4], _uyari=[w for w, v in (("korner geçmişi yok, yalnızca piyasa", "Korner" in s["p"] and not B.get("korner")), (f"güven %{KURAL['pr_hedef']} altında", s["pr"] < KURAL["pr_hedef"]), ("Nesine'de yok, dış oran", s["dn"]), ("model yok", not m_ and not s["dis"]), (f"piyasa-model farkı {tr(fark,0)}", fark > KURAL["fark"])) if v])
 
 def sira(i):
-    """Önce hata analistinin ek kontrolüne takılmayan, sonra hedef güveni tutan, sonra Nesine'de olan, sonra değeri en iyi olan (siralama x oran)."""
-    return "ders" in (i.get("_hata") or []), i["pr"] < KURAL["pr_hedef"], bool(i.get("dn")), bool(i.get("_hata")), -siralama(i) * sayi(i["o"])
+    """Önce hata analistinin ek kontrolüne takılmayan, sonra hedef güveni tutan, sonra Nesine'de olan, sonra güveni en yüksek olan (eşitse oranı yüksek olan). Güven x oran kullanılmaz: Nesine'de her güven düzeyinde aynı çıkıyor (0,83), sırayı rastgele yapıyordu."""
+    return "ders" in (i.get("_hata") or []), i["pr"] < KURAL["pr_hedef"], bool(i.get("dn")), bool(i.get("_hata")), -siralama(i), -sayi(i["o"])
 
 def kupon_kur(T, gun):
     """T: {tür: maçlar}. Her maç günde en çok bir kuponda yer alır; seçeneği az olan tür önce seçer, önce her türe birer kupon kurulur."""
@@ -750,14 +762,15 @@ def sabah():
     global KRN
     try: KRN = korner.guncelle()
     except ValueError as h: print("korner:", h)
-    A = arsiv_oku(); DG = dis.topla(ev, gun, cek, kaynak, oku, yaz, os.path.join(AUTO, "dis.json"))
+    import guc; GU = guc.guncelle(gun); A = arsiv_oku(); DG = dis.topla(ev, gun, cek, kaynak, oku, yaz, os.path.join(AUTO, "dis.json"))
     for e in fut:
         x = X[e["C"]]; G = GM.get(str(e["C"])); B = birlestir(A, e, G)
+        if "gol" in B and (q := guc.beklenti(GU, e["HN"], e["AN"], e["_l"], gun)): B["gol"]["guc"] = [round(v, 2) for v in q]
         z = x or arsiv_gorus(B); pb = None if x else piyasa_beklenti(e)      # canlı maç ajanı maç öncesi gol beklentisini buradan alır: model, yoksa piyasa, o da yoksa geçmiş
         M.append(dict(c=e["C"], dis=sorted(DG.get(str(e["C"]), {})), bek=pb or ([round(z["lambda_home"], 2), round(z["lambda_away"], 2)] if z else None), t=e["T"], m=f"{e['HN']} – {e['AN']}", l=e["_l"], **{k: {q: v[q] for q in ("ev", "dep", "toplam", "ust", "n")} for k, v in B.items()}))
         if e["_t"] > t + dt.timedelta(minutes=75): GA += genel_adaylari(e, x, arsiv_gorus(B), DG.get(str(e["C"])), B.get("korner"), (G, A)); GE[e["C"]] = (e, x, t, A, B, G, eksik_bul(DG.get(str(e["C"]), {})))
         S = secenekler(e, x, arsiv_gorus(B), DG.get(str(e["C"])), B.get("korner"), (G, A))
-        S = [s for s in S if s["pr"] >= KURAL["pr_min"] and any(r.match(s["p"]) for _, r in TUR.values())]
+        S = [s for s in ust_guclu(S) if s["pr"] >= KURAL["pr_min"] and any(r.match(s["p"]) for _, r in TUR.values())]
         if not S: elenen["pr düşük"] += 1; continue
         S = [s for s in S if s["mbs"] <= KURAL["mac"]]
         if not S: elenen["MBS"] += 1; continue

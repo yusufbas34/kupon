@@ -19,7 +19,7 @@ Her maç için sırayla bak:
 
 6. Pazara göre etkenler; `why` içinde seçimin türüne uyanları sayısıyla yaz:
    - 1,5 Üst, 3,5 ve 4,5 alt/üst: beklenen toplam gol çizgiden ne kadar uzak, son maçlarda kaç kez tuttu, golcü ya da stoper eksiği, sıkışık takvim. Takım golünde rakibin yediği gol.
-   - Çifte şans ve maç sonucu: ev/deplasman formu, tablo farkı, eksikler, maçın kimin için önemli olduğu, beraberlik ihtimali.
+   - Çifte şans ve maç sonucu: ev/deplasman formu, tablo farkı, eksikler, maçın kimin için önemli olduğu, beraberlik ihtimali. ÇŞ 1-2 yalnızca aynı maçtaki 1,5 Üst'ten daha güvenliyse alınır; sistem ötekileri eler, `alt` ya da yedekle geri getirme. "Takım gücü" satırı golü rakibin gücüne göre düzeltir, form satırıyla çelişirse ona ağırlık ver.
    - Korner (maç, takım, ilk yarı): beklenti çizgiden ne kadar uzak, iki takımın kendi ve rakip korneri, son maçlarda kaç kez tuttu. İlk yarı beklentisi toplamın %47'sidir. "korner geçmişi yok" uyarısı varsa bunu açıkça yaz ve puanı düşür.
    - Basket sayı alt/üst: iki takımın attığı ve yediği sayı, maçtan maça oynama. Handikap ve maç sonucu: beklenen fark çizgiden ne kadar uzak, yıldız eksiği, üst üste maç.
    "Nesine'de yok, dış oran" uyarısı varsa bunu `why` içinde açıkça söyle.

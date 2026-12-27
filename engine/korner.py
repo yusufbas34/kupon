@@ -45,8 +45,8 @@ def isle(D, l, m, k):
         T = D["takim"].setdefault(str(m[f"{t}_team_id"]), {"g": [0, 0, 0], "s5": [0, 0, 0], "ev": [0, 0, 0], "dep": [0, 0, 0]})
         T["ad"], T["l"] = m[f"{t}_team"], l; T["g"] = kay(T["g"], x, SON); T["s5"] = kay(T["s5"], x, KISA); T[s] = kay(T[s], x, KISA)
 
-def yeniler(l, imlec, bit):
-    L = []; o = 0; b = (imlec or [BAS])[0][:10]
+def yeniler(l, imlec, bit, bas=BAS):
+    L = []; o = 0; b = (imlec or [bas])[0][:10]
     while True:
         d = al(f"/events/?league_id={l}&status=finished&date_from={b}&date_to={bit}&limit=200&offset={o}"); L += d["results"]; o += 200
         if not d.get("next"): break

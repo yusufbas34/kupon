@@ -113,6 +113,13 @@ _k = lambda t: dict(why=[f"Korner birleşik: beklenen toplam {t} (5,0 + 5,0) →
 esit([hata.ders_gecer("Maçta 1,5 Üst", _i("1,5 Üst", **_w("1,45 – 1,55", "2,8"))), hata.ders_gecer("Maçta 1,5 Üst", _i("1,5 Üst", **_w("1,45 – 1,45", "2,9"))), hata.ders_gecer("Maçta 1,5 Üst", _i("1,5 Üst")),
       hata.ders_gecer("Korner Üst", _i("Korner 7,5 Üst", **_k("10,0"))), hata.ders_gecer("Korner Alt", _i("Korner 13,5 Alt", **_k("11,1"))), hata.ders_gecer("ÇŞ 1-2", _i("ÇŞ 1-2", pl=71, vt=90)), hata.ders_gecer("ÇŞ 1-2", _i("ÇŞ 1-2", pl=78, vt=73))], [False, True, False, True, False, False, True], "ek hata kontrolü")
 esit([K.siralama(dict(p=p, pr=76, vt=86)) for p in ("ÇŞ 1-2", "1,5 Üst", "Ev Korner 4,5 Üst")] + [hata.isaretler(_i(p, vt=70)) for p in ("1,5 Üst", "Korner 13,5 Alt")], [76, 76, 81, [], ["veri"]], "takımların tutturma oranı yalnızca kornerde sayılır")
+import guc
+gc_o, gc_T = guc.puanla([("a", "b", 3, 0), ("c", "d", 1, 1), ("b", "a", 0, 2), ("d", "c", 1, 1)] * 40); gc_D = dict(gun="2027-01-01", lig={"1": dict(ort=gc_o, takim={"Arsenal": gc_T["a"], "Chelsea": gc_T["b"]})}); gc_g = K.dt.date(2027, 1, 3)
+gc_h, gc_a = guc.beklenti(gc_D, "Arsenal", "Chelsea", "İngiltere Premier Lig", gc_g); esit(gc_h > 1.6 > .8 > gc_a, True, "güçlü takımın beklentisi yüksek")
+esit([guc.beklenti(gc_D, "Arsenal", "Chelsea", "İngiltere Premier Lig", K.dt.date(2027, 1, 20)), guc.beklenti(gc_D, "Arsenal", "Yok FK", "İngiltere Premier Lig", gc_g), guc.beklenti({}, "a", "b", "x", gc_g)], [None] * 3, "güç puanı eskiyse ya da takım yoksa kullanılmaz")
+gc_p = K.sonuc_p(1.4, 1.2); esit([round(sum(gc_p.values()), 6), round(gc_p["1"], 2)], [1.0, .28], "beraberlik düzeltmesi")
+gc_u = lambda a, b: [s["p"] for s in K.ust_guclu([dict(p="ÇŞ 1-2", pr=a), dict(p="1,5 Üst", pr=b), dict(p="ÇŞ 1-X", pr=70)])]
+esit([gc_u(76, 76), gc_u(77, 76), len(K.ust_guclu([dict(p="ÇŞ 1-2", pr=70)]))], [["1,5 Üst", "ÇŞ 1-X"], ["ÇŞ 1-2", "1,5 Üst", "ÇŞ 1-X"], 1], "1,5 Üst güçlüyse ÇŞ 1-2 seçilmez")
 import editor
 _s = lambda s: K.dt.datetime(2027, 1, 1, s, 30, tzinfo=K.TSI)
 esit([K.taslak_sabit({}, _s(9), False), K.taslak_sabit({"coupons": []}, _s(3), False), K.taslak_sabit({"coupons": []}, _s(3), True), K.taslak_sabit({"coupons": []}, _s(6), False), K.taslak_sabit({"coupons": []}, _s(18), False)], [False, False, True, True, True], "gün içinde yeni kupon üretilmez")
