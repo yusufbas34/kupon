@@ -17009,7 +17009,97 @@
      "pt": 19
     }
    },
-   "gun": "2026-12-27"
+   "gun": "2026-12-27",
+   "bsd": {
+    "hakem": {
+     "ad": "Kevin van Damme",
+     "mac": 53,
+     "sari": 3.94,
+     "kirmizi": 0.21,
+     "gol": 2.87,
+     "faul": 21.0
+    },
+    "ort": {
+     "h": {
+      "korner": [
+       4.8,
+       10
+      ],
+      "sari": [
+       2.2,
+       10
+      ],
+      "xg": [
+       0.9,
+       9
+      ]
+     },
+     "a": {
+      "korner": [
+       2.9,
+       9
+      ],
+      "sari": [
+       1.9,
+       9
+      ],
+      "xg": [
+       1.6,
+       9
+      ]
+     }
+    },
+    "hava": {
+     "ne": "rain",
+     "c": 2,
+     "ruzgar": 14.9
+    },
+    "gun": "2026-12-27",
+    "eksik": {
+     "h": [
+      "Adeshina Ibrahim Ayodele (sakat)",
+      "Bouke Boersma (sakat)",
+      "Kobe Corbanie (sakat)",
+      "Marco Decherf (sakat)",
+      "Massimo Decoene (sakat)"
+     ],
+     "a": []
+    },
+    "durum": "tahmini",
+    "dizilis": {
+     "h": "3-4-1-2",
+     "a": "4-3-3"
+    },
+    "on1": {
+     "h": [
+      "O. De Wolf",
+      "C. J. V. Meirvenne",
+      "J. Marsa",
+      "M. Eerdhuijzen",
+      "T. Koudou",
+      "D. Praet",
+      "F. Hammar",
+      "D. Salifou",
+      "M. Van Brederode",
+      "M. Lohunanu-Mbasi",
+      "S. Michez"
+     ],
+     "a": [
+      "B. Gabriel",
+      "Y. Cappelle",
+      "J. Kiilerich",
+      "L. Lemoine",
+      "S. Diakité",
+      "B. D. Jaegere",
+      "T. Claes",
+      "E. Lofolomo",
+      "M. Aké",
+      "A. Ementa",
+      "M. Mbaye"
+     ]
+    },
+    "zaman": "2026-12-27T03:44+03:00"
+   }
   },
   "3409858": {
    "h": "KAA Gent",
@@ -17700,7 +17790,100 @@
      "pt": 16
     }
    },
-   "gun": "2026-12-27"
+   "gun": "2026-12-27",
+   "bsd": {
+    "hakem": {
+     "ad": "Jan Boterberg",
+     "mac": 67,
+     "sari": 3.75,
+     "kirmizi": 0.13,
+     "gol": 2.82,
+     "faul": 21.6
+    },
+    "ort": {
+     "h": {
+      "korner": [
+       5.7,
+       10
+      ],
+      "sari": [
+       2.0,
+       10
+      ],
+      "xg": [
+       1.7,
+       10
+      ]
+     },
+     "a": {
+      "korner": [
+       4.0,
+       10
+      ],
+      "sari": [
+       3.8,
+       10
+      ],
+      "xg": [
+       1.5,
+       10
+      ]
+     }
+    },
+    "hava": {
+     "ne": "rain",
+     "c": 2,
+     "ruzgar": 16.4
+    },
+    "gun": "2026-12-27",
+    "eksik": {
+     "h": [
+      "Christian Burgess (sakat)",
+      "Mouhamed El Ngom (sakat)",
+      "Tibe De Vlieger (sakat)"
+     ],
+     "a": [
+      "Arthur Vermeeren (cezalı)",
+      "Daam Foulon (sakat)",
+      "Luca Schelfhout (cezalı)",
+      "Youssef Hamdaoui (sakat)"
+     ]
+    },
+    "durum": "tahmini",
+    "dizilis": {
+     "h": "3-4-2-1",
+     "a": "4-2-3-1"
+    },
+    "on1": {
+     "h": [
+      "D. Roef",
+      "T. Araújo",
+      "M. Paskotsi",
+      "S. Van Der Heyden",
+      "M. Volckaert",
+      "A. Kadri",
+      "L. Lopes",
+      "M. Delorge",
+      "M. Sonko",
+      "H. Goore",
+      "J. Vergara"
+     ],
+     "a": [
+      "T. B. Nozawa",
+      "C. Mejia",
+      "Á. Cortés",
+      "Y. Tsunashima",
+      "S. Renders",
+      "B. Deuff",
+      "M. Fofana",
+      "I. Salah",
+      "T. Somers",
+      "M. Frey",
+      "S. Porozo"
+     ]
+    },
+    "zaman": "2026-12-27T03:44+03:00"
+   }
   },
   "3409993": {
    "h": "Man. Utd",
@@ -18671,6 +18854,95 @@
       1
      ]
     ]
+   },
+   "bsd": {
+    "hakem": {
+     "ad": "Andy Madley",
+     "mac": 91,
+     "sari": 3.59,
+     "kirmizi": 0.11,
+     "gol": 3.19,
+     "faul": 22.8
+    },
+    "ort": {
+     "h": {
+      "korner": [
+       4.8,
+       10
+      ],
+      "sari": [
+       2.3,
+       10
+      ],
+      "xg": [
+       2.1,
+       10
+      ]
+     },
+     "a": {
+      "korner": [
+       3.8,
+       10
+      ],
+      "sari": [
+       2.1,
+       10
+      ],
+      "xg": [
+       1.6,
+       10
+      ]
+     }
+    },
+    "gun": "2026-12-27",
+    "eksik": {
+     "h": [
+      "Benjamin Šeško (sakat)",
+      "Carlos Baleba (sakat)",
+      "Leny Yoro (sakat)",
+      "Manuel Ugarte (sakat)"
+     ],
+     "a": [
+      "Chris Wood (sakat)",
+      "James McAtee (sakat)",
+      "Nicolás Domínguez (sakat)",
+      "Nicolò Savona (sakat)"
+     ]
+    },
+    "durum": "tahmini",
+    "dizilis": {
+     "h": "4-2-3-1",
+     "a": "3-4-2-1"
+    },
+    "on1": {
+     "h": [
+      "S. Lammens",
+      "L. Shaw",
+      "H. Maguire",
+      "L. Martínez",
+      "D. Dalot",
+      "K. Mainoo",
+      "Y. Tielemans",
+      "M. Rashford",
+      "B. Fernandes",
+      "B. Mbeumo",
+      "J. Zirkzee"
+     ],
+     "a": [
+      "M. Sels",
+      "N. Williams",
+      "Jair",
+      "Murillo",
+      "O. Aina",
+      "M. Gibbs-White",
+      "X. Schlager",
+      "R. Yates",
+      "D. Ndoye",
+      "L. Delap",
+      "D. Muñoz"
+     ]
+    },
+    "zaman": "2026-12-27T03:44+03:00"
    }
   },
   "3409994": {
@@ -19659,6 +19931,97 @@
       1
      ]
     ]
+   },
+   "bsd": {
+    "hakem": {
+     "ad": "Paul Tierney",
+     "mac": 51,
+     "sari": 3.8,
+     "kirmizi": 0.08,
+     "gol": 2.8,
+     "faul": 23.2
+    },
+    "ort": {
+     "h": {
+      "korner": [
+       3.0,
+       10
+      ],
+      "sari": [
+       2.5,
+       10
+      ],
+      "xg": [
+       1.7,
+       9
+      ]
+     },
+     "a": {
+      "korner": [
+       5.0,
+       10
+      ],
+      "sari": [
+       1.7,
+       10
+      ],
+      "xg": [
+       1.9,
+       10
+      ]
+     }
+    },
+    "gun": "2026-12-27",
+    "eksik": {
+     "h": [
+      "Ben Chilwell (sakat)",
+      "Chadi Riad (sakat)",
+      "Cheick Doucouré (sakat)",
+      "Honest Ahanor (sakat)",
+      "Ismaïla Sarr (sakat)",
+      "Jean-Philippe Mateta (sakat)",
+      "Jørgen Strand Larsen (sakat)",
+      "Quinten Timber (sakat)",
+      "Tyrick Mitchell (sakat)"
+     ],
+     "a": [
+      "Bukayo Saka (sakat)"
+     ]
+    },
+    "durum": "tahmini",
+    "dizilis": {
+     "h": "3-4-2-1",
+     "a": "4-2-3-1"
+    },
+    "on1": {
+     "h": [
+      "D. Henderson",
+      "J. Canvot",
+      "A. Disasi",
+      "C. Richards",
+      "Y. Pino",
+      "J. Lerma",
+      "D. Kamada",
+      "A. Wharton",
+      "D. McNeil",
+      "E. Nketiah",
+      "Ó. Mingueza"
+     ],
+     "a": [
+      "D. Raya",
+      "P. Hincapié",
+      "G. Magalhães",
+      "E. Konsa",
+      "B. White",
+      "D. Rice",
+      "B. Guimarães",
+      "C. Tzolis",
+      "M. Ødegaard",
+      "N. Madueke",
+      "K. Havertz"
+     ]
+    },
+    "zaman": "2026-12-27T03:44+03:00"
    }
   },
   "3409929": {
@@ -20584,6 +20947,87 @@
       2
      ]
     ]
+   },
+   "bsd": {
+    "ort": {
+     "h": {
+      "korner": [
+       5.6,
+       10
+      ],
+      "sari": [
+       2.2,
+       10
+      ],
+      "xg": [
+       2.1,
+       10
+      ]
+     },
+     "a": {
+      "korner": [
+       4.8,
+       10
+      ],
+      "sari": [
+       1.8,
+       10
+      ],
+      "xg": [
+       1.4,
+       10
+      ]
+     }
+    },
+    "gun": "2026-12-27",
+    "eksik": {
+     "h": [
+      "Calvin Miller (sakat)",
+      "Craig Halkett (sakat)",
+      "Harry Milne (sakat)",
+      "Stephen Kingsley (sakat)"
+     ],
+     "a": [
+      "Ante Šuto (sakat)",
+      "Felix Passlack (sakat)",
+      "Kanayochukwu Megwa (sakat)",
+      "Rocky Bushiri (sakat)"
+     ]
+    },
+    "durum": "tahmini",
+    "dizilis": {
+     "h": "4-4-2",
+     "a": "4-2-3-1"
+    },
+    "on1": {
+     "h": [
+      "B. Reus",
+      "C. Borchgrevink",
+      "J. McCart",
+      "S. Findlay",
+      "J. Altena",
+      "J. McPake",
+      "L. Mendy",
+      "L. Kabashi",
+      "S. Kerjota",
+      "C. Braga",
+      "P. L. Kabore"
+     ],
+     "a": [
+      "R. Sallinger",
+      "J. Obita",
+      "J. Kerr",
+      "M. Ivezić",
+      "A. Williams",
+      "M. C. Chaiwa",
+      "J. Newell",
+      "J. Mulligan",
+      "J. McGrath",
+      "M. Boyle",
+      "O. Elding"
+     ]
+    },
+    "zaman": "2026-12-27T03:44+03:00"
    }
   },
   "3409913": {
@@ -21273,6 +21717,98 @@
    "krn": {
     "h": [],
     "a": []
+   },
+   "bsd": {
+    "hakem": {
+     "ad": "Miguel Nogueira",
+     "mac": 74,
+     "sari": 4.49,
+     "kirmizi": 0.28,
+     "gol": 2.54,
+     "faul": 26.0
+    },
+    "ort": {
+     "h": {
+      "korner": [
+       5.3,
+       9
+      ],
+      "sari": [
+       3.1,
+       10
+      ],
+      "xg": [
+       1.1,
+       8
+      ]
+     },
+     "a": {
+      "korner": [
+       3.6,
+       8
+      ],
+      "sari": [
+       2.0,
+       10
+      ],
+      "xg": [
+       1.1,
+       8
+      ]
+     }
+    },
+    "hava": {
+     "ne": "rain",
+     "c": 18,
+     "ruzgar": 29.1
+    },
+    "gun": "2026-12-27",
+    "eksik": {
+     "h": [
+      "Gonçalo Paciência (sakat)",
+      "Lucas Soares (sakat)"
+     ],
+     "a": [
+      "Abraham Marcus (sakat)",
+      "Eddy Doué (cezalı)",
+      "Jefferson Encada (sakat)",
+      "Max Scholze (sakat)"
+     ]
+    },
+    "durum": "tahmini",
+    "dizilis": {
+     "h": "4-2-3-1",
+     "a": "4-2-3-1"
+    },
+    "on1": {
+     "h": [
+      "L. França",
+      "G. Romão",
+      "E. Fernandes",
+      "P. Pacheco",
+      "E. Antunes",
+      "P. Ferreira",
+      "D. Borges",
+      "L. Fernando",
+      "J. Vasconcelos",
+      "Brenner",
+      "Sorriso"
+     ],
+     "a": [
+      "L. Linck",
+      "L. M. Davin",
+      "Luan Patrick",
+      "S. Leković",
+      "K. Jansson",
+      "L. Zvonarek",
+      "J. Jordán",
+      "I. Stoica",
+      "S. Serra",
+      "A. Souza",
+      "L. Antonetti"
+     ]
+    },
+    "zaman": "2026-12-27T03:44+03:00"
    }
   },
   "3409995": {
@@ -21917,7 +22453,98 @@
      "pt": 23
     }
    },
-   "gun": "2026-12-27"
+   "gun": "2026-12-27",
+   "bsd": {
+    "hakem": {
+     "ad": "Farai Hallam",
+     "mac": 84,
+     "sari": 3.73,
+     "kirmizi": 0.02,
+     "gol": 2.67,
+     "faul": 23.2
+    },
+    "ort": {
+     "h": {
+      "korner": [
+       3.7,
+       10
+      ],
+      "sari": [
+       1.3,
+       10
+      ],
+      "xg": [
+       1.1,
+       10
+      ]
+     },
+     "a": {
+      "korner": [
+       5.6,
+       10
+      ],
+      "sari": [
+       2.6,
+       10
+      ],
+      "xg": [
+       1.5,
+       9
+      ]
+     }
+    },
+    "gun": "2026-12-27",
+    "eksik": {
+     "h": [
+      "Haji Wright (sakat)",
+      "Josh Eccles (sakat)",
+      "Taiwo Awoniyi (sakat)"
+     ],
+     "a": [
+      "Aarón Anselmino (sakat)",
+      "Emmanuel Emegha (sakat)",
+      "Jamie Gittens (sakat)",
+      "Jorrel Hato (sakat)",
+      "Levi Colwill (cezalı)",
+      "Maxence Lacroix (sakat)",
+      "Reece James (sakat)"
+     ]
+    },
+    "durum": "tahmini",
+    "dizilis": {
+     "h": "4-2-3-1",
+     "a": "4-2-3-1"
+    },
+    "on1": {
+     "h": [
+      "C. Rushworth",
+      "J. DaSilva",
+      "E. Pinnock",
+      "S. Mfuni",
+      "M. v. Ewijk",
+      "B. Thomas",
+      "V. Torp",
+      "G. Hamer",
+      "Y. Gboho",
+      "T. Sakamoto",
+      "B. Thomas-Asante"
+     ],
+     "a": [
+      "E. Martínez",
+      "P. Chavarría",
+      "M. Caicedo",
+      "W. Fofana",
+      "J. Acheampong",
+      "R. Lavia",
+      "J. Henderson",
+      "C. Palmer",
+      "M. Rogers",
+      "P. Neto",
+      "D. Welbeck"
+     ]
+    },
+    "zaman": "2026-12-27T03:44+03:00"
+   }
   },
   "3409860": {
    "h": "Anderlecht",
@@ -22620,7 +23247,96 @@
      "pt": 17
     }
    },
-   "gun": "2026-12-27"
+   "gun": "2026-12-27",
+   "bsd": {
+    "hakem": {
+     "ad": "Eric Lambrechts",
+     "mac": 92,
+     "sari": 3.89,
+     "kirmizi": 0.16,
+     "gol": 3.03,
+     "faul": 22.4
+    },
+    "ort": {
+     "h": {
+      "korner": [
+       4.8,
+       10
+      ],
+      "sari": [
+       2.8,
+       10
+      ],
+      "xg": [
+       1.8,
+       10
+      ]
+     },
+     "a": {
+      "korner": [
+       5.6,
+       10
+      ],
+      "sari": [
+       2.0,
+       10
+      ],
+      "xg": [
+       1.9,
+       10
+      ]
+     }
+    },
+    "hava": {
+     "ne": "rain",
+     "c": 11,
+     "ruzgar": 14.1
+    },
+    "gun": "2026-12-27",
+    "eksik": {
+     "h": [
+      "Lucas Hey (sakat)",
+      "Tawfik Bentayeb (sakat)"
+     ],
+     "a": [
+      "Oumar Diouf (sakat)"
+     ]
+    },
+    "durum": "tahmini",
+    "dizilis": {
+     "h": "4-4-2",
+     "a": "4-2-3-1"
+    },
+    "on1": {
+     "h": [
+      "C. Coosemans",
+      "L. Pétrot",
+      "G. Biancone",
+      "A. Omobamidele",
+      "A. Maamar",
+      "L. Augustinsson",
+      "M. Stroeykens",
+      "L. Ambros",
+      "T. Aasgaard",
+      "M. Cvetković",
+      "A. Bertaccini"
+     ],
+     "a": [
+      "L. Kokubo",
+      "S. Taniguchi",
+      "V. Musliu",
+      "J. Pupe",
+      "R. Vanwesemael",
+      "N. Ishiwatari",
+      "A. Sissako",
+      "I. Sebaoui",
+      "R. Merlen",
+      "N. Mbuku",
+      "S. Baždar"
+     ]
+    },
+    "zaman": "2026-12-27T03:44+03:00"
+   }
   }
  }
 }

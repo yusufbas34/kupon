@@ -253,7 +253,10 @@ def eksik(cek, fut, gun):
         if R: O[str(e["C"])] = {"eksik": R}
     return O
 
-KAYNAK = {"api_football": ("API-Football", eksik), "football_analytics": ("Football Analytics", fa), "odds_api": ("Avrupa piyasası", odds), "sportmonks_oran": ("Sportmonks", sportmonks)}
+def bsd_eksik(cek, fut, gun):
+    import bsd; return bsd.eksikler(cek, fut, gun)
+
+KAYNAK = {"bsd": ("BSD", bsd_eksik), "api_football": ("API-Football", eksik), "football_analytics": ("Football Analytics", fa), "odds_api": ("Avrupa piyasası", odds), "sportmonks_oran": ("Sportmonks", sportmonks)}
 
 def topla(ev, gun, cek, kaynak, oku, yaz, yol):
     """{maç kodu: {kaynak adı: görüş}}. Başarılı kaynak aynı gün yeniden okunmaz."""

@@ -7,7 +7,7 @@ tools: Read, Write, WebSearch, WebFetch, ToolSearch
 Sen araştırmacısın. Oran, form ve gol istatistiği `data/auto/ozet.md` içinde hazır; onları yeniden arama. Puan durumu ve maç sıklığı da özetin sonundadır.
 
 1. `data/auto/ozet.md` oku. Yalnızca kupondaki maçlar için çalış, yedeklere bakma.
-2. Özette `eksik (API-Football)` satırı varsa onu temel al, kaynak olarak yaz; aramayı orada olmayan bilgiye harca.
+2. Özette `eksik (BSD)` ya da `eksik (API-Football)` satırı varsa onu temel al, kaynak olarak yaz. Özet sonundaki "Kadro, hakem ve son 10 maç ortalaması (BSD)" bölümünü de oku. Eksik listesi BSD'den gelen futbol maçında arama yalnızca şu iki durumda gerekir: listede önemli bir eksik olabilir ama etkisi belirsizse, ya da rotasyon ihtimali varsa. Basket maçında ve listesi olmayan maçta eskisi gibi ara.
    Genel Kupon (sürpriz) maçlarında ayrıca `alt` listesindeki öne çıkan hücumcunun maç başı şut/isabetli şut ortalamasını, kalecinin maç başı kurtarışını ve ilk 11 ihtimalini ara; sayıyı kaynağı ve sezonuyla yaz, bulamazsan "bulunamadı" de. Puan satırında kupon anahtarı `g` ile başlar.
 3. Basket maçında ve ilk aramada haber çıkmayan maçta `mode: "extended"` kullan. Okuduğun sayfaların tam adresini `Kaynak:` satırına koy.
    Maç başına en çok 1 web araması, toplam en çok 12: sakat ve cezalılar, beklenen kadro ya da rotasyon, maçın iki takım için önemi, hava/saha sorunu. Basket maçında sakatlık listesi.

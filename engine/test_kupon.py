@@ -77,5 +77,13 @@ _k = lambda ad, st, **p: dict(id=ad, name=ad, status=st, conf=60, odd="1,20", it
 K.dan_puan = lambda g: {}
 AK, OK_ = K.ajan_karne([("2026-12-25", [_k("a", "won", risk=6, analizci=5), _k("b", "lost", risk=4, analizci=5), _k("c", "lost", risk=7), _k(K.GENEL, "lost", risk=9)], _k("a", "won"))])
 esit([AK["risk"]["cift"], AK["risk"]["dogru"], AK["risk"]["ilk_n"], AK["risk"]["ilk_tutan"], AK["analizci"]["dogru"], AK["analizci"]["ilk_n"], OK_["tutan"], OK_["donus"]], [2, 1, 1, 0, .5, 0, 1, 1.2], "ajan karnesi")
+import bsd, os as _os
+_os.environ["BSD_KEY"] = "x"; _t = K.dt.datetime(2026, 12, 27, 17, tzinfo=K.TSI); _z = lambda d, L: dict(lineup_status=d, unavailable_players={"home": [dict(name="Ali", status="suspended")], "away": []}, lineups={s: dict(formation="4-4-2", players=[dict(short_name=x) for x in L]) for s in ("home", "away")})
+_kd = ["predicted", ["A", "B"]]
+def _cek(ad, u, h):
+    return json.dumps({"results": [dict(id=1, home_team="Coventry City", away_team="Chelsea", home_team_id=1, away_team_id=2, event_date="2026-12-27T14:00:00Z"), dict(id=2, home_team="Coventry City", away_team="Chelsea", event_date="2026-12-27T18:00:00Z")]} if "/events/?" in u else _z(*_kd) if "lineups" in u else {}).encode()
+_Y = bsd.bul(_cek, {7: ("Coventry", "Chelsea", _t), 8: ("Genk", "Gent", _t)}); _m = dict(h="Coventry", a="Chelsea", bas=_t.isoformat())
+bsd.guncelle(_cek, _m, _Y["7"], _t - K.dt.timedelta(hours=5)); _kd[:] = ["confirmed", ["A", "C"]]; bsd.guncelle(_cek, _m, _Y["7"], _t - K.dt.timedelta(hours=4)); _ara = _m["bsd"]["durum"]; bsd.guncelle(_cek, _m, _Y["7"], _t - K.dt.timedelta(minutes=50))
+esit([list(_Y), _Y["7"]["id"], _m["bsd"]["eksik"]["h"], _ara, _m["bsd"]["durum"], _m["bsd"]["surpriz"]["h"]], [["7"], 1, ["Ali (cezalı)"], "tahmini", "açıklandı", ["B"]], "BSD eşleme ve kadro")
 print("kural testleri tamam" if not kotu else f"{kotu} hata")
 sys.exit(bool(kotu))

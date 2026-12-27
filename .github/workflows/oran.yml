@@ -14,6 +14,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 engine/dosya.py
+        env: {BSD_KEY: '${{ secrets.BSD_KEY }}'}
       - run: python3 engine/kupon.py canli
         continue-on-error: true
       - run: |

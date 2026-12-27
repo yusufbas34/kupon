@@ -66,12 +66,12 @@ Kupon: ${m.kupon}. Toplam oran sabah ${i.o}, şimdi ${m.oran}. Hepsinin birlikte
 Kuponu bütün olarak değerlendir: en zayıf maç hangisi, merdivene uyar mı, ille oynanacaksa bu mu? "guven" kuponun tamamı içindir.
 Çalışanların puanları (10 üzerinden): ${JSON.stringify(m.puanlar || {})}
 Son maçlar dizisi: [tarih, evde mi, rakip, attığı, yediği, ilk yarı attığı, ilk yarı yediği, lig]. Korner dizisi: [tarih, evde mi, rakip, korneri, rakip korneri, ilk yarı korneri, rakibin ilk yarı korneri].
-${m.maclar.map(x => `Maç: ${x.i.m} (${x.i.l}), ${su(x.bas)}. Seçim: ${x.i.p}, oran ${x.oran}, güven %${x.i.pr}. Veri: ${JSON.stringify({ notlar: x.i.why, sonMaclar: x.dosya?.gec, korner: x.dosya?.krn, puanDurumu: x.dosya?.tablo })}`).join("\n")}`;
+${m.maclar.map(x => `Maç: ${x.i.m} (${x.i.l}), ${su(x.bas)}. Seçim: ${x.i.p}, oran ${x.oran}, güven %${x.i.pr}. Veri: ${JSON.stringify({ notlar: x.i.why, sonMaclar: x.dosya?.gec, korner: x.dosya?.krn, puanDurumu: x.dosya?.tablo, kadroVeHakem: x.dosya?.bsd })}`).join("\n")}`;
   return `Şu an: ${su(simdi)} (Türkiye). Maç: ${su(m.bas)}.
 Maç: ${i.m} (${i.l}). Seçim: ${i.p}. Sabah oranı ${i.o}, şimdiki oran ${m.oran}.
 Bu oranda zarar etmemek için gereken tutma ihtimali %${(100 / m.oran).toFixed(1)}. Sabahki güven %${i.pr}.
 Son maçlar dizisi: [tarih, evde mi, rakip, attığı, yediği, ilk yarı attığı, ilk yarı yediği, lig].
-Veri: ${JSON.stringify({ notlar: i.why, digerSecimler: i.alt, sonMaclar: m.dosya?.gec, korner: m.dosya?.krn, puanDurumu: m.dosya?.tablo, ajanlarinTartismasi: m.tartisma?.map(s => ({ kim: s.k, soz: s.t })) })}`;
+Veri: ${JSON.stringify({ notlar: i.why, digerSecimler: i.alt, sonMaclar: m.dosya?.gec, korner: m.dosya?.krn, puanDurumu: m.dosya?.tablo, kadroVeHakem: m.dosya?.bsd, ajanlarinTartismasi: m.tartisma?.map(s => ({ kim: s.k, soz: s.t })) })}`;
 }
 
 const adresler = (x, S = new Set()) => { if (Array.isArray(x)) x.forEach(y => adresler(y, S)); else if (x && typeof x === "object") for (const [k, v] of Object.entries(x)) k === "url" && typeof v === "string" ? S.add(v) : adresler(v, S); return S; };

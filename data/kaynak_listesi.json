@@ -152,8 +152,8 @@
   "ad": "BSD (Bzzoiro)",
   "adres": "https://sports.bzzoiro.com/docs/",
   "ne": "Maç maç sakat ve cezalı, tahmini ve kesin kadro, xG, korner, kart, hakem, hava, piyasa ortalaması",
-  "durum": "anahtar gerekiyor",
-  "neden": "Futbol ücretsiz, günde 7.500 istek. Türkiye, Belçika, İskoçya, Portekiz, Championship, Danimarka ve Hollanda bu sezon tam kapsamda. Lisansı saklamaya, yapay zekâyla işlemeye ve kendi sitende göstermeye izin veriyor; ham veriyi toplu dağıtmak yasak. İlk sıradaki aday."
+  "durum": "kullanılıyor",
+  "neden": "Futbol ücretsiz, günde 7.500 istek. Türkiye, Belçika, İskoçya, Portekiz, Championship, Danimarka ve Hollanda bu sezon tam kapsamda. Lisansı saklamaya, yapay zekâyla işlemeye ve kendi sitende göstermeye izin veriyor; ham veriyi toplu dağıtmak yasak. Her sabah ve yarım saatte bir okunur (engine/bsd.py)."
  },
  {
   "ad": "Open-Meteo",
@@ -196,5 +196,19 @@
   "ne": "Bahis borsasının geçmiş oran hareketleri",
   "durum": "izin vermiyor",
   "neden": "27.12.2026'da ülke/ağ kısıtlamasıyla sayfayı açmadı (HTTP 403). Betfair hesabıyla giriş de istiyor. Tekrar deneme."
+ },
+ {
+  "ad": "Kornermatik",
+  "adres": "https://kornermatik.com",
+  "ne": "100'den fazla ligde takımların son 20 maçlık ilk yarı ve maç sonu korner istatistiği",
+  "durum": "izin vermiyor",
+  "neden": "27.12.2026: sayfa açılıyor ama robots.txt yapay zekâ botlarına (ClaudeBot dahil) ve verinin geldiği /api/ adresine izin vermiyor. Sitede elle bakılabilir; aynı veri BSD'de ve kendi arşivimizde var."
+ },
+ {
+  "ad": "TotalCorner",
+  "adres": "https://www.totalcorner.com/tr/",
+  "ne": "Maç maç korner istatistiği ve korner oranları",
+  "durum": "izin vermiyor",
+  "neden": "Site otomatik okumayı reddetti (HTTP 403). Aynı veri BSD'de ve kendi arşivimizde var."
  }
 ]

@@ -23,7 +23,7 @@ Elle çalıştırma: `gh api -X POST repos/yusufbas34/kupon/actions/workflows/ku
 Sayfalar: `index.html` ajan ofisi (ilk sayfa; Kuponlar içinde Canlı sekmesi, alt menüde ayrı Merdiven sayfası `#merdiven`. Merdiven, cihazda "Bunu oynadım" denen kuponları localStorage'dan hesaplar. Maç kartındaki Analiz ile tartışma aynı ölçüleri kullanır: `tartisma.js` `olculer`), `kuponlar.html` kuponlar ve oylar, `istatistik.html`, `kaynaklar.html`.
 
 ## Dış görüşler (`engine/dis_gorus.py`)
-Football Analytics (açık veri, CC BY 4.0) ve The Odds API (GitHub Secrets: `ODDS_API_KEY`). API-Football (`API_FOOTBALL_KEY`) eksik oyuncuları verir; yüzdeye girmez, özette `eksik` satırında durur. Günde bir kez okunur, `data/auto/dis.json` içinde durur. Güveni düşürebilir, yükseltemez.
+Football Analytics (açık veri, CC BY 4.0) ve The Odds API (GitHub Secrets: `ODDS_API_KEY`). BSD (`BSD_KEY`, `engine/bsd.py`, 27.12.2026) sakat ve cezalıyı, tahmini ve açıklanan ilk 11'i, hakemi ve son 10 maçın korner, kart, xG ortalamasını verir; `dosya.json` içinde `bsd` alanında durur, 3 saatte bir, son 90 dakikada her turda yenilenir, yüzdeye girmez. API-Football (`API_FOOTBALL_KEY`) yedektir, eksik oyuncuları verir; yüzdeye girmez, özette `eksik` satırında durur. Günde bir kez okunur, `data/auto/dis.json` içinde durur. Güveni düşürebilir, yükseltemez.
 Sportmonks (`SPORTMONKS_TOKEN`) planı İngiltere Premier Lig, Bundesliga, İskoçya Premiership ve Danimarka'yı kapsar; gol, takım golü, ilk yarı ve korner oranları The Odds API'nin eksiklerini tamamlar.
 İzin vermeyenler: istatistik.nesine.com (robots.txt), football-data.co.uk (Claude'u adıyla engelliyor). Kullanma.
 
