@@ -1,5 +1,5 @@
 {
- "zaman": "2026-12-27T23:53+03:00",
+ "zaman": "2026-12-28T00:01+03:00",
  "esik": {
   "n": 20,
   "z": -2,
@@ -244,10 +244,10 @@
  },
  "uyari": {},
  "sayim": {
-  "sans": 6,
+  "sans": 7,
   "okuma": 8,
   "arada": 4,
-  "belirsiz": 24
+  "belirsiz": 23
  },
  "yatan": [
   {
@@ -261,8 +261,8 @@
    "o": "1,90",
    "pr": 41,
    "skor": "İY 0-0, MS 1-1, İY korner 0-4",
-   "karar": "belirsiz",
-   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "karar": "sans",
+   "neden": "Kıl payı: maçta 10 korner oldu, çizgi 10,5.",
    "isaret": [],
    "kapanis": 1.9
   },

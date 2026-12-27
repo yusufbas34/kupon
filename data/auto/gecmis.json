@@ -1,612 +1,80 @@
 {
- "gun": "2026-12-27",
+ "gun": "2026-12-28",
  "mac": {
-  "3409859": [
+  "3409911": [
    [
-    "2026-07-15",
-    "O.H. Leuven",
-    "Lommel SK",
+    "2026-05-09",
+    "Penafiel",
+    "Maritimo",
     0,
     0,
-    5,
     1,
+    0,
     ""
    ],
    [
-    "2026-07-18",
-    "Lommel SK",
-    "Go Ahead Eagles",
-    1,
+    "2026-05-15",
+    "Maritimo",
+    "GD Chaves",
     0,
     2,
     1,
-    ""
-   ],
-   [
-    "2026-07-24",
-    "Lommel SK",
-    "ADO Den Haag",
-    0,
-    2,
-    0,
-    4,
-    ""
-   ],
-   [
-    "2026-08-01",
-    "KRC Genk",
-    "TOP Oss",
-    0,
-    0,
     3,
-    1,
-    ""
-   ],
-   [
-    "2026-08-02",
-    "KRC Genk",
-    "Twente",
-    2,
-    0,
-    2,
-    1,
     ""
    ],
    [
     "2026-08-08",
-    "St. Truidense",
-    "Lommel SK",
+    "Maritimo",
+    "Casa Pia",
+    0,
     0,
     1,
-    1,
-    1,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-08-09",
-    "Zulte Waregem",
-    "KRC Genk",
     0,
-    1,
-    2,
-    1,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-08-15",
-    "KRC Genk",
-    "Westerlo",
-    2,
-    2,
-    3,
-    2,
-    "Belçika Pro Lig"
+    ""
    ],
    [
     "2026-08-16",
-    "Lommel SK",
-    "Charleroi",
-    0,
-    0,
-    0,
+    "Famalicao",
+    "Maritimo",
     1,
-    "Belçika Pro Lig"
+    1,
+    1,
+    2,
+    ""
    ],
    [
     "2026-08-22",
-    "Antwerp",
-    "KRC Genk",
-    1,
-    1,
-    4,
-    4,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-08-23",
-    "Lommel SK",
-    "Westerlo",
-    2,
-    0,
-    4,
-    0,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-08-28",
-    "KRC Genk",
-    "SK Beveren",
-    3,
-    0,
-    4,
-    0,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-08-29",
-    "Cercle Brugge",
-    "Lommel SK",
-    0,
-    0,
-    0,
-    1,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-09-04",
-    "Lommel SK",
-    "Club Brugge",
-    0,
-    1,
-    0,
-    1,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-09-06",
-    "Anderlecht",
-    "KRC Genk",
-    0,
-    0,
-    0,
-    0,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-09-12",
-    "Union Saint Gilloise",
-    "Lommel SK",
-    2,
-    0,
-    5,
-    0,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-09-13",
-    "KRC Genk",
-    "KAA Gent",
-    0,
-    1,
-    1,
-    1,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-09-19",
-    "Lommel SK",
-    "Mechelen",
-    0,
-    0,
-    0,
-    0,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-09-20",
-    "Club Brugge",
-    "KRC Genk",
-    1,
-    0,
-    3,
-    0,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-09-26",
-    "KSV Diksmuide",
-    "Lommel SK",
-    0,
-    1,
-    0,
-    2,
-    ""
-   ],
-   [
-    "2026-10-03",
-    "KRC Genk",
-    "Fortuna Sittard",
-    1,
-    0,
-    1,
-    2,
-    ""
-   ],
-   [
-    "2026-10-09",
-    "SK Beveren",
-    "Lommel SK",
-    1,
-    1,
-    1,
-    3,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-10-10",
-    "KRC Genk",
-    "Kortrijk",
-    2,
-    0,
-    3,
-    0,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-10-17",
-    "RE Virton",
-    "KRC Genk",
-    0,
-    2,
-    0,
-    2,
-    ""
-   ],
-   [
-    "2026-10-18",
-    "St. Truidense",
-    "Lommel SK",
-    2,
-    1,
-    4,
-    1,
-    ""
-   ],
-   [
-    "2026-10-24",
-    "O.H. Leuven",
-    "Lommel SK",
-    0,
-    1,
-    2,
-    2,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-10-25",
-    "KRC Genk",
-    "Standard Liege",
-    1,
-    0,
-    2,
-    1,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-10-31",
-    "Mechelen",
-    "KRC Genk",
-    1,
-    0,
-    1,
-    0,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-11-01",
-    "Lommel SK",
-    "KAA Gent",
-    0,
-    0,
-    2,
-    0,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-11-07",
-    "Antwerp",
-    "Lommel SK",
-    1,
-    0,
-    2,
-    2,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-11-08",
-    "Union Saint Gilloise",
-    "KRC Genk",
-    0,
-    0,
-    1,
-    0,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-11-21",
-    "KRC Genk",
-    "RAAL La Louviere",
-    3,
-    0,
-    3,
-    0,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-11-22",
-    "Lommel SK",
-    "Standard Liege",
-    0,
-    1,
-    1,
-    2,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-11-28",
-    "Lommel SK",
-    "Zulte Waregem",
-    0,
-    0,
-    0,
-    1,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-11-29",
-    "St. Truidense",
-    "KRC Genk",
-    1,
-    0,
-    3,
-    3,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-12-05",
-    "Beerschot",
-    "KRC Genk",
-    0,
-    4,
-    0,
-    4,
-    ""
-   ],
-   [
-    "2026-12-11",
-    "KRC Genk",
-    "O.H. Leuven",
-    0,
-    0,
-    0,
-    2,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-12-12",
-    "Kortrijk",
-    "Lommel SK",
-    0,
-    1,
-    1,
-    1,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-12-19",
-    "Charleroi",
-    "KRC Genk",
-    1,
-    1,
-    2,
-    3,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-12-19",
-    "Lommel SK",
-    "RAAL La Louviere",
-    1,
-    1,
-    3,
-    3,
-    "Belçika Pro Lig"
-   ]
-  ],
-  "3409913": [
-   [
-    "2024-09-21",
-    "Santa Clara",
-    "Estrela",
-    0,
-    0,
-    1,
-    0,
-    ""
-   ],
-   [
-    "2025-02-23",
-    "Estrela",
-    "Santa Clara",
-    0,
-    0,
-    0,
-    0,
-    ""
-   ],
-   [
-    "2025-08-31",
-    "Santa Clara",
-    "Estrela",
-    0,
-    0,
-    0,
-    0,
-    ""
-   ],
-   [
-    "2026-02-07",
-    "Estrela",
-    "Santa Clara",
-    0,
-    0,
-    1,
-    0,
-    ""
-   ],
-   [
-    "2026-05-02",
-    "FC Arouca",
-    "Santa Clara",
-    1,
-    1,
-    2,
-    2,
-    ""
-   ],
-   [
-    "2026-05-11",
-    "Estrela",
-    "Famalicao",
-    0,
-    0,
-    0,
-    0,
-    ""
-   ],
-   [
-    "2026-05-11",
-    "Santa Clara",
-    "Nacional da Madeira",
-    1,
-    0,
-    2,
-    0,
-    ""
-   ],
-   [
-    "2026-05-16",
-    "Braga",
-    "Estrela",
-    1,
-    1,
-    2,
-    2,
-    ""
-   ],
-   [
-    "2026-05-16",
-    "FC Porto",
-    "Santa Clara",
-    0,
-    0,
-    1,
-    0,
-    ""
-   ],
-   [
-    "2026-07-22",
-    "FC Felgueiras 1932",
-    "Santa Clara",
-    0,
-    0,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-08-01",
-    "Estrela",
-    "AL Nassr",
-    1,
-    0,
-    4,
-    2,
-    ""
-   ],
-   [
-    "2026-08-08",
-    "Estrela",
-    "Sporting Lizbon",
-    0,
-    0,
-    2,
-    2,
-    ""
-   ],
-   [
-    "2026-08-10",
-    "Santa Clara",
-    "Nacional da Madeira",
-    2,
-    2,
-    2,
-    2,
-    ""
-   ],
-   [
-    "2026-08-15",
+    "Maritimo",
     "Académico de Viseu",
-    "Santa Clara",
-    0,
-    1,
-    0,
-    1,
-    ""
-   ],
-   [
-    "2026-08-15",
-    "Alverca",
-    "Estrela",
-    0,
     0,
     2,
     2,
-    ""
-   ],
-   [
-    "2026-08-23",
-    "Santa Clara",
-    "Famalicao",
-    1,
-    0,
-    1,
-    0,
+    2,
     ""
    ],
    [
     "2026-08-29",
-    "Alverca",
-    "Santa Clara",
-    0,
-    0,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-08-30",
-    "N. Madeira",
-    "Estrela",
+    "FC Arouca",
+    "Maritimo",
     1,
     1,
     2,
-    3,
+    1,
     ""
    ],
    [
     "2026-09-05",
-    "Estrela",
-    "Famalicao",
+    "Maritimo",
+    "Benfica",
     0,
     1,
-    2,
-    2,
-    ""
-   ],
-   [
-    "2026-09-06",
-    "Santa Clara",
-    "Rio Ave",
-    1,
     0,
-    4,
-    0,
+    3,
     ""
    ],
    [
     "2026-09-10",
-    "Estrela",
+    "CF Estrela",
     "Braga",
     1,
     1,
@@ -615,99 +83,89 @@
     ""
    ],
    [
-    "2026-09-13",
-    "FC Arouca",
-    "Santa Clara",
+    "2026-09-14",
+    "Braga",
+    "Estoril-Praia",
     0,
-    2,
+    0,
     1,
-    2,
+    0,
     ""
    ],
    [
     "2026-09-14",
-    "Rio Ave",
-    "Estrela",
-    1,
-    1,
+    "Moreirense FC",
+    "Maritimo",
+    2,
+    0,
     3,
-    3,
+    1,
     ""
    ],
    [
-    "2026-09-20",
-    "Estrela",
-    "Académico de Viseu",
+    "2026-09-19",
+    "Gil Vicente",
+    "Maritimo",
+    1,
     0,
-    2,
-    0,
-    2,
+    1,
+    1,
     ""
    ],
    [
     "2026-09-20",
     "Santa Clara",
-    "Sporting de Braga",
+    "Braga",
     0,
     0,
     0,
     0,
+    ""
+   ],
+   [
+    "2026-10-09",
+    "Braga",
+    "Sporting Lizbon",
+    1,
+    0,
+    1,
+    3,
     ""
    ],
    [
     "2026-10-10",
-    "Casa Pia",
-    "Santa Clara",
-    0,
-    0,
-    0,
+    "Maritimo",
+    "Porto",
     1,
-    ""
-   ],
-   [
-    "2026-10-11",
-    "FC Arouca",
-    "Estrela",
     1,
-    0,
-    1,
-    0,
-    ""
-   ],
-   [
-    "2026-10-17",
-    "Fazendense",
-    "Estrela",
-    0,
-    0,
     1,
     2,
+    ""
+   ],
+   [
+    "2026-10-15",
+    "Kopenhag",
+    "Braga",
+    0,
+    0,
+    3,
+    0,
     ""
    ],
    [
     "2026-10-18",
-    "CD Mafra",
-    "Santa Clara",
+    "Alcochetense",
+    "Maritimo",
+    0,
+    0,
     1,
-    1,
-    3,
     2,
     ""
    ],
    [
-    "2026-10-24",
-    "Estrela",
-    "Casa Pia",
-    0,
-    1,
-    0,
-    2,
-    ""
-   ],
-   [
-    "2026-10-26",
-    "Santa Clara",
-    "Benfica",
+    "2026-10-19",
+    "Braga",
+    "Gil Vicente",
     1,
     0,
     1,
@@ -715,18 +173,68 @@
     ""
    ],
    [
-    "2026-10-31",
-    "Moreirense FC",
-    "Estrela",
+    "2026-10-22",
+    "Braga",
+    "KAA Gent",
+    1,
     0,
+    2,
+    0,
+    ""
+   ],
+   [
+    "2026-10-23",
+    "Vitoria de Guimaraes",
+    "Maritimo",
+    1,
+    0,
+    5,
+    0,
+    ""
+   ],
+   [
+    "2026-10-25",
+    "N. Madeira",
+    "Braga",
+    1,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-10-27",
+    "Sporting Lizbon",
+    "Maritimo",
+    1,
     0,
     2,
     1,
+    ""
+   ],
+   [
+    "2026-10-29",
+    "Braga",
+    "Famalicao",
+    1,
+    2,
+    2,
+    2,
     ""
    ],
    [
     "2026-11-01",
-    "Marítimo",
+    "Braga",
+    "Famalicao",
+    0,
+    0,
+    3,
+    0,
+    ""
+   ],
+   [
+    "2026-11-01",
+    "Maritimo",
     "Santa Clara",
     0,
     1,
@@ -735,70 +243,100 @@
     ""
    ],
    [
-    "2026-11-08",
-    "Estrela",
-    "Benfica",
+    "2026-11-05",
+    "AGF Aarhus",
+    "Braga",
     0,
+    0,
+    0,
+    0,
+    ""
+   ],
+   [
+    "2026-11-08",
+    "Rio Ave",
+    "Braga",
+    0,
+    0,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-11-21",
+    "Maritimo",
+    "GD Chaves",
+    0,
+    0,
+    0,
+    0,
+    ""
+   ],
+   [
+    "2026-11-21",
+    "Vitoria de Guimaraes",
+    "Braga",
+    0,
+    1,
+    0,
+    2,
+    ""
+   ],
+   [
+    "2026-11-26",
+    "Braga",
+    "Kuopion",
+    2,
+    0,
+    4,
+    0,
+    ""
+   ],
+   [
+    "2026-11-27",
+    "Maritimo",
+    "N. Madeira",
+    0,
+    1,
+    1,
+    2,
+    ""
+   ],
+   [
+    "2026-11-30",
+    "Casa Pia",
+    "Braga",
+    1,
+    0,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-12-04",
+    "Sporting Lizbon",
+    "Maritimo",
     1,
     2,
     3,
-    ""
-   ],
-   [
-    "2026-11-08",
-    "Santa Clara",
-    "Gil Vicente",
-    1,
-    0,
-    1,
     2,
-    ""
-   ],
-   [
-    "2026-11-22",
-    "Estrela",
-    "Portimonense",
-    0,
-    0,
-    1,
-    0,
-    ""
-   ],
-   [
-    "2026-11-28",
-    "Moreirense FC",
-    "Santa Clara",
-    0,
-    1,
-    0,
-    2,
-    ""
-   ],
-   [
-    "2026-11-28",
-    "Vitoria de Guimaraes",
-    "Estrela",
-    1,
-    1,
-    1,
-    1,
     ""
    ],
    [
     "2026-12-05",
-    "Santa Clara",
-    "FC Porto",
-    0,
-    0,
+    "Braga",
+    "FC Arouca",
     2,
+    1,
+    3,
     2,
     ""
    ],
    [
-    "2026-12-06",
-    "Estrela",
-    "Gil Vicente",
-    1,
+    "2026-12-10",
+    "Brann",
+    "Braga",
+    0,
     0,
     1,
     0,
@@ -806,27 +344,47 @@
    ],
    [
     "2026-12-12",
-    "Estoril-Praia",
-    "Santa Clara",
+    "Maritimo",
+    "Rio Ave",
+    0,
     1,
-    0,
+    1,
     2,
-    0,
     ""
    ],
    [
-    "2026-12-13",
-    "Porto",
-    "Estrela",
+    "2026-12-14",
+    "Benfica",
+    "Braga",
     1,
-    1,
+    0,
     3,
+    2,
+    ""
+   ],
+   [
+    "2026-12-16",
+    "Maritimo",
+    "Lusitânia de Lourosa",
+    2,
+    1,
+    4,
+    1,
+    ""
+   ],
+   [
+    "2026-12-17",
+    "Braga",
+    "KF Egnatia Rrogozhine",
+    2,
+    2,
+    4,
     2,
     ""
    ],
    [
     "2026-12-20",
-    "Estrela",
+    "CF Estrela",
     "Maritimo",
     0,
     1,
@@ -835,2764 +393,142 @@
     ""
    ],
    [
-    "2026-12-20",
-    "Santa Clara",
-    "Vitoria de Guimaraes",
-    0,
-    0,
-    1,
-    1,
-    ""
-   ]
-  ],
-  "3409993": [
-   [
-    "2024-12-07",
-    "Man. Utd",
-    "Nottingham F.",
-    1,
-    1,
-    2,
-    3,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2025-04-01",
-    "Nottingham F.",
-    "Man. Utd",
-    1,
-    0,
-    1,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2025-11-01",
-    "Nottingham F.",
-    "Man. Utd",
-    0,
-    1,
-    2,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-05-17",
-    "Man. Utd",
-    "Nottingham F.",
-    1,
-    0,
-    3,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-08-08",
-    "Barcelona",
-    "Nottingham F.",
-    0,
-    0,
-    1,
-    0,
-    ""
-   ],
-   [
-    "2026-08-12",
-    "Nottingham F.",
-    "B. Leverkusen",
-    1,
-    1,
-    2,
-    1,
-    ""
-   ],
-   [
-    "2026-08-16",
-    "Nottingham F.",
-    "Brest",
-    2,
-    0,
-    2,
-    0,
-    ""
-   ],
-   [
-    "2026-08-22",
-    "Nottingham F.",
-    "Leeds United",
-    0,
-    0,
-    0,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-08-25",
-    "Nottingham F.",
-    "Leeds United",
-    0,
-    0,
-    0,
-    2,
-    ""
-   ],
-   [
-    "2026-08-29",
-    "Liverpool",
-    "Nottingham F.",
-    0,
-    1,
-    2,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-09-05",
-    "Nottingham F.",
-    "Tottenham ",
-    0,
-    0,
-    0,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-09-10",
-    "Man. Utd",
-    "Sabah FC",
-    3,
-    0,
-    4,
-    0,
-    ""
-   ],
-   [
-    "2026-09-12",
-    "Aston Villa",
-    "Nottingham F.",
-    0,
-    0,
-    1,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-09-13",
-    "Man. Utd",
-    "Manchester City",
-    0,
-    0,
-    0,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-09-16",
-    "Man. Utd",
-    "Brighton & Hove Albion",
-    2,
-    1,
-    2,
-    3,
-    ""
-   ],
-   [
-    "2026-09-19",
-    "Nottingham F.",
-    "Coventry",
-    0,
-    0,
-    0,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-09-20",
-    "Fulham",
-    "Man. Utd",
-    0,
-    0,
-    1,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-10",
-    "Man. Utd",
-    "Tottenham ",
-    0,
-    0,
-    1,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-11",
-    "Crystal Palace",
-    "Nottingham F.",
-    2,
-    1,
-    3,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-13",
-    "Atletico Madrid",
-    "Man. Utd",
-    1,
-    0,
-    2,
-    0,
-    ""
-   ],
-   [
-    "2026-10-18",
-    "Leeds United",
-    "Man. Utd",
-    0,
-    1,
-    1,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-18",
-    "Nottingham F.",
-    "Arsenal",
-    0,
-    0,
-    0,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-21",
-    "Como",
-    "Man. Utd",
-    1,
-    0,
-    4,
-    1,
-    ""
-   ],
-   [
-    "2026-10-23",
-    "Ipswich Town",
-    "Nottingham F.",
-    1,
-    1,
-    1,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-25",
-    "Man. Utd",
-    "Bournemouth",
-    0,
-    2,
-    0,
-    3,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-31",
-    "Brentford",
-    "Nottingham F.",
-    1,
-    0,
-    2,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-31",
-    "Chelsea",
-    "Man. Utd",
-    0,
-    0,
-    2,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-03",
-    "Man. Utd",
-    "AS Roma",
-    0,
-    2,
-    3,
-    2,
-    ""
-   ],
-   [
-    "2026-11-07",
-    "Nottingham F.",
-    "Manchester City",
-    2,
-    0,
-    3,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-08",
-    "Man. Utd",
-    "Aston Villa",
-    2,
-    2,
-    4,
-    4,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-21",
-    "Bournemouth",
-    "Nottingham F.",
-    2,
-    0,
-    2,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-22",
-    "Liverpool",
-    "Man. Utd",
-    2,
-    0,
-    4,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-25",
-    "Sporting Lizbon",
-    "Man. Utd",
-    1,
-    0,
-    2,
-    2,
-    ""
-   ],
-   [
-    "2026-11-27",
-    "Nottingham F.",
-    "Chelsea",
-    1,
-    0,
-    3,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-28",
-    "Man. Utd",
-    "Brentford",
-    0,
-    2,
-    0,
-    4,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-02",
-    "Hull City",
-    "Nottingham F.",
-    1,
-    1,
-    1,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-02",
-    "Newcastle United",
-    "Man. Utd",
-    1,
-    0,
-    2,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-05",
-    "Man. Utd",
-    "Coventry",
-    3,
-    0,
-    3,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-05",
-    "Nottingham F.",
-    "Brighton & Hove Albion",
-    0,
-    0,
-    0,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-08",
-    "Man. Utd",
-    "Leipzig",
-    1,
-    0,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-12-13",
-    "Crystal Palace",
-    "Man. Utd",
-    1,
-    0,
-    2,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-13",
-    "Sunderland",
-    "Nottingham F.",
-    1,
-    1,
-    2,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-20",
-    "Arsenal",
-    "Man. Utd",
-    2,
-    1,
-    3,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-20",
-    "Nottingham F.",
-    "Everton",
-    1,
-    0,
-    2,
-    1,
-    "İngiltere Premier Lig"
-   ]
-  ],
-  "3409860": [
-   [
-    "2024-07-27",
-    "Anderlecht",
-    "St. Truidense",
-    0,
-    0,
-    1,
-    0,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2024-12-15",
-    "St. Truidense",
-    "Anderlecht",
-    0,
-    1,
-    0,
-    2,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2025-10-19",
-    "St. Truidense",
-    "Anderlecht",
-    1,
-    2,
-    2,
-    2,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2025-12-13",
-    "Anderlecht",
-    "St. Truidense",
-    0,
-    0,
-    2,
-    1,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-04-23",
-    "St. Truidense",
-    "Anderlecht",
-    0,
-    0,
-    2,
-    0,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-05-21",
-    "Anderlecht",
-    "St. Truidense",
-    2,
-    0,
-    3,
-    1,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-08-30",
-    "Union Saint Gilloise",
-    "Anderlecht",
-    2,
-    0,
-    3,
-    0,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-09-02",
-    "St. Truidense",
-    "Union Saint Gilloise",
-    0,
-    1,
-    0,
-    3,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-09-03",
-    "Anderlecht",
-    "Kortrijk",
-    1,
-    0,
-    1,
-    0,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-09-05",
-    "St. Truidense",
-    "RAAL La Louviere",
-    1,
-    0,
-    4,
-    0,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-09-06",
-    "Anderlecht",
-    "KRC Genk",
-    0,
-    0,
-    0,
-    0,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-09-11",
-    "Mechelen",
-    "Anderlecht",
-    0,
-    1,
-    0,
-    1,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-09-12",
-    "SK Beveren",
-    "St. Truidense",
-    0,
-    0,
-    2,
-    0,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-09-16",
-    "Anderlecht",
-    "Olympique Lyonnais",
-    0,
-    2,
-    1,
-    2,
-    ""
-   ],
-   [
-    "2026-09-19",
-    "Anderlecht",
-    "Zulte Waregem",
-    1,
-    0,
-    3,
-    0,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-09-20",
-    "St. Truidense",
-    "Westerlo",
-    0,
-    1,
-    0,
-    2,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-10-10",
-    "Cercle Brugge",
-    "Anderlecht",
-    1,
-    0,
-    1,
-    2,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-10-11",
-    "Mechelen",
-    "St. Truidense",
-    3,
-    1,
-    4,
-    3,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-10-15",
-    "Dinamo Zagreb",
-    "Anderlecht",
-    0,
-    0,
-    1,
-    0,
-    ""
-   ],
-   [
-    "2026-10-15",
-    "St. Truidense",
-    "FC Iberia 1999",
-    1,
-    0,
-    2,
-    0,
-    ""
-   ],
-   [
-    "2026-10-18",
-    "Beerschot",
-    "Anderlecht",
-    1,
-    0,
-    2,
-    1,
-    ""
-   ],
-   [
-    "2026-10-18",
-    "St. Truidense",
-    "Lommel SK",
-    2,
-    1,
-    4,
-    1,
-    ""
-   ],
-   [
-    "2026-10-22",
-    "Jagiellonia Bialystok",
-    "Anderlecht",
-    0,
-    1,
-    0,
-    3,
-    ""
-   ],
-   [
-    "2026-10-22",
-    "Midtjylland",
-    "St. Truidense",
-    0,
-    1,
-    0,
-    1,
-    ""
-   ],
-   [
-    "2026-10-25",
-    "Club Brugge",
-    "St. Truidense",
-    2,
-    0,
-    3,
-    2,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-10-25",
-    "KAA Gent",
-    "Anderlecht",
-    1,
-    0,
-    4,
-    0,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-10-31",
-    "Anderlecht",
-    "Westerlo",
-    3,
-    0,
-    4,
-    1,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-11-01",
-    "St. Truidense",
-    "O.H. Leuven",
-    0,
-    0,
-    1,
-    2,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-11-05",
-    "Anderlecht",
-    "FC Red Bull Salzburg",
-    1,
-    0,
-    2,
-    0,
-    ""
-   ],
-   [
-    "2026-11-05",
-    "St. Truidense",
-    "Brann",
-    0,
-    0,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-11-08",
-    "Club Brugge",
-    "Anderlecht",
-    1,
-    0,
-    1,
-    1,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-11-08",
-    "St. Truidense",
-    "Zulte Waregem",
-    2,
-    1,
-    4,
-    1,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-11-21",
-    "Charleroi",
-    "St. Truidense",
-    1,
-    1,
-    2,
-    2,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-11-22",
-    "Anderlecht",
-    "O.H. Leuven",
-    0,
-    0,
-    1,
-    0,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-11-26",
-    "Hajduk Split",
-    "St. Truidense",
-    0,
-    1,
-    0,
-    2,
-    ""
-   ],
-   [
-    "2026-11-26",
-    "OFI Crete",
-    "Anderlecht",
-    0,
-    2,
-    1,
-    3,
-    ""
-   ],
-   [
-    "2026-11-29",
-    "Antwerp",
-    "Anderlecht",
-    0,
-    0,
-    0,
-    1,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-11-29",
-    "St. Truidense",
-    "KRC Genk",
-    1,
-    0,
-    3,
-    3,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-12-05",
-    "Charleroi",
-    "St. Truidense",
-    1,
-    0,
-    2,
-    1,
-    ""
-   ],
-   [
-    "2026-12-10",
-    "Anderlecht",
-    "Hoffenheim",
-    0,
-    3,
-    1,
-    4,
-    ""
-   ],
-   [
-    "2026-12-10",
-    "St. Truidense",
-    "Ajax",
-    0,
-    0,
-    2,
-    0,
-    ""
-   ],
-   [
-    "2026-12-13",
-    "Anderlecht",
-    "Charleroi",
-    0,
-    0,
-    3,
-    0,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-12-13",
-    "KAA Gent",
-    "St. Truidense",
-    0,
-    1,
-    2,
-    2,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-12-17",
-    "FC Lugano",
-    "St. Truidense",
-    2,
-    0,
-    2,
-    0,
-    ""
-   ],
-   [
-    "2026-12-20",
-    "St. Truidense",
-    "Kortrijk",
-    2,
-    0,
-    5,
-    1,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-12-20",
-    "Standard Liege",
-    "Anderlecht",
-    0,
-    1,
-    0,
-    2,
-    "Belçika Pro Lig"
-   ]
-  ],
-  "3409994": [
-   [
-    "2024-12-18",
-    "Arsenal",
-    "Crystal Palace",
-    0,
-    1,
-    3,
-    2,
-    ""
-   ],
-   [
-    "2024-12-21",
-    "Crystal Palace",
-    "Arsenal",
-    1,
-    3,
-    1,
-    5,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2025-04-23",
-    "Arsenal",
-    "Crystal Palace",
-    2,
-    1,
-    2,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2025-10-26",
-    "Arsenal",
-    "Crystal Palace",
-    1,
-    0,
-    1,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2025-12-23",
-    "Arsenal",
-    "Crystal Palace",
-    0,
-    0,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-05-24",
-    "Crystal Palace",
-    "Arsenal",
-    0,
-    1,
-    1,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-09-12",
-    "Sunderland",
-    "Arsenal",
-    0,
-    0,
-    0,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-09-15",
-    "Ipswich Town",
-    "Arsenal",
-    0,
-    2,
-    2,
-    4,
-    ""
-   ],
-   [
-    "2026-09-19",
-    "Brighton & Hove Albion",
-    "Arsenal",
-    2,
-    0,
-    3,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-09-20",
-    "Leeds United",
-    "Crystal Palace",
-    0,
-    0,
-    0,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-03",
-    "Crystal Palace",
-    "Bristol City",
-    0,
-    1,
-    0,
-    2,
-    ""
-   ],
-   [
-    "2026-10-10",
-    "Arsenal",
-    "Leeds United",
-    0,
-    0,
-    2,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-11",
-    "Crystal Palace",
-    "Nottingham Forest",
-    2,
-    1,
-    3,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-13",
-    "Arsenal",
-    "Lille",
-    0,
-    0,
-    3,
-    0,
-    ""
-   ],
-   [
-    "2026-10-15",
-    "Olympique Lyonnais",
-    "Crystal Palace",
-    2,
-    0,
-    3,
-    2,
-    ""
-   ],
-   [
-    "2026-10-18",
-    "Brighton & Hove Albion",
-    "Crystal Palace",
-    3,
-    0,
-    5,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-18",
-    "Nottingham Forest",
-    "Arsenal",
-    0,
-    0,
-    0,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-21",
-    "Bayern Münih",
-    "Arsenal",
-    1,
-    1,
-    2,
-    2,
-    ""
-   ],
-   [
-    "2026-10-22",
-    "Beşiktaş",
-    "Crystal Palace",
-    1,
-    0,
-    2,
-    2,
-    ""
-   ],
-   [
-    "2026-10-24",
-    "Arsenal",
-    "Everton",
-    1,
-    0,
-    2,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-25",
-    "Crystal Palace",
-    "Newcastle United",
-    0,
-    0,
-    0,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-27",
-    "Fleetwood",
-    "Arsenal",
-    1,
-    0,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-10-28",
-    "Fulham",
-    "Crystal Palace",
-    0,
-    1,
-    0,
-    1,
-    ""
-   ],
-   [
-    "2026-10-31",
-    "Tottenham ",
-    "Crystal Palace",
-    1,
-    0,
-    2,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-01",
-    "Liverpool",
-    "Arsenal",
-    0,
-    1,
-    0,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-04",
-    "Slavia Prag",
-    "Arsenal",
-    0,
-    2,
-    1,
-    2,
-    ""
-   ],
-   [
-    "2026-11-05",
-    "Crystal Palace",
-    "Hoffenheim",
-    0,
-    1,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-11-07",
-    "Arsenal",
-    "Hull City",
-    0,
-    0,
-    1,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-08",
-    "Crystal Palace",
-    "Liverpool",
-    0,
-    1,
-    1,
-    3,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-21",
-    "Coventry",
-    "Crystal Palace",
-    2,
-    2,
-    3,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-21",
-    "Newcastle United",
-    "Arsenal",
-    0,
-    1,
-    2,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-24",
-    "Arsenal",
-    "B. Dortmund",
-    1,
-    0,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-11-26",
-    "Crystal Palace",
-    "Real Sociedad",
-    0,
-    0,
-    2,
-    1,
-    ""
-   ],
-   [
-    "2026-11-29",
-    "Arsenal",
-    "Manchester City",
-    1,
-    1,
-    2,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-29",
-    "Crystal Palace",
-    "Hull City",
-    0,
-    1,
-    2,
-    3,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-02",
-    "Brentford",
-    "Arsenal",
-    0,
-    1,
-    1,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-02",
-    "Chelsea",
-    "Crystal Palace",
-    0,
-    0,
-    2,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-05",
-    "Aston Villa",
-    "Crystal Palace",
-    0,
-    3,
-    3,
-    3,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-06",
-    "Tottenham ",
-    "Arsenal",
-    1,
-    0,
-    1,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-09",
-    "Arsenal",
-    "Real Madrid",
-    2,
-    4,
-    2,
-    4,
-    ""
-   ],
-   [
-    "2026-12-10",
-    "Jagiellonia Bialystok",
-    "Crystal Palace",
-    2,
-    1,
-    2,
-    2,
-    ""
-   ],
-   [
-    "2026-12-13",
-    "Arsenal",
-    "Bournemouth",
-    1,
-    1,
-    4,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-13",
-    "Crystal Palace",
-    "Manchester United",
-    1,
-    0,
-    2,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-16",
-    "Crystal Palace",
-    "Sunderland",
-    1,
-    0,
-    1,
-    0,
-    ""
-   ],
-   [
-    "2026-12-20",
-    "Arsenal",
-    "Manchester United",
-    2,
-    1,
-    3,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-20",
-    "Sunderland",
-    "Crystal Palace",
-    0,
-    2,
-    2,
-    2,
-    "İngiltere Premier Lig"
-   ]
-  ],
-  "3409857": [
-   [
-    "2025-07-26",
-    "Zulte Waregem",
-    "Mechelen",
-    0,
-    1,
-    1,
-    1,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-02-28",
-    "Mechelen",
-    "Zulte Waregem",
-    1,
-    0,
-    2,
-    1,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-07-08",
-    "Zulte Waregem",
-    "Rakow Czestochowa",
-    2,
-    2,
-    4,
-    3,
-    ""
-   ],
-   [
-    "2026-07-25",
-    "Willem II",
-    "Mechelen",
-    0,
-    0,
-    1,
-    0,
-    ""
-   ],
-   [
-    "2026-07-25",
-    "Zulte Waregem",
-    "Sparta Rotterdam",
-    1,
-    2,
-    3,
-    2,
-    ""
-   ],
-   [
-    "2026-08-01",
-    "Beerschot",
-    "Zulte Waregem",
-    0,
-    2,
-    2,
-    2,
-    ""
-   ],
-   [
-    "2026-08-01",
-    "Dunkerque",
-    "Mechelen",
-    0,
-    0,
-    0,
-    0,
-    ""
-   ],
-   [
-    "2026-08-09",
-    "KAA Gent",
-    "Mechelen",
-    2,
-    0,
-    2,
-    0,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-08-09",
-    "Zulte Waregem",
-    "KRC Genk",
-    0,
-    1,
-    2,
-    1,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-08-15",
-    "Union Saint Gilloise",
-    "Zulte Waregem",
-    0,
-    0,
-    0,
-    0,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-08-16",
-    "Mechelen",
-    "Standard Liege",
-    1,
-    2,
-    3,
-    3,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-08-22",
-    "Charleroi",
-    "Mechelen",
-    1,
-    0,
-    2,
-    0,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-08-22",
-    "Zulte Waregem",
-    "SK Beveren",
-    2,
-    0,
-    4,
-    0,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-08-29",
-    "RAAL La Louviere",
-    "Mechelen",
-    2,
-    1,
-    2,
-    2,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-08-30",
-    "Westerlo",
-    "Zulte Waregem",
-    1,
-    1,
-    2,
-    2,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-09-05",
-    "Mechelen",
-    "Westerlo",
-    0,
-    2,
-    0,
-    4,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-09-06",
-    "Kortrijk",
-    "Zulte Waregem",
-    0,
-    0,
-    0,
-    2,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-09-11",
-    "Mechelen",
-    "Anderlecht",
-    0,
-    1,
-    0,
-    1,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-09-13",
-    "Zulte Waregem",
-    "Charleroi",
-    0,
-    1,
-    0,
-    1,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-09-19",
-    "Anderlecht",
-    "Zulte Waregem",
-    1,
-    0,
-    3,
-    0,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-09-19",
-    "Lommel SK",
-    "Mechelen",
-    0,
-    0,
-    0,
-    0,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-10-03",
-    "Mechelen",
-    "Karpaty Lviv",
-    0,
-    1,
-    2,
-    3,
-    ""
-   ],
-   [
-    "2026-10-10",
-    "Zulte Waregem",
-    "KAA Gent",
-    0,
-    1,
-    0,
-    2,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-10-11",
-    "Mechelen",
-    "St. Truidense",
-    3,
-    1,
-    4,
-    3,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-10-17",
-    "Zulte Waregem",
-    "RFC Seraing",
-    1,
-    0,
-    3,
-    0,
-    ""
-   ],
-   [
-    "2026-10-18",
-    "Mechelen",
-    "Eupen",
-    2,
-    1,
-    5,
-    1,
-    ""
-   ],
-   [
-    "2026-10-24",
-    "RAAL La Louviere",
-    "Zulte Waregem",
-    1,
-    0,
-    3,
-    0,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-10-30",
-    "Zulte Waregem",
-    "Club Brugge",
-    1,
-    4,
-    2,
-    4,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-10-31",
-    "Mechelen",
-    "KRC Genk",
-    1,
-    0,
-    1,
-    0,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-11-04",
-    "Kortrijk",
-    "Mechelen",
-    0,
-    0,
-    1,
-    3,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-11-07",
-    "O.H. Leuven",
-    "Mechelen",
-    0,
-    0,
-    2,
-    0,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-11-08",
-    "St. Truidense",
-    "Zulte Waregem",
-    2,
-    1,
-    4,
-    1,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-11-21",
-    "Mechelen",
-    "Club Brugge",
-    0,
-    2,
-    1,
-    5,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-11-21",
-    "Zulte Waregem",
-    "Antwerp",
-    0,
-    2,
-    2,
-    2,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-11-28",
-    "Cercle Brugge",
-    "Mechelen",
-    2,
-    1,
-    3,
-    1,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-11-28",
-    "Lommel SK",
-    "Zulte Waregem",
-    0,
-    0,
-    0,
-    1,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-12-05",
-    "Zulte Waregem",
-    "Cercle Brugge",
-    1,
-    0,
-    3,
-    0,
-    ""
-   ],
-   [
-    "2026-12-06",
-    "Rochefort",
-    "Mechelen",
-    0,
-    0,
-    1,
-    0,
-    ""
-   ],
-   [
-    "2026-12-12",
-    "Zulte Waregem",
-    "Standard Liege",
-    3,
-    1,
-    4,
-    2,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-12-13",
-    "Mechelen",
-    "Union Saint Gilloise",
-    0,
-    2,
-    0,
-    4,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-12-19",
-    "Cercle Brugge",
-    "Zulte Waregem",
-    1,
-    1,
-    3,
-    3,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-12-19",
-    "SK Beveren",
-    "Mechelen",
-    0,
-    1,
-    1,
-    1,
-    "Belçika Pro Lig"
-   ]
-  ],
-  "3409858": [
-   [
-    "2024-09-01",
-    "KAA Gent",
-    "Antwerp",
-    1,
-    1,
-    1,
-    1,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2025-03-09",
-    "Antwerp",
-    "KAA Gent",
-    0,
-    0,
-    0,
-    1,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2025-04-13",
-    "Antwerp",
-    "KAA Gent",
-    0,
-    1,
-    0,
-    1,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2025-05-11",
-    "KAA Gent",
-    "Antwerp",
-    0,
-    2,
-    0,
-    3,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2025-09-14",
-    "Antwerp",
-    "KAA Gent",
-    1,
-    1,
-    1,
-    2,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2025-12-14",
-    "KAA Gent",
-    "Antwerp",
-    0,
-    1,
-    0,
-    2,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-07-24",
-    "Antwerp",
-    "Olympiacos",
-    0,
-    0,
-    3,
-    0,
-    ""
-   ],
-   [
-    "2026-08-01",
-    "Millwall",
-    "Antwerp",
-    0,
-    0,
-    1,
-    0,
-    ""
-   ],
-   [
-    "2026-08-02",
-    "Leyton Orient",
-    "Antwerp",
-    0,
-    0,
-    2,
-    1,
-    ""
-   ],
-   [
-    "2026-08-09",
-    "Antwerp",
-    "SK Beveren",
-    0,
-    1,
-    2,
-    1,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-08-15",
-    "Kortrijk",
-    "Antwerp",
-    0,
-    1,
-    0,
-    3,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-08-22",
-    "Antwerp",
-    "KRC Genk",
-    1,
-    1,
-    4,
-    4,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-08-30",
-    "Antwerp",
-    "St. Truidense",
-    0,
-    1,
-    1,
-    4,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-08-30",
-    "KAA Gent",
-    "Club Brugge",
-    1,
-    1,
-    2,
-    1,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-09-03",
-    "KAA Gent",
-    "O.H. Leuven",
-    0,
-    0,
-    1,
-    0,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-09-05",
-    "Standard Liege",
-    "Antwerp",
-    0,
-    0,
-    1,
-    0,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-09-06",
-    "Cercle Brugge",
-    "KAA Gent",
-    0,
-    1,
-    0,
-    3,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-09-13",
-    "Club Brugge",
-    "Antwerp",
-    1,
-    1,
-    3,
-    1,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-09-13",
-    "KRC Genk",
-    "KAA Gent",
-    0,
-    1,
-    1,
-    1,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-09-18",
-    "KAA Gent",
-    "Standard Liege",
-    1,
-    1,
-    2,
-    1,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-09-20",
-    "Antwerp",
-    "Union Saint Gilloise",
-    0,
-    0,
-    0,
-    2,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-10-10",
-    "Zulte Waregem",
-    "KAA Gent",
-    0,
-    1,
-    0,
-    2,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-10-11",
-    "Westerlo",
-    "Antwerp",
-    1,
-    1,
-    5,
-    1,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-10-15",
-    "KAA Gent",
-    "AGF Aarhus",
-    0,
-    0,
-    1,
-    0,
-    ""
-   ],
-   [
-    "2026-10-17",
-    "KSK Heist",
-    "Antwerp",
-    0,
-    0,
-    0,
-    1,
-    ""
-   ],
-   [
-    "2026-10-18",
-    "Rochefort",
-    "KAA Gent",
-    1,
-    1,
-    3,
-    3,
-    ""
-   ],
-   [
-    "2026-10-22",
+    "2026-12-22",
     "Braga",
-    "KAA Gent",
-    1,
-    0,
-    2,
-    0,
-    ""
-   ],
-   [
-    "2026-10-24",
-    "Antwerp",
-    "Charleroi",
-    2,
-    0,
-    3,
-    0,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-10-25",
-    "KAA Gent",
-    "Anderlecht",
-    1,
-    0,
-    4,
-    0,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-11-01",
-    "Cercle Brugge",
-    "Antwerp",
-    0,
-    0,
-    2,
-    1,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-11-01",
-    "Lommel SK",
-    "KAA Gent",
-    0,
-    0,
-    2,
-    0,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-11-05",
-    "Kuopion",
-    "KAA Gent",
-    0,
-    0,
-    0,
-    0,
-    ""
-   ],
-   [
-    "2026-11-07",
-    "Antwerp",
-    "Lommel SK",
-    1,
-    0,
-    2,
-    2,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-11-08",
-    "KAA Gent",
-    "Kortrijk",
-    1,
-    0,
-    1,
-    0,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-11-21",
-    "Zulte Waregem",
-    "Antwerp",
-    0,
-    2,
-    2,
-    2,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-11-22",
-    "SK Beveren",
-    "KAA Gent",
-    0,
-    0,
-    1,
-    0,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-11-26",
-    "KAA Gent",
-    "Kızıl Yıldız",
-    1,
-    0,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-11-29",
-    "Antwerp",
-    "Anderlecht",
-    0,
-    0,
-    0,
-    1,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-11-29",
-    "Union Saint Gilloise",
-    "KAA Gent",
+    "Académico de Viseu",
     1,
     0,
     3,
-    1,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-12-06",
-    "Antwerp",
-    "O.H. Leuven",
-    0,
-    0,
-    1,
     2,
-    ""
-   ],
-   [
-    "2026-12-10",
-    "FC Thun",
-    "KAA Gent",
-    2,
-    2,
-    2,
-    3,
-    ""
-   ],
-   [
-    "2026-12-12",
-    "RAAL La Louviere",
-    "Antwerp",
-    1,
-    0,
-    2,
-    2,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-12-13",
-    "KAA Gent",
-    "St. Truidense",
-    0,
-    1,
-    2,
-    2,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-12-17",
-    "KAA Gent",
-    "Brann",
-    1,
-    0,
-    2,
-    0,
-    ""
-   ],
-   [
-    "2026-12-18",
-    "Antwerp",
-    "O.H. Leuven",
-    1,
-    0,
-    1,
-    0,
-    "Belçika Pro Lig"
-   ],
-   [
-    "2026-12-20",
-    "Westerlo",
-    "KAA Gent",
-    2,
-    0,
-    3,
-    2,
-    "Belçika Pro Lig"
-   ]
-  ],
-  "3409929": [
-   [
-    "2025-10-04",
-    "Hearts",
-    "Hibernian",
-    0,
-    0,
-    1,
-    0,
-    ""
-   ],
-   [
-    "2025-12-27",
-    "Hibernian",
-    "Hearts",
-    2,
-    0,
-    3,
-    2,
-    ""
-   ],
-   [
-    "2026-02-10",
-    "Hearts",
-    "Hibernian",
-    0,
-    0,
-    1,
-    0,
-    ""
-   ],
-   [
-    "2026-04-26",
-    "Hibernian",
-    "Hearts",
-    1,
-    0,
-    1,
-    2,
-    ""
-   ],
-   [
-    "2026-08-27",
-    "Hibernian",
-    "KAA Gent",
-    0,
-    1,
-    2,
-    3,
-    ""
-   ],
-   [
-    "2026-08-30",
-    "Dundee",
-    "Hibernian",
-    0,
-    1,
-    1,
-    2,
-    ""
-   ],
-   [
-    "2026-09-03",
-    "Hibernian",
-    "Hearts",
-    0,
-    2,
-    1,
-    3,
-    ""
-   ],
-   [
-    "2026-09-06",
-    "St Johnstone",
-    "Hibernian",
-    2,
-    1,
-    2,
-    1,
-    ""
-   ],
-   [
-    "2026-09-12",
-    "Ross County",
-    "Hibernian",
-    0,
-    3,
-    0,
-    3,
-    ""
-   ],
-   [
-    "2026-09-15",
-    "Falkirk",
-    "Hearts",
-    1,
-    1,
-    2,
-    1,
-    ""
-   ],
-   [
-    "2026-09-15",
-    "Hibernian",
-    "Kilmarnock",
-    0,
-    1,
-    0,
-    1,
-    ""
-   ],
-   [
-    "2026-09-19",
-    "Hibernian",
-    "Aberdeen",
-    0,
-    1,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-09-19",
-    "Kilmarnock",
-    "Hearts",
-    1,
-    0,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-10-10",
-    "Dundee United",
-    "Hibernian",
-    1,
-    0,
-    1,
-    0,
-    ""
-   ],
-   [
-    "2026-10-10",
-    "Hearts",
-    "St Mirren",
-    2,
-    0,
-    5,
-    0,
-    ""
-   ],
-   [
-    "2026-10-15",
-    "Hearts",
-    "Nordsjælland",
-    1,
-    0,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-10-17",
-    "Hibernian",
-    "Falkirk",
-    1,
-    2,
-    1,
-    2,
-    ""
-   ],
-   [
-    "2026-10-18",
-    "Celtic",
-    "Hearts",
-    5,
-    1,
-    7,
-    1,
-    ""
-   ],
-   [
-    "2026-10-22",
-    "Trabzonspor",
-    "Hearts",
-    1,
-    0,
-    2,
-    0,
-    ""
-   ],
-   [
-    "2026-10-25",
-    "Hibernian",
-    "Celtic",
-    1,
-    2,
-    1,
-    2,
-    ""
-   ],
-   [
-    "2026-10-25",
-    "Motherwell",
-    "Hearts",
-    0,
-    1,
-    0,
-    2,
-    ""
-   ],
-   [
-    "2026-10-28",
-    "Hearts",
-    "Rangers",
-    0,
-    1,
-    2,
-    2,
-    ""
-   ],
-   [
-    "2026-10-28",
-    "St Mirren",
-    "Hibernian",
-    0,
-    0,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-11-01",
-    "Hearts",
-    "Hibernian",
-    1,
-    2,
-    1,
-    2,
-    ""
-   ],
-   [
-    "2026-11-05",
-    "FC Thun",
-    "Hearts",
-    2,
-    0,
-    3,
-    1,
-    ""
-   ],
-   [
-    "2026-11-07",
-    "Aberdeen",
-    "Hibernian",
-    0,
-    0,
-    0,
-    4,
-    ""
-   ],
-   [
-    "2026-11-08",
-    "Hearts",
-    "Falkirk",
-    0,
-    4,
-    2,
-    5,
-    ""
-   ],
-   [
-    "2026-11-21",
-    "Dundee",
-    "Hearts",
-    0,
-    4,
-    0,
-    8,
-    ""
-   ],
-   [
-    "2026-11-21",
-    "Hibernian",
-    "Dundee United",
-    0,
-    2,
-    0,
-    4,
-    ""
-   ],
-   [
-    "2026-11-24",
-    "Hibernian",
-    "Dundee",
-    2,
-    0,
-    2,
-    1,
-    ""
-   ],
-   [
-    "2026-11-26",
-    "Hearts",
-    "Monaco",
-    2,
-    2,
-    2,
-    3,
-    ""
-   ],
-   [
-    "2026-11-28",
-    "Motherwell",
-    "Hibernian",
-    2,
-    0,
-    3,
-    0,
-    ""
-   ],
-   [
-    "2026-11-29",
-    "Hearts",
-    "Celtic",
-    0,
-    0,
-    3,
-    1,
-    ""
-   ],
-   [
-    "2026-12-02",
-    "Hearts",
-    "Aberdeen",
-    3,
-    1,
-    4,
-    1,
-    ""
-   ],
-   [
-    "2026-12-02",
-    "Kilmarnock",
-    "Hibernian",
-    0,
-    0,
-    1,
-    2,
-    ""
-   ],
-   [
-    "2026-12-05",
-    "St Mirren",
-    "Hearts",
-    0,
-    1,
-    0,
-    5,
-    ""
-   ],
-   [
-    "2026-12-07",
-    "Hibernian",
-    "Rangers",
-    0,
-    1,
-    1,
-    2,
-    ""
-   ],
-   [
-    "2026-12-10",
-    "Hearts",
-    "Banja Luka",
-    0,
-    0,
-    1,
-    0,
-    ""
-   ],
-   [
-    "2026-12-13",
-    "Hearts",
-    "Motherwell",
-    2,
-    0,
-    3,
-    0,
-    ""
-   ],
-   [
-    "2026-12-13",
-    "Hibernian",
-    "Rangers",
-    1,
-    1,
-    1,
-    3,
-    ""
-   ],
-   [
-    "2026-12-17",
-    "Pafos FC",
-    "Hearts",
-    0,
-    1,
-    0,
-    2,
-    ""
-   ],
-   [
-    "2026-12-19",
-    "Hibernian",
-    "St Johnstone",
-    2,
-    0,
-    2,
-    2,
-    ""
-   ],
-   [
-    "2026-12-20",
-    "Rangers",
-    "Hearts",
-    2,
-    0,
-    4,
-    1,
     ""
    ]
   ],
-  "3409995": [
+  "3409916": [
+   [
+    "2024-12-27",
+    "Arouca",
+    "Gil Vicente",
+    0,
+    0,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2025-05-10",
+    "Gil Vicente",
+    "Arouca",
+    0,
+    0,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2025-12-28",
+    "Arouca",
+    "Gil Vicente",
+    2,
+    1,
+    2,
+    2,
+    ""
+   ],
+   [
+    "2026-05-11",
+    "Gil Vicente",
+    "Arouca",
+    0,
+    0,
+    1,
+    3,
+    ""
+   ],
+   [
+    "2026-05-16",
+    "Arouca",
+    "Tondela",
+    1,
+    0,
+    3,
+    1,
+    ""
+   ],
+   [
+    "2026-05-16",
+    "Sporting Lizbon",
+    "Gil Vicente",
+    2,
+    0,
+    3,
+    0,
+    ""
+   ],
+   [
+    "2026-07-22",
+    "Famalicao",
+    "Arouca",
+    0,
+    0,
+    0,
+    0,
+    ""
+   ],
+   [
+    "2026-07-22",
+    "Gil Vicente",
+    "Porto",
+    0,
+    0,
+    1,
+    0,
+    ""
+   ],
    [
     "2026-08-08",
-    "Coventry",
-    "Espanyol",
+    "Vitoria de Guimaraes",
+    "Arouca",
     0,
-    1,
-    3,
+    0,
+    0,
     1,
     ""
    ],
    [
-    "2026-08-14",
-    "Coventry",
-    "Monaco",
-    2,
+    "2026-08-09",
+    "Gil Vicente",
+    "Rio Ave",
     0,
-    2,
+    0,
+    1,
     0,
     ""
    ],
    [
-    "2026-08-15",
-    "Chelsea",
-    "Real Sociedad",
-    1,
-    1,
+    "2026-08-16",
+    "Arouca",
+    "Moreirense FC",
     3,
-    1,
+    0,
+    4,
+    0,
     ""
    ],
    [
-    "2026-08-21",
-    "Arsenal",
-    "Coventry",
+    "2026-08-23",
+    "Porto",
+    "Arouca",
+    0,
+    0,
     2,
     0,
-    3,
-    0,
-    "İngiltere Premier Lig"
+    ""
    ],
    [
     "2026-08-24",
-    "Fulham",
-    "Chelsea",
-    1,
+    "Gil Vicente",
+    "Casa Pia",
     2,
-    2,
-    3,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-08-25",
-    "Plymouth ",
-    "Coventry",
-    1,
-    2,
-    2,
-    4,
-    ""
-   ],
-   [
-    "2026-08-27",
-    "Chelsea",
-    "Luton Town",
-    0,
     0,
     2,
     0,
@@ -3600,333 +536,745 @@
    ],
    [
     "2026-08-29",
-    "Coventry",
-    "Hull City",
-    0,
-    0,
-    0,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-08-30",
-    "Chelsea",
-    "Brighton & Hove Albion",
-    3,
-    1,
-    4,
-    3,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-09-05",
-    "Manchester City",
-    "Coventry",
-    1,
-    0,
-    1,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-09-06",
-    "Arsenal",
-    "Chelsea",
+    "Arouca",
+    "Maritimo",
     1,
     1,
     2,
     1,
-    "İngiltere Premier Lig"
+    ""
    ],
    [
-    "2026-09-09",
-    "Chelsea",
-    "Leeds United",
+    "2026-08-30",
+    "Famalicao",
+    "Gil Vicente",
+    0,
+    0,
+    0,
+    0,
+    ""
+   ],
+   [
+    "2026-09-06",
+    "Gil Vicente",
+    "Académico de Viseu",
     0,
     1,
-    6,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-09-07",
+    "Estoril-Praia",
+    "Arouca",
+    0,
+    0,
+    0,
+    0,
+    ""
+   ],
+   [
+    "2026-09-13",
+    "Arouca",
+    "Santa Clara",
+    0,
+    2,
+    1,
+    2,
+    ""
+   ],
+   [
+    "2026-09-13",
+    "Benfica",
+    "Gil Vicente",
+    1,
+    1,
     3,
+    1,
+    ""
+   ],
+   [
+    "2026-09-19",
+    "Gil Vicente",
+    "Maritimo",
+    1,
+    0,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-09-19",
+    "Sporting Lizbon",
+    "Arouca",
+    2,
+    0,
+    2,
+    2,
+    ""
+   ],
+   [
+    "2026-10-09",
+    "Moreirense FC",
+    "Gil Vicente",
+    0,
+    0,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-10-11",
+    "Arouca",
+    "CF Estrela",
+    1,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-10-14",
+    "UD Santarem",
+    "Gil Vicente",
+    0,
+    0,
+    2,
+    3,
+    ""
+   ],
+   [
+    "2026-10-18",
+    "CF Os Belenenses",
+    "Arouca",
+    0,
+    1,
+    3,
+    4,
+    ""
+   ],
+   [
+    "2026-10-19",
+    "Braga",
+    "Gil Vicente",
+    1,
+    0,
+    1,
+    2,
+    ""
+   ],
+   [
+    "2026-10-24",
+    "Alverca",
+    "Arouca",
+    0,
+    1,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-10-24",
+    "Gil Vicente",
+    "Porto",
+    0,
+    0,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-10-29",
+    "Benfica",
+    "Gil Vicente",
+    2,
+    0,
+    4,
+    1,
+    ""
+   ],
+   [
+    "2026-11-01",
+    "Arouca",
+    "N. Madeira",
+    0,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-11-02",
+    "Gil Vicente",
+    "Vitoria de Guimaraes",
+    0,
+    0,
+    0,
+    0,
+    ""
+   ],
+   [
+    "2026-11-06",
+    "Famalicao",
+    "Arouca",
+    0,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-11-08",
+    "Santa Clara",
+    "Gil Vicente",
+    1,
+    0,
+    1,
+    2,
+    ""
+   ],
+   [
+    "2026-11-21",
+    "CD Mafra",
+    "Arouca",
+    1,
+    0,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-11-22",
+    "Gil Vicente",
+    "SC Olhanense",
+    1,
+    1,
+    3,
+    1,
+    ""
+   ],
+   [
+    "2026-11-28",
+    "Arouca",
+    "Rio Ave",
+    0,
+    0,
+    0,
+    0,
+    ""
+   ],
+   [
+    "2026-11-29",
+    "Gil Vicente",
+    "Estoril-Praia",
+    1,
+    0,
+    4,
+    1,
+    ""
+   ],
+   [
+    "2026-12-05",
+    "Braga",
+    "Arouca",
+    2,
+    1,
+    3,
+    2,
+    ""
+   ],
+   [
+    "2026-12-06",
+    "CF Estrela",
+    "Gil Vicente",
+    1,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-12-11",
+    "Académico de Viseu",
+    "Arouca",
+    0,
+    1,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-12-12",
+    "Gil Vicente",
+    "Sporting Lizbon",
+    0,
+    0,
+    0,
+    4,
+    ""
+   ],
+   [
+    "2026-12-19",
+    "Alverca",
+    "Gil Vicente",
+    0,
+    0,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-12-19",
+    "Arouca",
+    "Casa Pia",
+    1,
+    1,
+    1,
+    1,
+    ""
+   ]
+  ],
+  "3409910": [
+   [
+    "2025-01-03",
+    "N. Madeira",
+    "Porto",
+    2,
+    0,
+    2,
+    0,
+    ""
+   ],
+   [
+    "2025-05-17",
+    "Porto",
+    "N. Madeira",
+    1,
+    0,
+    3,
+    0,
+    ""
+   ],
+   [
+    "2025-09-13",
+    "Porto",
+    "N. Madeira",
+    1,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-02-15",
+    "N. Madeira",
+    "Porto",
+    0,
+    0,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-05-02",
+    "N. Madeira",
+    "AVS Futebol SAD",
+    1,
+    1,
+    1,
+    2,
+    ""
+   ],
+   [
+    "2026-05-11",
+    "Santa Clara",
+    "N. Madeira",
+    1,
+    0,
+    2,
+    0,
+    ""
+   ],
+   [
+    "2026-05-16",
+    "N. Madeira",
+    "Vitoria de Guimaraes",
+    0,
+    0,
+    2,
+    0,
+    ""
+   ],
+   [
+    "2026-07-22",
+    "N. Madeira",
+    "Leganes",
+    0,
+    0,
+    0,
+    0,
+    ""
+   ],
+   [
+    "2026-08-10",
+    "Santa Clara",
+    "N. Madeira",
+    2,
+    2,
+    2,
+    2,
+    ""
+   ],
+   [
+    "2026-08-16",
+    "N. Madeira",
+    "Estoril-Praia",
+    0,
+    0,
+    2,
+    0,
+    ""
+   ],
+   [
+    "2026-08-23",
+    "Vitoria de Guimaraes",
+    "N. Madeira",
+    1,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-08-30",
+    "N. Madeira",
+    "CF Estrela",
+    1,
+    1,
+    2,
+    3,
+    ""
+   ],
+   [
+    "2026-09-05",
+    "Sporting Lizbon",
+    "N. Madeira",
+    1,
+    0,
+    2,
+    0,
+    ""
+   ],
+   [
+    "2026-09-08",
+    "Porto",
+    "Manchester City",
+    0,
+    0,
+    0,
+    2,
     ""
    ],
    [
     "2026-09-12",
-    "Chelsea",
-    "Hull City",
+    "Casa Pia",
+    "Porto",
     1,
-    2,
-    2,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-09-13",
-    "Coventry",
-    "Brighton & Hove Albion",
-    0,
     1,
-    0,
-    5,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-09-16",
-    "Coventry",
-    "Aston Villa",
     1,
-    2,
-    1,
-    3,
+    4,
     ""
    ],
    [
-    "2026-09-18",
-    "Brentford",
-    "Chelsea",
-    0,
+    "2026-09-12",
+    "N. Madeira",
+    "Alverca",
     0,
     3,
-    0,
-    "İngiltere Premier Lig"
+    1,
+    3,
+    ""
    ],
    [
     "2026-09-19",
-    "Nottingham Forest",
-    "Coventry",
+    "N. Madeira",
+    "Famalicao",
     0,
-    0,
-    0,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-10",
-    "Chelsea",
-    "Bournemouth",
-    2,
-    0,
-    5,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-12",
-    "Coventry",
-    "Newcastle United",
-    1,
+    3,
     0,
     4,
-    1,
-    "İngiltere Premier Lig"
+    ""
    ],
    [
-    "2026-10-17",
-    "Everton",
-    "Chelsea",
-    0,
-    0,
-    0,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-19",
-    "Tottenham ",
-    "Coventry",
+    "2026-09-20",
+    "Porto",
+    "Benfica",
     1,
     0,
     3,
     1,
-    "İngiltere Premier Lig"
+    ""
+   ],
+   [
+    "2026-10-02",
+    "Deportivo La Coruna",
+    "Porto",
+    1,
+    0,
+    1,
+    3,
+    ""
+   ],
+   [
+    "2026-10-10",
+    "Maritimo",
+    "Porto",
+    1,
+    1,
+    1,
+    2,
+    ""
+   ],
+   [
+    "2026-10-11",
+    "Rio Ave",
+    "N. Madeira",
+    1,
+    1,
+    3,
+    2,
+    ""
+   ],
+   [
+    "2026-10-14",
+    "Real Betis",
+    "Porto",
+    0,
+    0,
+    3,
+    2,
+    ""
+   ],
+   [
+    "2026-10-17",
+    "AD Sanjoanense",
+    "N. Madeira",
+    0,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-10-20",
+    "Porto",
+    "PSV",
+    0,
+    0,
+    0,
+    1,
+    ""
    ],
    [
     "2026-10-24",
-    "Chelsea",
-    "Tottenham ",
+    "Gil Vicente",
+    "Porto",
+    0,
+    0,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-10-25",
+    "N. Madeira",
+    "Braga",
+    1,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-10-28",
+    "Porto",
+    "Académico de Viseu",
+    1,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-10-31",
+    "Porto",
+    "Estoril-Praia",
+    1,
+    0,
+    4,
+    0,
+    ""
+   ],
+   [
+    "2026-11-01",
+    "FC Arouca",
+    "N. Madeira",
+    0,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-11-04",
+    "Porto",
+    "Napoli",
+    1,
+    1,
+    4,
+    1,
+    ""
+   ],
+   [
+    "2026-11-08",
+    "N. Madeira",
+    "Académico de Viseu",
+    0,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-11-08",
+    "Vitoria de Guimaraes",
+    "Porto",
+    0,
+    1,
+    1,
+    2,
+    ""
+   ],
+   [
+    "2026-11-20",
+    "Porto",
+    "Uniao SC Paredes",
+    1,
+    0,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-11-24",
+    "Feyenoord",
+    "Porto",
+    0,
+    1,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-11-27",
+    "Maritimo",
+    "N. Madeira",
+    0,
+    1,
+    1,
+    2,
+    ""
+   ],
+   [
+    "2026-11-29",
+    "Porto",
+    "Sporting Lizbon",
+    2,
+    0,
+    2,
+    0,
+    ""
+   ],
+   [
+    "2026-12-05",
+    "N. Madeira",
+    "Benfica",
+    0,
+    2,
+    0,
+    4,
+    ""
+   ],
+   [
+    "2026-12-05",
+    "Santa Clara",
+    "Porto",
+    0,
+    0,
+    2,
+    2,
+    ""
+   ],
+   [
+    "2026-12-09",
+    "Liverpool",
+    "Porto",
+    0,
+    0,
+    1,
+    2,
+    ""
+   ],
+   [
+    "2026-12-13",
+    "Casa Pia",
+    "N. Madeira",
+    0,
+    1,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-12-13",
+    "Porto",
+    "CF Estrela",
+    1,
+    1,
+    3,
+    2,
+    ""
+   ],
+   [
+    "2026-12-17",
+    "Uniao de Leiria",
+    "Porto",
     0,
     0,
     0,
     2,
-    "İngiltere Premier Lig"
+    ""
    ],
    [
-    "2026-10-24",
-    "Coventry",
-    "Fulham",
+    "2026-12-20",
+    "N. Madeira",
+    "Moreirense FC",
     0,
-    0,
-    0,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-28",
-    "Liverpool",
-    "Chelsea",
-    1,
     1,
     1,
     1,
     ""
    ],
    [
-    "2026-10-31",
-    "Chelsea",
-    "Manchester United",
-    0,
-    0,
-    2,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-31",
-    "Coventry",
-    "Sunderland",
-    2,
-    0,
-    3,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-06",
-    "Everton",
-    "Coventry",
-    0,
-    0,
-    3,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-08",
-    "Sunderland",
-    "Chelsea",
-    1,
-    0,
-    1,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-21",
-    "Chelsea",
-    "Leeds United",
-    1,
-    1,
-    1,
-    4,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-21",
-    "Coventry",
-    "Crystal Palace",
-    2,
-    2,
-    3,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-27",
-    "Nottingham Forest",
-    "Chelsea",
-    1,
-    0,
-    3,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-28",
-    "Leeds United",
-    "Coventry",
-    2,
-    0,
-    3,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-01",
-    "Coventry",
-    "Ipswich Town",
-    1,
-    0,
-    2,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-02",
-    "Chelsea",
-    "Crystal Palace",
-    0,
-    0,
-    2,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-05",
-    "Chelsea",
-    "Liverpool",
-    1,
-    0,
-    3,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-05",
-    "Manchester United",
-    "Coventry",
-    3,
-    0,
-    3,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-12",
-    "Manchester City",
-    "Chelsea",
-    0,
-    1,
-    3,
-    3,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-13",
-    "Coventry",
-    "Aston Villa",
-    0,
-    2,
-    0,
-    6,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-19",
-    "Bournemouth",
-    "Coventry",
-    1,
-    0,
-    1,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
     "2026-12-21",
-    "Chelsea",
-    "Aston Villa",
-    0,
-    2,
-    0,
-    2,
-    "İngiltere Premier Lig"
+    "Famalicao",
+    "Porto",
+    1,
+    3,
+    3,
+    4,
+    ""
    ]
   ]
  }
