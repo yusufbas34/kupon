@@ -1,4 +1,4 @@
-# 2026-12-28 taslak · oranlar 28 Ara 01.36 (Nesine)
+# 2026-12-28 taslak · oranlar 28 Ara 01.45 (Nesine)
 Seçili liglerde 3 futbol maçı var (bültende 76); 2 aday; güven yüzünden 1, MBS yüzünden 0 maç elendi.
 En güvenilir kupon %54,0; art arda 5 basamak ≈ %4,6. Şu türlerde 2 kupon çıkmadı, uyan maç az: 1,5 Üst, Korner, Maç Sonucu. Ek hata kontrolü: Maçta 1,5 Üst; 0 aday geçti.
 
@@ -59,6 +59,11 @@ Birleşik istatistiği olan maç: 3/3
 
 ## Kadro, hakem ve son 10 maç ortalaması (BSD)
 gelmedi
+
+## NBA eksik oyuncular (Realtime Sports)
+Liste saati: 2026-12-28 01:45
+Orlando: Jase Richardson (G) yok, Concussion, dönüş 2026-12-29; Franz Wagner (F) yok, Ankle Sprain, dönüş 2026-12-29; Paolo Banchero (F) yok, Ankle Sprain, dönüş 2026-12-29; Goga Bitadze (C) yok, Pectoral Ruptured, dönüş 2027-10-01; Noah Penda (F) yok, Hamstring Strain, dönüş 2027-01-06; Jonathan Isaac (F) yok, Knee Not Specified, dönüş 2026-12-29; Izaiyah Nelson (F) yok, Ankle Surgery, dönüş 2027-01-01
+Milwaukee: Kyle Kuzma (F) yok, Abdomen Soreness, dönüş 2026-12-29; Ousmane Dieng (F) yok, Finger Fracture, dönüş 2026-12-29; Jaime Jaquez Jr. (F) yok, Ankle Inflammation, dönüş 2026-12-29; Myles Turner (C) yok, Knee Sprain, dönüş 2027-01-12
 
 ## Son maçlar (İ iç saha, D deplasman, sonda lig kısaltması; skor takımın gözünden)
 ### 3409916 Gil Vicente – Arouca
