@@ -19,9 +19,9 @@ def takim(T, ad):
 def guncelle(M, t):
     """M: kupondaki NBA maçları [(ev, dep, başlama)]. Listeyi gerekirse yeniler, eldekini döndürür."""
     D = K.oku(YOL, {}); a = os.environ.get("RSA_KEY"); B = [b for _, _, b in M if b > t]
-    if not a or not B: return D
+    if not a or not (B or not D.get("ok")): return D      # anahtar yeni geldiyse kuponda NBA olmasa da bir kez denenir
     yas = (t - dt.datetime.fromisoformat(D["deneme"])).total_seconds() / 3600 if D.get("deneme") else 99
-    if yas < (1.5 if (min(B) - t).total_seconds() < 5400 else 10): return D
+    if yas < (1.5 if B and (min(B) - t).total_seconds() < 5400 else 10): return D
     D["deneme"] = t.isoformat(timespec="minutes"); b = K.cek("nba", U, {"Authorization": "Bearer " + a})
     try:
         if b: D.update(zaman=D["deneme"], takim=oku_yanit(json.loads(b)))
