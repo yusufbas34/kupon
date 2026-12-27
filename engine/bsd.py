@@ -68,7 +68,7 @@ def satir(m):
     if B.get("zaman"): P += [f"{m[k]} eksik: {', '.join(B['eksik'][k][:8]) or 'bildirilen yok'}" for k in "ha"] + [f"ilk 11 {B['durum'] or 'yok'}"]
     if (h := B.get("hakem")): P.append(f"hakem {h['ad']} ({h['mac']} maç: {h['sari']} sarı, {h['faul']} faul, {h['gol']} gol)")
     for k in "ha":
-        if (o := (B.get("ort") or {}).get(k)): P.append(f"{m[k]} son 10: " + ", ".join(f"{ad} {o[z][0]}" for z, ad in (("korner", "korner"), ("sari", "sarı"), ("xg", "xG")) if z in o))
+        if (o := (B.get("ort") or {}).get(k)): P.append(f"{m[k]} son 10: " + ", ".join(f"{ad} {o[z][0]}" for z, ad in (("korner", "kendi kullandığı korner (rakibinki hariç)"), ("sari", "gördüğü sarı"), ("xg", "ürettiği xG")) if z in o))
     return " | ".join(P)
 
 def eksikler(cek, fut, gun):

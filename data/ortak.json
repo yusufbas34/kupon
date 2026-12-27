@@ -1,27 +1,27 @@
 {
  "2026-12-27": {
-  "kupon": "d27k1",
-  "ad": "1,5 Üst Kuponu 1",
-  "zaman": "2026-12-27T02:15+03:00",
+  "kupon": "d27k3",
+  "ad": "Maç Sonucu Kuponu 1",
+  "zaman": "2026-12-27T04:01+03:00",
   "oy": {
    "sef": [
     "0",
-    "Son turda ağırlık buraya kaydı: tutma ihtimali günün oynanabilir kuponları içinde en yüksek ve sakat haberleri savunmaları zayıflatıyor, yani gole yarıyor. Oran yine de riski karşılamıyor; oynarsan çok küçük kal.",
-    "1,5 Üst Kuponu 1"
+    "Yeni verilerle iki kuponun tutma ihtimali neredeyse eşit çıktı. Bunun oranı biraz daha iyi (1,19'a 1,16), kendi verimiz de daha güçlü. Oran riski yine karşılamıyor, oynarsan çok küçük kal.",
+    "Maç Sonucu Kuponu 1"
    ],
    "arastirmaci": [
-    "-",
-    "Coventry'nin ligde tek beraberliği var ve Chelsea'de Colwill cezalı, bunlar Maç Sonucu Kuponu'nu destekliyor. Ama Anderlecht eksik hücumla 1-1 kalabilir; 1,19 oran bu riski karşılamıyor.",
+    "0",
+    "Coventry–Chelsea eksikleri web'de ve BSD'de aynı, bu maç haberi en sağlam olan. Palmer'ın oynayıp oynamayacağı ve Neto'nun ceza sınırında olması belirsizlik.",
     "Maç Sonucu Kuponu 1"
    ],
    "analizci": [
     "0",
-    "Fikrimi değiştirdim: piyasa, model ve geçmiş çarpılınca bu kupon %60-61, Maç Sonucu %58-59 çıkıyor; yalnızca bizim veri ötekini öne koyuyor. Oran riski karşılamıyor.",
-    "1,5 Üst Kuponu 1"
+    "Tutma ihtimali ötekiyle hemen hemen aynı, oranı biraz daha iyi ve 20 maçlık verisi daha yüksek. Fiyat riski karşılamıyor, ilk 11'ler de tahmini.",
+    "Maç Sonucu Kuponu 1"
    ],
    "risk": [
-    "0",
-    "Tutma %59,3 ile Maç Sonucu'ndan (%57,8) biraz yüksek, merdiven için en makulü bu. Yine de başa baş %86,2 istiyor, o yüzden çekinceliyim.",
+    "-",
+    "Tutma %59 ile ötekinden biraz yüksek, merdivende önce tutma gelir. Mechelen'in xG ortalaması 0,9 olduğu için artı vermiyorum.",
     "1,5 Üst Kuponu 1"
    ],
    "danisman": [
