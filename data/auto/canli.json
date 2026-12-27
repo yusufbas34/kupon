@@ -230,6 +230,36 @@
    "sk": "0-0",
    "res": "lost",
    "score": "MS 0-3"
+  },
+  {
+   "g": "2026-12-27",
+   "z": 1798376086397,
+   "kod": 3499466,
+   "br": 72201796,
+   "m": "Hearts – Hibernian",
+   "l": "İskoçya Premier Ligi",
+   "p": "Ev 0,5 Üst",
+   "o": 1.17,
+   "pr": 67,
+   "dk": 45,
+   "sk": "0-0",
+   "res": "pending",
+   "score": ""
+  },
+  {
+   "g": "2026-12-27",
+   "z": 1798376086397,
+   "kod": 3409860,
+   "br": 72366532,
+   "m": "Anderlecht – St. Truidense",
+   "l": "Belçika Pro Lig",
+   "p": "MS 1",
+   "o": 1.17,
+   "pr": 67,
+   "dk": 22,
+   "sk": "1-0",
+   "res": "pending",
+   "score": ""
   }
  ]
 }
