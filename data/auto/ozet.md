@@ -1,4 +1,4 @@
-# 2026-12-28 taslak · oranlar 28 Ara 00.08 (Nesine)
+# 2026-12-28 taslak · oranlar 28 Ara 00.20 (Nesine)
 Seçili liglerde 3 futbol maçı var (bültende 76); 2 aday; güven yüzünden 1, MBS yüzünden 0 maç elendi.
 En güvenilir kupon %53,2; art arda 5 basamak ≈ %4,3. Şu türlerde 2 kupon çıkmadı, uyan maç az: 1,5 Üst, Korner, Maç Sonucu. Ek hata kontrolü: Maçta 1,5 Üst; 0 aday geçti.
 
@@ -10,7 +10,7 @@ En güvenilir kupon %53,2; art arda 5 basamak ≈ %4,3. Şu türlerde 2 kupon ç
   oran hareketi: Ev 1,5 Üst 3,62→3,31, MS 1 4,58→4,25, Ev 0,5 Üst 1,42→1,36, ÇŞ 1-X 1,92→1,84
 
 ## Basket Kuponu · oran 1,10 · güven %72 · risk: pas (başa baş için güven %90,9 gerekir)
-3410161 | 02:00 Orlando – Milwaukee | NBA | MS 1 (Orlando kazanır) 1,10 | piyasa 72.9 model - geçmiş 70.0 → %72 (başa baş %90,9) | alt: LA Clippers – Philadelphia: MS 2 (Philadelphia kazanır) 1,08 (%70); Cleveland – Washington: MS 1 (Cleveland kazanır) 1,06 (%70)
+3410161 | 02:00 Orlando – Milwaukee | NBA | MS 1 (Orlando kazanır) 1,10 | piyasa 72.9 model - geçmiş 70.0 → %72 (başa baş %90,9) | alt: Cleveland – Washington: MS 1 (Cleveland kazanır) 1,06 (%70)
 
 ## Genel Kupon · oran 16,48 · güven %3.3 · risk: pas (başa baş için güven %6,1 gerekir)
 g3409916 | 21:45 Gil Vicente – Arouca | Portekiz Premier Lig | İsabetli şut: Nais Djouahra 1+ 1,92 | piyasa 44.3 model - geçmiş - → %44 (başa baş %52,1) | alt: MS 2 3,10 (%26); MS 1 1,86 (%43); 2,5 Üst 1,84 (%44); KG Var 1,65 (%49); Dep 1,5 Üst 2,89 (%27); Ev Korner 5,5 Üst 1,87 (%42); Dep Korner 3,5 Üst 1,56 (%50); Korner 9,5 Üst 1,85 (%42); Şut: Barbero 3+ 1,89 (%44); İsabetli şut: Mateo Flores 1+ 1,92 (%44); İsabetli şut: Pablo Gozalbez 1+ 1,92 (%44); İsabetli şut: Agustín Moreira 1+ 1,92 (%44); İsabetli şut: Diogo Prioste 1+ 1,92 (%44); İsabetli şut: Alfonso Trezza 1+ 1,92 (%44); Şut: Dylan Nandin 4+ 1,95 (%43); Şut: Jose Fontán 1+ 1,83 (%46); Şut: Diogo Monteiro 1+ 1,83 (%46); Şut: Leo Shahar 1+ 1,83 (%46); Şut: Walace Franca 3+ 1,81 (%46); Şut: Mateo Flores 2+ 1,79 (%47); Şut: Pablo Gozalbez 2+ 1,79 (%47)
@@ -23,7 +23,7 @@ g3409911 | 21:00 Maritimo – Braga | Portekiz Premier Lig | MS 1 4,25 | piyasa 
 
 ## Bu sabahki kaynaklar
 Geldi: nesine_skor (0), nesine_bulten (122), iddaa_lab (171), arsiv (1261), iddaa_gecmis (3), football_analytics (2), odds_api (13), sportmonks (511), openligadb (144), sportmonks_oran (0), canli_oneri (22)
-Gelmedi: clubelo (URLError), api_football (anahtar geçersiz), bsd (HTTP 429)
+Gelmedi: clubelo (URLError), api_football (anahtar geçersiz), bsd (günlük hak doldu, 03.00'te yenilenir)
 Yoklanan açık kaynaklar: OpenLigaDB yanıt verdi, TheSportsDB yanıt verdi. Tüm liste ve nedenleri: data/kaynak_listesi.json
 
 ## Karne
