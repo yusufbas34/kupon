@@ -953,6 +953,134 @@
     },
     "n": 16
    }
+  },
+  "bsd": {
+   "3409857": {
+    "eksik": {
+     "Mechelen": [
+      "Adeshina Ibrahim Ayodele (sakat)",
+      "Bouke Boersma (sakat)",
+      "Kobe Corbanie (sakat)",
+      "Marco Decherf (sakat)",
+      "Massimo Decoene (sakat)"
+     ],
+     "Zulte Waregem": []
+    }
+   },
+   "3409858": {
+    "eksik": {
+     "KAA Gent": [
+      "Christian Burgess (sakat)",
+      "Mouhamed El Ngom (sakat)",
+      "Tibe De Vlieger (sakat)"
+     ],
+     "Antwerp": [
+      "Arthur Vermeeren (cezalı)",
+      "Daam Foulon (sakat)",
+      "Luca Schelfhout (cezalı)",
+      "Youssef Hamdaoui (sakat)"
+     ]
+    }
+   },
+   "3409859": {
+    "eksik": {
+     "KRC Genk": [],
+     "Lommel SK": []
+    }
+   },
+   "3409860": {
+    "eksik": {
+     "Anderlecht": [
+      "Lucas Hey (sakat)",
+      "Tawfik Bentayeb (sakat)"
+     ],
+     "St. Truidense": [
+      "Oumar Diouf (sakat)"
+     ]
+    }
+   },
+   "3409913": {
+    "eksik": {
+     "Santa Clara": [
+      "Gonçalo Paciência (sakat)",
+      "Lucas Soares (sakat)"
+     ],
+     "Estrela": [
+      "Abraham Marcus (sakat)",
+      "Eddy Doué (cezalı)",
+      "Jefferson Encada (sakat)",
+      "Max Scholze (sakat)"
+     ]
+    }
+   },
+   "3409929": {
+    "eksik": {
+     "Hearts": [
+      "Calvin Miller (sakat)",
+      "Craig Halkett (sakat)",
+      "Harry Milne (sakat)",
+      "Stephen Kingsley (sakat)"
+     ],
+     "Hibernian": [
+      "Ante Šuto (sakat)",
+      "Felix Passlack (sakat)",
+      "Kanayochukwu Megwa (sakat)",
+      "Rocky Bushiri (sakat)"
+     ]
+    }
+   },
+   "3409993": {
+    "eksik": {
+     "Man. Utd": [
+      "Benjamin Šeško (sakat)",
+      "Carlos Baleba (sakat)",
+      "Leny Yoro (sakat)",
+      "Manuel Ugarte (sakat)"
+     ],
+     "Nottingham F.": [
+      "Chris Wood (sakat)",
+      "James McAtee (sakat)",
+      "Nicolás Domínguez (sakat)",
+      "Nicolò Savona (sakat)"
+     ]
+    }
+   },
+   "3409994": {
+    "eksik": {
+     "Crystal Palace": [
+      "Ben Chilwell (sakat)",
+      "Chadi Riad (sakat)",
+      "Cheick Doucouré (sakat)",
+      "Honest Ahanor (sakat)",
+      "Ismaïla Sarr (sakat)",
+      "Jean-Philippe Mateta (sakat)",
+      "Jørgen Strand Larsen (sakat)",
+      "Quinten Timber (sakat)",
+      "Tyrick Mitchell (sakat)"
+     ],
+     "Arsenal": [
+      "Bukayo Saka (sakat)"
+     ]
+    }
+   },
+   "3409995": {
+    "eksik": {
+     "Coventry": [
+      "Haji Wright (sakat)",
+      "Josh Eccles (sakat)",
+      "Taiwo Awoniyi (sakat)"
+     ],
+     "Chelsea": [
+      "Aarón Anselmino (sakat)",
+      "Emmanuel Emegha (sakat)",
+      "Jamie Gittens (sakat)",
+      "Jorrel Hato (sakat)",
+      "Levi Colwill (cezalı)",
+      "Maxence Lacroix (sakat)",
+      "Reece James (sakat)"
+     ]
+    }
+   }
   }
  }
 }

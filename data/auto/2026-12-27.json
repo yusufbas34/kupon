@@ -39,7 +39,7 @@
    null
   ]
  },
- "oddsAt": "27 Ara 03.46 (Nesine)",
+ "oddsAt": "27 Ara 03.53 (Nesine)",
  "note": "En güvenilir kupon %63,2; art arda 5 basamak ≈ %10,1. Şu türlerde 2 kupon çıkmadı, uyan maç az: 1,5 Üst, Maç Sonucu.",
  "coupons": [
   {
@@ -85,12 +85,12 @@
       "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %80,5.",
       "Dış görüş: Avrupa piyasası %77,3.",
       "Risk: Seçimin yatma ihtimali %23.",
-      "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
+      "Kadro ve sakatlık (BSD): Mechelen: Adeshina Ibrahim Ayodele (sakat), Bouke Boersma (sakat), Kobe Corbanie (sakat), Marco Decherf (sakat), Massimo Decoene (sakat); Zulte Waregem: bildirilen eksik yok.",
       "Güven: (%76,5 piyasa + %79,2 model) / 2 → %77."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 03.46)",
-      "iddaa·lab modeli (27 Ara 03.46)",
+      "Nesine bülteni (27 Ara 03.53)",
+      "iddaa·lab modeli (27 Ara 03.53)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Dış görüş: Avrupa piyasası",
@@ -190,7 +190,19 @@
        }
       }
      },
-     "_eksik": null,
+     "_eksik": [
+      "BSD",
+      {
+       "Mechelen": [
+        "Adeshina Ibrahim Ayodele (sakat)",
+        "Bouke Boersma (sakat)",
+        "Kobe Corbanie (sakat)",
+        "Marco Decherf (sakat)",
+        "Massimo Decoene (sakat)"
+       ],
+       "Zulte Waregem": []
+      }
+     ],
      "_s": [
       {
        "vt": 77.2,
@@ -222,7 +234,7 @@
      "p": "1,5 Üst",
      "o": "1,06",
      "pm": 78.2,
-     "pl": 76.9,
+     "pl": 77.0,
      "pf": null,
      "px": null,
      "xf": "1,27",
@@ -237,7 +249,7 @@
       "Seçim: maçta en az 2 gol olursa tutar, aksi halde yatar.",
       "Piyasa: Nesine oranı 1,06 → pay ayıklanınca %78,2.",
       "Son maçlarda bu seçim: KAA Gent 15/20 tutardı, Antwerp 15/20 tutardı.",
-      "iddaa·lab modeli: beklenen gol 1,55 – 1,26, bu seçim %76,9.",
+      "iddaa·lab modeli: beklenen gol 1,55 – 1,26, bu seçim %77,0.",
       "En olası skorlar (model): 1-1 (%12), 1-0 (%9), 2-1 (%9), 0-1 (%8).",
       "KAA Gent son 5 maç: Westerlo 2-3 (D) · Brann 2-0 (İ) · St. Truidense 2-2 (İ) · FC Thun 3-2 (D) · Union Saint Gilloise 1-3 (D) → maç başı 2,0 attı, 2,0 yedi; 2,5 üst 4/5, KG var 4/5.",
       "Antwerp son 5 maç: O.H. Leuven 1-0 (İ) · RAAL La Louviere 2-2 (D) · O.H. Leuven 1-2 (İ) · Anderlecht 0-1 (İ) · Zulte Waregem 2-2 (D) → maç başı 1,2 attı, 1,4 yedi; 2,5 üst 3/5, KG var 3/5.",
@@ -247,12 +259,12 @@
       "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %75,5.",
       "Dış görüş: Avrupa piyasası %78,9.",
       "Risk: Seçimin yatma ihtimali %23.",
-      "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
-      "Güven: (%78,2 piyasa + %76,9 model) / 2, geçmiş maçlar ve dış görüşler daha düşük olduğu için aşağı çekildi → %77."
+      "Kadro ve sakatlık (BSD): KAA Gent: Christian Burgess (sakat), Mouhamed El Ngom (sakat), Tibe De Vlieger (sakat); Antwerp: Arthur Vermeeren (cezalı), Daam Foulon (sakat), Luca Schelfhout (cezalı), Youssef Hamdaoui (sakat).",
+      "Güven: (%78,2 piyasa + %77,0 model) / 2, geçmiş maçlar ve dış görüşler daha düşük olduğu için aşağı çekildi → %77."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 03.46)",
-      "iddaa·lab modeli (27 Ara 03.46)",
+      "Nesine bülteni (27 Ara 03.53)",
+      "iddaa·lab modeli (27 Ara 03.53)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Dış görüş: Avrupa piyasası",
@@ -352,7 +364,22 @@
        }
       }
      },
-     "_eksik": null,
+     "_eksik": [
+      "BSD",
+      {
+       "KAA Gent": [
+        "Christian Burgess (sakat)",
+        "Mouhamed El Ngom (sakat)",
+        "Tibe De Vlieger (sakat)"
+       ],
+       "Antwerp": [
+        "Arthur Vermeeren (cezalı)",
+        "Daam Foulon (sakat)",
+        "Luca Schelfhout (cezalı)",
+        "Youssef Hamdaoui (sakat)"
+       ]
+      }
+     ],
      "_s": [
       {
        "vt": 76.1,
@@ -366,7 +393,7 @@
        "anlam": "maçta en az 2 gol olursa",
        "o": 1.06,
        "pm": 78.2,
-       "pl": 76.9,
+       "pl": 77.0,
        "pr": 77,
        "mbs": 1,
        "dn": false
@@ -427,12 +454,12 @@
       "Geçmiş maç istatistiği: iki takımın birleşik korner beklentisine göre bu seçim %85,6.",
       "Dış görüş: Avrupa piyasası %82,1.",
       "Risk: Seçimin yatma ihtimali %19.",
-      "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
+      "Kadro ve sakatlık (BSD): Crystal Palace: Ben Chilwell (sakat), Chadi Riad (sakat), Cheick Doucouré (sakat), Honest Ahanor (sakat), Ismaïla Sarr (sakat), Jean-Philippe Mateta (sakat), Jørgen Strand Larsen (sakat), Quinten Timber (sakat); Arsenal: Bukayo Saka (sakat).",
       "Güven: %82,1 piyasa − 1 puan (model yok) → %81."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 03.46)",
-      "iddaa·lab modeli (27 Ara 03.46)",
+      "Nesine bülteni (27 Ara 03.53)",
+      "iddaa·lab modeli (27 Ara 03.53)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
       "Dış görüş: Avrupa piyasası",
@@ -544,7 +571,25 @@
        }
       }
      },
-     "_eksik": null,
+     "_eksik": [
+      "BSD",
+      {
+       "Crystal Palace": [
+        "Ben Chilwell (sakat)",
+        "Chadi Riad (sakat)",
+        "Cheick Doucouré (sakat)",
+        "Honest Ahanor (sakat)",
+        "Ismaïla Sarr (sakat)",
+        "Jean-Philippe Mateta (sakat)",
+        "Jørgen Strand Larsen (sakat)",
+        "Quinten Timber (sakat)",
+        "Tyrick Mitchell (sakat)"
+       ],
+       "Arsenal": [
+        "Bukayo Saka (sakat)"
+       ]
+      }
+     ],
      "_s": [
       {
        "vt": 87.3,
@@ -661,12 +706,12 @@
       "Geçmiş maç istatistiği: iki takımın birleşik korner beklentisine göre bu seçim %81,5.",
       "Dış görüş: Avrupa piyasası %79,9.",
       "Risk: Seçimin yatma ihtimali %22.",
-      "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
+      "Kadro ve sakatlık (BSD): Hearts: Calvin Miller (sakat), Craig Halkett (sakat), Harry Milne (sakat), Stephen Kingsley (sakat); Hibernian: Ante Šuto (sakat), Felix Passlack (sakat), Kanayochukwu Megwa (sakat), Rocky Bushiri (sakat).",
       "Güven: %79,9 piyasa − 1 puan (model yok) → %78."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 03.46)",
-      "iddaa·lab modeli (27 Ara 03.46)",
+      "Nesine bülteni (27 Ara 03.53)",
+      "iddaa·lab modeli (27 Ara 03.53)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
       "Dış görüş: Avrupa piyasası",
@@ -778,7 +823,23 @@
        }
       }
      },
-     "_eksik": null,
+     "_eksik": [
+      "BSD",
+      {
+       "Hearts": [
+        "Calvin Miller (sakat)",
+        "Craig Halkett (sakat)",
+        "Harry Milne (sakat)",
+        "Stephen Kingsley (sakat)"
+       ],
+       "Hibernian": [
+        "Ante Šuto (sakat)",
+        "Felix Passlack (sakat)",
+        "Kanayochukwu Megwa (sakat)",
+        "Rocky Bushiri (sakat)"
+       ]
+      }
+     ],
      "_s": [
       {
        "vt": 87.2,
@@ -906,12 +967,12 @@
       "Geçmiş maç istatistiği: iki takımın birleşik korner beklentisine göre bu seçim %87,9.",
       "Dış görüş: Avrupa piyasası %83,1.",
       "Risk: Seçimin yatma ihtimali %18.",
-      "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
+      "Kadro ve sakatlık (BSD): Man. Utd: Benjamin Šeško (sakat), Carlos Baleba (sakat), Leny Yoro (sakat), Manuel Ugarte (sakat); Nottingham F.: Chris Wood (sakat), James McAtee (sakat), Nicolás Domínguez (sakat), Nicolò Savona (sakat).",
       "Güven: %83,1 piyasa − 1 puan (model yok) → %82."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 03.46)",
-      "iddaa·lab modeli (27 Ara 03.46)",
+      "Nesine bülteni (27 Ara 03.53)",
+      "iddaa·lab modeli (27 Ara 03.53)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
       "Dış görüş: Avrupa piyasası",
@@ -1023,7 +1084,23 @@
        }
       }
      },
-     "_eksik": null,
+     "_eksik": [
+      "BSD",
+      {
+       "Man. Utd": [
+        "Benjamin Šeško (sakat)",
+        "Carlos Baleba (sakat)",
+        "Leny Yoro (sakat)",
+        "Manuel Ugarte (sakat)"
+       ],
+       "Nottingham F.": [
+        "Chris Wood (sakat)",
+        "James McAtee (sakat)",
+        "Nicolás Domínguez (sakat)",
+        "Nicolò Savona (sakat)"
+       ]
+      }
+     ],
      "_s": [
       {
        "vt": 85.8,
@@ -1129,12 +1206,12 @@
       "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,7 (1,5 + 1,2) → 1,5 üst %75, 2,5 üst %50, 3,5 üst %28.",
       "Aralarındaki son 4 maç istatistiği: Estrela 1-0 Santa Clara · Santa Clara 0-0 Estrela · Estrela 0-0 Santa Clara · Santa Clara 1-0 Estrela; 2,5 üst 0/4.",
       "Risk: Seçimin yatma ihtimali %27.",
-      "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
+      "Kadro ve sakatlık (BSD): Santa Clara: Gonçalo Paciência (sakat), Lucas Soares (sakat); Estrela: Abraham Marcus (sakat), Eddy Doué (cezalı), Jefferson Encada (sakat), Max Scholze (sakat).",
       "Güven: %74,0 piyasa − 1 puan (model yok) → %73."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 03.46)",
-      "iddaa·lab modeli (27 Ara 03.46)",
+      "Nesine bülteni (27 Ara 03.53)",
+      "iddaa·lab modeli (27 Ara 03.53)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Kadro: otomatik kontrol edilmedi"
@@ -1233,7 +1310,21 @@
        }
       }
      },
-     "_eksik": null,
+     "_eksik": [
+      "BSD",
+      {
+       "Santa Clara": [
+        "Gonçalo Paciência (sakat)",
+        "Lucas Soares (sakat)"
+       ],
+       "Estrela": [
+        "Abraham Marcus (sakat)",
+        "Eddy Doué (cezalı)",
+        "Jefferson Encada (sakat)",
+        "Max Scholze (sakat)"
+       ]
+      }
+     ],
      "_s": [
       {
        "vt": null,
@@ -1309,12 +1400,12 @@
       "Dış piyasa: Avrupa bahis şirketlerinin ortalama oranı 1,23, Nesine 1,08.",
       "Dış görüş: Football Analytics %79,3, Avrupa piyasası %77,6.",
       "Risk: Seçimin yatma ihtimali %23.",
-      "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
+      "Kadro ve sakatlık (BSD): Coventry: Haji Wright (sakat), Josh Eccles (sakat), Taiwo Awoniyi (sakat); Chelsea: Aarón Anselmino (sakat), Emmanuel Emegha (sakat), Jamie Gittens (sakat), Jorrel Hato (sakat), Levi Colwill (cezalı), Maxence Lacroix (sakat), Reece James (sakat).",
       "Güven: (%77,5 piyasa + %78,0 model) / 2 → %77."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 03.46)",
-      "iddaa·lab modeli (27 Ara 03.46)",
+      "Nesine bülteni (27 Ara 03.53)",
+      "iddaa·lab modeli (27 Ara 03.53)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
       "Dış görüş: Football Analytics",
@@ -1427,7 +1518,25 @@
        }
       }
      },
-     "_eksik": null,
+     "_eksik": [
+      "BSD",
+      {
+       "Coventry": [
+        "Haji Wright (sakat)",
+        "Josh Eccles (sakat)",
+        "Taiwo Awoniyi (sakat)"
+       ],
+       "Chelsea": [
+        "Aarón Anselmino (sakat)",
+        "Emmanuel Emegha (sakat)",
+        "Jamie Gittens (sakat)",
+        "Jorrel Hato (sakat)",
+        "Levi Colwill (cezalı)",
+        "Maxence Lacroix (sakat)",
+        "Reece James (sakat)"
+       ]
+      }
+     ],
      "_s": [
       {
        "vt": 85.8,
@@ -1506,12 +1615,12 @@
       "Dış piyasa: Avrupa bahis şirketlerinin ortalama oranı 1,22, Nesine 1,10.",
       "Dış görüş: Avrupa piyasası %75,9.",
       "Risk: Seçimin yatma ihtimali %25.",
-      "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
+      "Kadro ve sakatlık (BSD): Anderlecht: Lucas Hey (sakat), Tawfik Bentayeb (sakat); St. Truidense: Oumar Diouf (sakat).",
       "Güven: (%76,1 piyasa + %75,6 model) / 2 → %75."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 03.46)",
-      "iddaa·lab modeli (27 Ara 03.46)",
+      "Nesine bülteni (27 Ara 03.53)",
+      "iddaa·lab modeli (27 Ara 03.53)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Dış görüş: Avrupa piyasası",
@@ -1611,7 +1720,18 @@
        }
       }
      },
-     "_eksik": null,
+     "_eksik": [
+      "BSD",
+      {
+       "Anderlecht": [
+        "Lucas Hey (sakat)",
+        "Tawfik Bentayeb (sakat)"
+       ],
+       "St. Truidense": [
+        "Oumar Diouf (sakat)"
+       ]
+      }
+     ],
      "_s": [
       {
        "vt": 82.0,
@@ -1708,12 +1828,12 @@
       "Dış piyasa: Avrupa bahis şirketlerinin ortalama oranı 3,77, Nesine 3,28.",
       "Dış görüş: Avrupa piyasası %24,6.",
       "Risk: Seçimin yatma ihtimali %73.",
-      "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
+      "Kadro ve sakatlık (BSD): Anderlecht: Lucas Hey (sakat), Tawfik Bentayeb (sakat); St. Truidense: Oumar Diouf (sakat).",
       "Güven: (%25,4 piyasa + %29,5 model) / 2 → %27."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 03.46)",
-      "iddaa·lab modeli (27 Ara 03.46)",
+      "Nesine bülteni (27 Ara 03.53)",
+      "iddaa·lab modeli (27 Ara 03.53)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Dış görüş: Avrupa piyasası",
@@ -1813,7 +1933,18 @@
        }
       }
      },
-     "_eksik": null,
+     "_eksik": [
+      "BSD",
+      {
+       "Anderlecht": [
+        "Lucas Hey (sakat)",
+        "Tawfik Bentayeb (sakat)"
+       ],
+       "St. Truidense": [
+        "Oumar Diouf (sakat)"
+       ]
+      }
+     ],
      "_s": [
       {
        "vt": 31.8,
@@ -2012,12 +2143,12 @@
       "Dış piyasa: Avrupa bahis şirketlerinin ortalama oranı 2,89, Nesine 2,63.",
       "Dış görüş: Football Analytics %50,6, Avrupa piyasası %32,4.",
       "Risk: Seçimin yatma ihtimali %67.",
-      "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
+      "Kadro ve sakatlık (BSD): Coventry: Haji Wright (sakat), Josh Eccles (sakat), Taiwo Awoniyi (sakat); Chelsea: Aarón Anselmino (sakat), Emmanuel Emegha (sakat), Jamie Gittens (sakat), Jorrel Hato (sakat), Levi Colwill (cezalı), Maxence Lacroix (sakat), Reece James (sakat).",
       "Güven: (%31,7 piyasa + %35,8 model) / 2 → %33."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 03.46)",
-      "iddaa·lab modeli (27 Ara 03.46)",
+      "Nesine bülteni (27 Ara 03.53)",
+      "iddaa·lab modeli (27 Ara 03.53)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
       "Dış görüş: Football Analytics",
@@ -2130,7 +2261,25 @@
        }
       }
      },
-     "_eksik": null,
+     "_eksik": [
+      "BSD",
+      {
+       "Coventry": [
+        "Haji Wright (sakat)",
+        "Josh Eccles (sakat)",
+        "Taiwo Awoniyi (sakat)"
+       ],
+       "Chelsea": [
+        "Aarón Anselmino (sakat)",
+        "Emmanuel Emegha (sakat)",
+        "Jamie Gittens (sakat)",
+        "Jorrel Hato (sakat)",
+        "Levi Colwill (cezalı)",
+        "Maxence Lacroix (sakat)",
+        "Reece James (sakat)"
+       ]
+      }
+     ],
      "_s": [
       {
        "vt": 40.6,
@@ -2571,13 +2720,13 @@
       "Sarı kart birleşik: beklenen toplam 4,5 (2,4 + 2,1) → 3,5 üst %66, 4,5 üst %47.",
       "Aralarındaki son 5 maç istatistiği: Crystal Palace 1-2 Arsenal · Arsenal 1-1 Crystal Palace · Arsenal 1-0 Crystal Palace · Arsenal 2-2 Crystal Palace · Crystal Palace 1-5 Arsenal; 2,5 üst 3/5.",
       "Risk: Seçimin yatma ihtimali %56.",
-      "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
+      "Kadro ve sakatlık (BSD): Crystal Palace: Ben Chilwell (sakat), Chadi Riad (sakat), Cheick Doucouré (sakat), Honest Ahanor (sakat), Ismaïla Sarr (sakat), Jean-Philippe Mateta (sakat), Jørgen Strand Larsen (sakat), Quinten Timber (sakat); Arsenal: Bukayo Saka (sakat).",
       "Eksik veri: oyuncu istatistiği otomatik gelmiyor. Oyuncu ilk 11'de başlamazsa seçim zayıflar.",
       "Güven: yaklaşık %44, yalnızca Nesine oranından."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 03.46)",
-      "iddaa·lab modeli (27 Ara 03.46)",
+      "Nesine bülteni (27 Ara 03.53)",
+      "iddaa·lab modeli (27 Ara 03.53)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
       "Kadro: otomatik kontrol edilmedi"
@@ -2688,7 +2837,25 @@
        }
       }
      },
-     "_eksik": null,
+     "_eksik": [
+      "BSD",
+      {
+       "Crystal Palace": [
+        "Ben Chilwell (sakat)",
+        "Chadi Riad (sakat)",
+        "Cheick Doucouré (sakat)",
+        "Honest Ahanor (sakat)",
+        "Ismaïla Sarr (sakat)",
+        "Jean-Philippe Mateta (sakat)",
+        "Jørgen Strand Larsen (sakat)",
+        "Quinten Timber (sakat)",
+        "Tyrick Mitchell (sakat)"
+       ],
+       "Arsenal": [
+        "Bukayo Saka (sakat)"
+       ]
+      }
+     ],
      "_s": [
       {
        "p": "Kaleci kurtarışı: Dean Henderson 5+",
@@ -3070,12 +3237,12 @@
     "Gol istatistiği: KRC Genk maç başı genelde 2,6 attı / 1,4 rakip (son 5), iç sahada 1,8 attı / 1,0 rakip (son 5); Lommel SK maç başı genelde 1,4 attı / 1,8 rakip (son 5), dış sahada 1,8 attı / 2,0 rakip (son 5).",
     "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,9 (1,8 + 1,1) → 1,5 üst %79, 2,5 üst %56, 3,5 üst %34.",
     "Risk: Seçimin yatma ihtimali %28.",
-    "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
+    "Kadro ve sakatlık (BSD): KRC Genk: bildirilen eksik yok; Lommel SK: bildirilen eksik yok.",
     "Güven: %73,4 piyasa − 1 puan (model yok) → %72."
    ],
    "src": [
-    "Nesine bülteni (27 Ara 03.46)",
-    "iddaa·lab modeli (27 Ara 03.46)",
+    "Nesine bülteni (27 Ara 03.53)",
+    "iddaa·lab modeli (27 Ara 03.53)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner ve kart: arşivde yeterli maç yok",
     "Kadro: otomatik kontrol edilmedi"
@@ -3174,7 +3341,13 @@
      }
     }
    },
-   "_eksik": null,
+   "_eksik": [
+    "BSD",
+    {
+     "KRC Genk": [],
+     "Lommel SK": []
+    }
+   ],
    "_s": [
     {
      "vt": null,
@@ -3235,12 +3408,12 @@
     "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %77,1.",
     "Dış görüş: Avrupa piyasası %82,3.",
     "Risk: Seçimin yatma ihtimali %21.",
-    "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
+    "Kadro ve sakatlık (BSD): KRC Genk: bildirilen eksik yok; Lommel SK: bildirilen eksik yok.",
     "Güven: (%82,3 piyasa + %77,4 model) / 2, geçmiş maçlar ve dış görüşler daha düşük olduğu için aşağı çekildi → %79."
    ],
    "src": [
-    "Nesine bülteni (27 Ara 03.46)",
-    "iddaa·lab modeli (27 Ara 03.46)",
+    "Nesine bülteni (27 Ara 03.53)",
+    "iddaa·lab modeli (27 Ara 03.53)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner ve kart: arşivde yeterli maç yok",
     "Dış görüş: Avrupa piyasası",
@@ -3340,7 +3513,13 @@
      }
     }
    },
-   "_eksik": null,
+   "_eksik": [
+    "BSD",
+    {
+     "KRC Genk": [],
+     "Lommel SK": []
+    }
+   ],
    "_s": [
     {
      "vt": 77.4,
@@ -3426,12 +3605,12 @@
     "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %35,9.",
     "Dış görüş: Avrupa piyasası %31,4.",
     "Risk: Seçimin yatma ihtimali %67.",
-    "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
+    "Kadro ve sakatlık (BSD): Mechelen: Adeshina Ibrahim Ayodele (sakat), Bouke Boersma (sakat), Kobe Corbanie (sakat), Marco Decherf (sakat), Massimo Decoene (sakat); Zulte Waregem: bildirilen eksik yok.",
     "Güven: (%32,2 piyasa + %34,0 model) / 2 → %33."
    ],
    "src": [
-    "Nesine bülteni (27 Ara 03.46)",
-    "iddaa·lab modeli (27 Ara 03.46)",
+    "Nesine bülteni (27 Ara 03.53)",
+    "iddaa·lab modeli (27 Ara 03.53)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner ve kart: arşivde yeterli maç yok",
     "Dış görüş: Avrupa piyasası",
@@ -3531,7 +3710,19 @@
      }
     }
    },
-   "_eksik": null,
+   "_eksik": [
+    "BSD",
+    {
+     "Mechelen": [
+      "Adeshina Ibrahim Ayodele (sakat)",
+      "Bouke Boersma (sakat)",
+      "Kobe Corbanie (sakat)",
+      "Marco Decherf (sakat)",
+      "Massimo Decoene (sakat)"
+     ],
+     "Zulte Waregem": []
+    }
+   ],
    "_s": [
     {
      "vt": 44.1,
@@ -3724,12 +3915,12 @@
     "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %29,7.",
     "Dış görüş: Avrupa piyasası %28,7.",
     "Risk: Seçimin yatma ihtimali %73.",
-    "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
+    "Kadro ve sakatlık (BSD): KRC Genk: bildirilen eksik yok; Lommel SK: bildirilen eksik yok.",
     "Güven: (%27,1 piyasa + %27,0 model) / 2 → %27."
    ],
    "src": [
-    "Nesine bülteni (27 Ara 03.46)",
-    "iddaa·lab modeli (27 Ara 03.46)",
+    "Nesine bülteni (27 Ara 03.53)",
+    "iddaa·lab modeli (27 Ara 03.53)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner ve kart: arşivde yeterli maç yok",
     "Dış görüş: Avrupa piyasası",
@@ -3829,7 +4020,13 @@
      }
     }
    },
-   "_eksik": null,
+   "_eksik": [
+    "BSD",
+    {
+     "KRC Genk": [],
+     "Lommel SK": []
+    }
+   ],
    "_s": [
     {
      "vt": 35.7,
@@ -3979,12 +4176,12 @@
     "Dış piyasa: Avrupa bahis şirketlerinin ortalama oranı 3,35, Nesine 2,95.",
     "Dış görüş: Football Analytics %28,5, Avrupa piyasası %28,4.",
     "Risk: Seçimin yatma ihtimali %72.",
-    "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
+    "Kadro ve sakatlık (BSD): Man. Utd: Benjamin Šeško (sakat), Carlos Baleba (sakat), Leny Yoro (sakat), Manuel Ugarte (sakat); Nottingham F.: Chris Wood (sakat), James McAtee (sakat), Nicolás Domínguez (sakat), Nicolò Savona (sakat).",
     "Güven: (%28,2 piyasa + %28,8 model) / 2 → %28."
    ],
    "src": [
-    "Nesine bülteni (27 Ara 03.46)",
-    "iddaa·lab modeli (27 Ara 03.46)",
+    "Nesine bülteni (27 Ara 03.53)",
+    "iddaa·lab modeli (27 Ara 03.53)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
     "Dış görüş: Football Analytics",
@@ -4097,7 +4294,23 @@
      }
     }
    },
-   "_eksik": null,
+   "_eksik": [
+    "BSD",
+    {
+     "Man. Utd": [
+      "Benjamin Šeško (sakat)",
+      "Carlos Baleba (sakat)",
+      "Leny Yoro (sakat)",
+      "Manuel Ugarte (sakat)"
+     ],
+     "Nottingham F.": [
+      "Chris Wood (sakat)",
+      "James McAtee (sakat)",
+      "Nicolás Domínguez (sakat)",
+      "Nicolò Savona (sakat)"
+     ]
+    }
+   ],
    "_s": [
     {
      "vt": 37.7,
@@ -4495,7 +4708,7 @@
    "p": "MS 2",
    "o": "3,64",
    "pm": 22.8,
-   "pl": 22.7,
+   "pl": 22.6,
    "pf": null,
    "px": null,
    "xf": null,
@@ -4532,7 +4745,7 @@
     "Seçim: deplasman kazanırsa tutar, aksi halde yatar.",
     "Piyasa: Nesine oranı 3,64 → pay ayıklanınca %22,8.",
     "Son maçlarda bu seçim: Santa Clara 5/20 tutardı, Estrela 6/20 tutardı.",
-    "iddaa·lab modeli: beklenen gol 1,36 – 0,84, bu seçim %22,7.",
+    "iddaa·lab modeli: beklenen gol 1,36 – 0,84, bu seçim %22,6.",
     "En olası skorlar (model): 1-0 (%15), 1-1 (%13), 0-0 (%11), 2-0 (%10).",
     "Santa Clara son 5 maç: Vitoria de Guimaraes 1-1 (İ) · Estoril-Praia 0-2 (D) · FC Porto 2-2 (İ) · Moreirense FC 2-0 (D) · Gil Vicente 1-2 (İ) → maç başı 1,2 attı, 1,4 yedi; 2,5 üst 2/5, KG var 3/5.",
     "Estrela son 5 maç: Maritimo 1-1 (İ) · Porto 2-3 (D) · Gil Vicente 1-0 (İ) · Vitoria de Guimaraes 1-1 (D) · Portimonense 1-0 (İ) → maç başı 1,2 attı, 1,0 yedi; 2,5 üst 1/5, KG var 3/5.",
@@ -4543,12 +4756,12 @@
     "Dış piyasa: Avrupa bahis şirketlerinin ortalama oranı 3,99, Nesine 3,64.",
     "Dış görüş: Football Analytics %22,1, Avrupa piyasası %23,2.",
     "Risk: Seçimin yatma ihtimali %78.",
-    "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
-    "Güven: (%22,8 piyasa + %22,7 model) / 2 → %22."
+    "Kadro ve sakatlık (BSD): Santa Clara: Gonçalo Paciência (sakat), Lucas Soares (sakat); Estrela: Abraham Marcus (sakat), Eddy Doué (cezalı), Jefferson Encada (sakat), Max Scholze (sakat).",
+    "Güven: (%22,8 piyasa + %22,6 model) / 2 → %22."
    ],
    "src": [
-    "Nesine bülteni (27 Ara 03.46)",
-    "iddaa·lab modeli (27 Ara 03.46)",
+    "Nesine bülteni (27 Ara 03.53)",
+    "iddaa·lab modeli (27 Ara 03.53)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner ve kart: arşivde yeterli maç yok",
     "Dış görüş: Football Analytics",
@@ -4649,7 +4862,21 @@
      }
     }
    },
-   "_eksik": null,
+   "_eksik": [
+    "BSD",
+    {
+     "Santa Clara": [
+      "Gonçalo Paciência (sakat)",
+      "Lucas Soares (sakat)"
+     ],
+     "Estrela": [
+      "Abraham Marcus (sakat)",
+      "Eddy Doué (cezalı)",
+      "Jefferson Encada (sakat)",
+      "Max Scholze (sakat)"
+     ]
+    }
+   ],
    "_s": [
     {
      "vt": 25.9,
@@ -4664,7 +4891,7 @@
      "anlam": "deplasman kazanırsa",
      "o": 3.64,
      "pm": 22.8,
-     "pl": 22.7,
+     "pl": 22.6,
      "pr": 22,
      "mbs": 1,
      "dn": false
@@ -4700,7 +4927,7 @@
      "anlam": "iki takım da gol atarsa",
      "o": 1.71,
      "pm": 48.6,
-     "pl": 43.5,
+     "pl": 43.4,
      "pr": 46,
      "mbs": 1,
      "dn": false
@@ -5044,12 +5271,12 @@
     "Dış piyasa: Avrupa bahis şirketlerinin ortalama oranı 3,16, Nesine 3,03.",
     "Dış görüş: Avrupa piyasası %29,4.",
     "Risk: Seçimin yatma ihtimali %74.",
-    "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
+    "Kadro ve sakatlık (BSD): Hearts: Calvin Miller (sakat), Craig Halkett (sakat), Harry Milne (sakat), Stephen Kingsley (sakat); Hibernian: Ante Šuto (sakat), Felix Passlack (sakat), Kanayochukwu Megwa (sakat), Rocky Bushiri (sakat).",
     "Güven: (%27,5 piyasa + %24,8 model) / 2 → %26."
    ],
    "src": [
-    "Nesine bülteni (27 Ara 03.46)",
-    "iddaa·lab modeli (27 Ara 03.46)",
+    "Nesine bülteni (27 Ara 03.53)",
+    "iddaa·lab modeli (27 Ara 03.53)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
     "Dış görüş: Avrupa piyasası",
@@ -5161,7 +5388,23 @@
      }
     }
    },
-   "_eksik": null,
+   "_eksik": [
+    "BSD",
+    {
+     "Hearts": [
+      "Calvin Miller (sakat)",
+      "Craig Halkett (sakat)",
+      "Harry Milne (sakat)",
+      "Stephen Kingsley (sakat)"
+     ],
+     "Hibernian": [
+      "Ante Šuto (sakat)",
+      "Felix Passlack (sakat)",
+      "Kanayochukwu Megwa (sakat)",
+      "Rocky Bushiri (sakat)"
+     ]
+    }
+   ],
    "_s": [
     {
      "vt": 37.5,
@@ -5209,7 +5452,7 @@
      "anlam": "maçta en az 5 gol olursa",
      "o": 3.98,
      "pm": 20.9,
-     "pl": 13.6,
+     "pl": 13.7,
      "pr": 17,
      "mbs": 2,
      "dn": false
@@ -5224,7 +5467,8 @@
   {
    "c": 3409929,
    "dis": [
-    "Avrupa piyasası"
+    "Avrupa piyasası",
+    "BSD"
    ],
    "bek": [
     1.74,
@@ -5285,7 +5529,8 @@
   {
    "c": 3409860,
    "dis": [
-    "Avrupa piyasası"
+    "Avrupa piyasası",
+    "BSD"
    ],
    "bek": [
     1.67,
@@ -5315,6 +5560,7 @@
    "c": 3409995,
    "dis": [
     "Avrupa piyasası",
+    "BSD",
     "Football Analytics"
    ],
    "bek": [
@@ -5376,7 +5622,8 @@
   {
    "c": 3409859,
    "dis": [
-    "Avrupa piyasası"
+    "Avrupa piyasası",
+    "BSD"
    ],
    "bek": [
     1.87,
@@ -5406,6 +5653,7 @@
    "c": 3409913,
    "dis": [
     "Avrupa piyasası",
+    "BSD",
     "Football Analytics"
    ],
    "bek": [
@@ -5436,6 +5684,7 @@
    "c": 3409993,
    "dis": [
     "Avrupa piyasası",
+    "BSD",
     "Football Analytics"
    ],
    "bek": [
@@ -5497,7 +5746,8 @@
   {
    "c": 3409858,
    "dis": [
-    "Avrupa piyasası"
+    "Avrupa piyasası",
+    "BSD"
    ],
    "bek": [
     1.55,
@@ -5526,7 +5776,8 @@
   {
    "c": 3409857,
    "dis": [
-    "Avrupa piyasası"
+    "Avrupa piyasası",
+    "BSD"
    ],
    "bek": [
     1.42,
@@ -5556,6 +5807,7 @@
    "c": 3409994,
    "dis": [
     "Avrupa piyasası",
+    "BSD",
     "Football Analytics"
    ],
    "bek": [
@@ -5622,7 +5874,7 @@
   "gecmis": 9,
   "model": 9,
   "dis": {
-   "BSD": 0,
+   "BSD": 9,
    "API-Football": 0,
    "Football Analytics": 4,
    "Avrupa piyasası": 16,
