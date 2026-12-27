@@ -45,6 +45,8 @@ Ajanlar sırayla, birer kez çalışır; dosyaların tam yolu istemde verilir. A
 
 **Danışman**: tartışma bitince aynı pencerede "Danışmana sor" düğmesi çıkar. Sayfa, adresi `ayar.json` içindeki `danisman` alanından alıp `worker/` aracısına yalnızca maç kodunu yollar; aracı Claude API'ye web aramasıyla bir kez sorar, cevabı saklar. Anahtar yalnızca Cloudflare'de durur, depoya ya da sayfaya yazma. Güven yalnızca düşebilir, kupon değişmez. Kupon Takibi sayfasındaki eski değerlendirme bölümü durur ama siteden artık açılmaz; `ai` koleksiyonuna ve `sample` iznine dokunma.
 
+**Gol saati** (`SAAT`, `kalan`, 27.12.2026): canlı model golleri dakikalara eşit dağıtıyordu, arşivde ise %55'i ikinci yarıda; kalan gol eksik sayılıyor, öneri alta kayıyordu. Düzeltilen saat, 0-0 biten ilk yarıdan sonra gol ihtimalini de verir (`sifir`; arşivde 364 maçın 285'i, %78).
+
 **Sonuçları kontrol et** (Kuponlar sekmesi, `sonucBak`): tarayıcı canlı skoru ve biten maçı iddaa.com'dan okur, seçimi `tutKural` ile "ön sonuç" olarak gösterir. Hiçbir yere yazmaz; `sonuc.json` kaydı gelince o geçerlidir. Kupa maçında uzatma ihtimali yüzünden kaydı bekler.
 
 **Canlı öneri takibi** (`canli_isle`): canlı ajan öneri verince site onu aracıya (`POST /canli`, Durable Object) yazar: günde en çok 60, 30 gün. `oran.yml`, `sonuc` işi ve maç nöbetçisi defteri okuyup `data/auto/canli.json` dosyasına alır, biten maçı Nesine skoruyla sonuçlar. Ekibin karnesine karışmaz, para tutarı yoktur.
