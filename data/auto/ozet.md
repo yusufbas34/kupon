@@ -1,4 +1,4 @@
-# 2026-12-28 taslak · oranlar 28 Ara 01.55 (Nesine)
+# 2026-12-28 taslak · oranlar 28 Ara 02.18 (Nesine)
 Seçili liglerde 3 futbol maçı var (bültende 76); 2 aday; güven yüzünden 1, MBS yüzünden 0 maç elendi.
 En güvenilir kupon %54,0; art arda 5 basamak ≈ %4,6. Şu türlerde 2 kupon çıkmadı, uyan maç az: 1,5 Üst, Korner, Maç Sonucu. Ek hata kontrolü: Maçta 1,5 Üst; 0 aday geçti.
 
@@ -9,8 +9,8 @@ En güvenilir kupon %54,0; art arda 5 basamak ≈ %4,6. Şu türlerde 2 kupon ç
   birleşik: gol 2,6 (1,5Ü %74, 2,5Ü %49, 3,5Ü %27)
   oran hareketi: Ev 1,5 Üst 3,62→3,31, MS 1 4,58→4,25, Korner 10,5 Üst 2,95→2,74, Korner 9,5 Üst 2,20→2,06
 
-## Basket Kuponu · oran 1,10 · güven %72 · risk: pas (başa baş için güven %90,9 gerekir)
-3410161 | 02:00 Orlando – Milwaukee | NBA | MS 1 (Orlando kazanır) 1,10 | piyasa 72.9 model - geçmiş 70.0 → %72 (başa baş %90,9) | alt: LA Clippers – Philadelphia: MS 2 (Philadelphia kazanır) 1,06 (%71); Cleveland – Washington: MS 1 (Cleveland kazanır) 1,05 (%70)
+## Basket Kuponu · oran 1,06 · güven %71 · risk: pas (başa baş için güven %94,3 gerekir)
+3412064 | 05:00 LA Clippers – Philadelphia | NBA | MS 2 (Philadelphia kazanır) 1,06 | piyasa 75.6 model - geçmiş 57.4 → %71 (başa baş %94,3) | alt: -
 
 ## Genel Kupon · oran 8,69 · güven %6.3 · risk: pas (başa baş için güven %11,5 gerekir)
 g3409911 | 21:00 Maritimo – Braga | Portekiz Premier Lig | 2,5 Üst 1,64 | piyasa 50.8 model 55.7 geçmiş 48.4 · Football Analytics 62.6 · Avrupa piyasası 49.9 → %53 (başa baş %61,0) | alt: MS 1 4,25 (%19); KG Var 1,63 (%53); Ev 1,5 Üst 3,31 (%26); Dep 1,5 Üst 1,59 (%53); Ev Korner 3,5 Üst 1,71 (%46); Korner 8,5 Üst 1,60 (%49); Korner 9,5 Üst 2,06 (%38); Şut: Vitor Carvalho 2+ 1,91 (%44); Şut: Rafael Fernandes 1+ 1,89 (%44); Şut: Igor Juliao 1+ 1,89 (%44); İsabetli şut: Ricardo Horta 2+ 1,95 (%43); Şut: Denis Huseinbasic 3+ 1,84 (%46); Şut: Vladan Danilovic 1+ 1,82 (%46); Şut: Nilton 1+ 1,82 (%46); Şut: Tomas Tavares 1+ 1,82 (%46); Şut: Maxime Dominguez 2+ 2,00 (%42); Şut: Fran Navarro 4+ 1,79 (%47); İsabetli şut: Fran Navarro 2+ 1,74 (%48); İsabetli şut: Raphael Guzzo 1+ 1,71 (%49); İsabetli şut: Joao Moutinho 1+ 1,71 (%49); Şut: Gabor Szalai 1+ 1,70 (%50)
@@ -22,7 +22,7 @@ g3409910 | 23:45 Porto – N. Madeira | Portekiz Premier Lig | Dep Korner 2,5 Ü
   birleşik: gol 2,6 (1,5Ü %74, 2,5Ü %49, 3,5Ü %27)
 
 ## Bu sabahki kaynaklar
-Geldi: nesine_skor (0), nesine_bulten (122), iddaa_lab (170), arsiv (1266), iddaa_gecmis (3), football_analytics (2), odds_api (13), sportmonks (511), openligadb (144), sportmonks_oran (0), canli_oneri (22), nba (26)
+Geldi: nesine_skor (0), nesine_bulten (118), iddaa_lab (170), arsiv (1266), iddaa_gecmis (3), football_analytics (2), odds_api (13), sportmonks (511), openligadb (144), sportmonks_oran (0), canli_oneri (22), nba (26)
 Gelmedi: clubelo (URLError), bsd (günlük hak doldu, 03.00'te yenilenir)
 Yoklanan açık kaynaklar: OpenLigaDB yanıt verdi, TheSportsDB yanıt verdi. Tüm liste ve nedenleri: data/kaynak_listesi.json
 
@@ -54,16 +54,16 @@ Birleşik istatistiği olan maç: 3/3
 3409860 | Anderlecht – St. Truidense | tablo (18 takım): 3. (15 maç, 10G 2B 3M, 21-12) / 13. (15 maç, 4G 5B 6M, 34-30) | son maç 2026-12-20, son 14 günde 2 maç / son maç 2026-12-20, son 14 günde 3 maç
 3409916 | Gil Vicente – Arouca | tablo (18 takım): 5. (15 maç, 7G 3B 5M, 15-14) / 7. (15 maç, 6G 5B 4M, 17-13) | son maç 2026-12-19, son 14 günde 1 maç / son maç 2026-12-19, son 14 günde 1 maç
 3409911 | Maritimo – Braga | tablo (18 takım): 17. (14 maç, 2G 3B 9M, 14-29) / 6. (15 maç, 7G 3B 5M, 22-19) | son maç 2026-12-20, son 14 günde 2 maç / son maç 2026-12-22, son 14 günde 3 maç
-3410161 | Orlando – Milwaukee | tablo (30 takım): 15. (16-14) / 29. (5-27) | son maç 2026-12-27, son 14 günde 8 maç / son maç 2026-12-24, son 14 günde 7 maç
 3409910 | Porto – N. Madeira | tablo (18 takım): 1. (15 maç, 14G 1B 0M, 38-12) / 11. (15 maç, 5G 2B 8M, 15-25) | son maç 2026-12-21, son 14 günde 3 maç / son maç 2026-12-20, son 14 günde 2 maç
+3412064 | LA Clippers – Philadelphia | tablo (30 takım): 28. (6-24) / 7. (20-11) | son maç 2026-12-27, son 14 günde 7 maç / son maç 2026-12-26, son 14 günde 6 maç
 
 ## Kadro, hakem ve son 10 maç ortalaması (BSD)
 gelmedi
 
 ## NBA eksik oyuncular (Realtime Sports)
 Liste saati: 2026-12-28 01:45
-Orlando: Jase Richardson (G) yok, Concussion, dönüş 2026-12-29; Franz Wagner (F) yok, Ankle Sprain, dönüş 2026-12-29; Paolo Banchero (F) yok, Ankle Sprain, dönüş 2026-12-29; Goga Bitadze (C) yok, Pectoral Ruptured, dönüş 2027-10-01; Noah Penda (F) yok, Hamstring Strain, dönüş 2027-01-06; Jonathan Isaac (F) yok, Knee Not Specified, dönüş 2026-12-29; Izaiyah Nelson (F) yok, Ankle Surgery, dönüş 2027-01-01
-Milwaukee: Kyle Kuzma (F) yok, Abdomen Soreness, dönüş 2026-12-29; Ousmane Dieng (F) yok, Finger Fracture, dönüş 2026-12-29; Jaime Jaquez Jr. (F) yok, Ankle Inflammation, dönüş 2026-12-29; Myles Turner (C) yok, Knee Sprain, dönüş 2027-01-12
+LA Clippers: Baba Miller (F) şüpheli, Foot Soreness, dönüş 2026-12-27; Isaiah Jackson (F) yok, Illness, dönüş 2026-12-29; Brandon Ingram (F) yok, Heel, dönüş 2026-12-29; Darius Garland (G) yok, Ankle Sprain, dönüş 2026-12-29; Bradley Beal (G) yok, Knee Inflammation, dönüş 2026-12-31; Jordan Miller (G) yok, Shoulder Surgery, dönüş 2027-03-02
+Philadelphia: LeBron James (F) yok, Back, dönüş 2026-12-29; Joel Embiid (C) yok, Ankle Sprain, dönüş 2026-12-27; Ariel Hukporti (C) yok, Achilles Surgery, dönüş 2027-10-01
 
 ## Son maçlar (İ iç saha, D deplasman, sonda lig kısaltması; skor takımın gözünden)
 ### 3409916 Gil Vicente – Arouca
@@ -82,11 +82,6 @@ Braga korner (kendi-rakip): 12-17 İ Egnatia 7-4 · 12-14 D Benfica 4-8
 Maritimo: 12-20 D CF Estrela 1-1 LP · 12-16 İ Lusitânia de Lourosa 4-1 TDP · 12-12 İ Rio Ave 1-2 LP · 12-04 D Sporting Lizbon 2-3 LP · 11-27 İ N. Madeira 1-2 LP · 11-21 İ GD Chaves 0-0 TDP · 11-01 İ Santa Clara 0-2 LP · 10-27 D Sporting Lizbon 1-2 LK · 10-23 D Vitoria de Guimaraes 0-5 LP · 10-18 D Alcochetense 2-1 TDP
 Braga: 12-22 İ Académico de Viseu 3-2 LP · 12-17 İ KF Egnatia Rrogozhine 4-2 UAK · 12-14 D Benfica 2-3 LP · 12-10 D Brann 0-1 UAK · 12-05 İ FC Arouca 3-2 LP · 11-30 D Casa Pia 1-1 LP · 11-26 İ Kuopion 4-0 UAK · 11-21 D Vitoria de Guimaraes 2-0 TDP · 11-08 D Rio Ave 1-0 LP · 11-05 D AGF Aarhus 0-0 UAK
 Aralarında: 
-### 3410161 Orlando – Milwaukee
-MS 1 (Orlando kazanır): Orlando 13/20 (evinde 4/9), Milwaukee 16/20 (deplasmanda 9/10), aralarında 4/6
-Orlando: 12-27 İ Toronto 94-84 NBA · 12-24 İ Charlotte 114-129 NBA · 12-22 İ Sacramento 136-103 NBA · 12-20 D Atlanta 91-99 NBA · 12-19 D Brooklyn 101-97 NBA · 12-17 İ Cleveland 112-130 NBA · 12-15 İ Philadelphia 133-101 NBA · 12-13 D Philadelphia 118-100 NBA · 12-11 İ Chicago 101-106 NBA · 12-07 D Cleveland 118-105 NBA
-Milwaukee: 12-24 İ Minnesota 96-104 NBA · 12-22 D San Antonio 103-118 NBA · 12-21 İ Golden State 101-116 NBA · 12-19 İ Phoenix 113-119 NBA · 12-17 D Houston 111-122 NBA · 12-15 D Dallas 104-119 NBA · 12-13 D Memphis 103-136 NBA · 12-11 İ Toronto 119-130 NBA · 12-07 D Utah 109-136 NBA · 12-03 İ New York 114-103 NBA
-Aralarında: 11-14 İ Milwaukee 107-99 NBA · 03-09 D Milwaukee 130-91 NBA · 02-12 İ Milwaukee 108-116 NBA · 02-10 İ Milwaukee 118-99 NBA · 03-09 D Milwaukee 111-109 NBA
 ### 3409910 Porto – N. Madeira
 Dep Korner 2,5 Üst: geçmişi yok maçta tutardı
 Porto korner (kendi-rakip): 12-21 D Famalicao 12-0
@@ -94,3 +89,8 @@ N. Madeira korner (kendi-rakip):
 Porto: 12-21 D Famalicao 4-3 LP · 12-17 D Uniao de Leiria 2-0 TDP · 12-13 İ CF Estrela 3-2 LP · 12-09 D Liverpool 2-1 UŞL · 12-05 D Santa Clara 2-2 LP · 11-29 İ Sporting Lizbon 2-0 LP · 11-24 D Feyenoord 1-0 UŞL · 11-20 İ Uniao SC Paredes 1-1 TDP · 11-08 D Vitoria de Guimaraes 2-1 LP · 11-04 İ Napoli 4-1 UŞL
 N. Madeira: 12-20 İ Moreirense FC 1-1 LP · 12-13 D Casa Pia 1-0 LP · 12-05 İ Benfica 0-4 LP · 11-27 D Maritimo 2-1 LP · 11-08 İ Académico de Viseu 1-0 LP · 11-01 D FC Arouca 0-1 LP · 10-25 İ Braga 1-0 LP · 10-17 D AD Sanjoanense 0-1 TDP · 10-11 D Rio Ave 2-3 LP · 09-19 İ Famalicao 0-4 LP
 Aralarında: 02-15 D N. Madeira 1-0 LP · 09-13 İ N. Madeira 1-0 LP · 05-17 İ N. Madeira 3-0 LP · 01-03 D N. Madeira 0-2 LP
+### 3412064 LA Clippers – Philadelphia
+MS 2 (Philadelphia kazanır): LA Clippers 16/20 (evinde 7/10), Philadelphia 11/20 (deplasmanda 4/8), aralarında 2/4
+LA Clippers: 12-27 İ Memphis 100-122 NBA · 12-24 İ Golden State 114-109 NBA · 12-22 İ Denver 88-126 NBA · 12-21 İ Indiana 124-132 NBA · 12-19 D Miami 106-117 NBA · 12-17 D Charlotte 86-109 NBA · 12-14 D San Antonio 106-111 NBA · 12-11 İ Houston 113-127 NBA · 12-07 D Minnesota 104-105 NBA · 12-03 İ Minnesota 122-124 NBA
+Philadelphia: 12-26 D LA Lakers 126-104 NBA · 12-24 İ Houston 97-124 NBA · 12-22 D Charlotte 96-107 NBA · 12-18 İ Dallas 111-108 NBA · 12-15 D Orlando 101-133 NBA · 12-13 İ Orlando 100-118 NBA · 12-11 İ Detroit 93-110 NBA · 12-05 D Atlanta 98-107 NBA · 12-03 İ Denver 119-103 NBA · 12-02 İ Memphis 103-97 NBA
+Aralarında: 02-03 İ Philadelphia 113-128 NBA · 11-18 D Philadelphia 108-110 NBA · 11-25 D Philadelphia 125-99 NBA · 11-07 İ Philadelphia 110-98 NBA
