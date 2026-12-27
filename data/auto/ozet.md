@@ -18,21 +18,18 @@ En güvenilir kupon %66,4; art arda 5 basamak ≈ %12,9. Şu türlerde 2 kupon �
 3409994 | 22:00 Crystal Palace – Arsenal | İngiltere Premier Lig | Korner 13,5 Alt 1,10 | piyasa 82.1 model - geçmiş 85.6 bizim veri 87.3 · Avrupa piyasası 82.1 → %81 (başa baş %90,9) | alt: Korner 6,5 Üst 1,09 (Nesine yok) (%81); Korner 7,5 Üst 1,09 (%73); Korner 12,5 Alt 1,19 (Nesine yok) (%74) | ⚠ Nesine'de yok, dış oran
   birleşik: gol 3,0 (1,5Ü %79, 2,5Ü %57, 3,5Ü %34) | korner 9,8 (7,5Ü %74, 8,5Ü %63, 9,5Ü %51, 10,5Ü %40) | sari 4,5 (3,5Ü %66, 4,5Ü %47)
   eksik (BSD): Crystal Palace: Ben Chilwell (sakat), Chadi Riad (sakat), Cheick Doucouré (sakat), Honest Ahanor (sakat), Ismaïla Sarr (sakat), Jean-Philippe Mateta (sakat), Jørgen Strand Larsen (sakat), Quinten Timber (sakat); Arsenal: Bukayo Saka (sakat)
-  oran hareketi: Ev 1,5 Üst 3,72→3,96, MS 1 6,34→6,75
 3409993 | 19:30 Man. Utd – Nottingham F. | İngiltere Premier Lig | Korner 13,5 Alt 1,09 | piyasa 83.1 model - geçmiş 87.9 bizim veri 85.8 · Avrupa piyasası 83.1 → %82 (başa baş %91,7) | alt: Korner 6,5 Üst 1,09 (Nesine yok) (%81); Korner 7,5 Üst 1,09 (%72); Korner 12,5 Alt 1,19 (Nesine yok) (%74) | ⚠ Nesine'de yok, dış oran
   birleşik: gol 3,0 (1,5Ü %80, 2,5Ü %58, 3,5Ü %35) | korner 9,5 (7,5Ü %71, 8,5Ü %59, 9,5Ü %47, 10,5Ü %36) | sari 4,2 (3,5Ü %60, 4,5Ü %41)
   eksik (BSD): Man. Utd: Benjamin Šeško (sakat), Carlos Baleba (sakat), Leny Yoro (sakat), Manuel Ugarte (sakat); Nottingham F.: Chris Wood (sakat), James McAtee (sakat), Nicolás Domínguez (sakat), Nicolò Savona (sakat)
-  oran hareketi: 2,5 Alt 2,04→1,95, 4,5 Üst 3,95→3,78, İY 0,5 Alt 3,14→3,01, 3,5 Üst 2,19→2,31
+  oran hareketi: MS 2 2,92→3,07
 
 ## Maç Sonucu Kuponu 1 · oran 1,23 · güven %59.2 · risk: pas (başa baş için güven %81,3 gerekir)
 3409913 | 18:30 Santa Clara – Estrela | Portekiz Premier Lig | ÇŞ 1-X 1,10 | piyasa 76.1 model 77.3 geçmiş 69.5 · Football Analytics 77.9 · Avrupa piyasası 76.8 → %75 (başa baş %90,9) | alt: ÇŞ 1-2 1,16 (%71)
   birleşik: gol 2,7 (1,5Ü %75, 2,5Ü %50, 3,5Ü %28)
   eksik (BSD): Santa Clara: Gonçalo Paciência (sakat), Lucas Soares (sakat); Estrela: Abraham Marcus (sakat), Eddy Doué (cezalı), Jefferson Encada (sakat), Max Scholze (sakat)
-  oran hareketi: MS 2 3,33→3,47, Dep 1,5 Üst 2,98→3,13
 3409859 | 18:00 KRC Genk – Lommel SK | Belçika Pro Lig | ÇŞ 1-2 1,12 | piyasa 82.3 model 77.4 geçmiş 77.1 · Avrupa piyasası 82.3 → %79 (başa baş %89,3) | alt: ÇŞ 1-X 1,07 (Nesine yok) (%82) | ⚠ Nesine'de yok, dış oran
   birleşik: gol 2,9 (1,5Ü %79, 2,5Ü %56, 3,5Ü %34)
   eksik (BSD): KRC Genk: bildirilen eksik yok; Lommel SK: bildirilen eksik yok
-  oran hareketi: Dep 0,5 Alt 2,24→2,10, MS 1 1,21→1,14, 4,5 Üst 2,98→2,82, 2,5 Alt 2,52→2,64
 
 ## Basket Kuponu · oran 1,11 · güven %70 · risk: pas (başa baş için güven %90,1 gerekir)
 3410161 | 02:00 Orlando – Milwaukee | NBA | MS 1 (Orlando kazanır) 1,11 | piyasa 72.1 model - geçmiş 69.3 → %70 (başa baş %90,1) | alt: -
@@ -45,11 +42,10 @@ g3409857 | 21:15 Mechelen – Zulte Waregem | Belçika Pro Lig | 2,5 Üst 1,64 |
 g3409994 | 22:00 Crystal Palace – Arsenal | İngiltere Premier Lig | Kaleci kurtarışı: Dean Henderson 5+ 1,93 | piyasa 44.0 model - geçmiş - → %44 (başa baş %51,8) | alt: Ev 1,5 Üst 3,96 (%21); KG Var 1,65 (%49); Ev Korner 3,5 Üst 1,64 (%48); Korner 10,5 Üst 1,90 (%41); Dep Korner 6,5 Üst 1,84 (%40); Kaleci kurtarışı: David Raya 3+ 1,81 (%46); Kaleci kurtarışı: Dean Henderson 6+ 2,82 (%30); Kaleci kurtarışı: David Raya 4+ 3,03 (%28); Takım isabetli şutu: Crystal Palace 4+ 1,67 (%50); Şut: William Saliba 1+ 1,90 (%44); Şut: Myles Lewis-Skelly 2+ 1,88 (%45); Şut: Evann Guessand 2+ 1,94 (%43); Şut: Mikel Merino 3+ 2,04 (%41); Şut: Eddie Nketiah 3+ 1,73 (%49); İsabetli şut: Riccardo Calafiori 1+ 1,72 (%49); İsabetli şut: Yeremy Pino 1+ 1,72 (%49); Şut: Chris Richards 1+ 1,71 (%49); Şut: Anan Khalaili 2+ 2,12 (%40); İsabetli şut: Evann Guessand 1+ 2,12 (%40); İsabetli şut: Declan Rice 1+ 2,12 (%40); İsabetli şut: Jurrien Timber 1+ 2,12 (%40)
   birleşik: gol 3,0 (1,5Ü %79, 2,5Ü %57, 3,5Ü %34) | korner 9,8 (7,5Ü %74, 8,5Ü %63, 9,5Ü %51, 10,5Ü %40) | sari 4,5 (3,5Ü %66, 4,5Ü %47)
   eksik (BSD): Crystal Palace: Ben Chilwell (sakat), Chadi Riad (sakat), Cheick Doucouré (sakat), Honest Ahanor (sakat), Ismaïla Sarr (sakat), Jean-Philippe Mateta (sakat), Jørgen Strand Larsen (sakat), Quinten Timber (sakat); Arsenal: Bukayo Saka (sakat)
-  oran hareketi: Ev 1,5 Üst 3,72→3,96, MS 1 6,34→6,75
 g3409993 | 19:30 Man. Utd – Nottingham F. | İngiltere Premier Lig | MS 2 2,92 | piyasa 28.5 model 28.8 geçmiş 38.9 · Football Analytics 28.5 · Avrupa piyasası 28.4 → %28 (başa baş %34,2) | alt: MS 1 1,82 (%44); Ev 1,5 Üst 1,65 (%49); Dep 1,5 Üst 2,21 (%36); İY 1,5 Üst 2,14 (%37); İY Korner 4,5 Üst 1,60 (%48); Ev Korner 5,5 Üst 1,64 (%47); Dep Korner 4,5 Üst 1,89 (%39); Kaleci kurtarışı: Senne Lammens 4+ 1,99 (%42); Kaleci kurtarışı: Matz Sels 5+ 2,01 (%42); Kaleci kurtarışı: Matz Sels 6+ 2,99 (%28); Kaleci kurtarışı: Senne Lammens 5+ 3,15 (%26); Takım isabetli şutu: Nottingham Forest 5+ 1,68 (%50); Şut: Youri Tielemans 2+ 1,90 (%44); Şut: Morgan Gibbs-White 3+ 1,89 (%44); İsabetli şut: Ryan Yates 1+ 1,92 (%44); Şut: Mason Mount 3+ 1,94 (%43); Şut: Dan Ndoye 3+ 1,94 (%43); Şut: Matheus Cunha 3+ 1,84 (%46); Şut: Joshua Zirkzee 4+ 2,00 (%42); Şut: Diogo Dalot 2+ 2,02 (%42); Şut: Jair Cunha 1+ 2,03 (%41); Şut: Luke Shaw 1+ 2,03 (%41); Şut: Ryan Yates 2+ 1,77 (%48)
   birleşik: gol 3,0 (1,5Ü %80, 2,5Ü %58, 3,5Ü %35) | korner 9,5 (7,5Ü %71, 8,5Ü %59, 9,5Ü %47, 10,5Ü %36) | sari 4,2 (3,5Ü %60, 4,5Ü %41)
   eksik (BSD): Man. Utd: Benjamin Šeško (sakat), Carlos Baleba (sakat), Leny Yoro (sakat), Manuel Ugarte (sakat); Nottingham F.: Chris Wood (sakat), James McAtee (sakat), Nicolás Domínguez (sakat), Nicolò Savona (sakat)
-  oran hareketi: 2,5 Alt 2,04→1,95, 4,5 Üst 3,95→3,78, İY 0,5 Alt 3,14→3,01, 3,5 Üst 2,19→2,31
+  oran hareketi: MS 2 2,92→3,07
 
 ## Yedek: Genel Kupon (yalnızca bu türün kuponuna girer)
 g3409858 | 20:30 KAA Gent – Antwerp | Belçika Pro Lig | İY Korner 5,5 Üst 2,37 | piyasa 34.2 model - geçmiş - → %33 (başa baş %42,2) | alt: İY 1,5 Üst 2,16 (%36); 3,5 Üst 2,38 (%32); Korner 10,5 Üst 2,00 (%39); Korner 9,5 Üst 1,59 (%49); Ev Korner 5,5 Üst 1,62 (%48)
