@@ -7,10 +7,10 @@
    "donus": 4.82
   },
   "Basket": {
-   "n": 1,
-   "tutan": 0,
-   "beklenen": 0.6,
-   "donus": 0.0
+   "n": 2,
+   "tutan": 1,
+   "beklenen": 1.4,
+   "donus": 1.08
   },
   "Genel": {
    "n": 1,
@@ -27,10 +27,10 @@
    "donus": 4.82
   },
   "Basket": {
-   "n": 1,
-   "tutan": 0,
-   "beklenen": 0.6,
-   "donus": 0.0
+   "n": 2,
+   "tutan": 1,
+   "beklenen": 1.4,
+   "donus": 1.08
   },
   "Genel": {
    "n": 1,
@@ -47,10 +47,10 @@
    "donus": 13.91
   },
   "Basket": {
-   "n": 1,
-   "tutan": 0,
-   "beklenen": 0.6,
-   "donus": 0.0
+   "n": 2,
+   "tutan": 1,
+   "beklenen": 1.4,
+   "donus": 1.08
   }
  },
  "lig": {
@@ -197,65 +197,65 @@
  },
  "ajan": {
   "sef": {
-   "n": 6,
-   "tutan": 4.8,
+   "n": 7,
+   "tutan": 5.0,
    "yatan": 4.8,
-   "cift": 9,
-   "dogru": 5.0,
-   "ilk_n": 0,
-   "ilk_tutan": 0
+   "cift": 12,
+   "dogru": 8.0,
+   "ilk_n": 1,
+   "ilk_tutan": 1
   },
   "arastirmaci": {
-   "n": 6,
-   "tutan": 3.7,
+   "n": 7,
+   "tutan": 4.0,
    "yatan": 3.7,
-   "cift": 9,
-   "dogru": 4.5,
-   "ilk_n": 0,
-   "ilk_tutan": 0
+   "cift": 12,
+   "dogru": 7.5,
+   "ilk_n": 1,
+   "ilk_tutan": 1
   },
   "analizci": {
-   "n": 6,
-   "tutan": 5.3,
+   "n": 7,
+   "tutan": 5.5,
    "yatan": 4.5,
-   "cift": 9,
-   "dogru": 6.5,
-   "ilk_n": 0,
-   "ilk_tutan": 0
+   "cift": 12,
+   "dogru": 9.5,
+   "ilk_n": 1,
+   "ilk_tutan": 1
   },
   "risk": {
-   "n": 6,
-   "tutan": 2.3,
+   "n": 7,
+   "tutan": 3.1,
    "yatan": 3.7,
-   "cift": 9,
-   "dogru": 0,
-   "ilk_n": 0,
-   "ilk_tutan": 0
+   "cift": 12,
+   "dogru": 3,
+   "ilk_n": 1,
+   "ilk_tutan": 1
   },
   "danisman": {
-   "n": 6,
-   "tutan": 3.4,
+   "n": 7,
+   "tutan": 3.5,
    "yatan": 3.2,
-   "cift": 9,
-   "dogru": 6.5,
-   "ilk_n": 0,
-   "ilk_tutan": 0
+   "cift": 12,
+   "dogru": 9.5,
+   "ilk_n": 1,
+   "ilk_tutan": 1
   },
   "veri": {
-   "n": 6,
-   "tutan": 3.4,
+   "n": 7,
+   "tutan": 2.8,
    "yatan": 1.4,
-   "cift": 9,
-   "dogru": 9,
+   "cift": 12,
+   "dogru": 9.5,
    "ilk_n": 1,
    "ilk_tutan": 1
   },
   "skor": {
-   "n": 6,
-   "tutan": 4.7,
+   "n": 7,
+   "tutan": 4.8,
    "yatan": 5.3,
-   "cift": 9,
-   "dogru": 2.5,
+   "cift": 12,
+   "dogru": 3.5,
    "ilk_n": 0,
    "ilk_tutan": 0
   }
