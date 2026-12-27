@@ -1,4 +1,4 @@
-# 2026-12-28 taslak · oranlar 28 Ara 00.20 (Nesine)
+# 2026-12-28 taslak · oranlar 28 Ara 00.28 (Nesine)
 Seçili liglerde 3 futbol maçı var (bültende 76); 2 aday; güven yüzünden 1, MBS yüzünden 0 maç elendi.
 En güvenilir kupon %53,2; art arda 5 basamak ≈ %4,3. Şu türlerde 2 kupon çıkmadı, uyan maç az: 1,5 Üst, Korner, Maç Sonucu. Ek hata kontrolü: Maçta 1,5 Üst; 0 aday geçti.
 
