@@ -294,5 +294,12 @@
   "ne": "Sakat, cezalı ve şüpheli oyuncular",
   "durum": "kullanılmıyor",
   "neden": "Anahtar çalışmadı; Yusuf 28.12.2026'da kaldırttı"
+ },
+ {
+  "ad": "İddaa Oran Tahmin",
+  "adres": "https://www.iddaaorantahmin.com",
+  "ne": "Hazır kuponlar, geçmiş oran benzerliğinden yüzde",
+  "durum": "kullanılmıyor",
+  "neden": "28.12.2026: sayfa otomatik okumayı reddetti (Cloudflare 403). Yöntemi: takımların geçmişi ve benzer oranlı eski maçlar. Aynı fikri kendi oran arşivimiz ve geçmiş oranlar taramasıyla ölçüyoruz"
  }
 ]
