@@ -1,7 +1,7 @@
 // Danışman aracısı: sitedeki düğme buraya yalnızca maç kodu yollar, Claude API anahtarı burada gizli kalır.
 import { DurableObject } from "cloudflare:workers";
 import Anthropic from "@anthropic-ai/sdk";
-import { canliDenetle, macIst, macBul, kuponBul, soru, denetle, bugun, SEMA, SISTEM } from "./hesap.js";
+import { canliDenetle, macIst, macBul, kuponBul, soru, denetle, bugun, SEMA, SISTEM, editorMetni, editorSoru } from "./hesap.js";
 
 let IST = {};
 const TAKILDI = 8 * 6e4, DENEME = 2;
@@ -111,7 +111,13 @@ export class Defter extends DurableObject {
 
 async function danis(env, m) {
   const c = new Anthropic({ apiKey: env.ANTHROPIC_API_KEY, maxRetries: 1, timeout: 4 * 6e4, ...(env.API_ADRES ? { baseURL: env.API_ADRES } : {}) });
-  const messages = [{ role: "user", content: soru(m) }], hepsi = [];
+  const E = (await Promise.all((m.maclar || [m]).map(async x => {
+    const kod = String(x.i?.code || ""); if (!/^\d{5,9}$/.test(kod)) return [];
+    const d = await fetch(`https://contentv2.iddaa.com/statistics/eventcommentary/${kod}`, { signal: AbortSignal.timeout(6000) }).then(r => (r.ok ? r.json() : null)).catch(() => null);
+    return editorMetni(d).map(y => ({ mac: x.i.m, ...y }));
+  }))).flat();
+  console.log("editör yorumu", E.length);
+  const messages = [{ role: "user", content: soru(m) + editorSoru(E) }], hepsi = [];
   for (let tur = 0; tur < 3; tur++) {
     const y = await c.beta.messages.stream({
       model: "claude-opus-5-6", max_tokens: 16000, system: SISTEM, messages,

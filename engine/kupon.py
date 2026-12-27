@@ -1193,6 +1193,7 @@ def yayinla(ladder, yorum, cikti):
     try: L = json.loads(ham)
     except ValueError: L = next(json.loads(s) for s in ham.splitlines() if s.startswith("{"))
     ver = L.get("version"); L = L.get("data", L); Y = oku(yorum, {}) if yorum else {}
+    if (z := re.search(r"[^.\"]{0,40}\beditör[^.\"]{0,40}|[^.\"]{0,40}iddaa masası[^.\"]{0,20}", json.dumps(Y, ensure_ascii=False), re.I)): sys.exit(f"Editör yorumları yayınlanmaz, yorum.json içinden çıkar: …{z[0]}…")
     S = oku(os.path.join(AUTO, "sonuc.json"), {}); gun = str(simdi().date()); D = oku(os.path.join(AUTO, gun + ".json"))
     for r in L["rungs"]:
         uygula(r["coupons"], S.get(r["date"], {}))
