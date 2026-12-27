@@ -22,7 +22,7 @@ Her maç için sırayla bak:
    - Çifte şans ve maç sonucu: ev/deplasman formu, tablo farkı, eksikler, maçın kimin için önemli olduğu, beraberlik ihtimali. ÇŞ 1-2 yalnızca aynı maçtaki 1,5 Üst'ten daha güvenliyse alınır; sistem ötekileri eler, `alt` ya da yedekle geri getirme. "Takım gücü" satırı golü rakibin gücüne göre düzeltir, form satırıyla çelişirse ona ağırlık ver.
    - Korner (maç, takım, ilk yarı): beklenti çizgiden ne kadar uzak, iki takımın kendi ve rakip korneri, son maçlarda kaç kez tuttu. İlk yarı beklentisi toplamın %47'sidir. "korner geçmişi yok" uyarısı varsa bunu açıkça yaz ve puanı düşür.
    - Basket sayı alt/üst: iki takımın attığı ve yediği sayı, maçtan maça oynama. Handikap ve maç sonucu: beklenen fark çizgiden ne kadar uzak, yıldız eksiği, üst üste maç.
-   "Nesine'de yok, dış oran" uyarısı varsa bunu `why` içinde açıkça söyle.
+   "Nesine'de yok, dış oran" uyarısı varsa bunu `why` içinde açıkça söyle; ama bu yüzden seçimi çıkarma, geriye atma ya da puanını düşürme: güveni yüksekse dış bahis şirketlerinin oranı yeter (Yusuf'un kuralı).
 
 7. Özetteki her veriye bak ve kullandığını `why` içinde sayıyla göster: `bizim veri` (yalnızca kornerde yazar: iki takımın son 20'şer maçında o seçimin tutma oranı; piyasadan belirgin düşükse yedeği düşün). Gol ve maç sonucunda "son maçlarda çok tutturdu" diye maç seçme: ölçtük, böyle maçlar beklenenden az tuttu. Ayrıca, birleşik gol, korner ve kart yüzdeleri (İstatistik sayfasındaki 1,5/2,5/3,5 üst ve korner üst oranları; seçimin yüzdesini mutlaka hesaba kat); `oran hareketi` (düşen oran seçimi destekler ama fiyat kaçmış olabilir, yükselen oran uyarıdır); dış piyasa; Football Analytics; tablo; son maçlar; araştırmacının "Gelmeyen veri" bölümü. Gelmeyen veriyi varmış gibi yazma.
 

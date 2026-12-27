@@ -576,8 +576,8 @@ def futbol_item(e, x, S, t, A, B, G, eksik=None):
                 form=dict(h=form_kutu(*F[0]), a=form_kutu(*F[1])), _b={k: v["toplam"] for k, v in B.items()} | {"ust": {k: v["ust"] for k, v in B.items()}}, _eksik=eksik, _s=S[:4], _uyari=[w for w, v in (("korner geçmişi yok, yalnızca piyasa", "Korner" in s["p"] and not B.get("korner")), (f"güven %{KURAL['pr_hedef']} altında", s["pr"] < KURAL["pr_hedef"]), ("Nesine'de yok, dış oran", s["dn"]), ("model yok", not m_ and not s["dis"]), (f"piyasa-model farkı {tr(fark,0)}", fark > KURAL["fark"])) if v])
 
 def sira(i):
-    """Önce hata analistinin ek kontrolüne takılmayan, sonra hedef güveni tutan, sonra Nesine'de olan, sonra güveni en yüksek olan (eşitse oranı yüksek olan). Güven x oran kullanılmaz: Nesine'de her güven düzeyinde aynı çıkıyor (0,83), sırayı rastgele yapıyordu."""
-    return "ders" in (i.get("_hata") or []), i["pr"] < KURAL["pr_hedef"], bool(i.get("dn")), bool(i.get("_hata")), -siralama(i), -sayi(i["o"])
+    """Önce hata analistinin ek kontrolüne takılmayan, sonra hedef güveni tutan, sonra güveni en yüksek olan (eşitse oranı yüksek olan). Nesine'de oranı olmayan seçim geriye atılmaz, dış oran yeter (Yusuf, 27.12.2026). Güven x oran kullanılmaz: Nesine'de her güven düzeyinde aynı çıkıyor (0,83), sırayı rastgele yapıyordu."""
+    return "ders" in (i.get("_hata") or []), i["pr"] < KURAL["pr_hedef"], bool(i.get("_hata")), -siralama(i), -sayi(i["o"])
 
 def kupon_kur(T, gun):
     """T: {tür: maçlar}. Her maç günde en çok bir kuponda yer alır; seçeneği az olan tür önce seçer, önce her türe birer kupon kurulur."""
@@ -721,7 +721,7 @@ def basket(ev, gun, t, DG={}, GB={}):
             for n in (1, 2):
                 et = basket_adi(e, {"MTID": id_, "SOV": c}, n); yon = str(n) if tur != "ust" else ("Alt", "Üst")[n-1]; o, pm = dis.dis_oran(av, tur, c, yon), dis.ihtimal(av, tur, c, yon)
                 if et not in var and o and pm is not None: ekle(tur, c, n, o, pm, et, 1, True)
-    B = [b for b in B if int(b["pr"]) >= KURAL["pr_min"]]; B.sort(key=lambda b: (int(b["pr"]) < KURAL["pr_hedef"], b["dn"], b["bk"] is None, -b["pr"] * b["o"]))
+    B = [b for b in B if int(b["pr"]) >= KURAL["pr_min"]]; B.sort(key=lambda b: (int(b["pr"]) < KURAL["pr_hedef"], b["bk"] is None, -int(b["pr"]), -b["o"]))
     if not B: return []
     s = B[0]; e = s["e"]; pr = int(s["pr"]); i = [dict(m=f"{e['HN']} – {e['AN']}", p=s["p"], dn=s["dn"])]
     why = [f"Seçim: {s['p']}; uzatmalar dahil sonuca göre.", piyasa_satiri(s) + " Maç sonucu, handikap ve sayı alt/üst seçenekleri birlikte tartıldı."]
@@ -831,7 +831,7 @@ def kural_puani(c, K):
     g = min(i["pr"] for i in I); P["analizci"] = [sk(6.5 + (g - 75) * .3), f"En zayıf seçimin güveni %{g}."]
     if ge: P["analizci"] = [sk(5.5 + (v - .9) * 25), f"Seçimlerin güveni {', '.join('%' + str(i['pr']) for i in I)}; yüksek oran için normal."]
     R = [sayi(i["o"]) / sayi(i.get("xo") or i.get("xf")) for i in I if (i.get("xo") or i.get("xf")) and not i.get("dn")]
-    P["veri"] = [sk(6.5 + (sum(R) / len(R) - 1) * 40 - 1.5 * (len(I) - len(R))), f"{len(I)} seçimin {len(R)} tanesinde dış oranla karşılaştırdım, Nesine ortalama %{tr(abs(100 * (sum(R) / len(R) - 1)), 0)} {'fazla' if sum(R) >= len(R) else 'az'} veriyor."] if R else [4, "Karşılaştıracak dış oran yok."]
+    P["veri"] = [sk(6.5 + (sum(R) / len(R) - 1) * 40 - 1.5 * sum(not i.get("dn") and not (i.get("xo") or i.get("xf")) for i in I)), f"{len(I)} seçimin {len(R)} tanesinde dış oranla karşılaştırdım, Nesine ortalama %{tr(abs(100 * (sum(R) / len(R) - 1)), 0)} {'fazla' if sum(R) >= len(R) else 'az'} veriyor."] if R else [6.5, "Oran zaten dış piyasadan, Nesine bu seçime oran vermiyor."] if all(i.get("dn") for i in I) else [4, "Karşılaştıracak dış oran yok."]
     b = "Basket" in c["name"]; T = [("secim", "Basket") if b or i.get("sport") == "basketbol" else ("tur", "Oyuncu" if ":" in i["p"] else "Korner" if "Korner" in i["p"] else "Maç sonucu" if i["p"].startswith("MS ") else "Çifte şans" if "ÇŞ" in i["p"] else "Üst" if "Üst" in i["p"] else "Alt" if "Alt" in i["p"] else "Diğer") for i in I]
     k = [K.get(x, {}).get(y) for x, y in dict.fromkeys(T)]; k = [x for x in k if x]; n, t, bk = (sum(x[a] for x in k) for a in ("n", "tutan", "beklenen"))
     P["skor"] = [sk(6 + (t / bk - 1) * 20), f"Bu tür seçimlerimiz {t}/{n} tuttu, beklediğimiz {tr(bk, 1)}."] if n >= 10 and bk else [5, f"Karnede bu türden {n} seçim var, yorum için az."]
@@ -919,7 +919,7 @@ def yaris_yorum(y): return "fark henüz şanstan ayırt edilemiyor" if abs(y["fa
 
 KDR_AD = dict(sef="Koordinatör", arastirmaci="Araştırmacı", analizci="Analizci", risk="Risk uzmanı", danisman="Danışman", veri="Veri toplayıcı", skor="Veri girişi uzmanı")
 
-def oynanir(c): return c["name"] != GENEL and not any(i.get("dn") for i in c["items"])
+def oynanir(c): return c["name"] != GENEL
 
 def dan_puan(gun): return oku(os.path.join(AUTO, "danisman.json"), {}).get(gun, {})
 
