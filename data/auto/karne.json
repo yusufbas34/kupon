@@ -161,9 +161,9 @@
   "n": 17,
   "brier": 0.178,
   "temel": 0.2076,
-  "kapanis_n": 11,
+  "kapanis_n": 10,
   "dusen": 4,
-  "kapanis_ort": 0.63,
+  "kapanis_ort": 0.69,
   "aralik": [
    46.9,
    86.7

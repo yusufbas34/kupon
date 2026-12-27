@@ -545,7 +545,7 @@ def futbol_item(e, x, S, t, A, B, G, eksik=None):
 
 def sira(i):
     """Önce hedef güveni tutan, sonra Nesine'de olan, sonra kendi verimizle birlikte değeri en iyi olan (siralama x oran)."""
-    return i["pr"] < KURAL["pr_hedef"], bool(i.get("dn")), -siralama(i) * sayi(i["o"])
+    return i["pr"] < KURAL["pr_hedef"], bool(i.get("dn")), bool(i.get("_hata")), -siralama(i) * sayi(i["o"])
 
 def kupon_kur(T, gun):
     """T: {tür: maçlar}. Her maç günde en çok bir kuponda yer alır; seçeneği az olan tür önce seçer, önce her türe birer kupon kurulur."""
@@ -718,6 +718,7 @@ def sabah():
     ev = [e for e in ev if lig_uygun(e)]; tum = len(fut); fut = [e for e in ev if e["GT"] == 1]
     GA = []; GE = {}; YY = {(i.get("code"), i["p"]) for c in oku(os.path.join(VERI, f"{gun}.json"), {}).get("coupons", []) if c["name"] != GENEL for i in c["items"]}      # bugün yayındaki maçlar
     M = []; X = {e["C"]: lab_bul(e, L) for e in fut}
+    import hata; DIN, KUR, SUP = hata.durum(gun); dersli = 0
     ilk = sorted(((min(s["mbs"] for s in S) > KURAL["mac"], -S[0]["pr"], e["C"], e) for e in fut if (S := secenekler(e, X[e["C"]])) and S[0]["pr"] >= 60), key=lambda q: q[:3])
     GM = gecmis_al([q[3] for q in ilk], gun)
     try: sezon.guncelle(ARSIV, ALAN, gun, GM, {e[k] for e in fut for k in ("HN", "AN")}, cek, kaynak, oku, yaz)
@@ -734,10 +735,13 @@ def sabah():
         if not S: elenen["MBS"] += 1; continue
         for t_, (_, r) in TUR.items():      # her tür kendi adayını çıkarır
             St = sorted((s for s in S if r.match(s["p"])), key=sira)
-            if St: its[t_].append(futbol_item(e, x, St, t, A, B, G, eksik_bul(DG.get(str(e["C"]), {}))))
+            if not St or t_ in DIN: continue
+            f = futbol_item(e, x, St, t, A, B, G, eksik_bul(DG.get(str(e["C"]), {}))); q = set(hata.isaretler(f))
+            if q & KUR: dersli += 1; continue      # hata analistinin kuralı: daha önce kaybettiren durum
+            f["_hata"] = sorted(q & SUP); f["_uyari"] = (f.get("_uyari") or []) + [f"hata analisti: {hata.ISARET[k]}" for k in f["_hata"]]; its[t_].append(f)
     DN = sezon.dene(oku(os.path.join(VERI, "kaynak_listesi.json"), []), gun, cek_ham, t.isoformat(timespec="minutes")); yaz(os.path.join(AUTO, "deneme.json"), DN)
     C, yedek = kupon_kur(its, gun); DUN = {str(i.get("code")) for c in oku(os.path.join(VERI, f"{dt.date.fromisoformat(str(gun)) - dt.timedelta(days=1)}.json"), {}).get("coupons", []) for i in c["items"]}; bv = [e for e in ev if e["GT"] == 2 and str(e["C"]) not in DUN]      # gece maçı dünkü kuponda olabilir
-    GB = basket_gecmis(bv, gun); bk = basket(bv, gun, t, DG, GB)
+    GB = basket_gecmis(bv, gun); bk = [] if "basket" in DIN else basket(bv, gun, t, DG, GB)
     var = YY | {(i["code"], i["p"]) for c in C + bk for i in c["items"]}      # aynı maç başka kuponda olabilir, aynı seçim olamaz
     ge, gy, MAC = genel_kur([i for i in GA if (i["code"], i["p"]) not in var], gun)
     def dolu(i):
@@ -746,9 +750,10 @@ def sabah():
         if i["_s0"].get("oy"): f["why"] = [w for w in f["why"] if not w.startswith(("Model:", "Güven:"))] + ["Eksik veri: oyuncu istatistiği otomatik gelmiyor. Oyuncu ilk 11'de başlamazsa seçim zayıflar.", f"Güven: yaklaşık %{f['pr']}, yalnızca Nesine oranından."]
         return f
     if ge: ge["items"] = [dolu(i) for i in ge["items"]]; bk = bk + [ge]; yedek += [dolu(i) | {"tur": "genel"} for i in gy]
-    en = max((c["conf"] for c in C), default=0); eks = [ad for t_, (ad, _) in TUR.items() if sum(c["tur"] == t_ for c in C) < KURAL["tur_kupon"]]
+    en = max((c["conf"] for c in C), default=0); eks = [ad for t_, (ad, _) in TUR.items() if t_ not in DIN and sum(c["tur"] == t_ for c in C) < KURAL["tur_kupon"]]
     note = (f"En güvenilir kupon %{tr(en,1)}; art arda 5 basamak ≈ %{tr(100*(en/100)**5,1)}." if C else "Seçili liglerde kurallara uyan futbol kuponu yok; bugün pas." if fut else "Seçili liglerde bugün futbol maçı yok; bugün pas.") + \
-           (f" Şu türlerde 2 kupon çıkmadı, uyan maç az: {', '.join(eks)}." if C and eks else "")
+           (f" Şu türlerde 2 kupon çıkmadı, uyan maç az: {', '.join(eks)}." if C and eks else "") + \
+           "".join(f" {'Basket' if k == 'basket' else TUR[k][0]} türü beklenenden çok yattığı için {int(b[8:])} {AY[int(b[5:7])-1]} gününe kadar dinleniyor." for k, b in DIN.items()) + (f" Hata kuralı yüzünden {dersli} aday elendi." if dersli else "")
     yay = {f"{i['code']}|{i['p']}": dis.yazilan_oran(DG.get(str(i["code"]), {}).get("Avrupa piyasası"), i["p"]) for c in oku(os.path.join(VERI, f"{gun}.json"), {}).get("coupons", []) for i in c["items"] if i.get("code")}
     puan = {ank(c["items"][0]): puanla(c) for c in oku(os.path.join(VERI, f"{gun}.json"), {}).get("coupons", []) if not c.get("puan")}
     d = dict(date=str(gun), puan=puan, disOran={k: [tr(v) if v else None for v in z] for k, z in yay.items() if any(z)}, oddsAt=damga(t) + " (Nesine)", note=note, coupons=C, basket=bk, yedek=yedek, maclar=sorted(M, key=lambda m: m["t"]),
@@ -819,7 +824,7 @@ KARNE_BAS = "2026-12-25"      # Yusuf (26.12.2026): karne ajanların işe başla
 
 def karne():
     """Yayınlanan bütün kuponların karnesi: tür, lig ve oran aralığına göre tutan / beklenen / 1 birimlik düz oyunda dönüş."""
-    K = {}; S = oku(os.path.join(AUTO, "sonuc.json"), {}); OR = oku(os.path.join(AUTO, "oran.json"), {}); BR = []; KP = []; MP = []; AG = []; ORT = oku(os.path.join(VERI, "ortak.json"), {})
+    K = {}; S = oku(os.path.join(AUTO, "sonuc.json"), {}); import hata; OR = hata.kaynak_oran(); BR = []; KP = []; MP = []; AG = []; ORT = oku(os.path.join(VERI, "ortak.json"), {})
     def ekle(grup, ad, tuttu, pr, o):
         k = K.setdefault(grup, {}).setdefault(ad, dict(n=0, tutan=0, beklenen=0, donus=0)); k["n"] += 1; k["tutan"] += tuttu; k["beklenen"] += pr / 100; k["donus"] += sayi(o) * tuttu
     for f in sorted(glob.glob(VERI + "/20*.json")):
@@ -838,8 +843,7 @@ def karne():
                 if b or i.get("sport") == "basketbol": ekle("secim", "Basket", w, i["pr"], i["o"]); continue
                 BR.append((i["pr"] / 100, w))
                 if i.get("pm") and i.get("pl"): MP.append((sayi(i["pm"]) / 100, sayi(i["pl"]) / 100, w))
-                z = OR.get(d["date"], {}).get(f"{i.get('code')}|{p}")
-                if z: KP.append(o / z["son"] - 1)
+                if (z := hata.kapanis(d["date"], i, *OR)): KP.append(o / z - 1)
                 ekle("secim", "Futbol", w, i["pr"], i["o"]); ekle("lig", i["l"].strip(), w, i["pr"], i["o"])
                 ekle("tur", "Oyuncu" if ":" in p else "Korner" if "Korner" in p else "Maç sonucu" if p.startswith("MS ") else "Çifte şans" if "ÇŞ" in p else "Üst" if "Üst" in p else "Alt" if "Alt" in p else "Diğer", w, i["pr"], i["o"])
                 ekle("oran", "1,10 altı" if o < 1.1 else "1,10–1,19" if o < 1.2 else "1,20–1,29" if o < 1.3 else "1,30 ve üstü", w, i["pr"], i["o"])
@@ -855,7 +859,7 @@ def karne():
         lk = lambda p, w: -math.log(max(min(p if w else 1 - p, 1), 1e-6)); F = [lk(l, w) - lk(m, w) for m, l, w in MP]; n = len(F); f = sum(F) / n
         K["yaris"] = dict(n=n, piyasa=round(sum(lk(m, w) for m, _, w in MP) / n, 4), model=round(sum(lk(l, w) for _, l, w in MP) / n, 4), fark=round(f, 4), pay=round(1.96 * (sum((x - f) ** 2 for x in F) / (n - 1) / n) ** .5, 4))
     K["pay"] = pay_olc(arsiv_oku()); K["ajan"], K["oneri"] = ajan_karne(AG)
-    yaz(os.path.join(AUTO, "karne.json"), K)
+    yaz(os.path.join(AUTO, "karne.json"), K); hata.guncelle()
 
 def wilson(k, n, z=1.96):
     """Tutma oranının %95 aralığı (yüzde)."""
@@ -986,7 +990,7 @@ def ozet(d):
     KY = oku(os.path.join(AUTO, "kaynaklar.json"), {}); DN = oku(os.path.join(AUTO, "deneme.json"), {})
     o += ["\n## Bu sabahki kaynaklar", "Geldi: " + ", ".join(f"{k} ({v['adet']})" for k, v in KY.items() if v["ok"]), "Gelmedi: " + (", ".join(f"{k} ({v['durum']})" for k, v in KY.items() if not v["ok"]) or "yok")]
     if DN: o.append("Yoklanan açık kaynaklar: " + ", ".join(f"{k} {'yanıt verdi' if v['ok'] else 'yanıt vermedi (' + str(v['kod']) + ')'}" for k, v in DN.items()) + ". Tüm liste ve nedenleri: data/kaynak_listesi.json")
-    o += ["", karne_satiri()]
+    import hata; o += ["", karne_satiri()] + hata.ozet_satirlari()
     o.append(f"\nBirleşik istatistiği olan maç: {sum('gol' in m for m in d['maclar'])}/{len(d['maclar'])}")
     return "\n".join(o) + "\n"
 
@@ -1156,7 +1160,7 @@ def yayinla(ladder, yorum, cikti):
                     if yy.get("alt"): alt_uygula(i, yy["alt"]); c["note"] = yy.get("neden", "")
                 for i in c["items"]: i["why"] += Y.get("mac", {}).get(str(i["code"]), {}).get("why", [])
                 a, b = c["items"]; c["note"] = " ".join(filter(None, [c["note"] if c["note"] != dis_notu([a, b]) else "", dis_notu([a, b])])); c.update(odd=tr(sayi(a["o"]) * sayi(b["o"])), conf=round(a["pr"] * b["pr"] / 100, 1), played=False)
-                for i in c["items"]: i.pop("tur", None); i.pop("_s", None); i.pop("_uyari", None); i.pop("_b", None); i.pop("_eksik", None)
+                for i in c["items"]: i.pop("tur", None); i.pop("_s", None); i.pop("_uyari", None); i.pop("_b", None); i.pop("_eksik", None); i.pop("_hata", None)
             cikar = {str(k) for k in Y.get("cikar", [])}; C = [c for c in C if not cikar & {str(i["code"]) for i in c["items"]}]
             tl = list(TUR); C.sort(key=lambda c: (tl.index(c["tur"]) if c.get("tur") in TUR else 9, -c["conf"])); sn = {}
             for c in C: c["note"] = risk_notu(c, Y); c["puan"] = puanla(c, Y)
@@ -1170,7 +1174,7 @@ def yayinla(ladder, yorum, cikti):
             if c.get("tur") == "genel": genel_duzelt(c, D["yedek"], Y)
             for i in c["items"]:
                 i["why"] += Y.get("mac", {}).get(ank(i), {}).get("why", [])
-                for k in ("tur", "_s", "_uyari", "_b", "_eksik"): i.pop(k, None)
+                for k in ("tur", "_s", "_uyari", "_b", "_eksik", "_hata"): i.pop(k, None)
         cik = {str(k) for k in Y.get("cikar", [])}
         if (EK := [c | {"played": False, "note": risk_notu(c, Y), "puan": puanla(c, Y)} for c in EK if not cik & {ank(i) for i in c["items"]}]): L["extra"][gun] = L["extra"].get(gun, []) + EK
     if D and (Y.get("mac") or Y.get("risk")): ajan_kaydi(yorum, Y, gun)

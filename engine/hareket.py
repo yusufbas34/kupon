@@ -1,6 +1,6 @@
 """Oran takibi: Nesine'nin açtığı bütün gelecek maçlarda (yalnızca seçili ligler) ilk oran, son oran ve düşüş -> data/auto/hareket.json
 dosya.py her turda (yarım saatte bir) çağırır. Kupona ve yüzdeye dokunmaz; site "Oranı düşenler" listesinde gösterir."""
-import os, re
+import datetime as dt, os, re
 import kupon as K
 
 YOL = os.path.join(K.AUTO, "hareket.json"); ESIK, NOKTA = 7, 10      # yüzde düşüş; seçim başına saklanan nokta
@@ -24,7 +24,15 @@ def isle(ev, t, D):
         if sum(g["kod"] == x["kod"] for g in G) < 2: G.append(x)
     return dict(zaman=z, esik=ESIK, izlenen=len(M), dusen=G[:15], mac=M)
 
-def guncelle(ev, t): K.yaz(YOL, isle(ev, t, K.oku(YOL, {})))
+def kapanis(ev, t, D):
+    """Yayındaki seçimlerin maçtan önce son görülen oranı: {gün: {kod|seçim: [oran, zaman]}}. Maç başlayınca yazılmaz, son değer kapanış kalır."""
+    E = {str(e["C"]): e for e in ev if e["GT"] == 1 and e["_t"] > t}; O = D.get("kapanis", {}); z = t.isoformat(timespec="minutes")
+    for g in {str(t.date()), str(t.date() - dt.timedelta(days=1))}:
+        for i in [i for c in K.oku(os.path.join(K.VERI, g + ".json"), {}).get("coupons", []) for i in c["items"] if str(i.get("code")) in E]:
+            if (o := next((s["o"] for s in K.secenekler(E[str(i["code"])], None, kor=K.KOR_ORAN) if s["p"] == i["p"] and not s["dn"]), None)): O.setdefault(g, {})[f"{i['code']}|{i['p']}"] = [o, z]
+    return {g: O[g] for g in sorted(O)[-90:]}
+
+def guncelle(ev, t): D = K.oku(YOL, {}); K.yaz(YOL, isle(ev, t, D) | {"kapanis": kapanis(ev, t, D)})
 
 def satir(kod):
     """Özet için: bu maçta ilk açılıştan beri %4'ten fazla oynayan oranlar."""

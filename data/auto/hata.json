@@ -1,0 +1,792 @@
+{
+ "zaman": "2026-12-27T14:02+03:00",
+ "esik": {
+  "n": 20,
+  "z": -2,
+  "tur_gun": 14,
+  "isaret_gun": 30
+ },
+ "tur": {
+  "gol": {
+   "n": 4,
+   "tutan": 2,
+   "beklenen": 3.0,
+   "son_n": 4,
+   "z": -1.22,
+   "dinlenme": null,
+   "suphe": false,
+   "ad": "1,5 Üst"
+  },
+  "korner": {
+   "n": 4,
+   "tutan": 4,
+   "beklenen": 3.2,
+   "son_n": 4,
+   "z": 1.02,
+   "dinlenme": null,
+   "suphe": false,
+   "ad": "Korner"
+  },
+  "sonuc": {
+   "n": 4,
+   "tutan": 3,
+   "beklenen": 3.0,
+   "son_n": 4,
+   "z": -0.01,
+   "dinlenme": null,
+   "suphe": false,
+   "ad": "Maç Sonucu"
+  },
+  "basket": {
+   "n": 2,
+   "tutan": 1,
+   "beklenen": 1.4,
+   "son_n": 2,
+   "z": -0.53,
+   "dinlenme": null,
+   "suphe": false,
+   "ad": "Basket"
+  }
+ },
+ "isaret": {
+  "ayrisma": {
+   "n": 9,
+   "tutan": 6,
+   "beklenen": 7.0,
+   "son_n": 9,
+   "z": -0.81,
+   "dinlenme": null,
+   "suphe": false,
+   "ad": "Kaynaklar anlaşamıyor (piyasa, model ve kendi verimiz arasında 8 puan ve üstü fark)"
+  },
+  "veri": {
+   "n": 0,
+   "tutan": 0,
+   "beklenen": 0,
+   "son_n": 0,
+   "z": 0,
+   "dinlenme": null,
+   "suphe": false,
+   "ad": "Kendi verimiz güvenden 5 puan ya da daha düşük"
+  },
+  "haber": {
+   "n": 20,
+   "tutan": 13,
+   "beklenen": 14.8,
+   "son_n": 20,
+   "z": -0.95,
+   "dinlenme": null,
+   "suphe": false,
+   "ad": "Güncel kadro haberi yok"
+  },
+  "korner": {
+   "n": 0,
+   "tutan": 0,
+   "beklenen": 0,
+   "son_n": 0,
+   "z": 0,
+   "dinlenme": null,
+   "suphe": false,
+   "ad": "Korner beklentisi çizgiye 1 kornerden yakın"
+  },
+  "oran": {
+   "n": 15,
+   "tutan": 13,
+   "beklenen": 11.2,
+   "son_n": 15,
+   "z": 1.08,
+   "dinlenme": null,
+   "suphe": false,
+   "ad": "Oran 1,07 ve altı"
+  },
+  "dn": {
+   "n": 4,
+   "tutan": 4,
+   "beklenen": 3.2,
+   "son_n": 4,
+   "z": 1.02,
+   "dinlenme": null,
+   "suphe": false,
+   "ad": "Nesine'nin oran vermediği seçim"
+  }
+ },
+ "sucsuz": [
+  [
+   "1,5 Üst'te maç başı 1 golden az atan takım",
+   404,
+   77.9,
+   78.7
+  ],
+  [
+   "ÇŞ 1-2'de son 10 maçta 4 ve üstü beraberlik",
+   239,
+   75.2,
+   75.3
+  ],
+  [
+   "ÇŞ 1-2'de denk güçler",
+   274,
+   72.9,
+   75.5
+  ]
+ ],
+ "kapanis": {
+  "n": 10,
+  "dustu": {
+   "n": 4,
+   "tutan": 1
+  },
+  "ayni": {
+   "n": 6,
+   "tutan": 4
+  },
+  "cikti": {
+   "n": 0,
+   "tutan": 0
+  },
+  "ort": 0.69,
+  "tur": {
+   "gol": [
+    4,
+    0.46
+   ],
+   "sonuc": [
+    3,
+    1.26
+   ],
+   "genel": [
+    3,
+    0.43
+   ]
+  }
+ },
+ "uyari": {
+  "3409857|1,5 Üst": [],
+  "3409858|1,5 Üst": [
+   "oran"
+  ],
+  "3409994|Korner 13,5 Alt": [
+   "dn"
+  ],
+  "3409929|Korner 7,5 Üst": [
+   "dn"
+  ],
+  "3409995|ÇŞ 1-2": [
+   "ayrisma"
+  ],
+  "3409860|ÇŞ 1-2": [],
+  "g3409993|MS 2": [
+   "ayrisma"
+  ],
+  "g3409995|Ev 1,5 Üst": [
+   "ayrisma"
+  ],
+  "g3409994|Korner 10,5 Üst": []
+ },
+ "sayim": {
+  "sans": 5,
+  "okuma": 7,
+  "arada": 4,
+  "belirsiz": 22
+ },
+ "yatan": [
+  {
+   "gun": "2026-12-26",
+   "kupon": "Genel Kupon",
+   "kod": "g3407307",
+   "m": "Hull City – Liverpool",
+   "l": "İngiltere Premier Lig",
+   "p": "Korner 10,5 Üst",
+   "o": "1,56",
+   "pr": 49,
+   "skor": "İY 0-1, MS 1-1, İY korner 1-7",
+   "karar": "sans",
+   "neden": "Kıl payı: maçta 10 korner oldu, çizgi 10,5.",
+   "isaret": [
+    "haber"
+   ],
+   "kapanis": 1.54
+  },
+  {
+   "gun": "2026-12-26",
+   "kupon": "Genel Kupon",
+   "kod": "g3407045",
+   "m": "O. H. Leuven – Westerlo",
+   "l": "Belçika Pro Lig",
+   "p": "MS 2",
+   "o": "3,03",
+   "pr": 31,
+   "skor": "İY 0-0, MS 0-0",
+   "karar": "arada",
+   "neden": "Denk bir maçtı (xG 0,90–0,89 · isabetli şut 2–2).",
+   "isaret": [
+    "ayrisma",
+    "haber"
+   ],
+   "kapanis": 3.03
+  },
+  {
+   "gun": "2026-12-26",
+   "kupon": "Maç Sonucu Kuponu 1",
+   "kod": "3407302",
+   "m": "Everton – Sunderland",
+   "l": "İngiltere Premier Lig",
+   "p": "ÇŞ 1-X",
+   "o": "1,09",
+   "pr": 75,
+   "skor": "İY 0-1, MS 0-2",
+   "karar": "sans",
+   "neden": "Seçtiğimiz taraf daha çok pozisyon buldu (xG 1,56–0,92 · isabetli şut 2–5).",
+   "isaret": [
+    "haber"
+   ],
+   "kapanis": 1.06
+  },
+  {
+   "gun": "2026-12-26",
+   "kupon": "1,5 Üst Kuponu 2",
+   "kod": "3407044",
+   "m": "RAAL La Louviere – SK Beveren",
+   "l": "Belçika Pro Lig",
+   "p": "1,5 Üst",
+   "o": "1,10",
+   "pr": 75,
+   "skor": "İY 0-0, MS 0-1",
+   "karar": "okuma",
+   "neden": "Maç kapalı geçti (xG 0,97–0,42 · isabetli şut 2–3). Gol beklentisi yüksek kalmış.",
+   "isaret": [
+    "haber"
+   ],
+   "kapanis": 1.08
+  },
+  {
+   "gun": "2026-12-26",
+   "kupon": "1,5 Üst Kuponu 1",
+   "kod": "3407042",
+   "m": "Kortrijk – Cercle Brugge",
+   "l": "Belçika Pro Lig",
+   "p": "1,5 Üst",
+   "o": "1,09",
+   "pr": 77,
+   "skor": "İY 0-0, MS 0-1",
+   "karar": "okuma",
+   "neden": "Maç kapalı geçti (xG 0,23–0,56 · isabetli şut 1–5). Gol beklentisi yüksek kalmış.",
+   "isaret": [
+    "haber"
+   ],
+   "kapanis": 1.09
+  },
+  {
+   "gun": "2026-12-25",
+   "kupon": "Basket Kuponu",
+   "kod": "3407463",
+   "m": "Minnesota – Oklahoma",
+   "l": "NBA",
+   "p": "MS 1 (Minnesota kazanır)",
+   "o": "1,26",
+   "pr": 63,
+   "skor": "İY 56-52, MS 107-114",
+   "karar": "belirsiz",
+   "neden": "Basket istatistiği henüz yorumlanmıyor.",
+   "isaret": [],
+   "kapanis": null
+  },
+  {
+   "gun": "2026-12-24",
+   "kupon": "Basket Kuponu",
+   "kod": "3402781",
+   "m": "New Orleans – Oklahoma",
+   "l": "NBA",
+   "p": "Hnd (6,5) 1: New Orleans +6,5",
+   "o": "1,26",
+   "pr": 63,
+   "skor": "İY 53-60, MS 98-108 Oklahoma (10 fark)",
+   "karar": "belirsiz",
+   "neden": "Basket istatistiği henüz yorumlanmıyor.",
+   "isaret": [],
+   "kapanis": null
+  },
+  {
+   "gun": "2026-12-24",
+   "kupon": "Kupon 3",
+   "kod": "3402738",
+   "m": "AL Ittihad – ZED",
+   "l": "Mısır Premier Lig",
+   "p": "ÇŞ X-2",
+   "o": "1,11",
+   "pr": 71,
+   "skor": "İY 0-0, MS 2-0",
+   "karar": "sans",
+   "neden": "Seçtiğimiz taraf daha çok pozisyon buldu (xG 0,33–0,81 · isabetli şut 4–4).",
+   "isaret": [
+    "haber"
+   ],
+   "kapanis": null
+  },
+  {
+   "gun": "2026-12-24",
+   "kupon": "Kupon 2",
+   "kod": "3402739",
+   "m": "ZOB Ahan I. – Kheybar Khorramabad",
+   "l": "İran Pro Ligi",
+   "p": "ÇŞ 1-X",
+   "o": "1,12",
+   "pr": 71,
+   "skor": "İY 1-1, MS 1-2",
+   "karar": "belirsiz",
+   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "isaret": [
+    "haber"
+   ],
+   "kapanis": null
+  },
+  {
+   "gun": "2026-12-24",
+   "kupon": "Kupon 1",
+   "kod": "3402740",
+   "m": "Paykan – M. Sepahan",
+   "l": "İran Pro Ligi",
+   "p": "ÇŞ 1-2",
+   "o": "1,07",
+   "pr": 74,
+   "skor": "İY 0-0, MS 0-0",
+   "karar": "belirsiz",
+   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "isaret": [
+    "haber",
+    "oran"
+   ],
+   "kapanis": null
+  },
+  {
+   "gun": "2026-12-23",
+   "kupon": "Kupon 5",
+   "kod": "3400724",
+   "m": "Ross County – Montrose",
+   "l": "İskoçya 1. Lig",
+   "p": "2,5 Üst",
+   "o": "1,09",
+   "pr": 71,
+   "skor": "İY 0-0, MS 0-0",
+   "karar": "okuma",
+   "neden": "Maç kapalı geçti (isabetli şut 3–0). Gol beklentisi yüksek kalmış.",
+   "isaret": [],
+   "kapanis": null
+  },
+  {
+   "gun": "2026-12-23",
+   "kupon": "Kupon 3",
+   "kod": "3400723",
+   "m": "Ayr – Morton",
+   "l": "İskoçya Championship",
+   "p": "1,5 Üst",
+   "o": "1,08",
+   "pr": 73,
+   "skor": "İY 0-0, MS 1-0",
+   "karar": "arada",
+   "neden": "Ne kapalı ne açık bir maçtı (isabetli şut 6–1).",
+   "isaret": [],
+   "kapanis": null
+  },
+  {
+   "gun": "2026-12-23",
+   "kupon": "Kupon 2",
+   "kod": "3400722",
+   "m": "Arbroath – Inverness",
+   "l": "İskoçya Championship",
+   "p": "1,5 Üst",
+   "o": "1,07",
+   "pr": 77,
+   "skor": "İY 0-0, MS 0-1",
+   "karar": "okuma",
+   "neden": "Maç kapalı geçti (isabetli şut 1–3). Gol beklentisi yüksek kalmış.",
+   "isaret": [
+    "oran"
+   ],
+   "kapanis": null
+  },
+  {
+   "gun": "2026-12-22",
+   "kupon": "Basket Kuponu",
+   "kod": "3400937",
+   "m": "Virtus Bologna – Real Madrid",
+   "l": "EuroLeague",
+   "p": "MS 2 (Real Madrid kazanır, uzatmalar dahil)",
+   "o": "1,25",
+   "pr": 64,
+   "skor": "MS 113-105 Virtus Bologna (Real Madrid kaybetti)",
+   "karar": "belirsiz",
+   "neden": "Basket istatistiği henüz yorumlanmıyor.",
+   "isaret": [],
+   "kapanis": null
+  },
+  {
+   "gun": "2026-12-22",
+   "kupon": "Kupon 4",
+   "kod": "3464391",
+   "m": "Mansfield – Leyton Orient",
+   "l": "İngiltere 1. Lig",
+   "p": "ÇŞ 1-2 (maç berabere bitmez)",
+   "o": "1,10",
+   "pr": 71,
+   "skor": "İY 1-0, MS 1-1",
+   "karar": "okuma",
+   "neden": "Denk bir maç oldu (isabetli şut 5–5). Kazanan çıkacağını yanlış okuduk.",
+   "isaret": [],
+   "kapanis": null
+  },
+  {
+   "gun": "2026-12-22",
+   "kupon": "Kupon 1",
+   "kod": "3400700",
+   "m": "Inter – Lazio",
+   "l": "İtalya Süper Kupası",
+   "p": "ÇŞ 1-X (Lazio kazanamaz)",
+   "o": "1,08",
+   "pr": 75,
+   "skor": "İY 0-1, MS 1-2 (Lazio kazandı)",
+   "karar": "arada",
+   "neden": "Denk bir maçtı (xG 1,26–1,37 · isabetli şut 5–8).",
+   "isaret": [],
+   "kapanis": null
+  },
+  {
+   "gun": "2026-12-21",
+   "kupon": "Basket Kuponu",
+   "kod": "3401186",
+   "m": "Cleveland – New York",
+   "l": "NBA",
+   "p": "Hnd (-6,5) 2: New York +6,5",
+   "o": "1,28",
+   "pr": 63,
+   "skor": "MS 107-100 Cleveland (7 fark)",
+   "karar": "belirsiz",
+   "neden": "Basket istatistiği henüz yorumlanmıyor.",
+   "isaret": [],
+   "kapanis": null
+  },
+  {
+   "gun": "2026-12-21",
+   "kupon": "Kupon 5",
+   "kod": "3392096",
+   "m": "AL Ittihad – AL Shabab (Sar)",
+   "l": "Suudi Arabistan Pro Lig",
+   "p": "İY KG Yok (ilk yarıda iki takım birden gol atmaz)",
+   "o": "1,12",
+   "pr": 71,
+   "skor": "İY 2-3, MS 4-4",
+   "karar": "belirsiz",
+   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "isaret": [],
+   "kapanis": null
+  },
+  {
+   "gun": "2026-12-21",
+   "kupon": "Kupon 3",
+   "kod": "3392024",
+   "m": "Rio Ave – Benfica",
+   "l": "Portekiz Premier Lig",
+   "p": "Benfica 4,5 Alt (Benfica maçta en fazla 4 gol atar)",
+   "o": "1,11",
+   "pr": 73,
+   "skor": "İY 1-2, MS 2-5 (Benfica 5 gol)",
+   "karar": "belirsiz",
+   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "isaret": [
+    "ayrisma"
+   ],
+   "kapanis": null
+  },
+  {
+   "gun": "2026-12-18",
+   "kupon": "Kupon 3",
+   "kod": "3386933",
+   "m": "Bayern München – Werder Bremen",
+   "l": "Almanya Bundesliga",
+   "p": "2,5 Üst (maçta en az 3 gol)",
+   "o": "1,11",
+   "pr": 73,
+   "skor": "İY 1-0, MS 2-0",
+   "karar": "arada",
+   "neden": "Ne kapalı ne açık bir maçtı (xG 1,95–1,07 · isabetli şut 9–4).",
+   "isaret": [
+    "haber"
+   ],
+   "kapanis": null
+  },
+  {
+   "gun": "2026-12-18",
+   "kupon": "Kupon 1",
+   "kod": "3387114",
+   "m": "Kasımpaşa – Fenerbahçe",
+   "l": "Türkiye Süper Lig",
+   "p": "Fenerbahçe gol atar (Dep. 0,5 Üst)",
+   "o": "1,10",
+   "pr": 75,
+   "skor": "İY 0-0, MS 0-0",
+   "karar": "belirsiz",
+   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "isaret": [],
+   "kapanis": null
+  },
+  {
+   "gun": "2026-12-17",
+   "kupon": "Kupon 5",
+   "kod": "3385089",
+   "m": "Braga – Egnatia",
+   "l": "UEFA Konferans Ligi",
+   "p": "Braga 3,5 Alt",
+   "o": "1,15",
+   "pr": 72,
+   "skor": "İY 2-2, MS 4-2",
+   "karar": "belirsiz",
+   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "isaret": [],
+   "kapanis": null
+  },
+  {
+   "gun": "2026-12-17",
+   "kupon": "Kupon 3",
+   "kod": "3385092",
+   "m": "Ajax – Getafe",
+   "l": "UEFA Konferans Ligi",
+   "p": "Getafe 1,5 Alt",
+   "o": "1,11",
+   "pr": 72,
+   "skor": "İY 1-0, MS 1-2",
+   "karar": "belirsiz",
+   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "isaret": [],
+   "kapanis": null
+  },
+  {
+   "gun": "2026-12-17",
+   "kupon": "Kupon 2",
+   "kod": "3385100",
+   "m": "Universitatea Craiova – Kopenhag",
+   "l": "UEFA Konferans Ligi",
+   "p": "Craiova gol atar (Ev 0,5 Üst)",
+   "o": "1,11",
+   "pr": 73,
+   "skor": "İY 0-1, MS 0-3",
+   "karar": "belirsiz",
+   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "isaret": [],
+   "kapanis": null
+  },
+  {
+   "gun": "2026-12-17",
+   "kupon": "Kupon 1",
+   "kod": "3385099",
+   "m": "Lugano – Sint-Truiden",
+   "l": "UEFA Konferans Ligi",
+   "p": "Sint-Truiden gol atar (Dep. 0,5 Üst)",
+   "o": "1,08",
+   "pr": 76,
+   "skor": "İY 2-0, MS 2-0",
+   "karar": "belirsiz",
+   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "isaret": [],
+   "kapanis": null
+  },
+  {
+   "gun": "2026-12-16",
+   "kupon": "Kupon 5",
+   "kod": "3392093",
+   "m": "AL Fayha – AL Nassr",
+   "l": "Suudi Arabistan Pro Lig",
+   "p": "Al Nassr 3,5 Alt",
+   "o": "1,11",
+   "pr": 78,
+   "skor": "İY 1-2, MS 2-4",
+   "karar": "belirsiz",
+   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "isaret": [],
+   "kapanis": null
+  },
+  {
+   "gun": "2026-12-16",
+   "kupon": "Kupon 5",
+   "kod": "3392097",
+   "m": "AL Fateh SC – AL Khlood",
+   "l": "Suudi Arabistan Pro Lig",
+   "p": "Al Fateh İY önde kapatmaz (İY ÇŞ X-2)",
+   "o": "1,14",
+   "pr": 75,
+   "skor": "İY 1-0, MS 1-2",
+   "karar": "belirsiz",
+   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "isaret": [],
+   "kapanis": null
+  },
+  {
+   "gun": "2026-12-16",
+   "kupon": "Kupon 3",
+   "kod": "3381879",
+   "m": "Al Mokawloon – Modern Sport Club",
+   "l": "Mısır Premier Lig",
+   "p": "ÇŞ 1-X (Al Mokawloon kaybetmez)",
+   "o": "1,13",
+   "pr": 76,
+   "skor": "İY 1-0, MS 1-3",
+   "karar": "sans",
+   "neden": "Seçtiğimiz taraf daha çok pozisyon buldu (isabetli şut 2–0).",
+   "isaret": [],
+   "kapanis": null
+  },
+  {
+   "gun": "2026-12-16",
+   "kupon": "Kupon 2",
+   "kod": "3381922",
+   "m": "HB Koege (K) – Benfica (K)",
+   "l": "UEFA Şamp. Ligi Kadınlar",
+   "p": "ÇŞ 1-2 (beraberlik olmaz)",
+   "o": "1,08",
+   "pr": 81,
+   "skor": "İY 0-2, MS 3-3",
+   "karar": "sans",
+   "neden": "Üstün taraf vardı ama kazanamadı (xG 2,88–1,06 · isabetli şut 5–6).",
+   "isaret": [],
+   "kapanis": null
+  },
+  {
+   "gun": "2026-12-15",
+   "kupon": "Kupon 5",
+   "kod": "3382121",
+   "m": "Peterborough – Notts County",
+   "l": "İngiltere 1. Lig",
+   "p": "2. Yarı KG Yok",
+   "o": "1,13",
+   "pr": 76,
+   "skor": "İY 0-2, MS 1-4",
+   "karar": "belirsiz",
+   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "isaret": [],
+   "kapanis": null
+  },
+  {
+   "gun": "2026-12-14",
+   "kupon": "Kupon 5",
+   "kod": "3377957",
+   "m": "Juventus – AC Monza",
+   "l": "İtalya Serie A",
+   "p": "Monza hiçbir yarıyı kazanamaz",
+   "o": "1,12",
+   "pr": 78,
+   "skor": "İY 1-0, MS 1-2",
+   "karar": "belirsiz",
+   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "isaret": [],
+   "kapanis": null
+  },
+  {
+   "gun": "2026-12-14",
+   "kupon": "Kupon 3",
+   "kod": "3374313",
+   "m": "Espanyol – Celta Vigo",
+   "l": "İspanya La Liga",
+   "p": "İY ÇŞ X-2",
+   "o": "1,16",
+   "pr": 76,
+   "skor": "İY 1-0, MS 1-1",
+   "karar": "belirsiz",
+   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "isaret": [],
+   "kapanis": null
+  },
+  {
+   "gun": "2026-12-14",
+   "kupon": "Kupon 2",
+   "kod": "3377998",
+   "m": "Sochaux – Montpellier",
+   "l": "Fransa Ligue 2",
+   "p": "ÇŞ 1-2 (beraberlik olmaz)",
+   "o": "1,16",
+   "pr": 76,
+   "skor": "İY 0-0, MS 0-0",
+   "karar": "okuma",
+   "neden": "Denk bir maç oldu (xG 0,58–0,42 · isabetli şut 4–5). Kazanan çıkacağını yanlış okuduk.",
+   "isaret": [],
+   "kapanis": null
+  },
+  {
+   "gun": "2026-12-12",
+   "kupon": "Kupon 5",
+   "kod": "3374238",
+   "m": "Zulte Waregem – Standard Liege",
+   "l": "Belçika Pro Lig",
+   "p": "Standard iki yarıda da gol atamaz",
+   "o": "1,13",
+   "pr": 77,
+   "skor": "İY 3-1, MS 4-2",
+   "karar": "belirsiz",
+   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "isaret": [],
+   "kapanis": null
+  },
+  {
+   "gun": "2026-12-12",
+   "kupon": "Kupon 4",
+   "kod": "3373995",
+   "m": "Rapid Wien – SV Ried",
+   "l": "Avusturya Bundesliga",
+   "p": "Rapid 3,5 Alt",
+   "o": "1,17",
+   "pr": 78,
+   "skor": "İY 2-0, MS 4-0",
+   "karar": "belirsiz",
+   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "isaret": [
+    "ayrisma"
+   ],
+   "kapanis": null
+  },
+  {
+   "gun": "2026-12-12",
+   "kupon": "Kupon 2",
+   "kod": "3373294",
+   "m": "Eyüpspor – Galatasaray",
+   "l": "Türkiye Süper Ligi",
+   "p": "İY 2,5 Alt",
+   "o": "1,10",
+   "pr": 79,
+   "skor": "İY 0-3, MS 0-4",
+   "karar": "belirsiz",
+   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "isaret": [
+    "ayrisma"
+   ],
+   "kapanis": null
+  },
+  {
+   "gun": "2026-12-11",
+   "kupon": "Kupon 3",
+   "kod": "3374876",
+   "m": "Elche – Sevilla",
+   "l": "İspanya La Liga",
+   "p": "1,5 Üst",
+   "o": "1,12",
+   "pr": 75,
+   "skor": "İY 0-0, MS 0-0",
+   "karar": "okuma",
+   "neden": "Maç kapalı geçti (xG 0,93–0,52 · isabetli şut 2–3). Gol beklentisi yüksek kalmış.",
+   "isaret": [],
+   "kapanis": null
+  },
+  {
+   "gun": "2026-12-11",
+   "kupon": "Kupon 2",
+   "kod": "3368349",
+   "m": "Guingamp – Dijon",
+   "l": "Fransa Ligue 2",
+   "p": "İY 0,5 Üst",
+   "o": "1,17",
+   "pr": 73,
+   "skor": "İY 0-0, MS 0-1",
+   "karar": "belirsiz",
+   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "isaret": [],
+   "kapanis": null
+  }
+ ]
+}
