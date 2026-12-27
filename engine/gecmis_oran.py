@@ -68,6 +68,11 @@ def tablo(K, en_az=30):
     """[(pazar, piyasa ortalaması, gerçekte tutan, maç)]"""
     return [(z, round(k[2] / k[0], 1), round(100 * k[1] / k[0], 1), k[0]) for z in sorted(K) for _, k in sorted(K[z].items(), key=lambda q: int(q[0])) if k[0] >= en_az]
 
+def sira_geldi(t):
+    """Önce günün kuponları (Yusuf, 28.12.2026): bugünün kuponu yayınlanmadan BSD hakkı harcanmaz; kupon hiç çıkmadıysa 12.00'den sonra başlar. t: Türkiye saati"""
+    return os.path.exists(os.path.join(korner.AUTO, "..", f"{t.date()}.json")) or t.hour >= 12
+
 if __name__ == "__main__":
+    if not sira_geldi(dt.datetime.now(dt.timezone(dt.timedelta(hours=3)))): print("bugünün kuponları henüz çıkmadı; geçmiş oranlar sonra toplanır"); raise SystemExit
     D = guncelle()
     for ad, K in D["kova"].items(): print(ad); [print("  %-7s piyasa %5.1f gerçek %5.1f (%d)" % x) for x in tablo(K)]

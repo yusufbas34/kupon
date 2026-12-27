@@ -1,9 +1,12 @@
 name: Geçmiş oranlar
 on:
   workflow_dispatch:
-  schedule:   # UTC; BSD günlük hakkı 00.00 UTC'de yenilenir. İkinci çalışma, gecikme ya da kesinti olduysa günün bütçesini tamamlar.
-    - cron: '37 0 * * *'
+  push:   # günün kuponları yayınlanınca başlar: BSD hakkı önce kuponun
+    branches: [main]
+    paths: ['data/20*.json']
+  schedule:   # UTC; yedek. Günün bütçesi bittiyse hemen kapanır.
     - cron: '47 6 * * *'
+    - cron: '17 10 * * *'
 permissions:
   contents: write
 concurrency: gecmis-oran
