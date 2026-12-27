@@ -655,6 +655,27 @@
    "pr": 77,
    "res": "won",
    "score": "İY 0-0, MS 2-1"
+  },
+  "3409994|Korner 13,5 Alt": {
+   "m": "Crystal Palace – Arsenal",
+   "p": "Korner 13,5 Alt",
+   "pr": 81,
+   "res": "won",
+   "score": "İY 0-0, MS 1-1, İY korner 0-4"
+  },
+  "3409994|Korner 10,5 Üst": {
+   "m": "Crystal Palace – Arsenal",
+   "p": "Korner 10,5 Üst",
+   "pr": 41,
+   "res": "lost",
+   "score": "İY 0-0, MS 1-1, İY korner 0-4"
+  },
+  "3409994|Kaleci kurtarışı: Dean Henderson 5+": {
+   "m": "Crystal Palace – Arsenal",
+   "p": "Kaleci kurtarışı: Dean Henderson 5+",
+   "pr": 44,
+   "res": "elle",
+   "score": "İY 0-0, MS 1-1"
   }
  }
 }

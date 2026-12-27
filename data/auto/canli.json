@@ -1,9 +1,9 @@
 {
  "ozet": {
-  "n": 21,
-  "tutan": 17,
-  "beklenen": 13.8,
-  "donus": 21.12
+  "n": 22,
+  "tutan": 18,
+  "beklenen": 14.4,
+  "donus": 22.46
  },
  "liste": [
   {
@@ -320,6 +320,21 @@
    "sk": "0-0",
    "res": "won",
    "score": "MS 2-0"
+  },
+  {
+   "g": "2026-12-27",
+   "z": 1798403583656,
+   "kod": 3499432,
+   "br": 72221520,
+   "m": "Crystal Palace – Arsenal",
+   "l": "İngiltere Premier Lig",
+   "p": "Dep 1,5 Alt",
+   "o": 1.34,
+   "pr": 63,
+   "dk": 75,
+   "sk": "0-1",
+   "res": "won",
+   "score": "MS 1-1"
   }
  ]
 }

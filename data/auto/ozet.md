@@ -8,17 +8,15 @@ En güvenilir kupon %63,2; art arda 5 basamak ≈ %10,1. Şu türlerde 2 kupon �
 3409857 | 21:15 Mechelen – Zulte Waregem | Belçika Pro Lig | 1,5 Üst 1,09 | piyasa 76.5 model 79.2 geçmiş 80.5 · Avrupa piyasası 77.3 → %77 (başa baş %91,7) | alt: -
   birleşik: gol 3,0 (1,5Ü %81, 2,5Ü %58, 3,5Ü %36)
   eksik (BSD): Mechelen: Adeshina Ibrahim Ayodele (sakat), Bouke Boersma (sakat), Kobe Corbanie (sakat), Marco Decherf (sakat), Massimo Decoene (sakat); Zulte Waregem: bildirilen eksik yok
-  oran hareketi: Korner 8,5 Alt 2,57→2,34, Korner 9,5 Alt 1,94→1,79, Ev Korner 5,5 Alt 1,59→1,47, Korner 10,5 Alt 1,55→1,45
 3409858 | 20:30 KAA Gent – Antwerp | Belçika Pro Lig | 1,5 Üst 1,06 | piyasa 78.2 model 77.0 geçmiş 75.5 · Avrupa piyasası 78.9 → %77 (başa baş %94,3) | alt: -
   birleşik: gol 2,7 (1,5Ü %76, 2,5Ü %51, 3,5Ü %29)
   eksik (BSD): KAA Gent: Christian Burgess (sakat), Mouhamed El Ngom (sakat), Tibe De Vlieger (sakat); Antwerp: Arthur Vermeeren (cezalı), Daam Foulon (sakat), Luca Schelfhout (cezalı), Youssef Hamdaoui (sakat)
-  oran hareketi: Dep 0,5 Alt 2,21→2,10, MS 1 1,44→1,38, MS X 3,57→3,72, ÇŞ X-2 1,93→2,03
 
 ## Korner Kuponu 1 · oran 1,22 · güven %63.2 · risk: pas (başa baş için güven %82,0 gerekir)
 3409994 | 22:00 Crystal Palace – Arsenal | İngiltere Premier Lig | Korner 13,5 Alt 1,10 | piyasa 82.1 model - geçmiş 85.6 bizim veri 87.3 · Avrupa piyasası 82.1 → %81 (başa baş %90,9) | alt: Korner 6,5 Üst 1,09 (Nesine yok) (%81); Korner 7,5 Üst 1,10 (%72); Korner 12,5 Alt 1,19 (Nesine yok) (%74) | ⚠ Nesine'de yok, dış oran
   birleşik: gol 3,0 (1,5Ü %79, 2,5Ü %57, 3,5Ü %34) | korner 9,8 (7,5Ü %74, 8,5Ü %63, 9,5Ü %51, 10,5Ü %40) | sari 4,5 (3,5Ü %66, 4,5Ü %47)
   eksik (BSD): Crystal Palace: Ben Chilwell (sakat), Chadi Riad (sakat), Cheick Doucouré (sakat), Honest Ahanor (sakat), Ismaïla Sarr (sakat), Jean-Philippe Mateta (sakat), Jørgen Strand Larsen (sakat), Quinten Timber (sakat); Arsenal: Bukayo Saka (sakat)
-  oran hareketi: MS 1 6,34→6,67
+  oran hareketi: MS 1 6,34→5,60, Dep 1,5 Alt 2,42→2,16, ÇŞ 1-X 2,53→2,29, MS X 4,49→4,10
 3409929 | 15:00 Hearts – Hibernian | İskoçya Premiership | Korner 7,5 Üst 1,11 | piyasa 79.9 model - geçmiş 81.5 bizim veri 87.2 · Avrupa piyasası 79.9 → %78 (başa baş %90,1) | alt: Korner 13,5 Alt 1,17 (Nesine yok) (%75); Korner 14,5 Alt 1,10 (Nesine yok) (%79); Korner 8,5 Üst 1,25 (Nesine yok) (%70) | ⚠ Nesine'de yok, dış oran
   birleşik: gol 3,0 (1,5Ü %81, 2,5Ü %59, 3,5Ü %36) | korner 10,8 (7,5Ü %82, 8,5Ü %72, 9,5Ü %61, 10,5Ü %50) | sari 4,8 (3,5Ü %70, 4,5Ü %51)
   eksik (BSD): Hearts: Calvin Miller (sakat), Craig Halkett (sakat), Harry Milne (sakat), Stephen Kingsley (sakat); Hibernian: Ante Šuto (sakat), Felix Passlack (sakat), Kanayochukwu Megwa (sakat), Rocky Bushiri (sakat)
@@ -49,7 +47,7 @@ g3409995 | 17:00 Coventry – Chelsea | İngiltere Premier Lig | Ev 1,5 Üst 2,6
 g3409994 | 22:00 Crystal Palace – Arsenal | İngiltere Premier Lig | Kaleci kurtarışı: Dean Henderson 5+ 1,93 | piyasa 44.0 model - geçmiş - → %44 (başa baş %51,8) | alt: KG Var 1,64 (%50); Ev 1,5 Üst 3,84 (%21); Ev Korner 3,5 Üst 1,62 (%49); Korner 10,5 Üst 1,90 (%41); İY Korner 4,5 Üst 1,61 (%48); Kaleci kurtarışı: David Raya 3+ 1,81 (%46); Kaleci kurtarışı: Dean Henderson 6+ 2,82 (%30); Kaleci kurtarışı: David Raya 4+ 3,03 (%28); Kaleci kurtarışı: Toplam 7+ 1,64 (%51); Şut: William Saliba 1+ 1,90 (%44); Şut: Myles Lewis-Skelly 2+ 1,88 (%45); Şut: Evann Guessand 2+ 1,94 (%43); Şut: Mikel Merino 3+ 2,04 (%41); Şut: Eddie Nketiah 3+ 1,73 (%49); İsabetli şut: Riccardo Calafiori 1+ 1,72 (%49); İsabetli şut: Yeremy Pino 1+ 1,72 (%49); Şut: Chris Richards 1+ 1,71 (%49); Şut: Anan Khalaili 2+ 2,12 (%40); İsabetli şut: Evann Guessand 1+ 2,12 (%40); İsabetli şut: Declan Rice 1+ 2,12 (%40); İsabetli şut: Jurrien Timber 1+ 2,12 (%40)
   birleşik: gol 3,0 (1,5Ü %79, 2,5Ü %57, 3,5Ü %34) | korner 9,8 (7,5Ü %74, 8,5Ü %63, 9,5Ü %51, 10,5Ü %40) | sari 4,5 (3,5Ü %66, 4,5Ü %47)
   eksik (BSD): Crystal Palace: Ben Chilwell (sakat), Chadi Riad (sakat), Cheick Doucouré (sakat), Honest Ahanor (sakat), Ismaïla Sarr (sakat), Jean-Philippe Mateta (sakat), Jørgen Strand Larsen (sakat), Quinten Timber (sakat); Arsenal: Bukayo Saka (sakat)
-  oran hareketi: MS 1 6,34→6,67
+  oran hareketi: MS 1 6,34→5,60, Dep 1,5 Alt 2,42→2,16, ÇŞ 1-X 2,53→2,29, MS X 4,49→4,10
 
 ## Yedek: Korner (yalnızca bu türün kuponuna girer)
 3409859 | 18:00 KRC Genk – Lommel SK | Belçika Pro Lig | Korner 8,5 Üst 1,10 | piyasa 73.4 model - geçmiş - → %72 (başa baş %90,9) | alt: - | ⚠ korner geçmişi yok, yalnızca piyasa, güven %75 altında, model yok
@@ -65,7 +63,6 @@ g3409994 | 22:00 Crystal Palace – Arsenal | İngiltere Premier Lig | Kaleci ku
 g3409857 | 21:15 Mechelen – Zulte Waregem | Belçika Pro Lig | 3,5 Üst 2,59 | piyasa 32.2 model 34.0 geçmiş 35.9 · Avrupa piyasası 31.4 → %33 (başa baş %38,6) | alt: MS 2 2,04 (%40); MS 1 2,59 (%32); İY 1,5 Üst 2,32 (%37); Dep 1,5 Üst 1,87 (%44); 2,5 Üst 1,57 (%55); İY Korner 5,5 Üst 2,08 (%38); Ev Korner 5,5 Üst 1,64 (%48); Dep Korner 4,5 Üst 1,60 (%49)
   birleşik: gol 3,0 (1,5Ü %81, 2,5Ü %58, 3,5Ü %36)
   eksik (BSD): Mechelen: Adeshina Ibrahim Ayodele (sakat), Bouke Boersma (sakat), Kobe Corbanie (sakat), Marco Decherf (sakat), Massimo Decoene (sakat); Zulte Waregem: bildirilen eksik yok
-  oran hareketi: Korner 8,5 Alt 2,57→2,34, Korner 9,5 Alt 1,94→1,79, Ev Korner 5,5 Alt 1,59→1,47, Korner 10,5 Alt 1,55→1,45
 g3409859 | 18:00 KRC Genk – Lommel SK | Belçika Pro Lig | Dep 1,5 Üst 3,06 | piyasa 27.1 model 27.0 geçmiş 29.7 · Avrupa piyasası 28.7 → %27 (başa baş %32,7) | alt: İY 2,5 Üst 3,82 (%17); Korner 12,5 Üst 2,37 (%33); Korner 11,5 Üst 1,86 (%42); İY Korner 6,5 Üst 2,68 (%29)
   birleşik: gol 2,9 (1,5Ü %79, 2,5Ü %56, 3,5Ü %34)
   eksik (BSD): KRC Genk: bildirilen eksik yok; Lommel SK: bildirilen eksik yok
@@ -80,24 +77,24 @@ g3409929 | 15:00 Hearts – Hibernian | İskoçya Premiership | Dep 1,5 Üst 3,0
   eksik (BSD): Hearts: Calvin Miller (sakat), Craig Halkett (sakat), Harry Milne (sakat), Stephen Kingsley (sakat); Hibernian: Ante Šuto (sakat), Felix Passlack (sakat), Kanayochukwu Megwa (sakat), Rocky Bushiri (sakat)
 
 ## Bu sabahki kaynaklar
-Geldi: nesine_skor (0), nesine_bulten (125), iddaa_lab (171), arsiv (1247), iddaa_gecmis (9), football_analytics (4), odds_api (16), sportmonks (507), openligadb (144), sportmonks_oran (4), canli_oneri (21), bsd (9)
+Geldi: nesine_skor (1), nesine_bulten (122), iddaa_lab (171), arsiv (1260), iddaa_gecmis (9), football_analytics (4), odds_api (16), sportmonks (507), openligadb (144), sportmonks_oran (4), canli_oneri (22), bsd (9)
 Gelmedi: clubelo (URLError), api_football (anahtar geçersiz)
 Yoklanan açık kaynaklar: OpenLigaDB yanıt verdi, TheSportsDB yanıt verdi. Tüm liste ve nedenleri: data/kaynak_listesi.json
 
 ## Karne
-Ölçüm: Brier 0,181 (hep ortalama yazsak 0,222; düşük iyi) · kapanışta oranı düşen 4/13, ortalama fark %-0,3
-Seçimler: beklenen %69,1, gerçekte %95 aralık %45–%83
-Taslak karnesi: ajanların çıkardığı seçimler 1/1 (beklenen 0,7), koydukları 0/0 (beklenen 0,0), ortak olanlar 2/3 (beklenen 2,3) → karar erken, 20 çıkarılmış seçim gerekir
-Piyasa mı model mi (13 seçim, log kaybı düşük iyi): piyasa 0,677, model 0,711 → fark henüz şanstan ayırt edilemiyor
-Pay ayıklama (333 maç): oransal 0,7756, üs 0,7751, shin 0,7733 · üs için karar erken · shin için karar erken
-Kuponlar: Futbol 4/8 (beklenen 4,6, 1 birimlik oyunda 8 → 4,8) · Basket 1/2 (beklenen 1,4, 1 birimlik oyunda 2 → 1,1) · Genel 0/2 (beklenen 0,1, 1 birimlik oyunda 2 → 0,0)
-Son 7 gün: Futbol 4/8 (beklenen 4,6, 1 birimlik oyunda 8 → 4,8) · Basket 1/2 (beklenen 1,4, 1 birimlik oyunda 2 → 1,1) · Genel 0/2 (beklenen 0,1, 1 birimlik oyunda 2 → 0,0)
-Seçim türü: Alt 1/1 (beklenen 0,7, 1 birimlik oyunda 1 → 1,1) · Çifte şans 5/7 (beklenen 5,2, 1 birimlik oyunda 7 → 5,3) · Üst 3/6 (beklenen 3,8, 1 birimlik oyunda 6 → 4,1) · Korner 5/6 (beklenen 4,4, 1 birimlik oyunda 6 → 5,6) · Maç sonucu 0/1 (beklenen 0,3, 1 birimlik oyunda 1 → 0,0)
-Oran: 1,10 altı 8/10 (beklenen 7,6, 1 birimlik oyunda 10 → 8,6) · 1,10–1,19 5/7 (beklenen 5,4, 1 birimlik oyunda 7 → 5,6) · 1,30 ve üstü 1/4 (beklenen 1,5, 1 birimlik oyunda 4 → 1,9)
-Model: Model yok 7/8 (beklenen 5,9, 1 birimlik oyunda 8 → 7,8) · Model görüşü var 7/13 (beklenen 8,6, 1 birimlik oyunda 13 → 8,3)
+Ölçüm: Brier 0,161 (hep ortalama yazsak 0,226; düşük iyi) · kapanışta oranı düşen 4/17, ortalama fark %-1,0
+Seçimler: beklenen %67,5, gerçekte %95 aralık %46–%81
+Taslak karnesi: ajanların çıkardığı seçimler 2/2 (beklenen 1,5), koydukları 0/0 (beklenen 0,0), ortak olanlar 5/6 (beklenen 4,7) → karar erken, 20 çıkarılmış seçim gerekir
+Piyasa mı model mi (16 seçim, log kaybı düşük iyi): piyasa 0,604, model 0,630 → fark henüz şanstan ayırt edilemiyor
+Pay ayıklama (346 maç): oransal 0,7763, üs 0,7754, shin 0,7739 · üs için karar erken · shin için karar erken
+Kuponlar: Futbol 6/10 (beklenen 5,9, 1 birimlik oyunda 10 → 7,2) · Basket 1/2 (beklenen 1,4, 1 birimlik oyunda 2 → 1,1) · Genel 0/2 (beklenen 0,1, 1 birimlik oyunda 2 → 0,0)
+Son 7 gün: Futbol 6/10 (beklenen 5,9, 1 birimlik oyunda 10 → 7,2) · Basket 1/2 (beklenen 1,4, 1 birimlik oyunda 2 → 1,1) · Genel 0/2 (beklenen 0,1, 1 birimlik oyunda 2 → 0,0)
+Seçim türü: Alt 1/1 (beklenen 0,7, 1 birimlik oyunda 1 → 1,1) · Çifte şans 5/7 (beklenen 5,2, 1 birimlik oyunda 7 → 5,3) · Üst 5/8 (beklenen 5,3, 1 birimlik oyunda 8 → 6,2) · Korner 6/8 (beklenen 5,7, 1 birimlik oyunda 8 → 6,7) · Maç sonucu 0/2 (beklenen 0,6, 1 birimlik oyunda 2 → 0,0)
+Oran: 1,10 altı 10/12 (beklenen 9,1, 1 birimlik oyunda 12 → 10,7) · 1,10–1,19 6/8 (beklenen 6,2, 1 birimlik oyunda 8 → 6,7) · 1,30 ve üstü 1/6 (beklenen 2,2, 1 birimlik oyunda 6 → 1,9)
+Model: Model yok 8/10 (beklenen 7,1, 1 birimlik oyunda 10 → 8,9) · Model görüşü var 9/16 (beklenen 10,4, 1 birimlik oyunda 16 → 10,5)
 
 ## Hata analisti
-Son yatanlar: Coventry – Chelsea Ev 1,5 Üst: veri yetersiz, Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz. · Anderlecht – St. Truidense ÇŞ 1-2: yanlış okuma, Denk bir maç oldu (xG 1,34–1,79 · isabetli şut 7–7). Kazanan çıkacağını yanlış okuduk. · Hull City – Liverpool Korner 10,5 Üst: şanssızlık, Kıl payı: maçta 10 korner oldu, çizgi 10,5. · O. H. Leuven – Westerlo MS 2: ortada, Denk bir maçtı (xG 0,90–0,89 · isabetli şut 2–2). · Everton – Sunderland ÇŞ 1-X: şanssızlık, Seçtiğimiz taraf daha çok pozisyon buldu (xG 1,56–0,92 · isabetli şut 2–5). · RAAL La Louviere – SK Beveren 1,5 Üst: yanlış okuma, Maç kapalı geçti (xG 0,97–0,42 · isabetli şut 2–3). Gol beklentisi yüksek kalmış. · Kortrijk – Cercle Brugge 1,5 Üst: yanlış okuma, Maç kapalı geçti (xG 0,23–0,56 · isabetli şut 1–5). Gol beklentisi yüksek kalmış. · Minnesota – Oklahoma MS 1 (Minnesota kazanır): veri yetersiz, Basket istatistiği henüz yorumlanmıyor.
+Son yatanlar: Crystal Palace – Arsenal Korner 10,5 Üst: veri yetersiz, Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz. · Coventry – Chelsea Ev 1,5 Üst: veri yetersiz, Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz. · Man. Utd – Nottingham F. MS 2: şanssızlık, Seçtiğimiz taraf daha çok pozisyon buldu (xG 0,58–1,01 · isabetli şut 3–4). · Anderlecht – St. Truidense ÇŞ 1-2: yanlış okuma, Denk bir maç oldu (xG 1,34–1,79 · isabetli şut 7–7). Kazanan çıkacağını yanlış okuduk. · Hull City – Liverpool Korner 10,5 Üst: şanssızlık, Kıl payı: maçta 10 korner oldu, çizgi 10,5. · O. H. Leuven – Westerlo MS 2: ortada, Denk bir maçtı (xG 0,90–0,89 · isabetli şut 2–2). · Everton – Sunderland ÇŞ 1-X: şanssızlık, Seçtiğimiz taraf daha çok pozisyon buldu (xG 1,56–0,92 · isabetli şut 2–5). · RAAL La Louviere – SK Beveren 1,5 Üst: yanlış okuma, Maç kapalı geçti (xG 0,97–0,42 · isabetli şut 2–3). Gol beklentisi yüksek kalmış. · Kortrijk – Cercle Brugge 1,5 Üst: yanlış okuma, Maç kapalı geçti (xG 0,23–0,56 · isabetli şut 1–5). Gol beklentisi yüksek kalmış. · Minnesota – Oklahoma MS 1 (Minnesota kazanır): veri yetersiz, Basket istatistiği henüz yorumlanmıyor.
 Ek kontrol (yanlış okumadan sonra; güveni ve puanı düşürme, bu kontrolü geçen maçı öne al): Maçta 1,5 Üst: beklenen toplam gol hem modelde hem bizim veride en az 2,9 olmalı
 
 Birleşik istatistiği olan maç: 9/9
@@ -128,15 +125,7 @@ Birleşik istatistiği olan maç: 9/9
 3409860 | Anderlecht – St. Truidense | tablo (18 takım): 3. (15 maç, 10G 2B 3M, 21-12) / 13. (15 maç, 4G 5B 6M, 34-30) | son maç 2026-12-20, son 14 günde 2 maç / son maç 2026-12-20, son 14 günde 3 maç
 
 ## Kadro, hakem ve son 10 maç ortalaması (BSD)
-3409994 | Crystal Palace eksik: Ben Chilwell (sakat), Chadi Riad (sakat), Cheick Doucouré (sakat), Honest Ahanor (sakat), Ismaïla Sarr (sakat), Jean-Philippe Mateta (sakat), Jørgen Strand Larsen (sakat), Quinten Timber (sakat) | Arsenal eksik: Bukayo Saka (sakat) | ilk 11 tahmini | hakem Paul Tierney (51 maç: 3.8 sarı, 23.2 faul, 2.8 gol) | Crystal Palace son 10: kendi kullandığı korner (rakibinki hariç) 3.0, gördüğü sarı 2.5, ürettiği xG 1.7 | Arsenal son 10: kendi kullandığı korner (rakibinki hariç) 5.0, gördüğü sarı 1.7, ürettiği xG 1.9
+gelmedi
 
 ## Son maçlar (İ iç saha, D deplasman, sonda lig kısaltması; skor takımın gözünden)
-### 3409994 Crystal Palace – Arsenal
-Kaleci kurtarışı: Dean Henderson 5+: Crystal Palace 0/0 (evinde 0/0), Arsenal 0/0 (deplasmanda 0/0), aralarında 0/0
-Korner 10,5 Üst: Crystal Palace 7/16, Arsenal 6/16 maçta tutardı
-Korner 13,5 Alt: Crystal Palace 15/16, Arsenal 14/16 maçta tutardı
-Crystal Palace korner (kendi-rakip): 12-20 D Sunderland 2-7 (İY 1-0) · 12-13 İ Man. Utd 0-10 (İY 0-1) · 12-05 D Aston Villa 0-12 (İY 0-4) · 12-02 D Chelsea 1-12 (İY 0-2) · 11-29 İ Hull City 5-5 (İY 2-3) · 11-21 D Coventry 6-4 (İY 1-1) · 11-08 İ Liverpool 4-7 (İY 2-5) · 10-31 D Tottenham 0-19 (İY 0-6) · 10-25 İ Newcastle Utd 7-4 (İY 1-1) · 10-18 D Brighton 5-8 (İY 1-3)
-Arsenal korner (kendi-rakip): 12-20 İ Man. Utd 4-6 (İY 2-1) · 12-13 İ Bournemouth 5-6 (İY 2-4) · 12-06 D Tottenham 3-3 (İY 1-2) · 12-02 D Brentford 3-3 (İY 1-1) · 11-29 İ Manchester City 6-3 (İY 1-2) · 11-21 D Newcastle Utd 3-6 (İY 1-0) · 11-07 İ Hull City 7-4 (İY 1-3) · 11-01 D Liverpool 4-7 (İY 1-6) · 10-24 İ Everton 12-3 (İY 10-3) · 10-18 D Nottingham F. 6-8 (İY 2-3)
-Crystal Palace: 12-20 D Sunderland 2-2 PL · 12-16 İ Sunderland 1-0 İLK · 12-13 İ Manchester United 2-1 PL · 12-10 D Jagiellonia Bialystok 2-2 UAL · 12-05 D Aston Villa 3-3 PL · 12-02 D Chelsea 1-2 PL · 11-29 İ Hull City 2-3 PL · 11-26 İ Real Sociedad 2-1 UAL · 11-21 D Coventry 2-3 PL · 11-08 İ Liverpool 1-3 PL
-Arsenal: 12-20 İ Manchester United 3-2 PL · 12-13 İ Bournemouth 4-1 PL · 12-09 İ Real Madrid 2-4 UŞL · 12-06 D Tottenham  1-1 PL · 12-02 D Brentford 1-1 PL · 11-29 İ Manchester City 2-2 PL · 11-24 İ B. Dortmund 1-1 UŞL · 11-21 D Newcastle United 2-2 PL · 11-07 İ Hull City 1-0 PL · 11-04 D Slavia Prag 2-1 UŞL
-Aralarında: 05-24 İ Arsenal 1-2 PL · 12-23 D Arsenal 1-1 İLK · 10-26 D Arsenal 0-1 PL · 04-23 D Arsenal 2-2 PL · 12-21 İ Arsenal 1-5 PL
+
