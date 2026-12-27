@@ -5,22 +5,25 @@
 :root{color-scheme:light dark;--bg:#f6f7f5;--card:#fff;--ink:#1c211e;--soft:#5b655f;--line:#dde2de;--ok:#18794e;--no:#b42318;--off:#6b7280}
 @media(prefers-color-scheme:dark){:root{--bg:#131714;--card:#1c221e;--ink:#eaf0ec;--soft:#a3aea7;--line:#313a34;--ok:#5fd39b;--no:#ff9b8f;--off:#a1a8b3}}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
-main{max-width:860px;margin:auto;padding:24px 16px 48px}h1{font-size:1.6rem;margin:.4em 0 .2em}h2{font-size:1.15rem;margin:2em 0 .6em}
+main{max-width:860px;margin:auto;padding:24px 16px 48px}h1{font-size:1.6rem;margin:.4em 0 .2em}h2{font-size:1.15rem;margin:2em 0 .6em}h3{font-size:1rem;margin:1.4em 0 .4em}
 p{margin:.4em 0;max-width:65ch}a{color:inherit}.soft{color:var(--soft)}
 details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:2px 14px;margin:8px 0}
 summary{display:flex;gap:12px;justify-content:space-between;align-items:center;min-height:48px;cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}summary .d{text-align:right}summary .d::after{content:" ▾";color:var(--soft)}details[open] .d::after{content:" ▴"}
-.d{font-weight:600;font-size:.9rem}.ok{color:var(--ok)}.no{color:var(--no)}.off{color:var(--off)}
+.d{font-weight:600;font-size:.9rem}#eksik .d{white-space:nowrap}.ok{color:var(--ok)}.no{color:var(--no)}.off{color:var(--off)}
 dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:2px 0 12px;font-size:.94rem}dt{color:var(--soft)}dd{margin:0;overflow-wrap:anywhere}
 ol{padding-left:1.3em;max-width:65ch}li{margin:.35em 0}
 </style><link rel="stylesheet" href="tema.css?v=3"></head><body><nav class="sekme" aria-label="Sayfalar"><a href="./" data-s="ofis"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V8l8-5 8 5v13zM4 14h16M12 3v18"/></svg>Ofis</a><a href="./#kuponlar" data-s="kupon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v3a2 2 0 0 0 0 4v3H3v-3a2 2 0 0 0 0-4zM14 7v10"/></svg>Kuponlar</a><a href="./#merdiven" data-s="merdiven"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h5v-5h5v-5h5V5h3"/></svg>Merdiven</a><a href="istatistik.html" data-s="ist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V11M10 20V4M16 20v-7M21 20H3"/></svg>İstatistik</a><a href="kaynaklar.html" data-s="kay" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.700 3.600 3 8 3s8-1.300 8-3V6M4 12c0 1.700 3.600 3 8 3s8-1.300 8-3"/></svg>Kaynaklar</a></nav><main>
 <h1>Bilgiler nereden geliyor?</h1>
 <p class="soft">Her kaynaktan ne alındığı, nerede kullanıldığı ve son çekimin durumu. Saatler Türkiye saati.</p>
+<div id="eksik"></div>
+<h2>Kullandığımız kaynaklar</h2>
 <div id="liste"></div>
 <h2>Bir seçimin yüzdesi nasıl hesaplanıyor?</h2>
 <ol><li>Nesine oranından şirket payı ayıklanır ve piyasa yüzdesi bulunur.</li>
 <li>iddaa·lab maçı kapsıyorsa iki yüzdenin ortalaması alınır. Kapsamıyorsa piyasadan 1 puan düşülür.</li>
-<li>İki takımın da en az 5 maçı varsa son 20 maçtaki genel, iç saha ve dış saha gol ortalamaları birleştirilir, toplam gol lig ortalamasına yaklaştırılır. Daha düşük çıkarsa yüzde aşağı çekilir. Lig ortalamaları <a href="https://github.com/openfootball" rel="noopener">openfootball</a> açık verisinden.</li>
+<li>İki takımın da en az 5 maçı varsa son 20 maçtaki genel, iç saha ve dış saha gol ortalamaları birleştirilir, toplam gol lig ortalamasına yaklaştırılır. Maç sonucu ve çifte şansta gol, rakibin gücüne göre düzeltilir. Daha düşük çıkarsa yüzde aşağı çekilir. Lig ortalamaları <a href="https://github.com/openfootball" rel="noopener">openfootball</a> açık verisinden.</li>
 <li>%70'in altındaki seçimler (hedef %75) ve 2 maçlık kuponda oynanamayan MBS 3 maçlar elenir.</li>
+<li>Aynı maçta 1,5 Üst en az o kadar güvenliyse çifte şans 1-2 seçilmez. Kalanlar güvenine göre sıralanır; Nesine'de oranı olmayan seçimde dış oran yeter.</li>
 <li>Kuponun yüzdesi, iki maçın yüzdelerinin çarpımıdır.</li></ol>
 <p><a href="./#canli">Canlı maç ajanı</a> dokununca iddaa.com'un canlı skor, dakika, korner, kart ve oranlarını okur. Kendiliğinden çalışmaz.</p>
 <p>Kadro, sakatlık ve ceza haberlerini her sabah <a href="./#arastirmaci">Araştırmacı ajan</a> webde arar; bulamazsa öyle yazar.</p>
@@ -44,7 +47,10 @@ const K=[
 const e=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const z=s=>s?new Date(s).toLocaleString("tr-TR",{timeZone:"Europe/Istanbul",day:"numeric",month:"long",hour:"2-digit",minute:"2-digit"}):"henüz yok";
 const j=u=>fetch(u,{cache:"no-store"}).then(r=>r.ok?r.json():{}).catch(()=>({}));
-Promise.all(["auto/kaynaklar","kaynak_listesi","auto/deneme"].map(x=>j(`data/${x}.json`))).then(([S,X,DN])=>{X=Array.isArray(X)?X.filter(x=>x.durum!=="kullanılıyor"):[];
+const GR=[["sen","Senin yapabileceklerin"],["bekle","Kendiliğinden doluyor"],["yok","Şu an kaynağı yok"]];
+function eksikler(E,O,S){if(!Array.isArray(E))return"";const T=O.tamam||[],L=E.filter(x=>!(x.grup==="bekle"&&T.includes(x.olcum))&&!(x.kapat&&(S[x.kapat]||{}).ok)),al=K.filter(([k])=>S[k]&&!S[k].ok).map(([k,a])=>`${a} (${S[k].durum})`);
+ return`<h2>Eksik kalan veriler</h2><p class="soft">Daha iyi seçim için gerekenler. Tamamlanan satır listeden kendiliğinden düşer.${O.zaman?` Sayılar ${e(z(O.zaman))} itibarıyla.`:""}</p>${al.length?`<p class="no"><b>Şu an alınamayan:</b> ${e(al.join(", "))}</p>`:""}`+GR.map(([g,ad])=>{const M=L.filter(x=>x.grup===g);return M.length?`<h3>${ad}</h3>`+M.map(x=>`<details><summary><b>${e(x.ad)}</b><span class="d off">Etkisi ${e(x.etki.toLocaleLowerCase("tr"))}</span></summary><dl><dt>Gereken</dt><dd>${e(x.ne)}</dd><dt>Neden</dt><dd>${e(x.neden)}</dd>${O[x.olcum]?`<dt>Şu an</dt><dd>${e(O[x.olcum])}</dd>`:""}<dt>${g==="sen"?"Yapılacak":"Durum"}</dt><dd>${e(x.yap)}</dd></dl></details>`).join(""):""}).join("")}
+Promise.all(["auto/kaynaklar","kaynak_listesi","auto/deneme","eksik_veri","auto/eksik"].map(x=>j(`data/${x}.json`))).then(([S,X,DN,E,O])=>{document.getElementById("eksik").innerHTML=eksikler(E,O,S);X=Array.isArray(X)?X.filter(x=>x.durum!=="kullanılıyor"):[];
  document.getElementById("liste").innerHTML=K.map(([k,a,u,ne,ner])=>{const s=S[k];
   const d=k==="firebase"?["ok","Sayfada canlı"]:!s?["off","Henüz çekilmedi"]:s.ok?["ok",`Çalışıyor · ${s.adet} ${k==="nesine_skor"?"sonuç":"maç"}`]:[/bekliyor/.test(s.durum)?"off":"no",/bekliyor/.test(s.durum)?"Anahtar bekliyor":`Alınamadı · ${s.durum}`];
   return `<details><summary><b>${e(a)}</b><span class="d ${d[0]}">${e(d[1])}</span></summary><dl><dt>Alınan</dt><dd>${e(ne)}</dd><dt>Kullanıldığı yer</dt><dd>${e(ner)}</dd>${k==="firebase"?"":`<dt>Son başarılı çekim</dt><dd>${e(z(s&&s.basarili))}</dd>`}${u?`<dt>Adres</dt><dd><a href="${u}" rel="noopener">${e(u.replace(/^https?:\/\/(www\.)?/,""))}</a></dd>`:""}</dl></details>`}).join("")

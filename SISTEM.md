@@ -77,6 +77,8 @@ Ajanlar sırayla, birer kez çalışır; dosyaların tam yolu istemde verilir. A
    - `ust_guclu`: aynı maçta 1,5 Üst en az o kadar güvenliyse ÇŞ 1-2 aday olmaz (12.166 maçta %76,2 yerine %79,6).
    - `sira`: güven x oran yerine güven. Nesine'de çarpım her güven düzeyinde 0,83; sıralamaya bilgi katmıyordu.
 
+**Eksik kalan veriler** (`kaynaklar.html`, Yusuf 27.12.2026: "sürekli sormayayım"): açıklamalar `data/eksik_veri.json`, güncel sayılar `eksik_olc` → `data/auto/eksik.json`. Yeni bir eksik bulunca ya da biri çözülünce bu dosyayı güncelle.
+
 **Taslak karnesi** (Yusuf, 27.12.2026: "tekrarlı iş olmasın, taslak tutarsa daha fazla dikkate alalım"): `yayinla` ajanlardan önceki taslağı `data/auto/taslak.json` içine saklar; kuponlar yayına girdikten sonra `sabah` yeniden çalışsa da taslak değişmez, yalnızca veriler yenilenir. `karne.json` → `taslak`: ajanların taslaktan çıkardığı, koyduğu ve ortak kalan seçimlerin tutması (Genel Kupon hariç). Çıkarılan 20 seçim sonuçlanınca bunlar beklenen kadar tutuyorsa özet "TASLAK ÖNDE" yazar ve analizci taslağı yalnızca somut nedenle değiştirir. Bu karşılaştırma sitede gösterilmez (Yusuf: "yayınlama, kendi içinde karşılaştır").
 
 **Editör yorumları** (`engine/editor.py`, Yusuf 27.12.2026: "yayınlama, kendi içinde karşılaştır"): iddaa.com'un herkese açık editör yorumlarını analizci, Danışman da kendi sorusunda okur. Metin, editör adı ve isabet sayısı siteye, depoya, commit'e ya da artifact'a yazılmaz; araç depo içine yazmayı, `yayinla` da içinde "editör" geçen yorumu reddeder. Editörlerin isabeti her çalışmada kendi skor arşivimizle yeniden ölçülür. Nesine'nin yorum sunucusu giriş istiyor, Oley otomatik okumayı reddediyor (403): deneme.
