@@ -189,5 +189,12 @@
   "ne": "Premier Lig oyuncu istatistikleri",
   "durum": "kullanılmıyor",
   "neden": "Haftalık güncelleme bitti, sezonda üç kez yenileniyor."
+ },
+ {
+  "ad": "Betfair geçmiş veri",
+  "adres": "https://historicdata.betfair.com",
+  "ne": "Bahis borsasının geçmiş oran hareketleri",
+  "durum": "izin vermiyor",
+  "neden": "27.12.2026'da ülke/ağ kısıtlamasıyla sayfayı açmadı (HTTP 403). Betfair hesabıyla giriş de istiyor. Tekrar deneme."
  }
 ]
