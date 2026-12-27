@@ -39,7 +39,7 @@
    null
   ]
  },
- "oddsAt": "27 Ara 15.52 (Nesine)",
+ "oddsAt": "27 Ara 16.20 (Nesine)",
  "note": "En güvenilir kupon %66,4; art arda 5 basamak ≈ %12,9. Şu türlerde 2 kupon çıkmadı, uyan maç az: 1,5 Üst, Korner, Maç Sonucu. Ek hata kontrolü: Maçta 1,5 Üst; 2 aday geçti.",
  "coupons": [
   {
@@ -90,8 +90,8 @@
       "Güven: (%74,8 piyasa + %79,2 model) / 2 → %77."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 15.52)",
-      "iddaa·lab modeli (27 Ara 15.52)",
+      "Nesine bülteni (27 Ara 16.20)",
+      "iddaa·lab modeli (27 Ara 16.20)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Dış görüş: Avrupa piyasası",
@@ -269,8 +269,8 @@
       "Güven: (%79,9 piyasa + %83,4 model) / 2 → %81."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 15.52)",
-      "iddaa·lab modeli (27 Ara 15.52)",
+      "Nesine bülteni (27 Ara 16.20)",
+      "iddaa·lab modeli (27 Ara 16.20)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
       "Dış görüş: Football Analytics",
@@ -460,7 +460,7 @@
      "score": "",
      "alt": [
       "Korner 6,5 Üst 1,09 (Nesine yok) (%81)",
-      "Korner 7,5 Üst 1,09 (%73)",
+      "Korner 7,5 Üst 1,10 (%72)",
       "Korner 12,5 Alt 1,19 (Nesine yok) (%74)"
      ],
      "why": [
@@ -484,8 +484,8 @@
       "Güven: %82,1 piyasa − 1 puan (model yok) → %81."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 15.52)",
-      "iddaa·lab modeli (27 Ara 15.52)",
+      "Nesine bülteni (27 Ara 16.20)",
+      "iddaa·lab modeli (27 Ara 16.20)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
       "Dış görüş: Avrupa piyasası",
@@ -652,7 +652,7 @@
        "dn": true
       },
       {
-       "vt": 76.7,
+       "vt": 76.5,
        "xo": "1,20",
        "xf": null,
        "dis": {
@@ -661,10 +661,10 @@
        "pa": 74.1,
        "p": "Korner 7,5 Üst",
        "anlam": "maçta toplam en az 8 korner olursa",
-       "o": 1.09,
-       "pm": 74.4,
+       "o": 1.1,
+       "pm": 73.8,
        "pl": null,
-       "pr": 73,
+       "pr": 72,
        "mbs": 1,
        "dn": false
       },
@@ -737,8 +737,8 @@
       "Güven: %83,1 piyasa − 1 puan (model yok) → %82."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 15.52)",
-      "iddaa·lab modeli (27 Ara 15.52)",
+      "Nesine bülteni (27 Ara 16.20)",
+      "iddaa·lab modeli (27 Ara 16.20)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
       "Dış görüş: Avrupa piyasası",
@@ -913,7 +913,7 @@
        "p": "Korner 7,5 Üst",
        "anlam": "maçta toplam en az 8 korner olursa",
        "o": 1.09,
-       "pm": 74.2,
+       "pm": 74.0,
        "pl": null,
        "pr": 72,
        "mbs": 1,
@@ -995,8 +995,8 @@
       "Güven: (%77,4 piyasa + %74,6 model) / 2 → %75."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 15.52)",
-      "iddaa·lab modeli (27 Ara 15.52)",
+      "Nesine bülteni (27 Ara 16.20)",
+      "iddaa·lab modeli (27 Ara 16.20)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Dış görüş: Avrupa piyasası",
@@ -1193,8 +1193,8 @@
       "Güven: (%76,9 piyasa + %77,3 model) / 2, geçmiş maçlar ve dış görüşler daha düşük olduğu için aşağı çekildi → %75."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 15.52)",
-      "iddaa·lab modeli (27 Ara 15.52)",
+      "Nesine bülteni (27 Ara 16.20)",
+      "iddaa·lab modeli (27 Ara 16.20)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Dış görüş: Football Analytics",
@@ -1384,7 +1384,7 @@
      "score": "",
      "alt": [],
      "src": [
-      "Nesine basket bülteni (27 Ara 15.52)",
+      "Nesine basket bülteni (27 Ara 16.20)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Sakatlık listesi: kontrol edilmedi"
      ],
@@ -1457,8 +1457,8 @@
       "Güven: (%34,3 piyasa + %38,2 model) / 2 → %36."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 15.52)",
-      "iddaa·lab modeli (27 Ara 15.52)",
+      "Nesine bülteni (27 Ara 16.20)",
+      "iddaa·lab modeli (27 Ara 16.20)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Dış görüş: Avrupa piyasası",
@@ -1745,12 +1745,12 @@
      "score": "",
      "alt": [
       "MS 1 1,81 (%43)",
-      "Dep 1,5 Üst 2,24 (%36)",
-      "İY 1,5 Üst 2,15 (%37)",
-      "3,5 Üst 2,33 (%34)",
+      "Dep 1,5 Üst 2,20 (%36)",
+      "İY 1,5 Üst 2,13 (%38)",
+      "3,5 Üst 2,28 (%34)",
       "İY Korner 4,5 Üst 1,60 (%48)",
-      "Ev Korner 5,5 Üst 1,64 (%47)",
-      "Dep Korner 4,5 Üst 1,87 (%39)",
+      "Ev Korner 5,5 Üst 1,65 (%47)",
+      "Dep Korner 4,5 Üst 1,88 (%39)",
       "Kaleci kurtarışı: Senne Lammens 4+ 1,99 (%42)",
       "Kaleci kurtarışı: Matz Sels 5+ 2,01 (%42)",
       "Kaleci kurtarışı: Matz Sels 6+ 2,99 (%28)",
@@ -1791,8 +1791,8 @@
       "Güven: (%28,2 piyasa + %28,8 model) / 2 → %28."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 15.52)",
-      "iddaa·lab modeli (27 Ara 15.52)",
+      "Nesine bülteni (27 Ara 16.20)",
+      "iddaa·lab modeli (27 Ara 16.20)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
       "Dış görüş: Football Analytics",
@@ -1960,7 +1960,7 @@
        "dn": false
       },
       {
-       "vt": 47.4,
+       "vt": 47.6,
        "xo": "2,35",
        "xf": null,
        "dis": {
@@ -1970,15 +1970,15 @@
        "pa": 44.9,
        "p": "Dep 1,5 Üst",
        "anlam": "Nottingham F. en az 2 gol atarsa",
-       "o": 2.24,
-       "pm": 37.3,
+       "o": 2.2,
+       "pm": 37.9,
        "pl": 35.4,
        "pr": 36,
        "mbs": 1,
        "dn": false
       },
       {
-       "vt": 41.2,
+       "vt": 41.4,
        "xo": "2,31",
        "xf": null,
        "dis": {
@@ -1988,15 +1988,15 @@
        "pa": 38.9,
        "p": "İY 1,5 Üst",
        "anlam": "ilk yarıda en az 2 gol olursa",
-       "o": 2.15,
-       "pm": 38.6,
+       "o": 2.13,
+       "pm": 39.1,
        "pl": 37.1,
-       "pr": 37,
+       "pr": 38,
        "mbs": 1,
        "dn": false
       },
       {
-       "vt": 36.9,
+       "vt": 37.2,
        "xo": "2,46",
        "xf": null,
        "dis": {
@@ -2006,8 +2006,8 @@
        "pa": 35.1,
        "p": "3,5 Üst",
        "anlam": "maçta en az 4 gol olursa",
-       "o": 2.33,
-       "pm": 35.6,
+       "o": 2.28,
+       "pm": 36.5,
        "pl": 32.5,
        "pr": 34,
        "mbs": 1,
@@ -2024,14 +2024,14 @@
        "p": "İY Korner 4,5 Üst",
        "anlam": "ilk yarıda iki takım toplam en az 5 korner olursa",
        "o": 1.6,
-       "pm": 50.6,
+       "pm": 50.5,
        "pl": null,
        "pr": 48,
        "mbs": 1,
        "dn": false
       },
       {
-       "vt": 45.9,
+       "vt": 45.8,
        "xo": "2,00",
        "xf": null,
        "dis": {
@@ -2040,23 +2040,23 @@
        "pa": 47.4,
        "p": "Ev Korner 5,5 Üst",
        "anlam": "Man. Utd en az 6 korner kullanırsa",
-       "o": 1.64,
-       "pm": 49.2,
+       "o": 1.65,
+       "pm": 49.1,
        "pl": null,
        "pr": 47,
        "mbs": 1,
        "dn": false
       },
       {
-       "vt": 37.8,
+       "vt": 37.7,
        "xo": null,
        "xf": null,
        "dis": {},
        "pa": 34.9,
        "p": "Dep Korner 4,5 Üst",
        "anlam": "Nottingham F. en az 5 korner kullanırsa",
-       "o": 1.87,
-       "pm": 43.2,
+       "o": 1.88,
+       "pm": 43.0,
        "pl": null,
        "pr": 39,
        "mbs": 1,
@@ -2327,11 +2327,11 @@
      "res": "pending",
      "score": "",
      "alt": [
-      "Ev 1,5 Üst 3,88 (%21)",
+      "Ev 1,5 Üst 3,89 (%21)",
       "KG Var 1,64 (%49)",
-      "Ev Korner 3,5 Üst 1,61 (%49)",
-      "Korner 10,5 Üst 1,88 (%41)",
-      "Dep Korner 6,5 Üst 1,84 (%40)",
+      "Ev Korner 3,5 Üst 1,63 (%48)",
+      "Korner 10,5 Üst 1,90 (%41)",
+      "Dep Korner 6,5 Üst 1,85 (%40)",
       "Kaleci kurtarışı: David Raya 3+ 1,81 (%46)",
       "Kaleci kurtarışı: Dean Henderson 6+ 2,82 (%30)",
       "Kaleci kurtarışı: David Raya 4+ 3,03 (%28)",
@@ -2367,8 +2367,8 @@
       "Güven: yaklaşık %44, yalnızca Nesine oranından."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 15.52)",
-      "iddaa·lab modeli (27 Ara 15.52)",
+      "Nesine bülteni (27 Ara 16.20)",
+      "iddaa·lab modeli (27 Ara 16.20)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
       "Kadro: otomatik kontrol edilmedi"
@@ -2525,8 +2525,8 @@
        "pa": 32.3,
        "p": "Ev 1,5 Üst",
        "anlam": "Crystal Palace en az 2 gol atarsa",
-       "o": 3.88,
-       "pm": 21.5,
+       "o": 3.89,
+       "pm": 21.4,
        "pl": 22.1,
        "pr": 21,
        "mbs": 1,
@@ -2551,7 +2551,7 @@
        "dn": false
       },
       {
-       "vt": 50.1,
+       "vt": 49.8,
        "xo": "2,00",
        "xf": null,
        "dis": {
@@ -2560,15 +2560,15 @@
        "pa": 62.0,
        "p": "Ev Korner 3,5 Üst",
        "anlam": "Crystal Palace en az 4 korner kullanırsa",
-       "o": 1.61,
-       "pm": 50.2,
+       "o": 1.63,
+       "pm": 49.5,
        "pl": null,
-       "pr": 49,
+       "pr": 48,
        "mbs": 1,
        "dn": false
       },
       {
-       "vt": 41.6,
+       "vt": 41.4,
        "xo": "2,17",
        "xf": null,
        "dis": {
@@ -2577,15 +2577,15 @@
        "pa": 39.9,
        "p": "Korner 10,5 Üst",
        "anlam": "maçta toplam en az 11 korner olursa",
-       "o": 1.88,
-       "pm": 43.0,
+       "o": 1.9,
+       "pm": 42.6,
        "pl": null,
        "pr": 41,
        "mbs": 1,
        "dn": false
       },
       {
-       "vt": 40.0,
+       "vt": 39.8,
        "xo": "2,10",
        "xf": null,
        "dis": {
@@ -2594,8 +2594,8 @@
        "pa": 30.1,
        "p": "Dep Korner 6,5 Üst",
        "anlam": "Arsenal en az 7 korner kullanırsa",
-       "o": 1.84,
-       "pm": 44.1,
+       "o": 1.85,
+       "pm": 43.6,
        "pl": null,
        "pr": 40,
        "mbs": 1,
@@ -2883,8 +2883,8 @@
     "Güven: %72,7 piyasa − 1 puan (model yok) → %71."
    ],
    "src": [
-    "Nesine bülteni (27 Ara 15.52)",
-    "iddaa·lab modeli (27 Ara 15.52)",
+    "Nesine bülteni (27 Ara 16.20)",
+    "iddaa·lab modeli (27 Ara 16.20)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner ve kart: arşivde yeterli maç yok",
     "Kadro: otomatik kontrol edilmedi"
@@ -3055,8 +3055,8 @@
     "Güven: (%82,3 piyasa + %77,4 model) / 2, geçmiş maçlar ve dış görüşler daha düşük olduğu için aşağı çekildi → %79."
    ],
    "src": [
-    "Nesine bülteni (27 Ara 15.52)",
-    "iddaa·lab modeli (27 Ara 15.52)",
+    "Nesine bülteni (27 Ara 16.20)",
+    "iddaa·lab modeli (27 Ara 16.20)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner ve kart: arşivde yeterli maç yok",
     "Dış görüş: Avrupa piyasası",
@@ -3248,8 +3248,8 @@
     "Güven: (%27,6 piyasa + %27,0 model) / 2 → %27."
    ],
    "src": [
-    "Nesine bülteni (27 Ara 15.52)",
-    "iddaa·lab modeli (27 Ara 15.52)",
+    "Nesine bülteni (27 Ara 16.20)",
+    "iddaa·lab modeli (27 Ara 16.20)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner ve kart: arşivde yeterli maç yok",
     "Dış görüş: Avrupa piyasası",
@@ -3503,8 +3503,8 @@
     "Güven: (%23,1 piyasa + %22,7 model) / 2 → %22."
    ],
    "src": [
-    "Nesine bülteni (27 Ara 15.52)",
-    "iddaa·lab modeli (27 Ara 15.52)",
+    "Nesine bülteni (27 Ara 16.20)",
+    "iddaa·lab modeli (27 Ara 16.20)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner ve kart: arşivde yeterli maç yok",
     "Dış görüş: Football Analytics",
@@ -3688,7 +3688,7 @@
      "anlam": "iki takım da gol atarsa",
      "o": 1.72,
      "pm": 48.5,
-     "pl": 43.4,
+     "pl": 43.5,
      "pr": 45,
      "mbs": 1,
      "dn": false
@@ -4012,8 +4012,8 @@
     "Güven: %34,2 piyasa − 1 puan (model yok) → %33."
    ],
    "src": [
-    "Nesine bülteni (27 Ara 15.52)",
-    "iddaa·lab modeli (27 Ara 15.52)",
+    "Nesine bülteni (27 Ara 16.20)",
+    "iddaa·lab modeli (27 Ara 16.20)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner ve kart: arşivde yeterli maç yok",
     "Kadro: otomatik kontrol edilmedi"
@@ -4543,7 +4543,7 @@
  ],
  "tarama": {
   "futbol": 7,
-  "bulten": 60,
+  "bulten": 49,
   "basket": 40,
   "gecmis": 7,
   "model": 7,
