@@ -1,9 +1,9 @@
 {
  "ozet": {
-  "n": 20,
-  "tutan": 16,
-  "beklenen": 13.2,
-  "donus": 19.79
+  "n": 21,
+  "tutan": 17,
+  "beklenen": 13.8,
+  "donus": 21.12
  },
  "liste": [
   {
@@ -318,8 +318,8 @@
    "pr": 67,
    "dk": 30,
    "sk": "0-0",
-   "res": "pending",
-   "score": ""
+   "res": "won",
+   "score": "MS 2-0"
   }
  ]
 }
