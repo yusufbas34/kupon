@@ -9,7 +9,7 @@
 Kurallar: sadece okuma, bahis yok, para yok. Reddeden siteye (403/429) aynı çalışmada tekrar gidilmez."""
 import collections, csv, datetime as dt, glob, gzip, json, math, os, re, sys, time, urllib.error, urllib.request
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import dis_gorus as dis, sezon
+import dis_gorus as dis, korner, sezon
 
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 VERI = os.path.join(KOK, "data"); AUTO = os.path.join(VERI, "auto"); ARSIV = os.path.join(VERI, "arsiv")
@@ -288,8 +288,19 @@ def takim(A, ad, lig=None):
 
 KORNER_LIG = (5.52, 4.55)      # ev, deplasman: 2026-27, 13 lig, 1.962 maç
 KOR_SON, KOR_AGIRLIK = 20, .7      # ölçüldü: SISTEM.md "korner hesabı"
+KRN = None      # data/auto/korner.json; ilk kullanımda okunur, sabah() yeniler
+def korner_bsd(A, e):
+    """BSD'nin takım ortalamaları; kendi arşivimizde iki takımın da daha çok kornerli maçı varsa None (arşiv kullanılır)."""
+    global KRN
+    if KRN is None: KRN = korner.oku()
+    z = korner.maca(KRN, e["HN"], e["AN"], e["_l"])
+    return z if z and min(z[0]["g"][0], z[1]["g"][0], KOR_SON) > min(len(seri(A, e[k], "korner", None, KOR_SON)) for k in ("HN", "AN")) else None
+
 def korner_beklenti(A, e):
     """Lig ortalaması + iki takımın (kendi kullandığı, rakibinin kullandığı) sapmasının %70'i. İki takımda da en az 5 kornerli maç gerekir."""
+    if (z := korner_bsd(A, e)):
+        (_, hk, hr), (_, dk, dr) = z[0]["g"], z[1]["g"]; lh, la = z[2] or KORNER_LIG; g = (lh + la) / 2
+        return max(lh + KOR_AGIRLIK * ((hk + dr) / 2 - g), 1), max(la + KOR_AGIRLIK * ((dk + hr) / 2 - g), 1)
     H, D = seri(A, e["HN"], "korner", None, KOR_SON), seri(A, e["AN"], "korner", None, KOR_SON)
     if min(len(H), len(D)) < 5: return None
     L = [v for r in A if r["lig"].strip() == e["_l"].strip() and (v := ist(r, "korner"))]; o = lambda T, i: sum(v[i] for v in T) / len(T)
@@ -329,6 +340,10 @@ def birlestir(A, e, G=None):
     Beklenen değer = takımın kendi ortalaması ile rakibinin izin verdiği ortalamanın ortası."""
     B = {}
     for alan, C in CIZGI.items():
+        if alan == "korner" and (z := korner_bsd(A, e)):
+            h, d = korner_beklenti(A, e); T = [z[0]["s5"], z[0]["ev"], z[1]["s5"], z[1]["dep"]]; v = [tuple(t[1:]) if t[0] else None for t in T]
+            B[alan] = dict(ev=round(h, 2), dep=round(d, 2), toplam=round(h + d, 2), ust={tr(c, 1): round(korner_p(h + d, c, "Üst")) for c in C}, n=[min(t[0], 5) for t in T], _o=[v[:2], v[2:]], bsd=1)
+            continue
         X = G if alan == "gol" and G else A      # goller için iddaa.com geçmişi, korner ve kart için kendi arşivimiz
         H, D = [seri(X, e["HN"], alan), seri(X, e["HN"], alan, "ev")], [seri(X, e["AN"], alan), seri(X, e["AN"], alan, "dep")]
         if min(len(H[0]), len(D[0])) < 3: continue
@@ -540,7 +555,7 @@ def futbol_item(e, x, S, t, A, B, G, eksik=None):
                 pf=None, px=None, xf=s["xf"], xo=s["xo"], dn=s["dn"], pr=s["pr"], vt=s.get("vt"), res="pending", score="",
                 alt=[f"{q['p']} {tr(q['o'])}{' (Nesine yok)' if q['dn'] else ''} (%{q['pr']})" for q in S[1:4]], why=why,
                 src=[f"Nesine bülteni ({damga(t)})", f"iddaa·lab modeli ({damga(t)})" if x else "iddaa·lab: bu maç yok",
-                     "iddaa.com takım geçmişi (son 20 maç)" if G else "Takım geçmişi: iddaa.com'da yok", "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz" if "korner" in B else "Korner ve kart: arşivde yeterli maç yok", *[f"Dış görüş: {ad}" for ad in s["dis"]], "Kadro: otomatik kontrol edilmedi"],
+                     "iddaa.com takım geçmişi (son 20 maç)" if G else "Takım geçmişi: iddaa.com'da yok", ("Korner: BSD, bu sezonun maçları" if B["korner"].get("bsd") else "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz") if "korner" in B else "Korner ve kart: arşivde yeterli maç yok", *[f"Dış görüş: {ad}" for ad in s["dis"]], "Kadro: otomatik kontrol edilmedi"],
                 form=dict(h=form_kutu(*F[0]), a=form_kutu(*F[1])), _b={k: v["toplam"] for k, v in B.items()} | {"ust": {k: v["ust"] for k, v in B.items()}}, _eksik=eksik, _s=S[:4], _uyari=[w for w, v in (("korner geçmişi yok, yalnızca piyasa", "Korner" in s["p"] and not B.get("korner")), (f"güven %{KURAL['pr_hedef']} altında", s["pr"] < KURAL["pr_hedef"]), ("Nesine'de yok, dış oran", s["dn"]), ("model yok", not m_ and not s["dis"]), (f"piyasa-model farkı {tr(fark,0)}", fark > KURAL["fark"])) if v])
 
 def sira(i):
@@ -723,6 +738,9 @@ def sabah():
     GM = gecmis_al([q[3] for q in ilk], gun)
     try: sezon.guncelle(ARSIV, ALAN, gun, GM, {e[k] for e in fut for k in ("HN", "AN")}, cek, kaynak, oku, yaz)
     except (ValueError, KeyError, TypeError, IndexError) as h: print("sezon:", type(h).__name__, h); kaynak("sportmonks", ok=False, durum="veri biçimi değişmiş", adet=0)
+    global KRN
+    try: KRN = korner.guncelle()
+    except ValueError as h: print("korner:", h)
     A = arsiv_oku(); DG = dis.topla(ev, gun, cek, kaynak, oku, yaz, os.path.join(AUTO, "dis.json"))
     for e in fut:
         x = X[e["C"]]; G = GM.get(str(e["C"])); B = birlestir(A, e, G)

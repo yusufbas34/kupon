@@ -85,7 +85,24 @@ def _cek(ad, u, h):
 _Y = bsd.bul(_cek, {7: ("Coventry", "Chelsea", _t), 8: ("Genk", "Gent", _t)}); _m = dict(h="Coventry", a="Chelsea", bas=_t.isoformat())
 bsd.guncelle(_cek, _m, _Y["7"], _t - K.dt.timedelta(hours=5)); _kd[:] = ["confirmed", ["A", "C"]]; bsd.guncelle(_cek, _m, _Y["7"], _t - K.dt.timedelta(hours=4)); _ara = _m["bsd"]["durum"]; bsd.guncelle(_cek, _m, _Y["7"], _t - K.dt.timedelta(minutes=50))
 esit([list(_Y), _Y["7"]["id"], _m["bsd"]["eksik"]["h"], _ara, _m["bsd"]["durum"], _m["bsd"]["surpriz"]["h"]], [["7"], 1, ["Ali (cezalı)"], "tahmini", "açıklandı", ["B"]], "BSD eşleme ve kadro")
-import hata
+import hata, korner
+_m = lambda n, h, a: dict(id=n, event_date=f"2026-08-{n:02}T18:00:00+00:00", home_team_id=h, away_team_id=a, home_team=f"Takım{h}ville", away_team=f"Takım{a}ville")
+_D = {"lig": {}, "takim": {}}
+for n in range(1, 7): korner.isle(_D, 11, _m(n, 1, 2), [6, 4])
+korner.isle(_D, 11, _m(7, 2, 1), [None, 3])
+esit([_D["takim"]["1"]["g"], _D["takim"]["2"]["dep"], _D["takim"]["2"]["ev"], _D["lig"]["11"]["imlec"][1], korner.kay([20, 5.0], [7], 20), korner.kay([2, 4.0], [7], 20)], [[6, 6.0, 4.0], [6, 4.0, 6.0], [0, 0, 0], 7, [21, 5.1], [3, 5.0]], "korner ortalaması")
+_e = dict(HN="Takım1ville", AN="Takım2ville", _l="Türkiye Süper Lig", C=1); K.KRN = _D
+esit([[round(v, 2) for v in K.korner_beklenti([], _e)], K.birlestir([], _e)["korner"]["n"], K.korner_beklenti([], _e | {"AN": "Bilinmeyen"}), K.korner_beklenti([], _e | {"_l": "Mısır 2. Lig"})], [[6.2, 3.83], [5, 5, 5, 5], None, None], "BSD korner beklentisi"); K.KRN = {}
+import datetime as _dt, tempfile      # sahte BSD: 60 maç, 45 istekten sonra hak bitiyor, ertesi gün kaldığı yerden sürüyor
+korner.YOL = tempfile.mktemp(); _say = [0]; _lig, korner.LIG = korner.LIG, korner.LIG[:1]
+def _al(y, sinir=[45]):
+    _say[0] += 1
+    if _say[0] == 60: sinir[0] = 999
+    if _say[0] > sinir[0]: raise korner.Doldu()
+    return {"stats": {"home": {"corner_kicks": 6}, "away": {"corner_kicks": 4}}} if "/stats/" in y else {"results": [_m(k % 28 + 1, k % 7, 7 + k % 5) | dict(id=k, status="finished") for k in range(60)], "next": None}
+_g, korner.al = korner.al, _al; _t = lambda g: _dt.datetime(2026, 12, g, 2, tzinfo=_dt.timezone.utc)
+a = korner.guncelle(_t(28))["lig"]["11"]["ort"][0]; b = korner.guncelle(_t(28))["lig"]["11"]["ort"][0]; _say[0] = 59; c = korner.guncelle(_t(29)); d = korner.guncelle(_t(29))["gunluk"][1]
+esit([a, b, c["lig"]["11"]["ort"], c["gunluk"], d], [40, 40, [60, 6.0, 4.0], ["2026-12-29", 21], 21], "korner güncellemesi"); os.remove(korner.YOL); korner.al, korner.LIG = _g, _lig
 _i = lambda p, **k: dict(p=p, o="1,10", pr=77, pm=77, why=[], t="15:30", code=5) | k; _r = lambda i, h=0, a=0: dict(ist=i, ms_ev=h, ms_dep=a)
 esit([hata.otopsi(_i(p), r)[0] for p, r in (("1,5 Üst", _r("121:1.60/1.10")), ("1,5 Üst", _r("121:0.23/0.56")), ("1,5 Üst", _r("6:3/3")), ("ÇŞ 1-2", _r("121:1.0/1.1")), ("ÇŞ 1-2", _r("121:2.9/1.1")), ("ÇŞ 1-X", _r("121:0.5/1.9", 0, 2)), ("ÇŞ X-2", _r("121:0.5/1.9", 1, 0)), ("Korner 10,5 Üst", _r("1:2/8")), ("Korner 13,5 Alt", _r("1:10/9")), ("3,5 Alt", _r("121:3.1/1.9", 3, 2)), ("İY KG Yok", _r("121:1/1")), ("1,5 Üst", None))],
      ["sans", "okuma", "arada", "okuma", "sans", "okuma", "sans", "sans", "okuma", "okuma", "belirsiz", "belirsiz"], "yatan seçimin nedeni")
