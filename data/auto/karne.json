@@ -13,7 +13,7 @@
    "donus": 1.08
   },
   "Genel": {
-   "n": 1,
+   "n": 2,
    "tutan": 0,
    "beklenen": 0.1,
    "donus": 0.0
@@ -33,7 +33,7 @@
    "donus": 1.08
   },
   "Genel": {
-   "n": 1,
+   "n": 2,
    "tutan": 0,
    "beklenen": 0.1,
    "donus": 0.0
@@ -41,10 +41,10 @@
  },
  "secim": {
   "Futbol": {
-   "n": 19,
-   "tutan": 13,
-   "beklenen": 13.4,
-   "donus": 15.02
+   "n": 21,
+   "tutan": 14,
+   "beklenen": 14.5,
+   "donus": 16.1
   },
   "Basket": {
    "n": 2,
@@ -79,10 +79,10 @@
    "donus": 5.18
   },
   "İngiltere Premier Lig": {
-   "n": 7,
-   "tutan": 5,
-   "beklenen": 5.2,
-   "donus": 5.56
+   "n": 9,
+   "tutan": 6,
+   "beklenen": 6.2,
+   "donus": 6.64
   },
   "İngiltere Championship": {
    "n": 1,
@@ -99,15 +99,15 @@
    "donus": 1.08
   },
   "Çifte şans": {
-   "n": 6,
-   "tutan": 4,
-   "beklenen": 4.5,
-   "donus": 4.26
+   "n": 7,
+   "tutan": 5,
+   "beklenen": 5.2,
+   "donus": 5.34
   },
   "Üst": {
-   "n": 5,
+   "n": 6,
    "tutan": 3,
-   "beklenen": 3.5,
+   "beklenen": 3.8,
    "donus": 4.07
   },
   "Korner": {
@@ -125,10 +125,10 @@
  },
  "oran": {
   "1,10 altı": {
-   "n": 9,
-   "tutan": 7,
-   "beklenen": 6.8,
-   "donus": 7.49
+   "n": 10,
+   "tutan": 8,
+   "beklenen": 7.6,
+   "donus": 8.57
   },
   "1,10–1,19": {
    "n": 7,
@@ -137,9 +137,9 @@
    "donus": 5.64
   },
   "1,30 ve üstü": {
-   "n": 3,
+   "n": 4,
    "tutan": 1,
-   "beklenen": 1.2,
+   "beklenen": 1.5,
    "donus": 1.89
   }
  },
@@ -151,31 +151,31 @@
    "donus": 7.76
   },
   "Model görüşü var": {
-   "n": 11,
-   "tutan": 6,
-   "beklenen": 7.5,
-   "donus": 7.26
+   "n": 13,
+   "tutan": 7,
+   "beklenen": 8.6,
+   "donus": 8.34
   }
  },
  "olcum": {
-  "n": 19,
-  "brier": 0.1914,
-  "temel": 0.2161,
-  "kapanis_n": 11,
+  "n": 21,
+  "brier": 0.1809,
+  "temel": 0.2222,
+  "kapanis_n": 13,
   "dusen": 4,
-  "kapanis_ort": 0.55,
+  "kapanis_ort": -0.33,
   "aralik": [
-   46.0,
-   84.6
+   45.4,
+   82.8
   ],
-  "beklenen": 70.6
+  "beklenen": 69.1
  },
  "yaris": {
-  "n": 11,
-  "piyasa": 0.7418,
-  "model": 0.777,
-  "fark": 0.0352,
-  "pay": 0.0412
+  "n": 13,
+  "piyasa": 0.6768,
+  "model": 0.7107,
+  "fark": 0.0338,
+  "pay": 0.0354
  },
  "pay": {
   "n": 305,
@@ -269,10 +269,10 @@
  "taslak": {
   "secim": {
    "ortak": {
-    "n": 2,
-    "tutan": 1,
-    "beklenen": 1.5,
-    "bekleyen": 4
+    "n": 3,
+    "tutan": 2,
+    "beklenen": 2.3,
+    "bekleyen": 3
    },
    "cikan": {
     "n": 0,

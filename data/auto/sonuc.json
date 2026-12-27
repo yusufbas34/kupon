@@ -606,6 +606,20 @@
    "pr": 27,
    "res": "lost",
    "score": "İY 2-1, MS 2-2"
+  },
+  "3409995|ÇŞ 1-2": {
+   "m": "Coventry – Chelsea",
+   "p": "ÇŞ 1-2",
+   "pr": 77,
+   "res": "won",
+   "score": "İY 0-1, MS 1-3"
+  },
+  "3409995|Ev 1,5 Üst": {
+   "m": "Coventry – Chelsea",
+   "p": "Ev 1,5 Üst",
+   "pr": 33,
+   "res": "lost",
+   "score": "İY 0-1, MS 1-3"
   }
  }
 }
