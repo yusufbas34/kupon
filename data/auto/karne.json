@@ -41,9 +41,9 @@
  },
  "secim": {
   "Futbol": {
-   "n": 21,
+   "n": 22,
    "tutan": 14,
-   "beklenen": 14.5,
+   "beklenen": 14.8,
    "donus": 16.1
   },
   "Basket": {
@@ -79,9 +79,9 @@
    "donus": 5.18
   },
   "İngiltere Premier Lig": {
-   "n": 9,
+   "n": 10,
    "tutan": 6,
-   "beklenen": 6.2,
+   "beklenen": 6.5,
    "donus": 6.64
   },
   "İngiltere Championship": {
@@ -117,9 +117,9 @@
    "donus": 5.61
   },
   "Maç sonucu": {
-   "n": 1,
+   "n": 2,
    "tutan": 0,
-   "beklenen": 0.3,
+   "beklenen": 0.6,
    "donus": 0.0
   }
  },
@@ -137,9 +137,9 @@
    "donus": 5.64
   },
   "1,30 ve üstü": {
-   "n": 4,
+   "n": 5,
    "tutan": 1,
-   "beklenen": 1.5,
+   "beklenen": 1.8,
    "donus": 1.89
   }
  },
@@ -151,31 +151,31 @@
    "donus": 7.76
   },
   "Model görüşü var": {
-   "n": 13,
+   "n": 14,
    "tutan": 7,
-   "beklenen": 8.6,
+   "beklenen": 8.9,
    "donus": 8.34
   }
  },
  "olcum": {
-  "n": 21,
-  "brier": 0.1809,
-  "temel": 0.2222,
-  "kapanis_n": 13,
+  "n": 22,
+  "brier": 0.1762,
+  "temel": 0.2314,
+  "kapanis_n": 14,
   "dusen": 4,
-  "kapanis_ort": -0.33,
+  "kapanis_ort": -0.94,
   "aralik": [
-   45.4,
-   82.8
+   43.0,
+   80.3
   ],
-  "beklenen": 69.1
+  "beklenen": 67.2
  },
  "yaris": {
-  "n": 13,
-  "piyasa": 0.6768,
-  "model": 0.7107,
-  "fark": 0.0338,
-  "pay": 0.0354
+  "n": 14,
+  "piyasa": 0.653,
+  "model": 0.6842,
+  "fark": 0.0311,
+  "pay": 0.0332
  },
  "pay": {
   "n": 333,
@@ -275,10 +275,10 @@
     "bekleyen": 3
    },
    "cikan": {
-    "n": 1,
-    "tutan": 1,
-    "beklenen": 0.7,
-    "bekleyen": 1
+    "n": 2,
+    "tutan": 2,
+    "beklenen": 1.5,
+    "bekleyen": 0
    },
    "giren": {
     "n": 0,
@@ -289,10 +289,10 @@
   },
   "kupon": {
    "taslak": {
-    "n": 1,
-    "tutan": 0,
-    "beklenen": 0.6,
-    "bekleyen": 3
+    "n": 2,
+    "tutan": 1,
+    "beklenen": 1.2,
+    "bekleyen": 2
    },
    "yayin": {
     "n": 1,
@@ -305,10 +305,10 @@
    {
     "gun": "2026-12-27",
     "taslak": {
-     "n": 1,
-     "tutan": 0,
-     "beklenen": 0.6,
-     "bekleyen": 3
+     "n": 2,
+     "tutan": 1,
+     "beklenen": 1.2,
+     "bekleyen": 2
     },
     "yayin": {
      "n": 1,
