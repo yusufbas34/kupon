@@ -727,6 +727,10 @@ def basket(ev, gun, t, DG={}, GB={}):
             src=[f"Nesine basket bülteni ({damga(t)})", "iddaa.com takım geçmişi (son 20 maç)" if s["bk"] else "Takım geçmişi: yeterli maç yok", "Sakatlık listesi: kontrol edilmedi"], why=why)])]
 
 # ---------- sabah ----------
+def taslak_sabit(eski, t, verildi):
+    """Taslak günde bir kez Analizci'ye verilir; sonra gün içinde yeni kupon üretilmez. 06.00'da ajanlar başlar: hazır taslak o saatten sonra, bugün pas olsa da, değişmez."""
+    return eski.get("coupons") is not None and (verildi or t.hour >= 6)
+
 def sabah():
     t = simdi(); gun = t.date(); son = dt.datetime.combine(gun + dt.timedelta(days=1), dt.time(7), TSI)
     ev = bulten()
@@ -785,11 +789,11 @@ def sabah():
            (f" Hata kuralı yüzünden {dersli} aday elendi." if dersli else "") + (f" Ek hata kontrolü: {', '.join(DERS)}; {ek_ders} aday geçti." if DERS else "")
     yay = {f"{i['code']}|{i['p']}": dis.yazilan_oran(DG.get(str(i["code"]), {}).get("Avrupa piyasası"), i["p"]) for c in oku(os.path.join(VERI, f"{gun}.json"), {}).get("coupons", []) for i in c["items"] if i.get("code")}
     puan = {ank(c["items"][0]): puanla(c) for c in oku(os.path.join(VERI, f"{gun}.json"), {}).get("coupons", []) if not c.get("puan")}
-    ESKI = oku(os.path.join(AUTO, f"{gun}.json"), {}); donuk = bool(ESKI.get("coupons") is not None and (str(gun) in oku(os.path.join(AUTO, "taslak.json"), {}) or oku(os.path.join(VERI, f"{gun}.json"), {}).get("coupons")))
+    ESKI = oku(os.path.join(AUTO, f"{gun}.json"), {}); donuk = taslak_sabit(ESKI, t, str(gun) in oku(os.path.join(AUTO, "taslak.json"), {}) or bool(oku(os.path.join(VERI, f"{gun}.json"), {}).get("coupons")))
     if ESKI: M += [m for m in ESKI.get("maclar", []) if m["c"] not in {q["c"] for q in M}]      # başlamış maçlar istatistikten düşmesin
     d = dict(date=str(gun), puan=puan, disOran={k: [tr(v) if v else None for v in z] for k, z in yay.items() if any(z)}, oddsAt=damga(t) + " (Nesine)", note=note, coupons=C, basket=bk, yedek=yedek, maclar=sorted(M, key=lambda m: m["t"]),
              tarama=dict(futbol=len(fut), bulten=tum, basket=sum(e["GT"] == 2 for e in ev), gecmis=sum(bool(GM.get(str(e["C"]))) for e in fut), model=sum(bool(v) for v in X.values()), dis={ad: sum(ad in v for v in DG.values()) for ad, _ in dis.KAYNAK.values()}, aday=len({i["code"] for L in its.values() for i in L}), elenen=elenen))
-    if donuk: d.update({k: ESKI[k] for k in ("oddsAt", "note", "coupons", "basket", "yedek", "tarama") if k in ESKI}); print("Kuponlar yayında: taslak sabit, yalnızca veriler yenilendi.")
+    if donuk: d.update({k: ESKI[k] for k in ("oddsAt", "note", "coupons", "basket", "yedek", "tarama") if k in ESKI}); print("Bugünün taslağı Analizci'ye verildi: yeni kupon üretilmedi, yalnızca veriler yenilendi.")
     yaz(os.path.join(AUTO, f"{gun}.json"), d); oran_izle(ev, gun); karne()
     with open(os.path.join(AUTO, "ozet.md"), "w", encoding="utf8") as f: f.write(ozet(d))
     print(ozet(d))

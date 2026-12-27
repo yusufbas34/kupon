@@ -114,6 +114,8 @@ esit([hata.ders_gecer("Maçta 1,5 Üst", _i("1,5 Üst", **_w("1,45 – 1,55", "2
       hata.ders_gecer("Korner Üst", _i("Korner 7,5 Üst", **_k("10,0"))), hata.ders_gecer("Korner Alt", _i("Korner 13,5 Alt", **_k("11,1"))), hata.ders_gecer("ÇŞ 1-2", _i("ÇŞ 1-2", pl=71, vt=90)), hata.ders_gecer("ÇŞ 1-2", _i("ÇŞ 1-2", pl=78, vt=73))], [False, True, False, True, False, False, True], "ek hata kontrolü")
 esit([K.siralama(dict(p=p, pr=76, vt=86)) for p in ("ÇŞ 1-2", "1,5 Üst", "Ev Korner 4,5 Üst")] + [hata.isaretler(_i(p, vt=70)) for p in ("1,5 Üst", "Korner 13,5 Alt")], [76, 76, 81, [], ["veri"]], "takımların tutturma oranı yalnızca kornerde sayılır")
 import editor
+_s = lambda s: K.dt.datetime(2027, 1, 1, s, 30, tzinfo=K.TSI)
+esit([K.taslak_sabit({}, _s(9), False), K.taslak_sabit({"coupons": []}, _s(3), False), K.taslak_sabit({"coupons": []}, _s(3), True), K.taslak_sabit({"coupons": []}, _s(6), False), K.taslak_sabit({"coupons": []}, _s(18), False)], [False, False, True, True, True], "gün içinde yeni kupon üretilmez")
 esit([(editor.cevir(s) or [None])[0] for s in ("Maç Sonucu, 0, 3.33", "Çifte Şans, 0 ve 2, 1.75", "Karşılıklı Gol, Var, 1.45", "Ev Sahibi Altı/Üstü 1.5, Üst, 1.55", "İlk Yarı Altı/Üstü 1.5, Üst, 2.15", "İlk Yarı Sonucu, 2, 1.43", "Handikap 1:0, 2, 1.48", "Toplam Gol, 2-3 gol, 1.78", "")], ["MS X", "ÇŞ X-2", "KG Var", "Ev 1,5 Üst", "İY 1,5 Üst", "İY MS 2", None, None, None], "editör seçimini çevirme")
 try: editor.ana(os.path.join(K.KOK, "data", "x.md")); esit(1, 0, "editör yorumu depoya yazılmaz")
 except SystemExit: pass

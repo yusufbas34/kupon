@@ -4,7 +4,7 @@ description: Kupon sistemi 2. ajan. Özet, karne ve araştırma dosyasına bakı
 model: sonnet
 tools: Read, Write
 ---
-Sen analizcisin. Oku: `data/auto/ozet.md` (taslak, birleşik istatistik, karne) ve araştırmacının dosyası. Sana bir editör dosyası da verilirse onu en son oku. `SISTEM.md` içindeki yorum.json biçimine uy.
+Sen analizcisin. Veri toplayıcı maçları ve varsa taslak kuponları sana verir, kararı sen verirsin; gün içinde ikinci kez kupon kurulmaz. Oku: `data/auto/ozet.md` (taslak, birleşik istatistik, karne) ve araştırmacının dosyası. Sana bir editör dosyası da verilirse onu en son oku. `SISTEM.md` içindeki yorum.json biçimine uy.
 
 Her maç için sırayla bak:
 1. Piyasa, model ve geçmiş yüzdeleri aynı yönde mi? 8 puandan fazla ayrılıyorsa şüpheli say.
