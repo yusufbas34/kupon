@@ -1,9 +1,9 @@
 {
  "kupon": {
   "Futbol": {
-   "n": 7,
+   "n": 8,
    "tutan": 4,
-   "beklenen": 4.1,
+   "beklenen": 4.6,
    "donus": 4.82
   },
   "Basket": {
@@ -21,9 +21,9 @@
  },
  "kupon_7gun": {
   "Futbol": {
-   "n": 7,
+   "n": 8,
    "tutan": 4,
-   "beklenen": 4.1,
+   "beklenen": 4.6,
    "donus": 4.82
   },
   "Basket": {
@@ -41,9 +41,9 @@
  },
  "secim": {
   "Futbol": {
-   "n": 18,
+   "n": 19,
    "tutan": 13,
-   "beklenen": 12.7,
+   "beklenen": 13.4,
    "donus": 15.02
   },
   "Basket": {
@@ -67,9 +67,9 @@
    "donus": 1.07
   },
   "Belçika Pro Lig": {
-   "n": 4,
+   "n": 5,
    "tutan": 1,
-   "beklenen": 2.6,
+   "beklenen": 3.4,
    "donus": 1.06
   },
   "İskoçya Premiership": {
@@ -99,9 +99,9 @@
    "donus": 1.08
   },
   "Çifte şans": {
-   "n": 5,
+   "n": 6,
    "tutan": 4,
-   "beklenen": 3.7,
+   "beklenen": 4.5,
    "donus": 4.26
   },
   "Üst": {
@@ -131,9 +131,9 @@
    "donus": 7.49
   },
   "1,10–1,19": {
-   "n": 6,
+   "n": 7,
    "tutan": 5,
-   "beklenen": 4.6,
+   "beklenen": 5.4,
    "donus": 5.64
   },
   "1,30 ve üstü": {
@@ -151,31 +151,31 @@
    "donus": 7.76
   },
   "Model görüşü var": {
-   "n": 10,
+   "n": 11,
    "tutan": 6,
-   "beklenen": 6.8,
+   "beklenen": 7.5,
    "donus": 7.26
   }
  },
  "olcum": {
-  "n": 18,
-  "brier": 0.1708,
-  "temel": 0.2006,
-  "kapanis_n": 10,
+  "n": 19,
+  "brier": 0.1914,
+  "temel": 0.2161,
+  "kapanis_n": 11,
   "dusen": 4,
-  "kapanis_ort": 0.69,
+  "kapanis_ort": 0.55,
   "aralik": [
-   49.1,
-   87.5
+   46.0,
+   84.6
   ],
-  "beklenen": 70.3
+  "beklenen": 70.6
  },
  "yaris": {
-  "n": 10,
-  "piyasa": 0.6729,
-  "model": 0.7132,
-  "fark": 0.0404,
-  "pay": 0.0441
+  "n": 11,
+  "piyasa": 0.7418,
+  "model": 0.777,
+  "fark": 0.0352,
+  "pay": 0.0412
  },
  "pay": {
   "n": 278,
@@ -197,43 +197,43 @@
  },
  "ajan": {
   "sef": {
-   "n": 7,
+   "n": 8,
    "tutan": 5.0,
-   "yatan": 4.8,
+   "yatan": 5.0,
    "cift": 12,
    "dogru": 8.0,
-   "ilk_n": 1,
+   "ilk_n": 2,
    "ilk_tutan": 1
   },
   "arastirmaci": {
-   "n": 7,
+   "n": 8,
    "tutan": 4.0,
-   "yatan": 3.7,
+   "yatan": 4.0,
    "cift": 12,
    "dogru": 7.5,
-   "ilk_n": 1,
+   "ilk_n": 2,
    "ilk_tutan": 1
   },
   "analizci": {
-   "n": 7,
+   "n": 8,
    "tutan": 5.5,
-   "yatan": 4.5,
+   "yatan": 4.9,
    "cift": 12,
    "dogru": 9.5,
-   "ilk_n": 1,
+   "ilk_n": 2,
    "ilk_tutan": 1
   },
   "risk": {
-   "n": 7,
+   "n": 8,
    "tutan": 3.1,
-   "yatan": 3.7,
+   "yatan": 3.5,
    "cift": 12,
    "dogru": 3,
    "ilk_n": 1,
    "ilk_tutan": 1
   },
   "danisman": {
-   "n": 7,
+   "n": 8,
    "tutan": 3.5,
    "yatan": 3.2,
    "cift": 12,
@@ -242,18 +242,18 @@
    "ilk_tutan": 1
   },
   "veri": {
-   "n": 7,
+   "n": 8,
    "tutan": 2.8,
-   "yatan": 1.4,
+   "yatan": 1.6,
    "cift": 12,
    "dogru": 9.5,
-   "ilk_n": 1,
+   "ilk_n": 2,
    "ilk_tutan": 1
   },
   "skor": {
-   "n": 7,
+   "n": 8,
    "tutan": 4.8,
-   "yatan": 5.3,
+   "yatan": 5.2,
    "cift": 12,
    "dogru": 3.5,
    "ilk_n": 0,
@@ -261,9 +261,9 @@
   }
  },
  "oneri": {
-  "n": 0,
+  "n": 1,
   "tutan": 0,
-  "beklenen": 0,
-  "donus": 0
+  "beklenen": 0.6,
+  "donus": 0.0
  }
 }
