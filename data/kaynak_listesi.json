@@ -4,7 +4,8 @@
   "adres": "https://footystats.org/tr/stats",
   "ne": "Lig ve takım bazında alt/üst, KG, korner ve kart yüzdeleri",
   "durum": "kullanılmıyor",
-  "neden": "Otomatik okumayı reddediyor (HTTP 403); API'si ücretli"
+  "neden": "Otomatik okumayı reddediyor (HTTP 403); API'si ücretli",
+  "ihtiyac": "Takımların korner yüzdeleri"
  },
  {
   "ad": "openfootball (güncel sezon)",
@@ -60,7 +61,8 @@
   "adres": "https://www.oddsportal.com",
   "ne": "Oran hareketleri",
   "durum": "kullanılmıyor",
-  "neden": "Şartları izinsiz otomatik veri çekmeyi yasaklıyor"
+  "neden": "Şartları izinsiz otomatik veri çekmeyi yasaklıyor",
+  "ihtiyac": "Kapanış oranı geçmişi"
  },
  {
   "ad": "FBref",
@@ -89,7 +91,7 @@
   "ad": "balldontlie",
   "adres": "https://www.balldontlie.io",
   "ne": "NBA maçları, takımlar, oyuncular",
-  "durum": "anahtar gerekiyor",
+  "durum": "kullanılmıyor",
   "neden": "Ücretsiz plan yalnızca takım, oyuncu ve maç sonucu veriyor; NBA sonuçları iddaa.com'dan zaten geliyor. Sakatlık listesi ücretli planda"
  },
  {
@@ -118,7 +120,8 @@
   "adres": "https://football-data.co.uk/data.php",
   "ne": "Sezonun bütün maçları, korner, kart, xG",
   "durum": "izin vermiyor",
-  "neden": "Yapay zekâ botlarını adıyla engelliyor ve botla veri ürünü yapılmasını istemiyor. Sahibi izin verirse 13 ligin korneri gelir"
+  "neden": "Yapay zekâ botlarını adıyla engelliyor ve botla veri ürünü yapılmasını istemiyor. Sahibi izin verirse 13 ligin korneri gelir",
+  "ihtiyac": "Eski sezonların korneri ve kapanış oranı"
  },
  {
   "ad": "Nesine istatistik",
@@ -195,21 +198,24 @@
   "adres": "https://historicdata.betfair.com",
   "ne": "Bahis borsasının geçmiş oran hareketleri",
   "durum": "izin vermiyor",
-  "neden": "27.12.2026'da ülke/ağ kısıtlamasıyla sayfayı açmadı (HTTP 403). Betfair hesabıyla giriş de istiyor. Tekrar deneme."
+  "neden": "27.12.2026'da ülke/ağ kısıtlamasıyla sayfayı açmadı (HTTP 403). Betfair hesabıyla giriş de istiyor. Tekrar deneme.",
+  "ihtiyac": "Kapanış oranı geçmişi"
  },
  {
   "ad": "Kornermatik",
   "adres": "https://kornermatik.com",
   "ne": "100'den fazla ligde takımların son 20 maçlık ilk yarı ve maç sonu korner istatistiği",
   "durum": "izin vermiyor",
-  "neden": "27.12.2026: sayfa açılıyor ama robots.txt yapay zekâ botlarına (ClaudeBot dahil) ve verinin geldiği /api/ adresine izin vermiyor. Sitede elle bakılabilir; aynı veri BSD'de ve kendi arşivimizde var."
+  "neden": "27.12.2026: sayfa açılıyor ama robots.txt yapay zekâ botlarına (ClaudeBot dahil) ve verinin geldiği /api/ adresine izin vermiyor. Sitede elle bakılabilir; aynı veri BSD'de ve kendi arşivimizde var.",
+  "ihtiyac": "Bütün liglerde ilk yarı korneri"
  },
  {
   "ad": "TotalCorner",
   "adres": "https://www.totalcorner.com/tr/",
   "ne": "Maç maç korner istatistiği ve korner oranları",
   "durum": "izin vermiyor",
-  "neden": "Site otomatik okumayı reddetti (HTTP 403). Aynı veri BSD'de ve kendi arşivimizde var."
+  "neden": "Site otomatik okumayı reddetti (HTTP 403). Aynı veri BSD'de ve kendi arşivimizde var.",
+  "ihtiyac": "Bütün liglerde ilk yarı korneri"
  },
  {
   "ad": "football-prediction-bot",
@@ -250,8 +256,8 @@
   "ad": "Realtime Sports",
   "adres": "https://www.realtimesportsapi.com/apis/nba/injuries",
   "ne": "NBA eksik oyuncu listesi",
-  "durum": "anahtar gerekiyor",
-  "neden": "Ücretsiz planda ayda 125 istek; veriyi saklamaya ve kendi modelinde kullanmaya izin veriyor. Kod hazır, RSA_KEY bekleniyor"
+  "durum": "kullanılıyor",
+  "neden": "Ücretsiz planda ayda 125 istek; veriyi saklamaya ve kendi modelinde kullanmaya izin veriyor"
  },
  {
   "ad": "nbainjuries",
@@ -279,6 +285,7 @@
   "adres": "https://github.com/oladeeayo/open-matchday",
   "ne": "75 ligde korner, şut, kart",
   "durum": "kullanılmıyor",
-  "neden": "Bir bölümünün football-data.co.uk verisi olduğu belirtiliyor; o site yapay zekâ araçlarına izin vermiyor"
+  "neden": "Bir bölümünün football-data.co.uk verisi olduğu belirtiliyor; o site yapay zekâ araçlarına izin vermiyor",
+  "ihtiyac": "Bütün liglerde ilk yarı korneri"
  }
 ]
