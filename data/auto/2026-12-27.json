@@ -39,7 +39,7 @@
    null
   ]
  },
- "oddsAt": "27 Ara 02.16 (Nesine)",
+ "oddsAt": "27 Ara 03.46 (Nesine)",
  "note": "En güvenilir kupon %63,2; art arda 5 basamak ≈ %10,1. Şu türlerde 2 kupon çıkmadı, uyan maç az: 1,5 Üst, Maç Sonucu.",
  "coupons": [
   {
@@ -89,8 +89,8 @@
       "Güven: (%76,5 piyasa + %79,2 model) / 2 → %77."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 02.16)",
-      "iddaa·lab modeli (27 Ara 02.16)",
+      "Nesine bülteni (27 Ara 03.46)",
+      "iddaa·lab modeli (27 Ara 03.46)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Dış görüş: Avrupa piyasası",
@@ -237,7 +237,7 @@
       "Seçim: maçta en az 2 gol olursa tutar, aksi halde yatar.",
       "Piyasa: Nesine oranı 1,06 → pay ayıklanınca %78,2.",
       "Son maçlarda bu seçim: KAA Gent 15/20 tutardı, Antwerp 15/20 tutardı.",
-      "iddaa·lab modeli: beklenen gol 1,55 – 1,25, bu seçim %76,9.",
+      "iddaa·lab modeli: beklenen gol 1,55 – 1,26, bu seçim %76,9.",
       "En olası skorlar (model): 1-1 (%12), 1-0 (%9), 2-1 (%9), 0-1 (%8).",
       "KAA Gent son 5 maç: Westerlo 2-3 (D) · Brann 2-0 (İ) · St. Truidense 2-2 (İ) · FC Thun 3-2 (D) · Union Saint Gilloise 1-3 (D) → maç başı 2,0 attı, 2,0 yedi; 2,5 üst 4/5, KG var 4/5.",
       "Antwerp son 5 maç: O.H. Leuven 1-0 (İ) · RAAL La Louviere 2-2 (D) · O.H. Leuven 1-2 (İ) · Anderlecht 0-1 (İ) · Zulte Waregem 2-2 (D) → maç başı 1,2 attı, 1,4 yedi; 2,5 üst 3/5, KG var 3/5.",
@@ -251,8 +251,8 @@
       "Güven: (%78,2 piyasa + %76,9 model) / 2, geçmiş maçlar ve dış görüşler daha düşük olduğu için aşağı çekildi → %77."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 02.16)",
-      "iddaa·lab modeli (27 Ara 02.16)",
+      "Nesine bülteni (27 Ara 03.46)",
+      "iddaa·lab modeli (27 Ara 03.46)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Dış görüş: Avrupa piyasası",
@@ -431,8 +431,8 @@
       "Güven: %82,1 piyasa − 1 puan (model yok) → %81."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 02.16)",
-      "iddaa·lab modeli (27 Ara 02.16)",
+      "Nesine bülteni (27 Ara 03.46)",
+      "iddaa·lab modeli (27 Ara 03.46)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
       "Dış görüş: Avrupa piyasası",
@@ -665,8 +665,8 @@
       "Güven: %79,9 piyasa − 1 puan (model yok) → %78."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 02.16)",
-      "iddaa·lab modeli (27 Ara 02.16)",
+      "Nesine bülteni (27 Ara 03.46)",
+      "iddaa·lab modeli (27 Ara 03.46)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
       "Dış görüş: Avrupa piyasası",
@@ -910,8 +910,8 @@
       "Güven: %83,1 piyasa − 1 puan (model yok) → %82."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 02.16)",
-      "iddaa·lab modeli (27 Ara 02.16)",
+      "Nesine bülteni (27 Ara 03.46)",
+      "iddaa·lab modeli (27 Ara 03.46)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
       "Dış görüş: Avrupa piyasası",
@@ -1133,8 +1133,8 @@
       "Güven: %74,0 piyasa − 1 puan (model yok) → %73."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 02.16)",
-      "iddaa·lab modeli (27 Ara 02.16)",
+      "Nesine bülteni (27 Ara 03.46)",
+      "iddaa·lab modeli (27 Ara 03.46)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Kadro: otomatik kontrol edilmedi"
@@ -1277,7 +1277,7 @@
      "mbs": 1,
      "p": "ÇŞ 1-2",
      "o": "1,08",
-     "pm": 77.4,
+     "pm": 77.5,
      "pl": 78.0,
      "pf": null,
      "px": null,
@@ -1293,7 +1293,7 @@
      ],
      "why": [
       "Seçim: maç berabere bitmezse tutar, aksi halde yatar.",
-      "Piyasa: Nesine oranı 1,08 → pay ayıklanınca %77,4.",
+      "Piyasa: Nesine oranı 1,08 → pay ayıklanınca %77,5.",
       "Son maçlarda bu seçim: Coventry 19/20 tutardı, Chelsea 17/20 tutardı.",
       "iddaa·lab modeli: beklenen gol 1,26 – 1,98, bu seçim %78,0.",
       "En olası skorlar (model): 1-1 (%10), 1-2 (%10), 0-1 (%8), 0-2 (%8).",
@@ -1310,11 +1310,11 @@
       "Dış görüş: Football Analytics %79,3, Avrupa piyasası %77,6.",
       "Risk: Seçimin yatma ihtimali %23.",
       "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
-      "Güven: (%77,4 piyasa + %78,0 model) / 2 → %77."
+      "Güven: (%77,5 piyasa + %78,0 model) / 2 → %77."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 02.16)",
-      "iddaa·lab modeli (27 Ara 02.16)",
+      "Nesine bülteni (27 Ara 03.46)",
+      "iddaa·lab modeli (27 Ara 03.46)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
       "Dış görüş: Football Analytics",
@@ -1441,7 +1441,7 @@
        "p": "ÇŞ 1-2",
        "anlam": "maç berabere bitmezse",
        "o": 1.08,
-       "pm": 77.4,
+       "pm": 77.5,
        "pl": 78.0,
        "pr": 77,
        "mbs": 1,
@@ -1478,7 +1478,7 @@
      "p": "ÇŞ 1-2",
      "o": "1,10",
      "pm": 76.1,
-     "pl": 75.7,
+     "pl": 75.6,
      "pf": null,
      "px": null,
      "xf": null,
@@ -1495,7 +1495,7 @@
       "Seçim: maç berabere bitmezse tutar, aksi halde yatar.",
       "Piyasa: Nesine oranı 1,10 → pay ayıklanınca %76,1.",
       "Son maçlarda bu seçim: Anderlecht 18/20 tutardı, St. Truidense 16/20 tutardı.",
-      "iddaa·lab modeli: beklenen gol 1,68 – 1,30, bu seçim %75,7.",
+      "iddaa·lab modeli: beklenen gol 1,67 – 1,30, bu seçim %75,6.",
       "En olası skorlar (model): 1-1 (%11), 2-1 (%9), 1-0 (%9), 1-2 (%7).",
       "Anderlecht son 5 maç: Standard Liege 2-0 (D) · Charleroi 3-0 (İ) · Hoffenheim 1-4 (İ) · Antwerp 1-0 (D) · OFI Crete 3-1 (D) → maç başı 2,0 attı, 1,0 yedi; 2,5 üst 3/5, KG var 2/5.",
       "St. Truidense son 5 maç: Kortrijk 5-1 (İ) · FC Lugano 0-2 (D) · KAA Gent 2-2 (D) · Ajax 2-0 (İ) · Charleroi 1-2 (D) → maç başı 2,0 attı, 1,4 yedi; 2,5 üst 3/5, KG var 3/5.",
@@ -1507,11 +1507,11 @@
       "Dış görüş: Avrupa piyasası %75,9.",
       "Risk: Seçimin yatma ihtimali %25.",
       "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
-      "Güven: (%76,1 piyasa + %75,7 model) / 2 → %75."
+      "Güven: (%76,1 piyasa + %75,6 model) / 2 → %75."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 02.16)",
-      "iddaa·lab modeli (27 Ara 02.16)",
+      "Nesine bülteni (27 Ara 03.46)",
+      "iddaa·lab modeli (27 Ara 03.46)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Dış görüş: Avrupa piyasası",
@@ -1625,7 +1625,7 @@
        "anlam": "maç berabere bitmezse",
        "o": 1.1,
        "pm": 76.1,
-       "pl": 75.7,
+       "pl": 75.6,
        "pr": 75,
        "mbs": 1,
        "dn": false
@@ -1642,7 +1642,7 @@
        "anlam": "deplasman kazanmazsa",
        "o": 1.11,
        "pm": 74.6,
-       "pl": 70.7,
+       "pl": 70.5,
        "pr": 72,
        "mbs": 1,
        "dn": false
@@ -1659,7 +1659,7 @@
    "id": "d27g1",
    "tur": "genel",
    "name": "Genel Kupon",
-   "odd": "16,59",
+   "odd": "16,65",
    "conf": 3.9,
    "status": "pending",
    "note": "Sürpriz kupon: 3 maç, yüksek oran, güven sınırı yok.",
@@ -1674,7 +1674,7 @@
      "p": "MS 2",
      "o": "3,28",
      "pm": 25.4,
-     "pl": 29.3,
+     "pl": 29.5,
      "pf": null,
      "px": null,
      "xf": null,
@@ -1697,7 +1697,7 @@
       "Seçim: deplasman kazanırsa tutar, aksi halde yatar.",
       "Piyasa: Nesine oranı 3,28 → pay ayıklanınca %25,4.",
       "Son maçlarda bu seçim: Anderlecht 6/20 tutardı, St. Truidense 8/20 tutardı.",
-      "iddaa·lab modeli: beklenen gol 1,68 – 1,30, bu seçim %29,3.",
+      "iddaa·lab modeli: beklenen gol 1,67 – 1,30, bu seçim %29,5.",
       "En olası skorlar (model): 1-1 (%11), 2-1 (%9), 1-0 (%9), 1-2 (%7).",
       "Anderlecht son 5 maç: Standard Liege 2-0 (D) · Charleroi 3-0 (İ) · Hoffenheim 1-4 (İ) · Antwerp 1-0 (D) · OFI Crete 3-1 (D) → maç başı 2,0 attı, 1,0 yedi; 2,5 üst 3/5, KG var 2/5.",
       "St. Truidense son 5 maç: Kortrijk 5-1 (İ) · FC Lugano 0-2 (D) · KAA Gent 2-2 (D) · Ajax 2-0 (İ) · Charleroi 1-2 (D) → maç başı 2,0 attı, 1,4 yedi; 2,5 üst 3/5, KG var 3/5.",
@@ -1709,11 +1709,11 @@
       "Dış görüş: Avrupa piyasası %24,6.",
       "Risk: Seçimin yatma ihtimali %73.",
       "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
-      "Güven: (%25,4 piyasa + %29,3 model) / 2 → %27."
+      "Güven: (%25,4 piyasa + %29,5 model) / 2 → %27."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 02.16)",
-      "iddaa·lab modeli (27 Ara 02.16)",
+      "Nesine bülteni (27 Ara 03.46)",
+      "iddaa·lab modeli (27 Ara 03.46)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Dış görüş: Avrupa piyasası",
@@ -1827,7 +1827,7 @@
        "anlam": "deplasman kazanırsa",
        "o": 3.28,
        "pm": 25.4,
-       "pl": 29.3,
+       "pl": 29.5,
        "pr": 27,
        "mbs": 1,
        "dn": false
@@ -1844,7 +1844,7 @@
        "anlam": "ev sahibi kazanırsa",
        "o": 1.64,
        "pm": 50.8,
-       "pl": 46.3,
+       "pl": 46.2,
        "pr": 48,
        "mbs": 1,
        "dn": false
@@ -1861,7 +1861,7 @@
        "anlam": "St. Truidense en az 2 gol atarsa",
        "o": 2.21,
        "pm": 37.7,
-       "pl": 37.4,
+       "pl": 37.5,
        "pr": 37,
        "mbs": 1,
        "dn": false
@@ -1957,8 +1957,8 @@
      "t": "17:00",
      "mbs": 1,
      "p": "Ev 1,5 Üst",
-     "o": "2,62",
-     "pm": 31.8,
+     "o": "2,63",
+     "pm": 31.7,
      "pl": 35.8,
      "pf": null,
      "px": null,
@@ -1970,7 +1970,7 @@
      "res": "pending",
      "score": "",
      "alt": [
-      "MS 1 4,12 (%21)",
+      "MS 1 4,14 (%21)",
       "3,5 Üst 2,10 (%40)",
       "4,5 Üst 3,74 (%22)",
       "İY 1,5 Üst 2,00 (%42)",
@@ -1996,7 +1996,7 @@
      ],
      "why": [
       "Seçim: Coventry en az 2 gol atarsa tutar, aksi halde yatar.",
-      "Piyasa: Nesine oranı 2,62 → pay ayıklanınca %31,8.",
+      "Piyasa: Nesine oranı 2,63 → pay ayıklanınca %31,7.",
       "Son maçlarda bu seçim: Coventry 7/20 tutardı, Chelsea 11/20 tutardı.",
       "iddaa·lab modeli: beklenen gol 1,26 – 1,98, bu seçim %35,8.",
       "En olası skorlar (model): 1-1 (%10), 1-2 (%10), 0-1 (%8), 0-2 (%8).",
@@ -2009,15 +2009,15 @@
       "Sarı kart istatistiği: Coventry maç başı genelde 1,2 gördü / 1,4 rakip (son 5), iç sahada 1,0 gördü / 1,8 rakip (son 5); Chelsea maç başı genelde 2,8 gördü / 3,2 rakip (son 5), dış sahada 3,0 gördü / 2,8 rakip (son 5).",
       "Sarı kart birleşik: beklenen toplam 4,3 (2,0 + 2,2) → 3,5 üst %62, 4,5 üst %43.",
       "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %42,2.",
-      "Dış piyasa: Avrupa bahis şirketlerinin ortalama oranı 2,89, Nesine 2,62.",
+      "Dış piyasa: Avrupa bahis şirketlerinin ortalama oranı 2,89, Nesine 2,63.",
       "Dış görüş: Football Analytics %50,6, Avrupa piyasası %32,4.",
       "Risk: Seçimin yatma ihtimali %67.",
       "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
-      "Güven: (%31,8 piyasa + %35,8 model) / 2 → %33."
+      "Güven: (%31,7 piyasa + %35,8 model) / 2 → %33."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 02.16)",
-      "iddaa·lab modeli (27 Ara 02.16)",
+      "Nesine bülteni (27 Ara 03.46)",
+      "iddaa·lab modeli (27 Ara 03.46)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
       "Dış görüş: Football Analytics",
@@ -2143,15 +2143,15 @@
        "pa": 42.2,
        "p": "Ev 1,5 Üst",
        "anlam": "Coventry en az 2 gol atarsa",
-       "o": 2.62,
-       "pm": 31.8,
+       "o": 2.63,
+       "pm": 31.7,
        "pl": 35.8,
        "pr": 33,
        "mbs": 1,
        "dn": false
       },
       {
-       "vt": 31.8,
+       "vt": 31.7,
        "xo": "4,72",
        "xf": null,
        "dis": {
@@ -2161,8 +2161,8 @@
        "pa": 33.2,
        "p": "MS 1",
        "anlam": "ev sahibi kazanırsa",
-       "o": 4.12,
-       "pm": 20.3,
+       "o": 4.14,
+       "pm": 20.1,
        "pl": 23.4,
        "pr": 21,
        "mbs": 1,
@@ -2199,7 +2199,7 @@
        "anlam": "maçta en az 5 gol olursa",
        "o": 3.74,
        "pm": 22.2,
-       "pl": 22.7,
+       "pl": 22.6,
        "pr": 22,
        "mbs": 1,
        "dn": false
@@ -2537,7 +2537,7 @@
      "score": "",
      "alt": [
       "KG Var 1,64 (%50)",
-      "Ev 1,5 Üst 3,85 (%21)",
+      "Ev 1,5 Üst 3,84 (%21)",
       "Ev Korner 3,5 Üst 1,62 (%49)",
       "Korner 10,5 Üst 1,90 (%41)",
       "İY Korner 4,5 Üst 1,61 (%48)",
@@ -2576,8 +2576,8 @@
       "Güven: yaklaşık %44, yalnızca Nesine oranından."
      ],
      "src": [
-      "Nesine bülteni (27 Ara 02.16)",
-      "iddaa·lab modeli (27 Ara 02.16)",
+      "Nesine bülteni (27 Ara 03.46)",
+      "iddaa·lab modeli (27 Ara 03.46)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
       "Kadro: otomatik kontrol edilmedi"
@@ -2734,7 +2734,7 @@
        "pa": 32.3,
        "p": "Ev 1,5 Üst",
        "anlam": "Crystal Palace en az 2 gol atarsa",
-       "o": 3.85,
+       "o": 3.84,
        "pm": 21.6,
        "pl": 22.1,
        "pr": 21,
@@ -3074,8 +3074,8 @@
     "Güven: %73,4 piyasa − 1 puan (model yok) → %72."
    ],
    "src": [
-    "Nesine bülteni (27 Ara 02.16)",
-    "iddaa·lab modeli (27 Ara 02.16)",
+    "Nesine bülteni (27 Ara 03.46)",
+    "iddaa·lab modeli (27 Ara 03.46)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner ve kart: arşivde yeterli maç yok",
     "Kadro: otomatik kontrol edilmedi"
@@ -3226,7 +3226,7 @@
     "Seçim: maç berabere bitmezse tutar, aksi halde yatar.",
     "Piyasa: Nesine bu seçime oran vermiyor. Avrupa bahis şirketlerinin ortalama oranı 1,12 → pay ayıklanınca %82,3.",
     "Son maçlarda bu seçim: KRC Genk 16/20 tutardı, Lommel SK 14/20 tutardı.",
-    "iddaa·lab modeli: beklenen gol 1,88 – 1,01, bu seçim %77,4.",
+    "iddaa·lab modeli: beklenen gol 1,87 – 1,02, bu seçim %77,4.",
     "En olası skorlar (model): 1-1 (%11), 1-0 (%10), 2-1 (%10), 2-0 (%10).",
     "KRC Genk son 5 maç: Charleroi 3-2 (D) · O.H. Leuven 0-2 (İ) · Beerschot 4-0 (D) · St. Truidense 3-3 (D) · RAAL La Louviere 3-0 (İ) → maç başı 2,6 attı, 1,4 yedi; 2,5 üst 4/5, KG var 2/5.",
     "Lommel SK son 5 maç: RAAL La Louviere 3-3 (İ) · Kortrijk 1-1 (D) · Zulte Waregem 0-1 (İ) · Standard Liege 1-2 (İ) · Antwerp 2-2 (D) → maç başı 1,4 attı, 1,8 yedi; 2,5 üst 3/5, KG var 4/5.",
@@ -3239,8 +3239,8 @@
     "Güven: (%82,3 piyasa + %77,4 model) / 2, geçmiş maçlar ve dış görüşler daha düşük olduğu için aşağı çekildi → %79."
    ],
    "src": [
-    "Nesine bülteni (27 Ara 02.16)",
-    "iddaa·lab modeli (27 Ara 02.16)",
+    "Nesine bülteni (27 Ara 03.46)",
+    "iddaa·lab modeli (27 Ara 03.46)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner ve kart: arşivde yeterli maç yok",
     "Dış görüş: Avrupa piyasası",
@@ -3371,7 +3371,7 @@
      "anlam": "deplasman kazanmazsa",
      "o": 1.066,
      "pm": 86.8,
-     "pl": 80.7,
+     "pl": 80.6,
      "pr": 81,
      "mbs": 1,
      "dn": true
@@ -3392,7 +3392,7 @@
    "p": "3,5 Üst",
    "o": "2,59",
    "pm": 32.2,
-   "pl": 33.9,
+   "pl": 34.0,
    "pf": null,
    "px": null,
    "xf": "3,19",
@@ -3416,7 +3416,7 @@
     "Seçim: maçta en az 4 gol olursa tutar, aksi halde yatar.",
     "Piyasa: Nesine oranı 2,59 → pay ayıklanınca %32,2.",
     "Son maçlarda bu seçim: Mechelen 10/20 tutardı, Zulte Waregem 10/20 tutardı.",
-    "iddaa·lab modeli: beklenen gol 1,42 – 1,52, bu seçim %33,9.",
+    "iddaa·lab modeli: beklenen gol 1,42 – 1,52, bu seçim %34,0.",
     "En olası skorlar (model): 1-1 (%11), 1-2 (%9), 2-1 (%8), 0-1 (%8).",
     "Mechelen son 5 maç: SK Beveren 1-1 (D) · Union Saint Gilloise 0-4 (İ) · Rochefort 0-1 (D) · Cercle Brugge 1-3 (D) · Club Brugge 1-5 (İ) → maç başı 0,6 attı, 2,8 yedi; 2,5 üst 3/5, KG var 3/5.",
     "Zulte Waregem son 5 maç: Cercle Brugge 3-3 (D) · Standard Liege 4-2 (İ) · Cercle Brugge 3-0 (İ) · Lommel SK 1-0 (D) · Antwerp 2-2 (İ) → maç başı 2,6 attı, 1,4 yedi; 2,5 üst 4/5, KG var 3/5.",
@@ -3427,11 +3427,11 @@
     "Dış görüş: Avrupa piyasası %31,4.",
     "Risk: Seçimin yatma ihtimali %67.",
     "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
-    "Güven: (%32,2 piyasa + %33,9 model) / 2 → %33."
+    "Güven: (%32,2 piyasa + %34,0 model) / 2 → %33."
    ],
    "src": [
-    "Nesine bülteni (27 Ara 02.16)",
-    "iddaa·lab modeli (27 Ara 02.16)",
+    "Nesine bülteni (27 Ara 03.46)",
+    "iddaa·lab modeli (27 Ara 03.46)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner ve kart: arşivde yeterli maç yok",
     "Dış görüş: Avrupa piyasası",
@@ -3545,7 +3545,7 @@
      "anlam": "maçta en az 4 gol olursa",
      "o": 2.59,
      "pm": 32.2,
-     "pl": 33.9,
+     "pl": 34.0,
      "pr": 33,
      "mbs": 1,
      "dn": false
@@ -3562,7 +3562,7 @@
      "anlam": "deplasman kazanırsa",
      "o": 2.04,
      "pm": 40.8,
-     "pl": 39.7,
+     "pl": 39.8,
      "pr": 40,
      "mbs": 1,
      "dn": false
@@ -3579,7 +3579,7 @@
      "anlam": "ev sahibi kazanırsa",
      "o": 2.59,
      "pm": 32.1,
-     "pl": 35.3,
+     "pl": 35.2,
      "pr": 32,
      "mbs": 1,
      "dn": false
@@ -3596,7 +3596,7 @@
      "anlam": "ilk yarıda en az 2 gol olursa",
      "o": 2.32,
      "pm": 35.9,
-     "pl": 38.1,
+     "pl": 38.2,
      "pr": 37,
      "mbs": 1,
      "dn": false
@@ -3613,7 +3613,7 @@
      "anlam": "Zulte Waregem en az 2 gol atarsa",
      "o": 1.87,
      "pm": 44.5,
-     "pl": 44.8,
+     "pl": 44.9,
      "pr": 44,
      "mbs": 1,
      "dn": false
@@ -3630,7 +3630,7 @@
      "anlam": "maçta en az 3 gol olursa",
      "o": 1.57,
      "pm": 53.1,
-     "pl": 57.5,
+     "pl": 57.6,
      "pr": 55,
      "mbs": 1,
      "dn": false
@@ -3695,7 +3695,7 @@
    "p": "Dep 1,5 Üst",
    "o": "3,06",
    "pm": 27.1,
-   "pl": 26.9,
+   "pl": 27.0,
    "pf": null,
    "px": null,
    "xf": "3,48",
@@ -3715,7 +3715,7 @@
     "Seçim: Lommel SK en az 2 gol atarsa tutar, aksi halde yatar.",
     "Piyasa: Nesine oranı 3,06 → pay ayıklanınca %27,1.",
     "Son maçlarda bu seçim: KRC Genk 8/20 tutardı, Lommel SK 8/20 tutardı.",
-    "iddaa·lab modeli: beklenen gol 1,88 – 1,01, bu seçim %26,9.",
+    "iddaa·lab modeli: beklenen gol 1,87 – 1,02, bu seçim %27,0.",
     "En olası skorlar (model): 1-1 (%11), 1-0 (%10), 2-1 (%10), 2-0 (%10).",
     "KRC Genk son 5 maç: Charleroi 3-2 (D) · O.H. Leuven 0-2 (İ) · Beerschot 4-0 (D) · St. Truidense 3-3 (D) · RAAL La Louviere 3-0 (İ) → maç başı 2,6 attı, 1,4 yedi; 2,5 üst 4/5, KG var 2/5.",
     "Lommel SK son 5 maç: RAAL La Louviere 3-3 (İ) · Kortrijk 1-1 (D) · Zulte Waregem 0-1 (İ) · Standard Liege 1-2 (İ) · Antwerp 2-2 (D) → maç başı 1,4 attı, 1,8 yedi; 2,5 üst 3/5, KG var 4/5.",
@@ -3725,11 +3725,11 @@
     "Dış görüş: Avrupa piyasası %28,7.",
     "Risk: Seçimin yatma ihtimali %73.",
     "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
-    "Güven: (%27,1 piyasa + %26,9 model) / 2 → %27."
+    "Güven: (%27,1 piyasa + %27,0 model) / 2 → %27."
    ],
    "src": [
-    "Nesine bülteni (27 Ara 02.16)",
-    "iddaa·lab modeli (27 Ara 02.16)",
+    "Nesine bülteni (27 Ara 03.46)",
+    "iddaa·lab modeli (27 Ara 03.46)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner ve kart: arşivde yeterli maç yok",
     "Dış görüş: Avrupa piyasası",
@@ -3843,7 +3843,7 @@
      "anlam": "Lommel SK en az 2 gol atarsa",
      "o": 3.06,
      "pm": 27.1,
-     "pl": 26.9,
+     "pl": 27.0,
      "pr": 27,
      "mbs": 1,
      "dn": false
@@ -3923,8 +3923,8 @@
    "t": "19:30",
    "mbs": 1,
    "p": "MS 2",
-   "o": "2,86",
-   "pm": 29.1,
+   "o": "2,95",
+   "pm": 28.2,
    "pl": 28.8,
    "pf": null,
    "px": null,
@@ -3932,12 +3932,12 @@
    "xo": "3,35",
    "dn": false,
    "pr": 28,
-   "vt": 38.0,
+   "vt": 37.7,
    "res": "pending",
    "score": "",
    "alt": [
-    "MS 1 1,84 (%43)",
-    "Dep 1,5 Üst 2,08 (%37)",
+    "MS 1 1,79 (%43)",
+    "Dep 1,5 Üst 2,11 (%37)",
     "İY 1,5 Üst 2,03 (%39)",
     "3,5 Üst 2,14 (%35)",
     "İY Korner 4,5 Üst 1,65 (%47)",
@@ -3962,7 +3962,7 @@
    ],
    "why": [
     "Seçim: deplasman kazanırsa tutar, aksi halde yatar.",
-    "Piyasa: Nesine oranı 2,86 → pay ayıklanınca %29,1.",
+    "Piyasa: Nesine oranı 2,95 → pay ayıklanınca %28,2.",
     "Son maçlarda bu seçim: Man. Utd 11/20 tutardı, Nottingham F. 6/20 tutardı.",
     "iddaa·lab modeli: beklenen gol 1,63 – 1,25, bu seçim %28,8.",
     "En olası skorlar (model): 1-1 (%11), 2-1 (%9), 1-0 (%9), 2-0 (%7).",
@@ -3976,15 +3976,15 @@
     "Sarı kart birleşik: beklenen toplam 4,2 (2,3 + 1,9) → 3,5 üst %60, 4,5 üst %41.",
     "Aralarındaki son 4 maç istatistiği: Man. Utd 3-2 Nottingham F. · Nottingham F. 2-2 Man. Utd · Nottingham F. 1-0 Man. Utd · Man. Utd 2-3 Nottingham F.; 2,5 üst 3/4.",
     "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %38,9.",
-    "Dış piyasa: Avrupa bahis şirketlerinin ortalama oranı 3,35, Nesine 2,86.",
+    "Dış piyasa: Avrupa bahis şirketlerinin ortalama oranı 3,35, Nesine 2,95.",
     "Dış görüş: Football Analytics %28,5, Avrupa piyasası %28,4.",
     "Risk: Seçimin yatma ihtimali %72.",
     "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
-    "Güven: (%29,1 piyasa + %28,8 model) / 2 → %28."
+    "Güven: (%28,2 piyasa + %28,8 model) / 2 → %28."
    ],
    "src": [
-    "Nesine bülteni (27 Ara 02.16)",
-    "iddaa·lab modeli (27 Ara 02.16)",
+    "Nesine bülteni (27 Ara 03.46)",
+    "iddaa·lab modeli (27 Ara 03.46)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
     "Dış görüş: Football Analytics",
@@ -4100,7 +4100,7 @@
    "_eksik": null,
    "_s": [
     {
-     "vt": 38.0,
+     "vt": 37.7,
      "xo": "3,35",
      "xf": null,
      "dis": {
@@ -4110,15 +4110,15 @@
      "pa": 38.9,
      "p": "MS 2",
      "anlam": "deplasman kazanırsa",
-     "o": 2.86,
-     "pm": 29.1,
+     "o": 2.95,
+     "pm": 28.2,
      "pl": 28.8,
      "pr": 28,
      "mbs": 1,
      "dn": false
     },
     {
-     "vt": 33.4,
+     "vt": 33.8,
      "xo": "2,06",
      "xf": null,
      "dis": {
@@ -4128,15 +4128,15 @@
      "pa": 36.7,
      "p": "MS 1",
      "anlam": "ev sahibi kazanırsa",
-     "o": 1.84,
-     "pm": 45.3,
+     "o": 1.79,
+     "pm": 46.5,
      "pl": 46.4,
      "pr": 43,
      "mbs": 1,
      "dn": false
     },
     {
-     "vt": 48.4,
+     "vt": 48.1,
      "xo": "2,35",
      "xf": null,
      "dis": {
@@ -4146,9 +4146,9 @@
      "pa": 44.9,
      "p": "Dep 1,5 Üst",
      "anlam": "Nottingham F. en az 2 gol atarsa",
-     "o": 2.08,
-     "pm": 40.1,
-     "pl": 35.5,
+     "o": 2.11,
+     "pm": 39.4,
+     "pl": 35.4,
      "pr": 37,
      "mbs": 1,
      "dn": false
@@ -4166,7 +4166,7 @@
      "anlam": "ilk yarıda en az 2 gol olursa",
      "o": 2.03,
      "pm": 41.0,
-     "pl": 37.2,
+     "pl": 37.1,
      "pr": 39,
      "mbs": 1,
      "dn": false
@@ -4184,7 +4184,7 @@
      "anlam": "maçta en az 4 gol olursa",
      "o": 2.14,
      "pm": 38.9,
-     "pl": 32.6,
+     "pl": 32.5,
      "pr": 35,
      "mbs": 1,
      "dn": false
@@ -4495,7 +4495,7 @@
    "p": "MS 2",
    "o": "3,64",
    "pm": 22.8,
-   "pl": 22.6,
+   "pl": 22.7,
    "pf": null,
    "px": null,
    "xf": null,
@@ -4507,9 +4507,9 @@
    "score": "",
    "alt": [
     "MS 1 1,65 (%48)",
-    "KG Var 1,68 (%46)",
-    "Ev 1,5 Üst 1,79 (%42)",
-    "2,5 Üst 1,80 (%42)",
+    "KG Var 1,71 (%46)",
+    "Ev 1,5 Üst 1,82 (%42)",
+    "2,5 Üst 1,83 (%41)",
     "Ev Korner 5,5 Üst 1,83 (%43)",
     "İY Korner 4,5 Üst 1,81 (%43)",
     "İY Korner 5,5 Üst 2,67 (%29)",
@@ -4532,7 +4532,7 @@
     "Seçim: deplasman kazanırsa tutar, aksi halde yatar.",
     "Piyasa: Nesine oranı 3,64 → pay ayıklanınca %22,8.",
     "Son maçlarda bu seçim: Santa Clara 5/20 tutardı, Estrela 6/20 tutardı.",
-    "iddaa·lab modeli: beklenen gol 1,36 – 0,84, bu seçim %22,6.",
+    "iddaa·lab modeli: beklenen gol 1,36 – 0,84, bu seçim %22,7.",
     "En olası skorlar (model): 1-0 (%15), 1-1 (%13), 0-0 (%11), 2-0 (%10).",
     "Santa Clara son 5 maç: Vitoria de Guimaraes 1-1 (İ) · Estoril-Praia 0-2 (D) · FC Porto 2-2 (İ) · Moreirense FC 2-0 (D) · Gil Vicente 1-2 (İ) → maç başı 1,2 attı, 1,4 yedi; 2,5 üst 2/5, KG var 3/5.",
     "Estrela son 5 maç: Maritimo 1-1 (İ) · Porto 2-3 (D) · Gil Vicente 1-0 (İ) · Vitoria de Guimaraes 1-1 (D) · Portimonense 1-0 (İ) → maç başı 1,2 attı, 1,0 yedi; 2,5 üst 1/5, KG var 3/5.",
@@ -4544,11 +4544,11 @@
     "Dış görüş: Football Analytics %22,1, Avrupa piyasası %23,2.",
     "Risk: Seçimin yatma ihtimali %78.",
     "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
-    "Güven: (%22,8 piyasa + %22,6 model) / 2 → %22."
+    "Güven: (%22,8 piyasa + %22,7 model) / 2 → %22."
    ],
    "src": [
-    "Nesine bülteni (27 Ara 02.16)",
-    "iddaa·lab modeli (27 Ara 02.16)",
+    "Nesine bülteni (27 Ara 03.46)",
+    "iddaa·lab modeli (27 Ara 03.46)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner ve kart: arşivde yeterli maç yok",
     "Dış görüş: Football Analytics",
@@ -4664,7 +4664,7 @@
      "anlam": "deplasman kazanırsa",
      "o": 3.64,
      "pm": 22.8,
-     "pl": 22.6,
+     "pl": 22.7,
      "pr": 22,
      "mbs": 1,
      "dn": false
@@ -4688,7 +4688,7 @@
      "dn": false
     },
     {
-     "vt": 56.5,
+     "vt": 56.2,
      "xo": null,
      "xf": "2,04",
      "dis": {
@@ -4698,15 +4698,15 @@
      "pa": 53.7,
      "p": "KG Var",
      "anlam": "iki takım da gol atarsa",
-     "o": 1.68,
-     "pm": 49.5,
-     "pl": 43.4,
+     "o": 1.71,
+     "pm": 48.6,
+     "pl": 43.5,
      "pr": 46,
      "mbs": 1,
      "dn": false
     },
     {
-     "vt": 50.5,
+     "vt": 50.2,
      "xo": null,
      "xf": "2,18",
      "dis": {
@@ -4716,15 +4716,15 @@
      "pa": 43.5,
      "p": "Ev 1,5 Üst",
      "anlam": "Santa Clara en az 2 gol atarsa",
-     "o": 1.79,
-     "pm": 46.4,
+     "o": 1.82,
+     "pm": 45.7,
      "pl": 39.3,
      "pr": 42,
      "mbs": 1,
      "dn": false
     },
     {
-     "vt": 48.8,
+     "vt": 48.5,
      "xo": "2,00",
      "xf": null,
      "dis": {
@@ -4734,10 +4734,10 @@
      "pa": 49.9,
      "p": "2,5 Üst",
      "anlam": "maçta en az 3 gol olursa",
-     "o": 1.8,
-     "pm": 46.3,
+     "o": 1.83,
+     "pm": 45.5,
      "pl": 38.3,
-     "pr": 42,
+     "pr": 41,
      "mbs": 1,
      "dn": false
     },
@@ -5009,8 +5009,8 @@
    "t": "15:00",
    "mbs": 2,
    "p": "Dep 1,5 Üst",
-   "o": "2,98",
-   "pm": 28.0,
+   "o": "3,03",
+   "pm": 27.5,
    "pl": 24.8,
    "pf": null,
    "px": null,
@@ -5018,16 +5018,16 @@
    "xo": "3,16",
    "dn": false,
    "pr": 26,
-   "vt": 37.7,
+   "vt": 37.5,
    "res": "pending",
    "score": "",
    "alt": [
-    "İY 1,5 Üst 2,06 (%37)",
-    "4,5 Üst 3,99 (%17)"
+    "İY 1,5 Üst 2,05 (%37)",
+    "4,5 Üst 3,98 (%17)"
    ],
    "why": [
     "Seçim: Hibernian en az 2 gol atarsa tutar, aksi halde yatar.",
-    "Piyasa: Nesine oranı 2,98 → pay ayıklanınca %28,0.",
+    "Piyasa: Nesine oranı 3,03 → pay ayıklanınca %27,5.",
     "Son maçlarda bu seçim: Hearts 9/20 tutardı, Hibernian 8/20 tutardı.",
     "iddaa·lab modeli: beklenen gol 1,74 – 0,95, bu seçim %24,8.",
     "En olası skorlar (model): 1-0 (%12), 1-1 (%11), 2-0 (%10), 2-1 (%10).",
@@ -5041,15 +5041,15 @@
     "Sarı kart birleşik: beklenen toplam 4,8 (1,9 + 2,8) → 3,5 üst %70, 4,5 üst %51.",
     "Aralarındaki son 5 maç istatistiği: Hearts 1-2 Hibernian · Hibernian 1-3 Hearts · Hibernian 1-2 Hearts · Hearts 1-0 Hibernian · Hibernian 3-2 Hearts; 2,5 üst 4/5.",
     "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %38,0.",
-    "Dış piyasa: Avrupa bahis şirketlerinin ortalama oranı 3,16, Nesine 2,98.",
+    "Dış piyasa: Avrupa bahis şirketlerinin ortalama oranı 3,16, Nesine 3,03.",
     "Dış görüş: Avrupa piyasası %29,4.",
     "Risk: Seçimin yatma ihtimali %74.",
     "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
-    "Güven: (%28,0 piyasa + %24,8 model) / 2 → %26."
+    "Güven: (%27,5 piyasa + %24,8 model) / 2 → %26."
    ],
    "src": [
-    "Nesine bülteni (27 Ara 02.16)",
-    "iddaa·lab modeli (27 Ara 02.16)",
+    "Nesine bülteni (27 Ara 03.46)",
+    "iddaa·lab modeli (27 Ara 03.46)",
     "iddaa.com takım geçmişi (son 20 maç)",
     "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
     "Dış görüş: Avrupa piyasası",
@@ -5164,7 +5164,7 @@
    "_eksik": null,
    "_s": [
     {
-     "vt": 37.7,
+     "vt": 37.5,
      "xo": "3,16",
      "xf": null,
      "dis": {
@@ -5173,15 +5173,15 @@
      "pa": 38.0,
      "p": "Dep 1,5 Üst",
      "anlam": "Hibernian en az 2 gol atarsa",
-     "o": 2.98,
-     "pm": 28.0,
+     "o": 3.03,
+     "pm": 27.5,
      "pl": 24.8,
      "pr": 26,
      "mbs": 2,
      "dn": false
     },
     {
-     "vt": 50.2,
+     "vt": 50.3,
      "xo": "2,26",
      "xf": null,
      "dis": {
@@ -5190,15 +5190,15 @@
      "pa": 39.7,
      "p": "İY 1,5 Üst",
      "anlam": "ilk yarıda en az 2 gol olursa",
-     "o": 2.06,
-     "pm": 40.5,
+     "o": 2.05,
+     "pm": 40.8,
      "pl": 34.2,
      "pr": 37,
      "mbs": 2,
      "dn": false
     },
     {
-     "vt": 21.9,
+     "vt": 22.0,
      "xo": "4,29",
      "xf": null,
      "dis": {
@@ -5207,8 +5207,8 @@
      "pa": 19.2,
      "p": "4,5 Üst",
      "anlam": "maçta en az 5 gol olursa",
-     "o": 3.99,
-     "pm": 20.8,
+     "o": 3.98,
+     "pm": 20.9,
      "pl": 13.6,
      "pr": 17,
      "mbs": 2,
@@ -5288,7 +5288,7 @@
     "Avrupa piyasası"
    ],
    "bek": [
-    1.68,
+    1.67,
     1.3
    ],
    "t": "15:30",
@@ -5379,8 +5379,8 @@
     "Avrupa piyasası"
    ],
    "bek": [
-    1.88,
-    1.01
+    1.87,
+    1.02
    ],
    "t": "18:00",
    "m": "KRC Genk – Lommel SK",
@@ -5501,7 +5501,7 @@
    ],
    "bek": [
     1.55,
-    1.25
+    1.26
    ],
    "t": "20:30",
    "m": "KAA Gent – Antwerp",
@@ -5618,10 +5618,11 @@
  "tarama": {
   "futbol": 9,
   "bulten": 86,
-  "basket": 58,
+  "basket": 57,
   "gecmis": 9,
   "model": 9,
   "dis": {
+   "BSD": 0,
    "API-Football": 0,
    "Football Analytics": 4,
    "Avrupa piyasası": 16,
