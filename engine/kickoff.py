@@ -40,8 +40,9 @@ def eksik(cek, fut, gun, bekle=2.1):
         for k, z in (("HN", "home"), ("AN", "away")) if m else ():
             time.sleep(bekle); d = al(cek, f"/injuries?team={m[z]['id']}&season={m['league']['season']}")
             if d is None: return None
-            F = [str((x.get("fixture") or {}).get("date") or "tarihsiz")[:10] for x in d]
-            print(f"kickoff {e[k]}: {len(d)} kayıt, bu maça bağlı {len(oyuncular(d, m['id']))}, son maç tarihleri {sorted(set(F))[-3:]}, alanlar {sorted(d[0]) if d else []} / {sorted(d[0].get('fixture') or {}) if d else []}")
+            I = [x["injury"] if isinstance(x.get("injury"), dict) else {} for x in d]; T = {str((x.get("team") or {}).get("id")) for x in d}
+            Z = sorted({v[:10] for q in (*I, *d) for v in q.values() if isinstance(v, str) and v[:2] == "20" and v[4:5] == "-"})
+            print(f"kickoff {e[k]}: {len(d)} kayıt, {len(T)} ayrı takım (istenen {'var' if m[z]['id'] in T else 'yok'}), {len({(x.get('player') or {}).get('id') for x in d})} oyuncu, tarihler {Z[:2]}..{Z[-3:]}, injury {json.dumps(d[0].get('injury'))[:200] if d else ''}")
             if (y := oyuncular(d, m["id"])): R[e[k]] = y      # boş liste "eksik yok" demek değildir, yazılmaz
         if R: O[str(e["C"])] = {"eksik": R}
     return O
