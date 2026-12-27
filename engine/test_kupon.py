@@ -63,6 +63,13 @@ t0 = dt.datetime(2026, 12, 27, 10, tzinfo=K.TSI); ev = lambda o: dict(e, C=9, GT
 H = hareket.isle([ev(1.25)], t0, {}); H = hareket.isle([ev(1.25)], t0, H); H = hareket.isle([ev(1.12)], t0, H)
 esit([(x["p"], x["ilk"], x["son"], x["dus"]) for x in H["dusen"]] + [len(H["mac"]["9"]["o"]["1,5 Üst"])], [("1,5 Üst", 1.25, 1.12, 10.4), 2], "oran takibi")
 esit(hareket.isle([], t0, H)["izlenen"], 0, "başlayan maç düşer")
+import kickoff
+_f = [dict(C=5, HN="Coventry", AN="Chelsea", _t=t0)]; _k = dict(id="fx1", date="2026-12-27T07:00:00.000Z", home=dict(id="t1", name="Coventry City"), away=dict(id="t2", name="Chelsea FC"), league=dict(season=2026))
+_i = lambda f: dict(player=dict(name="Ali"), fixture=dict(id=f), reason="Diz"); _c = lambda ad, u, h=None: json.dumps({"data": [_k] if "/fixtures" in u else [_i("fx1"), _i("fx0")] if "team=t1" in u else [_i("fx0")]}).encode()
+os.environ["KICKOFF_KEY"] = "x"; esit([kickoff.eksik(_c, _f, None, 0), kickoff.eksik(lambda *a: None, _f, None, 0)], [{"5": {"eksik": {"Coventry": ["Ali (Diz)"]}}}, None], "KickoffAPI: yalnızca bu maçın eksiği")
+_d = {}; _kk = []; _hepsi = K.dis.KAYNAK; K.dis.KAYNAK = {"bsd": ("BSD", lambda *a: {}), "kickoff": ("KickoffAPI", lambda *a: 1 / 0)}
+for _ in 1, 2: K.dis.topla([dict(_f[0], GT=1)], "2026-12-27", _c, lambda k, **v: _kk.append((k, v["durum"])), lambda y, v: _d or v, lambda y, D: _d.update(D), "")
+esit(_kk, [("bsd", "HTTP 200"), ("kickoff", "yedek")], "KickoffAPI: BSD gelince yalnızca bir kez yoklanır"); K.dis.KAYNAK = _hepsi; del os.environ["KICKOFF_KEY"]
 import csv, tempfile, nba
 with tempfile.TemporaryDirectory() as td:
     t1 = t0 + dt.timedelta(hours=5); kn = [hareket.arsivle(t0, H, td), hareket.arsivle(t1, H, td), hareket.arsivle(t1, H, td)]

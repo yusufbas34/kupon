@@ -168,9 +168,9 @@
  {
   "ad": "KickoffAPI",
   "adres": "https://kickoffapi.com/pricing.html",
-  "ne": "Fikstür, canlı skor, puan durumu; 1.245 lig",
-  "durum": "anahtar gerekiyor",
-  "neden": "Ücretsiz plan günde 100 istek, xG ve tahmin ücretli. BSD varken eksik kalıyor; yalnızca yedek."
+  "ne": "Sakat ve cezalı oyuncular, fikstür, kadro",
+  "durum": "kullanılıyor",
+  "neden": "Ücretsiz plan günde 100 istek. BSD ve API-Football ikisi de gelmezse yedek sakat listesi"
  },
  {
   "ad": "Fantasy Premier League",

@@ -15,6 +15,7 @@ GitHub Actions veriyi toplar, kuralları uygular ve taslağı hazırlar; bu kıs
 | `data/arsiv/sezon-2627.csv` | Bu sezonun maçları (`engine/sezon.py`): iddaa.com geçmişi, Sportmonks (korner, ilk yarı korneri), OpenLigaDB. `adlar.json` takım adı eşleşmeleri, sonuçlardan öğrenilir |
 | `data/auto/hareket.json` | Seçili liglerdeki bütün gelecek maçların ilk ve son oranı, %7 ve üstü düşenler (`engine/hareket.py`). GitHub zamanlaması günde 4-5 kez çalıştığı için asıl turu maç nöbetçisi yapar: yarım saatte bir ve maçlardan 8 dakika önce |
 | `data/arsiv/kapanis-*.csv` | Başlayan her maçın bütün pazarlarında ilk ve son oran; `dk` son bakışın maçtan kaç dakika önce olduğu. Kapanışa yakın saymak için `dk` ≤ 45 süz |
+| `engine/kickoff.py` | KickoffAPI, yedek sakat listesi (`KICKOFF_KEY`): BSD ve API-Football ikisi de gelmediyse çalışır, yoksa günde bir kez yoklanır. Ücretsiz plan şartı: "Powered by KickoffAPI" bağlantısı sitede kalmalı |
 | `data/auto/nba.json` | NBA eksik oyuncu listesi (`engine/nba.py`, `RSA_KEY`; ayda 125 istek, yalnızca kuponda NBA varken) |
 | `data/kaynak_listesi.json` | Yusuf'un verdiği bütün siteler, durumu ve nedeni. Sayfada yalnızca `ihtiyac` alanı olanlar görünür; ötekiler ajanlar yeniden denemesin diye burada durur. `deneme` adresi olanlar her sabah yoklanır (`data/auto/deneme.json`). Yeni site önerilirse buraya eklenir |
 | `data/auto/kaynaklar.json` | Kaynakların durumu (`kaynaklar.html` gösterir) |
