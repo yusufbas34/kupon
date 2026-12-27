@@ -2,7 +2,7 @@
  "date": "2026-12-28",
  "puan": {},
  "disOran": {},
- "oddsAt": "28 Ara 01.45 (Nesine)",
+ "oddsAt": "28 Ara 01.49 (Nesine)",
  "note": "En güvenilir kupon %54,0; art arda 5 basamak ≈ %4,6. Şu türlerde 2 kupon çıkmadı, uyan maç az: 1,5 Üst, Korner, Maç Sonucu. Ek hata kontrolü: Maçta 1,5 Üst; 0 aday geçti.",
  "coupons": [
   {
@@ -48,8 +48,8 @@
       "Güven: %76,3 piyasa − 1 puan (model yok) → %75."
      ],
      "src": [
-      "Nesine bülteni (28 Ara 01.45)",
-      "iddaa·lab modeli (28 Ara 01.45)",
+      "Nesine bülteni (28 Ara 01.49)",
+      "iddaa·lab modeli (28 Ara 01.49)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Kadro: otomatik kontrol edilmedi"
@@ -208,8 +208,8 @@
       "Güven: %73,1 piyasa − 1 puan (model yok) → %72."
      ],
      "src": [
-      "Nesine bülteni (28 Ara 01.45)",
-      "iddaa·lab modeli (28 Ara 01.45)",
+      "Nesine bülteni (28 Ara 01.49)",
+      "iddaa·lab modeli (28 Ara 01.49)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Kadro: otomatik kontrol edilmedi"
@@ -384,7 +384,7 @@
       "Cleveland – Washington: MS 1 (Cleveland kazanır) 1,06 (%70)"
      ],
      "src": [
-      "Nesine basket bülteni (28 Ara 01.45)",
+      "Nesine basket bülteni (28 Ara 01.49)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Sakatlık listesi: kontrol edilmedi"
      ],
@@ -471,8 +471,8 @@
       "Güven: (%50,8 piyasa + %55,7 model) / 2 → %53."
      ],
      "src": [
-      "Nesine bülteni (28 Ara 01.45)",
-      "iddaa·lab modeli (28 Ara 01.45)",
+      "Nesine bülteni (28 Ara 01.49)",
+      "iddaa·lab modeli (28 Ara 01.49)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Dış görüş: Football Analytics",
@@ -986,8 +986,8 @@
       "Güven: (%26,8 piyasa + %25,4 model) / 2 → %26."
      ],
      "src": [
-      "Nesine bülteni (28 Ara 01.45)",
-      "iddaa·lab modeli (28 Ara 01.45)",
+      "Nesine bülteni (28 Ara 01.49)",
+      "iddaa·lab modeli (28 Ara 01.49)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
       "Dış görüş: Football Analytics",
@@ -1481,7 +1481,7 @@
       "Güven: %47,2 piyasa − 1 puan (model yok) → %46."
      ],
      "src": [
-      "Nesine bülteni (28 Ara 01.45)",
+      "Nesine bülteni (28 Ara 01.49)",
       "iddaa·lab: bu maç yok",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner ve kart: arşivde yeterli maç yok",
@@ -1794,6 +1794,7 @@
   "dis": {
    "BSD": 0,
    "API-Football": 0,
+   "KickoffAPI": 0,
    "Football Analytics": 2,
    "Avrupa piyasası": 13,
    "Sportmonks": 0

@@ -1,4 +1,4 @@
-# 2026-12-28 taslak · oranlar 28 Ara 01.45 (Nesine)
+# 2026-12-28 taslak · oranlar 28 Ara 01.49 (Nesine)
 Seçili liglerde 3 futbol maçı var (bültende 76); 2 aday; güven yüzünden 1, MBS yüzünden 0 maç elendi.
 En güvenilir kupon %54,0; art arda 5 basamak ≈ %4,6. Şu türlerde 2 kupon çıkmadı, uyan maç az: 1,5 Üst, Korner, Maç Sonucu. Ek hata kontrolü: Maçta 1,5 Üst; 0 aday geçti.
 
@@ -22,8 +22,8 @@ g3409910 | 23:45 Porto – N. Madeira | Portekiz Premier Lig | Dep Korner 2,5 Ü
   birleşik: gol 2,6 (1,5Ü %74, 2,5Ü %49, 3,5Ü %27)
 
 ## Bu sabahki kaynaklar
-Geldi: nesine_skor (0), nesine_bulten (122), iddaa_lab (170), arsiv (1266), iddaa_gecmis (3), football_analytics (2), odds_api (13), sportmonks (511), openligadb (144), sportmonks_oran (0), canli_oneri (22)
-Gelmedi: clubelo (URLError), api_football (anahtar geçersiz), bsd (günlük hak doldu, 03.00'te yenilenir)
+Geldi: nesine_skor (0), nesine_bulten (122), iddaa_lab (170), arsiv (1266), iddaa_gecmis (3), football_analytics (2), odds_api (13), sportmonks (511), openligadb (144), sportmonks_oran (0), canli_oneri (22), nba (26)
+Gelmedi: clubelo (URLError), api_football (anahtar geçersiz), bsd (günlük hak doldu, 03.00'te yenilenir), kickoff (anahtar bekliyor)
 Yoklanan açık kaynaklar: OpenLigaDB yanıt verdi, TheSportsDB yanıt verdi. Tüm liste ve nedenleri: data/kaynak_listesi.json
 
 ## Karne
