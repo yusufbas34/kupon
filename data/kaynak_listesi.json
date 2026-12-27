@@ -210,5 +210,40 @@
   "ne": "Maç maç korner istatistiği ve korner oranları",
   "durum": "izin vermiyor",
   "neden": "Site otomatik okumayı reddetti (HTTP 403). Aynı veri BSD'de ve kendi arşivimizde var."
+ },
+ {
+  "ad": "football-prediction-bot",
+  "adres": "https://github.com/SantiagoDevRel/football-prediction-bot",
+  "ne": "Maç sonucu, korner ve canlı maç modelleri",
+  "durum": "kullanılmıyor",
+  "neden": "İlginç fikri denedik: favori öne geçemezse 511 maçlık arşivimizde yalnızca favorinin korneri artıyor, toplam korner değişmiyor"
+ },
+ {
+  "ad": "footymodel",
+  "adres": "https://github.com/tanamsethi31/footymodel",
+  "ne": "Dixon-Coles modeli ve uzun geçmiş testi",
+  "durum": "kullanılmıyor",
+  "neden": "Veri değil, ders aldık: kesin kadroyla kurulan gol tahmini daha isabetli. Maç önü kontrolümüz bu yüzden kadroya bakıyor"
+ },
+ {
+  "ad": "oddscope-futbol",
+  "adres": "https://github.com/RetroNyym/oddscope-futbol",
+  "ne": "Benzer oranlı geçmiş maçlar",
+  "durum": "kullanılmıyor",
+  "neden": "Ham arşivi pakette yok; açık bir ayna adresinden topladığı veriyi kullanmıyoruz"
+ },
+ {
+  "ad": "SofaScore kart analizi",
+  "adres": "https://github.com/Roho11/SofaScore-Player-Card-Analysis",
+  "ne": "Oyuncu kartı istatistikleri",
+  "durum": "kullanılmıyor",
+  "neden": "SofaScore bağlantımıza kapalı ve kart kuponu yapmıyoruz"
+ },
+ {
+  "ad": "value-bets-scraper ve betting-crawler",
+  "adres": "https://github.com/AinaRazafinjato/value-bets-scraper",
+  "ne": "Bahis sitelerinden oran toplayan araçlar",
+  "durum": "kullanılmıyor",
+  "neden": "Bahis sitelerini tarayıcıyla kazıyorlar; dış oranı zaten resmî yollardan alıyoruz"
  }
 ]

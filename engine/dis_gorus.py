@@ -61,6 +61,12 @@ def takim_gucu(T):
             for k in s: V[k] = s[k] / (n[k] + .3)
     return mh, ma, A, D
 
+UC = .8
+def torpu(t, ort):
+    """Model çok gollü maça fazla, az gollü maça eksik gol yazıyor: toplamı lig ortalamasına %20 yaklaştıran çarpan.
+    27.12.2026: 1.278 maçta yalnızca önceki maçlarla kurulup denendi; 1,5 / 2,5 / 3,5 hatası iki yarıda da düştü (toplam log kayıp -0,0125, %95: 0,006-0,018)."""
+    return (ort + UC * (t - ort)) / t
+
 def fa(cek, fut, gun):
     b = cek("football_analytics", U_FA)
     if b is None: return None
@@ -69,7 +75,7 @@ def fa(cek, fut, gun):
         if not r["lambda_home"] or r["home_score"] == "": continue
         x, y = float(r["lambda_home"]), float(r["lambda_away"]); g = G[r["league_slug"]]; g[0] += int(r["home_score"]) + int(r["away_score"]); g[1] += x + y
         L[r["league_slug"]].append((" ".join(parca(r["home_team"])), " ".join(parca(r["away_team"])), x, y, dt.date.fromisoformat(r["kickoff_utc"][:10]).toordinal()))
-    ort = sum(g[0] for g in G.values()) / sum(g[1] for g in G.values()); O = {}
+    ort = sum(g[0] for g in G.values()) / sum(g[1] for g in G.values()); gol = sum(g[0] for g in G.values()) / sum(map(len, L.values())); O = {}
     for e in fut:
         T = L.get(lig(e["_l"])[0])
         if not T: continue
@@ -78,7 +84,8 @@ def fa(cek, fut, gun):
         h, a = esle(e["HN"], n), esle(e["AN"], n)
         if not h or not a or h == a or min(n[h], n[a]) < 5: continue
         mh, ma, A, D = takim_gucu(T); g = G[lig(e["_l"])[0]]; k = (g[0] + 400 * ort) / (g[1] + 400)     # model golü biraz az tahmin ediyor: ölçülen sapmayla düzelt
-        O[str(e["C"])] = {"lam": [round(k * math.exp(mh + A[h] + D[a]), 3), round(k * math.exp(ma + A[a] + D[h]), 3)]}
+        x, y = k * math.exp(mh + A[h] + D[a]), k * math.exp(ma + A[a] + D[h]); c = torpu(x + y, (g[0] + 30 * gol) / (len(T) + 30))
+        O[str(e["C"])] = {"lam": [round(x * c, 3), round(y * c, 3)]}
     return O
 
 # ---------- The Odds API: Avrupa bahis şirketlerinin ortalaması, payı ayıklanmış ----------
