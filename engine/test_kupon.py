@@ -91,8 +91,10 @@ esit([hata.otopsi(_i(p), r)[0] for p, r in (("1,5 Üst", _r("121:1.60/1.10")), (
      ["sans", "okuma", "arada", "okuma", "sans", "okuma", "sans", "sans", "okuma", "okuma", "belirsiz", "belirsiz"], "yatan seçimin nedeni")
 esit([hata.isaretler(_i("1,5 Üst", pl=68, vt=70)), hata.isaretler(_i("Korner 7,5 Üst", o="1,07", dn=True, why=["Korner beklentisi: A 4,0, B 4,2, maç geneli 8,2, ilk yarı 3,7.", "Kadro: güncel haber bulunamadı."])), hata.isaretler(_i("1,5 Üst", why=["Kadro ve sakatlık (BSD): A: bildirilen eksik yok"]))], [["ayrisma", "veri"], ["haber", "korner", "oran", "dn"], []], "hata işaretleri")
 _g = lambda n, tut: [(f"2027-01-{k+1:02}", [(.77, k % 10 < tut)]) for k in range(n)]
+esit([hata.duzeltme([(.77, k < t) for k in range(n)]) for n, t in ((9, 2), (20, 15), (20, 13), (12, 8), (40, 10))] + [hata.ham(dict(pr=72, duz=5)), hata.cesit("sonuc", "ÇŞ 1-2"), hata.cesit("sonuc", "ÇŞ X-2"), hata.cesit("korner", "Korner 7,5 Üst"), hata.cesit("gol", "Ev 1,5 Üst"), hata.cesit("basket", "MS 2 (Memphis kazanır)")],
+     [0, 0, 5, 0, 5, 77, "ÇŞ 1-2", "ÇŞ 1-X ve X-2", "Korner Üst", "Takım ya da ilk yarı 1,5 Üst", "Basket maç sonucu"], "hata düzeltmesi")
 esit([hata.say(_g(19, 3), "2027-01-20", 14)["dinlenme"], (_s := hata.say(_g(20, 5), "2027-01-21", 14))["dinlenme"], _s["son_n"], hata.say(_g(20, 5), "2027-02-04", 14)["dinlenme"], hata.say(_g(28, 8), "2027-01-29", 14)["dinlenme"], hata.say(_g(9, 5), "2027-01-10", 14)["suphe"]],
-     [None, dict(bas="2027-01-21", bit="2027-02-03", n=20, tutan=10, beklenen=15.4), 0, None, None, True], "tür dinlendirme")
+     [None, dict(bas="2027-01-21", bit="2027-02-03", n=20, tutan=10, beklenen=15.4), 0, None, None, True], "hata kuralı")
 _O = lambda s: ({"2026-12-27": {"5|1,5 Üst": dict(son=1.08, zaman=f"2026-12-27T{s}+03:00")}}, {"2026-12-27": {"5|1,5 Üst": [1.05, "2026-12-27T09:00+03:00"]}})
 esit([hata.kapanis("2026-12-27", _i("1,5 Üst"), *_O("15:11")), hata.kapanis("2026-12-27", _i("1,5 Üst"), *_O("11:00")), hata.kapanis("2026-12-27", _i("1,5 Üst", t="01:30"), *_O("23:41")), hata.kapanis("2026-12-27", _i("KG Var"), *_O("15:11"))], [1.08, None, 1.08, None], "kapanış oranı")
 print("kural testleri tamam" if not kotu else f"{kotu} hata")

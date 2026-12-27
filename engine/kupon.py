@@ -515,6 +515,7 @@ def eksik_bul(D):
     """(kaynak adı, {takım: [oyuncu]}) ya da None: önce BSD, yoksa API-Football"""
     return next(((ad, D[ad]["eksik"]) for ad in ("BSD", "API-Football") if D.get(ad, {}).get("eksik")), None)
 def eksik_yazi(E): return f"({E[0]}): " + "; ".join(f"{ad}: {', '.join(L[:8]) or 'bildirilen eksik yok'}" for ad, L in E[1].items())
+def duz_yaz(s): return f", bu tür seçimler son dönemde beklenenden az tuttuğu için {s['duz']} puan düşürüldü" if s.get("duz") else ""
 def futbol_item(e, x, S, t, A, B, G, eksik=None):
     F = [(takim(G or A, e[k])[-5:], e[k]) for k in ("HN", "AN")]
     s = S[0]; ad = f"{e['HN']} – {e['AN']}"; m_ = s["pl"] is not None; fark = abs(s["pm"] - s["pl"]) if m_ else 0; kr = "Korner" in s["p"]
@@ -535,8 +536,8 @@ def futbol_item(e, x, S, t, A, B, G, eksik=None):
     why += [f"Risk: Seçimin yatma ihtimali %{100-s['pr']}." + (f" Piyasa ile model arasında {tr(fark,0)} puan fark var." if fark > KURAL["fark"] else ""),
             "Kadro ve sakatlık " + eksik_yazi(eksik) + "." if eksik else "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
             f"Güven: " + (f"(%{tr(s['pm'],1)} piyasa + %{tr(s['pl'],1)} model) / 2" if m_ else f"%{tr(s['pm'],1)} piyasa − 1 puan (model yok)") +
-            (", geçmiş maçlar ve dış görüşler daha düşük olduğu için aşağı çekildi" if (L := [v for v in (s["pa"], s.get("vt"), *s["dis"].values()) if v is not None]) and sum(L) / len(L) < s["pr"] else "") + f" → %{s['pr']}."]
-    return dict(id=str(e["C"]), code=e["C"], m=ad, l=e["_l"], t=e["T"], mbs=s["mbs"], p=s["p"], o=tr(s["o"]), pm=s["pm"], pl=s["pl"],
+            (", geçmiş maçlar ve dış görüşler daha düşük olduğu için aşağı çekildi" if (L := [v for v in (s["pa"], s.get("vt"), *s["dis"].values()) if v is not None]) and sum(L) / len(L) < s["pr"] else "") + duz_yaz(s) + f" → %{s['pr']}."]
+    return dict(duz=s.get("duz", 0), id=str(e["C"]), code=e["C"], m=ad, l=e["_l"], t=e["T"], mbs=s["mbs"], p=s["p"], o=tr(s["o"]), pm=s["pm"], pl=s["pl"],
                 pf=None, px=None, xf=s["xf"], xo=s["xo"], dn=s["dn"], pr=s["pr"], vt=s.get("vt"), res="pending", score="",
                 alt=[f"{q['p']} {tr(q['o'])}{' (Nesine yok)' if q['dn'] else ''} (%{q['pr']})" for q in S[1:4]], why=why,
                 src=[f"Nesine bülteni ({damga(t)})", f"iddaa·lab modeli ({damga(t)})" if x else "iddaa·lab: bu maç yok",
@@ -669,7 +670,7 @@ def basket_tutma(e, z, tur, c, n):
         if M: R.append((ad, sum(f(*m) == ((n == 1) == (tur in ("ms", "hnd"))) for m in M), len(M)))
     return R
 
-def basket(ev, gun, t, DG={}, GB={}):
+def basket(ev, gun, t, DG={}, GB={}, DUZ=lambda t, p: 0):
     """Maç sonucu, handikap ve sayı alt/üst (toplam, takım) içinden en güvenilir tek seçim. Geçmişi olan maç önce gelir; geçmiş ve dış piyasa güveni yalnızca düşürür."""
     B = []
     for e in ev:
@@ -679,8 +680,8 @@ def basket(ev, gun, t, DG={}, GB={}):
             yon = str(n) if tur in ("ms", "hnd") else ("Alt", "Üst")[n-1]
             pa = basket_p(bk, tur, c, n) if bk else None; d = None if dn else dis.ihtimal(av, tur, c, yon); xo = dis.dis_oran(av, tur, c, yon)
             L = [v for v in (pa, d) if v is not None]; ga = sum(L) / len(L) if L else None
-            pr = (pm + ga) / 2 if ga is not None and ga < pm else pm
-            B.append(dict(e=e, tur=tur, c=c, n=n, o=o, pm=pm, pa=pa, d=d, pr=pr, p=et, mbs=mbs, xo=tr(xo) if xo else None, dn=dn, bk=bk, z=z))
+            dz = DUZ("basket", et); pr = ((pm + ga) / 2 if ga is not None and ga < pm else pm) - dz
+            B.append(dict(duz=dz, e=e, tur=tur, c=c, n=n, o=o, pm=pm, pa=pa, d=d, pr=pr, p=et, mbs=mbs, xo=tr(xo) if xo else None, dn=dn, bk=bk, z=z))
         var = set()
         for m in e["MA"]:
             if m["MTID"] not in B_TUR or len(m["OCA"]) != 2: continue
@@ -700,9 +701,9 @@ def basket(ev, gun, t, DG={}, GB={}):
                 f"Geçmiş maç istatistiği: son maçlardaki sayılara göre bu seçim %{tr(s['pa'],1)}."]
     if s["xo"] and not s["dn"]: why.append(f"Dış piyasa: Avrupa bahis şirketlerinin ortalama oranı {s['xo']}, Nesine {tr(s['o'])}.")
     why += [f"Risk: Yatma ihtimali %{100-pr}; sakatlık bilgisini otomatik sistem kontrol etmedi.",
-            f"Güven: %{tr(s['pm'],1)} piyasa" + (", geçmiş maçlar ve dış piyasa daha düşük olduğu için aşağı çekildi" if s["pr"] < s["pm"] else "") + f" → %{pr}."]
+            f"Güven: %{tr(s['pm'],1)} piyasa" + (", geçmiş maçlar ve dış piyasa daha düşük olduğu için aşağı çekildi" if s["pr"] + s["duz"] < s["pm"] else "") + duz_yaz(s) + f" → %{pr}."]
     return [dict(id=f"d{gun.day}k7", tur="basket", name="Basket Kuponu", sport="basketbol", odd=tr(s["o"]), conf=pr, status="pending", note=" ".join(filter(None, ["Tek maç. Uzatmalar dahil.", dis_notu(i)])),
-        items=[dict(id=str(e["C"]), code=e["C"], m=i[0]["m"], l=e["_l"], t=e["T"], p=s["p"], o=tr(s["o"]), xo=s["xo"], dn=s["dn"], pm=round(s["pm"], 1), pa=round(s["pa"], 1) if s["pa"] is not None else None, pr=pr, mbs=s["mbs"], res="pending", score="",
+        items=[dict(duz=s["duz"], id=str(e["C"]), code=e["C"], m=i[0]["m"], l=e["_l"], t=e["T"], p=s["p"], o=tr(s["o"]), xo=s["xo"], dn=s["dn"], pm=round(s["pm"], 1), pa=round(s["pa"], 1) if s["pa"] is not None else None, pr=pr, mbs=s["mbs"], res="pending", score="",
             alt=[f"{b['e']['HN']} – {b['e']['AN']}: {b['p']} {tr(b['o'])} (%{int(b['pr'])})" for b in B[1:4]],
             src=[f"Nesine basket bülteni ({damga(t)})", "iddaa.com takım geçmişi (son 20 maç)" if s["bk"] else "Takım geçmişi: yeterli maç yok", "Sakatlık listesi: kontrol edilmedi"], why=why)])]
 
@@ -718,7 +719,7 @@ def sabah():
     ev = [e for e in ev if lig_uygun(e)]; tum = len(fut); fut = [e for e in ev if e["GT"] == 1]
     GA = []; GE = {}; YY = {(i.get("code"), i["p"]) for c in oku(os.path.join(VERI, f"{gun}.json"), {}).get("coupons", []) if c["name"] != GENEL for i in c["items"]}      # bugün yayındaki maçlar
     M = []; X = {e["C"]: lab_bul(e, L) for e in fut}
-    import hata; DIN, KUR, SUP = hata.durum(gun); dersli = 0
+    import hata; KUR, SUP = hata.durum(gun); dersli = 0; DUZ = hata.duz_al()
     ilk = sorted(((min(s["mbs"] for s in S) > KURAL["mac"], -S[0]["pr"], e["C"], e) for e in fut if (S := secenekler(e, X[e["C"]])) and S[0]["pr"] >= 60), key=lambda q: q[:3])
     GM = gecmis_al([q[3] for q in ilk], gun)
     try: sezon.guncelle(ARSIV, ALAN, gun, GM, {e[k] for e in fut for k in ("HN", "AN")}, cek, kaynak, oku, yaz)
@@ -729,19 +730,21 @@ def sabah():
         z = x or arsiv_gorus(B); pb = None if x else piyasa_beklenti(e)      # canlı maç ajanı maç öncesi gol beklentisini buradan alır: model, yoksa piyasa, o da yoksa geçmiş
         M.append(dict(c=e["C"], dis=sorted(DG.get(str(e["C"]), {})), bek=pb or ([round(z["lambda_home"], 2), round(z["lambda_away"], 2)] if z else None), t=e["T"], m=f"{e['HN']} – {e['AN']}", l=e["_l"], **{k: {q: v[q] for q in ("ev", "dep", "toplam", "ust", "n")} for k, v in B.items()}))
         if e["_t"] > t + dt.timedelta(minutes=75): GA += genel_adaylari(e, x, arsiv_gorus(B), DG.get(str(e["C"])), B.get("korner"), (G, A)); GE[e["C"]] = (e, x, t, A, B, G, eksik_bul(DG.get(str(e["C"]), {})))
-        S = [s for s in secenekler(e, x, arsiv_gorus(B), DG.get(str(e["C"])), B.get("korner"), (G, A)) if s["pr"] >= KURAL["pr_min"] and any(r.match(s["p"]) for _, r in TUR.values())]
+        S = secenekler(e, x, arsiv_gorus(B), DG.get(str(e["C"])), B.get("korner"), (G, A))
+        for s in S: s["duz"] = next((DUZ(k, s["p"]) for k, (_, r) in TUR.items() if r.match(s["p"])), 0); s["pr"] -= s["duz"]      # hata analistinin düzeltmesi
+        S = [s for s in S if s["pr"] >= KURAL["pr_min"] and any(r.match(s["p"]) for _, r in TUR.values())]
         if not S: elenen["pr düşük"] += 1; continue
         S = [s for s in S if s["mbs"] <= KURAL["mac"]]
         if not S: elenen["MBS"] += 1; continue
         for t_, (_, r) in TUR.items():      # her tür kendi adayını çıkarır
             St = sorted((s for s in S if r.match(s["p"])), key=sira)
-            if not St or t_ in DIN: continue
+            if not St: continue
             f = futbol_item(e, x, St, t, A, B, G, eksik_bul(DG.get(str(e["C"]), {}))); q = set(hata.isaretler(f))
             if q & KUR: dersli += 1; continue      # hata analistinin kuralı: daha önce kaybettiren durum
             f["_hata"] = sorted(q & SUP); f["_uyari"] = (f.get("_uyari") or []) + [f"hata analisti: {hata.ISARET[k]}" for k in f["_hata"]]; its[t_].append(f)
     DN = sezon.dene(oku(os.path.join(VERI, "kaynak_listesi.json"), []), gun, cek_ham, t.isoformat(timespec="minutes")); yaz(os.path.join(AUTO, "deneme.json"), DN)
     C, yedek = kupon_kur(its, gun); DUN = {str(i.get("code")) for c in oku(os.path.join(VERI, f"{dt.date.fromisoformat(str(gun)) - dt.timedelta(days=1)}.json"), {}).get("coupons", []) for i in c["items"]}; bv = [e for e in ev if e["GT"] == 2 and str(e["C"]) not in DUN]      # gece maçı dünkü kuponda olabilir
-    GB = basket_gecmis(bv, gun); bk = [] if "basket" in DIN else basket(bv, gun, t, DG, GB)
+    GB = basket_gecmis(bv, gun); bk = basket(bv, gun, t, DG, GB, DUZ)
     var = YY | {(i["code"], i["p"]) for c in C + bk for i in c["items"]}      # aynı maç başka kuponda olabilir, aynı seçim olamaz
     ge, gy, MAC = genel_kur([i for i in GA if (i["code"], i["p"]) not in var], gun)
     def dolu(i):
@@ -750,10 +753,10 @@ def sabah():
         if i["_s0"].get("oy"): f["why"] = [w for w in f["why"] if not w.startswith(("Model:", "Güven:"))] + ["Eksik veri: oyuncu istatistiği otomatik gelmiyor. Oyuncu ilk 11'de başlamazsa seçim zayıflar.", f"Güven: yaklaşık %{f['pr']}, yalnızca Nesine oranından."]
         return f
     if ge: ge["items"] = [dolu(i) for i in ge["items"]]; bk = bk + [ge]; yedek += [dolu(i) | {"tur": "genel"} for i in gy]
-    en = max((c["conf"] for c in C), default=0); eks = [ad for t_, (ad, _) in TUR.items() if t_ not in DIN and sum(c["tur"] == t_ for c in C) < KURAL["tur_kupon"]]
+    en = max((c["conf"] for c in C), default=0); eks = [ad for t_, (ad, _) in TUR.items() if sum(c["tur"] == t_ for c in C) < KURAL["tur_kupon"]]
     note = (f"En güvenilir kupon %{tr(en,1)}; art arda 5 basamak ≈ %{tr(100*(en/100)**5,1)}." if C else "Seçili liglerde kurallara uyan futbol kuponu yok; bugün pas." if fut else "Seçili liglerde bugün futbol maçı yok; bugün pas.") + \
            (f" Şu türlerde 2 kupon çıkmadı, uyan maç az: {', '.join(eks)}." if C and eks else "") + \
-           "".join(f" {'Basket' if k == 'basket' else TUR[k][0]} türü beklenenden çok yattığı için {int(b[8:])} {AY[int(b[5:7])-1]} gününe kadar dinleniyor." for k, b in DIN.items()) + (f" Hata kuralı yüzünden {dersli} aday elendi." if dersli else "")
+           (f" Hata kuralı yüzünden {dersli} aday elendi." if dersli else "")
     yay = {f"{i['code']}|{i['p']}": dis.yazilan_oran(DG.get(str(i["code"]), {}).get("Avrupa piyasası"), i["p"]) for c in oku(os.path.join(VERI, f"{gun}.json"), {}).get("coupons", []) for i in c["items"] if i.get("code")}
     puan = {ank(c["items"][0]): puanla(c) for c in oku(os.path.join(VERI, f"{gun}.json"), {}).get("coupons", []) if not c.get("puan")}
     d = dict(date=str(gun), puan=puan, disOran={k: [tr(v) if v else None for v in z] for k, z in yay.items() if any(z)}, oddsAt=damga(t) + " (Nesine)", note=note, coupons=C, basket=bk, yedek=yedek, maclar=sorted(M, key=lambda m: m["t"]),
@@ -1244,7 +1247,7 @@ def risk_notu(c, Y):
 
 def alt_uygula(i, p):
     s = next(s for s in i["_s"] if s["p"] == p)
-    i.update(p=s["p"], o=tr(s["o"]), pm=s["pm"], pl=s["pl"], pr=s["pr"], mbs=s["mbs"], xo=s.get("xo"), xf=s.get("xf"), dn=s.get("dn", False))
+    i.update(duz=s.get("duz", 0), p=s["p"], o=tr(s["o"]), pm=s["pm"], pl=s["pl"], pr=s["pr"], mbs=s["mbs"], xo=s.get("xo"), xf=s.get("xf"), dn=s.get("dn", False))
     i["why"] = [f"Seçim: {s['anlam']} tutar, aksi halde yatar.", piyasa_satiri(s)] + \
                [w for w in i["why"] if "En olası" in w or w.startswith(("Kadro", "Eksik veri" if s.get("oy") else "Kadro", "Model:", "Korner beklentisi", "Korner istatistiği", "Gol birleşik"))] + ([f"Dış piyasa: Avrupa bahis şirketlerinin ortalama oranı {s['xo']}, Nesine {tr(s['o'])}."] if s.get("xo") and not s.get("dn") else []) + [f"Güven: %{s['pr']}."]
 

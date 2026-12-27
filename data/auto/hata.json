@@ -1,9 +1,10 @@
 {
- "zaman": "2026-12-27T14:05+03:00",
+ "zaman": "2026-12-27T15:08+03:00",
  "esik": {
   "n": 20,
   "z": -2,
-  "tur_gun": 14,
+  "duz_n": 10,
+  "tavan": 5,
   "isaret_gun": 30
  },
  "tur": {
@@ -11,40 +12,102 @@
    "n": 4,
    "tutan": 2,
    "beklenen": 3.0,
-   "son_n": 4,
-   "z": -1.22,
-   "dinlenme": null,
-   "suphe": false,
+   "cesit": {
+    "Maçta 1,5 Üst": {
+     "n": 4,
+     "tutan": 2,
+     "beklenen": 3.0,
+     "duz": 0
+    },
+    "Takım ya da ilk yarı 1,5 Üst": {
+     "n": 0,
+     "tutan": 0,
+     "beklenen": 0,
+     "duz": 0
+    }
+   },
+   "neden": {
+    "okuma": 2
+   },
    "ad": "1,5 Üst"
   },
   "korner": {
    "n": 4,
    "tutan": 4,
    "beklenen": 3.2,
-   "son_n": 4,
-   "z": 1.02,
-   "dinlenme": null,
-   "suphe": false,
+   "cesit": {
+    "Korner Üst": {
+     "n": 2,
+     "tutan": 2,
+     "beklenen": 1.6,
+     "duz": 0
+    },
+    "Korner Alt": {
+     "n": 2,
+     "tutan": 2,
+     "beklenen": 1.6,
+     "duz": 0
+    }
+   },
+   "neden": {},
    "ad": "Korner"
   },
   "sonuc": {
    "n": 4,
    "tutan": 3,
    "beklenen": 3.0,
-   "son_n": 4,
-   "z": -0.01,
-   "dinlenme": null,
-   "suphe": false,
+   "cesit": {
+    "ÇŞ 1-2": {
+     "n": 1,
+     "tutan": 1,
+     "beklenen": 0.8,
+     "duz": 0
+    },
+    "ÇŞ 1-X ve X-2": {
+     "n": 3,
+     "tutan": 2,
+     "beklenen": 2.2,
+     "duz": 0
+    },
+    "Maç sonucu": {
+     "n": 0,
+     "tutan": 0,
+     "beklenen": 0,
+     "duz": 0
+    }
+   },
+   "neden": {
+    "sans": 1
+   },
    "ad": "Maç Sonucu"
   },
   "basket": {
    "n": 2,
    "tutan": 1,
    "beklenen": 1.4,
-   "son_n": 2,
-   "z": -0.53,
-   "dinlenme": null,
-   "suphe": false,
+   "cesit": {
+    "Basket maç sonucu": {
+     "n": 2,
+     "tutan": 1,
+     "beklenen": 1.4,
+     "duz": 0
+    },
+    "Basket handikap": {
+     "n": 0,
+     "tutan": 0,
+     "beklenen": 0,
+     "duz": 0
+    },
+    "Basket sayı alt/üst": {
+     "n": 0,
+     "tutan": 0,
+     "beklenen": 0,
+     "duz": 0
+    }
+   },
+   "neden": {
+    "belirsiz": 1
+   },
    "ad": "Basket"
   }
  },
@@ -191,6 +254,7 @@
  },
  "yatan": [
   {
+   "tur": "genel",
    "gun": "2026-12-26",
    "kupon": "Genel Kupon",
    "kod": "g3407307",
@@ -208,6 +272,7 @@
    "kapanis": 1.54
   },
   {
+   "tur": "genel",
    "gun": "2026-12-26",
    "kupon": "Genel Kupon",
    "kod": "g3407045",
@@ -226,6 +291,7 @@
    "kapanis": 3.03
   },
   {
+   "tur": "sonuc",
    "gun": "2026-12-26",
    "kupon": "Maç Sonucu Kuponu 1",
    "kod": "3407302",
@@ -243,6 +309,7 @@
    "kapanis": 1.06
   },
   {
+   "tur": "gol",
    "gun": "2026-12-26",
    "kupon": "1,5 Üst Kuponu 2",
    "kod": "3407044",
@@ -260,6 +327,7 @@
    "kapanis": 1.08
   },
   {
+   "tur": "gol",
    "gun": "2026-12-26",
    "kupon": "1,5 Üst Kuponu 1",
    "kod": "3407042",
@@ -277,6 +345,7 @@
    "kapanis": 1.09
   },
   {
+   "tur": "basket",
    "gun": "2026-12-25",
    "kupon": "Basket Kuponu",
    "kod": "3407463",
@@ -292,6 +361,7 @@
    "kapanis": null
   },
   {
+   "tur": "basket",
    "gun": "2026-12-24",
    "kupon": "Basket Kuponu",
    "kod": "3402781",
@@ -307,6 +377,7 @@
    "kapanis": null
   },
   {
+   "tur": null,
    "gun": "2026-12-24",
    "kupon": "Kupon 3",
    "kod": "3402738",
@@ -324,6 +395,7 @@
    "kapanis": null
   },
   {
+   "tur": null,
    "gun": "2026-12-24",
    "kupon": "Kupon 2",
    "kod": "3402739",
@@ -341,6 +413,7 @@
    "kapanis": null
   },
   {
+   "tur": null,
    "gun": "2026-12-24",
    "kupon": "Kupon 1",
    "kod": "3402740",
@@ -359,6 +432,7 @@
    "kapanis": null
   },
   {
+   "tur": null,
    "gun": "2026-12-23",
    "kupon": "Kupon 5",
    "kod": "3400724",
@@ -374,6 +448,7 @@
    "kapanis": null
   },
   {
+   "tur": null,
    "gun": "2026-12-23",
    "kupon": "Kupon 3",
    "kod": "3400723",
@@ -389,6 +464,7 @@
    "kapanis": null
   },
   {
+   "tur": null,
    "gun": "2026-12-23",
    "kupon": "Kupon 2",
    "kod": "3400722",
@@ -406,6 +482,7 @@
    "kapanis": null
   },
   {
+   "tur": "basket",
    "gun": "2026-12-22",
    "kupon": "Basket Kuponu",
    "kod": "3400937",
@@ -421,6 +498,7 @@
    "kapanis": null
   },
   {
+   "tur": null,
    "gun": "2026-12-22",
    "kupon": "Kupon 4",
    "kod": "3464391",
@@ -436,6 +514,7 @@
    "kapanis": null
   },
   {
+   "tur": null,
    "gun": "2026-12-22",
    "kupon": "Kupon 1",
    "kod": "3400700",
@@ -451,6 +530,7 @@
    "kapanis": null
   },
   {
+   "tur": "basket",
    "gun": "2026-12-21",
    "kupon": "Basket Kuponu",
    "kod": "3401186",
@@ -466,6 +546,7 @@
    "kapanis": null
   },
   {
+   "tur": null,
    "gun": "2026-12-21",
    "kupon": "Kupon 5",
    "kod": "3392096",
@@ -481,6 +562,7 @@
    "kapanis": null
   },
   {
+   "tur": null,
    "gun": "2026-12-21",
    "kupon": "Kupon 3",
    "kod": "3392024",
@@ -498,6 +580,7 @@
    "kapanis": null
   },
   {
+   "tur": null,
    "gun": "2026-12-18",
    "kupon": "Kupon 3",
    "kod": "3386933",
@@ -515,6 +598,7 @@
    "kapanis": null
   },
   {
+   "tur": null,
    "gun": "2026-12-18",
    "kupon": "Kupon 1",
    "kod": "3387114",
@@ -530,6 +614,7 @@
    "kapanis": null
   },
   {
+   "tur": null,
    "gun": "2026-12-17",
    "kupon": "Kupon 5",
    "kod": "3385089",
@@ -545,6 +630,7 @@
    "kapanis": null
   },
   {
+   "tur": null,
    "gun": "2026-12-17",
    "kupon": "Kupon 3",
    "kod": "3385092",
@@ -560,6 +646,7 @@
    "kapanis": null
   },
   {
+   "tur": null,
    "gun": "2026-12-17",
    "kupon": "Kupon 2",
    "kod": "3385100",
@@ -575,6 +662,7 @@
    "kapanis": null
   },
   {
+   "tur": null,
    "gun": "2026-12-17",
    "kupon": "Kupon 1",
    "kod": "3385099",
@@ -590,6 +678,7 @@
    "kapanis": null
   },
   {
+   "tur": null,
    "gun": "2026-12-16",
    "kupon": "Kupon 5",
    "kod": "3392093",
@@ -605,6 +694,7 @@
    "kapanis": null
   },
   {
+   "tur": null,
    "gun": "2026-12-16",
    "kupon": "Kupon 5",
    "kod": "3392097",
@@ -620,6 +710,7 @@
    "kapanis": null
   },
   {
+   "tur": null,
    "gun": "2026-12-16",
    "kupon": "Kupon 3",
    "kod": "3381879",
@@ -635,6 +726,7 @@
    "kapanis": null
   },
   {
+   "tur": null,
    "gun": "2026-12-16",
    "kupon": "Kupon 2",
    "kod": "3381922",
@@ -650,6 +742,7 @@
    "kapanis": null
   },
   {
+   "tur": null,
    "gun": "2026-12-15",
    "kupon": "Kupon 5",
    "kod": "3382121",
@@ -665,6 +758,7 @@
    "kapanis": null
   },
   {
+   "tur": null,
    "gun": "2026-12-14",
    "kupon": "Kupon 5",
    "kod": "3377957",
@@ -680,6 +774,7 @@
    "kapanis": null
   },
   {
+   "tur": null,
    "gun": "2026-12-14",
    "kupon": "Kupon 3",
    "kod": "3374313",
@@ -695,6 +790,7 @@
    "kapanis": null
   },
   {
+   "tur": null,
    "gun": "2026-12-14",
    "kupon": "Kupon 2",
    "kod": "3377998",
@@ -710,6 +806,7 @@
    "kapanis": null
   },
   {
+   "tur": null,
    "gun": "2026-12-12",
    "kupon": "Kupon 5",
    "kod": "3374238",
@@ -725,6 +822,7 @@
    "kapanis": null
   },
   {
+   "tur": null,
    "gun": "2026-12-12",
    "kupon": "Kupon 4",
    "kod": "3373995",
@@ -742,6 +840,7 @@
    "kapanis": null
   },
   {
+   "tur": null,
    "gun": "2026-12-12",
    "kupon": "Kupon 2",
    "kod": "3373294",
@@ -759,6 +858,7 @@
    "kapanis": null
   },
   {
+   "tur": null,
    "gun": "2026-12-11",
    "kupon": "Kupon 3",
    "kod": "3374876",
@@ -774,6 +874,7 @@
    "kapanis": null
   },
   {
+   "tur": null,
    "gun": "2026-12-11",
    "kupon": "Kupon 2",
    "kod": "3368349",
