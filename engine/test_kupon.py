@@ -91,11 +91,16 @@ esit([hata.otopsi(_i(p), r)[0] for p, r in (("1,5 Üst", _r("121:1.60/1.10")), (
      ["sans", "okuma", "arada", "okuma", "sans", "okuma", "sans", "sans", "okuma", "okuma", "belirsiz", "belirsiz"], "yatan seçimin nedeni")
 esit([hata.isaretler(_i("1,5 Üst", pl=68, vt=70)), hata.isaretler(_i("Korner 7,5 Üst", o="1,07", dn=True, why=["Korner beklentisi: A 4,0, B 4,2, maç geneli 8,2, ilk yarı 3,7.", "Kadro: güncel haber bulunamadı."])), hata.isaretler(_i("1,5 Üst", why=["Kadro ve sakatlık (BSD): A: bildirilen eksik yok"]))], [["ayrisma", "veri"], ["haber", "korner", "oran", "dn"], []], "hata işaretleri")
 _g = lambda n, tut: [(f"2027-01-{k+1:02}", [(.77, k % 10 < tut)]) for k in range(n)]
-esit([hata.duzeltme([(.77, k < t) for k in range(n)]) for n, t in ((9, 2), (20, 15), (20, 13), (12, 8), (40, 10))] + [hata.ham(dict(pr=72, duz=5)), hata.cesit("sonuc", "ÇŞ 1-2"), hata.cesit("sonuc", "ÇŞ X-2"), hata.cesit("korner", "Korner 7,5 Üst"), hata.cesit("gol", "Ev 1,5 Üst"), hata.cesit("basket", "MS 2 (Memphis kazanır)")],
-     [0, 0, 5, 0, 5, 77, "ÇŞ 1-2", "ÇŞ 1-X ve X-2", "Korner Üst", "Takım ya da ilk yarı 1,5 Üst", "Basket maç sonucu"], "hata düzeltmesi")
+_w = lambda m, g: dict(why=[f"iddaa·lab modeli: beklenen gol {m}, bu seçim %77,0.", f"Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam {g} (1,4 + 1,5) → 1,5 üst %77."])
+_k = lambda t: dict(why=[f"Korner birleşik: beklenen toplam {t} (5,0 + 5,0) → 7,5 üst %77."])
+esit([hata.ders_gecer("Maçta 1,5 Üst", _i("1,5 Üst", **_w("1,45 – 1,55", "2,8"))), hata.ders_gecer("Maçta 1,5 Üst", _i("1,5 Üst", **_w("1,45 – 1,45", "2,9"))), hata.ders_gecer("Maçta 1,5 Üst", _i("1,5 Üst")),
+      hata.ders_gecer("Korner Üst", _i("Korner 7,5 Üst", **_k("10,0"))), hata.ders_gecer("Korner Alt", _i("Korner 13,5 Alt", **_k("11,1"))), hata.ders_gecer("ÇŞ 1-2", _i("ÇŞ 1-2", pl=78, vt=71)), hata.ders_gecer("ÇŞ 1-2", _i("ÇŞ 1-2", pl=78, vt=73))], [False, True, False, True, False, False, True], "ek hata kontrolü")
+_t = lambda *q: {a: bool(c["ders"]) for a, c in hata.tur_ozeti("sonuc", [("ÇŞ 1-2", .77, not x, x) for x in q], [])["cesit"].items()}["ÇŞ 1-2"]
+esit([_t(1, 0, 0), _t(1, 1), _t(1, 1, *[0] * 8), _t(1, 1, *[0] * 9), hata.cesit("sonuc", "ÇŞ X-2"), hata.cesit("gol", "Ev 1,5 Üst"), hata.cesit("basket", "MS 2 (Memphis kazanır)")], [False, True, True, False, "ÇŞ 1-X ve X-2", "Takım ya da ilk yarı 1,5 Üst", "Basket maç sonucu"], "ek kontrol ne zaman gelir")
 esit([hata.say(_g(19, 3), "2027-01-20", 14)["dinlenme"], (_s := hata.say(_g(20, 5), "2027-01-21", 14))["dinlenme"], _s["son_n"], hata.say(_g(20, 5), "2027-02-04", 14)["dinlenme"], hata.say(_g(28, 8), "2027-01-29", 14)["dinlenme"], hata.say(_g(9, 5), "2027-01-10", 14)["suphe"]],
      [None, dict(bas="2027-01-21", bit="2027-02-03", n=20, tutan=10, beklenen=15.4), 0, None, None, True], "hata kuralı")
 _O = lambda s: ({"2026-12-27": {"5|1,5 Üst": dict(son=1.08, zaman=f"2026-12-27T{s}+03:00")}}, {"2026-12-27": {"5|1,5 Üst": [1.05, "2026-12-27T09:00+03:00"]}})
 esit([hata.kapanis("2026-12-27", _i("1,5 Üst"), *_O("15:11")), hata.kapanis("2026-12-27", _i("1,5 Üst"), *_O("11:00")), hata.kapanis("2026-12-27", _i("1,5 Üst", t="01:30"), *_O("23:41")), hata.kapanis("2026-12-27", _i("KG Var"), *_O("15:11"))], [1.08, None, 1.08, None], "kapanış oranı")
+esit([i["n"] for i in sorted([dict(n=1, pr=80, o="1,10", _hata=["ders"]), dict(n=2, pr=71, o="1,10"), dict(n=3, pr=77, o="1,10", _hata=["haber"]), dict(n=4, pr=76, o="1,10")], key=K.sira)], [4, 3, 2, 1], "ek kontrolden geçmeyen en sona")
 print("kural testleri tamam" if not kotu else f"{kotu} hata")
 sys.exit(bool(kotu))

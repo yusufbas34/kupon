@@ -1,10 +1,10 @@
 {
- "zaman": "2026-12-27T15:09+03:00",
+ "zaman": "2026-12-27T15:51+03:00",
  "esik": {
   "n": 20,
   "z": -2,
-  "duz_n": 10,
-  "tavan": 5,
+  "ders_n": 2,
+  "ders_pencere": 10,
   "isaret_gun": 30
  },
  "tur": {
@@ -17,13 +17,15 @@
      "n": 4,
      "tutan": 2,
      "beklenen": 3.0,
-     "duz": 0
+     "okuma": 2,
+     "ders": "beklenen toplam gol hem modelde hem bizim veride en az 2,9 olmalı"
     },
     "Takım ya da ilk yarı 1,5 Üst": {
      "n": 0,
      "tutan": 0,
      "beklenen": 0,
-     "duz": 0
+     "okuma": 0,
+     "ders": null
     }
    },
    "neden": {
@@ -40,13 +42,15 @@
      "n": 2,
      "tutan": 2,
      "beklenen": 1.6,
-     "duz": 0
+     "okuma": 0,
+     "ders": null
     },
     "Korner Alt": {
      "n": 2,
      "tutan": 2,
      "beklenen": 1.6,
-     "duz": 0
+     "okuma": 0,
+     "ders": null
     }
    },
    "neden": {},
@@ -61,19 +65,22 @@
      "n": 1,
      "tutan": 1,
      "beklenen": 0.8,
-     "duz": 0
+     "okuma": 0,
+     "ders": null
     },
     "ÇŞ 1-X ve X-2": {
      "n": 3,
      "tutan": 2,
      "beklenen": 2.2,
-     "duz": 0
+     "okuma": 0,
+     "ders": null
     },
     "Maç sonucu": {
      "n": 0,
      "tutan": 0,
      "beklenen": 0,
-     "duz": 0
+     "okuma": 0,
+     "ders": null
     }
    },
    "neden": {
@@ -90,19 +97,22 @@
      "n": 2,
      "tutan": 1,
      "beklenen": 1.4,
-     "duz": 0
+     "okuma": 0,
+     "ders": null
     },
     "Basket handikap": {
      "n": 0,
      "tutan": 0,
      "beklenen": 0,
-     "duz": 0
+     "okuma": 0,
+     "ders": null
     },
     "Basket sayı alt/üst": {
      "n": 0,
      "tutan": 0,
      "beklenen": 0,
-     "duz": 0
+     "okuma": 0,
+     "ders": null
     }
    },
    "neden": {

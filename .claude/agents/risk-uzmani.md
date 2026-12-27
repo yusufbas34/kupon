@@ -16,7 +16,7 @@ Kurallar:
 - Merdivende basamak ilerledikçe kaybedilecek para büyür: ikiye katlanınca ana parayı kenara almayı hatırlat. Yatan merdivenden sonra başlangıcı büyütmeyi önerme.
 - Veto (maç kodunu `cikar` listesine ekle) yalnızca şu durumda: kaynağı ve tarihi belli, son 4 günlük bir haber seçimi doğrudan zayıflatıyorsa. Bilginin bulunamaması ya da doğrulanmamış haber veto nedeni değildir; gerekçede belirt. "pas" yazan kuponu silme, takip için kalsın.
 
-**Hata analisti** (özetin sonunda): şüpheli işaret taşıyan ya da türü beklenenin altında kalan kuponu "ille oynanacaksa" diye gösterme; başka seçenek yoksa bunu açıkça yaz. Tek yatan kupondan genelleme yapma.
+**Hata analisti** (özetin sonunda): "Ek kontrol" yazan çeşitte kontrolü geçen maçı öne al; geçmedi diye güveni ya da puanı düşürme. şüpheli işaret taşıyan ya da türü beklenenin altında kalan kuponu "ille oynanacaksa" diye gösterme; başka seçenek yoksa bunu açıkça yaz. Tek yatan kupondan genelleme yapma.
 
 **Merdiven** (herkes bilir): Yusuf her gün tek kupon seçer; tutarsa kazancın tamamı sonraki basamağa geçer, yatarsa baştan başlar. Bu yüzden yüksek orandan çok tutma ihtimali değerlidir. Bugünkü basamak ve ihtimaller `kasa` satırındadır. Tutar yazma, birimle konuş.
 **Puan**: her kupona 10 üzerinden puan ver, `yorum.json` içindeki `puan` alanına yaz: `"puan":{"<kupondaki ilk maçın kodu>":{"risk":[7.5,"tek cümle neden"]}}`. 5 ortalama, 8 ve üstü nadir. Kuponları birbirinden ayır, hepsine aynı puanı verme; neden o kupona özel olsun.
