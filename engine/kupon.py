@@ -68,7 +68,7 @@ def cek(ad, url, basliklar=None, govde=None):
             return gzip.decompress(b) if b[:2] == b"\x1f\x8b" else b
     except Exception as e:
         kod = getattr(e, "code", 0)
-        kaynak(ad, ok=False, durum=f"HTTP {kod}" if kod else type(e).__name__, adet=0)
+        kaynak(ad, ok=False, durum="günlük hak doldu, 03.00'te yenilenir" if ad == "bsd" and kod == 429 else f"HTTP {kod}" if kod else type(e).__name__, adet=0)
         print(f"{ad}: alınamadı ({e})"); return None
 
 def cek_ham(url):
