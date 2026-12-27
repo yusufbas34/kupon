@@ -245,5 +245,40 @@
   "ne": "Bahis sitelerinden oran toplayan araçlar",
   "durum": "kullanılmıyor",
   "neden": "Bahis sitelerini tarayıcıyla kazıyorlar; dış oranı zaten resmî yollardan alıyoruz"
+ },
+ {
+  "ad": "Realtime Sports",
+  "adres": "https://www.realtimesportsapi.com/apis/nba/injuries",
+  "ne": "NBA eksik oyuncu listesi",
+  "durum": "anahtar gerekiyor",
+  "neden": "Ücretsiz planda ayda 125 istek; veriyi saklamaya ve kendi modelinde kullanmaya izin veriyor. Kod hazır, RSA_KEY bekleniyor"
+ },
+ {
+  "ad": "nbainjuries",
+  "adres": "https://github.com/mxufc29/nbainjuries",
+  "ne": "Resmî NBA sakatlık raporu",
+  "durum": "kullanılmıyor",
+  "neden": "Raporu NBA sitesinden çekiyor; nba.com ve official.nba.com bağlantımızı reddetti (403)"
+ },
+ {
+  "ad": "Opta Analyst",
+  "adres": "https://theanalyst.com",
+  "ne": "Maç merkezi, xG, güç sıralaması",
+  "durum": "izin vermiyor",
+  "neden": "robots.txt'te Claude ve Python botlarını adıyla engelliyor. Şut, korner, topla oynama ve xG Nesine istatistiğinden zaten geliyor"
+ },
+ {
+  "ad": "Flashscore",
+  "adres": "https://www.flashscore.com",
+  "ne": "Skor, kadro, istatistik, oran",
+  "durum": "izin vermiyor",
+  "neden": "Kullanım şartları izinsiz otomatik veri çekmeyi yasaklıyor. Kadro BSD ve iddaa.com'dan geliyor"
+ },
+ {
+  "ad": "open-matchday",
+  "adres": "https://github.com/oladeeayo/open-matchday",
+  "ne": "75 ligde korner, şut, kart",
+  "durum": "kullanılmıyor",
+  "neden": "Bir bölümünün football-data.co.uk verisi olduğu belirtiliyor; o site yapay zekâ araçlarına izin vermiyor"
  }
 ]

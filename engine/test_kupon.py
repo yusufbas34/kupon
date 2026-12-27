@@ -63,6 +63,16 @@ t0 = dt.datetime(2026, 12, 27, 10, tzinfo=K.TSI); ev = lambda o: dict(e, C=9, GT
 H = hareket.isle([ev(1.25)], t0, {}); H = hareket.isle([ev(1.25)], t0, H); H = hareket.isle([ev(1.12)], t0, H)
 esit([(x["p"], x["ilk"], x["son"], x["dus"]) for x in H["dusen"]] + [len(H["mac"]["9"]["o"]["1,5 Üst"])], [("1,5 Üst", 1.25, 1.12, 10.4), 2], "oran takibi")
 esit(hareket.isle([], t0, H)["izlenen"], 0, "başlayan maç düşer")
+import csv, tempfile, nba
+with tempfile.TemporaryDirectory() as td:
+    t1 = t0 + dt.timedelta(hours=5); kn = [hareket.arsivle(t0, H, td), hareket.arsivle(t1, H, td), hareket.arsivle(t1, H, td)]
+    with open(td + "/kapanis-2026-12.csv", encoding="utf8", newline="") as h: kr = [r for r in csv.DictReader(h) if r["secim"] == "1,5 Üst"]
+esit([kn, kr], [[0, 1, 0], [dict(kod="9", tarih="2026-12-27", dk="300", secim="1,5 Üst", ilk="1.25", son="1.12")]], "kapanış arşivi: başlayan maç bir kez yazılır")
+bk = lambda z, s: (hareket.bakis(H | {"zaman": (t0 + dt.timedelta(minutes=z)).isoformat()}, t0 + dt.timedelta(minutes=s)) - t0).total_seconds() / 60
+esit([bk(0, 5), bk(275, 280), bk(285, 286)], [30, 292, 315], "oran bakış saati: yarım saatte bir, maçtan 8 dakika önce")
+nt = nba.oku_yanit({"data": {"groups": [{"team": {"displayName": x}, "injuries": [{"athlete": {"displayName": "O", "position": "G"}, "status": "Day-To-Day", "bodyPart": "Knee"}]} for x in ("Los Angeles Lakers", "LA Clippers", "Oklahoma City Thunder", "New York Knicks")]}})
+esit([nba.takim(nt, x) for x in ("LA Lakers", "LA Clippers", "Oklahoma", "New York", "LA")], ["Los Angeles Lakers", "LA Clippers", "Oklahoma City Thunder", "New York Knicks", None], "NBA takım adı")
+esit(nba.satirlar({"zaman": "2026-12-28T06:00+03:00", "takim": nt}, [("Oklahoma", "Utah", t0)])[1:], ["Oklahoma: O (G) şüpheli, Knee", "Utah: eksik bildirilmemiş"], "NBA eksik satırı")
 A = [[f"2026-10-0{n}", f"D2|2026-10-0{n}|{a}|{b}", "x", a, b, "0", "0", h, d, "", "", ""] for n, a, b, h, d in ((1, "FC X", "Y", "2", "1"), (2, "Z", "FC X", "0", "0"), (3, "FC X", "Q", "3", "0"), (4, "W", "FC X", "1", "4"))]; ad = {}
 sezon.ogren(A, ad, [("Iks", "2026-10-01", True, 2, 1), ("Iks", "2026-10-02", False, 0, 0), ("Iks", "2026-10-03", True, 3, 0), ("Iks", "2026-10-04", False, 4, 1)]); esit(ad, {"D2|FC X": "Iks"}, "takım adını sonuçlardan öğrenme")
 oo = lambda b, t, l, v, tot=None: dict(bookmaker_id=b, market_id=t, label=l, value=v, total=tot, name=None, stopped=False)

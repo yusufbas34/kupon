@@ -19,7 +19,7 @@ jobs:
         with: {ref: main}
       - id: n
         run: python3 -u engine/takip.py
-        env: {BSD_KEY: '${{ secrets.BSD_KEY }}'}
+        env: {BSD_KEY: '${{ secrets.BSD_KEY }}', RSA_KEY: '${{ secrets.RSA_KEY }}'}
       - if: steps.n.outputs.devam == 'evet'
         run: gh workflow run takip.yml --ref main -R "$GITHUB_REPOSITORY"
         env: {GH_TOKEN: '${{ github.token }}'}

@@ -13,7 +13,9 @@ GitHub Actions veriyi toplar, kuralları uygular ve taslağı hazırlar; bu kıs
 | `data/auto/sonuc.json` | Biten maçların skorları ve tuttu/yattı sonucu |
 | `data/arsiv/<yıl-ay>.csv` | Bültendeki bütün futbol maçlarının skoru, hakemi, gol dakikaları ve ham istatistikleri (kodlar: `engine/kupon.py` içindeki `IST`). `istatistik.html` bunu gösterir |
 | `data/arsiv/sezon-2627.csv` | Bu sezonun maçları (`engine/sezon.py`): iddaa.com geçmişi, Sportmonks (korner, ilk yarı korneri), OpenLigaDB. `adlar.json` takım adı eşleşmeleri, sonuçlardan öğrenilir |
-| `data/auto/hareket.json` | Seçili liglerdeki bütün gelecek maçların ilk ve son oranı, %7 ve üstü düşenler (`engine/hareket.py`, yarım saatte bir) |
+| `data/auto/hareket.json` | Seçili liglerdeki bütün gelecek maçların ilk ve son oranı, %7 ve üstü düşenler (`engine/hareket.py`). GitHub zamanlaması günde 4-5 kez çalıştığı için asıl turu maç nöbetçisi yapar: yarım saatte bir ve maçlardan 8 dakika önce |
+| `data/arsiv/kapanis-*.csv` | Başlayan her maçın bütün pazarlarında ilk ve son oran; `dk` son bakışın maçtan kaç dakika önce olduğu. Kapanışa yakın saymak için `dk` ≤ 45 süz |
+| `data/auto/nba.json` | NBA eksik oyuncu listesi (`engine/nba.py`, `RSA_KEY`; ayda 125 istek, yalnızca kuponda NBA varken) |
 | `data/kaynak_listesi.json` | Yusuf'un verdiği bütün siteler, durumu ve nedeni. `deneme` adresi olanlar her sabah yoklanır (`data/auto/deneme.json`). Yeni site önerilirse buraya eklenir |
 | `data/auto/kaynaklar.json` | Kaynakların durumu (`kaynaklar.html` gösterir) |
 

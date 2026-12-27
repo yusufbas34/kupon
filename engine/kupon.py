@@ -741,13 +741,21 @@ def basket(ev, gun, t, DG={}, GB={}):
 # ---------- sabah ----------
 LIG_AD = {14: "Belçika", 2: "Portekiz", 10: "Hollanda", 13: "İskoçya", 84: "Danimarka", 17: "Suudi Arabistan", 85: "Arjantin", 9: "Brezilya", 18: "MLS", 26: "İsveç", 11: "Türkiye Süper Lig", 107: "Türkiye 1. Lig", 1: "İngiltere Premier Lig",
           12: "Championship", 3: "İspanya", 4: "İtalya", 5: "Bundesliga", 94: "2. Bundesliga", 6: "Fransa Ligue 1", 89: "Fransa Ligue 2"}
+def kapanis_say():
+    S = set()
+    for f in glob.glob(ARSIV + "/kapanis-*.csv"):
+        with open(f, encoding="utf8", newline="") as h: S |= {r["kod"] for r in csv.DictReader(h) if int(r["dk"]) <= 45}
+    return len(S)
+
 def eksik_olc(t):
     """Kaynaklar sayfasındaki 'Eksik kalan veriler' için güncel sayılar -> data/auto/eksik.json"""
     L = korner.oku().get("lig", {}); yok = [LIG_AD[l] for l, _ in korner.LIG if (L.get(str(l)) or {"ort": [0]})["ort"][0] < 30]; g = oku(os.path.join(AUTO, "guc.json"), {}); n = len(korner.LIG); GO = oku(os.path.join(AUTO, "gecmis_oran.json"), {}); gs = sum(GO.get("mac", {}).values())
     F = [m for m in oku(os.path.join(AUTO, "dosya.json"), {}).get("mac", {}).values() if m.get("sp") != 2 and m.get("bas", "") >= t.isoformat()[:10]]; S = {r["kod"] for r in arsiv_oku()}; o = 0
     for f in glob.glob(ARSIV + "/oran-*.csv"):
         with open(f, encoding="utf8", newline="") as h: o += sum(r["kod"] in S for r in csv.DictReader(h))
-    yaz(os.path.join(AUTO, "eksik.json"), dict(zaman=t.isoformat(timespec="minutes"), korner=f"{n} ligin {n - len(yok)} tanesi hazır." + (f" Beklenen: {', '.join(yok)}." if yok else ""),
+    NB = oku(os.path.join(AUTO, "nba.json"), {})
+    if "ok" in NB: kaynak("nba", ok=NB["ok"], durum="" if NB["ok"] else "liste alınamadı", adet=len(NB.get("takim", {})))
+    yaz(os.path.join(AUTO, "eksik.json"), dict(kapanis=f"Son oranı maça en çok 45 dakika kala görülen maç: {tr(kapanis_say(), 0)}.", zaman=t.isoformat(timespec="minutes"), korner=f"{n} ligin {n - len(yok)} tanesi hazır." + (f" Beklenen: {', '.join(yok)}." if yok else ""),
         guc=f"{n} ligin {len(g['lig'])} tanesi hazır, son hesap {g['gun']}." if g else "Henüz ilk veri gelmedi.", oran=f"Dış oranı ve sonucu karşılaştırılan geçmiş maç: {tr(gs, 0)}." if gs else "Geçmiş maçların toplanması henüz başlamadı.", nesine=f"Sonucu belli {o} maçın Nesine oranı birikti, hedef 1.000.",
         kadro=f"Bugünün {len(F)} futbol maçının {sum(bool(m.get('bsd')) for m in F)} tanesinde kadro bilgisi var." if F else "Bugün için kadro bekleyen maç yok.", tamam=[k for k, v in (("korner", not yok), ("guc", bool(g) and len(g["lig"]) >= n - 2), ("oran", bool(GO.get("bitti")) and gs >= 1000), ("nesine", o >= 1000)) if v]))
 

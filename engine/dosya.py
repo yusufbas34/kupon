@@ -4,7 +4,7 @@ Kullanım: python3 engine/dosya.py          (oran.yml yarım saatte bir, kupon.y
 Site bu dosyayı "Ajanlar tartışsın" için okur; ziyaretçinin tarayıcısı iddaa.com'a ulaşamazsa güncel oran da buradan gelir.
 Takım verisi maç başına günde bir kez çekilir, oran her seferinde yenilenir. Kuponu ve yüzdeyi değiştirmez."""
 import datetime as dt, json, os, re, sys, time
-import bsd, hareket, kupon as K, onu
+import bsd, hareket, kupon as K, nba, onu
 
 YOL = os.path.join(K.AUTO, "dosya.json"); S = "https://statisticsv2.iddaa.com/statistics/"
 K.kaynak = lambda *a, **k: None      # kaynaklar.json yalnızca kupon.yml işine ait: iki iş aynı dosyaya yazmasın
@@ -125,6 +125,7 @@ def main():
         F = {k: (m["h"], m["a"], dt.datetime.fromisoformat(m["bas"])) for k, m in D.items() if m["sp"] == 1 and dt.datetime.fromisoformat(m["bas"]) > t}
         for k, e in (bsd.bul(K.cek, F) or {}).items(): bsd.guncelle(K.cek, D[k], e, t)
     except (KeyError, TypeError, ValueError) as h: print("bsd:", type(h).__name__, h)
+    N = [(m["h"], m["a"], dt.datetime.fromisoformat(m["bas"])) for k, m in D.items() if m["sp"] == 2 and "NBA" in (E.get(k) or {}).get("_l", "")]; NB = nba.guncelle(N, t)
     A = K.arsiv_oku()
     for k, m in D.items():
         if any("Korner" in p for p in P.get(k, ())) and m.get("h"): m["krn"] = dict(h=kornerler(A, m["h"]), a=kornerler(A, m["a"]))
@@ -134,7 +135,7 @@ def main():
     y = os.path.join(K.AUTO, "ozet.md")
     if sys.argv[1:] == ["ozet"] and D and os.path.exists(y):
         with open(y, encoding="utf8") as f: s = f.read()
-        with open(y, "w", encoding="utf8") as f: f.write(s.split("\n## Puan durumu")[0].rstrip() + "\n\n## Puan durumu ve maç sıklığı\n" + "\n".join(ozet_satirlari(D)) + "\n\n## Kadro, hakem ve son 10 maç ortalaması (BSD)\n" + ("\n".join(f"{k} | {x}" for k, m in D.items() if dt.datetime.fromisoformat(m["bas"]) > t and (x := bsd.satir(m))) or "gelmedi") + "\n\n## Son maçlar (İ iç saha, D deplasman, sonda lig kısaltması; skor takımın gözünden)\n" + "\n".join(son_maclar(D, P, t)) + "\n")
+        with open(y, "w", encoding="utf8") as f: f.write(s.split("\n## Puan durumu")[0].rstrip() + "\n\n## Puan durumu ve maç sıklığı\n" + "\n".join(ozet_satirlari(D)) + "\n\n## Kadro, hakem ve son 10 maç ortalaması (BSD)\n" + ("\n".join(f"{k} | {x}" for k, m in D.items() if dt.datetime.fromisoformat(m["bas"]) > t and (x := bsd.satir(m))) or "gelmedi") + ("\n\n## NBA eksik oyuncular (Realtime Sports)\n" + "\n".join(NS) if (NS := nba.satirlar(NB, N)) else "") + "\n\n## Son maçlar (İ iç saha, D deplasman, sonda lig kısaltması; skor takımın gözünden)\n" + "\n".join(son_maclar(D, P, t)) + "\n")
     print(f"{len(D)} maç dosyası, {sum(bool(m.get('tablo')) for m in D.values())} puan durumu, {sum(m.get('zaman') == t.isoformat(timespec='minutes') for m in D.values())} güncel oran")
 
 if __name__ == "__main__": main()

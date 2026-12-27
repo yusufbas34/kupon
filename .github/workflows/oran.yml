@@ -14,18 +14,18 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 engine/dosya.py
-        env: {BSD_KEY: '${{ secrets.BSD_KEY }}'}
+        env: {BSD_KEY: '${{ secrets.BSD_KEY }}', RSA_KEY: '${{ secrets.RSA_KEY }}'}
       - run: python3 engine/kupon.py canli
         continue-on-error: true
       - run: |
           git config user.name "kupon-bot"; git config user.email "kupon-bot@users.noreply.github.com"
-          [ -f data/auto/onu.json ] || echo "{}" > data/auto/onu.json
-          [ -f data/auto/canli.json ] || echo "{}" > data/auto/canli.json
-          git add data/auto/dosya.json data/auto/hareket.json data/auto/canli.json data/auto/kod.json data/auto/onu.json
+          D="dosya hareket canli kod onu nba"; F=""
+          for d in $D; do [ -f data/auto/$d.json ] || echo "{}" > data/auto/$d.json; F="$F data/auto/$d.json"; done
+          git add $F data/arsiv
           git diff --cached --quiet && exit 0
-          cp data/auto/dosya.json data/auto/hareket.json data/auto/canli.json data/auto/kod.json data/auto/onu.json /tmp/
+          mkdir /tmp/y; cp $F /tmp/y/; mkdir /tmp/a; cp data/arsiv/kapanis-*.csv /tmp/a/ 2>/dev/null || true
           git commit -qm "Güncel oranlar $(TZ=Europe/Istanbul date '+%F %H.%M')"
-          for i in 1 2 3; do git push && exit 0; git fetch -q; git reset -q --hard origin/$GITHUB_REF_NAME; cp /tmp/dosya.json /tmp/hareket.json /tmp/canli.json /tmp/kod.json /tmp/onu.json data/auto/; git add data/auto/dosya.json data/auto/hareket.json data/auto/canli.json data/auto/kod.json data/auto/onu.json; git diff --cached --quiet && exit 0; git commit -qm "Güncel oranlar"; done; exit 1
+          for i in 1 2 3; do git push && exit 0; git fetch -q; git reset -q --hard origin/$GITHUB_REF_NAME; cp /tmp/y/*.json data/auto/; cp /tmp/a/*.csv data/arsiv/ 2>/dev/null || true; git add $F data/arsiv; git diff --cached --quiet && exit 0; git commit -qm "Güncel oranlar"; done; exit 1
       - if: always() && github.ref == 'refs/heads/main'
         run: gh workflow run takip.yml --ref main -R "$GITHUB_REPOSITORY"
         env: {GH_TOKEN: '${{ github.token }}'}

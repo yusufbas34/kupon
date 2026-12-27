@@ -1,6 +1,6 @@
 """Oran takibi: Nesine'nin açtığı bütün gelecek maçlarda (yalnızca seçili ligler) ilk oran, son oran ve düşüş -> data/auto/hareket.json
 dosya.py her turda (yarım saatte bir) çağırır. Kupona ve yüzdeye dokunmaz; site "Oranı düşenler" listesinde gösterir."""
-import datetime as dt, os, re
+import csv, datetime as dt, glob, os, re
 import kupon as K
 
 YOL = os.path.join(K.AUTO, "hareket.json"); ESIK, NOKTA = 7, 10      # yüzde düşüş; seçim başına saklanan nokta
@@ -32,7 +32,29 @@ def kapanis(ev, t, D):
             if (o := next((s["o"] for s in K.secenekler(E[str(i["code"])], None, kor=K.KOR_ORAN) if s["p"] == i["p"] and not s["dn"]), None)): O.setdefault(g, {})[f"{i['code']}|{i['p']}"] = [o, z]
     return {g: O[g] for g in sorted(O)[-90:]}
 
-def guncelle(ev, t): D = K.oku(YOL, {}); K.yaz(YOL, isle(ev, t, D) | {"kapanis": kapanis(ev, t, D)})
+def arsivle(t, D, yol=None):
+    """Başlayan maçın bütün pazarlarında ilk ve son oran -> data/arsiv/kapanis-<yıl-ay>.csv. dk: son bakış maçtan kaç dakika önceydi (kapanışa ne kadar yakın olduğunu gösterir)."""
+    yol = yol or K.ARSIV; V = set(); n = 0
+    for f in glob.glob(yol + "/kapanis-*.csv"):
+        with open(f, encoding="utf8", newline="") as h: V |= {r["kod"] for r in csv.DictReader(h)}
+    for k, m in D.get("mac", {}).items():
+        b = dt.datetime.fromisoformat(m["bas"])
+        if b > t or k in V or not m.get("o"): continue
+        f = os.path.join(yol, f"kapanis-{m['bas'][:7]}.csv"); var = os.path.exists(f)
+        with open(f, "a", encoding="utf8", newline="") as h:
+            w = csv.writer(h, lineterminator="\n")
+            if not var: w.writerow(["kod", "tarih", "dk", "secim", "ilk", "son"])
+            w.writerows([k, m["bas"][:10], int((b - dt.datetime.fromisoformat(D["zaman"])).total_seconds() // 60), p, x[0][1], x[-1][1]] for p, x in m["o"].items()); n += 1
+    return n
+
+def bakis(D, an, son=None):
+    """Oranlara bir sonraki bakış saati: yarım saatte bir, ayrıca her maçtan 8 dakika önce (son 12 dakikada bakıldıysa atlanır)."""
+    son = max(filter(None, (son, dt.datetime.fromisoformat(D["zaman"]) if D.get("zaman") else None)), default=an - dt.timedelta(hours=1))
+    B = [b - dt.timedelta(minutes=8) for m in D.get("mac", {}).values() if (b := dt.datetime.fromisoformat(m["bas"])) > an]
+    return min([son + dt.timedelta(minutes=30)] + [b for b in B if b - son >= dt.timedelta(minutes=12)])
+
+def guncelle(ev, t):
+    D = K.oku(YOL, {}); arsivle(t, D); K.yaz(YOL, isle(ev, t, D) | {"kapanis": kapanis(ev, t, D)})
 
 def satir(kod):
     """Özet için: bu maçta ilk açılıştan beri %4'ten fazla oynayan oranlar."""

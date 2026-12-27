@@ -3,10 +3,11 @@
   maç önü      50 (gerekirse 20) dakika kala kadro ve oran -> onu.json (onu.py); yalnızca uyarı, kupon değişmez
   devre arası  ilk yarı skoru ve ilk yarı kornerleri -> devre.json; "İY" seçimleri burada sonuçlanır
   maç bitişi   sonuç -> sonuc.json
+  oranlar      yarım saatte bir ve maçlardan 8 dakika önce bütün maçların oranı -> hareket.json, başlayanlar data/arsiv/kapanis-*.csv
 Maç o an hâlâ sürüyorsa (uzatma, geç başlama) kısa aralıkla yeniden bakar; arada hiçbir siteye istek atmaz.
 GitHub zamanlamaları saatlerce geciktiği için tek tek zamanlama yerine maçın saatini bekler."""
 import datetime as dt, json, os, subprocess, sys, time, urllib.request
-import kupon as K, onu
+import hareket, kupon as K, onu
 
 # Başlama saatinden sonra kaçıncı dakikada bakılacağı: (devre arası, bitiş)
 SAAT = {"futbol": (50, 111), "basket": (52, 118), "nba": (68, 142)}
@@ -76,14 +77,25 @@ def maconu():
         tazele()
         try: p = subprocess.run([sys.executable, "engine/dosya.py"], capture_output=True, text=True, timeout=240); print(p.stdout[-400:], p.stderr[-600:], flush=True)
         except subprocess.TimeoutExpired: print("maç önü: süre aşıldı"); return
-        git("add", "data/auto/dosya.json", "data/auto/hareket.json", "data/auto/onu.json", "data/auto/kaynaklar.json")
+        git("add", "data/auto/dosya.json", "data/auto/hareket.json", "data/auto/onu.json", "data/auto/nba.json", "data/auto/kaynaklar.json", "data/arsiv")
         if git("diff", "--cached", "--quiet").returncode == 0: return
         git("commit", "-qm", f"Maç önü kontrolü {K.simdi():%Y-%m-%d %H.%M}")
         if git("push", "-q", "origin", "HEAD:main").returncode == 0: return
         time.sleep(5)
 
+def oranlar():
+    """Yalnızca Nesine bülteni: tek istek. Gönderilemezse en güncel depo üstünde bir kez daha dener."""
+    ev = K.bulten()
+    if not ev: return
+    for _ in range(2):
+        tazele(); hareket.guncelle(ev, K.simdi()); git("add", "data/auto/hareket.json", "data/arsiv")
+        if git("diff", "--cached", "--quiet").returncode == 0: return
+        git("commit", "-qm", f"Güncel oranlar {K.simdi():%Y-%m-%d %H.%M}")
+        if git("push", "-q", "origin", "HEAD:main").returncode == 0: return
+        time.sleep(3)
+
 def nobet():
-    son = time.time() + OMUR; ERT = {}      # ertelenen iş -> yeniden bakılacak saat
+    son = time.time() + OMUR; bak = None; ERT = {}      # ertelenen iş -> yeniden bakılacak saat
     while True:
         tazele(); an = K.simdi(); B = sorted((max(s, ERT.get((t, k), s)), t, k) for s, t, k in isler(an))
         if not B: print("bekleyen maç yok"); return False
@@ -96,7 +108,13 @@ def nobet():
             if yeni or bitti: isle(yeni)
             for t, k in simdiki: ERT[t, k] = K.simdi() + dt.timedelta(minutes=TEKRAR)
             continue
-        kalan = (B[0][0] - an).total_seconds(); omur = son - time.time()
+        o = hareket.bakis(K.oku(hareket.YOL, {}), an, bak)
+        if o <= an:
+            bak = an
+            try: oranlar()
+            except Exception as x: print("oranlar:", type(x).__name__, x)
+            continue
+        kalan = (min(B[0][0], o) - an).total_seconds(); omur = son - time.time()
         if omur <= 0: return True      # süre doldu, yeni nöbetçi devralır
         print(f"sıradaki bakış {B[0][0]:%d.%m %H.%M}, {dict(onu='maç önü', devre='devre arası', bitis='maç bitişi')[B[0][1]]}", flush=True)
         time.sleep(max(1, min(kalan, omur, TAZELE)))      # yarım saatte bir yalnızca depoyu tazeler: yeni kupon çıktıysa görür
