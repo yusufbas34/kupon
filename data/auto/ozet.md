@@ -1,6 +1,6 @@
 **BUGÜNÜN KUPONLARI YAYINDA: üç ajanı çalıştırma, kupon yazma; yalnızca biten maçların sonuçlarını işle.**
 
-# 2026-12-27 taslak · oranlar 27 Ara 04.01 (Nesine)
+# 2026-12-27 taslak · oranlar 27 Ara 04.20 (Nesine)
 Seçili liglerde 9 futbol maçı var (bültende 86); 9 aday; güven yüzünden 0, MBS yüzünden 0 maç elendi.
 En güvenilir kupon %63,2; art arda 5 basamak ≈ %10,1. Şu türlerde 2 kupon çıkmadı, uyan maç az: 1,5 Üst, Maç Sonucu.
 
