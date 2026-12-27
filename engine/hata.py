@@ -14,16 +14,18 @@ DERS_N, DERS_PENCERE = 2, 10          # bir çeşidin son 10 seçiminde 2 yanlı
 CESIT = [("gol", r"1,5 Üst", "Maçta 1,5 Üst"), ("gol", r".*1,5 Üst", "Takım ya da ilk yarı 1,5 Üst"), ("korner", r".*Korner .*Üst", "Korner Üst"), ("korner", r".*Korner .*Alt", "Korner Alt"),
          ("sonuc", r"ÇŞ 1-2", "ÇŞ 1-2"), ("sonuc", r"ÇŞ ", "ÇŞ 1-X ve X-2"), ("sonuc", r"MS ", "Maç sonucu"), ("basket", r"MS ", "Basket maç sonucu"), ("basket", r"Hnd", "Basket handikap"), ("basket", r"", "Basket sayı alt/üst")]
 KAPANIS_SAAT = 3                      # son görülen oran maçtan en çok bu kadar saat önceyse kapanış sayılır
-ISARET = {"ayrisma": "Kaynaklar anlaşamıyor (piyasa, model ve kendi verimiz arasında 8 puan ve üstü fark)", "veri": "Kendi verimiz güvenden 5 puan ya da daha düşük",
+ISARET = {"ayrisma": "Kaynaklar anlaşamıyor (piyasa ile model, kornerde kendi verimiz de, arasında 8 puan ve üstü fark)", "veri": "Kornerde kendi verimiz güvenden 5 puan ya da daha düşük",
           "haber": "Güncel kadro haberi yok", "korner": "Korner beklentisi çizgiye 1 kornerden yakın", "oran": "Oran 1,07 ve altı", "dn": "Nesine'nin oran vermediği seçim"}
 # Ölçüldü (27.12.2026, BSD, 14 lig, bu sezon): bu durumlardaki maçlar da piyasanın beklediği kadar tuttu; oran bunları zaten hesaba katıyor. Ders sayılmaz.
 SUCSUZ = [["1,5 Üst'te maç başı 1 golden az atan takım", 404, 77.9, 78.7], ["ÇŞ 1-2'de son 10 maçta 4 ve üstü beraberlik", 239, 75.2, 75.3], ["ÇŞ 1-2'de denk güçler", 274, 72.9, 75.5]]
+# Ölçülüp düzeltilen kendi yanlışlarımız: (gün, ne yapıyorduk, ölçüm, ne değişti)
+DUZELTME = [["2026-12-27", "Gol ve maç sonucu seçimlerinde, iki takımın son maçlarda en çok tutturduğu seçimi öne alıyorduk.", "14 ligde 2.678 seçimde sınadık. Bu oran piyasadan belirgin yüksekken seçimlerin %76,1'i beklenirken %71,0'ı tuttu (259 seçim).", "Bu sayı gol ve maç sonucunda artık sırayı ve güveni etkilemiyor. Kornerde aynı sorun görünmedi, orada sürüyor."]]
 KARAR = {"sans": "Şanssızlık", "okuma": "Yanlış okuma", "arada": "Ortada", "belirsiz": "Veri yetersiz"}
 f1 = lambda x: K.tr(x, 1)
 
 def isaretler(i):
     """Seçimin maçtan önce bilinen hata işaretleri."""
-    s = lambda k: K.sayi(i[k]) if i.get(k) is not None else None
+    s = lambda k: K.sayi(i[k]) if i.get(k) is not None and (k != "vt" or K.vt_say(i["p"])) else None
     L = [v for v in (s("pm"), s("pl"), s("vt")) if v is not None]; W = i.get("why") or []; R = []
     if len(L) > 1 and max(L) - min(L) >= 8: R.append("ayrisma")
     if s("vt") is not None and s("vt") <= i["pr"] - 5: R.append("veri")
@@ -85,7 +87,7 @@ def ders_gecer(ad, i):
     if ad in ("Korner Üst", "Korner Alt"):
         b, c = bul(r"^Korner birleşik: beklenen toplam (\d+,\d)"), re.match(r"Korner (\d+,5) ", i["p"])
         return bool(b and c) and (K.sayi(b[1]) - K.sayi(c[1])) * (1 if ad == "Korner Üst" else -1) >= 2.5 - 1e-9
-    L = [float(v) for v in (i.get("pm"), i.get("pl"), i.get("vt")) if v is not None]
+    L = [float(v) for v in (i.get("pm"), i.get("pl"), i.get("vt") if K.vt_say(i["p"]) else None) if v is not None]
     return len(L) > 1 and min(L) >= 72
 
 def tur_ozeti(t, S, Y):
@@ -136,7 +138,7 @@ def guncelle():
     kp = dict(n=len(KP), dustu=say_(ay(lambda v: v > .004)), ayni=say_(ay(lambda v: abs(v) <= .004)), cikti=say_(ay(lambda v: v < -.004)), ort=round(100 * sum(x["al"] / x["son"] - 1 for x in KP) / len(KP), 2) if KP else None,
               tur={t: [len(v), round(100 * sum(v) / len(v), 2)] for t in (*K.TUR, "genel") if (v := [x["al"] / x["son"] - 1 for x in KP if x["t"] == t])})
     IS = {k: say(IG[k], gun, GUN["isaret"]) | {"ad": ISARET[k]} for k in ISARET}; TR = {t: tur_ozeti(t, TG[t], Y) | {"ad": "Basket" if t == "basket" else K.TUR[t][0]} for t in TG}
-    K.yaz(YOL, dict(zaman=K.simdi().isoformat(timespec="minutes"), esik=dict(n=N, z=Z, ders_n=DERS_N, ders_pencere=DERS_PENCERE, isaret_gun=GUN["isaret"]), tur=TR, isaret=IS, sucsuz=SUCSUZ, kapanis=kp, uyari=UY, sayim={k: sum(y["karar"] == k for y in Y) for k in KARAR}, yatan=Y[::-1][:60]))
+    K.yaz(YOL, dict(zaman=K.simdi().isoformat(timespec="minutes"), esik=dict(n=N, z=Z, ders_n=DERS_N, ders_pencere=DERS_PENCERE, isaret_gun=GUN["isaret"]), tur=TR, isaret=IS, sucsuz=SUCSUZ, duzeltme=DUZELTME, kapanis=kp, uyari=UY, sayim={k: sum(y["karar"] == k for y in Y) for k in KARAR}, yatan=Y[::-1][:60]))
 
 def durum(gun):
     """Sabah kupon kurulurken: (kural olan işaretler, şüpheli işaretler)"""

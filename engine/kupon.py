@@ -457,9 +457,14 @@ def verimiz(e, V, p, pm):
     if len(z) < 2: return None
     k, n = sum(q[1] for q in z), sum(q[2] for q in z); return round(100 * (k + VT_ON * pm / 100) / (n + VT_ON), 1)
 
+def vt_say(p):
+    """Takımların tutturma oranı seçime karışsın mı? Yalnızca kornerde. Gol ve maç sonucunda ölçüldü (27.12.2026, 14 lig, 2.678 seçim):
+    bu oran piyasadan 4+ puan yüksekken seçimler %76,1 yerine %71,0, düşükken %76,2 yerine %80,6 tuttu; öne almak yanlış maçı seçtiriyordu."""
+    return "Korner" in p
+
 def siralama(i):
-    """Seçim sırasında kullanılan yüzde: güven ile kendi verimizin ortalaması. Ekrandaki güveni değiştirmez."""
-    return i["pr"] if i.get("vt") is None else (i["pr"] + i["vt"]) / 2
+    """Seçim sırasında kullanılan yüzde: güven, kornerde güven ile kendi verimizin ortalaması. Ekrandaki güveni değiştirmez."""
+    return i["pr"] if i.get("vt") is None or not vt_say(i["p"]) else (i["pr"] + i["vt"]) / 2
 
 def secenekler(e, x, g=None, dg=None, kor=None, V=None):
     """kor: iki takımın birleşik korner beklentisi (birlestir). Korner geçmişi olmayan maçta korner seçimi üretilmez."""
@@ -472,8 +477,8 @@ def secenekler(e, x, g=None, dg=None, kor=None, V=None):
         pr = (pm + pl) / 2 if pl is not None else pm - 1
         pa = (korner_gorus(kor, tur, cizgi, yon) if kor else None) if kr else model_p(g, tur, cizgi, yon) if g else None
         dp = {ad: round(v, 1) for ad, q in (dg or {}).items() if (v := dis.ihtimal(q, tur, cizgi, yon, IY)) is not None}
-        vt = verimiz(e, V, p, pm); L = [v for v in (pa, vt, *dp.values()) if v is not None]
-        if L and sum(L) / len(L) < pr: pr = (pr + sum(L) / len(L)) / 2      # geçmiş, kendi verimiz ve dış görüşler güveni düşürebilir, yükseltemez
+        vt = verimiz(e, V, p, pm); L = [v for v in (pa, vt if vt_say(p) else None, *dp.values()) if v is not None]
+        if L and sum(L) / len(L) < pr: pr = (pr + sum(L) / len(L)) / 2      # geçmiş, (kornerde) kendi verimiz ve dış görüşler güveni düşürebilir, yükseltemez
         xo = dis.dis_oran((dg or {}).get("Avrupa piyasası"), tur, cizgi, yon)
         xf = dis.yazilan_oran((dg or {}).get("Avrupa piyasası"), p)[1]
         S.append(dict(vt=vt, xo=tr(xo) if xo else None, xf=tr(xf) if xf else None, dis=dp, pa=round(pa, 1) if pa is not None else None, p=p, anlam=anlam, o=o, pm=round(pm, 1), pl=round(pl, 1) if pl is not None else None, pr=int(pr), mbs=mbs, dn=dn))
@@ -550,7 +555,7 @@ def futbol_item(e, x, S, t, A, B, G, eksik=None):
     why += [f"Risk: Seçimin yatma ihtimali %{100-s['pr']}." + (f" Piyasa ile model arasında {tr(fark,0)} puan fark var." if fark > KURAL["fark"] else ""),
             "Kadro ve sakatlık " + eksik_yazi(eksik) + "." if eksik else "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
             f"Güven: " + (f"(%{tr(s['pm'],1)} piyasa + %{tr(s['pl'],1)} model) / 2" if m_ else f"%{tr(s['pm'],1)} piyasa − 1 puan (model yok)") +
-            (", geçmiş maçlar ve dış görüşler daha düşük olduğu için aşağı çekildi" if (L := [v for v in (s["pa"], s.get("vt"), *s["dis"].values()) if v is not None]) and sum(L) / len(L) < s["pr"] else "") + f" → %{s['pr']}."]
+            (", geçmiş maçlar ve dış görüşler daha düşük olduğu için aşağı çekildi" if (L := [v for v in (s["pa"], s.get("vt") if vt_say(s["p"]) else None, *s["dis"].values()) if v is not None]) and sum(L) / len(L) < s["pr"] else "") + f" → %{s['pr']}."]
     return dict(id=str(e["C"]), code=e["C"], m=ad, l=e["_l"], t=e["T"], mbs=s["mbs"], p=s["p"], o=tr(s["o"]), pm=s["pm"], pl=s["pl"],
                 pf=None, px=None, xf=s["xf"], xo=s["xo"], dn=s["dn"], pr=s["pr"], vt=s.get("vt"), res="pending", score="",
                 alt=[f"{q['p']} {tr(q['o'])}{' (Nesine yok)' if q['dn'] else ''} (%{q['pr']})" for q in S[1:4]], why=why,
@@ -559,7 +564,7 @@ def futbol_item(e, x, S, t, A, B, G, eksik=None):
                 form=dict(h=form_kutu(*F[0]), a=form_kutu(*F[1])), _b={k: v["toplam"] for k, v in B.items()} | {"ust": {k: v["ust"] for k, v in B.items()}}, _eksik=eksik, _s=S[:4], _uyari=[w for w, v in (("korner geçmişi yok, yalnızca piyasa", "Korner" in s["p"] and not B.get("korner")), (f"güven %{KURAL['pr_hedef']} altında", s["pr"] < KURAL["pr_hedef"]), ("Nesine'de yok, dış oran", s["dn"]), ("model yok", not m_ and not s["dis"]), (f"piyasa-model farkı {tr(fark,0)}", fark > KURAL["fark"])) if v])
 
 def sira(i):
-    """Önce hata analistinin ek kontrolüne takılmayan, sonra hedef güveni tutan, sonra Nesine'de olan, sonra kendi verimizle birlikte değeri en iyi olan (siralama x oran)."""
+    """Önce hata analistinin ek kontrolüne takılmayan, sonra hedef güveni tutan, sonra Nesine'de olan, sonra değeri en iyi olan (siralama x oran)."""
     return "ders" in (i.get("_hata") or []), i["pr"] < KURAL["pr_hedef"], bool(i.get("dn")), bool(i.get("_hata")), -siralama(i) * sayi(i["o"])
 
 def kupon_kur(T, gun):
@@ -997,7 +1002,7 @@ def kasa(ladder):
 
 def ozet(d):
     """Yorum için kısa özet: uzun analizler yok, yalnızca karar için gerekenler."""
-    s = lambda i: f"{ank(i)} | {i['t']} {i['m']} | {i['l']} | {i['p']} {i['o']} | piyasa {i['pm']} model {i.get('pl') or '-'} geçmiş {(i.get('_s') or [{}])[0].get('pa') or i.get('pa') or '-'}{f" bizim veri {v}" if (v := i.get('vt')) is not None else ''}{''.join(f" · {ad} {v}" for ad, v in ((i.get('_s') or [{}])[0].get('dis') or {}).items())} → %{i['pr']} (başa baş %{basabas(i['o'])}) | alt: {'; '.join(i['alt']) or '-'}" + (f" | ⚠ {', '.join(i['_uyari'])}" if i.get("_uyari") else "")
+    s = lambda i: f"{ank(i)} | {i['t']} {i['m']} | {i['l']} | {i['p']} {i['o']} | piyasa {i['pm']} model {i.get('pl') or '-'} geçmiş {(i.get('_s') or [{}])[0].get('pa') or i.get('pa') or '-'}{f" bizim veri {v}" if (v := i.get('vt')) is not None and vt_say(i['p']) else ''}{''.join(f" · {ad} {v}" for ad, v in ((i.get('_s') or [{}])[0].get('dis') or {}).items())} → %{i['pr']} (başa baş %{basabas(i['o'])}) | alt: {'; '.join(i['alt']) or '-'}" + (f" | ⚠ {', '.join(i['_uyari'])}" if i.get("_uyari") else "")
     def bs(i):
         b = i.get("_b") or {}
         return [f"  birleşik: " + " | ".join(f"{k} {tr(b[k],1)} (" + ", ".join(f"{c}Ü %{p}" for c, p in b["ust"][k].items()) + ")" for k in CIZGI if k in b)] if b.get("ust") else []

@@ -1,5 +1,5 @@
 {
- "zaman": "2026-12-27T16:20+03:00",
+ "zaman": "2026-12-27T17:47+03:00",
  "esik": {
   "n": 20,
   "z": -2,
@@ -34,14 +34,14 @@
    "ad": "1,5 Üst"
   },
   "korner": {
-   "n": 4,
-   "tutan": 4,
-   "beklenen": 3.2,
+   "n": 5,
+   "tutan": 5,
+   "beklenen": 4.0,
    "cesit": {
     "Korner Üst": {
-     "n": 2,
-     "tutan": 2,
-     "beklenen": 1.6,
+     "n": 3,
+     "tutan": 3,
+     "beklenen": 2.4,
      "okuma": 0,
      "ders": null
     },
@@ -57,14 +57,14 @@
    "ad": "Korner"
   },
   "sonuc": {
-   "n": 4,
+   "n": 5,
    "tutan": 3,
-   "beklenen": 3.0,
+   "beklenen": 3.8,
    "cesit": {
     "ÇŞ 1-2": {
-     "n": 1,
+     "n": 2,
      "tutan": 1,
-     "beklenen": 0.8,
+     "beklenen": 1.5,
      "okuma": 0,
      "ders": null
     },
@@ -84,7 +84,8 @@
     }
    },
    "neden": {
-    "sans": 1
+    "sans": 1,
+    "belirsiz": 1
    },
    "ad": "Maç Sonucu"
   },
@@ -130,7 +131,7 @@
    "z": -0.81,
    "dinlenme": null,
    "suphe": false,
-   "ad": "Kaynaklar anlaşamıyor (piyasa, model ve kendi verimiz arasında 8 puan ve üstü fark)"
+   "ad": "Kaynaklar anlaşamıyor (piyasa ile model, kornerde kendi verimiz de, arasında 8 puan ve üstü fark)"
   },
   "veri": {
    "n": 0,
@@ -140,7 +141,7 @@
    "z": 0,
    "dinlenme": null,
    "suphe": false,
-   "ad": "Kendi verimiz güvenden 5 puan ya da daha düşük"
+   "ad": "Kornerde kendi verimiz güvenden 5 puan ya da daha düşük"
   },
   "haber": {
    "n": 20,
@@ -173,11 +174,11 @@
    "ad": "Oran 1,07 ve altı"
   },
   "dn": {
-   "n": 4,
-   "tutan": 4,
-   "beklenen": 3.2,
-   "son_n": 4,
-   "z": 1.02,
+   "n": 5,
+   "tutan": 5,
+   "beklenen": 4.0,
+   "son_n": 5,
+   "z": 1.15,
    "dinlenme": null,
    "suphe": false,
    "ad": "Nesine'nin oran vermediği seçim"
@@ -203,8 +204,16 @@
    75.5
   ]
  ],
+ "duzeltme": [
+  [
+   "2026-12-27",
+   "Gol ve maç sonucu seçimlerinde, iki takımın son maçlarda en çok tutturduğu seçimi öne alıyorduk.",
+   "14 ligde 2.678 seçimde sınadık. Bu oran piyasadan belirgin yüksekken seçimlerin %76,1'i beklenirken %71,0'ı tuttu (259 seçim).",
+   "Bu sayı gol ve maç sonucunda artık sırayı ve güveni etkilemiyor. Kornerde aynı sorun görünmedi, orada sürüyor."
+  ]
+ ],
  "kapanis": {
-  "n": 10,
+  "n": 11,
   "dustu": {
    "n": 4,
    "tutan": 1
@@ -214,18 +223,18 @@
    "tutan": 4
   },
   "cikti": {
-   "n": 0,
+   "n": 1,
    "tutan": 0
   },
-  "ort": 0.69,
+  "ort": 0.55,
   "tur": {
    "gol": [
     4,
     0.46
    ],
    "sonuc": [
-    3,
-    1.26
+    4,
+    0.72
    ],
    "genel": [
     3,
@@ -241,28 +250,34 @@
   "3409994|Korner 13,5 Alt": [
    "dn"
   ],
-  "3409929|Korner 7,5 Üst": [
-   "dn"
-  ],
-  "3409995|ÇŞ 1-2": [
-   "ayrisma"
-  ],
-  "3409860|ÇŞ 1-2": [],
-  "g3409993|MS 2": [
-   "ayrisma"
-  ],
-  "g3409995|Ev 1,5 Üst": [
-   "ayrisma"
-  ],
+  "3409995|ÇŞ 1-2": [],
+  "g3409993|MS 2": [],
+  "g3409995|Ev 1,5 Üst": [],
   "g3409994|Korner 10,5 Üst": []
  },
  "sayim": {
   "sans": 5,
   "okuma": 7,
   "arada": 4,
-  "belirsiz": 22
+  "belirsiz": 23
  },
  "yatan": [
+  {
+   "tur": "sonuc",
+   "gun": "2026-12-27",
+   "kupon": "Maç Sonucu Kuponu 1",
+   "kod": "3409860",
+   "m": "Anderlecht – St. Truidense",
+   "l": "Belçika Pro Lig",
+   "p": "ÇŞ 1-2",
+   "o": "1,10",
+   "pr": 75,
+   "skor": "İY 2-1, MS 2-2",
+   "karar": "belirsiz",
+   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "isaret": [],
+   "kapanis": 1.11
+  },
   {
    "tur": "genel",
    "gun": "2026-12-26",
