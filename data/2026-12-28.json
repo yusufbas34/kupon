@@ -7,34 +7,177 @@
  "status": "pending",
  "coupons": [
   {
-   "tur": "korner",
-   "name": "Korner Kuponu 1",
-   "odd": "1,18",
-   "conf": 54.0,
-   "status": "pending",
-   "note": "Risk: pas (başa baş için güven %84,7 gerekir). Korner 1 güven %54 ve oran 1,18 ile başa baş %84,7'nin çok altında kalıyor; pas, ille oynanacaksa bu kupon ve en çok kasanın %0,5'i, tutma ihtimali bu sepetin en yüksekleri arasında.",
+   "conf": 54,
+   "id": "d28k1",
    "items": [
     {
-     "id": "3409916",
+     "alt": [],
      "code": 3409916,
-     "m": "Gil Vicente – Arouca",
-     "l": "Portekiz Premier Lig",
-     "t": "21:45",
-     "mbs": 1,
-     "p": "Korner 6,5 Üst",
-     "o": "1,06",
-     "pm": 76.3,
-     "pl": null,
-     "pf": null,
-     "px": null,
-     "xf": null,
-     "xo": null,
      "dn": false,
+     "form": {
+      "a": {
+       "last": [
+        {
+         "d": "2026-12-19",
+         "ft": "1-1",
+         "ht": "1-1",
+         "opp": "Casa Pia (İ)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-11",
+         "ft": "1-1",
+         "ht": "1-0",
+         "opp": "Académico de Viseu (D)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-05",
+         "ft": "2-3",
+         "ht": "1-2",
+         "opp": "Braga (D)",
+         "r": "M"
+        },
+        {
+         "d": "2026-11-28",
+         "ft": "0-0",
+         "ht": "0-0",
+         "opp": "Rio Ave (İ)",
+         "r": "B"
+        },
+        {
+         "d": "2026-11-21",
+         "ft": "1-2",
+         "ht": "0-1",
+         "opp": "CD Mafra (D)",
+         "r": "M"
+        }
+       ],
+       "side": "maç",
+       "team": "Arouca"
+      },
+      "h": {
+       "last": [
+        {
+         "d": "2026-12-19",
+         "ft": "1-0",
+         "ht": "0-0",
+         "opp": "Alverca (D)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-12",
+         "ft": "0-4",
+         "ht": "0-0",
+         "opp": "Sporting Lizbon (İ)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-06",
+         "ft": "0-1",
+         "ht": "0-1",
+         "opp": "CF Estrela (D)",
+         "r": "M"
+        },
+        {
+         "d": "2026-11-29",
+         "ft": "4-1",
+         "ht": "1-0",
+         "opp": "Estoril-Praia (İ)",
+         "r": "G"
+        },
+        {
+         "d": "2026-11-22",
+         "ft": "3-1",
+         "ht": "1-1",
+         "opp": "SC Olhanense (İ)",
+         "r": "G"
+        }
+       ],
+       "side": "maç",
+       "team": "Gil Vicente"
+      }
+     },
+     "ham": {
+      "aralarinda": [
+       "05-11 iç FC Arouca 1-3 LP",
+       "12-28 dep FC Arouca 2-2 LP",
+       "05-10 iç FC Arouca 1-1 LP",
+       "12-27 dep FC Arouca 1-1 LP"
+      ],
+      "dep": [
+       "12-19 iç Casa Pia 1-1 LP",
+       "12-11 dep Académico de Viseu 1-1 LP",
+       "12-05 dep Braga 2-3 LP",
+       "11-28 iç Rio Ave 0-0 LP",
+       "11-21 dep CD Mafra 1-2 TDP",
+       "11-06 dep Famalicao 0-1 LP",
+       "11-01 iç N. Madeira 1-0 LP",
+       "10-24 dep Alverca 1-0 LP",
+       "10-18 dep CF Os Belenenses 4-3 TDP",
+       "10-11 iç CF Estrela 1-0 LP"
+      ],
+      "ev": [
+       "12-19 dep Alverca 1-0 LP",
+       "12-12 iç Sporting Lizbon 0-4 LP",
+       "12-06 dep CF Estrela 0-1 LP",
+       "11-29 iç Estoril-Praia 4-1 LP",
+       "11-22 iç SC Olhanense 3-1 TDP",
+       "11-08 dep Santa Clara 2-1 LP",
+       "11-02 iç Vitoria de Guimaraes 0-0 LP",
+       "10-29 dep Benfica 1-4 LK",
+       "10-24 iç Porto 0-1 LP",
+       "10-19 dep Braga 2-1 LP"
+      ],
+      "tablo": {
+       "a": {
+        "d": 5,
+        "ga": 13,
+        "gf": 17,
+        "l": 4,
+        "p": 15,
+        "pt": 23,
+        "r": 7,
+        "w": 6
+       },
+       "h": {
+        "d": 3,
+        "f": "Konferans Ligi Elemeleri",
+        "ga": 14,
+        "gf": 15,
+        "l": 5,
+        "p": 15,
+        "pt": 24,
+        "r": 5,
+        "w": 7
+       },
+       "lig": "Liga Portugal 26/27",
+       "n": 18
+      }
+     },
+     "id": "3409916",
+     "l": "Portekiz Premier Lig",
+     "m": "Gil Vicente – Arouca",
+     "mbs": 1,
+     "o": "1,06",
+     "p": "Korner 6,5 Üst",
+     "pf": null,
+     "pl": null,
+     "pm": 76.3,
      "pr": 75,
-     "vt": null,
+     "px": null,
      "res": "pending",
      "score": "",
-     "alt": [],
+     "src": [
+      "Nesine bülteni (28 Ara 05.41)",
+      "iddaa·lab modeli (28 Ara 05.41)",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner: BSD, bu sezonun maçları",
+      "Kadro: otomatik kontrol edilmedi",
+      "BetExplorer dış piyasa (28 Ara 06.55): korner pazarı sitede yok, dış oran alınamadı"
+     ],
+     "t": "21:45",
+     "vt": null,
      "why": [
       "Seçim: maçta toplam en az 7 korner olursa tutar, aksi halde yatar.",
       "Piyasa: Nesine oranı 1,06 → pay ayıklanınca %76,3.",
@@ -55,178 +198,174 @@
       "Eksik veri: korner geçmişi yok (maç maç tutma oranı hesaplanamadı) ve model görüşü yok.",
       "Tablo ve takvim: Gil Vicente 5. (15-14), Arouca 7. (17-13); ikisi de son 14 günde 1 maç oynadı."
      ],
+     "xf": null,
+     "xo": null
+    },
+    {
+     "alt": [
+      "İY Korner 5,5 Alt 1,11 (%72)"
+     ],
+     "code": 3409911,
+     "dn": false,
+     "form": {
+      "a": {
+       "last": [
+        {
+         "d": "2026-12-22",
+         "ft": "3-2",
+         "ht": "1-0",
+         "opp": "Académico de Viseu (İ)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-17",
+         "ft": "4-2",
+         "ht": "2-2",
+         "opp": "KF Egnatia Rrogozhine (İ)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-14",
+         "ft": "2-3",
+         "ht": "0-1",
+         "opp": "Benfica (D)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-10",
+         "ft": "0-1",
+         "ht": "0-0",
+         "opp": "Brann (D)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-05",
+         "ft": "3-2",
+         "ht": "2-1",
+         "opp": "FC Arouca (İ)",
+         "r": "G"
+        }
+       ],
+       "side": "maç",
+       "team": "Braga"
+      },
+      "h": {
+       "last": [
+        {
+         "d": "2026-12-20",
+         "ft": "1-1",
+         "ht": "1-0",
+         "opp": "CF Estrela (D)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-16",
+         "ft": "4-1",
+         "ht": "2-1",
+         "opp": "Lusitânia de Lourosa (İ)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-12",
+         "ft": "1-2",
+         "ht": "0-1",
+         "opp": "Rio Ave (İ)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-04",
+         "ft": "2-3",
+         "ht": "2-1",
+         "opp": "Sporting Lizbon (D)",
+         "r": "M"
+        },
+        {
+         "d": "2026-11-27",
+         "ft": "1-2",
+         "ht": "0-1",
+         "opp": "N. Madeira (İ)",
+         "r": "M"
+        }
+       ],
+       "side": "maç",
+       "team": "Maritimo"
+      }
+     },
+     "ham": {
+      "aralarinda": [],
+      "dep": [
+       "12-22 iç Académico de Viseu 3-2 LP",
+       "12-17 iç KF Egnatia Rrogozhine 4-2 UAK",
+       "12-14 dep Benfica 2-3 LP",
+       "12-10 dep Brann 0-1 UAK",
+       "12-05 iç FC Arouca 3-2 LP",
+       "11-30 dep Casa Pia 1-1 LP",
+       "11-26 iç Kuopion 4-0 UAK",
+       "11-21 dep Vitoria de Guimaraes 2-0 TDP",
+       "11-08 dep Rio Ave 1-0 LP",
+       "11-05 dep AGF Aarhus 0-0 UAK"
+      ],
+      "ev": [
+       "12-20 dep CF Estrela 1-1 LP",
+       "12-16 iç Lusitânia de Lourosa 4-1 TDP",
+       "12-12 iç Rio Ave 1-2 LP",
+       "12-04 dep Sporting Lizbon 2-3 LP",
+       "11-27 iç N. Madeira 1-2 LP",
+       "11-21 iç GD Chaves 0-0 TDP",
+       "11-01 iç Santa Clara 0-2 LP",
+       "10-27 dep Sporting Lizbon 1-2 LK",
+       "10-23 dep Vitoria de Guimaraes 0-5 LP",
+       "10-18 dep Alcochetense 2-1 TDP"
+      ],
+      "tablo": {
+       "a": {
+        "d": 3,
+        "ga": 19,
+        "gf": 22,
+        "l": 5,
+        "p": 15,
+        "pt": 24,
+        "r": 6,
+        "w": 7
+       },
+       "h": {
+        "d": 3,
+        "f": "Düşme",
+        "ga": 29,
+        "gf": 14,
+        "l": 9,
+        "p": 14,
+        "pt": 9,
+        "r": 17,
+        "w": 2
+       },
+       "lig": "Liga Portugal 26/27",
+       "n": 18
+      }
+     },
+     "id": "3409911",
+     "l": "Portekiz Premier Lig",
+     "m": "Maritimo – Braga",
+     "mbs": 1,
+     "o": "1,11",
+     "p": "Korner 6,5 Üst",
+     "pf": null,
+     "pl": null,
+     "pm": 73.1,
+     "pr": 72,
+     "px": null,
+     "res": "pending",
+     "score": "",
      "src": [
       "Nesine bülteni (28 Ara 05.41)",
       "iddaa·lab modeli (28 Ara 05.41)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner: BSD, bu sezonun maçları",
-      "Kadro: otomatik kontrol edilmedi"
+      "Kadro: otomatik kontrol edilmedi",
+      "BetExplorer dış piyasa (28 Ara 06.55): korner pazarı sitede yok, dış oran alınamadı"
      ],
-     "form": {
-      "h": {
-       "team": "Gil Vicente",
-       "side": "maç",
-       "last": [
-        {
-         "r": "G",
-         "d": "2026-12-19",
-         "opp": "Alverca (D)",
-         "ft": "1-0",
-         "ht": "0-0"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-12",
-         "opp": "Sporting Lizbon (İ)",
-         "ft": "0-4",
-         "ht": "0-0"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-06",
-         "opp": "CF Estrela (D)",
-         "ft": "0-1",
-         "ht": "0-1"
-        },
-        {
-         "r": "G",
-         "d": "2026-11-29",
-         "opp": "Estoril-Praia (İ)",
-         "ft": "4-1",
-         "ht": "1-0"
-        },
-        {
-         "r": "G",
-         "d": "2026-11-22",
-         "opp": "SC Olhanense (İ)",
-         "ft": "3-1",
-         "ht": "1-1"
-        }
-       ]
-      },
-      "a": {
-       "team": "Arouca",
-       "side": "maç",
-       "last": [
-        {
-         "r": "B",
-         "d": "2026-12-19",
-         "opp": "Casa Pia (İ)",
-         "ft": "1-1",
-         "ht": "1-1"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-11",
-         "opp": "Académico de Viseu (D)",
-         "ft": "1-1",
-         "ht": "1-0"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-05",
-         "opp": "Braga (D)",
-         "ft": "2-3",
-         "ht": "1-2"
-        },
-        {
-         "r": "B",
-         "d": "2026-11-28",
-         "opp": "Rio Ave (İ)",
-         "ft": "0-0",
-         "ht": "0-0"
-        },
-        {
-         "r": "M",
-         "d": "2026-11-21",
-         "opp": "CD Mafra (D)",
-         "ft": "1-2",
-         "ht": "0-1"
-        }
-       ]
-      }
-     },
-     "ham": {
-      "ev": [
-       "12-19 dep Alverca 1-0 LP",
-       "12-12 iç Sporting Lizbon 0-4 LP",
-       "12-06 dep CF Estrela 0-1 LP",
-       "11-29 iç Estoril-Praia 4-1 LP",
-       "11-22 iç SC Olhanense 3-1 TDP",
-       "11-08 dep Santa Clara 2-1 LP",
-       "11-02 iç Vitoria de Guimaraes 0-0 LP",
-       "10-29 dep Benfica 1-4 LK",
-       "10-24 iç Porto 0-1 LP",
-       "10-19 dep Braga 2-1 LP"
-      ],
-      "dep": [
-       "12-19 iç Casa Pia 1-1 LP",
-       "12-11 dep Académico de Viseu 1-1 LP",
-       "12-05 dep Braga 2-3 LP",
-       "11-28 iç Rio Ave 0-0 LP",
-       "11-21 dep CD Mafra 1-2 TDP",
-       "11-06 dep Famalicao 0-1 LP",
-       "11-01 iç N. Madeira 1-0 LP",
-       "10-24 dep Alverca 1-0 LP",
-       "10-18 dep CF Os Belenenses 4-3 TDP",
-       "10-11 iç CF Estrela 1-0 LP"
-      ],
-      "aralarinda": [
-       "05-11 iç FC Arouca 1-3 LP",
-       "12-28 dep FC Arouca 2-2 LP",
-       "05-10 iç FC Arouca 1-1 LP",
-       "12-27 dep FC Arouca 1-1 LP"
-      ],
-      "tablo": {
-       "lig": "Liga Portugal 26/27",
-       "n": 18,
-       "h": {
-        "r": 5,
-        "p": 15,
-        "w": 7,
-        "d": 3,
-        "l": 5,
-        "gf": 15,
-        "ga": 14,
-        "pt": 24,
-        "f": "Konferans Ligi Elemeleri"
-       },
-       "a": {
-        "r": 7,
-        "p": 15,
-        "w": 6,
-        "d": 5,
-        "l": 4,
-        "gf": 17,
-        "ga": 13,
-        "pt": 23
-       }
-      }
-     }
-    },
-    {
-     "id": "3409911",
-     "code": 3409911,
-     "m": "Maritimo – Braga",
-     "l": "Portekiz Premier Lig",
      "t": "21:00",
-     "mbs": 1,
-     "p": "Korner 6,5 Üst",
-     "o": "1,11",
-     "pm": 73.1,
-     "pl": null,
-     "pf": null,
-     "px": null,
-     "xf": null,
-     "xo": null,
-     "dn": false,
-     "pr": 72,
      "vt": null,
-     "res": "pending",
-     "score": "",
-     "alt": [
-      "İY Korner 5,5 Alt 1,11 (%72)"
-     ],
      "why": [
       "Seçim: maçta toplam en az 7 korner olursa tutar, aksi halde yatar.",
       "Piyasa: Nesine oranı 1,11 → pay ayıklanınca %73,1.",
@@ -246,166 +385,22 @@
       "Eksik veri: korner geçmişi çok kısa (Maritimo 1, Braga 2 maç), model görüşü yok.",
       "Tablo ve takvim: Maritimo 17. (14-29), Braga 6. (22-19); Braga son 14 günde 3 maç oynadı. Oran 1,11 için başa baş %90,1 gerekiyor."
      ],
-     "src": [
-      "Nesine bülteni (28 Ara 05.41)",
-      "iddaa·lab modeli (28 Ara 05.41)",
-      "iddaa.com takım geçmişi (son 20 maç)",
-      "Korner: BSD, bu sezonun maçları",
-      "Kadro: otomatik kontrol edilmedi"
-     ],
-     "form": {
-      "h": {
-       "team": "Maritimo",
-       "side": "maç",
-       "last": [
-        {
-         "r": "B",
-         "d": "2026-12-20",
-         "opp": "CF Estrela (D)",
-         "ft": "1-1",
-         "ht": "1-0"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-16",
-         "opp": "Lusitânia de Lourosa (İ)",
-         "ft": "4-1",
-         "ht": "2-1"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-12",
-         "opp": "Rio Ave (İ)",
-         "ft": "1-2",
-         "ht": "0-1"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-04",
-         "opp": "Sporting Lizbon (D)",
-         "ft": "2-3",
-         "ht": "2-1"
-        },
-        {
-         "r": "M",
-         "d": "2026-11-27",
-         "opp": "N. Madeira (İ)",
-         "ft": "1-2",
-         "ht": "0-1"
-        }
-       ]
-      },
-      "a": {
-       "team": "Braga",
-       "side": "maç",
-       "last": [
-        {
-         "r": "G",
-         "d": "2026-12-22",
-         "opp": "Académico de Viseu (İ)",
-         "ft": "3-2",
-         "ht": "1-0"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-17",
-         "opp": "KF Egnatia Rrogozhine (İ)",
-         "ft": "4-2",
-         "ht": "2-2"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-14",
-         "opp": "Benfica (D)",
-         "ft": "2-3",
-         "ht": "0-1"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-10",
-         "opp": "Brann (D)",
-         "ft": "0-1",
-         "ht": "0-0"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-05",
-         "opp": "FC Arouca (İ)",
-         "ft": "3-2",
-         "ht": "2-1"
-        }
-       ]
-      }
-     },
-     "ham": {
-      "ev": [
-       "12-20 dep CF Estrela 1-1 LP",
-       "12-16 iç Lusitânia de Lourosa 4-1 TDP",
-       "12-12 iç Rio Ave 1-2 LP",
-       "12-04 dep Sporting Lizbon 2-3 LP",
-       "11-27 iç N. Madeira 1-2 LP",
-       "11-21 iç GD Chaves 0-0 TDP",
-       "11-01 iç Santa Clara 0-2 LP",
-       "10-27 dep Sporting Lizbon 1-2 LK",
-       "10-23 dep Vitoria de Guimaraes 0-5 LP",
-       "10-18 dep Alcochetense 2-1 TDP"
-      ],
-      "dep": [
-       "12-22 iç Académico de Viseu 3-2 LP",
-       "12-17 iç KF Egnatia Rrogozhine 4-2 UAK",
-       "12-14 dep Benfica 2-3 LP",
-       "12-10 dep Brann 0-1 UAK",
-       "12-05 iç FC Arouca 3-2 LP",
-       "11-30 dep Casa Pia 1-1 LP",
-       "11-26 iç Kuopion 4-0 UAK",
-       "11-21 dep Vitoria de Guimaraes 2-0 TDP",
-       "11-08 dep Rio Ave 1-0 LP",
-       "11-05 dep AGF Aarhus 0-0 UAK"
-      ],
-      "aralarinda": [],
-      "tablo": {
-       "lig": "Liga Portugal 26/27",
-       "n": 18,
-       "h": {
-        "r": 17,
-        "p": 14,
-        "w": 2,
-        "d": 3,
-        "l": 9,
-        "gf": 14,
-        "ga": 29,
-        "pt": 9,
-        "f": "Düşme"
-       },
-       "a": {
-        "r": 6,
-        "p": 15,
-        "w": 7,
-        "d": 3,
-        "l": 5,
-        "gf": 22,
-        "ga": 19,
-        "pt": 24
-       }
-      }
-     }
+     "xf": null,
+     "xo": null
     }
    ],
-   "id": "d28k1",
+   "name": "Korner Kuponu 1",
+   "note": "Risk: pas (başa baş için güven %84,7 gerekir). Korner 1 güven %54 ve oran 1,18 ile başa baş %84,7'nin çok altında kalıyor; pas, ille oynanacaksa bu kupon ve en çok kasanın %0,5'i, tutma ihtimali bu sepetin en yüksekleri arasında.",
+   "odd": "1,18",
    "puan": {
-    "sef": [
-     3.5,
-     "Korner beklentisi çizginin üstünde, ama 1,18 oran %54 ihtimali karşılamıyor ve iki maçta da korner geçmişi çok eksik.",
+    "analizci": [
+     4,
+     "Korner çizgileri beklentinin rahat altında, ama oranlar çok düşük, korner geçmişi yok ve ikinci maçın güveni %72.",
      "ajan"
     ],
     "arastirmaci": [
-     2.0,
+     2,
      "Güven %54, başa baş için gereken %84,7'nin çok altında; Maritimo–Braga'da güven %75 altında, model yok, haber teyidi yok.",
-     "ajan"
-    ],
-    "analizci": [
-     4.0,
-     "Korner çizgileri beklentinin rahat altında, ama oranlar çok düşük, korner geçmişi yok ve ikinci maçın güveni %72.",
      "ajan"
     ],
     "risk": [
@@ -413,47 +408,30 @@
      "Oran riskin yaklaşık %64'ünü karşılıyor (güven %54, başa baş %84,7); iki ayakta da korner geçmişi zayıf, bu yüzden tek kupon için bile düşük puan.",
      "ajan"
     ],
-    "veri": [
-     4,
-     "Karşılaştıracak dış oran yok.",
-     "hesap"
+    "sef": [
+     3.5,
+     "Korner beklentisi çizginin üstünde, ama 1,18 oran %54 ihtimali karşılamıyor ve iki maçta da korner geçmişi çok eksik.",
+     "ajan"
     ],
     "skor": [
      5,
      "Karnede bu türden 8 seçim var, yorum için az.",
      "hesap"
+    ],
+    "veri": [
+     4,
+     "Karşılaştıracak dış oran yok.",
+     "hesap"
     ]
-   }
+   },
+   "status": "pending",
+   "tur": "korner"
   },
   {
+   "conf": 6,
    "id": "d28g1",
-   "tur": "genel",
-   "name": "Genel Kupon",
-   "odd": "8,24",
-   "conf": 6.0,
-   "status": "pending",
-   "note": "Sürpriz kupon: 3 maç, yüksek oran, güven sınırı yok. Risk: pas (başa baş için güven %12,1 gerekir). Genel Kupon taslağı (16,81) güven %3,3 ile başa baş %5,9'un, analizcinin yeni hali (8,24, yaklaşık %6) ise başa baş %12,1'in altında; pas, oyuncu verisi yok, merdivene uygun değil ve bilerek sürpriz kalır.",
    "items": [
     {
-     "id": "g3409916",
-     "code": 3409916,
-     "m": "Gil Vicente – Arouca",
-     "l": "Portekiz Premier Lig",
-     "t": "21:45",
-     "mbs": 1,
-     "p": "MS 1",
-     "o": "1,86",
-     "pm": 44.7,
-     "pl": 47.2,
-     "pf": null,
-     "px": null,
-     "xf": null,
-     "xo": "2,05",
-     "dn": false,
-     "pr": 43,
-     "vt": null,
-     "res": "pending",
-     "score": "",
      "alt": [
       "MS 2 3,10 (%26)",
       "MS 1 1,86 (%43)",
@@ -477,122 +455,98 @@
       "Şut: Mateo Flores 2+ 1,79 (%47)",
       "Şut: Pablo Gozalbez 2+ 1,79 (%47)"
      ],
-     "why": [
-      "Seçim: ev sahibi kazanırsa tutar, aksi halde yatar.",
-      "Piyasa: Nesine oranı 1,86 → pay ayıklanınca %44,7.",
-      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,5 (1,2 + 1,3) → 1,5 üst %72, 2,5 üst %46, 3,5 üst %25.",
-      "Korner istatistiği: Gil Vicente maç başı genelde 4,2 kullandı / 4,4 rakip (son 5), iç sahada 3,2 kullandı / 4,4 rakip (son 5); Arouca maç başı genelde 4,7 kullandı / 5,8 rakip (son 5), dış sahada 2,5 kullandı / 7,7 rakip (son 5).",
-      "Kadro ve sakatlık (BSD): Gil Vicente: bildirilen eksik yok; Arouca: bildirilen eksik yok.",
-      "Dış piyasa: Avrupa bahis şirketlerinin ortalama oranı 2,05, Nesine 1,86.",
-      "Güven: %43.",
-      "Yorum: MS 1 oranı 1,86, güven %43, başa baş %52,1. Gil Vicente tabloda 5. ve son 5 lig maçının 3'ünü kazandı; Arouca son 5 lig maçında galibiyet alamadı (3 beraberlik, 2 yenilgi).",
-      "Kadro: iki takımda da bildirilen eksik yok; haber teyidi ve ilk 11 bulunamadı.",
-      "Eksik veri: model görüşü yok. Son 10 maç xG üretimi Arouca lehine (1,3'e karşı 1,1), bu seçime karşı duran sayı bu."
-     ],
-     "src": [
-      "Nesine bülteni (28 Ara 05.41)",
-      "iddaa·lab modeli (28 Ara 05.41)",
-      "iddaa.com takım geçmişi (son 20 maç)",
-      "Korner: BSD, bu sezonun maçları",
-      "Kadro: otomatik kontrol edilmedi"
-     ],
+     "code": 3409916,
+     "dn": false,
      "form": {
-      "h": {
-       "team": "Gil Vicente",
-       "side": "maç",
-       "last": [
-        {
-         "r": "G",
-         "d": "2026-12-19",
-         "opp": "Alverca (D)",
-         "ft": "1-0",
-         "ht": "0-0"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-12",
-         "opp": "Sporting Lizbon (İ)",
-         "ft": "0-4",
-         "ht": "0-0"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-06",
-         "opp": "CF Estrela (D)",
-         "ft": "0-1",
-         "ht": "0-1"
-        },
-        {
-         "r": "G",
-         "d": "2026-11-29",
-         "opp": "Estoril-Praia (İ)",
-         "ft": "4-1",
-         "ht": "1-0"
-        },
-        {
-         "r": "G",
-         "d": "2026-11-22",
-         "opp": "SC Olhanense (İ)",
-         "ft": "3-1",
-         "ht": "1-1"
-        }
-       ]
-      },
       "a": {
-       "team": "Arouca",
-       "side": "maç",
        "last": [
         {
-         "r": "B",
          "d": "2026-12-19",
+         "ft": "1-1",
+         "ht": "1-1",
          "opp": "Casa Pia (İ)",
-         "ft": "1-1",
-         "ht": "1-1"
+         "r": "B"
         },
         {
-         "r": "B",
          "d": "2026-12-11",
-         "opp": "Académico de Viseu (D)",
          "ft": "1-1",
-         "ht": "1-0"
+         "ht": "1-0",
+         "opp": "Académico de Viseu (D)",
+         "r": "B"
         },
         {
-         "r": "M",
          "d": "2026-12-05",
-         "opp": "Braga (D)",
          "ft": "2-3",
-         "ht": "1-2"
+         "ht": "1-2",
+         "opp": "Braga (D)",
+         "r": "M"
         },
         {
-         "r": "B",
          "d": "2026-11-28",
-         "opp": "Rio Ave (İ)",
          "ft": "0-0",
-         "ht": "0-0"
+         "ht": "0-0",
+         "opp": "Rio Ave (İ)",
+         "r": "B"
         },
         {
-         "r": "M",
          "d": "2026-11-21",
-         "opp": "CD Mafra (D)",
          "ft": "1-2",
-         "ht": "0-1"
+         "ht": "0-1",
+         "opp": "CD Mafra (D)",
+         "r": "M"
         }
-       ]
+       ],
+       "side": "maç",
+       "team": "Arouca"
+      },
+      "h": {
+       "last": [
+        {
+         "d": "2026-12-19",
+         "ft": "1-0",
+         "ht": "0-0",
+         "opp": "Alverca (D)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-12",
+         "ft": "0-4",
+         "ht": "0-0",
+         "opp": "Sporting Lizbon (İ)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-06",
+         "ft": "0-1",
+         "ht": "0-1",
+         "opp": "CF Estrela (D)",
+         "r": "M"
+        },
+        {
+         "d": "2026-11-29",
+         "ft": "4-1",
+         "ht": "1-0",
+         "opp": "Estoril-Praia (İ)",
+         "r": "G"
+        },
+        {
+         "d": "2026-11-22",
+         "ft": "3-1",
+         "ht": "1-1",
+         "opp": "SC Olhanense (İ)",
+         "r": "G"
+        }
+       ],
+       "side": "maç",
+       "team": "Gil Vicente"
       }
      },
-     "k": "g3409916",
      "ham": {
-      "ev": [
-       "12-19 dep Alverca 1-0 LP",
-       "12-12 iç Sporting Lizbon 0-4 LP",
-       "12-06 dep CF Estrela 0-1 LP",
-       "11-29 iç Estoril-Praia 4-1 LP",
-       "11-22 iç SC Olhanense 3-1 TDP",
-       "11-08 dep Santa Clara 2-1 LP",
-       "11-02 iç Vitoria de Guimaraes 0-0 LP",
-       "10-29 dep Benfica 1-4 LK",
-       "10-24 iç Porto 0-1 LP",
-       "10-19 dep Braga 2-1 LP"
+      "aralarinda": [
+       "05-11 iç FC Arouca 1-3 LP",
+       "12-28 dep FC Arouca 2-2 LP",
+       "05-10 iç FC Arouca 1-1 LP",
+       "12-27 dep FC Arouca 1-1 LP"
       ],
       "dep": [
        "12-19 iç Casa Pia 1-1 LP",
@@ -606,59 +560,83 @@
        "10-18 dep CF Os Belenenses 4-3 TDP",
        "10-11 iç CF Estrela 1-0 LP"
       ],
-      "aralarinda": [
-       "05-11 iç FC Arouca 1-3 LP",
-       "12-28 dep FC Arouca 2-2 LP",
-       "05-10 iç FC Arouca 1-1 LP",
-       "12-27 dep FC Arouca 1-1 LP"
+      "ev": [
+       "12-19 dep Alverca 1-0 LP",
+       "12-12 iç Sporting Lizbon 0-4 LP",
+       "12-06 dep CF Estrela 0-1 LP",
+       "11-29 iç Estoril-Praia 4-1 LP",
+       "11-22 iç SC Olhanense 3-1 TDP",
+       "11-08 dep Santa Clara 2-1 LP",
+       "11-02 iç Vitoria de Guimaraes 0-0 LP",
+       "10-29 dep Benfica 1-4 LK",
+       "10-24 iç Porto 0-1 LP",
+       "10-19 dep Braga 2-1 LP"
       ],
       "tablo": {
-       "lig": "Liga Portugal 26/27",
-       "n": 18,
-       "h": {
-        "r": 5,
-        "p": 15,
-        "w": 7,
-        "d": 3,
-        "l": 5,
-        "gf": 15,
-        "ga": 14,
-        "pt": 24,
-        "f": "Konferans Ligi Elemeleri"
-       },
        "a": {
-        "r": 7,
-        "p": 15,
-        "w": 6,
         "d": 5,
-        "l": 4,
-        "gf": 17,
         "ga": 13,
-        "pt": 23
-       }
+        "gf": 17,
+        "l": 4,
+        "p": 15,
+        "pt": 23,
+        "r": 7,
+        "w": 6
+       },
+       "h": {
+        "d": 3,
+        "f": "Konferans Ligi Elemeleri",
+        "ga": 14,
+        "gf": 15,
+        "l": 5,
+        "p": 15,
+        "pt": 24,
+        "r": 5,
+        "w": 7
+       },
+       "lig": "Liga Portugal 26/27",
+       "n": 18
       }
-     }
-    },
-    {
-     "id": "g3409911",
-     "code": 3409911,
-     "m": "Maritimo – Braga",
+     },
+     "id": "g3409916",
+     "k": "g3409916",
      "l": "Portekiz Premier Lig",
-     "t": "21:00",
+     "m": "Gil Vicente – Arouca",
      "mbs": 1,
-     "p": "Korner 9,5 Üst",
-     "o": "2,06",
-     "pm": 39.2,
-     "pl": null,
+     "o": "1,86",
+     "p": "MS 1",
      "pf": null,
+     "pl": 47.2,
+     "pm": 44.7,
+     "pr": 43,
      "px": null,
-     "xf": null,
-     "xo": null,
-     "dn": false,
-     "pr": 38,
-     "vt": 24.9,
      "res": "pending",
      "score": "",
+     "src": [
+      "Nesine bülteni (28 Ara 05.41)",
+      "iddaa·lab modeli (28 Ara 05.41)",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner: BSD, bu sezonun maçları",
+      "Kadro: otomatik kontrol edilmedi"
+     ],
+     "t": "21:45",
+     "vt": null,
+     "why": [
+      "Seçim: ev sahibi kazanırsa tutar, aksi halde yatar.",
+      "Piyasa: Nesine oranı 1,86 → pay ayıklanınca %44,7.",
+      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,5 (1,2 + 1,3) → 1,5 üst %72, 2,5 üst %46, 3,5 üst %25.",
+      "Korner istatistiği: Gil Vicente maç başı genelde 4,2 kullandı / 4,4 rakip (son 5), iç sahada 3,2 kullandı / 4,4 rakip (son 5); Arouca maç başı genelde 4,7 kullandı / 5,8 rakip (son 5), dış sahada 2,5 kullandı / 7,7 rakip (son 5).",
+      "Kadro ve sakatlık (BSD): Gil Vicente: bildirilen eksik yok; Arouca: bildirilen eksik yok.",
+      "Dış piyasa: Avrupa bahis şirketlerinin ortalama oranı 2,05, Nesine 1,86.",
+      "Güven: %43.",
+      "Yorum: MS 1 oranı 1,86, güven %43, başa baş %52,1. Gil Vicente tabloda 5. ve son 5 lig maçının 3'ünü kazandı; Arouca son 5 lig maçında galibiyet alamadı (3 beraberlik, 2 yenilgi).",
+      "Kadro: iki takımda da bildirilen eksik yok; haber teyidi ve ilk 11 bulunamadı.",
+      "Eksik veri: model görüşü yok. Son 10 maç xG üretimi Arouca lehine (1,3'e karşı 1,1), bu seçime karşı duran sayı bu."
+     ],
+     "xf": null,
+     "xo": "2,05"
+    },
+    {
      "alt": [
       "2,5 Üst 1,61 (%53)",
       "İY 1,5 Üst 2,36 (%36)",
@@ -681,125 +659,94 @@
       "İsabetli şut: Joao Moutinho 1+ 1,71 (%49)",
       "Şut: Gabor Szalai 1+ 1,70 (%50)"
      ],
-     "why": [
-      "Seçim: maçta toplam en az 10 korner olursa tutar, aksi halde yatar.",
-      "Piyasa: Nesine oranı 2,06 → pay ayıklanınca %39,2.",
-      "En olası skorlar (model): 1-1 (%11), 0-1 (%10), 1-2 (%10), 0-2 (%10).",
-      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,6 (1,1 + 1,5) → 1,5 üst %74, 2,5 üst %49, 3,5 üst %27.",
-      "Korner istatistiği: Maritimo maç başı genelde 4,8 kullandı / 4,1 rakip (son 5), iç sahada 5,5 kullandı / 3,6 rakip (son 5); Braga maç başı genelde 7,1 kullandı / 3,7 rakip (son 5), dış sahada 6,2 kullandı / 4,0 rakip (son 5).",
-      "Kadro ve sakatlık (BSD): Maritimo: bildirilen eksik yok; Braga: Adrian Leon Barišić (sakat), Gustaf Lagerbielke (sakat), Jonas Wind (sakat), Tomás Marqués (sakat).",
-      "Güven: %38.",
-      "Yorum: Korner 9,5 Üst oranı 2,06, güven %38, başa baş %48,5. Son 10 maçta kendi korneri Maritimo 5,6 ve Braga 7,8, toplamı 13,4; oran 2,20'den 2,06'ya düştü. Birleşik beklenti 8,8 ile çizginin altında, bu yüzden sürpriz seçimi.",
-      "Kadro: Braga'da Barišić, Lagerbielke, Wind ve Marqués sakat; Maritimo'da bildirilen eksik yok. Haber teyidi bulunamadı.",
-      "Eksik veri: korner geçmişi yalnızca 3 maç (toplamlar 12, 11, 12) ve model görüşü yok; güveni yükseltmek için kullanılmadı."
-     ],
-     "src": [
-      "Nesine bülteni (28 Ara 05.41)",
-      "iddaa·lab modeli (28 Ara 05.41)",
-      "iddaa.com takım geçmişi (son 20 maç)",
-      "Korner: BSD, bu sezonun maçları",
-      "Dış görüş: Football Analytics",
-      "Dış görüş: Avrupa piyasası",
-      "Kadro: otomatik kontrol edilmedi"
-     ],
+     "code": 3409911,
+     "dn": false,
      "form": {
-      "h": {
-       "team": "Maritimo",
-       "side": "maç",
-       "last": [
-        {
-         "r": "B",
-         "d": "2026-12-20",
-         "opp": "CF Estrela (D)",
-         "ft": "1-1",
-         "ht": "1-0"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-16",
-         "opp": "Lusitânia de Lourosa (İ)",
-         "ft": "4-1",
-         "ht": "2-1"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-12",
-         "opp": "Rio Ave (İ)",
-         "ft": "1-2",
-         "ht": "0-1"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-04",
-         "opp": "Sporting Lizbon (D)",
-         "ft": "2-3",
-         "ht": "2-1"
-        },
-        {
-         "r": "M",
-         "d": "2026-11-27",
-         "opp": "N. Madeira (İ)",
-         "ft": "1-2",
-         "ht": "0-1"
-        }
-       ]
-      },
       "a": {
-       "team": "Braga",
-       "side": "maç",
        "last": [
         {
-         "r": "G",
          "d": "2026-12-22",
+         "ft": "3-2",
+         "ht": "1-0",
          "opp": "Académico de Viseu (İ)",
-         "ft": "3-2",
-         "ht": "1-0"
+         "r": "G"
         },
         {
-         "r": "G",
          "d": "2026-12-17",
-         "opp": "KF Egnatia Rrogozhine (İ)",
          "ft": "4-2",
-         "ht": "2-2"
+         "ht": "2-2",
+         "opp": "KF Egnatia Rrogozhine (İ)",
+         "r": "G"
         },
         {
-         "r": "M",
          "d": "2026-12-14",
-         "opp": "Benfica (D)",
          "ft": "2-3",
-         "ht": "0-1"
+         "ht": "0-1",
+         "opp": "Benfica (D)",
+         "r": "M"
         },
         {
-         "r": "M",
          "d": "2026-12-10",
-         "opp": "Brann (D)",
          "ft": "0-1",
-         "ht": "0-0"
+         "ht": "0-0",
+         "opp": "Brann (D)",
+         "r": "M"
         },
         {
-         "r": "G",
          "d": "2026-12-05",
-         "opp": "FC Arouca (İ)",
          "ft": "3-2",
-         "ht": "2-1"
+         "ht": "2-1",
+         "opp": "FC Arouca (İ)",
+         "r": "G"
         }
-       ]
+       ],
+       "side": "maç",
+       "team": "Braga"
+      },
+      "h": {
+       "last": [
+        {
+         "d": "2026-12-20",
+         "ft": "1-1",
+         "ht": "1-0",
+         "opp": "CF Estrela (D)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-16",
+         "ft": "4-1",
+         "ht": "2-1",
+         "opp": "Lusitânia de Lourosa (İ)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-12",
+         "ft": "1-2",
+         "ht": "0-1",
+         "opp": "Rio Ave (İ)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-04",
+         "ft": "2-3",
+         "ht": "2-1",
+         "opp": "Sporting Lizbon (D)",
+         "r": "M"
+        },
+        {
+         "d": "2026-11-27",
+         "ft": "1-2",
+         "ht": "0-1",
+         "opp": "N. Madeira (İ)",
+         "r": "M"
+        }
+       ],
+       "side": "maç",
+       "team": "Maritimo"
       }
      },
-     "k": "g3409911",
      "ham": {
-      "ev": [
-       "12-20 dep CF Estrela 1-1 LP",
-       "12-16 iç Lusitânia de Lourosa 4-1 TDP",
-       "12-12 iç Rio Ave 1-2 LP",
-       "12-04 dep Sporting Lizbon 2-3 LP",
-       "11-27 iç N. Madeira 1-2 LP",
-       "11-21 iç GD Chaves 0-0 TDP",
-       "11-01 iç Santa Clara 0-2 LP",
-       "10-27 dep Sporting Lizbon 1-2 LK",
-       "10-23 dep Vitoria de Guimaraes 0-5 LP",
-       "10-18 dep Alcochetense 2-1 TDP"
-      ],
+      "aralarinda": [],
       "dep": [
        "12-22 iç Académico de Viseu 3-2 LP",
        "12-17 iç KF Egnatia Rrogozhine 4-2 UAK",
@@ -812,54 +759,85 @@
        "11-08 dep Rio Ave 1-0 LP",
        "11-05 dep AGF Aarhus 0-0 UAK"
       ],
-      "aralarinda": [],
+      "ev": [
+       "12-20 dep CF Estrela 1-1 LP",
+       "12-16 iç Lusitânia de Lourosa 4-1 TDP",
+       "12-12 iç Rio Ave 1-2 LP",
+       "12-04 dep Sporting Lizbon 2-3 LP",
+       "11-27 iç N. Madeira 1-2 LP",
+       "11-21 iç GD Chaves 0-0 TDP",
+       "11-01 iç Santa Clara 0-2 LP",
+       "10-27 dep Sporting Lizbon 1-2 LK",
+       "10-23 dep Vitoria de Guimaraes 0-5 LP",
+       "10-18 dep Alcochetense 2-1 TDP"
+      ],
       "tablo": {
-       "lig": "Liga Portugal 26/27",
-       "n": 18,
-       "h": {
-        "r": 17,
-        "p": 14,
-        "w": 2,
-        "d": 3,
-        "l": 9,
-        "gf": 14,
-        "ga": 29,
-        "pt": 9,
-        "f": "Düşme"
-       },
        "a": {
-        "r": 6,
-        "p": 15,
-        "w": 7,
         "d": 3,
-        "l": 5,
-        "gf": 22,
         "ga": 19,
-        "pt": 24
-       }
+        "gf": 22,
+        "l": 5,
+        "p": 15,
+        "pt": 24,
+        "r": 6,
+        "w": 7
+       },
+       "h": {
+        "d": 3,
+        "f": "Düşme",
+        "ga": 29,
+        "gf": 14,
+        "l": 9,
+        "p": 14,
+        "pt": 9,
+        "r": 17,
+        "w": 2
+       },
+       "lig": "Liga Portugal 26/27",
+       "n": 18
       }
-     }
-    },
-    {
-     "id": "g3409910",
-     "code": 3409910,
-     "m": "Porto – N. Madeira",
+     },
+     "id": "g3409911",
+     "k": "g3409911",
      "l": "Portekiz Premier Lig",
-     "t": "23:45",
+     "m": "Maritimo – Braga",
      "mbs": 1,
-     "p": "KG Var",
-     "o": "2,15",
-     "pm": 38.6,
-     "pl": null,
+     "o": "2,06",
+     "p": "Korner 9,5 Üst",
      "pf": null,
+     "pl": null,
+     "pm": 39.2,
+     "pr": 38,
      "px": null,
-     "xf": "2,36",
-     "xo": null,
-     "dn": false,
-     "pr": 37,
-     "vt": 56.8,
      "res": "pending",
      "score": "",
+     "src": [
+      "Nesine bülteni (28 Ara 05.41)",
+      "iddaa·lab modeli (28 Ara 05.41)",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner: BSD, bu sezonun maçları",
+      "Dış görüş: Football Analytics",
+      "Dış görüş: Avrupa piyasası",
+      "Kadro: otomatik kontrol edilmedi"
+     ],
+     "t": "21:00",
+     "vt": 24.9,
+     "why": [
+      "Seçim: maçta toplam en az 10 korner olursa tutar, aksi halde yatar.",
+      "Piyasa: Nesine oranı 2,06 → pay ayıklanınca %39,2.",
+      "En olası skorlar (model): 1-1 (%11), 0-1 (%10), 1-2 (%10), 0-2 (%10).",
+      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,6 (1,1 + 1,5) → 1,5 üst %74, 2,5 üst %49, 3,5 üst %27.",
+      "Korner istatistiği: Maritimo maç başı genelde 4,8 kullandı / 4,1 rakip (son 5), iç sahada 5,5 kullandı / 3,6 rakip (son 5); Braga maç başı genelde 7,1 kullandı / 3,7 rakip (son 5), dış sahada 6,2 kullandı / 4,0 rakip (son 5).",
+      "Kadro ve sakatlık (BSD): Maritimo: bildirilen eksik yok; Braga: Adrian Leon Barišić (sakat), Gustaf Lagerbielke (sakat), Jonas Wind (sakat), Tomás Marqués (sakat).",
+      "Güven: %38.",
+      "Yorum: Korner 9,5 Üst oranı 2,06, güven %38, başa baş %48,5. Son 10 maçta kendi korneri Maritimo 5,6 ve Braga 7,8, toplamı 13,4; oran 2,20'den 2,06'ya düştü. Birleşik beklenti 8,8 ile çizginin altında, bu yüzden sürpriz seçimi.",
+      "Kadro: Braga'da Barišić, Lagerbielke, Wind ve Marqués sakat; Maritimo'da bildirilen eksik yok. Haber teyidi bulunamadı.",
+      "Eksik veri: korner geçmişi yalnızca 3 maç (toplamlar 12, 11, 12) ve model görüşü yok; güveni yükseltmek için kullanılmadı."
+     ],
+     "xf": null,
+     "xo": null
+    },
+    {
      "alt": [
       "KG Var 2,15 (%37)",
       "İY 1,5 Üst 1,66 (%44)",
@@ -868,124 +846,98 @@
       "İY Korner 5,5 Üst 2,00 (%35)",
       "Korner 10,5 Üst 1,62 (%43)"
      ],
-     "why": [
-      "Seçim: iki takım da gol atarsa tutar, aksi halde yatar.",
-      "Piyasa: Nesine oranı 2,15 → pay ayıklanınca %38,6.",
-      "Model: iddaa·lab bu maçı kapsamıyor.",
-      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,6 (1,8 + 0,8) → 1,5 üst %74, 2,5 üst %49, 3,5 üst %27.",
-      "Korner istatistiği: Porto maç başı genelde 8,0 kullandı / 2,6 rakip (son 5), iç sahada 6,7 kullandı / 3,0 rakip (son 5); N. Madeira maç başı genelde 4,2 kullandı / 5,1 rakip (son 5), dış sahada 3,3 kullandı / 7,2 rakip (son 5).",
-      "Kadro ve sakatlık (BSD): Porto: Santiago Giménez (sakat); N. Madeira: Filipe Soares (sakat).",
-      "Güven: %37.",
-      "Yorum: KG Var oranı 2,15, güven %37, başa baş %46,5. Porto son 10 maçın 7'sinde gol yedi, son üç lig maçında 3, 2 ve 2 gol yedi; N. Madeira son 10 maçın 6'sında gol attı. Karşı veri: N. Madeira'nın xG üretimi 0,8 ve aralarındaki 4 maçın yalnızca 1'inde gol bulabildi.",
-      "Kadro: Porto'da Santiago Giménez, N. Madeira'da Filipe Soares sakat; haber teyidi ve rotasyon bilgisi bulunamadı.",
-      "Eksik veri: model görüşü ve ilk 11 teyidi yok. Üç seçimin birlikte tutma ihtimali yaklaşık %6, başa baş için %12,1 gerekiyor."
-     ],
-     "src": [
-      "Nesine bülteni (28 Ara 05.41)",
-      "iddaa·lab: bu maç yok",
-      "iddaa.com takım geçmişi (son 20 maç)",
-      "Korner: BSD, bu sezonun maçları",
-      "Dış görüş: Football Analytics",
-      "Dış görüş: Avrupa piyasası",
-      "Kadro: otomatik kontrol edilmedi"
-     ],
+     "code": 3409910,
+     "dn": false,
      "form": {
-      "h": {
-       "team": "Porto",
-       "side": "maç",
-       "last": [
-        {
-         "r": "G",
-         "d": "2026-12-21",
-         "opp": "Famalicao (D)",
-         "ft": "4-3",
-         "ht": "3-1"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-17",
-         "opp": "Uniao de Leiria (D)",
-         "ft": "2-0",
-         "ht": "0-0"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-13",
-         "opp": "CF Estrela (İ)",
-         "ft": "3-2",
-         "ht": "1-1"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-09",
-         "opp": "Liverpool (D)",
-         "ft": "2-1",
-         "ht": "0-0"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-05",
-         "opp": "Santa Clara (D)",
-         "ft": "2-2",
-         "ht": "0-0"
-        }
-       ]
-      },
       "a": {
-       "team": "N. Madeira",
-       "side": "maç",
        "last": [
         {
-         "r": "B",
          "d": "2026-12-20",
-         "opp": "Moreirense FC (İ)",
          "ft": "1-1",
-         "ht": "0-1"
+         "ht": "0-1",
+         "opp": "Moreirense FC (İ)",
+         "r": "B"
         },
         {
-         "r": "G",
          "d": "2026-12-13",
+         "ft": "1-0",
+         "ht": "1-0",
          "opp": "Casa Pia (D)",
-         "ft": "1-0",
-         "ht": "1-0"
+         "r": "G"
         },
         {
-         "r": "M",
          "d": "2026-12-05",
-         "opp": "Benfica (İ)",
          "ft": "0-4",
-         "ht": "0-2"
+         "ht": "0-2",
+         "opp": "Benfica (İ)",
+         "r": "M"
         },
         {
-         "r": "G",
          "d": "2026-11-27",
-         "opp": "Maritimo (D)",
          "ft": "2-1",
-         "ht": "1-0"
+         "ht": "1-0",
+         "opp": "Maritimo (D)",
+         "r": "G"
         },
         {
-         "r": "G",
          "d": "2026-11-08",
-         "opp": "Académico de Viseu (İ)",
          "ft": "1-0",
-         "ht": "0-0"
+         "ht": "0-0",
+         "opp": "Académico de Viseu (İ)",
+         "r": "G"
         }
-       ]
+       ],
+       "side": "maç",
+       "team": "N. Madeira"
+      },
+      "h": {
+       "last": [
+        {
+         "d": "2026-12-21",
+         "ft": "4-3",
+         "ht": "3-1",
+         "opp": "Famalicao (D)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-17",
+         "ft": "2-0",
+         "ht": "0-0",
+         "opp": "Uniao de Leiria (D)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-13",
+         "ft": "3-2",
+         "ht": "1-1",
+         "opp": "CF Estrela (İ)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-09",
+         "ft": "2-1",
+         "ht": "0-0",
+         "opp": "Liverpool (D)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-05",
+         "ft": "2-2",
+         "ht": "0-0",
+         "opp": "Santa Clara (D)",
+         "r": "B"
+        }
+       ],
+       "side": "maç",
+       "team": "Porto"
       }
      },
-     "k": "g3409910",
      "ham": {
-      "ev": [
-       "12-21 dep Famalicao 4-3 LP",
-       "12-17 dep Uniao de Leiria 2-0 TDP",
-       "12-13 iç CF Estrela 3-2 LP",
-       "12-09 dep Liverpool 2-1 UŞL",
-       "12-05 dep Santa Clara 2-2 LP",
-       "11-29 iç Sporting Lizbon 2-0 LP",
-       "11-24 dep Feyenoord 1-0 UŞL",
-       "11-20 iç Uniao SC Paredes 1-1 TDP",
-       "11-08 dep Vitoria de Guimaraes 2-1 LP",
-       "11-04 iç Napoli 4-1 UŞL"
+      "aralarinda": [
+       "02-15 dep N. Madeira 1-0 LP",
+       "09-13 iç N. Madeira 1-0 LP",
+       "05-17 iç N. Madeira 3-0 LP",
+       "01-03 dep N. Madeira 0-2 LP"
       ],
       "dep": [
        "12-20 iç Moreirense FC 1-1 LP",
@@ -999,44 +951,92 @@
        "10-11 dep Rio Ave 2-3 LP",
        "09-19 iç Famalicao 0-4 LP"
       ],
-      "aralarinda": [
-       "02-15 dep N. Madeira 1-0 LP",
-       "09-13 iç N. Madeira 1-0 LP",
-       "05-17 iç N. Madeira 3-0 LP",
-       "01-03 dep N. Madeira 0-2 LP"
+      "ev": [
+       "12-21 dep Famalicao 4-3 LP",
+       "12-17 dep Uniao de Leiria 2-0 TDP",
+       "12-13 iç CF Estrela 3-2 LP",
+       "12-09 dep Liverpool 2-1 UŞL",
+       "12-05 dep Santa Clara 2-2 LP",
+       "11-29 iç Sporting Lizbon 2-0 LP",
+       "11-24 dep Feyenoord 1-0 UŞL",
+       "11-20 iç Uniao SC Paredes 1-1 TDP",
+       "11-08 dep Vitoria de Guimaraes 2-1 LP",
+       "11-04 iç Napoli 4-1 UŞL"
       ],
       "tablo": {
-       "lig": "Liga Portugal 26/27",
-       "n": 18,
-       "h": {
-        "r": 1,
-        "p": 15,
-        "w": 14,
-        "d": 1,
-        "l": 0,
-        "gf": 38,
-        "ga": 12,
-        "pt": 43,
-        "f": "Şampiyonlar Ligi"
-       },
        "a": {
-        "r": 11,
-        "p": 15,
-        "w": 5,
         "d": 2,
-        "l": 8,
-        "gf": 15,
         "ga": 25,
-        "pt": 17
-       }
+        "gf": 15,
+        "l": 8,
+        "p": 15,
+        "pt": 17,
+        "r": 11,
+        "w": 5
+       },
+       "h": {
+        "d": 1,
+        "f": "Şampiyonlar Ligi",
+        "ga": 12,
+        "gf": 38,
+        "l": 0,
+        "p": 15,
+        "pt": 43,
+        "r": 1,
+        "w": 14
+       },
+       "lig": "Liga Portugal 26/27",
+       "n": 18
       }
-     }
+     },
+     "id": "g3409910",
+     "k": "g3409910",
+     "l": "Portekiz Premier Lig",
+     "m": "Porto – N. Madeira",
+     "mbs": 1,
+     "o": "2,15",
+     "p": "KG Var",
+     "pf": null,
+     "pl": null,
+     "pm": 38.6,
+     "pr": 37,
+     "px": null,
+     "res": "pending",
+     "score": "",
+     "src": [
+      "Nesine bülteni (28 Ara 05.41)",
+      "iddaa·lab: bu maç yok",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner: BSD, bu sezonun maçları",
+      "Dış görüş: Football Analytics",
+      "Dış görüş: Avrupa piyasası",
+      "Kadro: otomatik kontrol edilmedi"
+     ],
+     "t": "23:45",
+     "vt": 56.8,
+     "why": [
+      "Seçim: iki takım da gol atarsa tutar, aksi halde yatar.",
+      "Piyasa: Nesine oranı 2,15 → pay ayıklanınca %38,6.",
+      "Model: iddaa·lab bu maçı kapsamıyor.",
+      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,6 (1,8 + 0,8) → 1,5 üst %74, 2,5 üst %49, 3,5 üst %27.",
+      "Korner istatistiği: Porto maç başı genelde 8,0 kullandı / 2,6 rakip (son 5), iç sahada 6,7 kullandı / 3,0 rakip (son 5); N. Madeira maç başı genelde 4,2 kullandı / 5,1 rakip (son 5), dış sahada 3,3 kullandı / 7,2 rakip (son 5).",
+      "Kadro ve sakatlık (BSD): Porto: Santiago Giménez (sakat); N. Madeira: Filipe Soares (sakat).",
+      "Güven: %37.",
+      "Yorum: KG Var oranı 2,15, güven %37, başa baş %46,5. Porto son 10 maçın 7'sinde gol yedi, son üç lig maçında 3, 2 ve 2 gol yedi; N. Madeira son 10 maçın 6'sında gol attı. Karşı veri: N. Madeira'nın xG üretimi 0,8 ve aralarındaki 4 maçın yalnızca 1'inde gol bulabildi.",
+      "Kadro: Porto'da Santiago Giménez, N. Madeira'da Filipe Soares sakat; haber teyidi ve rotasyon bilgisi bulunamadı.",
+      "Eksik veri: model görüşü ve ilk 11 teyidi yok. Üç seçimin birlikte tutma ihtimali yaklaşık %6, başa baş için %12,1 gerekiyor."
+     ],
+     "xf": "2,36",
+     "xo": null
     }
    ],
+   "name": "Genel Kupon",
+   "note": "Sürpriz kupon: 3 maç, yüksek oran, güven sınırı yok. Risk: pas (başa baş için güven %12,1 gerekir). Genel Kupon taslağı (16,81) güven %3,3 ile başa baş %5,9'un, analizcinin yeni hali (8,24, yaklaşık %6) ise başa baş %12,1'in altında; pas, oyuncu verisi yok, merdivene uygun değil ve bilerek sürpriz kalır.",
+   "odd": "8,24",
    "puan": {
-    "sef": [
-     2.0,
-     "Üçlünün tutması yaklaşık %6, başa baş için %12,1 gerekiyor; sürpriz olsun diye var, oranı riskini karşılamıyor.",
+    "analizci": [
+     3,
+     "Seçim güvenleri %43, %38 ve %37; hikâyesi olan bir üçlü, fakat 8,24 oran yaklaşık %6'lık ihtimali karşılamıyor.",
      "ajan"
     ],
     "arastirmaci": [
@@ -1044,27 +1044,29 @@
      "Güven %3,3, başa baş %5,9'un altında; oyuncu istatistikleri ve maç haberleri bulunamadı.",
      "ajan"
     ],
-    "analizci": [
-     3.0,
-     "Seçim güvenleri %43, %38 ve %37; hikâyesi olan bir üçlü, fakat 8,24 oran yaklaşık %6'lık ihtimali karşılamıyor.",
-     "ajan"
-    ],
     "risk": [
-     2.0,
+     2,
      "Oran riskin yaklaşık yarısını karşılıyor (taslak %3,3 karşı %5,9; yeni hali %6 karşı %12,1), oyuncu verisi olmadığı için sürpriz kalır.",
      "ajan"
+    ],
+    "sef": [
+     2,
+     "Üçlünün tutması yaklaşık %6, başa baş için %12,1 gerekiyor; sürpriz olsun diye var, oranı riskini karşılamıyor.",
+     "ajan"
+    ],
+    "skor": [
+     5,
+     "Bu tür seçimlerimiz 6/10 tuttu, beklediğimiz 6,3.",
+     "hesap"
     ],
     "veri": [
      1.4,
      "3 seçimin 2 tanesinde dış oranla karşılaştırdım, Nesine ortalama %9 az veriyor.",
      "hesap"
-    ],
-    "skor": [
-     5.0,
-     "Bu tür seçimlerimiz 6/10 tuttu, beklediğimiz 6,3.",
-     "hesap"
     ]
-   }
+   },
+   "status": "pending",
+   "tur": "genel"
   }
  ]
 }
