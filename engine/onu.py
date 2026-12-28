@@ -22,6 +22,10 @@ def bak(i, m, eski, t):
                 if s is None: continue
                 if len(s) >= SURPRIZ: dik = True; N.append(f"{m[k]}: beklenen 11'den {len(s)} oyuncu yok ({', '.join(s[:6])})")
                 elif s: N.append(f"{m[k]}: beklenen 11'den {len(s)} değişiklik, olağan")
+    if (Q := m.get("nba")) and None not in Q.values():
+        R["nba0"] = eski.get("nba0") or Q; y = {k: [x for x in Q[k] if x not in R["nba0"][k]] for k in "ha"}
+        for k in "ha":
+            if y[k]: dik = True; N.append(f"{m[k]}: kupondan sonra eksik listesine giren {', '.join(y[k][:5])}")
     o = (m.get("oran") or {}).get(i["p"])
     if o and not i.get("dn"):
         a, b = K.sayi(i["o"]), o[0]; f = 100 / b - 100 / a; R["oran"] = [a, b]

@@ -5,6 +5,8 @@
   python3 engine/kupon.py oran                kupondaki seçimlerin son oranı -> data/auto/oran.json
   python3 engine/kupon.py yayinla LADDER [YORUM] CIKTI_KLASORU
                                               yorumlanmış taslak -> site dosyası + ladder/current yazımı + SNAP satırı
+  python3 engine/kupon.py ekle LADDER ISTEK CIKTI_KLASORU
+                                              Yusuf isteyince yayındaki güne tek maç ya da basket kuponu ekler
   python3 engine/kupon.py karne | kasa LADDER  tutma karnesi | oynanan kuponların birim cinsinden durumu
 Kurallar: sadece okuma, bahis yok, para yok. Reddeden siteye (403/429) aynı çalışmada tekrar gidilmez."""
 import collections, csv, datetime as dt, glob, gzip, json, math, os, re, sys, time, urllib.error, urllib.request
@@ -19,6 +21,7 @@ AY = ["Oca", "Şub", "Mar", "Nis", "May", "Haz", "Tem", "Ağu", "Eyl", "Eki", "K
 KURAL = dict(tur_kupon=2, mac=2, pr_hedef=75, pr_min=70, oran_min=1.06, kupon_oran=(1.10, 1.80), basket_oran=1.05, fark=8)
 # Günün kuponları (Yusuf, 26.12.2026): her türden en çok 2 kupon, kupon başına 2 maç; ayrıca 1 basket kuponu
 TUR = {"gol": ("1,5 Üst", re.compile(r"1,5 Üst$")), "korner": ("Korner", re.compile(r"((İY|Ev|Dep) )?Korner ")), "sonuc": ("Maç Sonucu", re.compile(r"MS |ÇŞ "))}
+TEK_ORAN = 1.06      # tek maçta alt sınır (Yusuf, 28.12.2026: "Porto'yu da ekleyebilirsin, bu tarz hamleler yapabil")
 TEK = "Günün Tek Maçı"      # her gün 1 tane, diğer kuponlar kurulduktan sonra boşta kalan en güçlü seçim (Yusuf, 28.12.2026)
 NESINE = {"Origin": "https://www.nesine.com", "Referer": "https://www.nesine.com/"}
 U_BULTEN = "https://bulten.nesine.com/api/bulten/getprebultenfull"
@@ -598,8 +601,8 @@ def kupon_kur(T, gun):
     return R, [i for t in TUR for i in [i for i in BOS if i["tur"] == t][:4]]
 
 def tek_olur(i):
-    """Tek başına oynanabilir mi: MBS 1, güven en az %70, oran kupon oranı aralığında."""
-    return (i.get("mbs") or 1) == 1 and i["pr"] >= KURAL["pr_min"] and KURAL["kupon_oran"][0] <= sayi(i["o"]) <= KURAL["kupon_oran"][1]
+    """Tek başına oynanabilir mi: MBS 1, güven en az %70, oran 1,06 ile kupon oranının üst sınırı arasında."""
+    return (i.get("mbs") or 1) == 1 and i["pr"] >= KURAL["pr_min"] and TEK_ORAN <= sayi(i["o"]) <= KURAL["kupon_oran"][1]
 
 def secim_tur(p): return next((t for t, (_, r) in TUR.items() if r.match(p)), None)
 
@@ -712,7 +715,7 @@ def basket_tutma(e, z, tur, c, n):
         if M: R.append((ad, sum(f(*m) == ((n == 1) == (tur in ("ms", "hnd"))) for m in M), len(M)))
     return R
 
-def basket(ev, gun, t, DG={}, GB={}):
+def basket(ev, gun, t, DG={}, GB={}, sec=None):
     """Maç sonucu, handikap ve sayı alt/üst (toplam, takım) içinden en güvenilir tek seçim. Geçmişi olan maç önce gelir; geçmiş ve dış piyasa güveni yalnızca düşürür."""
     B = []
     for e in ev:
@@ -732,7 +735,7 @@ def basket(ev, gun, t, DG={}, GB={}):
             for n in (1, 2):
                 et = basket_adi(e, {"MTID": id_, "SOV": c}, n); yon = str(n) if tur != "ust" else ("Alt", "Üst")[n-1]; o, pm = dis.dis_oran(av, tur, c, yon), dis.ihtimal(av, tur, c, yon)
                 if et not in var and o and pm is not None: ekle(tur, c, n, o, pm, et, 1, True)
-    B = [b for b in B if int(b["pr"]) >= KURAL["pr_min"]]; B.sort(key=lambda b: (int(b["pr"]) < KURAL["pr_hedef"], b["bk"] is None, -int(b["pr"]), -b["o"]))
+    B = [b for b in B if (b["p"] == sec if sec else int(b["pr"]) >= KURAL["pr_min"])]; B.sort(key=lambda b: (int(b["pr"]) < KURAL["pr_hedef"], b["bk"] is None, -int(b["pr"]), -b["o"]))
     if not B: return []
     s = B[0]; e = s["e"]; pr = int(s["pr"]); i = [dict(m=f"{e['HN']} – {e['AN']}", p=s["p"], dn=s["dn"])]
     why = [f"Seçim: {s['p']}; uzatmalar dahil sonuca göre.", piyasa_satiri(s) + " Maç sonucu, handikap ve sayı alt/üst seçenekleri birlikte tartıldı."]
@@ -1237,6 +1240,28 @@ def uygula(coupons, son):
         v = [i["res"] for i in c["items"]]
         c["status"] = "lost" if "lost" in v else "won" if all(x in ("won", "void") for x in v) else "pending"
 
+AYRINTI = ("ham", "form", "src", "alt", "why")
+def sigdir(L, gun, sinir=215_000):
+    """ladder/current en çok 256 KB olabilir. Sınıra yaklaşınca en eski biten günlerin uzun analizi buradan çıkar; tam hâli data/<gün>.json içinde kalır."""
+    boy = lambda: len(json.dumps(L, ensure_ascii=False, separators=(",", ":")).encode())
+    G = [[*r["coupons"], *L.get("extra", {}).get(r["date"], [])] for r in sorted(L["rungs"], key=lambda r: r["date"]) if r["date"] < gun]
+    for sil in (("ham", "form"), AYRINTI):
+        for C in G:
+            if boy() <= sinir: return
+            for i in (i for c in C if c["status"] != "pending" for i in c["items"]):
+                i["kisa"] = True
+                for k in sil:
+                    if k == "why": i[k] = [w for w in i.get(k, []) if w.startswith(("Seçim:", "Yorum:", "Güven:"))]
+                    elif k in i and k in ("src", "alt"): i[k] = []
+                    else: i.pop(k, None)
+    if boy() > sinir: print(f"UYARI: ladder/current {boy() // 1000} KB, sınır 256 KB")
+
+def tamamla(cs, eski):
+    """Kısaltılmış seçimlerin ayrıntısını yayın dosyasındaki eski hâlinden geri koyar."""
+    E = {(i.get("code"), i["p"]): i for c in eski for i in c["items"]}
+    for i in (i for c in cs for i in c["items"] if i.pop("kisa", None)): i.update({k: v for k, v in E.get((i.get("code"), i["p"]), {}).items() if k in AYRINTI})
+    return cs
+
 def yayinla(ladder, yorum, cikti):
     with open(ladder, encoding="utf8") as f: ham = f.read()
     try: L = json.loads(ham)
@@ -1303,16 +1328,46 @@ def yayinla(ladder, yorum, cikti):
         T = Y.get("tartisma", {}); yok = [f"{i['code']} {i['m']}" for r in ([yeni] if yeni else []) + [{"coupons": L["extra"].get(gun, [])}] for c in r["coupons"] for i in c["items"] if not T.get(ank(i), {}).get("s")]
         if yok: print("TARTIŞMA EKSİK:", "; ".join(yok))
         if eksik: print("ANALİZ EKSİK, analizci tamamlamadan yayınlama:", "; ".join(eksik))
-    os.makedirs(cikti, exist_ok=True)
-    yaz(os.path.join(cikti, "ladder.json"), {k: L[k] for k in ("attempt", "start", "history", "rungs", "extra")})
+    os.makedirs(cikti, exist_ok=True); L_k = json.loads(json.dumps({k: L[k] for k in ("attempt", "start", "history", "rungs", "extra")})); sigdir(L_k, gun)
+    with open(os.path.join(cikti, "ladder.json"), "w", encoding="utf8") as f: json.dump(L_k, f, ensure_ascii=False, separators=(",", ":"))
     for r in eski + ([yeni | {"attempt": L["attempt"]}] if yeni else []):
         cs = [{k: v for k, v in c.items() if k != "played"} for c in r["coupons"] + L["extra"].get(r["date"], [])]
+        cs = tamamla(json.loads(json.dumps(cs)), oku(os.path.join(VERI, r["date"] + ".json"), {}).get("coupons", []))
         yaz(os.path.join(VERI, r["date"] + ".json"), dict(date=r["date"], n=r["n"], attempt=r["attempt"], oddsAt=r["oddsAt"], note=r["note"], status=r["status"], coupons=cs))
     yaz(os.path.join(VERI, "index.json"), {"dates": sorted(re.findall(r"\d{4}-\d\d-\d\d", " ".join(os.path.basename(f) for f in glob.glob(VERI + "/20*.json"))))})
     sn = dict(extra={gun: L["extra"][gun]} if gun in L["extra"] else {}, format=2, steps=L["steps"], attempt=L["attempt"], rungs=L["rungs"][-1:])
     with open(os.path.join(cikti, "snap.txt"), "w", encoding="utf8") as f: f.write("const SNAP=" + json.dumps(sn, ensure_ascii=False).replace("<", "\\u003c") + ";")
     print(f"Hazır. ladder/current okunan sürüm: {ver}. Yeni basamak: {yeni['n'] if yeni else 'yok'}")
     for r in L["rungs"][-2:]: print(r["date"], r["status"], [(c["name"], c["status"], c["odd"], c["conf"]) for c in r["coupons"]])
+
+def ekle(ladder, istek, cikti):
+    """Yusuf isteyince güne elle seçilmiş tek maç ya da basket kuponu ekler; merdivene ve öteki kuponlara dokunmaz, güveni hesap ne diyorsa öyle yazar.
+    istek: [{"tur": "tek" | "basket", "kod": maç kodu, "p": seçim, "not": "...", "why": ["Yorum: ..."]}]"""
+    with open(ladder, encoding="utf8") as f: ham = f.read()
+    try: H = json.loads(ham)
+    except ValueError: H = next(json.loads(s) for s in ham.splitlines() if s.startswith("{"))
+    L = H.get("data", H); t = simdi(); gun = str(t.date()); D = oku(os.path.join(AUTO, gun + ".json"), {}); ev = bulten() or []
+    if not any(r["date"] == gun for r in L["rungs"]): sys.exit("Bugünün kuponları yayında değil; elle ekleme yayından sonra yapılır.")
+    X = L.setdefault("extra", {}).setdefault(gun, []); var = {c["name"] for c in X} | {c["name"] for r in L["rungs"] if r["date"] == gun for c in r["coupons"]}
+    for s in oku(istek):
+        e = next((e for e in ev if e["C"] == s["kod"]), None)
+        if not e or e["_t"] <= t: sys.exit(f"{s['kod']}: maç bültende yok ya da başladı")
+        if s["tur"] == "tek":
+            i = next((json.loads(json.dumps(i)) for i in D.get("yedek", []) if i["code"] == s["kod"] and any(x["p"] == s["p"] for x in i.get("_s", []))), None)
+            if not i: sys.exit(f"{s['kod']} {s['p']}: hesaplanmış seçenekler arasında yok")
+            if i["p"] != s["p"]: alt_uygula(i, s["p"])
+            c = dict(id=f"d{t.day}t1", tur="tek", name=TEK, odd=i["o"], conf=i["pr"], status="pending", note=dis_notu([i]), items=[i])
+        else:
+            DG = {str(e["C"]): {"Avrupa piyasası": x} if (x := oku(os.path.join(AUTO, "dis.json"), {}).get("kaynak", {}).get("odds_api", {}).get(str(e["C"]))) else {}}
+            c = next(iter(basket([e], t.date(), t, DG, oku(os.path.join(AUTO, "gecmis_basket.json"), {}).get("mac", {}), s["p"])), None)
+            if not c: sys.exit(f"{s['kod']} {s['p']}: Nesine'de açık değil ya da tek maç oynanmıyor")
+        if c["name"] in var: sys.exit(f"{c['name']} bugün zaten var")
+        i = c["items"][0]; i["why"] += s.get("why", [])
+        for k in ("tur", "_s", "_uyari", "_b", "_eksik", "_hata"): i.pop(k, None)
+        n = ["İstek üzerine gün içinde eklendi."] + ([f"Güven %{i['pr']}, %{KURAL['pr_min']} sınırımızın altında."] if i["pr"] < KURAL["pr_min"] else [])
+        c["note"] = " ".join(filter(None, [*n, s.get("not", ""), c["note"]])); c["note"] = risk_notu(c, {}); c.update(elle=True, played=False, puan=puanla(c)); X.append(c); var.add(c["name"])
+        print(f"Eklendi: {c['name']} | {i['m']} {i['p']} {i['o']} %{i['pr']}")
+    y = os.path.join(cikti, "ladder-ekli.json"); os.makedirs(cikti, exist_ok=True); yaz(y, H); yayinla(y, None, cikti)
 
 def analizsiz(R):
     """Yayındaki maçlardan analizcinin hiç yorum yazmadıkları."""
@@ -1378,4 +1433,5 @@ if __name__ == "__main__":
     elif a == ["karne"]: karne(); print(karne_satiri())
     elif a[:1] == ["kasa"] and len(a) == 2: kasa(a[1])
     elif a[:1] == ["yayinla"] and len(a) in (3, 4): yayinla(a[1], a[2] if len(a) == 4 else None, a[-1])
+    elif a[:1] == ["ekle"] and len(a) == 4: ekle(*a[1:])
     else: sys.exit(__doc__)

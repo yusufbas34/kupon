@@ -1,5 +1,5 @@
 """NBA eksik oyuncu listesi (realtimesportsapi.com, ücretsiz plan: ayda 125 istek) -> data/auto/nba.json
-Yalnızca kuponda NBA maçı varken istek atar: günde yaklaşık iki kez ve maça 90 dakikadan az kala bir kez. Yüzdeyi değiştirmez; Araştırmacı ve Analizci okur."""
+Kuponda NBA maçı varken 8 saatte bir ve maça 90 dakikadan az kala bir kez; kuponda yoksa gece maçı olan günlerde akşam 20.00'den sonra bir kez istek atar. Yüzdeyi değiştirmez; Araştırmacı ve Analizci okur."""
 import datetime as dt, json, os
 import kupon as K
 
@@ -16,12 +16,26 @@ def takim(T, ad):
     p = lambda s: set(s.replace("Los Angeles", "LA").lower().split()); R = [t for t in T if p(ad) <= p(t)]
     return R[0] if len(R) == 1 else None
 
-def guncelle(M, t):
-    """M: kupondaki NBA maçları [(ev, dep, başlama)]. Listeyi gerekirse yeniler, eldekini döndürür."""
+def gelmez(D, ad):
+    """Oynamayacağı yazılan oyuncular; liste yoksa None, takım listede yoksa boş."""
+    return [x[0] for x in D["takim"].get(takim(D["takim"], ad), []) if x[2] in ("yok", "büyük ihtimalle yok")] if D.get("takim") else None
+
+def gece(D, ev, t):
+    """Önümüzdeki 16 saatin NBA maçları ve eksikleri: sitedeki akşam kontrolü. Liste 14 saatten eskiyse boş."""
+    if not D.get("takim") or not D.get("zaman") or t - dt.datetime.fromisoformat(D["zaman"]) > dt.timedelta(hours=14): return []
+    return [dict(c=e["C"], t=e["_t"].isoformat(timespec="minutes"), h=e["HN"], a=e["AN"], eh=gelmez(D, e["HN"]), ea=gelmez(D, e["AN"])) for e in sorted(ev, key=lambda e: e["_t"]) if t < e["_t"] <= t + dt.timedelta(hours=16)]
+
+def guncelle(M, t, ev=()):
+    """M: kupondaki NBA maçları [(ev, dep, başlama)], ev: bültendeki bütün NBA maçları. Listeyi gerekirse yeniler, eldekini döndürür."""
+    D = _yenile(M, t, t.hour >= 20 and any(t < e["_t"] <= t + dt.timedelta(hours=16) for e in ev))
+    if ev and D and (G := gece(D, ev, t)) != D.get("gece"): D["gece"] = G; K.yaz(YOL, D)
+    return D
+
+def _yenile(M, t, aksam):
     D = K.oku(YOL, {}); a = os.environ.get("RSA_KEY"); B = [b for _, _, b in M if b > t]
-    if not a or not (B or not D.get("ok")): return D      # anahtar yeni geldiyse kuponda NBA olmasa da bir kez denenir
+    if not a or not (B or aksam or not D.get("ok")): return D      # anahtar yeni geldiyse kuponda NBA olmasa da bir kez denenir
     yas = (t - dt.datetime.fromisoformat(D["deneme"])).total_seconds() / 3600 if D.get("deneme") else 99
-    if yas < (1.5 if B and (min(B) - t).total_seconds() < 5400 else 10): return D
+    if yas < (1.5 if B and (min(B) - t).total_seconds() < 5400 else 8): return D
     D["deneme"] = t.isoformat(timespec="minutes"); b = K.cek("nba", U, {"Authorization": "Bearer " + a})
     try:
         if b: D.update(zaman=D["deneme"], takim=oku_yanit(json.loads(b)))

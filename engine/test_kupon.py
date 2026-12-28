@@ -60,7 +60,7 @@ _tk = lambda c, p, o, pr, mbs=1: pk(c, p, o, pr) | {"mbs": mbs}
 _T, _Y = K.kupon_kur({"gol": [_tk(1, "1,5 Üst", 1.1, 78), _tk(2, "1,5 Üst", 1.12, 76), _tk(3, "1,5 Üst", 1.15, 75, 2), _tk(5, "1,5 Üst", 1.07, 75), _tk(7, "1,5 Üst", 1.14, 71), _tk(8, "1,5 Üst", 1.2, 74, 2)], "korner": [], "sonuc": [_tk(6, "MS 1", 1.2, 72), _tk(3, "ÇŞ 1-X", 1.12, 71)]}, dt.date(2026, 12, 27))
 _t = [c for c in _T if c["name"] == K.TEK]
 esit([len(_t), len(_t[0]["items"]), _t[0]["items"][0]["mbs"], _t[0]["conf"] == _t[0]["items"][0]["pr"], _t[0]["items"][0]["code"] in {i["code"] for c in _T if c["name"] != K.TEK for i in c["items"]} | {i["code"] for i in _Y}], [1, 1, 1, True, False], "günün tek maçı: boşta kalan maç, MBS 1, yedekte tekrar yok")
-esit([K.tek_olur({"mbs": 2, "pr": 80, "o": "1,20"}), K.tek_olur({"mbs": 1, "pr": 69, "o": "1,20"}), K.tek_olur({"mbs": 1, "pr": 80, "o": 1.08}), K.tek_olur({"mbs": 1, "pr": 70, "o": "1,10"}), K.secim_tur("Korner 7,5 Üst"), K.secim_tur("ÇŞ 1-2")], [False, False, False, True, "korner", "sonuc"], "tek maç şartları")
+esit([K.tek_olur({"mbs": 2, "pr": 80, "o": "1,20"}), K.tek_olur({"mbs": 1, "pr": 69, "o": "1,20"}), K.tek_olur({"mbs": 1, "pr": 80, "o": 1.05}), K.tek_olur({"mbs": 1, "pr": 80, "o": 1.08}), K.tek_olur({"mbs": 1, "pr": 70, "o": "1,10"}), K.secim_tur("Korner 7,5 Üst"), K.secim_tur("ÇŞ 1-2")], [False, False, False, True, True, "korner", "sonuc"], "tek maç şartları")
 P = K.puanla(C[0], {"puan": {str(C[0]["items"][1]["code"]): {"risk": [12, "x"], "analizci": ["bozuk"], "veri": [9, "ajan yazamaz"]}}}, {})
 esit([P["risk"], P["analizci"][2], P["veri"][0], P["skor"][0], "sef" in P], [[10, "x", "ajan"], "hesap", 4, 5, False], "puanla")
 import hareket, sezon
@@ -165,6 +165,15 @@ esit([onu.isler(5, "1,5 Üst", "2026-12-27", _b, _z("12:00"), O) for O in ({}, _
 _g = {"mac": {}, "kova": {}}; _x = dict(home_score=2, away_score=0, event_date="2026-12-20T20:30:00+00:00"); _q = dict(home_win=2, draw=4, away_win=4, over_15_goals=1.25, under_15_goals=5, over_25_goals=None)
 esit([GO.isle(_g, _x, dict(odds=_q, last_update_at="2026-12-20T20:15:16Z")), GO.isle(_g, _x, dict(odds=_q, last_update_at="2026-12-20T21:15:16Z")), GO.isle(_g, _x, {}), _g["mac"], _g["kova"]["once"]["ms"], _g["kova"]["once"]["ust15"], _g["kova"]["once"]["cs"]],
      [True, True, False, {"once": 1, "sonra": 1}, {"50": [1, 1, 50.0], "25": [2, 0, 50.0]}, {"80": [1, 1, 80.0]}, {"50": [1, 0, 50.0], "75": [2, 2, 150.0]}], "geçmiş oran kovaları")
+_nd = {"zaman": "2026-12-28T20:00+03:00", "takim": {"Phoenix Suns": [["A", "F", "yok", "", ""], ["B", "G", "şüpheli", "", ""]], "Golden State Warriors": []}}; _nt = dt.datetime.fromisoformat("2026-12-28T21:00+03:00")
+_ne = [dict(C=1, HN="Phoenix", AN="Golden State", _t=_nt + dt.timedelta(hours=8)), dict(C=2, HN="Phoenix", AN="Golden State", _t=_nt + dt.timedelta(hours=30))]
+esit([[(x["c"], x["eh"], x["ea"]) for x in nba.gece(_nd, _ne, _nt)], nba.gece(_nd, _ne, _nt + dt.timedelta(days=1)), nba.gece({}, _ne, _nt)], [[(1, ["A"], [])], [], []], "NBA akşam eksik listesi")
+_nm = dict(h="Phoenix", a="Golden State", sp=2, bas="2026-12-29T05:00+03:00", nba=dict(h=["A"], a=[])); _ni = dict(p="MS 1 (Phoenix kazanır)", o="1,05"); _n1 = onu.bak(_ni, _nm, {}, _nt)
+esit([_n1["durum"], onu.bak(_ni, _nm | {"nba": dict(h=["A", "C"], a=[])}, _n1, _nt)["durum"]], ["bekliyor", "dikkat"], "NBA'da kupondan sonra yeni eksik uyarır")
+_si = lambda k: dict(code=k, p="MS 1", ham="h" * 900, form="f", src=["s"], alt=["a"], why=["Seçim: x", "uzun " * 200, "Güven: y"]); _sk = lambda g, s: dict(date=g, status=s, coupons=[dict(status=s, items=[_si(1)])])
+_sl = dict(rungs=[_sk("2026-12-01", "won"), _sk("2026-12-02", "pending"), _sk("2026-12-03", "won")], extra={}); _tam = json.loads(json.dumps(_sl)); K.sigdir(_sl, "2026-12-03", 100)
+_sx = [r["coupons"][0]["items"][0] for r in _sl["rungs"]]; esit([_sx[0].get("ham"), _sx[0]["why"], _sx[1] == _si(1), _sx[2] == _si(1)], [None, ["Seçim: x", "Güven: y"], True, True], "kayıt küçülünce bekleyen ve bugünkü kupon tam kalır")
+esit(K.tamamla(_sl["rungs"][0]["coupons"], _tam["rungs"][0]["coupons"]), _tam["rungs"][0]["coupons"], "yayın dosyasında ayrıntı kaybolmaz")
 import dis_gorus as _dg
 esit([_dg.esle("N. Madeira", ["CS Marítimo", "CD Nacional", "FC Porto"]), _dg.esle("Maritimo", ["CS Marítimo", "CD Nacional"])], ["CD Nacional", "CS Marítimo"], "Nacional eşleşmesi")
 print("kural testleri tamam" if not kotu else f"{kotu} hata")

@@ -1067,6 +1067,244 @@
    },
    "status": "pending",
    "tur": "genel"
+  },
+  {
+   "id": "d28t1",
+   "tur": "tek",
+   "name": "Günün Tek Maçı",
+   "odd": "1,08",
+   "conf": 83,
+   "status": "pending",
+   "note": "İstek üzerine gün içinde eklendi. Nesine'de olmayan seçim: Porto – N. Madeira (MS 1). Bu maçta yazan oran Avrupa ortalamasıdır, kupon bu haliyle Nesine'de oynanamaz. Risk: pas (başa baş için güven %92,6 gerekir).",
+   "items": [
+    {
+     "id": "3409910",
+     "code": 3409910,
+     "m": "Porto – N. Madeira",
+     "l": "Portekiz Premier Lig",
+     "t": "23:45",
+     "mbs": 1,
+     "p": "MS 1",
+     "o": "1,08",
+     "pm": 86.5,
+     "pl": null,
+     "pf": null,
+     "px": null,
+     "xf": null,
+     "xo": "1,08",
+     "dn": true,
+     "pr": 83,
+     "vt": 72.2,
+     "res": "pending",
+     "score": "",
+     "alt": [],
+     "why": [
+      "Seçim: ev sahibi kazanırsa tutar, aksi halde yatar.",
+      "Piyasa: Nesine bu seçime oran vermiyor. Avrupa bahis şirketlerinin ortalama oranı 1,08 → pay ayıklanınca %86,5.",
+      "Son maçlarda bu seçim: Porto 15/20 tutardı, N. Madeira 11/20 tutardı.",
+      "Model: iddaa·lab bu maçı kapsamıyor.",
+      "Porto son 5 maç: Famalicao 4-3 (D) · Uniao de Leiria 2-0 (D) · CF Estrela 3-2 (İ) · Liverpool 2-1 (D) · Santa Clara 2-2 (D) → maç başı 2,6 attı, 1,6 yedi; 2,5 üst 4/5, KG var 4/5.",
+      "N. Madeira son 5 maç: Moreirense FC 1-1 (İ) · Casa Pia 1-0 (D) · Benfica 0-4 (İ) · Maritimo 2-1 (D) · Académico de Viseu 1-0 (İ) → maç başı 1,0 attı, 1,2 yedi; 2,5 üst 2/5, KG var 2/5.",
+      "Gol istatistiği: Porto maç başı genelde 2,6 attı / 1,6 rakip (son 5), iç sahada 2,8 attı / 0,8 rakip (son 5); N. Madeira maç başı genelde 1,0 attı / 1,2 rakip (son 5), dış sahada 1,0 attı / 1,2 rakip (son 5).",
+      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,6 (1,8 + 0,8) → 1,5 üst %74, 2,5 üst %49, 3,5 üst %27.",
+      "Korner istatistiği: Porto maç başı genelde 8,0 kullandı / 2,6 rakip (son 5), iç sahada 6,7 kullandı / 3,0 rakip (son 5); N. Madeira maç başı genelde 4,2 kullandı / 5,1 rakip (son 5), dış sahada 3,3 kullandı / 7,2 rakip (son 5).",
+      "Korner birleşik: beklenen toplam 9,7 (6,4 + 3,2) → 7,5 üst %72, 8,5 üst %61, 9,5 üst %49, 10,5 üst %38.",
+      "Aralarındaki son 4 maç istatistiği: N. Madeira 0-1 Porto · Porto 1-0 N. Madeira · Porto 3-0 N. Madeira · N. Madeira 2-0 Porto; 2,5 üst 1/4.",
+      "Takım gücü (rakibe göre düzeltilmiş): beklenen gol 2,6 – 0,6.",
+      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %79,4.",
+      "Dış görüş: Football Analytics %80,4, Avrupa piyasası %86,5.",
+      "Risk: Seçimin yatma ihtimali %17.",
+      "Kadro ve sakatlık (BSD): Porto: Santiago Giménez (sakat); N. Madeira: Filipe Soares (sakat).",
+      "Güven: %86,5 piyasa − 1 puan (model yok), geçmiş maçlar ve dış görüşler daha düşük olduğu için aşağı çekildi → %83.",
+      "Yorum: Porto lider ve ligde 15 maçta 14 galibiyet, 1 beraberlik aldı; Nacional 11. sırada. Porto'nun muhtemel kadrosu neredeyse tam, sakat olarak Giménez görünüyor. En büyük risk yağmurlu havada sıkışan, az gollü bir maç."
+     ],
+     "src": [
+      "Nesine bülteni (28 Ara 05.41)",
+      "iddaa·lab: bu maç yok",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner: BSD, bu sezonun maçları",
+      "Dış görüş: Football Analytics",
+      "Dış görüş: Avrupa piyasası",
+      "Kadro: otomatik kontrol edilmedi"
+     ],
+     "form": {
+      "h": {
+       "team": "Porto",
+       "side": "maç",
+       "last": [
+        {
+         "r": "G",
+         "d": "2026-12-21",
+         "opp": "Famalicao (D)",
+         "ft": "4-3",
+         "ht": "3-1"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-17",
+         "opp": "Uniao de Leiria (D)",
+         "ft": "2-0",
+         "ht": "0-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-13",
+         "opp": "CF Estrela (İ)",
+         "ft": "3-2",
+         "ht": "1-1"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-09",
+         "opp": "Liverpool (D)",
+         "ft": "2-1",
+         "ht": "0-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-05",
+         "opp": "Santa Clara (D)",
+         "ft": "2-2",
+         "ht": "0-0"
+        }
+       ]
+      },
+      "a": {
+       "team": "N. Madeira",
+       "side": "maç",
+       "last": [
+        {
+         "r": "B",
+         "d": "2026-12-20",
+         "opp": "Moreirense FC (İ)",
+         "ft": "1-1",
+         "ht": "0-1"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-13",
+         "opp": "Casa Pia (D)",
+         "ft": "1-0",
+         "ht": "1-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-05",
+         "opp": "Benfica (İ)",
+         "ft": "0-4",
+         "ht": "0-2"
+        },
+        {
+         "r": "G",
+         "d": "2026-11-27",
+         "opp": "Maritimo (D)",
+         "ft": "2-1",
+         "ht": "1-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-11-08",
+         "opp": "Académico de Viseu (İ)",
+         "ft": "1-0",
+         "ht": "0-0"
+        }
+       ]
+      }
+     }
+    }
+   ],
+   "elle": true,
+   "puan": {
+    "analizci": [
+     8.9,
+     "En zayıf seçimin güveni %83.",
+     "hesap"
+    ],
+    "risk": [
+     5.3,
+     "Bu güvenle 100 birim oynansa ortalama 90 birim döner.",
+     "hesap"
+    ],
+    "veri": [
+     6.5,
+     "Oran zaten dış piyasadan, Nesine bu seçime oran vermiyor.",
+     "hesap"
+    ],
+    "skor": [
+     5,
+     "Karnede bu türden 2 seçim var, yorum için az.",
+     "hesap"
+    ]
+   }
+  },
+  {
+   "id": "d28k7",
+   "tur": "basket",
+   "name": "Basket Kuponu",
+   "sport": "basketbol",
+   "odd": "1,05",
+   "conf": 66,
+   "status": "pending",
+   "note": "İstek üzerine gün içinde eklendi. Güven %66, %70 sınırımızın altında. Tek maç. Uzatmalar dahil. Risk: pas (başa baş için güven %95,2 gerekir).",
+   "items": [
+    {
+     "id": "3414583",
+     "code": 3414583,
+     "m": "Phoenix – Golden State",
+     "l": "NBA",
+     "t": "05:00",
+     "p": "MS 1 (Phoenix kazanır)",
+     "o": "1,05",
+     "xo": null,
+     "dn": false,
+     "pm": 76.4,
+     "pa": 57.4,
+     "pr": 66,
+     "mbs": 1,
+     "res": "pending",
+     "score": "",
+     "alt": [],
+     "src": [
+      "Nesine basket bülteni (28 Ara 14.29)",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Sakatlık listesi: kontrol edilmedi"
+     ],
+     "why": [
+      "Seçim: MS 1 (Phoenix kazanır); uzatmalar dahil sonuca göre.",
+      "Piyasa: Nesine oranı 1,05 → pay ayıklanınca %76,4. Maç sonucu, handikap ve sayı alt/üst seçenekleri birlikte tartıldı.",
+      "Sayı beklentisi (son 20 maç): Phoenix 113, Golden State 111; toplam 224 (maçtan maça ±18), fark 3 Phoenix lehine (±15).",
+      "Son maçlarda bu seçim: Phoenix 10/20 tutardı, Golden State 13/20 tutardı.",
+      "Geçmiş maç istatistiği: son maçlardaki sayılara göre bu seçim %57,4.",
+      "Risk: Yatma ihtimali %34; sakatlık bilgisini otomatik sistem kontrol etmedi.",
+      "Güven: %76,4 piyasa, geçmiş maçlar ve dış piyasa daha düşük olduğu için aşağı çekildi → %66.",
+      "Yorum: Golden State'te Curry (diz) ve Butler oynamıyor; Moody, Melton ve Porzingis de eksik listesinde. Takım dün gece de oynadı. Bu haberler güven hesabına girmedi, seçim bu yüzden hesaptan bir miktar daha güçlü olabilir.",
+      "Yorum: Phoenix'te de Brooks, Peat ve Mark Williams yok; son 20 maçta 10 galibiyeti var, içeride 8 maçta yalnızca 2 kez kazandı. Oran 1,05 olduğu için başa baş %95 ister, kazanç riske göre çok küçük."
+     ]
+    }
+   ],
+   "elle": true,
+   "puan": {
+    "analizci": [
+     3.8,
+     "En zayıf seçimin güveni %66.",
+     "hesap"
+    ],
+    "risk": [
+     2.1,
+     "Bu güvenle 100 birim oynansa ortalama 69 birim döner.",
+     "hesap"
+    ],
+    "veri": [
+     4,
+     "Karşılaştıracak dış oran yok.",
+     "hesap"
+    ],
+    "skor": [
+     5,
+     "Karnede bu türden 2 seçim var, yorum için az.",
+     "hesap"
+    ]
+   }
   }
  ]
 }

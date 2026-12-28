@@ -104,6 +104,9 @@ def main():
     t = K.simdi(); P = kuponlar(t.date())
     ev = K.bulten() or []
     if ev: hareket.guncelle(ev, t)
+    NE = [e for e in ev if e["GT"] == 2 and e["_l"].strip() == "NBA"]; N = [(e["HN"], e["AN"], e["_t"]) for e in NE if str(e["C"]) in P]
+    try: NB = nba.guncelle(N, t, NE)
+    except (KeyError, TypeError, ValueError) as h: NB = {}; print("nba:", type(h).__name__, h)
     if not P: print("kupon yok"); return
     E = {str(e["C"]): e for e in ev}; O = K.oku(YOL, {}); D = O.get("mac", {}); D = {k: v for k, v in D.items() if k in P}
     for k in P:
@@ -125,7 +128,8 @@ def main():
         F = {k: (m["h"], m["a"], dt.datetime.fromisoformat(m["bas"])) for k, m in D.items() if m["sp"] == 1 and dt.datetime.fromisoformat(m["bas"]) > t}
         for k, e in (bsd.bul(K.cek, F) or {}).items(): bsd.guncelle(K.cek, D[k], e, t)
     except (KeyError, TypeError, ValueError) as h: print("bsd:", type(h).__name__, h)
-    N = [(m["h"], m["a"], dt.datetime.fromisoformat(m["bas"])) for k, m in D.items() if m["sp"] == 2 and "NBA" in (E.get(k) or {}).get("_l", "")]; NB = nba.guncelle(N, t)
+    for k, m in D.items():
+        if m["sp"] == 2 and NB.get("takim") and "NBA" in (E.get(k) or {}).get("_l", ""): m["nba"] = dict(h=nba.gelmez(NB, m["h"]), a=nba.gelmez(NB, m["a"]))
     A = K.arsiv_oku()
     for k, m in D.items():
         if any("Korner" in p for p in P.get(k, ())) and m.get("h"): m["krn"] = dict(h=kornerler(A, m["h"]), a=kornerler(A, m["a"]))

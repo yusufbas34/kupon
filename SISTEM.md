@@ -59,7 +59,7 @@ Ajanlar sırayla, birer kez çalışır; dosyaların tam yolu istemde verilir. A
 
 **Kupon türleri** (Yusuf, 26.12.2026; `TUR`): günde en çok 2 tane 1,5 Üst, 2 tane korner, 2 tane maç sonucu/çifte şans kuponu (2'şer maç) ve 1 basket kuponu. Bir maç günde tek kupona girer, seçeneği az olan tür önce seçer; uygun maç yoksa kupon sayısı düşer. Yedek ve alternatif aynı türden olmalıdır.
 
-**Günün Tek Maçı** (Yusuf, 28.12.2026; `TEK`, `tek_olur`, `tur: "tek"`): öteki kuponlar kurulduktan sonra boşta kalan maçlardan `sira` ile en güçlü tek seçim. MBS 1, güven en az %70, oran 1,10–1,80; uyan maç yoksa çıkmaz. Öteki kuponları değiştirmez, güven hesabı aynıdır. `coupons` içinde yayınlanır (merdivene ve ortak karara girer), kimliği `d<gün>t1`. Yedeği herhangi bir futbol türünden olabilir, aynı şartları taşımalıdır. Karnede kupon olarak ayrı ("Günün Tek Maçı"), seçim olarak kendi türünde sayılır. Neden: Nesine payı (~%19,7) her maçta yeniden kesilir; ölçümde 1,20–1,45 oranlı 565 tek seçim %64,4 tuttu, 1,08–1,22 oranlı seçimlerden kurulan iki maçlık kuponun hesabı %46,5 (28.12.2026, iki kaynak: 612 + 352 maç).
+**Günün Tek Maçı** (Yusuf, 28.12.2026; `TEK`, `tek_olur`, `tur: "tek"`): öteki kuponlar kurulduktan sonra boşta kalan maçlardan `sira` ile en güçlü tek seçim. MBS 1, güven en az %70, oran 1,06–1,80; uyan maç yoksa çıkmaz. Öteki kuponları değiştirmez, güven hesabı aynıdır. `coupons` içinde yayınlanır (merdivene ve ortak karara girer), kimliği `d<gün>t1`. Yedeği herhangi bir futbol türünden olabilir, aynı şartları taşımalıdır. Karnede kupon olarak ayrı ("Günün Tek Maçı"), seçim olarak kendi türünde sayılır. Neden: Nesine payı (~%19,7) her maçta yeniden kesilir; ölçümde 1,20–1,45 oranlı 565 tek seçim %64,4 tuttu, 1,08–1,22 oranlı seçimlerden kurulan iki maçlık kuponun hesabı %46,5 (28.12.2026, iki kaynak: 612 + 352 maç).
 
 **Kendi verimiz** (Yusuf, 27.12.2026; `verimiz`, `siralama`): her seçim için iki takımın son 20'şer maçında o seçimin tutma oranı hesaplanır (piyasa yüzdesi 20 maç sayılıp karıştırılır; en az 5'er maç gerekir). **Yalnızca kornerde kullanılır** (`vt_say`): adaylar güven ile bu oranın ortalamasına göre sıralanır; oran güveni düşürebilir, yükseltemez; özette "bizim veri" diye yazar. Gol ve maç sonucunda 27.12.2026'da çıkarıldı: 14 lig, 2.678 seçimde piyasadan 4+ puan yüksek olduğu seçimler %76,1 yerine %71,0 tuttu. Yeniden açmadan önce aynı ölçümü tekrarla. Düzeltilen yanlışlar `hata.DUZELTME` içinde, İstatistik sayfasında görünür. Oyuncu ve basket seçimlerinde yoktur.
 
@@ -129,6 +129,12 @@ Ajanlar sırayla, birer kez çalışır; dosyaların tam yolu istemde verilir. A
 6. `<geçici klasör>/snap.txt` satırını Kupon Takibi sayfasındaki SNAP satırının yerine koy.
 7. `data/` değişikliklerini commit edip push et.
 8. Kuponlar siteye çıkınca "Ortak karar" turunu yap, `data/ortak.json` ile `data/auto/danisman.json` dosyalarını da push et.
+
+**Elle ekleme** (Yusuf, 28.12.2026: "Porto'yu da ekleyebilirsin, bu tarz hamleler yapabil"): Yusuf konuşurken güçlü bir tek maç ya da basket seçimi çıkarsa `python3 engine/kupon.py ekle <ladder dosyası> <istek.json> <geçici klasör>` ile yayındaki güne eklenir, sonra 5–7. adımlar yapılır. Kupon `extra` içine girer, merdivene ve öteki kuponlara dokunmaz; `elle: true` taşır. Güven hesap ne diyorsa o yazılır, %70 altındaysa notta söylenir. Haber gerekçesi `why` içine "Yorum: " diye yazılır. Otomatik çalışmalar bu komutu kullanmaz, gün içinde kendiliğinden kupon üretilmez.
+
+**Kayıt boyutu** (28.12.2026): `ladder/current` en çok 256 KB olabilir. `yayinla` 215 KB üstünde en eski biten günlerin uzun analizini oradan çıkarır (`sigdir`); tam hâli `data/<gün>.json` içinde kalır (`tamamla`).
+
+**NBA akşam kontrolü** (Yusuf, 28.12.2026; `nba.gece`): gece NBA maçı varsa akşam 20.00'den sonra eksik listesi yenilenir, sitede "Bu gece NBA'de kimler yok?" kutusunda ve kupondaki NBA maçının altında görünür. Kupon üretmez, yüzdeyi değiştirmez; kupondan sonra listeye yeni oyuncu girerse maç önü kontrolü "dikkat" yazar.
 
 "Kupon kontrol": `sonuc.json` son günü oku, 3–7. adımları `yorum.json` olmadan çalıştır. `elle` yazan seçimi elle sonuçlandır.
 
