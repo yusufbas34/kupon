@@ -1322,7 +1322,7 @@ def yayinla(ladder, yorum, cikti):
         H = oku(os.path.join(AUTO, "dosya.json"), {}).get("mac", {}); sat = lambda M: [f"{x[0][5:]} {'iç' if x[1] else 'dep'} {x[2]} {x[3]}-{x[4]} {x[7]}" for x in M[:10]]
         for i in (i for r in ([yeni] if yeni else []) + [{"coupons": L["extra"].get(gun, [])}] for c in r["coupons"] for i in c["items"]):
             if (h := H.get(str(i["code"]))) and h.get("gec"): i["ham"] = dict(ev=sat(h["gec"]["h"]), dep=sat(h["gec"]["a"]), aralarinda=sat(h["gec"]["ara"]), tablo=h.get("tablo"))
-        yok = [c["name"] for c in (yeni["coupons"] if yeni else []) + L["extra"].get(gun, []) if sum(v[2] == "ajan" for v in c["puan"].values()) < 3]
+        yok = [c["name"] for c in (yeni["coupons"] if yeni else []) + L["extra"].get(gun, []) if sum(v[2] == "ajan" for v in c["puan"].values()) < 4]
         if yok: print("PUAN EKSİK:", "; ".join(yok))
         eksik = analizsiz(([yeni] if yeni else []) + [{"coupons": L["extra"].get(gun, [])}])
         T = Y.get("tartisma", {}); yok = [f"{i['code']} {i['m']}" for r in ([yeni] if yeni else []) + [{"coupons": L["extra"].get(gun, [])}] for c in r["coupons"] for i in c["items"] if not T.get(ank(i), {}).get("s")]
@@ -1342,7 +1342,7 @@ def yayinla(ladder, yorum, cikti):
 
 def ekle(ladder, istek, cikti):
     """Yusuf isteyince güne elle seçilmiş tek maç ya da basket kuponu ekler; merdivene ve öteki kuponlara dokunmaz, güveni hesap ne diyorsa öyle yazar.
-    istek: [{"tur": "tek" | "basket", "kod": maç kodu, "p": seçim, "puan": {"sef": [puan, neden]}, "not": "...", "why": ["Yorum: ..."]}]; koordinatör puanı zorunlu, öteki ajanlar varsa aynı alana yazılır"""
+    istek: [{"tur": "tek" | "basket", "kod": maç kodu, "p": seçim, "puan": {"sef": [puan, neden], "arastirmaci": …, "analizci": …, "risk": …}, "not": "...", "why": ["Yorum: ..."]}]; dört ajanın puanı da zorunludur"""
     with open(ladder, encoding="utf8") as f: ham = f.read()
     try: H = json.loads(ham)
     except ValueError: H = next(json.loads(s) for s in ham.splitlines() if s.startswith("{"))
@@ -1350,7 +1350,7 @@ def ekle(ladder, istek, cikti):
     if not any(r["date"] == gun for r in L["rungs"]): sys.exit("Bugünün kuponları yayında değil; elle ekleme yayından sonra yapılır.")
     X = L.setdefault("extra", {}).setdefault(gun, []); var = {c["name"] for c in X} | {c["name"] for r in L["rungs"] if r["date"] == gun for c in r["coupons"]}
     for s in oku(istek):
-        if not s.get("puan", {}).get("sef"): sys.exit(f"{s['kod']}: koordinatör puanı eksik")
+        if (y_ := [KDR_AD[a] for a in ("sef", "arastirmaci", "analizci", "risk") if not s.get("puan", {}).get(a)]): sys.exit(f"{s['kod']}: puan eksik: {', '.join(y_)}")
         e = next((e for e in ev if e["C"] == s["kod"]), None)
         if not e or e["_t"] <= t: sys.exit(f"{s['kod']}: maç bültende yok ya da başladı")
         if s["tur"] == "tek":
