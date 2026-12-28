@@ -1,24 +1,27 @@
 {
  "2026-12-28": {
   "3409916|Korner 6,5 Üst": {
-   "zaman": "2026-12-28T20:10+03:00",
+   "zaman": "2026-12-28T20:55+03:00",
    "eksik0": {
     "h": [],
     "a": []
    },
+   "kadro": true,
    "oran": [
     1.06,
-    1.06
+    1.07
    ],
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
+   "durum": "tamam",
+   "son": true,
+   "hazir": true,
    "not_": [
-    "Oran 1,06 → 1,06, belirgin değişiklik yok"
+    "Gil Vicente: beklenen 11'den 3 değişiklik, olağan",
+    "Arouca: beklenen 11'den 1 değişiklik, olağan",
+    "Oran 1,06 → 1,07, belirgin değişiklik yok"
    ]
   },
   "3409911|Korner 6,5 Üst": {
-   "zaman": "2026-12-28T20:10+03:00",
+   "zaman": "2026-12-28T20:55+03:00",
    "eksik0": {
     "h": [],
     "a": [
@@ -43,24 +46,27 @@
    ]
   },
   "3409916|MS 1": {
-   "zaman": "2026-12-28T20:10+03:00",
+   "zaman": "2026-12-28T20:55+03:00",
    "eksik0": {
     "h": [],
     "a": []
    },
+   "kadro": true,
    "oran": [
     1.86,
     1.89
    ],
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
+   "durum": "tamam",
+   "son": true,
+   "hazir": true,
    "not_": [
+    "Gil Vicente: beklenen 11'den 3 değişiklik, olağan",
+    "Arouca: beklenen 11'den 1 değişiklik, olağan",
     "Oran 1,86 → 1,89, belirgin değişiklik yok"
    ]
   },
   "3409911|Korner 9,5 Üst": {
-   "zaman": "2026-12-28T20:10+03:00",
+   "zaman": "2026-12-28T20:55+03:00",
    "eksik0": {
     "h": [],
     "a": [
@@ -85,7 +91,7 @@
    ]
   },
   "3409910|KG Var": {
-   "zaman": "2026-12-28T20:10+03:00",
+   "zaman": "2026-12-28T20:55+03:00",
    "eksik0": {
     "h": [
      "Santiago Giménez (sakat)"
@@ -96,17 +102,17 @@
    },
    "oran": [
     2.15,
-    2.17
+    2.2
    ],
    "durum": "bekliyor",
    "son": false,
    "hazir": false,
    "not_": [
-    "Oran 2,15 → 2,17, belirgin değişiklik yok"
+    "Oran 2,15 → 2,20, belirgin değişiklik yok"
    ]
   },
   "3409910|MS 1": {
-   "zaman": "2026-12-28T20:10+03:00",
+   "zaman": "2026-12-28T20:55+03:00",
    "eksik0": {
     "h": [
      "Santiago Giménez (sakat)"
@@ -121,7 +127,7 @@
    "not_": []
   },
   "3414583|MS 1 (Phoenix kazanır)": {
-   "zaman": "2026-12-28T20:10+03:00",
+   "zaman": "2026-12-28T20:55+03:00",
    "nba0": {
     "h": [
      "Dillon Brooks",
