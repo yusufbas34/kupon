@@ -245,16 +245,16 @@ def bsd_eksik(cek, fut, gun):
 KAYNAK = {"bsd": ("BSD", bsd_eksik), "football_analytics": ("Football Analytics", fa), "odds_api": ("Avrupa piyasası", odds), "sportmonks_oran": ("Sportmonks", sportmonks)}
 
 def topla(ev, gun, cek, kaynak, oku, yaz, yol):
-    """{maç kodu: {kaynak adı: görüş}}. Başarılı kaynak aynı gün yeniden okunmaz."""
+    """{maç kodu: {kaynak adı: görüş}}. Başarılı kaynak aynı gün yeniden okunmaz; dis.json "yenile" listesindeki kaynak bir kez daha okunur, okunamazsa eldeki veri kalır."""
     D = oku(yol, {}); D = D if D.get("gun") == str(gun) else {"gun": str(gun), "kaynak": {}}
     for k, (ad, f) in KAYNAK.items():
-        if k in D["kaynak"]: continue
+        if k in D["kaynak"] and k not in D.get("yenile", []): continue
         E = ev if k == "odds_api" else [e for e in ev if e["GT"] == 1]
         try: O = f(cek, E, gun)
         except (ValueError, KeyError, TypeError) as h:
             print(f"{k}: {h}"); kaynak(k, ok=False, durum=str(h) if str(h) in ("anahtar bekliyor", "anahtar geçersiz", "ücretsiz plan izin vermiyor", "plan ya da anahtar hatası") else "veri biçimi değişmiş", adet=0); continue
         if O is None: continue      # cek hatayı zaten kaydetti
-        D["kaynak"][k] = O; kaynak(k, ok=True, durum="HTTP 200", adet=len(O))
+        D["kaynak"][k] = O; D["yenile"] = [q for q in D.get("yenile", []) if q != k]; kaynak(k, ok=True, durum="HTTP 200", adet=len(O))
     yaz(yol, D); R = defaultdict(dict)
     for k, O in D["kaynak"].items():
         for c, x in O.items(): R[c][KAYNAK[k][0]] = x
