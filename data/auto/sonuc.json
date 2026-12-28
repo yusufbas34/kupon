@@ -720,6 +720,27 @@
    "pr": 44,
    "res": "elle",
    "score": "İY 1-1, MS 1-1"
+  },
+  "3409910|KG Var": {
+   "m": "Porto – N. Madeira",
+   "p": "KG Var",
+   "pr": 37,
+   "res": "won",
+   "score": "İY 2-1, MS 3-1"
+  },
+  "3409910|MS 1": {
+   "m": "Porto – N. Madeira",
+   "p": "MS 1",
+   "pr": 83,
+   "res": "won",
+   "score": "İY 2-1, MS 3-1"
+  },
+  "3409910|Dep 0,5 Üst": {
+   "m": "Porto – N. Madeira",
+   "p": "Dep 0,5 Üst",
+   "pr": 39,
+   "res": "won",
+   "score": "İY 2-1, MS 3-1"
   }
  }
 }
