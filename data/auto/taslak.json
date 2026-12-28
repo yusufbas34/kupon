@@ -169,5 +169,83 @@
     ]
    }
   ]
+ },
+ "2026-12-28": {
+  "oddsAt": "28 Ara 05.41 (Nesine)",
+  "coupons": [
+   {
+    "name": "Korner Kuponu 1",
+    "tur": "korner",
+    "odd": "1,18",
+    "conf": 54.0,
+    "status": "pending",
+    "items": [
+     {
+      "code": 3409916,
+      "m": "Gil Vicente – Arouca",
+      "l": "Portekiz Premier Lig",
+      "t": "21:45",
+      "p": "Korner 6,5 Üst",
+      "o": "1,06",
+      "pr": 75,
+      "res": "pending",
+      "score": ""
+     },
+     {
+      "code": 3409911,
+      "m": "Maritimo – Braga",
+      "l": "Portekiz Premier Lig",
+      "t": "21:00",
+      "p": "Korner 6,5 Üst",
+      "o": "1,11",
+      "pr": 72,
+      "res": "pending",
+      "score": ""
+     }
+    ]
+   },
+   {
+    "name": "Genel Kupon",
+    "tur": "genel",
+    "odd": "16,81",
+    "conf": 3.3,
+    "status": "pending",
+    "items": [
+     {
+      "code": 3409916,
+      "m": "Gil Vicente – Arouca",
+      "l": "Portekiz Premier Lig",
+      "t": "21:45",
+      "p": "İsabetli şut: Nais Djouahra 1+",
+      "o": "1,92",
+      "pr": 44,
+      "res": "pending",
+      "score": ""
+     },
+     {
+      "code": 3409911,
+      "m": "Maritimo – Braga",
+      "l": "Portekiz Premier Lig",
+      "t": "21:00",
+      "p": "MS 1",
+      "o": "4,25",
+      "pr": 19,
+      "res": "pending",
+      "score": ""
+     },
+     {
+      "code": 3409910,
+      "m": "Porto – N. Madeira",
+      "l": "Portekiz Premier Lig",
+      "t": "23:45",
+      "p": "Dep 0,5 Üst",
+      "o": "2,06",
+      "pr": 39,
+      "res": "pending",
+      "score": ""
+     }
+    ]
+   }
+  ]
  }
 }

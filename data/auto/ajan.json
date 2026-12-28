@@ -1,787 +1,378 @@
 {
- "gun": "2026-12-27",
- "zaman": "2026-12-27T04:01+03:00",
+ "gun": "2026-12-28",
+ "zaman": "2026-12-28T06:17+03:00",
  "prova": false,
- "arastirma": "# 2026-12-27 araştırma · Eksik / Motivasyon / Kaynak\nArama kullanımı: 12/12 (sınır). Maç başına 1 arama; oyuncu ortalamaları için 4 arama. Basket (3410164) araştırılmadı, yedek maçlar (3409859, g3409860, g3409858, g3409913 yedek satırları) araştırılmadı. Sakat/ceza bilgisi çoğunlukla güncel değil; her maçta \"haber tarihi\" ayrıca yazıldı. Özette \"eksik (API-Football)\" satırı yoktu, temel alınan kaynak ozet.md.\n\n3409857 | Mechelen – Zulte Waregem | 21:15 | Belçika Pro Lig\nEksik: bulunamadı (27 Aralık 2026 için kadro/sakat verisi yok). Bulunan en son liste 28 Şubat 2026 maçına ait: Mechelen'de Raman, Marsa, de Wolf; Zulte Waregem'de Tanghe, Opoku, Willen sakat. Güncel değil.\nMotivasyon: Mechelen 16. (15 maç, 3G 4B 8M, 16-33), Zulte Waregem 8. (15 maç, 5G 4B 6M, 23-27). Mechelen alt sıralarda, Zulte orta sıralarda; maç için özel motivasyon kaynağı bulunamadı.\nKaynak: FotMob (Feb 2026 kadro listesi, eski), https://www.fotmob.com/matches/kv-mechelen-vs-zulte-waregem/2qncp1, haber tarihi: eski\n\n3409858 | KAA Gent – Antwerp | 20:30 | Belçika Pro Lig\nEksik: bulunamadı (27 Aralık 2026 kadro verisi yok). 2025 (14 Aralık 2025) maçının sakat/ceza listesi bulundu ama güncel değil: Gent'te Essaoubi, Delorge; Antwerp'te Verstraeten, Engels, Hairemans, Urinboev.\nMotivasyon: Gent 5. (15 maç, 9G 2B 4M, 25-15), Antwerp 15. (15 maç, 4G 4B 7M, 23-29). Gent üst sırada, Antwerp alt yarıda; Gent için puan ve sıralama açısından maç önemli görünüyor, ama haber kaynağı yok.\nKaynak: voetbalwedden.net (maç tarih ve saati 27 Aralık, kadro yok), https://www.voetbalwedden.net/wedstrijden/gent-royal-antwerp/opstellingen, haber tarihi: tarih yok; FotMob 2025 listesi https://www.fotmob.com/match/3604218/matchfacts/gent-vs-royal-antwerp, eski\n\n3409993 | Man. Utd – Nottingham F. | 19:30 | İngiltere Premier Lig\nEksik: Mbeumo (ayak bileği, \"major doubt\"); Lisandro Martínez son maçlarda yok, dönüş umulan; Leny Yoro sakat, yeni yıla kadar yok; Carlos Baleba ve Manuel Ugarte yok; De Ligt son iki maçta yok, gün gün değerlendiriliyor. Rashford 90 dk oynadı. Nottingham Forest için 2026 sakat bilgisi bulunamadı.\nMotivasyon: Man. Utd 20. (16 maç, 2G 5B 9M, 21-35), Nottingham F. 13. (16 maç, 4G 6B 6M, 17-21). Man Utd son sırada, ev sahibi olarak puan ihtiyacı yüksek; Forest orta sıralarda, son haftalarda puan topluyor (RotoWire özeti, sayı yok).\nKaynak: ReadManUtd, 23 Aralık 2026, https://readmanutd.com/2026/12/23/benjamin-sesko-among-four-players-reportedly-out-for-manchester-united-against/, haber tarihi: 23 Aralık 2026 (4 gün, taze). Ek: Sports Mole, https://www.sportsmole.co.uk/football/injury-news/feature/de-ligt-mbeumo-update-man-united-injury-suspension-list-vs-forest_611781.html, haber tarihi: tarih yok\n\n3409994 | Crystal Palace – Arsenal | 22:00 | İngiltere Premier Lig\nEksik: bulunamadı (27 Aralık kadro/sakat listesi doğrulanamadı). Livescore haberi (tarihsiz): Mateta birkaç hafta yok, Strand Larsen son antrenmanlara çıkmadı; doğrulanmadı. Dean Henderson ve David Raya ile ilgili bu sezon kurtarış sayısı bulunamadı.\nMotivasyon: Crystal Palace 19. (16 maç, 3G 3B 10M, 22-38), Arsenal 1. (16 maç, 11G 4B 1M, 28-14). Arsenal ligin lideri; Palace alt sıralarda, düşme hattına yakın, ev sahibi olarak puan arıyor.\nKaynak: Livescore, https://www.livescore.com/en/news/football/premier-league/crystal-palace-missing-two-senior-strikers-ahead-of-arsenal-game-just-arsenal/, haber tarihi: tarih yok, doğrulanamadı\n\n3409929 | Hearts – Hibernian | 15:00 | İskoçya Premiership\nEksik: bulunamadı (27 Aralık 2026 için güncel kadro yok). Goal.com (tarihsiz): Hibernian'da Warren O'Hora ve Joe Newell, Aberdeen maçında sakatlandı, izleniyor. Hearts'te Taylor, Nieuwenhof, Kingsley, Kent adı geçiyor ama bu liste Sports Mole'da 2025-26 sezonuna ait, eski.\nMotivasyon: Hearts 3. (18 maç, 11G 2B 5M, 50-28), Hibernian 11. (18 maç, 5G 3B 10M, 22-30). Hearts üst sıralarda, Edinburgh derbisi; Hearts için zirve yarışı açısından maç önemli, Hibs için puan ihtiyacı büyük.\nKaynak: Goal.com, https://www.goal.com/en/news/where-to-watch-hibernian-v-hearts-live-stream-online-tv/bltffb3773168b75058, haber tarihi: tarih yok; Sports Mole (2025-26 listesi), https://www.sportsmole.co.uk/football/hearts/preview/hearts-vs-hibernian-prediction-team-news-lineups_591667.html, eski\n\n3409913 | Santa Clara – Estrela | 18:30 | Portekiz Premier Lig\nEksik: bulunamadı (27 Aralık 2026 için kadro yok). Sports Mole'da Matheus Araújo'nun 21 Aralık'ta Arouca maçında sakatlandığı yazıyor; hangi sezona ait olduğu netleşmedi, doğrulanamadı. Feb 2026 FotMob verisinde Santa Clara'da Pedro Pacheco, Estrela'da Nilton Varela sakat, eski.\nMotivasyon: Santa Clara 4. (15 maç, 7G 5B 3M, 21-13), Estrela 14. (15 maç, 3G 6B 6M, 22-27). Santa Clara üst sırada, Estrela alt yarıda; Santa Clara için üst sıra açısından önemli.\nKaynak: Starting11, https://starting11.com/fixtures/santa-clara-vs-estrela-da-amadora, haber tarihi: 27 Aralık 2026 maç tarihi, sakat yok. Sports Mole, https://www.sportsmole.co.uk/football/estrela-amadora/preview/estrela-amadora-vs-santa-clara-prediction-team-news-lineups_591497.html, haber tarihi: tarih yok, doğrulanamadı\n\n3409995 | Coventry – Chelsea | 17:00 | İngiltere Premier Lig\nEksik: Chelsea: Levi Colwill ceza (5 sarı), Pedro Neto bir sarı kart ceza eşiğinde (4 sarı), Reece James ve Jorrel Hato yok (festive dönem sonrası), Emegha (hamstring) ve Anselmino (uyluk) yok, Gittens kadroya dönebilir, Cole Palmer'ın ilk 11'de başlaması bekleniyor. Coventry: Taiwo Awoniyi ve Josh Eccles ayak bileği sakatlığı, birkaç hafta yok. Joao Pedro'nun ilk 11'de başlaması bekleniyor (BritBrief).\nMotivasyon: Coventry 16. (16 maç, 5G 1B 10M, 17-34), Chelsea 10. (16 maç, 7G 2B 7M, 30-29). Coventry alt sıralarda, ev sahibi olarak puan ihtiyacı yüksek; Chelsea orta sıralarda, Colwill ve James yokluğu nedeniyle rotasyon riski var. Chelsea'nin Villa maçı (21 Aralık) sonrası kadro dinlendirme olasılığı var, doğrulanmadı.\nKaynak: Roundtable, https://roundtable.io/sports/soccer/premier-league/chelsea/news/james-colwill-palmer-joao-pedro-alonso-issues-chelsea-team-news-update-for-coventry-clash, haber tarihi: tarih yok (27 Aralık maçı öncesi); BritBrief, https://britbrief.co.uk/sports/football/chelsea-xi-vs-coventry-lacroix-and-joao-pedro-set-to-start.html, tarih yok; Squawka önizleme, https://www.squawka.com/us/news/premier-league/match-preview-coventry-city-vs-chelsea-27-12-26-premier-league/, tarih yok\n\n3409860 | Anderlecht – St. Truidense | 15:30 | Belçika Pro Lig\nEksik: bulunamadı (27 Aralık 2026 için kadro yok). Bulunan en yeni liste 13 Aralık 2025 maçına ait (Huerta ve Augustinsson, Anderlecht; Vanwesemael ceza, Lapoussin ve Hata sakat, St. Truidense). Eski.\nMotivasyon: Anderlecht 3. (15 maç, 10G 2B 3M, 21-12), St. Truidense 13. (15 maç, 4G 5B 6M, 34-30). Anderlecht üst sırada, ev sahibi olarak üst sıra için puan topluyor; St. Truidense alt yarıda.\nKaynak: FotMob (Aralık 2025 ve Ekim 2025 listeleri, eski), https://www.fotmob.com/en-GB/matches/anderlecht-vs-sttruiden/2vcqs1, haber tarihi: eski. Voetbalwedden (maç kaydı), https://www.voetbalwedden.net/wedstrijden/anderlecht-sttruiden/opstellingen, tarih yok\n\n## Genel Kupon oyuncu ortalamaları (sezon 2026-27 olarak doğrulanmaya çalışıldı; kaynaklar arası fark var)\ng3409995 Coventry–Chelsea:\nCarl Rushworth (Coventry kalecisi), maç başı kurtarış: ESPN 46 kurtarış / 16 ilk 11 = 2,9 (https://www.espn.com/soccer/player/matches/_/id/307069). Breaking The Lines 40 kurtarış / 15 maç = 2,7 (https://breakingthelines.com/game/football/player/p766c29cd/carl-rushworth). Tarih: sayfa tarihi belirsiz. Kaynaklar arası fark var.\nEmiliano Martínez (Chelsea kalecisi), maç başı kurtarış: ESPN 41 kurtarış / 12 ilk 11 = 3,4 (https://www.espn.com/soccer/player/_/id/158626). Squawka 40 kurtarış / 11 maç = 3,6 (https://www.squawka.com/ca/stats/players/emiliano-martinez-2/). Bazı sayfalar hâlâ Aston Villa diyor, bu eski veri olabilir.\nJoao Pedro (Chelsea), maç başı şut / isabetli şut: Gambling.com Premier Lig 2026-27 11 şut / 4 maç = 2,75 şut, 4 isabetli = 1,0 isabetli/maç (https://www.gambling.com/betbuilderai/leagues/team/chelsea/joao-pedro). Breaking The Lines tüm kulüp 2026-27 14 şut / 7 maç = 2,0 şut, isabetli ayrı verilmemiş (https://breakingthelines.com/game/football/player/pb033dc42/joao-pedro).\nEstevao (Chelsea), maç başı şut / isabetli şut: Breaking The Lines 2026-27 tüm kupalar 19 şut, 9 isabetli, 14 maç = 1,36 şut, 0,64 isabetli/maç (https://breakingthelines.com/game/football/player/p4eddec32/estevao). Fanbanter son maçlar 2, 1, 3, 2 şut, küçük örnek (https://fanbanter.co.uk/players/estevao-425733/). StatsAPI 3,0/90 verisi 18 Kasım 2026'dan kalmış, eski.\n\nDiğer oyuncular: Dean Henderson, David Raya (g3409994), Matz Sels, Senne Lammens (g3409993), Matheus Cunha, Morgan Gibbs-White (g3409993 alt listesi): bulunamadı, arama sınırı nedeniyle araştırılmadı.\n\nGelmeyen veri:\n- api_football (anahtar geçersiz): tüm maçların eksik/kadro satırı bu kaynaktan gelmeyecekti; bu sabah yerine haber araması kullanıldı.\n- clubelo (URLError): Coventry–Chelsea, Man. Utd–Nottingham, Crystal Palace–Arsenal ve diğer İngiliz/İskoç maçlarında takım güç puanı yok.\n- Haber bulunamayan maçlar: Gent–Antwerp, Crystal Palace–Arsenal, Anderlecht–St. Truidense (güncel kadro yok), Mechelen–Zulte Waregem (sadece Feb 2026 verisi), Hearts–Hibernian (sadece tarihsiz ve 2025-26 verisi), Santa Clara–Estrela (sadece maç bilgisi).\n\nPuan:\n3409857 | 3 | 1,5 Üst kuponunda iki maçın da güncel kadro haberi yok, bulunan listeler eski.\n3409994 | 3 | Crystal Palace ve Hearts–Hibernian için yalnızca tarihsiz haber var, kadrolar doğrulanamadı.\n3409995 | 5 | Coventry ve Chelsea eksikleri üç kaynakta uyumlu ama haberlerin tarihi yazmıyor; Anderlecht için güncel kadro yok.\ng3409993 | 3 | Man. Utd ve Coventry–Chelsea eksikleri haberle destekleniyor; Crystal Palace–Arsenal kadrosu doğrulanamadı.\n",
+ "arastirma": "# 2026-12-28 araştırma\n\n## 3409916 Gil Vicente – Arouca (21:45)\nEksik: BSD (28 Ara sabah): iki takımda da bildirilen eksik yok. Haber teyidi bulunamadı. İlk 11 bulunamadı.\nMotivasyon: Gil Vicente 5. (7G 3B 5M, 15-14); Arouca 7. (6G 5B 4M, 17-13). Maçın özel önemi için haber bulunamadı.\nKaynak: BSD; haber: bulunamadı.\n\n## 3409911 Maritimo – Braga (21:00)\nEksik: BSD: Maritimo'da bildirilen eksik yok. Braga: Adrian Leon Barišić, Gustaf Lagerbielke, Jonas Wind, Tomás Marqués (dördü sakat). Haber teyidi ve rotasyon bilgisi bulunamadı.\nMotivasyon: Maritimo 17. (2G 3B 9M, 14-29; 14 maç); Braga 6. (7G 3B 5M, 22-19).\nKaynak: BSD; haber: bulunamadı.\n\n## 3409910 Porto – N. Madeira (23:45), yalnızca Genel Kupon\nEksik: BSD: Porto'da Santiago Giménez (sakat); N. Madeira'da Filipe Soares (sakat). Haber teyidi ve rotasyon bilgisi bulunamadı.\nMotivasyon: Porto 1. (14G 1B 0M, 38-12); N. Madeira 11. (5G 2B 8M, 15-25).\nKaynak: BSD; haber: bulunamadı.\n\n## Genel Kupon oyuncu verisi\nNais Djouahra (İsabetli şut 1+): şut ortalaması ve ilk 11 ihtimali bulunamadı. Ricardo Horta (İsabetli şut 2+): bulunamadı.\n\n## Gelmeyen veri\nclubelo (URLError); nesine_skor ve sportmonks_oran 0 kayıt; üç maçta da güncel haber bulunamadı; hava bilgisi yok.\n\n## Puan\nKorner Kuponu 1 | 2 | Güven %54, başa baş için gereken %84,7'nin çok altında; Maritimo–Braga'da güven %75 altında, model yok, haber teyidi yok.\nGenel Kupon | 1 | Güven %3,3, başa baş %5,9'un altında; oyuncu istatistikleri ve maç haberleri bulunamadı.\n",
  "yorum": {
-  "not": "Bugün pas. İlle oynanacaksa ekibin çoğunluğu Maç Sonucu Kuponu 1, Risk uzmanı 1,5 Üst Kuponu 1 diyor; kasanın en çok %0,5'i kadar, kayıptan sonra miktar artırılmaz.",
-  "cikar": [
-   "3409913"
-  ],
+  "not": "Seçili liglerde 3 futbol maçı var ve güncel haber bulunamadı. Korner Kuponu kural sınırında duruyor: güveni %54, başa baş için %84,7 gerekiyor. Genel Kupon sürpriz kuponudur; oyuncu verisi olmadığı için seçimleri değiştirildi. Günün önerisi: Korner Kuponu 1 (pas; ille oynanacaksa tek kupon olarak en çok kasanın %0,5'i), ama son 7 günde net yaklaşık −5,7 birim olduğu için bu hafta ara vermeni öneririm.",
   "risk": {
-   "3409857": "Tutma %59,3 ile oynanabilir kuponların en yükseği, Risk uzmanının seçimi. Mechelen ayağı yeni veriyle zayıfladı, oran riski karşılamıyor.",
-   "3409994": "Yeni veri kuponu değiştirmedi; iki bacağı da Nesine'de yok, oynanamaz.",
-   "3409995": "Tutma %57,8. Eksikler iki kaynakta doğrulandı, Chelsea'nin 7 eksiği beraberlik riskini artırıyor. Oran başa başın (%84,0) altında.",
-   "g3409993": "Sürpriz kupon: iki ayağı yeni veriyle zayıfladı, tutma %3,8. Merdivene uygun değil, eğlencelik ve en küçük payla."
+   "3409916": "Korner 1 güven %54 ve oran 1,18 ile başa baş %84,7'nin çok altında kalıyor; pas, ille oynanacaksa bu kupon ve en çok kasanın %0,5'i, tutma ihtimali bu sepetin en yüksekleri arasında.",
+   "g3409916": "Genel Kupon taslağı (16,81) güven %3,3 ile başa baş %5,9'un, analizcinin yeni hali (8,24, yaklaşık %6) ise başa baş %12,1'in altında; pas, oyuncu verisi yok, merdivene uygun değil ve bilerek sürpriz kalır."
   },
   "mac": {
-   "3409857": {
+   "3409916": {
     "why": [
-     "Yorum: Güven %77, bizim veri %77,2, piyasa 76,5 ve model 79,1 aynı yönde; beklenen gol 3,0 ile 1,5 çizgisinin 1,5 üstünde. Son 20 maçta Mechelen 14, Zulte 17 kez tuttu; Avrupa piyasası 77,3. Başa baş %91,7 olduğu için fiyat zayıf. Yeni veri: Zayıfladı: son 10 maçta iki takımın ürettiği xG toplamı 2,5, sabahki 3,0 gol beklentisinin altında. Bu tek başına %77 güveni çürütmeye yetmez.",
-     "Kadro: Mechelen'de 5 sakat var (Ayodele, Boersma, Corbanie, Decherf, Decoene), Zulte'de bildirilen eksik yok. (BSD, 27 Aralık)"
+     "Yorum: Korner 6,5 Üst için güven %75 (piyasa 76,3, geçmiş 76,6), birleşik korner beklentisi 9,0 ile çizginin 2,5 üstünde. İki takımın son 10 maçta kendi kullandığı korner 3,8 ve 4,8, toplamı 8,6. Oran 1,06 için başa baş %94,3 gerekiyor, fiyat güvene göre zayıf.",
+     "Kadro: iki takımda da bildirilen eksik yok; haber teyidi ve ilk 11 bulunamadı.",
+     "Eksik veri: korner geçmişi yok (maç maç tutma oranı hesaplanamadı) ve model görüşü yok.",
+     "Tablo ve takvim: Gil Vicente 5. (15-14), Arouca 7. (17-13); ikisi de son 14 günde 1 maç oynadı."
     ]
    },
-   "3409858": {
+   "3409911": {
     "why": [
-     "Yorum: Güven %77, bizim veri %76,1, piyasa 78,2 ve model 76,9 uyumlu; beklenen gol 2,7. İki takımda da son 20 maçta 15 kez tuttu, aralarında 4/6. Gent 14 günde 3 maç oynadı; başa baş %94,3 güvenin çok üstünde. Yeni veri: Güçlendi: xG toplamı 3,2, sabahki 2,7 beklentisinin üstünde. Destek sınırlı, iki tarafta da eksik var.",
-     "Kadro: Gent'te Burgess, El Ngom ve De Vlieger sakat; Antwerp'te Vermeeren ile Schelfhout cezalı, Foulon ile Hamdaoui sakat. (BSD, 27 Aralık)"
+     "Yorum: Korner 6,5 Üst için güven %72 (piyasa 73,1, geçmiş 75,1), %75 hedefinin altında. Birleşik beklenti 8,8; son 10 maçta kendi korneri Maritimo 5,6, Braga 7,8. İY Korner 5,5 Alt aynı güven ve oranda, ama iki takımın korner üretimi alt tarafı desteklemediği için üst kaldı.",
+     "Kadro: Braga'da Barišić, Lagerbielke, Wind ve Marqués sakat; Maritimo'da bildirilen eksik yok. Haber teyidi ve rotasyon bilgisi bulunamadı.",
+     "Eksik veri: korner geçmişi çok kısa (Maritimo 1, Braga 2 maç), model görüşü yok.",
+     "Tablo ve takvim: Maritimo 17. (14-29), Braga 6. (22-19); Braga son 14 günde 3 maç oynadı. Oran 1,11 için başa baş %90,1 gerekiyor."
     ]
    },
-   "3409994": {
+   "g3409916": {
+    "alt": "MS 1",
+    "neden": "İsabetli şut seçiminde oyuncunun maç başı ortalaması ve ilk 11 bilgisi bulunamadı; bu veri olmadan oyuncu seçimi alınmadı.",
     "why": [
-     "Yorum: Güven %81, bizim veri %87,3, piyasa 82,1; korner beklentisi 9,8 ile 13,5 çizgisinin 3,7 altında. Son maçlarda Palace 15/16, Arsenal 14/16 tuttu. Nesine'de yok, dış oran (1,10); başa baş %90,9. Yeni veri: Aynı: son 10 maçta toplam korner ortalaması Palace'ta 11,8, Arsenal'de 10,2; 20 maçın 17'si 13,5 altında kaldı.",
-     "Kadro: Palace'ta 8 sakat var (Mateta, Strand Larsen, Sarr ve Doucouré dahil), Arsenal'de Saka sakat. (BSD, 27 Aralık)"
+     "Yorum: MS 1 oranı 1,86, güven %43, başa baş %52,1. Gil Vicente tabloda 5. ve son 5 lig maçının 3'ünü kazandı; Arouca son 5 lig maçında galibiyet alamadı (3 beraberlik, 2 yenilgi).",
+     "Kadro: iki takımda da bildirilen eksik yok; haber teyidi ve ilk 11 bulunamadı.",
+     "Eksik veri: model görüşü yok. Son 10 maç xG üretimi Arouca lehine (1,3'e karşı 1,1), bu seçime karşı duran sayı bu."
     ]
    },
-   "3409929": {
+   "g3409911": {
+    "alt": "Korner 9,5 Üst",
+    "neden": "Maritimo galibiyeti yalnızca %19 ve takım 14 lig maçında 2 kez kazandı. Korner tarafında iki takımın üretimi ve düşen oran daha güçlü bir hikâye veriyor.",
     "why": [
-     "Yorum: Güven %78, bizim veri %87,2, piyasa 79,9; korner beklentisi 10,8 ile 7,5 çizgisinin 3,3 üstünde. Son maçlarda Hearts 16/18, Hibernian 16/17 tuttu. Nesine'de yok, dış oran (1,11); başa baş %90,1. Yeni veri: Aynı: kendi kullandıkları korner ortalaması 5,6 ve 4,8, sabahki beklentiyle uyumlu.",
-     "Kadro: Hearts'ta 4 sakat (Miller, Halkett, Milne, Kingsley), Hibernian'da 4 sakat (Šuto, Passlack, Megwa, Bushiri). (BSD, 27 Aralık)"
+     "Yorum: Korner 9,5 Üst oranı 2,06, güven %38, başa baş %48,5. Son 10 maçta kendi korneri Maritimo 5,6 ve Braga 7,8, toplamı 13,4; oran 2,20'den 2,06'ya düştü. Birleşik beklenti 8,8 ile çizginin altında, bu yüzden sürpriz seçimi.",
+     "Kadro: Braga'da Barišić, Lagerbielke, Wind ve Marqués sakat; Maritimo'da bildirilen eksik yok. Haber teyidi bulunamadı.",
+     "Eksik veri: korner geçmişi yalnızca 3 maç (toplamlar 12, 11, 12) ve model görüşü yok; güveni yükseltmek için kullanılmadı."
     ]
    },
-   "3409993": {
+   "g3409910": {
+    "alt": "KG Var",
+    "neden": "Dep 0,5 Üst ile aynı senaryoya (N. Madeira'nın gol bulması) dayanıyor. Öteki iki seçim değişince toplam oranın 8'in altına inmemesi için 2,15 oranlı KG Var alındı; güveni 2 puan daha düşük.",
     "why": [
-     "Yorum: Güven %82, bizim veri %85,8, piyasa 83,1; korner beklentisi 9,5, son maçlarda Man. Utd 13/16, Forest 15/16 tuttu. Nesine'de yok, dış oran. Seçim verili, ancak eşi Santa Clara maçında korner geçmişi olmadığı için kupon çıkarıldı.",
-     "Kadro: 23 Aralık haberine göre Mbeumo şüpheli, Yoro, Baleba ve Ugarte yok. Eksik veri: Forest sakat bilgisi."
-    ]
-   },
-   "3409913": {
-    "why": [
-     "Yorum: Güven %73 yalnızca piyasadan (74,0); bizim veri, model ve korner geçmişi yok. Başa baş %91,7 ile arada 18,7 puan var. Yedek Genk-Lommel de geçmişsiz (%72), bu yüzden kupon çıkarıldı.",
-     "Kadro: güncel haber bulunamadı. Eksik veri: kadro, korner geçmişi, bizim veri."
-    ]
-   },
-   "3409995": {
-    "why": [
-     "Yorum: Güven %77, bizim veri %85,8; piyasa 77,4, model 78,0, Football Analytics 79,3 ve Avrupa 77,6 aynı yönde. Beraberliksiz biten maç: Coventry 19/20 (evinde 11/11), Chelsea 17/20. Başa baş %92,6. Yeni veri: Aynı: xG 1,1'e 1,5, kaba hesapla beraberliksiz bitme %74 civarı. Chelsea'de 7, Coventry'de 3 eksik var.",
-     "Kadro: Chelsea'de Colwill cezalı; James, Hato, Gittens, Lacroix, Emegha ve Anselmino sakat. Coventry'de Wright, Awoniyi ve Eccles yok. (BSD, 27 Aralık)"
-    ]
-   },
-   "3409860": {
-    "why": [
-     "Yorum: Güven %75, bizim veri %82,0; piyasa 76,1, model 75,7, Avrupa 75,9 uyumlu. Beraberliksiz biten maç: Anderlecht 18/20, St. Truiden 16/20, aralarında 5/6. St. Truiden'in son 10 maçında 4 beraberlik uyarıdır; başa baş %90,9. Yeni veri: Aynı: xG 1,8'e 1,9. Güçler dengeli, ama gollü maçta beraberliksiz bitme kaba hesapla %78 civarı.",
-     "Kadro: Anderlecht'te Hey ve Bentayeb, St. Truiden'de Diouf sakat. (BSD, 27 Aralık)"
-    ]
-   },
-   "g3409860": {
-    "yedek": "g3409993",
-    "neden": "Forest galibiyetinde bizim veri %38,0, St. Truiden'de %31,8; Man. Utd için taze kadro haberi var."
-   },
-   "g3409993": {
-    "why": [
-     "Yorum: Güven %28 ama bizim veri %38,0, 2,86 oranın başa baş %35,0 değerinin üstünde; piyasa 29,1, model 28,8 ve Football Analytics 28,5 daha temkinli. Man. Utd 20. sırada (2G 5B 9M, 21-35), Forest 13. sırada. Son maçlardaki son 5 deplasmanında Forest galibiyet alamadı. Yeni veri: Zayıfladı: xG Man. Utd 2,1, Forest 1,6; piyasa da %29,1'den %28,2'ye indi. Utd'nin 4 eksiği karşı yönde.",
-     "Kadro: Man. Utd'da Šeško, Baleba, Yoro ve Ugarte; Forest'ta Wood, McAtee, Domínguez ve Savona sakat. Mbeumo tahmini 11'de. (BSD, 27 Aralık)"
-    ]
-   },
-   "g3409995": {
-    "why": [
-     "Yorum: Güven %33, bizim veri %40,6, başa baş %38,2; Football Analytics 50,6, piyasa 31,8 ve model 35,8 ile 8 puandan fazla ayrılıyor, bu yüzden şüpheli. Coventry son 20 maçta yalnızca 7 kez 2+ gol attı (evinde 6/11). Chelsea son 10 maçın 5'inde 2 ya da daha çok gol yedi. Yeni veri: Zayıfladı: Coventry'nin xG ortalaması 1,1, kaba hesapla 2 ve üstü gol %30 civarı.",
-     "Kadro: Chelsea'de Colwill cezalı; James, Hato, Gittens, Lacroix, Emegha ve Anselmino sakat. Coventry'de Wright, Awoniyi ve Eccles yok. (BSD, 27 Aralık)"
-    ]
-   },
-   "g3409994": {
-    "alt": "Korner 10,5 Üst",
-    "why": [
-     "Yorum: Güven %41, başa baş %52,6; korner beklentisi 9,8 ile çizginin altında, yani bu bir sürpriz seçimi. Bu pazar için bizim veri yüzdesi özette yok; listedeki son 10 maçlarda 11+ korner Palace'ta 6, Arsenal'de 5 kez oldu (11/20). Henderson kurtarışı, maç başı ortalama bulunamadığı için alınmadı. Yeni veri: Aynı: son 10'ar maçta 11 ve üstü korner 20 maçın 11'inde oldu.",
-     "Kadro: Palace'ta 8 sakat var (Mateta, Strand Larsen, Sarr ve Doucouré dahil), Arsenal'de Saka sakat. (BSD, 27 Aralık)"
+     "Yorum: KG Var oranı 2,15, güven %37, başa baş %46,5. Porto son 10 maçın 7'sinde gol yedi, son üç lig maçında 3, 2 ve 2 gol yedi; N. Madeira son 10 maçın 6'sında gol attı. Karşı veri: N. Madeira'nın xG üretimi 0,8 ve aralarındaki 4 maçın yalnızca 1'inde gol bulabildi.",
+     "Kadro: Porto'da Santiago Giménez, N. Madeira'da Filipe Soares sakat; haber teyidi ve rotasyon bilgisi bulunamadı.",
+     "Eksik veri: model görüşü ve ilk 11 teyidi yok. Üç seçimin birlikte tutma ihtimali yaklaşık %6, başa baş için %12,1 gerekiyor."
     ]
    }
   },
   "tartisma": {
-   "3409857": {
+   "3409916": {
     "s": [
      {
       "k": "arastirmaci",
-      "t": "Güncel kadro yok; bulduğum sakat listesi Şubat maçından. Mechelen 16., Zulte 8. sırada.",
+      "t": "İki tarafta da bildirilen eksik yok. Ama bunu doğrulayan bir haber ya da ilk 11 bulamadım.",
       "oy": "0"
      },
      {
       "k": "analizci",
       "kime": "arastirmaci",
-      "t": "Mechelen son dönemde az atıp çok yiyor: Union'a 0-4, Club Brugge'e 1-5. Üstü taşıyan taraf çoğunlukla rakipleri.",
+      "t": "Eksik olmaması seçime bir şey eklemiyor, sadece bozmuyor. Asıl boşluk iki takımın korner geçmişinin elimizde olmaması.",
+      "oy": "0"
+     },
+     {
+      "k": "analizci",
+      "t": "Gil Vicente Porto ve Estrela'ya tek golle, Sporting'e ise farklı yenildi. Arouca'nın son lig maçları beraberlik ve tek gollü sonuçlarla dolu.",
+      "oy": "0"
+     },
+     {
+      "k": "analizci",
+      "t": "Tabloda birbirine yakın iki takımdan dengeli, sabırlı bir maç bekliyorum. Denge uzun sürerse iki taraf da yüklenmek zorunda kalır ve çizgi geçilir.",
       "oy": "+"
      },
      {
       "k": "analizci",
-      "t": "Zulte'nin maçları hareketli: Cercle ile 3-3, Standard'a 4-2, Antwerp ile 2-2. Cercle'i kupada da 3-0 yendi.",
-      "oy": "+"
-     },
-     {
-      "k": "analizci",
-      "t": "Karşılıklı kontrollü bir oyunla 1-0 ya da 0-0 seçimi yatırır. Mechelen'in Genk'i 1-0 yenmesi buna örnek.",
+      "t": "Seçimi yatıracak senaryo orta sahada sıkışan, sık faulle kesilen ve az şut çekilen bir oyun. Hakemin faul ortalaması bu ihtimali akılda tutturuyor.",
       "oy": "-"
      },
      {
       "k": "arastirmaci",
-      "t": "Golcü ya da stoper eksiği var mı söyleyemiyorum. Bu haber sayıları ne doğruluyor ne bozuyor.",
+      "t": "Bu maçın iki takım için özel bir önemi olduğuna dair bir şey bulamadım. Motivasyondan destek çıkaramayız.",
       "oy": "0"
      },
      {
       "k": "risk",
       "kime": "analizci",
-      "t": "'Kontrollü maç' senaryosu tek Genk 1-0 maçına dayanıyor. Mechelen son 10 maçın 8'inde, Zulte 9'unda 2+ gol gördü; bu senaryoya düşük ağırlık veririm.",
-      "oy": "+"
-     },
-     {
-      "k": "sef",
-      "t": "Dört ölçü %75-81 arasında birleşiyor, tutuyorum. Kadro haberi gelmediği için güveni yükseltmiyorum."
-     }
-    ],
-    "src": [
-     "https://www.fotmob.com/matches/kv-mechelen-vs-zulte-waregem/2qncp1"
-    ],
-    "z": "2026-12-27T01:49+03:00"
-   },
-   "3409858": {
-    "s": [
-     {
-      "k": "arastirmaci",
-      "t": "Güncel kadro yok, bulunan liste geçen yıla ait. Gent 5., Antwerp 15. sırada.",
-      "oy": "0"
-     },
-     {
-      "k": "analizci",
-      "t": "Gent'in Avrupa ve lig maçları farklı görünüyor: Westerlo ve FC Thun maçları 5 gollü, ama Beveren ve Kortrijk maçlarında tek gol var.",
-      "oy": "0"
-     },
-     {
-      "k": "analizci",
-      "t": "Antwerp zayıf sayılan rakiplerle de gollü maç oynadı: Lommel ve Zulte ile 2-2. Anderlecht'e ise 0-1 kaybetti.",
-      "oy": "+"
-     },
-     {
-      "k": "analizci",
-      "t": "Gent'in Avrupa yorgunluğuyla tempoyu düşürüp 1-0 kovalaması seçimi yatırır.",
-      "oy": "-"
-     },
-     {
-      "k": "arastirmaci",
-      "kime": "analizci",
-      "t": "Maç Gent için sıralama açısından önemli görünüyor, ama bunu destekleyen bir haber bulamadım.",
-      "oy": "0"
-     },
-     {
-      "k": "risk",
-      "kime": "analizci",
-      "t": "Gent'in yorgunluğu için veri yok. Gent son 10 maçın 7'sinde 2+ gol gördü ve Thun maçı 3-2 bitti; 1-0 kovalama senaryosu bu tabloyla çelişiyor.",
-      "oy": "+"
-     },
-     {
-      "k": "sef",
-      "t": "Son maçlarda ikisi de gollü. 1,06 oran çok düşük, bu maç kupona güven katıyor, kazanç katmıyor."
-     }
-    ],
-    "src": [
-     "https://www.voetbalwedden.net/wedstrijden/gent-royal-antwerp/opstellingen"
-    ],
-    "z": "2026-12-27T01:49+03:00"
-   },
-   "3409994": {
-    "s": [
-     {
-      "k": "arastirmaci",
-      "t": "Palace'ta iki forvetle ilgili haber var ama tarihsiz, doğrulayamadım. Arsenal lider, Palace 19.",
-      "oy": "0"
-     },
-     {
-      "k": "analizci",
-      "t": "Palace büyük rakiplere karşı korneri tek taraflı veriyor: Tottenham'da 0-19, Chelsea'de 1-12. Toplamı yükselten de rakibin baskısı.",
-      "oy": "0"
-     },
-     {
-      "k": "analizci",
-      "t": "Arsenal'in son maçlarında toplam çoğunlukla 6 ile 11 arasında; 14 ve üstü Everton ile Forest maçlarında görüldü.",
-      "oy": "+"
-     },
-     {
-      "k": "analizci",
-      "t": "Arsenal erken gol yiyip ya da kilitlenip 90 dakika bastırırsa Tottenham-Palace benzeri bir tablo seçimi yatırır.",
-      "oy": "-"
-     },
-     {
-      "k": "arastirmaci",
-      "t": "Palace 14 günde 3 maç oynadı, Arsenal 2. Forvet eksiği doğruysa Palace daha da geride kalabilir.",
-      "oy": "0"
-     },
-     {
-      "k": "risk",
-      "kime": "analizci",
-      "t": "'Tek taraflı korner' savı Alt'ı değil Üst'ü destekler: Palace büyük rakiplere karşı toplamı Tottenham'da 19, Chelsea'de 13'e çıkardı. Bunu Alt yönünde kullanmak çelişkili.",
+      "t": "Hakemin faul ortalaması korner sayısını açıklamaz, bu gerekçe seçimle bağlantısız. Gerekçedeki geçmiş 76,6 sayısı da maç bazında korner geçmişi olmadığı notuyla çelişiyor, neyi ölçtüğü belli değil.",
       "oy": "-"
      },
      {
       "k": "sef",
-      "t": "13,5 alt bizim veride %87. Risk uzmanının uyarısı yerinde: Arsenal baskısı korneri yukarı iter."
+      "t": "Beklenti çizginin üstünde, bu yüzden seçim kalıyor. Korner geçmişi ve haber olmadığı için temkinliyim. İlk 11'lere ve ilk yarıda iki tarafın kanatları kullanıp kullanmadığına bak."
      }
     ],
-    "src": [
-     "https://www.livescore.com/en/news/football/premier-league/crystal-palace-missing-two-senior-strikers-ahead-of-arsenal-game-just-arsenal/"
-    ],
-    "z": "2026-12-27T01:49+03:00"
+    "z": "2026-12-28T06:17+03:00"
    },
-   "3409929": {
+   "3409911": {
     "s": [
      {
       "k": "arastirmaci",
-      "t": "Güncel kadro yok. Edinburgh derbisi; Hearts 3., Hibernian 11. sırada.",
+      "t": "Braga'da dört sakat görünüyor, Maritimo'da bildirilen eksik yok. Rotasyon bilgisi bulamadım.",
       "oy": "0"
      },
      {
       "k": "analizci",
-      "t": "Hibernian'ın maçlarında korner rakip güçlü de zayıf da olsa birikiyor. Listede toplam 8'in altına inen tek maç Motherwell deplasmanı.",
+      "kime": "arastirmaci",
+      "t": "Eksikler Braga'nın oyununu biraz zayıflatabilir. Yine de korner için baskıyı kimin kuracağı değişmiyor.",
       "oy": "+"
      },
      {
       "k": "analizci",
-      "t": "Hearts'ta da 8'in altı yalnızca Celtic maçında görüldü. İki tarafın kanattan gidip gelmesini bekliyorum.",
+      "t": "Maritimo ligde kaybetse de sık sık gol buluyor ve Rio Ave karşısında çok korner kullandı. Braga'nın son lig maçları da karşılıklı gollü geçti.",
       "oy": "+"
      },
      {
       "k": "analizci",
-      "t": "Derbinin sık faulle kesilmesi ya da Hearts'ın erken farkla oyunu yavaşlatması seçimi yatırır.",
+      "t": "Braga'nın korner ortalamasında Avrupa ve kupa rakipleri de var. Bu yüzden o sayıyı olduğu gibi bu maça taşımıyorum.",
+      "oy": "0"
+     },
+     {
+      "k": "analizci",
+      "t": "Braga erken öne geçip tempoyu düşürürse ve Maritimo karşılık veremezse seçim zorlanır. Sık maç oynaması da bu ihtimali artırıyor.",
       "oy": "-"
      },
      {
       "k": "arastirmaci",
-      "kime": "analizci",
-      "t": "Sakatlık haberi tarihsiz, korner sayısına etkisini söyleyemem. Hearts 14 günde 3 maç oynadı.",
+      "t": "Maritimo tablonun dibine yakın ve puana ihtiyacı var. Ama maç planına dair haber yok.",
       "oy": "0"
      },
      {
       "k": "risk",
       "kime": "analizci",
-      "t": "'Sık faul ya da erken fark korneri düşürür' senaryosunun veri karşılığı yok: Hearts'ın Aberdeen'i 4-1 yendiği maçta toplam 13 korner oldu. Erken fark tek başına alt yönlü değil.",
-      "oy": "0"
-     },
-     {
-      "k": "sef",
-      "t": "Hearts evinde çok korner kullandırıyor, bizim veri %87. Derbi temposu beni rahatsız etmiyor, oranın Nesine'de olmaması ediyor."
-     }
-    ],
-    "src": [
-     "https://www.goal.com/en/news/where-to-watch-hibernian-v-hearts-live-stream-online-tv/bltffb3773168b75058"
-    ],
-    "z": "2026-12-27T01:49+03:00"
-   },
-   "3409993": {
-    "s": [
-     {
-      "k": "arastirmaci",
-      "t": "Haber taze, 23 Aralık: Mbeumo şüpheli, birkaç orta saha ve stoper yok.",
-      "oy": "0"
-     },
-     {
-      "k": "analizci",
-      "t": "United'da toplam korner iki maçta sıçradı: Liverpool'da 20, Chelsea'de 15. İkisi de deplasmandı.",
-      "oy": "+"
-     },
-     {
-      "k": "analizci",
-      "t": "Forest maçlarında toplam çoğunlukla 10 ve altı. United geriye düşüp uzun süre bastırırsa seçim zorlanır.",
-      "oy": "+"
-     },
-     {
-      "k": "analizci",
-      "t": "Bu ayağa güveniyorum, sorun eşi olan Santa Clara maçında. Orada korner geçmişi olmadığı için kupon çıktı.",
-      "oy": "0"
-     },
-     {
-      "k": "arastirmaci",
-      "t": "Forest için sakat bilgisi bulunamadı.",
-      "oy": "0"
-     },
-     {
-      "k": "risk",
-      "kime": "analizci",
-      "t": "Liverpool 20 ve Chelsea 15 gibi iki sıçrama iki deplasman maçına dayanıyor; United'ın son 10 maçının 8'inde toplam 10 ve altında kaldı. Bu tek başına sinyal değil.",
-      "oy": "-"
-     }
-    ],
-    "src": [
-     "https://readmanutd.com/2026/12/23/benjamin-sesko-among-four-players-reportedly-out-for-manchester-united-against/"
-    ],
-    "z": "2026-12-27T01:49+03:00"
-   },
-   "3409913": {
-    "s": [
-     {
-      "k": "arastirmaci",
-      "t": "Güncel kadro yok. Santa Clara 4., Estrela 14. sırada.",
-      "oy": "0"
-     },
-     {
-      "k": "analizci",
-      "t": "Elimizde iki takımın tek bir korner sayısı bile yok; seçim yalnızca oran okumaya dayanıyor.",
-      "oy": "-"
-     },
-     {
-      "k": "analizci",
-      "t": "Gol listesi korner hakkında bir şey söylemiyor. Santa Clara Porto ile 2-2 yaptı, Estrela Porto'ya 2-3 kaybetti; tempo tahmini yapmak zor.",
-      "oy": "0"
-     },
-     {
-      "k": "arastirmaci",
-      "kime": "analizci",
-      "t": "Sakatlık haberinin hangi sezona ait olduğu netleşmedi, sayıyı destekleyen haberim yok.",
-      "oy": "0"
-     },
-     {
-      "k": "analizci",
-      "t": "Bizim veriye dayanamayan ve güveni 73 olan bir seçimi 1,09 orana almıyorum.",
-      "oy": "-"
-     },
-     {
-      "k": "risk",
-      "kime": "analizci",
-      "t": "'Gol listesi korner hakkında bir şey söylemiyor' doğru, ama Porto maçları 2-2 ve 2-3 (4 ve 5 gol) tempo sinyali veriyor; 'tempo tahmini zor' eksik okuma. Korner verisi olmadığı için geri çekilme yine de doğru.",
-      "oy": "0"
-     }
-    ],
-    "src": [
-     "https://starting11.com/fixtures/santa-clara-vs-estrela-da-amadora"
-    ],
-    "z": "2026-12-27T01:49+03:00"
-   },
-   "3409995": {
-    "s": [
-     {
-      "k": "arastirmaci",
-      "t": "Chelsea'de Colwill cezalı, James ve Hato yok. Rotasyon ihtimali var ama doğrulanmadı.",
-      "oy": "0"
-     },
-     {
-      "k": "analizci",
-      "t": "Coventry'nin yenilgileri daha güçlü rakiplere: Villa'ya 0-6, United'a 1-3. Evinde Ipswich, Palace ve Sunderland'i yendi.",
-      "oy": "+"
-     },
-     {
-      "k": "analizci",
-      "t": "Bu takım beraberliğe az gidiyor: listedeki son 10 maçta yalnız Bournemouth ile 1-1. Seçim için önemli olan bu.",
-      "oy": "+"
-     },
-     {
-      "k": "analizci",
-      "t": "Eksik savunmalı Chelsea gol yerse ve dinlendirilmiş hücumu yalnız bir karşılık verirse 1-1 seçimi yatırır.",
-      "oy": "-"
-     },
-     {
-      "k": "arastirmaci",
-      "kime": "analizci",
-      "t": "Savunma eksikleri üç kaynakta uyumlu, yine de haber tarihleri yazmıyor.",
-      "oy": "0"
-     },
-     {
-      "k": "risk",
-      "kime": "analizci",
-      "t": "'Coventry'nin yenilgileri güçlü rakiplere' savı yanlış: Villa 0-6 ve Fulham 0-1 evinde kaybedildi. Coventry deplasmanda son 5 maçta en fazla 1 gol attı; 'dinlendirilmiş hücum' varsayımı da doğrulanmadı.",
-      "oy": "0"
-     },
-     {
-      "k": "sef",
-      "t": "Bizim veri %86 ile piyasanın 8 puan üstünde. Eksik savunma iki takıma da gol getirir, 1-1 tek korkum."
-     }
-    ],
-    "src": [
-     "https://roundtable.io/sports/soccer/premier-league/chelsea/news/james-colwill-palmer-joao-pedro-alonso-issues-chelsea-team-news-update-for-coventry-clash",
-     "https://www.squawka.com/us/news/premier-league/match-preview-coventry-city-vs-chelsea-27-12-26-premier-league/"
-    ],
-    "z": "2026-12-27T01:49+03:00"
-   },
-   "3409860": {
-    "s": [
-     {
-      "k": "arastirmaci",
-      "t": "Güncel kadro yok. Anderlecht 3., St. Truiden 13. sırada.",
-      "oy": "0"
-     },
-     {
-      "k": "analizci",
-      "t": "Anderlecht ligde az golle ama sonuç alarak geliyor: Standard 2-0, Charleroi 3-0, Antwerp 1-0.",
-      "oy": "+"
-     },
-     {
-      "k": "analizci",
-      "t": "St. Truiden beraberliği Gent, Genk ve Charleroi gibi rakiplerden çıkardı. Tabloda 13. olsa da 34 gol attı.",
-      "oy": "-"
-     },
-     {
-      "k": "analizci",
-      "t": "Konuk takım erken gol bulur ve maç 1-1 ya da 2-2'ye giderse seçim yatar. Asıl risk bu.",
-      "oy": "-"
-     },
-     {
-      "k": "arastirmaci",
-      "kime": "analizci",
-      "t": "St. Truiden 14 günde 3 maç oynadı. Kadro haberi olmadığı için rotasyon hakkında bir şey diyemiyorum.",
-      "oy": "0"
-     },
-     {
-      "k": "risk",
-      "kime": "analizci",
-      "t": "'Anderlecht ligde az golle' savı zayıf: 15 maçta 21 gol attı. Asıl risk St. Truiden'in son 10 maçın 4'ünde berabere kalması; ÇŞ 1-2 bu sonucu kaybettirir.",
+      "t": "Maritimo'nun 10 korneri tek maçlık (Rio Ave) veri, Braga'nın gol sayısı da korner anlamına gelmez. Güven %72'de kalıyor ve sık gol hikâyesi bu açığı kapatmıyor.",
       "oy": "-"
      },
      {
       "k": "sef",
-      "t": "Anderlecht favori, St. Truiden ise son 10 maçın 4'ünde berabere kaldı. Tutuyorum, ama bu kuponun zayıf ayağı burası."
+      "t": "Kuponun zayıf halkası bu maç. Baskıyı Braga kurar diye bekliyoruz, ama dört sakat ve sık maç temposu düşürebilir. Braga'nın ilk 11'ine bak."
      }
     ],
-    "src": [
-     "https://www.fotmob.com/en-GB/matches/anderlecht-vs-sttruiden/2vcqs1"
-    ],
-    "z": "2026-12-27T01:49+03:00"
+    "z": "2026-12-28T06:17+03:00"
    },
-   "g3409993": {
+   "g3409916": {
     "s": [
      {
       "k": "arastirmaci",
-      "t": "United'da eksik listesi uzun ve haber taze. Forest için sakat bilgisi yok.",
-      "oy": "+"
-     },
-     {
-      "k": "analizci",
-      "t": "United'ın listedeki lig maçları kötü: Liverpool ve Brentford'a 0-4, Newcastle ve Palace'a 1-2. Coventry dışında galibiyet görünmüyor.",
-      "oy": "+"
-     },
-     {
-      "k": "analizci",
-      "t": "Forest'in Chelsea, City ve Everton galibiyetleri kendi sahasında. Deplasmanda Sunderland, Hull ve Ipswich ile berabere kaldı.",
-      "oy": "-"
-     },
-     {
-      "k": "analizci",
-      "t": "Maç karşılıklı gole açık görünüyor. En olası bozulma United'ın bir puanı kurtarması ya da evinde toparlanması.",
-      "oy": "-"
-     },
-     {
-      "k": "arastirmaci",
-      "kime": "analizci",
-      "t": "Haber United tarafındaki zayıflığı destekliyor ama Forest'in gücünü doğrulayan yeni bilgim yok.",
-      "oy": "0"
-     },
-     {
-      "k": "risk",
-      "kime": "analizci",
-      "t": "'Maç karşılıklı gole açık' savı Forest galibiyetiyle çelişiyor. Forest son 5 deplasmanda galibiyet almadı (3 beraberlik, 2 mağlubiyet); bu bacağı tutturacak veri yetersiz.",
-      "oy": "-"
-     },
-     {
-      "k": "sef",
-      "t": "Forest galibiyeti bizim veride %38, oranın istediği %35. Deplasman formu kötü, bunu sürpriz diye yazıyoruz."
-     }
-    ],
-    "src": [
-     "https://readmanutd.com/2026/12/23/benjamin-sesko-among-four-players-reportedly-out-for-manchester-united-against/",
-     "https://www.sportsmole.co.uk/football/injury-news/feature/de-ligt-mbeumo-update-man-united-injury-suspension-list-vs-forest_611781.html"
-    ],
-    "z": "2026-12-27T01:49+03:00"
-   },
-   "g3409995": {
-    "s": [
-     {
-      "k": "arastirmaci",
-      "t": "Chelsea savunmasında Colwill, James ve Hato yok.",
-      "oy": "+"
-     },
-     {
-      "k": "analizci",
-      "t": "Coventry'nin 2+ gol attığı maçlar Ipswich, Palace ve Sunderland karşısında, hepsi evinde. Chelsea o gruptan güçlü.",
-      "oy": "-"
-     },
-     {
-      "k": "analizci",
-      "t": "Ama Chelsea'nin savunması açık veriyor: Leeds evinde 4, Forest 3 gol attı. Sürpriz buradan gelir.",
-      "oy": "+"
-     },
-     {
-      "k": "analizci",
-      "t": "Coventry geride kapanıp tek golle yetinirse ya da Chelsea topu elinde tutarsa seçim yatar.",
-      "oy": "-"
-     },
-     {
-      "k": "arastirmaci",
-      "kime": "analizci",
-      "t": "Eksikler senaryoyu destekliyor, yine de haberlerin tarihi belirsiz.",
-      "oy": "0"
-     },
-     {
-      "k": "risk",
-      "kime": "analizci",
-      "t": "'Chelsea o gruptan güçlü' çıkarımı Coventry'nin deplasman formunu atlıyor: deplasmanda son 5 maçta en fazla 1 gol attı. 'Tek golle yetinir' senaryosu ise evindeki 5 maçın 3'ünde 2+ gol atan Coventry ile çelişiyor.",
-      "oy": "-"
-     },
-     {
-      "k": "sef",
-      "t": "Chelsea savunmasında Colwill ve James yok. Coventry'nin iki gol bulması için en iyi gün bu olabilir."
-     }
-    ],
-    "src": [
-     "https://britbrief.co.uk/sports/football/chelsea-xi-vs-coventry-lacroix-and-joao-pedro-set-to-start.html"
-    ],
-    "z": "2026-12-27T01:49+03:00"
-   },
-   "g3409994": {
-    "s": [
-     {
-      "k": "arastirmaci",
-      "t": "Henderson için kurtarış ortalaması bulamadım, ilk 11 de doğrulanmadı.",
+      "t": "Taslaktaki oyuncu için ne şut ortalaması ne ilk 11 ihtimali bulabildim.",
       "oy": "-"
      },
      {
       "k": "analizci",
       "kime": "arastirmaci",
-      "t": "Bu yüzden kaleci seçimini bırakıp korner üstüne geçtim.",
+      "t": "O zaman oyuncu seçimini bırakıyorum. Yerine ev sahibi galibiyetini alıyorum.",
       "oy": "0"
      },
      {
       "k": "analizci",
-      "t": "Senaryo Arsenal baskısı: Palace Villa'da 0-12, Chelsea'de 1-12 korner verdi.",
+      "t": "Gil Vicente'nin farklı yenilgileri güçlü rakiplere karşı. Öteki maçlarda sonuç alabiliyor, Braga deplasmanında da kazanmıştı.",
       "oy": "+"
      },
      {
       "k": "analizci",
-      "t": "Arsenal erken öne geçip oyunu yönetirse toplam 10'da kalır; Tottenham ve Brentford deplasmanlarında toplam 6 idi.",
-      "oy": "-"
+      "t": "Arouca ligde bir süredir kazanamıyor. Buna karşın kolay farklı yenilen bir takım da değil.",
+      "oy": "0"
      },
      {
       "k": "analizci",
-      "t": "Aynı maçta 13,5 alt de kuponda; 11, 12 ya da 13 korner ikisini birden tutturur.",
+      "t": "En büyük tehlike beraberlik. Aralarındaki son maçların çoğu öyle bitti.",
+      "oy": "-"
+     },
+     {
+      "k": "arastirmaci",
+      "t": "Kadroda bildirilen eksik yok, haber teyidi de yok. Seçimi ne doğruluyor ne bozuyor.",
       "oy": "0"
      },
      {
       "k": "risk",
       "kime": "analizci",
-      "t": "10,5 Üst ve 13,5 Alt 11 ile 13 korner arasında birlikte kazanır, ama bu bağımlılık kuponların ayrı ayrı güven çarpımını yanıltır. Aynı maçın iki bacağını bağımsız saymak hatalı.",
-      "oy": "0"
+      "t": "Aralarındaki 4 maçın 3'ü beraberlikle bitti, MS 1 ise tam da bu sonucu yatırır. Analizci en büyük tehlikeyi beraberlik diye yazıyor ama bu risk MS 1 gerekçesine sayısal olarak girmiyor.",
+      "oy": "-"
      },
      {
       "k": "sef",
-      "t": "Bu seçim Korner Kuponu'ndaki 13,5 altla aynı maçta. 11, 12 ve 13 korner ikisini de tutturur."
+      "t": "Ev sahibi formda görünüyor, beraberlik tehlikesi ise gerçek. Sürpriz kuponu için kabul, güvenli seçim değil. Kadro açıklanınca hücum hattına bak."
      }
     ],
-    "src": [
-     "https://www.livescore.com/en/news/football/premier-league/crystal-palace-missing-two-senior-strikers-ahead-of-arsenal-game-just-arsenal/"
+    "z": "2026-12-28T06:17+03:00"
+   },
+   "g3409911": {
+    "s": [
+     {
+      "k": "arastirmaci",
+      "t": "Braga'nın dört sakatı var. Maç için güncel haber bulamadım.",
+      "oy": "0"
+     },
+     {
+      "k": "analizci",
+      "t": "Ev sahibi galibiyetinin arkasında tutunacak bir hikâye yok, Maritimo ligde evinde de kaybediyor. Onun yerine maçın korner yönüne bakıyorum.",
+      "oy": "0"
+     },
+     {
+      "k": "analizci",
+      "t": "Elimizdeki az sayıda korner kaydında toplamlar yüksek. Maritimo geriye düşüp karşılık verirse korner iki taraftan da gelir.",
+      "oy": "+"
+     },
+     {
+      "k": "analizci",
+      "kime": "arastirmaci",
+      "t": "Sakatların korner sayısını nasıl etkileyeceğini söyleyemeyiz. Birleşik beklenti de çizginin altında, bunu saklamıyorum.",
+      "oy": "-"
+     },
+     {
+      "k": "analizci",
+      "t": "Tek taraflı ve erken kopan bir Braga üstünlüğü bu seçimi yatırır. Sürpriz kuponu için yine de galibiyet seçiminden daha anlamlı.",
+      "oy": "+"
+     },
+     {
+      "k": "arastirmaci",
+      "t": "Braga yoğun bir dönemden geliyor. Rotasyon olup olmayacağını bilmiyoruz.",
+      "oy": "0"
+     },
+     {
+      "k": "risk",
+      "kime": "analizci",
+      "t": "Üç maçlık korner örneği (12, 11, 12) 9,5 çizgisinin üstünde kalsa da birleşik beklenti 8,8 ve model görüşü yok. Düşen oran tek başına yeterli gerekçe değil, bu seçim sürpriz ayağı olarak kalmalı.",
+      "oy": "-"
+     },
+     {
+      "k": "sef",
+      "t": "Takımların korner üretimi umut veriyor, birleşik beklenti ise çizginin altında. Oranı için alınmış bir seçim. Maritimo'nun geriye düşünce yüklenip yüklenmediğine bak."
+     }
     ],
-    "z": "2026-12-27T01:49+03:00"
+    "z": "2026-12-28T06:17+03:00"
+   },
+   "g3409910": {
+    "s": [
+     {
+      "k": "arastirmaci",
+      "t": "Porto ligin yenilgisiz lideri. İki takımda birer sakat var, rotasyon bilgisi yok.",
+      "oy": "0"
+     },
+     {
+      "k": "analizci",
+      "t": "Porto kazanıyor ama son lig maçlarında kalesini kapatamadı. N. Madeira da Braga ve Maritimo karşısında gol bulup kazandı.",
+      "oy": "+"
+     },
+     {
+      "k": "analizci",
+      "t": "Öte yandan konuk takımın Benfica karşısında hiç varlık gösteremediği bir maç var. Büyük rakipte bu tekrarlanabilir.",
+      "oy": "-"
+     },
+     {
+      "k": "analizci",
+      "t": "Porto'nun gol atacağını bekliyorum, asıl soru konuk takımın karşılık verip vermeyeceği. Porto rahatlayıp geriye yaslanırsa şans doğar.",
+      "oy": "+"
+     },
+     {
+      "k": "arastirmaci",
+      "kime": "analizci",
+      "t": "Aralarındaki eski maçlar konuk takımın Porto karşısında zorlandığını gösteriyor. Bunu bozan bir haber bulamadım.",
+      "oy": "-"
+     },
+     {
+      "k": "analizci",
+      "t": "Bu yüzden bunu güvenli değil, oranı için alınan bir seçim sayıyorum. Porto gol yemezse üçlü yatar.",
+      "oy": "0"
+     },
+     {
+      "k": "risk",
+      "kime": "analizci",
+      "t": "N. Madeira'nın Braga ve Maritimo galibiyetleri sonuç, üretim değil; son 10 maçta ürettiği xG 0,8 bu maçtaki en düşük değer. KG Var'ın gol yükü bu yüzden tek taraflı kalıyor.",
+      "oy": "-"
+     },
+     {
+      "k": "sef",
+      "t": "Porto son lig maçlarında gol yedi, seçim buna dayanıyor. Konuk takımın hücum üretimi düşük olduğu için risk yüksek. Porto'nun savunmada rotasyon yapıp yapmadığına bak."
+     }
+    ],
+    "z": "2026-12-28T06:17+03:00"
    }
   },
   "puan": {
-   "3409857": {
-    "analizci": [
-     5.5,
-     "Gent ayağı güçlendi, Mechelen ayağı zayıfladı; 1,16 oran başa başın (%86,2) çok altında güven veriyor."
-    ],
+   "3409916": {
     "risk": [
      3.5,
-     "Mechelen'in 0,9 xG'si ayağı zayıflattı; kadro verisi tutmayı yükseltmiyor, oran riskin yaklaşık %69'unu karşılıyor."
-    ],
-    "sef": [
-     5.0,
-     "Gent ayağı güçlendi, Mechelen ayağı zayıfladı; tutma hâlâ en yüksek ama oranı en düşük kupon."
-    ],
-    "arastirmaci": [
-     4,
-     "BSD kadro listesi geldi ama başka kaynakla doğrulanamadı; 1,16 oran bu belirsizliği karşılamıyor."
-    ]
-   },
-   "3409994": {
-    "analizci": [
-     6.5,
-     "İki seçim de geçmiş veriyle uyumlu, yeni veri belirgin güç katmıyor; Nesine'de oynanamıyor."
-    ],
-    "risk": [
-     3.5,
-     "Nesine'de oran yok, 1,22 oran %82 başa başa hâlâ uzak."
-    ],
-    "sef": [
-     4.5,
-     "Korner sayıları yerinde duruyor, ama Nesine'de oran olmadığı için oynanamıyor."
-    ],
-    "arastirmaci": [
-     3,
-     "Nesine'de oran yok, Palace'ta 8 sakat var ve ilk 11 belirsiz."
-    ]
-   },
-   "3409993": {
-    "analizci": [
-     3.5,
-     "Man. Utd ayağı iyi, Santa Clara ayağında korner geçmişi ve bizim veri yok; kuponu çıkardım."
-    ]
-   },
-   "3409995": {
-    "analizci": [
-     6.0,
-     "Yeni xG iki güveni de büyük ölçüde doğruluyor, fiyat hâlâ başa başın (%84) altında."
-    ],
-    "risk": [
-     3.0,
-     "Chelsea'nin 7 eksiği ve Coventry'nin forvet kaybı beraberlik riskini artırıyor; oran bunu karşılamıyor."
-    ],
-    "sef": [
-     5.5,
-     "Yeni veri iki ayağı da bozmadı; tutma öteki kuponla neredeyse aynı, oranı ve bizim verimiz biraz daha iyi."
-    ],
-    "arastirmaci": [
-     5,
-     "Coventry–Chelsea eksikleri web ve BSD'de uyumlu; Palmer ve Neto belirsizliği sürüyor."
-    ]
-   },
-   "g3409993": {
-    "analizci": [
-     5.0,
-     "Korner ayağı yerinde duruyor, ama MS 2 ve Coventry Ev 1,5 Üst zayıfladı."
-    ],
-    "risk": [
-     1.5,
-     "Tutma yaklaşık %4, 14,24 oranın istediği %7'nin çok altında; iki ayak zayıfladı."
-    ],
-    "sef": [
-     3.5,
-     "Üç ayağın ikisi yeni veriyle zayıfladı, sürpriz olarak kalıyor."
+     "Oran riskin yaklaşık %64'ünü karşılıyor (güven %54, başa baş %84,7); iki ayakta da korner geçmişi zayıf, bu yüzden tek kupon için bile düşük puan."
     ],
     "arastirmaci": [
      2,
-     "Sürpriz kupon; tutma %3,8 civarında, 14,24 oran için yetersiz."
+     "Güven %54, başa baş için gereken %84,7'nin çok altında; Maritimo–Braga'da güven %75 altında, model yok, haber teyidi yok."
+    ],
+    "analizci": [
+     4,
+     "Korner çizgileri beklentinin rahat altında, ama oranlar çok düşük, korner geçmişi yok ve ikinci maçın güveni %72."
+    ],
+    "sef": [
+     3.5,
+     "Korner beklentisi çizginin üstünde, ama 1,18 oran %54 ihtimali karşılamıyor ve iki maçta da korner geçmişi çok eksik."
+    ]
+   },
+   "g3409916": {
+    "risk": [
+     2,
+     "Oran riskin yaklaşık yarısını karşılıyor (taslak %3,3 karşı %5,9; yeni hali %6 karşı %12,1), oyuncu verisi olmadığı için sürpriz kalır."
+    ],
+    "arastirmaci": [
+     1,
+     "Güven %3,3, başa baş %5,9'un altında; oyuncu istatistikleri ve maç haberleri bulunamadı."
+    ],
+    "analizci": [
+     3,
+     "Seçim güvenleri %43, %38 ve %37; hikâyesi olan bir üçlü, fakat 8,24 oran yaklaşık %6'lık ihtimali karşılamıyor."
+    ],
+    "sef": [
+     2,
+     "Üçlünün tutması yaklaşık %6, başa baş için %12,1 gerekiyor; sürpriz olsun diye var, oranı riskini karşılamıyor."
     ]
    }
   }
  },
  "maclar": {
-  "3409857": {
-   "m": "Mechelen – Zulte Waregem",
-   "l": "Belçika Pro Lig",
-   "t": "21:15",
-   "p": "1,5 Üst",
-   "o": "1,09",
-   "pr": 77
-  },
-  "3409858": {
-   "m": "KAA Gent – Antwerp",
-   "l": "Belçika Pro Lig",
-   "t": "20:30",
-   "p": "1,5 Üst",
-   "o": "1,06",
-   "pr": 77
-  },
-  "3409994": {
-   "m": "Crystal Palace – Arsenal",
-   "l": "İngiltere Premier Lig",
-   "t": "22:00",
-   "p": "Korner 13,5 Alt",
-   "o": "1,10",
-   "pr": 81
-  },
-  "3409929": {
-   "m": "Hearts – Hibernian",
-   "l": "İskoçya Premiership",
-   "t": "15:00",
-   "p": "Korner 7,5 Üst",
-   "o": "1,11",
-   "pr": 78
-  },
-  "3409993": {
-   "m": "Man. Utd – Nottingham F.",
-   "l": "İngiltere Premier Lig",
-   "t": "19:30",
-   "p": "Korner 13,5 Alt",
-   "o": "1,09",
-   "pr": 82
-  },
-  "3409913": {
-   "m": "Santa Clara – Estrela",
+  "3409916": {
+   "m": "Gil Vicente – Arouca",
    "l": "Portekiz Premier Lig",
-   "t": "18:30",
-   "p": "Korner 11,5 Alt",
-   "o": "1,09",
-   "pr": 73
-  },
-  "3409995": {
-   "m": "Coventry – Chelsea",
-   "l": "İngiltere Premier Lig",
-   "t": "17:00",
-   "p": "ÇŞ 1-2",
-   "o": "1,08",
-   "pr": 77
-  },
-  "3409860": {
-   "m": "Anderlecht – St. Truidense",
-   "l": "Belçika Pro Lig",
-   "t": "15:30",
-   "p": "ÇŞ 1-2",
-   "o": "1,10",
+   "t": "21:45",
+   "p": "Korner 6,5 Üst",
+   "o": "1,06",
    "pr": 75
   },
-  "g3409860": {
-   "m": "Anderlecht – St. Truidense",
-   "l": "Belçika Pro Lig",
-   "t": "15:30",
-   "p": "MS 2",
-   "o": "3,28",
-   "pr": 27
+  "3409911": {
+   "m": "Maritimo – Braga",
+   "l": "Portekiz Premier Lig",
+   "t": "21:00",
+   "p": "Korner 6,5 Üst",
+   "o": "1,11",
+   "pr": 72
   },
-  "g3409995": {
-   "m": "Coventry – Chelsea",
-   "l": "İngiltere Premier Lig",
-   "t": "17:00",
-   "p": "Ev 1,5 Üst",
-   "o": "2,62",
-   "pr": 33
-  },
-  "g3409994": {
-   "m": "Crystal Palace – Arsenal",
-   "l": "İngiltere Premier Lig",
-   "t": "22:00",
-   "p": "Kaleci kurtarışı: Dean Henderson 5+",
-   "o": "1,93",
+  "g3409916": {
+   "m": "Gil Vicente – Arouca",
+   "l": "Portekiz Premier Lig",
+   "t": "21:45",
+   "p": "İsabetli şut: Nais Djouahra 1+",
+   "o": "1,92",
    "pr": 44
   },
-  "3409859": {
-   "m": "KRC Genk – Lommel SK",
-   "l": "Belçika Pro Lig",
-   "t": "18:00",
-   "p": "ÇŞ 1-2",
-   "o": "1,12",
-   "pr": 79
-  },
-  "g3409857": {
-   "m": "Mechelen – Zulte Waregem",
-   "l": "Belçika Pro Lig",
-   "t": "21:15",
-   "p": "3,5 Üst",
-   "o": "2,59",
-   "pr": 33
-  },
-  "g3409859": {
-   "m": "KRC Genk – Lommel SK",
-   "l": "Belçika Pro Lig",
-   "t": "18:00",
-   "p": "Dep 1,5 Üst",
-   "o": "3,06",
-   "pr": 27
-  },
-  "g3409993": {
-   "m": "Man. Utd – Nottingham F.",
-   "l": "İngiltere Premier Lig",
-   "t": "19:30",
-   "p": "MS 2",
-   "o": "2,86",
-   "pr": 28
-  },
-  "g3409913": {
-   "m": "Santa Clara – Estrela",
+  "g3409911": {
+   "m": "Maritimo – Braga",
    "l": "Portekiz Premier Lig",
-   "t": "18:30",
-   "p": "MS 2",
-   "o": "3,64",
-   "pr": 22
+   "t": "21:00",
+   "p": "MS 1",
+   "o": "4,25",
+   "pr": 19
   },
-  "g3409929": {
-   "m": "Hearts – Hibernian",
-   "l": "İskoçya Premiership",
-   "t": "15:00",
-   "p": "Dep 1,5 Üst",
-   "o": "2,98",
-   "pr": 26
+  "g3409910": {
+   "m": "Porto – N. Madeira",
+   "l": "Portekiz Premier Lig",
+   "t": "23:45",
+   "p": "Dep 0,5 Üst",
+   "o": "2,06",
+   "pr": 39
+  },
+  "3409910": {
+   "m": "Porto – N. Madeira",
+   "l": "Portekiz Premier Lig",
+   "t": "23:45",
+   "p": "MS 1",
+   "o": "1,08",
+   "pr": 83
   }
  }
 }
