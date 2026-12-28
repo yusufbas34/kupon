@@ -3,15 +3,15 @@
   "ok": true,
   "durum": "HTTP 200",
   "adet": 1,
-  "denendi": "2026-12-29T01:41+03:00",
-  "basarili": "2026-12-29T01:41+03:00"
+  "denendi": "2026-12-29T01:48+03:00",
+  "basarili": "2026-12-29T01:48+03:00"
  },
  "nesine_bulten": {
   "ok": true,
   "durum": "HTTP 200",
-  "adet": 298,
-  "denendi": "2026-12-29T00:40+03:00",
-  "basarili": "2026-12-29T00:40+03:00"
+  "adet": 304,
+  "denendi": "2026-12-29T01:48+03:00",
+  "basarili": "2026-12-29T01:48+03:00"
  },
  "iddaa_lab": {
   "ok": true,
@@ -23,9 +23,9 @@
  "arsiv": {
   "ok": true,
   "durum": "",
-  "adet": 1339,
-  "denendi": "2026-12-29T00:40+03:00",
-  "basarili": "2026-12-29T00:40+03:00"
+  "adet": 1342,
+  "denendi": "2026-12-29T01:48+03:00",
+  "basarili": "2026-12-29T01:48+03:00"
  },
  "iddaa_gecmis": {
   "ok": true,
@@ -79,8 +79,8 @@
   "ok": true,
   "durum": "HTTP 200",
   "adet": 22,
-  "denendi": "2026-12-29T01:41+03:00",
-  "basarili": "2026-12-29T01:41+03:00"
+  "denendi": "2026-12-29T01:48+03:00",
+  "basarili": "2026-12-29T01:48+03:00"
  },
  "bsd": {
   "ok": true,
