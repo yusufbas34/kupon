@@ -2,7 +2,7 @@
  "date": "2026-12-28",
  "puan": {},
  "disOran": {},
- "oddsAt": "28 Ara 05.40 (Nesine)",
+ "oddsAt": "28 Ara 05.41 (Nesine)",
  "note": "En güvenilir kupon %54,0; art arda 5 basamak ≈ %4,6. Şu türlerde 2 kupon çıkmadı, uyan maç az: 1,5 Üst, Korner, Maç Sonucu. Ek hata kontrolü: Maçta 1,5 Üst; 0 aday geçti.",
  "coupons": [
   {
@@ -51,8 +51,8 @@
       "Güven: %76,3 piyasa − 1 puan (model yok) → %75."
      ],
      "src": [
-      "Nesine bülteni (28 Ara 05.40)",
-      "iddaa·lab modeli (28 Ara 05.40)",
+      "Nesine bülteni (28 Ara 05.41)",
+      "iddaa·lab modeli (28 Ara 05.41)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner: BSD, bu sezonun maçları",
       "Kadro: otomatik kontrol edilmedi"
@@ -226,8 +226,8 @@
       "Güven: %73,1 piyasa − 1 puan (model yok) → %72."
      ],
      "src": [
-      "Nesine bülteni (28 Ara 05.40)",
-      "iddaa·lab modeli (28 Ara 05.40)",
+      "Nesine bülteni (28 Ara 05.41)",
+      "iddaa·lab modeli (28 Ara 05.41)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner: BSD, bu sezonun maçları",
       "Kadro: otomatik kontrol edilmedi"
@@ -422,7 +422,7 @@
       "MS 1 1,86 (%43)",
       "2,5 Üst 1,84 (%44)",
       "KG Var 1,65 (%49)",
-      "Dep 1,5 Üst 2,89 (%27)",
+      "Ev 1,5 Üst 1,97 (%40)",
       "Ev Korner 5,5 Üst 1,87 (%42)",
       "İY Korner 4,5 Üst 1,85 (%42)",
       "Dep Korner 3,5 Üst 1,56 (%49)",
@@ -456,8 +456,8 @@
       "Güven: yaklaşık %44, yalnızca Nesine oranından."
      ],
      "src": [
-      "Nesine bülteni (28 Ara 05.40)",
-      "iddaa·lab modeli (28 Ara 05.40)",
+      "Nesine bülteni (28 Ara 05.41)",
+      "iddaa·lab modeli (28 Ara 05.41)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner: BSD, bu sezonun maçları",
       "Kadro: otomatik kontrol edilmedi"
@@ -588,11 +588,11 @@
       },
       {
        "vt": 35.6,
-       "xo": "3,52",
+       "xo": "3,50",
        "xf": null,
        "dis": {
-        "Football Analytics": 30.4,
-        "Avrupa piyasası": 26.3
+        "Football Analytics": 30.6,
+        "Avrupa piyasası": 26.5
        },
        "pa": 31.7,
        "p": "MS 2",
@@ -609,7 +609,7 @@
        "xo": "2,05",
        "xf": null,
        "dis": {
-        "Football Analytics": 42.0,
+        "Football Analytics": 42.5,
         "Avrupa piyasası": 45.1
        },
        "pa": 37.5,
@@ -624,11 +624,11 @@
       },
       {
        "vt": 45.1,
-       "xo": "2,04",
+       "xo": "2,05",
        "xf": null,
        "dis": {
-        "Football Analytics": 42.5,
-        "Avrupa piyasası": 45.6
+        "Football Analytics": 45.1,
+        "Avrupa piyasası": 45.5
        },
        "pa": 46.4,
        "p": "2,5 Üst",
@@ -645,7 +645,7 @@
        "xo": null,
        "xf": "2,02",
        "dis": {
-        "Football Analytics": 48.0,
+        "Football Analytics": 50.1,
         "Avrupa piyasası": 49.6
        },
        "pa": 51.5,
@@ -659,20 +659,20 @@
        "dn": false
       },
       {
-       "vt": 29.6,
+       "vt": 34.1,
        "xo": null,
-       "xf": "3,54",
+       "xf": "2,37",
        "dis": {
-        "Football Analytics": 29.0,
-        "Avrupa piyasası": 28.3
+        "Football Analytics": 39.6,
+        "Avrupa piyasası": 42.1
        },
-       "pa": 37.7,
-       "p": "Dep 1,5 Üst",
-       "anlam": "Arouca en az 2 gol atarsa",
-       "o": 2.89,
-       "pm": 28.8,
-       "pl": 25.3,
-       "pr": 27,
+       "pa": 34.5,
+       "p": "Ev 1,5 Üst",
+       "anlam": "Gil Vicente en az 2 gol atarsa",
+       "o": 1.97,
+       "pm": 42.2,
+       "pl": 41.0,
+       "pr": 40,
        "mbs": 1,
        "dn": false
       },
@@ -934,7 +934,7 @@
      "pf": null,
      "px": null,
      "xf": null,
-     "xo": "4,81",
+     "xo": "4,83",
      "dn": false,
      "pr": 19,
      "vt": 24.9,
@@ -976,15 +976,15 @@
       "Korner birleşik: beklenen toplam 8,8 (4,6 + 4,2) → 7,5 üst %63, 8,5 üst %51, 9,5 üst %39, 10,5 üst %28.",
       "Takım gücü (rakibe göre düzeltilmiş): beklenen gol 1,1 – 1,9.",
       "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %22,2.",
-      "Dış piyasa: Avrupa bahis şirketlerinin ortalama oranı 4,81, Nesine 4,25.",
-      "Dış görüş: Football Analytics %17,3, Avrupa piyasası %19,3.",
+      "Dış piyasa: Avrupa bahis şirketlerinin ortalama oranı 4,83, Nesine 4,25.",
+      "Dış görüş: Football Analytics %17,4, Avrupa piyasası %19,2.",
       "Risk: Seçimin yatma ihtimali %81.",
       "Kadro ve sakatlık (BSD): Maritimo: bildirilen eksik yok; Braga: Adrian Leon Barišić (sakat), Gustaf Lagerbielke (sakat), Jonas Wind (sakat), Tomás Marqués (sakat).",
       "Güven: (%19,6 piyasa + %20,3 model) / 2 → %19."
      ],
      "src": [
-      "Nesine bülteni (28 Ara 05.40)",
-      "iddaa·lab modeli (28 Ara 05.40)",
+      "Nesine bülteni (28 Ara 05.41)",
+      "iddaa·lab modeli (28 Ara 05.41)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner: BSD, bu sezonun maçları",
       "Dış görüş: Football Analytics",
@@ -1107,11 +1107,11 @@
      "_s": [
       {
        "vt": 24.9,
-       "xo": "4,81",
+       "xo": "4,83",
        "xf": null,
        "dis": {
-        "Football Analytics": 17.3,
-        "Avrupa piyasası": 19.3
+        "Football Analytics": 17.4,
+        "Avrupa piyasası": 19.2
        },
        "pa": 22.2,
        "p": "MS 1",
@@ -1125,11 +1125,11 @@
       },
       {
        "vt": 58.9,
-       "xo": "1,87",
+       "xo": "1,86",
        "xf": null,
        "dis": {
-        "Football Analytics": 62.6,
-        "Avrupa piyasası": 49.9
+        "Football Analytics": 61.2,
+        "Avrupa piyasası": 50.4
        },
        "pa": 48.4,
        "p": "2,5 Üst",
@@ -1144,10 +1144,10 @@
       {
        "vt": 33.4,
        "xo": null,
-       "xf": "2,97",
+       "xf": "2,93",
        "dis": {
-        "Football Analytics": 42.6,
-        "Avrupa piyasası": 33.7
+        "Football Analytics": 41.6,
+        "Avrupa piyasası": 34.1
        },
        "pa": 32.8,
        "p": "İY 1,5 Üst",
@@ -1162,10 +1162,10 @@
       {
        "vt": 55.7,
        "xo": null,
-       "xf": "2,01",
+       "xf": "1,99",
        "dis": {
-        "Football Analytics": 57.7,
-        "Avrupa piyasası": 49.7
+        "Football Analytics": 56.7,
+        "Avrupa piyasası": 50.3
        },
        "pa": 52.4,
        "p": "KG Var",
@@ -1449,7 +1449,7 @@
      "pl": null,
      "pf": null,
      "px": null,
-     "xf": null,
+     "xf": "2,25",
      "xo": null,
      "dn": false,
      "pr": 39,
@@ -1458,8 +1458,8 @@
      "score": "",
      "alt": [
       "KG Var 2,15 (%37)",
-      "İY 1,5 Üst 1,66 (%41)",
-      "3,5 Üst 1,67 (%37)",
+      "İY 1,5 Üst 1,66 (%44)",
+      "3,5 Üst 1,67 (%43)",
       "Dep Korner 2,5 Üst 1,71 (%46)",
       "İY Korner 5,5 Üst 2,00 (%35)",
       "Korner 10,5 Üst 1,62 (%43)"
@@ -1468,7 +1468,7 @@
       "Seçim: N. Madeira en az 1 gol atarsa tutar, aksi halde yatar.",
       "Piyasa: Nesine oranı 2,06 → pay ayıklanınca %40,5.",
       "Son maçlarda bu seçim: Porto 14/20 tutardı, N. Madeira 12/20 tutardı.",
-      "Model: iddaa·lab bu maçı kapsamıyor, ikinci görüş yok.",
+      "Model: iddaa·lab bu maçı kapsamıyor.",
       "Porto son 5 maç: Famalicao 4-3 (D) · Uniao de Leiria 2-0 (D) · CF Estrela 3-2 (İ) · Liverpool 2-1 (D) · Santa Clara 2-2 (D) → maç başı 2,6 attı, 1,6 yedi; 2,5 üst 4/5, KG var 4/5.",
       "N. Madeira son 5 maç: Moreirense FC 1-1 (İ) · Casa Pia 1-0 (D) · Benfica 0-4 (İ) · Maritimo 2-1 (D) · Académico de Viseu 1-0 (İ) → maç başı 1,0 attı, 1,2 yedi; 2,5 üst 2/5, KG var 2/5.",
       "Gol istatistiği: Porto maç başı genelde 2,6 attı / 1,6 rakip (son 5), iç sahada 2,8 attı / 0,8 rakip (son 5); N. Madeira maç başı genelde 1,0 attı / 1,2 rakip (son 5), dış sahada 1,0 attı / 1,2 rakip (son 5).",
@@ -1477,15 +1477,18 @@
       "Korner birleşik: beklenen toplam 9,7 (6,4 + 3,2) → 7,5 üst %72, 8,5 üst %61, 9,5 üst %49, 10,5 üst %38.",
       "Aralarındaki son 4 maç istatistiği: N. Madeira 0-1 Porto · Porto 1-0 N. Madeira · Porto 3-0 N. Madeira · N. Madeira 2-0 Porto; 2,5 üst 1/4.",
       "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %56,4.",
+      "Dış görüş: Football Analytics %40,1, Avrupa piyasası %44,4.",
       "Risk: Seçimin yatma ihtimali %61.",
-      "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
+      "Kadro ve sakatlık (BSD): Porto: Santiago Giménez (sakat); N. Madeira: Filipe Soares (sakat).",
       "Güven: %40,5 piyasa − 1 puan (model yok) → %39."
      ],
      "src": [
-      "Nesine bülteni (28 Ara 05.40)",
+      "Nesine bülteni (28 Ara 05.41)",
       "iddaa·lab: bu maç yok",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner: BSD, bu sezonun maçları",
+      "Dış görüş: Football Analytics",
+      "Dış görüş: Avrupa piyasası",
       "Kadro: otomatik kontrol edilmedi"
      ],
      "form": {
@@ -1589,13 +1592,26 @@
        }
       }
      },
-     "_eksik": null,
+     "_eksik": [
+      "BSD",
+      {
+       "Porto": [
+        "Santiago Giménez (sakat)"
+       ],
+       "N. Madeira": [
+        "Filipe Soares (sakat)"
+       ]
+      }
+     ],
      "_s": [
       {
        "vt": 56.8,
        "xo": null,
-       "xf": null,
-       "dis": {},
+       "xf": "2,25",
+       "dis": {
+        "Football Analytics": 40.1,
+        "Avrupa piyasası": 44.4
+       },
        "pa": 56.4,
        "p": "Dep 0,5 Üst",
        "anlam": "N. Madeira en az 1 gol atarsa",
@@ -1609,8 +1625,11 @@
       {
        "vt": 44.5,
        "xo": null,
-       "xf": null,
-       "dis": {},
+       "xf": "2,36",
+       "dis": {
+        "Football Analytics": 36.7,
+        "Avrupa piyasası": 42.5
+       },
        "pa": 47.1,
        "p": "KG Var",
        "anlam": "iki takım da gol atarsa",
@@ -1624,30 +1643,36 @@
       {
        "vt": 38.3,
        "xo": null,
-       "xf": null,
-       "dis": {},
+       "xf": "2,00",
+       "dis": {
+        "Football Analytics": 38.8,
+        "Avrupa piyasası": 49.9
+       },
        "pa": 33.1,
        "p": "İY 1,5 Üst",
        "anlam": "ilk yarıda en az 2 gol olursa",
        "o": 1.66,
        "pm": 50.0,
        "pl": null,
-       "pr": 41,
+       "pr": 44,
        "mbs": 1,
        "dn": false
       },
       {
        "vt": 41.6,
-       "xo": null,
+       "xo": "1,82",
        "xf": null,
-       "dis": {},
+       "dis": {
+        "Football Analytics": 34.9,
+        "Avrupa piyasası": 51.2
+       },
        "pa": 27.1,
        "p": "3,5 Üst",
        "anlam": "maçta en az 4 gol olursa",
        "o": 1.67,
        "pm": 49.8,
        "pl": null,
-       "pr": 37,
+       "pr": 43,
        "mbs": 1,
        "dn": false
       },
@@ -1703,7 +1728,195 @@
    ]
   }
  ],
- "yedek": [],
+ "yedek": [
+  {
+   "id": "3409910",
+   "code": 3409910,
+   "m": "Porto – N. Madeira",
+   "l": "Portekiz Premier Lig",
+   "t": "23:45",
+   "mbs": 1,
+   "p": "MS 1",
+   "o": "1,08",
+   "pm": 86.5,
+   "pl": null,
+   "pf": null,
+   "px": null,
+   "xf": null,
+   "xo": "1,08",
+   "dn": true,
+   "pr": 83,
+   "vt": 72.2,
+   "res": "pending",
+   "score": "",
+   "alt": [],
+   "why": [
+    "Seçim: ev sahibi kazanırsa tutar, aksi halde yatar.",
+    "Piyasa: Nesine bu seçime oran vermiyor. Avrupa bahis şirketlerinin ortalama oranı 1,08 → pay ayıklanınca %86,5.",
+    "Son maçlarda bu seçim: Porto 15/20 tutardı, N. Madeira 11/20 tutardı.",
+    "Model: iddaa·lab bu maçı kapsamıyor.",
+    "Porto son 5 maç: Famalicao 4-3 (D) · Uniao de Leiria 2-0 (D) · CF Estrela 3-2 (İ) · Liverpool 2-1 (D) · Santa Clara 2-2 (D) → maç başı 2,6 attı, 1,6 yedi; 2,5 üst 4/5, KG var 4/5.",
+    "N. Madeira son 5 maç: Moreirense FC 1-1 (İ) · Casa Pia 1-0 (D) · Benfica 0-4 (İ) · Maritimo 2-1 (D) · Académico de Viseu 1-0 (İ) → maç başı 1,0 attı, 1,2 yedi; 2,5 üst 2/5, KG var 2/5.",
+    "Gol istatistiği: Porto maç başı genelde 2,6 attı / 1,6 rakip (son 5), iç sahada 2,8 attı / 0,8 rakip (son 5); N. Madeira maç başı genelde 1,0 attı / 1,2 rakip (son 5), dış sahada 1,0 attı / 1,2 rakip (son 5).",
+    "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,6 (1,8 + 0,8) → 1,5 üst %74, 2,5 üst %49, 3,5 üst %27.",
+    "Korner istatistiği: Porto maç başı genelde 8,0 kullandı / 2,6 rakip (son 5), iç sahada 6,7 kullandı / 3,0 rakip (son 5); N. Madeira maç başı genelde 4,2 kullandı / 5,1 rakip (son 5), dış sahada 3,3 kullandı / 7,2 rakip (son 5).",
+    "Korner birleşik: beklenen toplam 9,7 (6,4 + 3,2) → 7,5 üst %72, 8,5 üst %61, 9,5 üst %49, 10,5 üst %38.",
+    "Aralarındaki son 4 maç istatistiği: N. Madeira 0-1 Porto · Porto 1-0 N. Madeira · Porto 3-0 N. Madeira · N. Madeira 2-0 Porto; 2,5 üst 1/4.",
+    "Takım gücü (rakibe göre düzeltilmiş): beklenen gol 2,6 – 0,6.",
+    "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %79,4.",
+    "Dış görüş: Football Analytics %80,4, Avrupa piyasası %86,5.",
+    "Risk: Seçimin yatma ihtimali %17.",
+    "Kadro ve sakatlık (BSD): Porto: Santiago Giménez (sakat); N. Madeira: Filipe Soares (sakat).",
+    "Güven: %86,5 piyasa − 1 puan (model yok), geçmiş maçlar ve dış görüşler daha düşük olduğu için aşağı çekildi → %83."
+   ],
+   "src": [
+    "Nesine bülteni (28 Ara 05.41)",
+    "iddaa·lab: bu maç yok",
+    "iddaa.com takım geçmişi (son 20 maç)",
+    "Korner: BSD, bu sezonun maçları",
+    "Dış görüş: Football Analytics",
+    "Dış görüş: Avrupa piyasası",
+    "Kadro: otomatik kontrol edilmedi"
+   ],
+   "form": {
+    "h": {
+     "team": "Porto",
+     "side": "maç",
+     "last": [
+      {
+       "r": "G",
+       "d": "2026-12-21",
+       "opp": "Famalicao (D)",
+       "ft": "4-3",
+       "ht": "3-1"
+      },
+      {
+       "r": "G",
+       "d": "2026-12-17",
+       "opp": "Uniao de Leiria (D)",
+       "ft": "2-0",
+       "ht": "0-0"
+      },
+      {
+       "r": "G",
+       "d": "2026-12-13",
+       "opp": "CF Estrela (İ)",
+       "ft": "3-2",
+       "ht": "1-1"
+      },
+      {
+       "r": "G",
+       "d": "2026-12-09",
+       "opp": "Liverpool (D)",
+       "ft": "2-1",
+       "ht": "0-0"
+      },
+      {
+       "r": "B",
+       "d": "2026-12-05",
+       "opp": "Santa Clara (D)",
+       "ft": "2-2",
+       "ht": "0-0"
+      }
+     ]
+    },
+    "a": {
+     "team": "N. Madeira",
+     "side": "maç",
+     "last": [
+      {
+       "r": "B",
+       "d": "2026-12-20",
+       "opp": "Moreirense FC (İ)",
+       "ft": "1-1",
+       "ht": "0-1"
+      },
+      {
+       "r": "G",
+       "d": "2026-12-13",
+       "opp": "Casa Pia (D)",
+       "ft": "1-0",
+       "ht": "1-0"
+      },
+      {
+       "r": "M",
+       "d": "2026-12-05",
+       "opp": "Benfica (İ)",
+       "ft": "0-4",
+       "ht": "0-2"
+      },
+      {
+       "r": "G",
+       "d": "2026-11-27",
+       "opp": "Maritimo (D)",
+       "ft": "2-1",
+       "ht": "1-0"
+      },
+      {
+       "r": "G",
+       "d": "2026-11-08",
+       "opp": "Académico de Viseu (İ)",
+       "ft": "1-0",
+       "ht": "0-0"
+      }
+     ]
+    }
+   },
+   "_b": {
+    "gol": 2.63,
+    "korner": 9.65,
+    "ust": {
+     "gol": {
+      "1,5": 74,
+      "2,5": 49,
+      "3,5": 27
+     },
+     "korner": {
+      "7,5": 72,
+      "8,5": 61,
+      "9,5": 49,
+      "10,5": 38
+     }
+    }
+   },
+   "_eksik": [
+    "BSD",
+    {
+     "Porto": [
+      "Santiago Giménez (sakat)"
+     ],
+     "N. Madeira": [
+      "Filipe Soares (sakat)"
+     ]
+    }
+   ],
+   "_s": [
+    {
+     "vt": 72.2,
+     "xo": "1,08",
+     "xf": null,
+     "dis": {
+      "Football Analytics": 80.4,
+      "Avrupa piyasası": 86.5
+     },
+     "pa": 79.4,
+     "p": "MS 1",
+     "anlam": "ev sahibi kazanırsa",
+     "o": 1.079,
+     "pm": 86.5,
+     "pl": null,
+     "pr": 83,
+     "mbs": 1,
+     "dn": true
+    }
+   ],
+   "_uyari": [
+    "Nesine'de yok, dış oran"
+   ],
+   "_hata": [],
+   "tur": "sonuc"
+  }
+ ],
  "maclar": [
   {
    "c": 3409911,
@@ -1803,7 +2016,11 @@
   },
   {
    "c": 3409910,
-   "dis": [],
+   "dis": [
+    "Avrupa piyasası",
+    "BSD",
+    "Football Analytics"
+   ],
    "bek": [
     1.8,
     0.83
@@ -1853,14 +2070,14 @@
   "gecmis": 3,
   "model": 2,
   "dis": {
-   "BSD": 2,
-   "Football Analytics": 2,
-   "Avrupa piyasası": 13,
+   "BSD": 3,
+   "Football Analytics": 3,
+   "Avrupa piyasası": 3,
    "Sportmonks": 0
   },
-  "aday": 2,
+  "aday": 3,
   "elenen": {
-   "pr düşük": 1,
+   "pr düşük": 0,
    "MBS": 0
   }
  }

@@ -1,5 +1,5 @@
-# 2026-12-28 taslak · oranlar 28 Ara 05.40 (Nesine)
-Seçili liglerde 3 futbol maçı var (bültende 75); 2 aday; güven yüzünden 1, MBS yüzünden 0 maç elendi.
+# 2026-12-28 taslak · oranlar 28 Ara 05.41 (Nesine)
+Seçili liglerde 3 futbol maçı var (bültende 75); 3 aday; güven yüzünden 0, MBS yüzünden 0 maç elendi.
 En güvenilir kupon %54,0; art arda 5 basamak ≈ %4,6. Şu türlerde 2 kupon çıkmadı, uyan maç az: 1,5 Üst, Korner, Maç Sonucu. Ek hata kontrolü: Maçta 1,5 Üst; 0 aday geçti.
 
 ## Korner Kuponu 1 · oran 1,18 · güven %54.0 · risk: pas (başa baş için güven %84,7 gerekir)
@@ -12,18 +12,24 @@ En güvenilir kupon %54,0; art arda 5 basamak ≈ %4,6. Şu türlerde 2 kupon ç
   oran hareketi: Ev 1,5 Üst 3,62→3,24, MS 1 4,58→4,25, Korner 10,5 Üst 2,95→2,74, Korner 9,5 Üst 2,20→2,06
 
 ## Genel Kupon · oran 16,81 · güven %3.3 · risk: pas (başa baş için güven %5,9 gerekir)
-g3409916 | 21:45 Gil Vicente – Arouca | Portekiz Premier Lig | İsabetli şut: Nais Djouahra 1+ 1,92 | piyasa 44.3 model - geçmiş - → %44 (başa baş %52,1) | alt: MS 2 3,10 (%26); MS 1 1,86 (%43); 2,5 Üst 1,84 (%44); KG Var 1,65 (%49); Dep 1,5 Üst 2,89 (%27); Ev Korner 5,5 Üst 1,87 (%42); İY Korner 4,5 Üst 1,85 (%42); Dep Korner 3,5 Üst 1,56 (%49); Şut: Barbero 3+ 1,89 (%44); İsabetli şut: Mateo Flores 1+ 1,92 (%44); İsabetli şut: Pablo Gozalbez 1+ 1,92 (%44); İsabetli şut: Agustín Moreira 1+ 1,92 (%44); İsabetli şut: Diogo Prioste 1+ 1,92 (%44); İsabetli şut: Alfonso Trezza 1+ 1,92 (%44); Şut: Dylan Nandin 4+ 1,95 (%43); Şut: Jose Fontán 1+ 1,83 (%46); Şut: Diogo Monteiro 1+ 1,83 (%46); Şut: Leo Shahar 1+ 1,83 (%46); Şut: Walace Franca 3+ 1,81 (%46); Şut: Mateo Flores 2+ 1,79 (%47); Şut: Pablo Gozalbez 2+ 1,79 (%47)
+g3409916 | 21:45 Gil Vicente – Arouca | Portekiz Premier Lig | İsabetli şut: Nais Djouahra 1+ 1,92 | piyasa 44.3 model - geçmiş - → %44 (başa baş %52,1) | alt: MS 2 3,10 (%26); MS 1 1,86 (%43); 2,5 Üst 1,84 (%44); KG Var 1,65 (%49); Ev 1,5 Üst 1,97 (%40); Ev Korner 5,5 Üst 1,87 (%42); İY Korner 4,5 Üst 1,85 (%42); Dep Korner 3,5 Üst 1,56 (%49); Şut: Barbero 3+ 1,89 (%44); İsabetli şut: Mateo Flores 1+ 1,92 (%44); İsabetli şut: Pablo Gozalbez 1+ 1,92 (%44); İsabetli şut: Agustín Moreira 1+ 1,92 (%44); İsabetli şut: Diogo Prioste 1+ 1,92 (%44); İsabetli şut: Alfonso Trezza 1+ 1,92 (%44); Şut: Dylan Nandin 4+ 1,95 (%43); Şut: Jose Fontán 1+ 1,83 (%46); Şut: Diogo Monteiro 1+ 1,83 (%46); Şut: Leo Shahar 1+ 1,83 (%46); Şut: Walace Franca 3+ 1,81 (%46); Şut: Mateo Flores 2+ 1,79 (%47); Şut: Pablo Gozalbez 2+ 1,79 (%47)
   birleşik: gol 2,5 (1,5Ü %72, 2,5Ü %46, 3,5Ü %25) | korner 9,0 (7,5Ü %65, 8,5Ü %53, 9,5Ü %41, 10,5Ü %30)
   eksik (BSD): Gil Vicente: bildirilen eksik yok; Arouca: bildirilen eksik yok
-g3409911 | 21:00 Maritimo – Braga | Portekiz Premier Lig | MS 1 4,25 | piyasa 19.6 model 20.3 geçmiş 22.2 · Football Analytics 17.3 · Avrupa piyasası 19.3 → %19 (başa baş %23,5) | alt: 2,5 Üst 1,61 (%53); İY 1,5 Üst 2,36 (%36); KG Var 1,60 (%53); Ev Korner 3,5 Üst 1,71 (%46); Korner 8,5 Üst 1,60 (%49); Korner 9,5 Üst 2,06 (%38); Şut: Vitor Carvalho 2+ 1,91 (%44); Şut: Rafael Fernandes 1+ 1,89 (%44); Şut: Igor Juliao 1+ 1,89 (%44); İsabetli şut: Ricardo Horta 2+ 1,95 (%43); Şut: Denis Huseinbasic 3+ 1,84 (%46); Şut: Vladan Danilovic 1+ 1,82 (%46); Şut: Nilton 1+ 1,82 (%46); Şut: Tomas Tavares 1+ 1,82 (%46); Şut: Maxime Dominguez 2+ 2,00 (%42); Şut: Fran Navarro 4+ 1,79 (%47); İsabetli şut: Fran Navarro 2+ 1,74 (%48); İsabetli şut: Raphael Guzzo 1+ 1,71 (%49); İsabetli şut: Joao Moutinho 1+ 1,71 (%49); Şut: Gabor Szalai 1+ 1,70 (%50)
+g3409911 | 21:00 Maritimo – Braga | Portekiz Premier Lig | MS 1 4,25 | piyasa 19.6 model 20.3 geçmiş 22.2 · Football Analytics 17.4 · Avrupa piyasası 19.2 → %19 (başa baş %23,5) | alt: 2,5 Üst 1,61 (%53); İY 1,5 Üst 2,36 (%36); KG Var 1,60 (%53); Ev Korner 3,5 Üst 1,71 (%46); Korner 8,5 Üst 1,60 (%49); Korner 9,5 Üst 2,06 (%38); Şut: Vitor Carvalho 2+ 1,91 (%44); Şut: Rafael Fernandes 1+ 1,89 (%44); Şut: Igor Juliao 1+ 1,89 (%44); İsabetli şut: Ricardo Horta 2+ 1,95 (%43); Şut: Denis Huseinbasic 3+ 1,84 (%46); Şut: Vladan Danilovic 1+ 1,82 (%46); Şut: Nilton 1+ 1,82 (%46); Şut: Tomas Tavares 1+ 1,82 (%46); Şut: Maxime Dominguez 2+ 2,00 (%42); Şut: Fran Navarro 4+ 1,79 (%47); İsabetli şut: Fran Navarro 2+ 1,74 (%48); İsabetli şut: Raphael Guzzo 1+ 1,71 (%49); İsabetli şut: Joao Moutinho 1+ 1,71 (%49); Şut: Gabor Szalai 1+ 1,70 (%50)
   birleşik: gol 2,6 (1,5Ü %74, 2,5Ü %49, 3,5Ü %27) | korner 8,8 (7,5Ü %63, 8,5Ü %51, 9,5Ü %39, 10,5Ü %28)
   eksik (BSD): Maritimo: bildirilen eksik yok; Braga: Adrian Leon Barišić (sakat), Gustaf Lagerbielke (sakat), Jonas Wind (sakat), Tomás Marqués (sakat)
   oran hareketi: Ev 1,5 Üst 3,62→3,24, MS 1 4,58→4,25, Korner 10,5 Üst 2,95→2,74, Korner 9,5 Üst 2,20→2,06
-g3409910 | 23:45 Porto – N. Madeira | Portekiz Premier Lig | Dep 0,5 Üst 2,06 | piyasa 40.5 model - geçmiş 56.4 → %39 (başa baş %48,5) | alt: KG Var 2,15 (%37); İY 1,5 Üst 1,66 (%41); 3,5 Üst 1,67 (%37); Dep Korner 2,5 Üst 1,71 (%46); İY Korner 5,5 Üst 2,00 (%35); Korner 10,5 Üst 1,62 (%43)
+g3409910 | 23:45 Porto – N. Madeira | Portekiz Premier Lig | Dep 0,5 Üst 2,06 | piyasa 40.5 model - geçmiş 56.4 · Football Analytics 40.1 · Avrupa piyasası 44.4 → %39 (başa baş %48,5) | alt: KG Var 2,15 (%37); İY 1,5 Üst 1,66 (%44); 3,5 Üst 1,67 (%43); Dep Korner 2,5 Üst 1,71 (%46); İY Korner 5,5 Üst 2,00 (%35); Korner 10,5 Üst 1,62 (%43)
   birleşik: gol 2,6 (1,5Ü %74, 2,5Ü %49, 3,5Ü %27) | korner 9,7 (7,5Ü %72, 8,5Ü %61, 9,5Ü %49, 10,5Ü %38)
+  eksik (BSD): Porto: Santiago Giménez (sakat); N. Madeira: Filipe Soares (sakat)
+
+## Yedek: Maç Sonucu (yalnızca bu türün kuponuna ve Günün Tek Maçı kuponuna girer)
+3409910 | 23:45 Porto – N. Madeira | Portekiz Premier Lig | MS 1 1,08 | piyasa 86.5 model - geçmiş 79.4 · Football Analytics 80.4 · Avrupa piyasası 86.5 → %83 (başa baş %92,6) | alt: - | ⚠ Nesine'de yok, dış oran
+  birleşik: gol 2,6 (1,5Ü %74, 2,5Ü %49, 3,5Ü %27) | korner 9,7 (7,5Ü %72, 8,5Ü %61, 9,5Ü %49, 10,5Ü %38)
+  eksik (BSD): Porto: Santiago Giménez (sakat); N. Madeira: Filipe Soares (sakat)
 
 ## Bu sabahki kaynaklar
-Geldi: nesine_skor (0), nesine_bulten (107), iddaa_lab (170), arsiv (1267), iddaa_gecmis (3), football_analytics (2), odds_api (13), sportmonks (511), openligadb (144), sportmonks_oran (0), canli_oneri (22), bsd (2), nba (26)
+Geldi: nesine_skor (0), nesine_bulten (107), iddaa_lab (170), arsiv (1267), iddaa_gecmis (3), football_analytics (3), odds_api (3), sportmonks (511), openligadb (144), sportmonks_oran (0), canli_oneri (22), bsd (3), nba (26)
 Gelmedi: clubelo (URLError)
 Yoklanan açık kaynaklar: OpenLigaDB yanıt verdi, TheSportsDB yanıt verdi. Tüm liste ve nedenleri: data/kaynak_listesi.json
 
