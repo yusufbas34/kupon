@@ -74,7 +74,7 @@ def guncelle(simdi=None):
     with open(YOL, "w", encoding="utf8") as f: json.dump(D, f, ensure_ascii=False, separators=(",", ":"), sort_keys=True)
     print(f"korner: {n - bas} istek, {sum(v['ort'][0] for v in D['lig'].values())} maç, {len(D['takim'])} takım"); return D
 
-TAKMA = {"Borussia Mönchengladbach": "Borussia M'gladbach", "B. Mönchengladbach": "Borussia M'gladbach"}      # Nesine adı -> BSD adı; ad benzerliği yetmeyen takımlar
+TAKMA = {"Borussia Mönchengladbach": "Borussia M'gladbach", "B. Mönchengladbach": "Borussia M'gladbach", "N. Madeira": "CD Nacional", "St. Truidense": "Sint-Truidense VV", "Lyngby Boldklub": "Lyngby", "AL Khlood": "Al-Kholood"}      # Nesine adı -> BSD adı; ad benzerliği yetmeyen takımlar
 
 def maca(D, ev, dep, lig):
     """İki takımın ve ligin ortalamaları; biri bulunamazsa ya da 5 maçtan azsa None."""
