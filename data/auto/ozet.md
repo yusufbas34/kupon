@@ -31,7 +31,7 @@ g3409910 | 23:45 Porto – N. Madeira | Portekiz Premier Lig | Dep 0,5 Üst 2,06
   eksik (BSD): Porto: Santiago Giménez (sakat); N. Madeira: Filipe Soares (sakat)
 
 ## Bu sabahki kaynaklar
-Geldi: nesine_skor (0), nesine_bulten (290), iddaa_lab (170), arsiv (1270), iddaa_gecmis (3), football_analytics (3), odds_api (3), sportmonks (511), openligadb (144), sportmonks_oran (0), canli_oneri (22), bsd (3), nba (26)
+Geldi: nesine_skor (0), nesine_bulten (284), iddaa_lab (170), arsiv (1270), iddaa_gecmis (3), football_analytics (3), odds_api (3), sportmonks (511), openligadb (144), sportmonks_oran (0), canli_oneri (22), bsd (3), nba (26)
 Gelmedi: clubelo (URLError)
 Yoklanan açık kaynaklar: OpenLigaDB yanıt verdi, TheSportsDB yanıt verdi. Tüm liste ve nedenleri: data/kaynak_listesi.json
 
