@@ -1,29 +1,30 @@
-# 2026-12-28 taslak · oranlar 28 Ara 02.18 (Nesine)
-Seçili liglerde 3 futbol maçı var (bültende 76); 2 aday; güven yüzünden 1, MBS yüzünden 0 maç elendi.
+# 2026-12-28 taslak · oranlar 28 Ara 04.59 (Nesine)
+Seçili liglerde 3 futbol maçı var (bültende 75); 2 aday; güven yüzünden 1, MBS yüzünden 0 maç elendi.
 En güvenilir kupon %54,0; art arda 5 basamak ≈ %4,6. Şu türlerde 2 kupon çıkmadı, uyan maç az: 1,5 Üst, Korner, Maç Sonucu. Ek hata kontrolü: Maçta 1,5 Üst; 0 aday geçti.
 
 ## Korner Kuponu 1 · oran 1,18 · güven %54.0 · risk: pas (başa baş için güven %84,7 gerekir)
-3409916 | 21:45 Gil Vicente – Arouca | Portekiz Premier Lig | Korner 6,5 Üst 1,06 | piyasa 76.3 model - geçmiş - → %75 (başa baş %94,3) | alt: - | ⚠ korner geçmişi yok, yalnızca piyasa, model yok
-  birleşik: gol 2,5 (1,5Ü %72, 2,5Ü %46, 3,5Ü %25)
-3409911 | 21:00 Maritimo – Braga | Portekiz Premier Lig | Korner 6,5 Üst 1,11 | piyasa 73.1 model - geçmiş - → %72 (başa baş %90,1) | alt: İY Korner 5,5 Alt 1,11 (%72) | ⚠ korner geçmişi yok, yalnızca piyasa, güven %75 altında, model yok
-  birleşik: gol 2,6 (1,5Ü %74, 2,5Ü %49, 3,5Ü %27)
-  oran hareketi: Ev 1,5 Üst 3,62→3,31, MS 1 4,58→4,25, Korner 10,5 Üst 2,95→2,74, Korner 9,5 Üst 2,20→2,06
+3409916 | 21:45 Gil Vicente – Arouca | Portekiz Premier Lig | Korner 6,5 Üst 1,06 | piyasa 76.3 model - geçmiş 76.6 → %75 (başa baş %94,3) | alt: - | ⚠ model yok
+  birleşik: gol 2,5 (1,5Ü %72, 2,5Ü %46, 3,5Ü %25) | korner 9,0 (7,5Ü %65, 8,5Ü %53, 9,5Ü %41, 10,5Ü %30)
+  eksik (BSD): Gil Vicente: bildirilen eksik yok; Arouca: bildirilen eksik yok
+3409911 | 21:00 Maritimo – Braga | Portekiz Premier Lig | Korner 6,5 Üst 1,11 | piyasa 73.1 model - geçmiş 75.1 → %72 (başa baş %90,1) | alt: İY Korner 5,5 Alt 1,11 (%72) | ⚠ güven %75 altında, model yok
+  birleşik: gol 2,6 (1,5Ü %74, 2,5Ü %49, 3,5Ü %27) | korner 8,8 (7,5Ü %63, 8,5Ü %51, 9,5Ü %39, 10,5Ü %28)
+  eksik (BSD): Maritimo: bildirilen eksik yok; Braga: Adrian Leon Barišić (sakat), Gustaf Lagerbielke (sakat), Jonas Wind (sakat), Tomás Marqués (sakat)
+  oran hareketi: Ev 1,5 Üst 3,62→3,24, MS 1 4,58→4,25, Korner 10,5 Üst 2,95→2,74, Korner 9,5 Üst 2,20→2,06
 
-## Basket Kuponu · oran 1,06 · güven %71 · risk: pas (başa baş için güven %94,3 gerekir)
-3412064 | 05:00 LA Clippers – Philadelphia | NBA | MS 2 (Philadelphia kazanır) 1,06 | piyasa 75.6 model - geçmiş 57.4 → %71 (başa baş %94,3) | alt: -
-
-## Genel Kupon · oran 8,69 · güven %6.3 · risk: pas (başa baş için güven %11,5 gerekir)
-g3409911 | 21:00 Maritimo – Braga | Portekiz Premier Lig | 2,5 Üst 1,64 | piyasa 50.8 model 55.7 geçmiş 48.4 · Football Analytics 62.6 · Avrupa piyasası 49.9 → %53 (başa baş %61,0) | alt: MS 1 4,25 (%19); KG Var 1,63 (%53); Ev 1,5 Üst 3,31 (%26); Dep 1,5 Üst 1,59 (%53); Ev Korner 3,5 Üst 1,71 (%46); Korner 8,5 Üst 1,60 (%49); Korner 9,5 Üst 2,06 (%38); Şut: Vitor Carvalho 2+ 1,91 (%44); Şut: Rafael Fernandes 1+ 1,89 (%44); Şut: Igor Juliao 1+ 1,89 (%44); İsabetli şut: Ricardo Horta 2+ 1,95 (%43); Şut: Denis Huseinbasic 3+ 1,84 (%46); Şut: Vladan Danilovic 1+ 1,82 (%46); Şut: Nilton 1+ 1,82 (%46); Şut: Tomas Tavares 1+ 1,82 (%46); Şut: Maxime Dominguez 2+ 2,00 (%42); Şut: Fran Navarro 4+ 1,79 (%47); İsabetli şut: Fran Navarro 2+ 1,74 (%48); İsabetli şut: Raphael Guzzo 1+ 1,71 (%49); İsabetli şut: Joao Moutinho 1+ 1,71 (%49); Şut: Gabor Szalai 1+ 1,70 (%50)
-  birleşik: gol 2,6 (1,5Ü %74, 2,5Ü %49, 3,5Ü %27)
-  oran hareketi: Ev 1,5 Üst 3,62→3,31, MS 1 4,58→4,25, Korner 10,5 Üst 2,95→2,74, Korner 9,5 Üst 2,20→2,06
-g3409916 | 21:45 Gil Vicente – Arouca | Portekiz Premier Lig | MS 2 3,10 | piyasa 26.8 model 25.4 geçmiş 37.7 · Football Analytics 30.4 · Avrupa piyasası 26.3 → %26 (başa baş %32,3) | alt: MS 1 1,86 (%43); 2,5 Üst 1,84 (%44); KG Var 1,65 (%49); Dep 1,5 Üst 2,89 (%27); Ev Korner 5,5 Üst 1,87 (%42); Dep Korner 3,5 Üst 1,56 (%50); Korner 9,5 Üst 1,85 (%42); Şut: Barbero 3+ 1,89 (%44); İsabetli şut: Nais Djouahra 1+ 1,92 (%44); İsabetli şut: Mateo Flores 1+ 1,92 (%44); İsabetli şut: Pablo Gozalbez 1+ 1,92 (%44); İsabetli şut: Agustín Moreira 1+ 1,92 (%44); İsabetli şut: Diogo Prioste 1+ 1,92 (%44); İsabetli şut: Alfonso Trezza 1+ 1,92 (%44); Şut: Dylan Nandin 4+ 1,95 (%43); Şut: Jose Fontán 1+ 1,83 (%46); Şut: Diogo Monteiro 1+ 1,83 (%46); Şut: Leo Shahar 1+ 1,83 (%46); Şut: Walace Franca 3+ 1,81 (%46); Şut: Mateo Flores 2+ 1,79 (%47); Şut: Pablo Gozalbez 2+ 1,79 (%47)
-  birleşik: gol 2,5 (1,5Ü %72, 2,5Ü %46, 3,5Ü %25)
-g3409910 | 23:45 Porto – N. Madeira | Portekiz Premier Lig | Dep Korner 2,5 Üst 1,71 | piyasa 47.2 model - geçmiş - → %46 (başa baş %58,5) | alt: Dep 0,5 Üst 2,06 (%39); KG Var 2,15 (%37); İY 1,5 Üst 1,66 (%41); İY Korner 5,5 Üst 2,00 (%39); Korner 10,5 Üst 1,62 (%48); Korner 11,5 Üst 2,03 (%38)
+## Genel Kupon · oran 9,06 · güven %6.2 · risk: pas (başa baş için güven %11,0 gerekir)
+g3409911 | 21:00 Maritimo – Braga | Portekiz Premier Lig | İY 1,5 Üst 2,36 | piyasa 35.3 model 36.9 geçmiş 32.8 · Football Analytics 42.6 · Avrupa piyasası 33.7 → %36 (başa baş %42,4) | alt: MS 1 4,25 (%19); 2,5 Üst 1,61 (%53); KG Var 1,60 (%53); 3,5 Üst 2,73 (%31); Ev Korner 3,5 Üst 1,71 (%46); Korner 8,5 Üst 1,60 (%49); Korner 9,5 Üst 2,06 (%38); Şut: Vitor Carvalho 2+ 1,91 (%44); Şut: Rafael Fernandes 1+ 1,89 (%44); Şut: Igor Juliao 1+ 1,89 (%44); İsabetli şut: Ricardo Horta 2+ 1,95 (%43); Şut: Denis Huseinbasic 3+ 1,84 (%46); Şut: Vladan Danilovic 1+ 1,82 (%46); Şut: Nilton 1+ 1,82 (%46); Şut: Tomas Tavares 1+ 1,82 (%46); Şut: Maxime Dominguez 2+ 2,00 (%42); Şut: Fran Navarro 4+ 1,79 (%47); İsabetli şut: Fran Navarro 2+ 1,74 (%48); İsabetli şut: Raphael Guzzo 1+ 1,71 (%49); İsabetli şut: Joao Moutinho 1+ 1,71 (%49); Şut: Gabor Szalai 1+ 1,70 (%50)
+  birleşik: gol 2,6 (1,5Ü %74, 2,5Ü %49, 3,5Ü %27) | korner 8,8 (7,5Ü %63, 8,5Ü %51, 9,5Ü %39, 10,5Ü %28)
+  eksik (BSD): Maritimo: bildirilen eksik yok; Braga: Adrian Leon Barišić (sakat), Gustaf Lagerbielke (sakat), Jonas Wind (sakat), Tomás Marqués (sakat)
+  oran hareketi: Ev 1,5 Üst 3,62→3,24, MS 1 4,58→4,25, Korner 10,5 Üst 2,95→2,74, Korner 9,5 Üst 2,20→2,06
+g3409916 | 21:45 Gil Vicente – Arouca | Portekiz Premier Lig | İsabetli şut: Nais Djouahra 1+ 1,92 | piyasa 44.3 model - geçmiş - → %44 (başa baş %52,1) | alt: MS 2 3,10 (%26); MS 1 1,86 (%43); 2,5 Üst 1,84 (%44); KG Var 1,65 (%49); Dep 1,5 Üst 2,89 (%27); Ev Korner 5,5 Üst 1,87 (%42); İY Korner 4,5 Üst 1,85 (%42); Dep Korner 3,5 Üst 1,56 (%49); Şut: Barbero 3+ 1,89 (%44); İsabetli şut: Mateo Flores 1+ 1,92 (%44); İsabetli şut: Pablo Gozalbez 1+ 1,92 (%44); İsabetli şut: Agustín Moreira 1+ 1,92 (%44); İsabetli şut: Diogo Prioste 1+ 1,92 (%44); İsabetli şut: Alfonso Trezza 1+ 1,92 (%44); Şut: Dylan Nandin 4+ 1,95 (%43); Şut: Jose Fontán 1+ 1,83 (%46); Şut: Diogo Monteiro 1+ 1,83 (%46); Şut: Leo Shahar 1+ 1,83 (%46); Şut: Walace Franca 3+ 1,81 (%46); Şut: Mateo Flores 2+ 1,79 (%47); Şut: Pablo Gozalbez 2+ 1,79 (%47)
+  birleşik: gol 2,5 (1,5Ü %72, 2,5Ü %46, 3,5Ü %25) | korner 9,0 (7,5Ü %65, 8,5Ü %53, 9,5Ü %41, 10,5Ü %30)
+  eksik (BSD): Gil Vicente: bildirilen eksik yok; Arouca: bildirilen eksik yok
+g3409910 | 23:45 Porto – N. Madeira | Portekiz Premier Lig | İY Korner 5,5 Üst 2,00 | piyasa 40.3 model - geçmiş - → %39 (başa baş %50,0) | alt: Dep 0,5 Üst 2,06 (%39); KG Var 2,15 (%37); İY 1,5 Üst 1,66 (%41); Dep Korner 2,5 Üst 1,71 (%46); Korner 10,5 Üst 1,62 (%48); Korner 11,5 Üst 2,03 (%38)
   birleşik: gol 2,6 (1,5Ü %74, 2,5Ü %49, 3,5Ü %27)
 
 ## Bu sabahki kaynaklar
-Geldi: nesine_skor (0), nesine_bulten (118), iddaa_lab (170), arsiv (1266), iddaa_gecmis (3), football_analytics (2), odds_api (13), sportmonks (511), openligadb (144), sportmonks_oran (0), canli_oneri (22), nba (26)
-Gelmedi: clubelo (URLError), bsd (günlük hak doldu, 03.00'te yenilenir)
+Geldi: nesine_skor (0), nesine_bulten (109), iddaa_lab (170), arsiv (1266), iddaa_gecmis (3), football_analytics (2), odds_api (13), sportmonks (511), openligadb (144), sportmonks_oran (0), canli_oneri (22), bsd (2), nba (26)
+Gelmedi: clubelo (URLError)
 Yoklanan açık kaynaklar: OpenLigaDB yanıt verdi, TheSportsDB yanıt verdi. Tüm liste ve nedenleri: data/kaynak_listesi.json
 
 ## Karne
@@ -45,52 +46,45 @@ Ek kontrol (yanlış okumadan sonra; güveni ve puanı düşürme, bu kontrolü 
 Birleşik istatistiği olan maç: 3/3
 
 ## Puan durumu ve maç sıklığı
-3409857 | Mechelen – Zulte Waregem | tablo (18 takım): 16. (15 maç, 3G 4B 8M, 16-33) / 8. (15 maç, 5G 4B 6M, 23-27) | son maç 2026-12-19, son 14 günde 2 maç / son maç 2026-12-19, son 14 günde 1 maç
-3409858 | KAA Gent – Antwerp | tablo (18 takım): 5. (15 maç, 9G 2B 4M, 25-15) / 15. (15 maç, 4G 4B 7M, 23-29) | son maç 2026-12-20, son 14 günde 3 maç / son maç 2026-12-18, son 14 günde 1 maç
-3409993 | Man. Utd – Nottingham F. | tablo (20 takım): 20. (16 maç, 2G 5B 9M, 21-35) / 13. (16 maç, 4G 6B 6M, 17-21) | son maç 2026-12-20, son 14 günde 2 maç / son maç 2026-12-20, son 14 günde 2 maç
-3409994 | Crystal Palace – Arsenal | tablo (20 takım): 19. (16 maç, 3G 3B 10M, 22-38) / 1. (16 maç, 11G 4B 1M, 28-14) | son maç 2026-12-20, son 14 günde 3 maç / son maç 2026-12-20, son 14 günde 2 maç
-3409929 | Hearts – Hibernian | tablo (12 takım): 3. (18 maç, 11G 2B 5M, 50-28) / 11. (18 maç, 5G 3B 10M, 22-30) | son maç 2026-12-20, son 14 günde 3 maç / son maç 2026-12-19, son 14 günde 2 maç
-3409995 | Coventry – Chelsea | tablo (20 takım): 16. (16 maç, 5G 1B 10M, 17-34) / 10. (16 maç, 7G 2B 7M, 30-29) | son maç 2026-12-19, son 14 günde 2 maç / son maç 2026-12-21, son 14 günde 1 maç
-3409860 | Anderlecht – St. Truidense | tablo (18 takım): 3. (15 maç, 10G 2B 3M, 21-12) / 13. (15 maç, 4G 5B 6M, 34-30) | son maç 2026-12-20, son 14 günde 2 maç / son maç 2026-12-20, son 14 günde 3 maç
+3409857 | Mechelen – Zulte Waregem | tablo (18 takım): 16. (15 maç, 3G 4B 8M, 16-33) / 8. (15 maç, 5G 4B 6M, 23-27) | son maç 2026-12-19, son 14 günde 1 maç / son maç 2026-12-19, son 14 günde 1 maç
+3409858 | KAA Gent – Antwerp | tablo (18 takım): 5. (15 maç, 9G 2B 4M, 25-15) / 15. (15 maç, 4G 4B 7M, 23-29) | son maç 2026-12-20, son 14 günde 2 maç / son maç 2026-12-18, son 14 günde 1 maç
+3409993 | Man. Utd – Nottingham F. | tablo (20 takım): 20. (16 maç, 2G 5B 9M, 21-35) / 13. (16 maç, 4G 6B 6M, 17-21) | son maç 2026-12-20, son 14 günde 1 maç / son maç 2026-12-20, son 14 günde 1 maç
+3409994 | Crystal Palace – Arsenal | tablo (20 takım): 19. (16 maç, 3G 3B 10M, 22-38) / 1. (16 maç, 11G 4B 1M, 28-14) | son maç 2026-12-20, son 14 günde 2 maç / son maç 2026-12-20, son 14 günde 1 maç
+3409929 | Hearts – Hibernian | tablo (12 takım): 3. (18 maç, 11G 2B 5M, 50-28) / 11. (18 maç, 5G 3B 10M, 22-30) | son maç 2026-12-20, son 14 günde 2 maç / son maç 2026-12-19, son 14 günde 1 maç
+3409995 | Coventry – Chelsea | tablo (20 takım): 16. (16 maç, 5G 1B 10M, 17-34) / 10. (16 maç, 7G 2B 7M, 30-29) | son maç 2026-12-19, son 14 günde 1 maç / son maç 2026-12-21, son 14 günde 1 maç
+3409860 | Anderlecht – St. Truidense | tablo (18 takım): 3. (15 maç, 10G 2B 3M, 21-12) / 13. (15 maç, 4G 5B 6M, 34-30) | son maç 2026-12-20, son 14 günde 1 maç / son maç 2026-12-20, son 14 günde 2 maç
 3409916 | Gil Vicente – Arouca | tablo (18 takım): 5. (15 maç, 7G 3B 5M, 15-14) / 7. (15 maç, 6G 5B 4M, 17-13) | son maç 2026-12-19, son 14 günde 1 maç / son maç 2026-12-19, son 14 günde 1 maç
 3409911 | Maritimo – Braga | tablo (18 takım): 17. (14 maç, 2G 3B 9M, 14-29) / 6. (15 maç, 7G 3B 5M, 22-19) | son maç 2026-12-20, son 14 günde 2 maç / son maç 2026-12-22, son 14 günde 3 maç
-3409910 | Porto – N. Madeira | tablo (18 takım): 1. (15 maç, 14G 1B 0M, 38-12) / 11. (15 maç, 5G 2B 8M, 15-25) | son maç 2026-12-21, son 14 günde 3 maç / son maç 2026-12-20, son 14 günde 2 maç
-3412064 | LA Clippers – Philadelphia | tablo (30 takım): 28. (6-24) / 7. (20-11) | son maç 2026-12-27, son 14 günde 7 maç / son maç 2026-12-26, son 14 günde 6 maç
+3409910 | Porto – N. Madeira | tablo (18 takım): 1. (15 maç, 14G 1B 0M, 38-12) / 11. (15 maç, 5G 2B 8M, 15-25) | son maç 2026-12-21, son 14 günde 2 maç / son maç 2026-12-20, son 14 günde 1 maç
 
 ## Kadro, hakem ve son 10 maç ortalaması (BSD)
-gelmedi
+3409916 | Gil Vicente eksik: bildirilen yok | Arouca eksik: bildirilen yok | ilk 11 tahmini | hakem Joao Antonio Ferreira Goncalves (79 maç: 5.06 sarı, 26.6 faul, 2.8 gol) | Gil Vicente son 10: kendi kullandığı korner (rakibinki hariç) 3.8, gördüğü sarı 1.6, ürettiği xG 1.1 | Arouca son 10: kendi kullandığı korner (rakibinki hariç) 4.8, gördüğü sarı 2.5, ürettiği xG 1.3
+3409911 | Maritimo eksik: bildirilen yok | Braga eksik: Adrian Leon Barišić (sakat), Gustaf Lagerbielke (sakat), Jonas Wind (sakat), Tomás Marqués (sakat) | ilk 11 tahmini | hakem Miguel Andre Monteiro Fonseca (55 maç: 4.93 sarı, 29.6 faul, 2.62 gol) | Maritimo son 10: kendi kullandığı korner (rakibinki hariç) 5.6, gördüğü sarı 3.5, ürettiği xG 1.3 | Braga son 10: kendi kullandığı korner (rakibinki hariç) 7.8, gördüğü sarı 1.9, ürettiği xG 1.9
 
 ## NBA eksik oyuncular (Realtime Sports)
-Liste saati: 2026-12-28 01:45
-LA Clippers: Baba Miller (F) şüpheli, Foot Soreness, dönüş 2026-12-27; Isaiah Jackson (F) yok, Illness, dönüş 2026-12-29; Brandon Ingram (F) yok, Heel, dönüş 2026-12-29; Darius Garland (G) yok, Ankle Sprain, dönüş 2026-12-29; Bradley Beal (G) yok, Knee Inflammation, dönüş 2026-12-31; Jordan Miller (G) yok, Shoulder Surgery, dönüş 2027-03-02
-Philadelphia: LeBron James (F) yok, Back, dönüş 2026-12-29; Joel Embiid (C) yok, Ankle Sprain, dönüş 2026-12-27; Ariel Hukporti (C) yok, Achilles Surgery, dönüş 2027-10-01
+Liste saati: 2026-12-28 04:42
 
 ## Son maçlar (İ iç saha, D deplasman, sonda lig kısaltması; skor takımın gözünden)
 ### 3409916 Gil Vicente – Arouca
 Korner 6,5 Üst: geçmişi yok maçta tutardı
-MS 2: Gil Vicente 7/20 (evinde 3/10), Arouca 9/20 (deplasmanda 4/12), aralarında 1/4
+İsabetli şut: Nais Djouahra 1+: Gil Vicente 0/0 (evinde 0/0), Arouca 0/0 (deplasmanda 0/0), aralarında 0/0
 Gil Vicente korner (kendi-rakip): 
 Arouca korner (kendi-rakip): 
 Gil Vicente: 12-19 D Alverca 1-0 LP · 12-12 İ Sporting Lizbon 0-4 LP · 12-06 D CF Estrela 0-1 LP · 11-29 İ Estoril-Praia 4-1 LP · 11-22 İ SC Olhanense 3-1 TDP · 11-08 D Santa Clara 2-1 LP · 11-02 İ Vitoria de Guimaraes 0-0 LP · 10-29 D Benfica 1-4 LK · 10-24 İ Porto 0-1 LP · 10-19 D Braga 2-1 LP
 Arouca: 12-19 İ Casa Pia 1-1 LP · 12-11 D Académico de Viseu 1-1 LP · 12-05 D Braga 2-3 LP · 11-28 İ Rio Ave 0-0 LP · 11-21 D CD Mafra 1-2 TDP · 11-06 D Famalicao 0-1 LP · 11-01 İ N. Madeira 1-0 LP · 10-24 D Alverca 1-0 LP · 10-18 D CF Os Belenenses 4-3 TDP · 10-11 İ CF Estrela 1-0 LP
 Aralarında: 05-11 İ FC Arouca 1-3 LP · 12-28 D FC Arouca 2-2 LP · 05-10 İ FC Arouca 1-1 LP · 12-27 D FC Arouca 1-1 LP
 ### 3409911 Maritimo – Braga
-2,5 Üst: Maritimo 14/20 (evinde 7/10), Braga 11/20 (deplasmanda 3/10), aralarında 0/0
 Korner 6,5 Üst: geçmişi yok maçta tutardı
+İY 1,5 Üst: Maritimo 8/20 (evinde 4/10), Braga 5/20 (deplasmanda 1/10), aralarında 0/0
 Maritimo korner (kendi-rakip): 12-12 İ Rio Ave 10-2
 Braga korner (kendi-rakip): 12-17 İ Egnatia 7-4 · 12-14 D Benfica 4-8
 Maritimo: 12-20 D CF Estrela 1-1 LP · 12-16 İ Lusitânia de Lourosa 4-1 TDP · 12-12 İ Rio Ave 1-2 LP · 12-04 D Sporting Lizbon 2-3 LP · 11-27 İ N. Madeira 1-2 LP · 11-21 İ GD Chaves 0-0 TDP · 11-01 İ Santa Clara 0-2 LP · 10-27 D Sporting Lizbon 1-2 LK · 10-23 D Vitoria de Guimaraes 0-5 LP · 10-18 D Alcochetense 2-1 TDP
 Braga: 12-22 İ Académico de Viseu 3-2 LP · 12-17 İ KF Egnatia Rrogozhine 4-2 UAK · 12-14 D Benfica 2-3 LP · 12-10 D Brann 0-1 UAK · 12-05 İ FC Arouca 3-2 LP · 11-30 D Casa Pia 1-1 LP · 11-26 İ Kuopion 4-0 UAK · 11-21 D Vitoria de Guimaraes 2-0 TDP · 11-08 D Rio Ave 1-0 LP · 11-05 D AGF Aarhus 0-0 UAK
 Aralarında: 
 ### 3409910 Porto – N. Madeira
-Dep Korner 2,5 Üst: geçmişi yok maçta tutardı
+İY Korner 5,5 Üst: geçmişi yok maçta tutardı
 Porto korner (kendi-rakip): 12-21 D Famalicao 12-0
 N. Madeira korner (kendi-rakip): 
 Porto: 12-21 D Famalicao 4-3 LP · 12-17 D Uniao de Leiria 2-0 TDP · 12-13 İ CF Estrela 3-2 LP · 12-09 D Liverpool 2-1 UŞL · 12-05 D Santa Clara 2-2 LP · 11-29 İ Sporting Lizbon 2-0 LP · 11-24 D Feyenoord 1-0 UŞL · 11-20 İ Uniao SC Paredes 1-1 TDP · 11-08 D Vitoria de Guimaraes 2-1 LP · 11-04 İ Napoli 4-1 UŞL
 N. Madeira: 12-20 İ Moreirense FC 1-1 LP · 12-13 D Casa Pia 1-0 LP · 12-05 İ Benfica 0-4 LP · 11-27 D Maritimo 2-1 LP · 11-08 İ Académico de Viseu 1-0 LP · 11-01 D FC Arouca 0-1 LP · 10-25 İ Braga 1-0 LP · 10-17 D AD Sanjoanense 0-1 TDP · 10-11 D Rio Ave 2-3 LP · 09-19 İ Famalicao 0-4 LP
 Aralarında: 02-15 D N. Madeira 1-0 LP · 09-13 İ N. Madeira 1-0 LP · 05-17 İ N. Madeira 3-0 LP · 01-03 D N. Madeira 0-2 LP
-### 3412064 LA Clippers – Philadelphia
-MS 2 (Philadelphia kazanır): LA Clippers 16/20 (evinde 7/10), Philadelphia 11/20 (deplasmanda 4/8), aralarında 2/4
-LA Clippers: 12-27 İ Memphis 100-122 NBA · 12-24 İ Golden State 114-109 NBA · 12-22 İ Denver 88-126 NBA · 12-21 İ Indiana 124-132 NBA · 12-19 D Miami 106-117 NBA · 12-17 D Charlotte 86-109 NBA · 12-14 D San Antonio 106-111 NBA · 12-11 İ Houston 113-127 NBA · 12-07 D Minnesota 104-105 NBA · 12-03 İ Minnesota 122-124 NBA
-Philadelphia: 12-26 D LA Lakers 126-104 NBA · 12-24 İ Houston 97-124 NBA · 12-22 D Charlotte 96-107 NBA · 12-18 İ Dallas 111-108 NBA · 12-15 D Orlando 101-133 NBA · 12-13 İ Orlando 100-118 NBA · 12-11 İ Detroit 93-110 NBA · 12-05 D Atlanta 98-107 NBA · 12-03 İ Denver 119-103 NBA · 12-02 İ Memphis 103-97 NBA
-Aralarında: 02-03 İ Philadelphia 113-128 NBA · 11-18 D Philadelphia 108-110 NBA · 11-25 D Philadelphia 125-99 NBA · 11-07 İ Philadelphia 110-98 NBA

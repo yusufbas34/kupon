@@ -1,10 +1,12 @@
 {
  "kapanis": "Son oranı maça en çok 45 dakika kala görülen maç: 0.",
- "zaman": "2026-12-28T02:18+03:00",
- "korner": "20 ligin 10 tanesi hazır. Beklenen: Belçika, Portekiz, Hollanda, İskoçya, Danimarka, Suudi Arabistan, Arjantin, Brezilya, MLS, İsveç.",
- "guc": "Henüz ilk veri gelmedi.",
+ "zaman": "2026-12-28T04:59+03:00",
+ "korner": "20 ligin 13 tanesi hazır. Beklenen: İskoçya, Danimarka, Suudi Arabistan, Arjantin, Brezilya, MLS, İsveç.",
+ "guc": "20 ligin 20 tanesi hazır, son hesap 2026-12-28.",
  "oran": "Geçmiş maçların toplanması henüz başlamadı.",
  "nesine": "Sonucu belli 352 maçın Nesine oranı birikti, hedef 1.000.",
- "kadro": "Bugünün 3 futbol maçının 0 tanesinde kadro bilgisi var.",
- "tamam": []
+ "kadro": "Bugünün 3 futbol maçının 2 tanesinde kadro bilgisi var.",
+ "tamam": [
+  "guc"
+ ]
 }

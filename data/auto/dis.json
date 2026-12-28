@@ -311,6 +311,25 @@
     "n": 19
    }
   },
-  "sportmonks_oran": {}
+  "sportmonks_oran": {},
+  "bsd": {
+   "3409911": {
+    "eksik": {
+     "Maritimo": [],
+     "Braga": [
+      "Adrian Leon Barišić (sakat)",
+      "Gustaf Lagerbielke (sakat)",
+      "Jonas Wind (sakat)",
+      "Tomás Marqués (sakat)"
+     ]
+    }
+   },
+   "3409916": {
+    "eksik": {
+     "Gil Vicente": [],
+     "Arouca": []
+    }
+   }
+  }
  }
 }
