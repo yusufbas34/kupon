@@ -31,7 +31,7 @@ g3409910 | 23:45 Porto – N. Madeira | Portekiz Premier Lig | Dep 0,5 Üst 2,06
   eksik (BSD): Porto: Santiago Giménez (sakat); N. Madeira: Filipe Soares (sakat)
 
 ## Bu sabahki kaynaklar
-Geldi: nesine_skor (2), nesine_bulten (276), iddaa_lab (170), arsiv (1270), iddaa_gecmis (3), football_analytics (3), odds_api (3), sportmonks (511), openligadb (144), sportmonks_oran (0), canli_oneri (22), bsd (3), nba (26)
+Geldi: nesine_skor (0), nesine_bulten (279), iddaa_lab (170), arsiv (1270), iddaa_gecmis (3), football_analytics (3), odds_api (3), sportmonks (511), openligadb (144), sportmonks_oran (0), canli_oneri (22), bsd (3), nba (26)
 Gelmedi: clubelo (URLError)
 Yoklanan açık kaynaklar: OpenLigaDB yanıt verdi, TheSportsDB yanıt verdi. Tüm liste ve nedenleri: data/kaynak_listesi.json
 
@@ -64,6 +64,7 @@ Birleşik istatistiği olan maç: 3/3
 3409916 | Gil Vicente – Arouca | tablo (18 takım): 5. (15 maç, 7G 3B 5M, 15-14) / 7. (15 maç, 6G 5B 4M, 17-13) | son maç 2026-12-19, son 14 günde 1 maç / son maç 2026-12-19, son 14 günde 1 maç
 3409911 | Maritimo – Braga | tablo (18 takım): 17. (14 maç, 2G 3B 9M, 14-29) / 6. (15 maç, 7G 3B 5M, 22-19) | son maç 2026-12-20, son 14 günde 2 maç / son maç 2026-12-22, son 14 günde 3 maç
 3409910 | Porto – N. Madeira | tablo (18 takım): 1. (15 maç, 14G 1B 0M, 38-12) / 11. (15 maç, 5G 2B 8M, 15-25) | son maç 2026-12-21, son 14 günde 2 maç / son maç 2026-12-20, son 14 günde 1 maç
+3414583 | Phoenix – Golden State | tablo (30 takım): 18. (15-16) / 16. (16-16) | son maç 2026-12-27, son 14 günde 7 maç / son maç 2026-12-26, son 14 günde 7 maç
 
 ## Kadro, hakem ve son 10 maç ortalaması (BSD)
 3409916 | Gil Vicente eksik: bildirilen yok | Arouca eksik: bildirilen yok | ilk 11 tahmini | hakem Joao Antonio Ferreira Goncalves (79 maç: 5.06 sarı, 26.6 faul, 2.8 gol) | Gil Vicente son 10: kendi kullandığı korner (rakibinki hariç) 3.8, gördüğü sarı 1.6, ürettiği xG 1.1 | Arouca son 10: kendi kullandığı korner (rakibinki hariç) 4.8, gördüğü sarı 2.5, ürettiği xG 1.3
@@ -71,7 +72,9 @@ Birleşik istatistiği olan maç: 3/3
 3409910 | Porto eksik: Santiago Giménez (sakat) | N. Madeira eksik: Filipe Soares (sakat) | ilk 11 tahmini | hakem Joao Pedro Pinheiro (118 maç: 4.4 sarı, 25.9 faul, 3.01 gol) | Porto son 10: kendi kullandığı korner (rakibinki hariç) 6.2, gördüğü sarı 3.4, ürettiği xG 2.0 | N. Madeira son 10: kendi kullandığı korner (rakibinki hariç) 4.6, gördüğü sarı 2.7, ürettiği xG 0.8
 
 ## NBA eksik oyuncular (Realtime Sports)
-Liste saati: 2026-12-28 04:42
+Liste saati: 2026-12-28 14:30
+Phoenix: Dillon Brooks (F) yok, Knee Strain, dönüş 2026-12-30; Koa Peat (F) yok, Ankle, dönüş 2026-12-30; Mark Williams (C) yok, Shoulder Surgery, dönüş 2027-02-03
+Golden State: Draymond Green (F) yok, Rest, dönüş 2026-12-30; De'Anthony Melton (G) yok, Knee Soreness, dönüş 2026-12-30; Al Horford (C) yok, Rest, dönüş 2026-12-30; Stephen Curry (G) yok, Knee, dönüş 2026-12-30; Moses Moody (G) yok, Knee Surgery, dönüş 2027-01-15; Jimmy Butler III (F) yok, Knee Surgery, dönüş 2027-01-15; Kristaps Porzingis (C) yok, Illness, dönüş 2027-01-02
 
 ## Son maçlar (İ iç saha, D deplasman, sonda lig kısaltması; skor takımın gözünden)
 ### 3409916 Gil Vicente – Arouca
@@ -95,6 +98,12 @@ Aralarında:
 ### 3409910 Porto – N. Madeira
 Dep 0,5 Üst: Porto 14/20 (evinde 6/9), N. Madeira 12/20 (deplasmanda 4/9), aralarında 1/4
 KG Var: Porto 12/20 (evinde 4/9), N. Madeira 7/20 (deplasmanda 3/9), aralarında 0/4
+MS 1: Porto 15/20 (evinde 6/9), N. Madeira 11/20 (deplasmanda 6/9), aralarında 3/4
 Porto: 12-21 D Famalicao 4-3 LP · 12-17 D Uniao de Leiria 2-0 TDP · 12-13 İ CF Estrela 3-2 LP · 12-09 D Liverpool 2-1 UŞL · 12-05 D Santa Clara 2-2 LP · 11-29 İ Sporting Lizbon 2-0 LP · 11-24 D Feyenoord 1-0 UŞL · 11-20 İ Uniao SC Paredes 1-1 TDP · 11-08 D Vitoria de Guimaraes 2-1 LP · 11-04 İ Napoli 4-1 UŞL
 N. Madeira: 12-20 İ Moreirense FC 1-1 LP · 12-13 D Casa Pia 1-0 LP · 12-05 İ Benfica 0-4 LP · 11-27 D Maritimo 2-1 LP · 11-08 İ Académico de Viseu 1-0 LP · 11-01 D FC Arouca 0-1 LP · 10-25 İ Braga 1-0 LP · 10-17 D AD Sanjoanense 0-1 TDP · 10-11 D Rio Ave 2-3 LP · 09-19 İ Famalicao 0-4 LP
 Aralarında: 02-15 D N. Madeira 1-0 LP · 09-13 İ N. Madeira 1-0 LP · 05-17 İ N. Madeira 3-0 LP · 01-03 D N. Madeira 0-2 LP
+### 3414583 Phoenix – Golden State
+MS 1 (Phoenix kazanır): Phoenix 10/20 (evinde 2/8), Golden State 13/20 (deplasmanda 10/13), aralarında 3/6
+Phoenix: 12-27 D Dallas 109-117 NBA · 12-24 İ Indiana 82-111 NBA · 12-22 D Minnesota 119-113 NBA · 12-21 D Memphis 105-96 NBA · 12-19 D Milwaukee 119-113 NBA · 12-17 D Detroit 120-108 NBA · 12-15 İ Atlanta 124-106 NBA · 12-13 İ Minnesota 119-131 NBA · 12-11 İ Oklahoma 104-123 NBA · 12-06 D Houston 110-121 NBA
+Golden State: 12-26 İ Denver 108-116 NBA · 12-24 D LA Clippers 109-114 NBA · 12-23 İ Dallas 118-128 NBA · 12-21 D Milwaukee 116-101 NBA · 12-19 D Toronto 112-115 NBA · 12-17 D Indiana 106-129 NBA · 12-15 D Memphis 129-135 NBA · 12-13 D Cleveland 116-106 NBA · 12-11 İ Denver 142-117 NBA · 12-08 D New Orleans 120-119 NBA
+Aralarında: 11-03 D Golden State 113-116 NBA · 10-25 İ Golden State 131-122 NBA · 04-18 İ Golden State 111-96 NBA · 02-06 İ Golden State 97-101 NBA · 12-21 D Golden State 116-119 NBA

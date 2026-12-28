@@ -1,6 +1,6 @@
 {
- "deneme": "2026-12-28T04:42+03:00",
- "zaman": "2026-12-28T04:42+03:00",
+ "deneme": "2026-12-28T14:30+03:00",
+ "zaman": "2026-12-28T14:30+03:00",
  "takim": {
   "Atlanta Hawks": [
    [
@@ -230,11 +230,32 @@
   ],
   "Golden State Warriors": [
    [
+    "Draymond Green",
+    "F",
+    "yok",
+    "Rest",
+    "2026-12-30"
+   ],
+   [
     "De'Anthony Melton",
     "G",
     "yok",
     "Knee Soreness",
-    "2026-12-28"
+    "2026-12-30"
+   ],
+   [
+    "Al Horford",
+    "C",
+    "yok",
+    "Rest",
+    "2026-12-30"
+   ],
+   [
+    "Stephen Curry",
+    "G",
+    "yok",
+    "Knee",
+    "2026-12-30"
    ],
    [
     "Moses Moody",
@@ -389,7 +410,7 @@
     "C",
     "şüpheli",
     "Toe Sprain",
-    "2026-12-27"
+    "2026-12-28"
    ],
    [
     "Ty Jerome",
@@ -444,6 +465,13 @@
    ]
   ],
   "Minnesota Timberwolves": [
+   [
+    "Jonathan Kuminga",
+    "F",
+    "şüpheli",
+    "Shoulder",
+    "2026-12-28"
+   ],
    [
     "Terrence Shannon Jr.",
     "G",
@@ -660,6 +688,13 @@
   ],
   "Portland Trail Blazers": [
    [
+    "Donovan Clingan",
+    "C",
+    "şüpheli",
+    "Ankle",
+    "2026-12-29"
+   ],
+   [
     "Robert Williams III",
     "C",
     "yok",
@@ -731,7 +766,7 @@
     "F",
     "şüpheli",
     "Lower Leg",
-    "2026-12-27"
+    "2026-12-29"
    ],
    [
     "Jayden Quaintance",
@@ -853,5 +888,70 @@
    ]
   ]
  },
- "ok": true
+ "ok": true,
+ "gece": [
+  {
+   "c": 3414584,
+   "t": "2026-12-29T03:30+03:00",
+   "h": "Toronto",
+   "a": "New Orleans",
+   "eh": [
+    "Trayce Jackson-Davis",
+    "Scottie Barnes",
+    "Kawhi Leonard"
+   ],
+   "ea": []
+  },
+  {
+   "c": 3414585,
+   "t": "2026-12-29T04:00+03:00",
+   "h": "Boston",
+   "a": "Cleveland",
+   "eh": [],
+   "ea": [
+    "Jaylon Tyson",
+    "Nae'Qwan Tomlin"
+   ]
+  },
+  {
+   "c": 3414583,
+   "t": "2026-12-29T05:00+03:00",
+   "h": "Phoenix",
+   "a": "Golden State",
+   "eh": [
+    "Dillon Brooks",
+    "Koa Peat",
+    "Mark Williams"
+   ],
+   "ea": [
+    "Draymond Green",
+    "De'Anthony Melton",
+    "Al Horford",
+    "Stephen Curry",
+    "Moses Moody",
+    "Jimmy Butler III",
+    "Kristaps Porzingis"
+   ]
+  },
+  {
+   "c": 3414582,
+   "t": "2026-12-29T06:30+03:00",
+   "h": "Denver",
+   "a": "Minnesota",
+   "eh": [
+    "Rui Hachimura",
+    "Spencer Jones",
+    "Trevon Brazile",
+    "DeMar DeRozan"
+   ],
+   "ea": [
+    "Terrence Shannon Jr.",
+    "Bones Hyland",
+    "Donte DiVincenzo",
+    "Jaylen Clark",
+    "Joan Beringer",
+    "Anthony Edwards"
+   ]
+  }
+ ]
 }
