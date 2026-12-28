@@ -1,4 +1,4 @@
-# 2026-12-28 taslak · oranlar 28 Ara 04.59 (Nesine)
+# 2026-12-28 taslak · oranlar 28 Ara 05.39 (Nesine)
 Seçili liglerde 3 futbol maçı var (bültende 75); 2 aday; güven yüzünden 1, MBS yüzünden 0 maç elendi.
 En güvenilir kupon %54,0; art arda 5 basamak ≈ %4,6. Şu türlerde 2 kupon çıkmadı, uyan maç az: 1,5 Üst, Korner, Maç Sonucu. Ek hata kontrolü: Maçta 1,5 Üst; 0 aday geçti.
 
@@ -11,19 +11,19 @@ En güvenilir kupon %54,0; art arda 5 basamak ≈ %4,6. Şu türlerde 2 kupon ç
   eksik (BSD): Maritimo: bildirilen eksik yok; Braga: Adrian Leon Barišić (sakat), Gustaf Lagerbielke (sakat), Jonas Wind (sakat), Tomás Marqués (sakat)
   oran hareketi: Ev 1,5 Üst 3,62→3,24, MS 1 4,58→4,25, Korner 10,5 Üst 2,95→2,74, Korner 9,5 Üst 2,20→2,06
 
-## Genel Kupon · oran 9,06 · güven %6.2 · risk: pas (başa baş için güven %11,0 gerekir)
-g3409911 | 21:00 Maritimo – Braga | Portekiz Premier Lig | İY 1,5 Üst 2,36 | piyasa 35.3 model 36.9 geçmiş 32.8 · Football Analytics 42.6 · Avrupa piyasası 33.7 → %36 (başa baş %42,4) | alt: MS 1 4,25 (%19); 2,5 Üst 1,61 (%53); KG Var 1,60 (%53); 3,5 Üst 2,73 (%31); Ev Korner 3,5 Üst 1,71 (%46); Korner 8,5 Üst 1,60 (%49); Korner 9,5 Üst 2,06 (%38); Şut: Vitor Carvalho 2+ 1,91 (%44); Şut: Rafael Fernandes 1+ 1,89 (%44); Şut: Igor Juliao 1+ 1,89 (%44); İsabetli şut: Ricardo Horta 2+ 1,95 (%43); Şut: Denis Huseinbasic 3+ 1,84 (%46); Şut: Vladan Danilovic 1+ 1,82 (%46); Şut: Nilton 1+ 1,82 (%46); Şut: Tomas Tavares 1+ 1,82 (%46); Şut: Maxime Dominguez 2+ 2,00 (%42); Şut: Fran Navarro 4+ 1,79 (%47); İsabetli şut: Fran Navarro 2+ 1,74 (%48); İsabetli şut: Raphael Guzzo 1+ 1,71 (%49); İsabetli şut: Joao Moutinho 1+ 1,71 (%49); Şut: Gabor Szalai 1+ 1,70 (%50)
-  birleşik: gol 2,6 (1,5Ü %74, 2,5Ü %49, 3,5Ü %27) | korner 8,8 (7,5Ü %63, 8,5Ü %51, 9,5Ü %39, 10,5Ü %28)
-  eksik (BSD): Maritimo: bildirilen eksik yok; Braga: Adrian Leon Barišić (sakat), Gustaf Lagerbielke (sakat), Jonas Wind (sakat), Tomás Marqués (sakat)
-  oran hareketi: Ev 1,5 Üst 3,62→3,24, MS 1 4,58→4,25, Korner 10,5 Üst 2,95→2,74, Korner 9,5 Üst 2,20→2,06
+## Genel Kupon · oran 16,81 · güven %3.3 · risk: pas (başa baş için güven %5,9 gerekir)
 g3409916 | 21:45 Gil Vicente – Arouca | Portekiz Premier Lig | İsabetli şut: Nais Djouahra 1+ 1,92 | piyasa 44.3 model - geçmiş - → %44 (başa baş %52,1) | alt: MS 2 3,10 (%26); MS 1 1,86 (%43); 2,5 Üst 1,84 (%44); KG Var 1,65 (%49); Dep 1,5 Üst 2,89 (%27); Ev Korner 5,5 Üst 1,87 (%42); İY Korner 4,5 Üst 1,85 (%42); Dep Korner 3,5 Üst 1,56 (%49); Şut: Barbero 3+ 1,89 (%44); İsabetli şut: Mateo Flores 1+ 1,92 (%44); İsabetli şut: Pablo Gozalbez 1+ 1,92 (%44); İsabetli şut: Agustín Moreira 1+ 1,92 (%44); İsabetli şut: Diogo Prioste 1+ 1,92 (%44); İsabetli şut: Alfonso Trezza 1+ 1,92 (%44); Şut: Dylan Nandin 4+ 1,95 (%43); Şut: Jose Fontán 1+ 1,83 (%46); Şut: Diogo Monteiro 1+ 1,83 (%46); Şut: Leo Shahar 1+ 1,83 (%46); Şut: Walace Franca 3+ 1,81 (%46); Şut: Mateo Flores 2+ 1,79 (%47); Şut: Pablo Gozalbez 2+ 1,79 (%47)
   birleşik: gol 2,5 (1,5Ü %72, 2,5Ü %46, 3,5Ü %25) | korner 9,0 (7,5Ü %65, 8,5Ü %53, 9,5Ü %41, 10,5Ü %30)
   eksik (BSD): Gil Vicente: bildirilen eksik yok; Arouca: bildirilen eksik yok
-g3409910 | 23:45 Porto – N. Madeira | Portekiz Premier Lig | İY Korner 5,5 Üst 2,00 | piyasa 40.3 model - geçmiş - → %39 (başa baş %50,0) | alt: Dep 0,5 Üst 2,06 (%39); KG Var 2,15 (%37); İY 1,5 Üst 1,66 (%41); Dep Korner 2,5 Üst 1,71 (%46); Korner 10,5 Üst 1,62 (%48); Korner 11,5 Üst 2,03 (%38)
-  birleşik: gol 2,6 (1,5Ü %74, 2,5Ü %49, 3,5Ü %27)
+g3409911 | 21:00 Maritimo – Braga | Portekiz Premier Lig | MS 1 4,25 | piyasa 19.6 model 20.3 geçmiş 22.2 · Football Analytics 17.3 · Avrupa piyasası 19.3 → %19 (başa baş %23,5) | alt: 2,5 Üst 1,61 (%53); İY 1,5 Üst 2,36 (%36); KG Var 1,60 (%53); Ev Korner 3,5 Üst 1,71 (%46); Korner 8,5 Üst 1,60 (%49); Korner 9,5 Üst 2,06 (%38); Şut: Vitor Carvalho 2+ 1,91 (%44); Şut: Rafael Fernandes 1+ 1,89 (%44); Şut: Igor Juliao 1+ 1,89 (%44); İsabetli şut: Ricardo Horta 2+ 1,95 (%43); Şut: Denis Huseinbasic 3+ 1,84 (%46); Şut: Vladan Danilovic 1+ 1,82 (%46); Şut: Nilton 1+ 1,82 (%46); Şut: Tomas Tavares 1+ 1,82 (%46); Şut: Maxime Dominguez 2+ 2,00 (%42); Şut: Fran Navarro 4+ 1,79 (%47); İsabetli şut: Fran Navarro 2+ 1,74 (%48); İsabetli şut: Raphael Guzzo 1+ 1,71 (%49); İsabetli şut: Joao Moutinho 1+ 1,71 (%49); Şut: Gabor Szalai 1+ 1,70 (%50)
+  birleşik: gol 2,6 (1,5Ü %74, 2,5Ü %49, 3,5Ü %27) | korner 8,8 (7,5Ü %63, 8,5Ü %51, 9,5Ü %39, 10,5Ü %28)
+  eksik (BSD): Maritimo: bildirilen eksik yok; Braga: Adrian Leon Barišić (sakat), Gustaf Lagerbielke (sakat), Jonas Wind (sakat), Tomás Marqués (sakat)
+  oran hareketi: Ev 1,5 Üst 3,62→3,24, MS 1 4,58→4,25, Korner 10,5 Üst 2,95→2,74, Korner 9,5 Üst 2,20→2,06
+g3409910 | 23:45 Porto – N. Madeira | Portekiz Premier Lig | Dep 0,5 Üst 2,06 | piyasa 40.5 model - geçmiş 56.4 → %39 (başa baş %48,5) | alt: KG Var 2,15 (%37); İY 1,5 Üst 1,66 (%41); 3,5 Üst 1,67 (%37); Dep Korner 2,5 Üst 1,71 (%46); İY Korner 5,5 Üst 2,00 (%35); Korner 10,5 Üst 1,62 (%43)
+  birleşik: gol 2,6 (1,5Ü %74, 2,5Ü %49, 3,5Ü %27) | korner 9,7 (7,5Ü %72, 8,5Ü %61, 9,5Ü %49, 10,5Ü %38)
 
 ## Bu sabahki kaynaklar
-Geldi: nesine_skor (0), nesine_bulten (109), iddaa_lab (170), arsiv (1266), iddaa_gecmis (3), football_analytics (2), odds_api (13), sportmonks (511), openligadb (144), sportmonks_oran (0), canli_oneri (22), bsd (2), nba (26)
+Geldi: nesine_skor (1), nesine_bulten (107), iddaa_lab (170), arsiv (1267), iddaa_gecmis (3), football_analytics (2), odds_api (13), sportmonks (511), openligadb (144), sportmonks_oran (0), canli_oneri (22), bsd (2), nba (26)
 Gelmedi: clubelo (URLError)
 Yoklanan açık kaynaklar: OpenLigaDB yanıt verdi, TheSportsDB yanıt verdi. Tüm liste ve nedenleri: data/kaynak_listesi.json
 
@@ -32,7 +32,7 @@ Yoklanan açık kaynaklar: OpenLigaDB yanıt verdi, TheSportsDB yanıt verdi. T�
 Seçimler: beklenen %67,5, gerçekte %95 aralık %46–%81
 Taslak karnesi: ajanların çıkardığı seçimler 2/2 (beklenen 1,5), koydukları 0/0 (beklenen 0,0), ortak olanlar 5/6 (beklenen 4,7) → karar erken, 20 çıkarılmış seçim gerekir
 Piyasa mı model mi (16 seçim, log kaybı düşük iyi): piyasa 0,604, model 0,630 → fark henüz şanstan ayırt edilemiyor
-Pay ayıklama (352 maç): oransal 0,7785, üs 0,7789, shin 0,7768 · üs daha iyi değil · shin için karar erken
+Pay ayıklama (353 maç): oransal 0,7777, üs 0,7777, shin 0,7758 · üs daha iyi değil · shin için karar erken
 Kuponlar: Futbol 6/10 (beklenen 5,9, 1 birimlik oyunda 10 → 7,2) · Basket 1/2 (beklenen 1,4, 1 birimlik oyunda 2 → 1,1) · Genel 0/2 (beklenen 0,1, 1 birimlik oyunda 2 → 0,0)
 Son 7 gün: Futbol 6/10 (beklenen 5,9, 1 birimlik oyunda 10 → 7,2) · Basket 1/2 (beklenen 1,4, 1 birimlik oyunda 2 → 1,1) · Genel 0/2 (beklenen 0,1, 1 birimlik oyunda 2 → 0,0)
 Seçim türü: Alt 1/1 (beklenen 0,7, 1 birimlik oyunda 1 → 1,1) · Çifte şans 5/7 (beklenen 5,2, 1 birimlik oyunda 7 → 5,3) · Üst 5/8 (beklenen 5,3, 1 birimlik oyunda 8 → 6,2) · Korner 6/8 (beklenen 5,7, 1 birimlik oyunda 8 → 6,7) · Maç sonucu 0/2 (beklenen 0,6, 1 birimlik oyunda 2 → 0,0)
@@ -75,16 +75,14 @@ Arouca: 12-19 İ Casa Pia 1-1 LP · 12-11 D Académico de Viseu 1-1 LP · 12-05 
 Aralarında: 05-11 İ FC Arouca 1-3 LP · 12-28 D FC Arouca 2-2 LP · 05-10 İ FC Arouca 1-1 LP · 12-27 D FC Arouca 1-1 LP
 ### 3409911 Maritimo – Braga
 Korner 6,5 Üst: geçmişi yok maçta tutardı
-İY 1,5 Üst: Maritimo 8/20 (evinde 4/10), Braga 5/20 (deplasmanda 1/10), aralarında 0/0
+MS 1: Maritimo 4/20 (evinde 2/10), Braga 7/20 (deplasmanda 5/10), aralarında 0/0
 Maritimo korner (kendi-rakip): 12-12 İ Rio Ave 10-2
 Braga korner (kendi-rakip): 12-17 İ Egnatia 7-4 · 12-14 D Benfica 4-8
 Maritimo: 12-20 D CF Estrela 1-1 LP · 12-16 İ Lusitânia de Lourosa 4-1 TDP · 12-12 İ Rio Ave 1-2 LP · 12-04 D Sporting Lizbon 2-3 LP · 11-27 İ N. Madeira 1-2 LP · 11-21 İ GD Chaves 0-0 TDP · 11-01 İ Santa Clara 0-2 LP · 10-27 D Sporting Lizbon 1-2 LK · 10-23 D Vitoria de Guimaraes 0-5 LP · 10-18 D Alcochetense 2-1 TDP
 Braga: 12-22 İ Académico de Viseu 3-2 LP · 12-17 İ KF Egnatia Rrogozhine 4-2 UAK · 12-14 D Benfica 2-3 LP · 12-10 D Brann 0-1 UAK · 12-05 İ FC Arouca 3-2 LP · 11-30 D Casa Pia 1-1 LP · 11-26 İ Kuopion 4-0 UAK · 11-21 D Vitoria de Guimaraes 2-0 TDP · 11-08 D Rio Ave 1-0 LP · 11-05 D AGF Aarhus 0-0 UAK
 Aralarında: 
 ### 3409910 Porto – N. Madeira
-İY Korner 5,5 Üst: geçmişi yok maçta tutardı
-Porto korner (kendi-rakip): 12-21 D Famalicao 12-0
-N. Madeira korner (kendi-rakip): 
+Dep 0,5 Üst: Porto 14/20 (evinde 6/9), N. Madeira 12/20 (deplasmanda 4/9), aralarında 1/4
 Porto: 12-21 D Famalicao 4-3 LP · 12-17 D Uniao de Leiria 2-0 TDP · 12-13 İ CF Estrela 3-2 LP · 12-09 D Liverpool 2-1 UŞL · 12-05 D Santa Clara 2-2 LP · 11-29 İ Sporting Lizbon 2-0 LP · 11-24 D Feyenoord 1-0 UŞL · 11-20 İ Uniao SC Paredes 1-1 TDP · 11-08 D Vitoria de Guimaraes 2-1 LP · 11-04 İ Napoli 4-1 UŞL
 N. Madeira: 12-20 İ Moreirense FC 1-1 LP · 12-13 D Casa Pia 1-0 LP · 12-05 İ Benfica 0-4 LP · 11-27 D Maritimo 2-1 LP · 11-08 İ Académico de Viseu 1-0 LP · 11-01 D FC Arouca 0-1 LP · 10-25 İ Braga 1-0 LP · 10-17 D AD Sanjoanense 0-1 TDP · 10-11 D Rio Ave 2-3 LP · 09-19 İ Famalicao 0-4 LP
 Aralarında: 02-15 D N. Madeira 1-0 LP · 09-13 İ N. Madeira 1-0 LP · 05-17 İ N. Madeira 3-0 LP · 01-03 D N. Madeira 0-2 LP
