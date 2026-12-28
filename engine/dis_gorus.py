@@ -31,6 +31,7 @@ EK = {"fc", "sc", "afc", "cf", "ac", "fk", "as", "sk", "bk", "cp", "if", "de", "
 GENEL = {"united", "city", "town", "rovers", "wanderers", "athletic", "county", "albion", "real", "sporting", "hotspur", "deportivo"}
 def parca(ad):
     s = unicodedata.normalize("NFKD", ad.replace("ı", "i").replace("ø", "o").replace("Ø", "O").replace("ß", "ss")).encode("ascii", "ignore").decode().lower()
+    if s.strip() == "n. madeira": s = "nacional"      # Nesine kısaltması: CD Nacional (Madeira)
     T = [KISA.get(w, w) for w in re.findall(r"[a-z0-9]+", s)]
     return tuple(w for w in T if w not in EK) or tuple(T)
 def puan(a, b):
