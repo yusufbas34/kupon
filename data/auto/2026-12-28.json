@@ -1,7 +1,16 @@
 {
  "date": "2026-12-28",
  "puan": {},
- "disOran": {},
+ "disOran": {
+  "3409916|MS 1": [
+   "2,05",
+   null
+  ],
+  "3409910|KG Var": [
+   null,
+   "2,36"
+  ]
+ },
  "oddsAt": "28 Ara 05.41 (Nesine)",
  "note": "En güvenilir kupon %54,0; art arda 5 basamak ≈ %4,6. Şu türlerde 2 kupon çıkmadı, uyan maç az: 1,5 Üst, Korner, Maç Sonucu. Ek hata kontrolü: Maçta 1,5 Üst; 0 aday geçti.",
  "coupons": [
@@ -1974,7 +1983,7 @@
     "Football Analytics"
    ],
    "bek": [
-    1.41,
+    1.4,
     0.97
    ],
    "t": "21:45",
