@@ -699,6 +699,27 @@
    "pr": 19,
    "res": "lost",
    "score": "İY 0-0, MS 0-2"
+  },
+  "3409916|Korner 6,5 Üst": {
+   "m": "Gil Vicente – Arouca",
+   "p": "Korner 6,5 Üst",
+   "pr": 75,
+   "res": "won",
+   "score": "İY 1-1, MS 1-1, İY korner 3-2"
+  },
+  "3409916|MS 1": {
+   "m": "Gil Vicente – Arouca",
+   "p": "MS 1",
+   "pr": 43,
+   "res": "lost",
+   "score": "İY 1-1, MS 1-1"
+  },
+  "3409916|İsabetli şut: Nais Djouahra 1+": {
+   "m": "Gil Vicente – Arouca",
+   "p": "İsabetli şut: Nais Djouahra 1+",
+   "pr": 44,
+   "res": "elle",
+   "score": "İY 1-1, MS 1-1"
   }
  }
 }
