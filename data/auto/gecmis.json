@@ -1,102 +1,102 @@
 {
- "gun": "2026-12-28",
+ "gun": "2026-12-29",
  "mac": {
-  "3409911": [
+  "3414403": [
    [
-    "2026-05-09",
-    "Penafiel",
-    "Maritimo",
-    0,
+    "2025-11-29",
+    "Wrexham",
+    "Blackburn R.",
     0,
     1,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-01-01",
+    "Blackburn R.",
+    "Wrexham",
+    0,
+    2,
+    0,
+    2,
+    ""
+   ],
+   [
+    "2026-09-01",
+    "Lincoln City",
+    "Blackburn R.",
+    0,
+    0,
+    0,
     0,
     ""
    ],
    [
-    "2026-05-15",
-    "Maritimo",
-    "GD Chaves",
+    "2026-09-02",
+    "Millwall",
+    "Wrexham",
     0,
-    2,
     1,
+    0,
     3,
     ""
    ],
    [
-    "2026-08-08",
-    "Maritimo",
-    "Casa Pia",
-    0,
-    0,
-    1,
-    0,
-    ""
-   ],
-   [
-    "2026-08-16",
-    "Famalicao",
-    "Maritimo",
-    1,
-    1,
-    1,
+    "2026-09-05",
+    "Preston",
+    "Blackburn R.",
     2,
-    ""
-   ],
-   [
-    "2026-08-22",
-    "Maritimo",
-    "Académico de Viseu",
     0,
-    2,
-    2,
-    2,
-    ""
-   ],
-   [
-    "2026-08-29",
-    "FC Arouca",
-    "Maritimo",
-    1,
-    1,
     2,
     1,
     ""
    ],
    [
     "2026-09-05",
-    "Maritimo",
-    "Benfica",
+    "Swansea City",
+    "Wrexham",
     0,
-    1,
     0,
-    3,
+    0,
+    0,
     ""
    ],
    [
-    "2026-09-10",
-    "CF Estrela",
-    "Braga",
-    1,
+    "2026-09-08",
+    "Blackburn R.",
+    "Sheffield United",
     1,
     2,
     1,
+    2,
     ""
    ],
    [
-    "2026-09-14",
-    "Braga",
-    "Estoril-Praia",
-    0,
+    "2026-09-08",
+    "Wrexham",
+    "Burnley",
     0,
     1,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-09-11",
+    "West Ham",
+    "Wrexham",
+    2,
+    0,
+    6,
     0,
     ""
    ],
    [
-    "2026-09-14",
-    "Moreirense FC",
-    "Maritimo",
-    2,
+    "2026-09-12",
+    "Blackburn R.",
+    "Millwall",
+    1,
     0,
     3,
     1,
@@ -104,98 +104,1726 @@
    ],
    [
     "2026-09-19",
-    "Gil Vicente",
-    "Maritimo",
-    1,
-    0,
+    "Portsmouth",
+    "Blackburn R.",
     1,
     1,
+    2,
+    2,
     ""
    ],
    [
-    "2026-09-20",
-    "Santa Clara",
-    "Braga",
-    0,
-    0,
-    0,
-    0,
-    ""
-   ],
-   [
-    "2026-10-09",
-    "Braga",
-    "Sporting Lizbon",
+    "2026-09-19",
+    "Wrexham",
+    "Southampton",
     1,
     0,
+    2,
     1,
-    3,
     ""
    ],
    [
     "2026-10-10",
-    "Maritimo",
-    "Porto",
+    "Blackburn R.",
+    "Cardiff City",
+    2,
+    0,
+    2,
     1,
+    ""
+   ],
+   [
+    "2026-10-10",
+    "Derby County",
+    "Wrexham",
+    1,
+    0,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-10-13",
+    "Bristol City",
+    "Blackburn R.",
+    0,
+    1,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-10-13",
+    "Wrexham",
+    "West Bromwich",
+    0,
+    0,
+    1,
+    2,
+    ""
+   ],
+   [
+    "2026-10-17",
+    "West Bromwich",
+    "Blackburn R.",
+    1,
+    2,
+    3,
+    2,
+    ""
+   ],
+   [
+    "2026-10-17",
+    "Wrexham",
+    "Preston",
+    2,
+    1,
+    4,
+    1,
+    ""
+   ],
+   [
+    "2026-10-24",
+    "Blackburn R.",
+    "Wrexham",
+    1,
+    0,
+    2,
+    0,
+    ""
+   ],
+   [
+    "2026-10-30",
+    "Sheffield United",
+    "Wrexham",
+    1,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-10-31",
+    "Swansea City",
+    "Blackburn R.",
+    3,
+    0,
+    4,
+    0,
+    ""
+   ],
+   [
+    "2026-11-03",
+    "Blackburn R.",
+    "Stoke City",
+    0,
     1,
     1,
     2,
     ""
    ],
    [
-    "2026-10-15",
-    "Kopenhag",
-    "Braga",
+    "2026-11-04",
+    "Wrexham",
+    "Middlesbrough",
     0,
+    0,
+    2,
+    0,
+    ""
+   ],
+   [
+    "2026-11-07",
+    "Blackburn R.",
+    "West Ham",
+    0,
+    0,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-11-07",
+    "Wrexham",
+    "Wolverhampton",
+    1,
+    1,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-11-21",
+    "Lincoln City",
+    "Wrexham",
+    0,
+    0,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-11-22",
+    "Burnley",
+    "Blackburn R.",
+    1,
+    1,
+    2,
+    2,
+    ""
+   ],
+   [
+    "2026-11-24",
+    "Bristol City",
+    "Wrexham",
+    0,
+    1,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-11-25",
+    "Watford",
+    "Blackburn R.",
+    0,
+    0,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-11-28",
+    "Blackburn R.",
+    "Charlton",
+    0,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-11-28",
+    "Wrexham",
+    "Portsmouth",
+    1,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-12-05",
+    "Bolton",
+    "Blackburn R.",
+    3,
+    0,
+    3,
+    1,
+    ""
+   ],
+   [
+    "2026-12-05",
+    "Norwich City",
+    "Wrexham",
+    0,
+    0,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-12-08",
+    "Blackburn R.",
+    "Norwich City",
+    0,
+    1,
+    2,
+    2,
+    ""
+   ],
+   [
+    "2026-12-08",
+    "Wrexham",
+    "Charlton",
+    0,
+    0,
+    2,
+    0,
+    ""
+   ],
+   [
+    "2026-12-11",
+    "Bolton",
+    "Wrexham",
+    1,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-12-12",
+    "Blackburn R.",
+    "Derby County",
+    0,
+    0,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-12-19",
+    "Southampton",
+    "Blackburn R.",
+    1,
+    1,
+    3,
+    2,
+    ""
+   ],
+   [
+    "2026-12-19",
+    "Wrexham",
+    "Queens Park Rangers",
+    0,
+    0,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-12-26",
+    "Blackburn R.",
+    "Birmingham",
+    0,
+    1,
+    0,
+    2,
+    ""
+   ],
+   [
+    "2026-12-26",
+    "Stoke City",
+    "Wrexham",
+    0,
+    2,
+    1,
+    2,
+    ""
+   ]
+  ],
+  "3414406": [
+   [
+    "2026-09-01",
+    "Sheffield United",
+    "Bolton",
+    1,
+    1,
+    3,
+    2,
+    ""
+   ],
+   [
+    "2026-09-05",
+    "Millwall",
+    "Bolton",
+    1,
+    0,
+    4,
+    0,
+    ""
+   ],
+   [
+    "2026-09-05",
+    "Queens Park Rangers",
+    "Middlesbrough",
+    0,
+    1,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-09-08",
+    "Bolton",
+    "West Ham",
+    2,
+    2,
+    2,
+    3,
+    ""
+   ],
+   [
+    "2026-09-08",
+    "Crystal Palace",
+    "Middlesbrough",
+    1,
     0,
     3,
     0,
     ""
    ],
    [
-    "2026-10-18",
-    "Alcochetense",
-    "Maritimo",
+    "2026-09-12",
+    "Bolton",
+    "Cardiff City",
     0,
     0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-09-12",
+    "Middlesbrough",
+    "Norwich City",
+    3,
+    1,
+    4,
+    3,
+    ""
+   ],
+   [
+    "2026-09-15",
+    "Middlesbrough",
+    "Millwall",
+    0,
+    2,
+    2,
+    2,
+    ""
+   ],
+   [
+    "2026-09-19",
+    "Birmingham",
+    "Middlesbrough",
+    0,
+    1,
+    2,
+    2,
+    ""
+   ],
+   [
+    "2026-09-20",
+    "Norwich City",
+    "Bolton",
+    2,
+    2,
+    3,
+    4,
+    ""
+   ],
+   [
+    "2026-10-10",
+    "Bolton",
+    "Stoke City",
+    0,
+    1,
     1,
     2,
     ""
    ],
    [
-    "2026-10-19",
-    "Braga",
-    "Gil Vicente",
-    1,
+    "2026-10-10",
+    "Middlesbrough",
+    "Wolverhampton",
+    0,
     0,
     1,
+    0,
+    ""
+   ],
+   [
+    "2026-10-13",
+    "Stoke City",
+    "Middlesbrough",
+    0,
+    0,
+    2,
+    3,
+    ""
+   ],
+   [
+    "2026-10-13",
+    "Wolverhampton",
+    "Bolton",
+    0,
+    1,
+    1,
+    3,
+    ""
+   ],
+   [
+    "2026-10-17",
+    "Middlesbrough",
+    "Cardiff City",
+    0,
+    2,
+    2,
     2,
     ""
    ],
    [
-    "2026-10-22",
-    "Braga",
-    "KAA Gent",
-    1,
+    "2026-10-17",
+    "Southampton",
+    "Bolton",
     0,
-    2,
+    0,
+    0,
     0,
     ""
    ],
    [
     "2026-10-23",
-    "Vitoria de Guimaraes",
-    "Maritimo",
+    "Bolton",
+    "Middlesbrough",
     1,
+    3,
+    1,
+    5,
+    ""
+   ],
+   [
+    "2026-10-31",
+    "Bolton",
+    "Bristol City",
+    1,
+    1,
+    2,
+    3,
+    ""
+   ],
+   [
+    "2026-10-31",
+    "Middlesbrough",
+    "Charlton",
+    2,
+    0,
+    3,
+    0,
+    ""
+   ],
+   [
+    "2026-11-03",
+    "Charlton",
+    "Bolton",
+    0,
+    1,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-11-04",
+    "Wrexham",
+    "Middlesbrough",
+    0,
+    0,
+    2,
+    0,
+    ""
+   ],
+   [
+    "2026-11-06",
+    "Derby County",
+    "Bolton",
+    0,
+    1,
+    3,
+    1,
+    ""
+   ],
+   [
+    "2026-11-07",
+    "Watford",
+    "Middlesbrough",
+    0,
+    0,
+    0,
+    0,
+    ""
+   ],
+   [
+    "2026-11-21",
+    "Bolton",
+    "Portsmouth",
+    1,
+    1,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-11-21",
+    "Middlesbrough",
+    "Bristol City",
+    1,
+    0,
+    2,
+    0,
+    ""
+   ],
+   [
+    "2026-11-24",
+    "Middlesbrough",
+    "Swansea City",
+    1,
+    1,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-11-25",
+    "Bolton",
+    "West Bromwich",
+    0,
+    1,
+    1,
+    3,
+    ""
+   ],
+   [
+    "2026-11-27",
+    "Southampton",
+    "Middlesbrough",
+    0,
+    0,
+    2,
+    0,
+    ""
+   ],
+   [
+    "2026-11-28",
+    "Birmingham",
+    "Bolton",
+    1,
+    1,
+    2,
+    4,
+    ""
+   ],
+   [
+    "2026-12-05",
+    "Bolton",
+    "Blackburn Rovers",
+    3,
+    0,
+    3,
+    1,
+    ""
+   ],
+   [
+    "2026-12-05",
+    "Middlesbrough",
+    "Derby County",
+    0,
+    1,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-12-08",
+    "Swansea City",
+    "Bolton",
+    0,
+    1,
+    1,
+    2,
+    ""
+   ],
+   [
+    "2026-12-08",
+    "West Ham",
+    "Middlesbrough",
+    0,
+    1,
+    0,
+    2,
+    ""
+   ],
+   [
+    "2026-12-11",
+    "Bolton",
+    "Wrexham",
+    1,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-12-12",
+    "Preston",
+    "Middlesbrough",
+    0,
+    1,
+    1,
+    3,
+    ""
+   ],
+   [
+    "2026-12-19",
+    "Middlesbrough",
+    "Portsmouth",
+    0,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-12-19",
+    "Watford",
+    "Bolton",
+    3,
+    1,
+    3,
+    2,
+    ""
+   ],
+   [
+    "2026-12-26",
+    "Bolton",
+    "Burnley",
+    0,
+    0,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-12-26",
+    "Sheffield United",
+    "Middlesbrough",
+    1,
+    0,
+    1,
+    0,
+    ""
+   ]
+  ],
+  "3414425": [
+   [
+    "2024-12-26",
+    "Man. City",
+    "Everton",
+    1,
+    1,
+    1,
+    1,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2025-04-19",
+    "Everton",
+    "Man. City",
+    0,
+    0,
+    0,
+    2,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2025-10-18",
+    "Man. City",
+    "Everton",
+    0,
+    0,
+    2,
+    0,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-05-04",
+    "Everton",
+    "Man. City",
+    0,
+    1,
+    3,
+    3,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-08-26",
+    "Preston",
+    "Everton",
+    0,
+    1,
+    0,
+    4,
+    ""
+   ],
+   [
+    "2026-08-29",
+    "Bournemouth",
+    "Everton",
+    1,
+    0,
+    1,
+    1,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-09-06",
+    "Everton",
+    "Manchester United",
+    0,
+    0,
+    2,
+    2,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-09-12",
+    "Tottenham",
+    "Everton",
+    0,
+    0,
+    0,
+    0,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-09-16",
+    "Everton",
+    "Wolverhampton",
+    0,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-09-19",
+    "Everton",
+    "Ipswich Town",
+    1,
+    0,
+    1,
+    0,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-09-20",
+    "Man. City",
+    "Sunderland",
+    3,
+    2,
+    5,
+    3,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-10-11",
+    "Hull City",
+    "Everton",
+    0,
+    0,
+    2,
+    2,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-10-11",
+    "Liverpool",
+    "Man. City",
+    0,
+    0,
+    0,
+    3,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-10-14",
+    "Man. City",
+    "Paris Saint Germain",
+    0,
+    3,
+    2,
+    4,
+    ""
+   ],
+   [
+    "2026-10-17",
+    "Everton",
+    "Chelsea",
+    0,
+    0,
+    0,
+    2,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-10-17",
+    "Man. City",
+    "Ipswich Town",
+    2,
+    1,
+    3,
+    2,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-10-20",
+    "Man. City",
+    "AEK Athens",
+    2,
+    0,
+    5,
+    1,
+    ""
+   ],
+   [
+    "2026-10-24",
+    "Arsenal",
+    "Everton",
+    1,
+    0,
+    2,
+    0,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-10-24",
+    "Aston Villa",
+    "Man. City",
+    1,
+    0,
+    2,
+    1,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-10-28",
+    "Man. City",
+    "Brighton",
+    1,
+    1,
+    2,
+    2,
+    ""
+   ],
+   [
+    "2026-10-29",
+    "Everton",
+    "Newcastle United",
+    2,
+    0,
+    3,
+    1,
+    ""
+   ],
+   [
+    "2026-10-31",
+    "Man. City",
+    "Brighton",
+    0,
+    1,
+    0,
+    1,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-11-02",
+    "Newcastle United",
+    "Everton",
+    0,
+    0,
+    0,
+    1,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-11-04",
+    "Leipzig",
+    "Man. City",
+    0,
+    1,
+    2,
+    3,
+    ""
+   ],
+   [
+    "2026-11-06",
+    "Everton",
+    "Coventry",
+    0,
+    0,
+    3,
+    1,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-11-07",
+    "Nottingham Forest",
+    "Man. City",
+    2,
+    0,
+    3,
+    1,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-11-21",
+    "Man. City",
+    "Fulham",
+    0,
+    1,
+    1,
+    1,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-11-23",
+    "Brentford",
+    "Everton",
+    2,
+    0,
+    4,
+    0,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-11-24",
+    "Man. City",
+    "Napoli",
+    0,
+    0,
+    2,
+    2,
+    ""
+   ],
+   [
+    "2026-11-29",
+    "Arsenal",
+    "Man. City",
+    1,
+    1,
+    2,
+    2,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-11-29",
+    "Everton",
+    "Liverpool",
+    1,
+    1,
+    1,
+    1,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-12-02",
+    "Aston Villa",
+    "Everton",
+    0,
+    1,
+    2,
+    1,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-12-02",
+    "Man. City",
+    "Leeds United",
+    2,
+    0,
+    2,
+    0,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-12-05",
+    "Brentford",
+    "Man. City",
+    0,
+    1,
+    1,
+    1,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-12-06",
+    "Everton",
+    "Fulham",
+    1,
+    1,
+    2,
+    2,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-12-08",
+    "Barcelona",
+    "Man. City",
+    1,
+    0,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-12-12",
+    "Man. City",
+    "Chelsea",
+    0,
+    1,
+    3,
+    3,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-12-13",
+    "Brighton",
+    "Everton",
+    1,
+    0,
+    2,
+    1,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-12-15",
+    "Man. City",
+    "Bradford",
+    2,
     0,
     5,
     0,
     ""
    ],
    [
-    "2026-10-25",
-    "N. Madeira",
-    "Braga",
+    "2026-12-17",
+    "Fleetwood",
+    "Everton",
+    0,
+    1,
+    0,
+    4,
+    ""
+   ],
+   [
+    "2026-12-19",
+    "Man. City",
+    "Hull City",
+    1,
+    0,
+    2,
+    1,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-12-20",
+    "Nottingham Forest",
+    "Everton",
+    1,
+    0,
+    2,
+    1,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-12-26",
+    "Everton",
+    "Sunderland",
+    0,
+    1,
+    0,
+    2,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-12-26",
+    "Newcastle United",
+    "Man. City",
+    1,
+    2,
+    1,
+    2,
+    "İngiltere Premier Lig"
+   ]
+  ],
+  "3414399": [
+   [
+    "2025-12-26",
+    "Norwich City",
+    "Charlton",
+    0,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-03-21",
+    "Charlton",
+    "Norwich City",
+    0,
+    1,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-09-02",
+    "West Bromwich",
+    "Charlton",
+    0,
+    0,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-09-05",
+    "Sheffield United",
+    "Norwich City",
+    1,
+    2,
+    1,
+    3,
+    ""
+   ],
+   [
+    "2026-09-05",
+    "Stoke City",
+    "Charlton",
+    4,
+    0,
+    4,
+    0,
+    ""
+   ],
+   [
+    "2026-09-09",
+    "Charlton",
+    "Queens Park Rangers",
+    0,
+    0,
+    0,
+    0,
+    ""
+   ],
+   [
+    "2026-09-09",
+    "Norwich City",
+    "Birmingham",
+    2,
+    0,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-09-12",
+    "Charlton",
+    "Portsmouth",
+    0,
+    0,
+    0,
+    0,
+    ""
+   ],
+   [
+    "2026-09-12",
+    "Middlesbrough",
+    "Norwich City",
+    3,
+    1,
+    4,
+    3,
+    ""
+   ],
+   [
+    "2026-09-17",
+    "Manchester City",
+    "Norwich City",
+    2,
+    0,
+    5,
+    0,
+    ""
+   ],
+   [
+    "2026-09-19",
+    "Cardiff City",
+    "Charlton",
+    2,
+    1,
+    3,
+    1,
+    ""
+   ],
+   [
+    "2026-09-20",
+    "Norwich City",
+    "Bolton",
+    2,
+    2,
+    3,
+    4,
+    ""
+   ],
+   [
+    "2026-10-10",
+    "Charlton",
+    "Bristol City",
+    1,
+    1,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-10-10",
+    "Swansea City",
+    "Norwich City",
+    0,
+    1,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-10-13",
+    "Burnley",
+    "Charlton",
+    1,
+    0,
+    2,
+    2,
+    ""
+   ],
+   [
+    "2026-10-14",
+    "Norwich City",
+    "Southampton",
+    0,
+    0,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-10-17",
+    "Norwich City",
+    "Portsmouth",
+    0,
+    0,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-10-17",
+    "Watford",
+    "Charlton",
+    0,
+    0,
+    2,
+    0,
+    ""
+   ],
+   [
+    "2026-10-24",
+    "Charlton",
+    "Norwich City",
+    1,
+    1,
+    1,
+    3,
+    ""
+   ],
+   [
+    "2026-10-31",
+    "Middlesbrough",
+    "Charlton",
+    2,
+    0,
+    3,
+    0,
+    ""
+   ],
+   [
+    "2026-10-31",
+    "Norwich City",
+    "Watford",
+    0,
+    2,
+    3,
+    2,
+    ""
+   ],
+   [
+    "2026-11-03",
+    "Charlton",
+    "Bolton",
+    0,
+    1,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-11-03",
+    "Derby County",
+    "Norwich City",
+    0,
+    3,
+    0,
+    4,
+    ""
+   ],
+   [
+    "2026-11-07",
+    "Bristol City",
+    "Norwich City",
+    0,
+    1,
+    0,
+    5,
+    ""
+   ],
+   [
+    "2026-11-07",
+    "Charlton",
+    "Sheffield United",
+    1,
+    1,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-11-21",
+    "Norwich City",
+    "Cardiff City",
+    0,
+    0,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-11-21",
+    "Wolverhampton",
+    "Charlton",
+    0,
+    0,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-11-24",
+    "Charlton",
+    "Lincoln City",
+    2,
+    0,
+    4,
+    0,
+    ""
+   ],
+   [
+    "2026-11-24",
+    "Norwich City",
+    "Queens Park Rangers",
+    0,
+    1,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-11-28",
+    "Blackburn Rovers",
+    "Charlton",
+    0,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-11-28",
+    "Preston",
+    "Norwich City",
+    0,
+    0,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-12-05",
+    "Charlton",
+    "Birmingham",
+    1,
+    1,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-12-05",
+    "Norwich City",
+    "Wrexham",
+    0,
+    0,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-12-08",
+    "Blackburn Rovers",
+    "Norwich City",
+    0,
+    1,
+    2,
+    2,
+    ""
+   ],
+   [
+    "2026-12-08",
+    "Wrexham",
+    "Charlton",
+    0,
+    0,
+    2,
+    0,
+    ""
+   ],
+   [
+    "2026-12-12",
+    "Charlton",
+    "Swansea City",
+    1,
+    0,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-12-13",
+    "Lincoln City",
+    "Norwich City",
+    2,
+    1,
+    2,
+    2,
+    ""
+   ],
+   [
+    "2026-12-19",
+    "Millwall",
+    "Charlton",
+    1,
+    1,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-12-19",
+    "Norwich City",
+    "Wolverhampton",
+    1,
+    1,
+    3,
+    1,
+    ""
+   ],
+   [
+    "2026-12-26",
+    "Charlton",
+    "Southampton",
+    1,
+    1,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-12-26",
+    "West Ham",
+    "Norwich City",
+    1,
+    1,
+    1,
+    1,
+    ""
+   ]
+  ],
+  "3414405": [
+   [
+    "2026-09-01",
+    "Birmingham",
+    "Southampton",
+    0,
+    1,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-09-02",
+    "Queens Park Rangers",
+    "Cardiff City",
+    1,
+    0,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-09-05",
+    "Portsmouth",
+    "Cardiff City",
+    1,
+    0,
+    2,
+    0,
+    ""
+   ],
+   [
+    "2026-09-06",
+    "Birmingham",
+    "Wolverhampton",
+    2,
+    2,
+    2,
+    2,
+    ""
+   ],
+   [
+    "2026-09-08",
+    "Cardiff City",
+    "Stoke City",
+    0,
+    1,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-09-09",
+    "Norwich City",
+    "Birmingham",
+    2,
+    0,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-09-12",
+    "Bolton",
+    "Cardiff City",
+    0,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-09-12",
+    "Derby County",
+    "Birmingham",
+    1,
+    1,
+    1,
+    2,
+    ""
+   ],
+   [
+    "2026-09-19",
+    "Birmingham",
+    "Middlesbrough",
+    0,
+    1,
+    2,
+    2,
+    ""
+   ],
+   [
+    "2026-09-19",
+    "Cardiff City",
+    "Charlton",
+    2,
+    1,
+    3,
+    1,
+    ""
+   ],
+   [
+    "2026-10-10",
+    "Blackburn Rovers",
+    "Cardiff City",
+    2,
+    0,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-10-10",
+    "West Bromwich",
+    "Birmingham",
+    0,
+    1,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-10-13",
+    "Birmingham",
+    "Preston",
+    3,
+    0,
+    4,
+    0,
+    ""
+   ],
+   [
+    "2026-10-13",
+    "Cardiff City",
+    "Watford",
+    4,
+    0,
+    5,
+    1,
+    ""
+   ],
+   [
+    "2026-10-17",
+    "Birmingham",
+    "Queens Park Rangers",
+    1,
+    0,
+    3,
+    0,
+    ""
+   ],
+   [
+    "2026-10-17",
+    "Middlesbrough",
+    "Cardiff City",
+    0,
+    2,
+    2,
+    2,
+    ""
+   ],
+   [
+    "2026-10-24",
+    "Cardiff City",
+    "Birmingham",
     1,
     0,
     1,
@@ -203,8 +1831,1726 @@
     ""
    ],
    [
+    "2026-10-31",
+    "Lincoln City",
+    "Birmingham",
+    0,
+    1,
+    1,
+    3,
+    ""
+   ],
+   [
+    "2026-10-31",
+    "Wolverhampton",
+    "Cardiff City",
+    2,
+    0,
+    3,
+    0,
+    ""
+   ],
+   [
+    "2026-11-03",
+    "Birmingham",
+    "Millwall",
+    3,
+    0,
+    3,
+    0,
+    ""
+   ],
+   [
+    "2026-11-04",
+    "Cardiff City",
+    "West Ham",
+    3,
+    0,
+    3,
+    3,
+    ""
+   ],
+   [
+    "2026-11-07",
+    "Birmingham",
+    "Swansea City",
+    1,
+    0,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-11-07",
+    "Cardiff City",
+    "Burnley",
+    1,
+    2,
+    5,
+    4,
+    ""
+   ],
+   [
+    "2026-11-21",
+    "Norwich City",
+    "Cardiff City",
+    0,
+    0,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-11-21",
+    "Stoke City",
+    "Birmingham",
+    0,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-11-24",
+    "Cardiff City",
+    "Preston",
+    0,
+    2,
+    0,
+    4,
+    ""
+   ],
+   [
+    "2026-11-25",
+    "Burnley",
+    "Birmingham",
+    0,
+    1,
+    0,
+    2,
+    ""
+   ],
+   [
+    "2026-11-28",
+    "Birmingham",
+    "Bolton",
+    1,
+    1,
+    2,
+    4,
+    ""
+   ],
+   [
+    "2026-11-29",
+    "Swansea City",
+    "Cardiff City",
+    1,
+    0,
+    3,
+    0,
+    ""
+   ],
+   [
+    "2026-12-05",
+    "Cardiff City",
+    "Lincoln City",
+    3,
+    0,
+    3,
+    2,
+    ""
+   ],
+   [
+    "2026-12-05",
+    "Charlton",
+    "Birmingham",
+    1,
+    1,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-12-08",
+    "Birmingham",
+    "Watford",
+    2,
+    0,
+    3,
+    3,
+    ""
+   ],
+   [
+    "2026-12-08",
+    "West Bromwich",
+    "Cardiff City",
+    1,
+    0,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-12-12",
+    "Cardiff City",
+    "Southampton",
+    0,
+    0,
+    4,
+    1,
+    ""
+   ],
+   [
+    "2026-12-12",
+    "Portsmouth",
+    "Birmingham",
+    0,
+    0,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-12-19",
+    "Birmingham",
+    "West Ham",
+    0,
+    1,
+    0,
+    2,
+    ""
+   ],
+   [
+    "2026-12-19",
+    "Bristol City",
+    "Cardiff City",
+    1,
+    1,
+    1,
+    4,
+    ""
+   ],
+   [
+    "2026-12-26",
+    "Blackburn Rovers",
+    "Birmingham",
+    0,
+    1,
+    0,
+    2,
+    ""
+   ],
+   [
+    "2026-12-26",
+    "Cardiff City",
+    "Millwall",
+    0,
+    1,
+    0,
+    1,
+    ""
+   ]
+  ],
+  "3414427": [
+   [
+    "2024-08-31",
+    "Leeds Utd",
+    "Hull City",
+    0,
+    0,
+    2,
+    0,
+    ""
+   ],
+   [
+    "2025-01-04",
+    "Hull City",
+    "Leeds Utd",
+    1,
+    0,
+    3,
+    3,
+    ""
+   ],
+   [
+    "2026-08-15",
+    "Hull City",
+    "OGC Nice",
+    0,
+    0,
+    0,
+    0,
+    ""
+   ],
+   [
+    "2026-08-15",
+    "Leeds Utd",
+    "Augsburg",
+    3,
+    0,
+    4,
+    0,
+    ""
+   ],
+   [
+    "2026-08-22",
+    "Hull City",
+    "Manchester United",
+    2,
+    0,
+    2,
+    0,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-08-22",
+    "Nottingham Forest",
+    "Leeds Utd",
+    0,
+    0,
+    0,
+    1,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-08-25",
+    "Nottingham Forest",
+    "Leeds Utd",
+    0,
+    0,
+    0,
+    2,
+    ""
+   ],
+   [
+    "2026-08-25",
+    "Stoke City",
+    "Hull City",
+    1,
+    1,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-08-29",
+    "Coventry",
+    "Hull City",
+    0,
+    0,
+    0,
+    1,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-08-30",
+    "Leeds Utd",
+    "Brentford",
+    0,
+    1,
+    1,
+    1,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-09-05",
+    "Brighton",
+    "Leeds Utd",
+    0,
+    1,
+    1,
+    1,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-09-05",
+    "Hull City",
+    "Aston Villa",
+    0,
+    0,
+    0,
+    0,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-09-08",
+    "Sunderland",
+    "Hull City",
+    0,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-09-09",
+    "Chelsea",
+    "Leeds Utd",
+    0,
+    1,
+    6,
+    3,
+    ""
+   ],
+   [
+    "2026-09-12",
+    "Chelsea",
+    "Hull City",
+    1,
+    2,
+    2,
+    2,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-09-14",
+    "Leeds Utd",
+    "Newcastle United",
+    3,
+    0,
+    4,
+    1,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-09-19",
+    "Newcastle United",
+    "Hull City",
+    2,
+    0,
+    2,
+    1,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-09-20",
+    "Leeds Utd",
+    "Crystal Palace",
+    0,
+    0,
+    0,
+    0,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-10-10",
+    "Arsenal",
+    "Leeds Utd",
+    0,
+    0,
+    2,
+    1,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-10-11",
+    "Hull City",
+    "Everton",
+    0,
+    0,
+    2,
+    2,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-10-17",
+    "Fulham",
+    "Hull City",
+    1,
+    0,
+    1,
+    0,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-10-18",
+    "Leeds Utd",
+    "Manchester United",
+    0,
+    1,
+    1,
+    1,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-10-25",
+    "Hull City",
+    "Brentford",
+    1,
+    0,
+    1,
+    1,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-10-25",
+    "Sunderland",
+    "Leeds Utd",
+    0,
+    0,
+    0,
+    0,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-10-31",
+    "Bournemouth",
+    "Leeds Utd",
+    1,
+    0,
+    2,
+    0,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-10-31",
+    "Hull City",
+    "Ipswich Town",
+    0,
+    1,
+    2,
+    2,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-11-07",
+    "Arsenal",
+    "Hull City",
+    0,
+    0,
+    1,
+    0,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-11-07",
+    "Leeds Utd",
+    "Tottenham",
+    0,
+    0,
+    1,
+    0,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-11-21",
+    "Chelsea",
+    "Leeds Utd",
+    1,
+    1,
+    1,
+    4,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-11-22",
+    "Hull City",
+    "Brighton",
+    0,
+    0,
+    2,
+    0,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-11-28",
+    "Leeds Utd",
+    "Coventry",
+    2,
+    0,
+    3,
+    0,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-11-29",
+    "Crystal Palace",
+    "Hull City",
+    0,
+    1,
+    2,
+    3,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-12-02",
+    "Hull City",
+    "Nottingham Forest",
+    1,
+    1,
+    1,
+    1,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-12-02",
+    "Manchester City",
+    "Leeds Utd",
+    2,
+    0,
+    2,
+    0,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-12-05",
+    "Bournemouth",
+    "Hull City",
+    0,
+    1,
+    0,
+    2,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-12-05",
+    "Leeds Utd",
+    "Ipswich Town",
+    1,
+    0,
+    2,
+    1,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-12-12",
+    "Liverpool",
+    "Leeds Utd",
+    0,
+    0,
+    0,
+    0,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-12-14",
+    "Hull City",
+    "Tottenham",
+    2,
+    0,
+    2,
+    0,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-12-19",
+    "Leeds Utd",
+    "Fulham",
+    0,
+    0,
+    3,
+    0,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-12-19",
+    "Manchester City",
+    "Hull City",
+    1,
+    0,
+    2,
+    1,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-12-26",
+    "Aston Villa",
+    "Leeds Utd",
+    2,
+    0,
+    2,
+    0,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-12-26",
+    "Hull City",
+    "Liverpool",
+    0,
+    1,
+    1,
+    1,
+    "İngiltere Premier Lig"
+   ]
+  ],
+  "3414398": [
+   [
+    "2024-12-26",
+    "Swansea City",
+    "QPR",
+    3,
+    0,
+    3,
+    0,
+    ""
+   ],
+   [
+    "2025-04-21",
+    "QPR",
+    "Swansea City",
+    0,
+    1,
+    1,
+    2,
+    ""
+   ],
+   [
+    "2025-10-22",
+    "Swansea City",
+    "QPR",
+    0,
+    1,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-04-21",
+    "QPR",
+    "Swansea City",
+    0,
+    1,
+    1,
+    2,
+    ""
+   ],
+   [
+    "2026-09-01",
+    "Swansea City",
+    "Watford",
+    2,
+    0,
+    2,
+    0,
+    ""
+   ],
+   [
+    "2026-09-02",
+    "QPR",
+    "Cardiff City",
+    1,
+    0,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-09-05",
+    "QPR",
+    "Middlesbrough",
+    0,
+    1,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-09-05",
+    "Swansea City",
+    "Wrexham",
+    0,
+    0,
+    0,
+    0,
+    ""
+   ],
+   [
+    "2026-09-08",
+    "Southampton",
+    "Swansea City",
+    2,
+    0,
+    3,
+    1,
+    ""
+   ],
+   [
+    "2026-09-09",
+    "Charlton",
+    "QPR",
+    0,
+    0,
+    0,
+    0,
+    ""
+   ],
+   [
+    "2026-09-12",
+    "Swansea City",
+    "Burnley",
+    2,
+    0,
+    3,
+    1,
+    ""
+   ],
+   [
+    "2026-09-12",
+    "West Bromwich",
+    "QPR",
+    1,
+    1,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-09-19",
+    "Lincoln City",
+    "Swansea City",
+    1,
+    0,
+    1,
+    2,
+    ""
+   ],
+   [
+    "2026-09-19",
+    "QPR",
+    "Preston",
+    0,
+    2,
+    2,
+    2,
+    ""
+   ],
+   [
+    "2026-10-09",
+    "West Ham",
+    "QPR",
+    0,
+    1,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-10-10",
+    "Swansea City",
+    "Norwich City",
+    0,
+    1,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-10-13",
+    "Millwall",
+    "Swansea City",
+    0,
+    0,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-10-14",
+    "QPR",
+    "Derby County",
+    3,
+    0,
+    4,
+    1,
+    ""
+   ],
+   [
+    "2026-10-17",
+    "Birmingham",
+    "QPR",
+    1,
+    0,
+    3,
+    0,
+    ""
+   ],
+   [
+    "2026-10-17",
+    "Swansea City",
+    "West Ham",
+    0,
+    1,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-10-24",
+    "QPR",
+    "Swansea City",
+    4,
+    0,
+    5,
+    0,
+    ""
+   ],
+   [
+    "2026-10-31",
+    "Southampton",
+    "QPR",
+    1,
+    0,
+    4,
+    1,
+    ""
+   ],
+   [
+    "2026-10-31",
+    "Swansea City",
+    "Blackburn Rovers",
+    3,
+    0,
+    4,
+    0,
+    ""
+   ],
+   [
+    "2026-11-03",
+    "Portsmouth",
+    "Swansea City",
+    1,
+    0,
+    3,
+    1,
+    ""
+   ],
+   [
+    "2026-11-03",
+    "QPR",
+    "Burnley",
+    0,
+    1,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-11-07",
+    "Birmingham",
+    "Swansea City",
+    1,
+    0,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-11-07",
+    "QPR",
+    "Lincoln City",
+    1,
+    1,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-11-21",
+    "Millwall",
+    "QPR",
+    0,
+    1,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-11-21",
+    "Swansea City",
+    "West Bromwich",
+    2,
+    2,
+    2,
+    2,
+    ""
+   ],
+   [
+    "2026-11-24",
+    "Middlesbrough",
+    "Swansea City",
+    1,
+    1,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-11-24",
+    "Norwich City",
+    "QPR",
+    0,
+    1,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-11-28",
+    "QPR",
+    "Sheffield United",
+    0,
+    1,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-11-29",
+    "Swansea City",
+    "Cardiff City",
+    1,
+    0,
+    3,
+    0,
+    ""
+   ],
+   [
+    "2026-12-05",
+    "Bristol City",
+    "Swansea City",
+    1,
+    2,
+    2,
+    4,
+    ""
+   ],
+   [
+    "2026-12-05",
+    "Stoke City",
+    "QPR",
+    1,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-12-08",
+    "QPR",
+    "Wolverhampton",
+    0,
+    0,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-12-08",
+    "Swansea City",
+    "Bolton",
+    0,
+    1,
+    1,
+    2,
+    ""
+   ],
+   [
+    "2026-12-12",
+    "Charlton",
+    "Swansea City",
+    1,
+    0,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-12-12",
+    "QPR",
+    "Watford",
+    2,
+    1,
+    3,
+    2,
+    ""
+   ],
+   [
+    "2026-12-19",
+    "Swansea City",
+    "Preston",
+    1,
+    0,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-12-19",
+    "Wrexham",
+    "QPR",
+    0,
+    0,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-12-26",
+    "QPR",
+    "Bristol City",
+    0,
+    0,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-12-26",
+    "Wolverhampton",
+    "Swansea City",
+    1,
+    0,
+    2,
+    2,
+    ""
+   ]
+  ],
+  "3414400": [
+   [
+    "2024-12-26",
+    "Southampton",
+    "West Ham",
+    0,
+    0,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2025-04-19",
+    "West Ham",
+    "Southampton",
+    0,
+    0,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-08-25",
+    "Southampton",
+    "West Ham",
+    1,
+    1,
+    1,
+    4,
+    ""
+   ],
+   [
+    "2026-09-01",
+    "Birmingham",
+    "Southampton",
+    0,
+    1,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-09-05",
+    "Lincoln City",
+    "Southampton",
+    0,
+    1,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-09-05",
+    "West Ham",
+    "Derby County",
+    1,
+    0,
+    3,
+    0,
+    ""
+   ],
+   [
+    "2026-09-08",
+    "Bolton",
+    "West Ham",
+    2,
+    2,
+    2,
+    3,
+    ""
+   ],
+   [
+    "2026-09-08",
+    "Southampton",
+    "Swansea City",
+    2,
+    0,
+    3,
+    1,
+    ""
+   ],
+   [
+    "2026-09-11",
+    "West Ham",
+    "Wrexham",
+    2,
+    0,
+    6,
+    0,
+    ""
+   ],
+   [
+    "2026-09-12",
+    "Southampton",
+    "Bristol City",
+    1,
+    0,
+    4,
+    1,
+    ""
+   ],
+   [
+    "2026-09-15",
+    "West Ham",
+    "Fulham",
+    2,
+    2,
+    2,
+    3,
+    ""
+   ],
+   [
+    "2026-09-19",
+    "Millwall",
+    "West Ham",
+    2,
+    0,
+    2,
+    2,
+    ""
+   ],
+   [
+    "2026-09-19",
+    "Wrexham",
+    "Southampton",
+    1,
+    0,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-10-09",
+    "West Ham",
+    "Queens Park Rangers",
+    0,
+    1,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-10-11",
+    "Southampton",
+    "Portsmouth",
+    1,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-10-14",
+    "Lincoln City",
+    "West Ham",
+    0,
+    1,
+    0,
+    6,
+    ""
+   ],
+   [
+    "2026-10-14",
+    "Norwich City",
+    "Southampton",
+    0,
+    0,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-10-17",
+    "Southampton",
+    "Bolton",
+    0,
+    0,
+    0,
+    0,
+    ""
+   ],
+   [
+    "2026-10-17",
+    "Swansea City",
+    "West Ham",
+    0,
+    1,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-10-24",
+    "West Ham",
+    "Southampton",
+    1,
+    3,
+    2,
+    3,
+    ""
+   ],
+   [
+    "2026-10-31",
+    "Southampton",
+    "Queens Park Rangers",
+    1,
+    0,
+    4,
+    1,
+    ""
+   ],
+   [
+    "2026-10-31",
+    "West Ham",
+    "West Bromwich",
+    1,
+    1,
+    1,
+    3,
+    ""
+   ],
+   [
+    "2026-11-03",
+    "West Bromwich",
+    "Southampton",
+    1,
+    0,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-11-04",
+    "Cardiff City",
+    "West Ham",
+    3,
+    0,
+    3,
+    3,
+    ""
+   ],
+   [
+    "2026-11-07",
+    "Blackburn Rovers",
+    "West Ham",
+    0,
+    0,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-11-07",
+    "Preston",
+    "Southampton",
+    1,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-11-21",
+    "Southampton",
+    "Derby County",
+    0,
+    0,
+    2,
+    0,
+    ""
+   ],
+   [
+    "2026-11-21",
+    "West Ham",
+    "Preston",
+    0,
+    1,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-11-24",
+    "Portsmouth",
+    "West Ham",
+    1,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-11-24",
+    "Sheffield United",
+    "Southampton",
+    0,
+    1,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-11-27",
+    "Southampton",
+    "Middlesbrough",
+    0,
+    0,
+    2,
+    0,
+    ""
+   ],
+   [
+    "2026-11-28",
+    "West Ham",
+    "Stoke City",
+    0,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-12-04",
+    "Sheffield United",
+    "West Ham",
+    1,
+    0,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-12-05",
+    "Wolverhampton",
+    "Southampton",
+    2,
+    0,
+    4,
+    1,
+    ""
+   ],
+   [
+    "2026-12-08",
+    "West Ham",
+    "Middlesbrough",
+    0,
+    1,
+    0,
+    2,
+    ""
+   ],
+   [
+    "2026-12-09",
+    "Southampton",
+    "Burnley",
+    0,
+    0,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-12-12",
+    "Cardiff City",
+    "Southampton",
+    0,
+    0,
+    4,
+    1,
+    ""
+   ],
+   [
+    "2026-12-12",
+    "West Ham",
+    "Bristol City",
+    0,
+    0,
+    2,
+    0,
+    ""
+   ],
+   [
+    "2026-12-19",
+    "Birmingham",
+    "West Ham",
+    0,
+    1,
+    0,
+    2,
+    ""
+   ],
+   [
+    "2026-12-19",
+    "Southampton",
+    "Blackburn Rovers",
+    1,
+    1,
+    3,
+    2,
+    ""
+   ],
+   [
+    "2026-12-26",
+    "Charlton",
+    "Southampton",
+    1,
+    1,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-12-26",
+    "West Ham",
+    "Norwich City",
+    1,
+    1,
+    1,
+    1,
+    ""
+   ]
+  ],
+  "3409915": [
+   [
+    "2025-01-11",
+    "Sporting CP",
+    "Benfica",
+    1,
+    1,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2025-05-10",
+    "Benfica",
+    "Sporting CP",
+    0,
+    1,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2025-05-25",
+    "Benfica",
+    "Sporting CP",
+    0,
+    0,
+    1,
+    3,
+    ""
+   ],
+   [
+    "2025-07-31",
+    "Sporting CP",
+    "Benfica",
+    0,
+    0,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2025-12-05",
+    "Benfica",
+    "Sporting CP",
+    1,
+    1,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-04-19",
+    "Sporting CP",
+    "Benfica",
+    0,
+    1,
+    1,
+    2,
+    ""
+   ],
+   [
+    "2026-09-05",
+    "Sporting CP",
+    "N. Madeira",
+    1,
+    0,
+    2,
+    0,
+    ""
+   ],
+   [
+    "2026-09-09",
+    "Moreirense FC",
+    "Benfica",
+    0,
+    1,
+    0,
+    4,
+    ""
+   ],
+   [
+    "2026-09-09",
+    "Sporting CP",
+    "Galatasaray",
+    1,
+    1,
+    3,
+    1,
+    ""
+   ],
+   [
+    "2026-09-13",
+    "Benfica",
+    "Gil Vicente",
+    1,
+    1,
+    3,
+    1,
+    ""
+   ],
+   [
+    "2026-09-13",
+    "Famalicao",
+    "Sporting CP",
+    0,
+    0,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-09-16",
+    "AC Milan",
+    "Benfica",
+    0,
+    1,
+    0,
+    2,
+    ""
+   ],
+   [
+    "2026-09-19",
+    "Sporting CP",
+    "FC Arouca",
+    2,
+    0,
+    2,
+    2,
+    ""
+   ],
+   [
+    "2026-09-20",
+    "Porto",
+    "Benfica",
+    1,
+    0,
+    3,
+    1,
+    ""
+   ],
+   [
+    "2026-10-09",
+    "Braga",
+    "Sporting CP",
+    1,
+    0,
+    1,
+    3,
+    ""
+   ],
+   [
+    "2026-10-11",
+    "Benfica",
+    "Vitoria de Guimaraes",
+    1,
+    0,
+    2,
+    0,
+    ""
+   ],
+   [
+    "2026-10-13",
+    "RC Lens",
+    "Sporting CP",
+    0,
+    1,
+    0,
+    2,
+    ""
+   ],
+   [
+    "2026-10-15",
+    "Benfica",
+    "Celtic",
+    3,
+    0,
+    4,
+    1,
+    ""
+   ],
+   [
+    "2026-10-21",
+    "Sporting CP",
+    "LASK",
+    1,
+    1,
+    2,
+    3,
+    ""
+   ],
+   [
+    "2026-10-22",
+    "AC Omonia Nicosia",
+    "Benfica",
+    1,
+    1,
+    1,
+    4,
+    ""
+   ],
+   [
+    "2026-10-25",
+    "Sporting CP",
+    "Académico de Viseu",
+    0,
+    1,
+    1,
+    2,
+    ""
+   ],
+   [
+    "2026-10-26",
+    "Santa Clara",
+    "Benfica",
+    1,
+    0,
+    1,
+    2,
+    ""
+   ],
+   [
     "2026-10-27",
-    "Sporting Lizbon",
+    "Sporting CP",
     "Maritimo",
     1,
     0,
@@ -214,107 +3560,137 @@
    ],
    [
     "2026-10-29",
-    "Braga",
-    "Famalicao",
+    "Benfica",
+    "Gil Vicente",
+    2,
+    0,
+    4,
     1,
-    2,
-    2,
-    2,
     ""
    ],
    [
-    "2026-11-01",
-    "Braga",
-    "Famalicao",
-    0,
-    0,
-    3,
-    0,
-    ""
-   ],
-   [
-    "2026-11-01",
-    "Maritimo",
-    "Santa Clara",
+    "2026-10-30",
+    "Casa Pia AC",
+    "Sporting CP",
     0,
     1,
     0,
     2,
+    ""
+   ],
+   [
+    "2026-11-02",
+    "Benfica",
+    "Alverca FC",
+    0,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-11-03",
+    "Shakhtar Donetsk",
+    "Sporting CP",
+    0,
+    0,
+    0,
+    1,
     ""
    ],
    [
     "2026-11-05",
-    "AGF Aarhus",
-    "Braga",
+    "Benfica",
+    "Lech Poznan",
+    1,
+    0,
+    3,
+    1,
+    ""
+   ],
+   [
+    "2026-11-07",
+    "Sporting CP",
+    "Moreirense FC",
     0,
     0,
-    0,
+    1,
     0,
     ""
    ],
    [
     "2026-11-08",
-    "Rio Ave",
-    "Braga",
-    0,
-    0,
+    "CF Estrela",
+    "Benfica",
     0,
     1,
+    2,
+    3,
     ""
    ],
    [
     "2026-11-21",
-    "Maritimo",
-    "GD Chaves",
+    "Sporting CP",
+    "Uniao Serra",
     0,
-    0,
-    0,
-    0,
-    ""
-   ],
-   [
-    "2026-11-21",
-    "Vitoria de Guimaraes",
-    "Braga",
-    0,
-    1,
-    0,
-    2,
-    ""
-   ],
-   [
-    "2026-11-26",
-    "Braga",
-    "Kuopion",
-    2,
     0,
     4,
     0,
     ""
    ],
    [
-    "2026-11-27",
-    "Maritimo",
-    "N. Madeira",
+    "2026-11-22",
+    "SC Uniao Torreense",
+    "Benfica",
     0,
     1,
     1,
+    3,
+    ""
+   ],
+   [
+    "2026-11-25",
+    "Sporting CP",
+    "Manchester United",
+    1,
+    0,
+    2,
     2,
     ""
    ],
    [
+    "2026-11-26",
+    "FC Viktoria Plzen",
+    "Benfica",
+    3,
+    0,
+    4,
+    0,
+    ""
+   ],
+   [
+    "2026-11-29",
+    "Porto",
+    "Sporting CP",
+    2,
+    0,
+    2,
+    0,
+    ""
+   ],
+   [
     "2026-11-30",
-    "Casa Pia",
-    "Braga",
+    "Benfica",
+    "Famalicao",
     1,
     0,
-    1,
-    1,
+    4,
+    0,
     ""
    ],
    [
     "2026-12-04",
-    "Sporting Lizbon",
+    "Sporting CP",
     "Maritimo",
     1,
     2,
@@ -324,32 +3700,42 @@
    ],
    [
     "2026-12-05",
-    "Braga",
-    "FC Arouca",
+    "N. Madeira",
+    "Benfica",
+    0,
     2,
-    1,
-    3,
-    2,
+    0,
+    4,
+    ""
+   ],
+   [
+    "2026-12-08",
+    "AS Roma",
+    "Sporting CP",
+    0,
+    0,
+    0,
+    0,
     ""
    ],
    [
     "2026-12-10",
-    "Brann",
-    "Braga",
+    "Benfica",
+    "OFI Crete",
+    3,
     0,
-    0,
+    6,
     1,
-    0,
     ""
    ],
    [
     "2026-12-12",
-    "Maritimo",
-    "Rio Ave",
+    "Gil Vicente",
+    "Sporting CP",
     0,
-    1,
-    1,
-    2,
+    0,
+    0,
+    4,
     ""
    ],
    [
@@ -364,90 +3750,80 @@
    ],
    [
     "2026-12-16",
-    "Maritimo",
-    "Lusitânia de Lourosa",
+    "Sporting CP",
+    "Atletico CP",
     2,
     1,
-    4,
+    7,
     1,
     ""
    ],
    [
     "2026-12-17",
-    "Braga",
-    "KF Egnatia Rrogozhine",
-    2,
-    2,
-    4,
-    2,
+    "Benfica",
+    "CD Tondela",
+    0,
+    1,
+    3,
+    1,
     ""
    ],
    [
-    "2026-12-20",
-    "CF Estrela",
-    "Maritimo",
-    0,
+    "2026-12-21",
+    "Rio Ave",
+    "Benfica",
     1,
-    1,
-    1,
+    2,
+    2,
+    5,
     ""
    ],
    [
     "2026-12-22",
-    "Braga",
-    "Académico de Viseu",
-    1,
+    "Sporting CP",
+    "Estoril Praia",
     0,
+    1,
     3,
-    2,
+    1,
     ""
    ]
   ],
-  "3409916": [
+  "3414402": [
    [
-    "2024-12-27",
-    "Arouca",
-    "Gil Vicente",
-    0,
+    "2024-08-13",
+    "Portsmouth",
+    "Millwall",
     0,
     1,
+    0,
     1,
     ""
    ],
    [
-    "2025-05-10",
-    "Gil Vicente",
-    "Arouca",
-    0,
+    "2025-01-28",
+    "Portsmouth",
+    "Millwall",
     0,
     1,
+    0,
     1,
     ""
    ],
    [
-    "2025-12-28",
-    "Arouca",
-    "Gil Vicente",
+    "2025-04-05",
+    "Millwall",
+    "Portsmouth",
+    0,
+    0,
     2,
     1,
-    2,
-    2,
     ""
    ],
    [
-    "2026-05-11",
-    "Gil Vicente",
-    "Arouca",
-    0,
-    0,
-    1,
-    3,
-    ""
-   ],
-   [
-    "2026-05-16",
-    "Arouca",
-    "Tondela",
+    "2025-11-22",
+    "Portsmouth",
+    "Millwall",
     1,
     0,
     3,
@@ -455,19 +3831,863 @@
     ""
    ],
    [
-    "2026-05-16",
-    "Sporting Lizbon",
-    "Gil Vicente",
+    "2026-02-21",
+    "Millwall",
+    "Portsmouth",
+    0,
+    0,
+    1,
+    3,
+    ""
+   ],
+   [
+    "2026-09-01",
+    "Portsmouth",
+    "Derby County",
+    0,
+    1,
+    0,
+    2,
+    ""
+   ],
+   [
+    "2026-09-05",
+    "Millwall",
+    "Bolton",
+    1,
+    0,
+    4,
+    0,
+    ""
+   ],
+   [
+    "2026-09-05",
+    "Portsmouth",
+    "Cardiff City",
+    1,
+    0,
+    2,
+    0,
+    ""
+   ],
+   [
+    "2026-09-08",
+    "Millwall",
+    "Newcastle United",
+    0,
+    0,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-09-12",
+    "Blackburn Rovers",
+    "Millwall",
+    1,
+    0,
+    3,
+    1,
+    ""
+   ],
+   [
+    "2026-09-12",
+    "Charlton",
+    "Portsmouth",
+    0,
+    0,
+    0,
+    0,
+    ""
+   ],
+   [
+    "2026-09-15",
+    "Middlesbrough",
+    "Millwall",
+    0,
+    2,
+    2,
+    2,
+    ""
+   ],
+   [
+    "2026-09-19",
+    "Millwall",
+    "West Ham",
+    2,
+    0,
+    2,
+    2,
+    ""
+   ],
+   [
+    "2026-09-19",
+    "Portsmouth",
+    "Blackburn Rovers",
+    1,
+    1,
+    2,
+    2,
+    ""
+   ],
+   [
+    "2026-10-10",
+    "Preston",
+    "Millwall",
+    0,
+    0,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-10-11",
+    "Southampton",
+    "Portsmouth",
+    1,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-10-13",
+    "Millwall",
+    "Swansea City",
+    0,
+    0,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-10-14",
+    "Portsmouth",
+    "Sheffield United",
+    1,
+    0,
+    3,
+    2,
+    ""
+   ],
+   [
+    "2026-10-17",
+    "Millwall",
+    "Lincoln City",
+    0,
+    2,
+    2,
+    2,
+    ""
+   ],
+   [
+    "2026-10-17",
+    "Norwich City",
+    "Portsmouth",
+    0,
+    0,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-10-20",
+    "Wolverhampton",
+    "Portsmouth",
+    0,
+    0,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-10-24",
+    "Portsmouth",
+    "Millwall",
+    1,
+    1,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-10-31",
+    "Burnley",
+    "Portsmouth",
+    0,
+    0,
+    0,
+    0,
+    ""
+   ],
+   [
+    "2026-10-31",
+    "Millwall",
+    "Derby County",
+    3,
+    0,
+    4,
+    1,
+    ""
+   ],
+   [
+    "2026-11-03",
+    "Birmingham",
+    "Millwall",
+    3,
+    0,
+    3,
+    0,
+    ""
+   ],
+   [
+    "2026-11-03",
+    "Portsmouth",
+    "Swansea City",
+    1,
+    0,
+    3,
+    1,
+    ""
+   ],
+   [
+    "2026-11-07",
+    "Portsmouth",
+    "Stoke City",
+    1,
+    0,
+    1,
+    2,
+    ""
+   ],
+   [
+    "2026-11-07",
+    "West Bromwich",
+    "Millwall",
+    0,
+    0,
+    3,
+    0,
+    ""
+   ],
+   [
+    "2026-11-21",
+    "Bolton",
+    "Portsmouth",
+    1,
+    1,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-11-21",
+    "Millwall",
+    "Queens Park Rangers",
+    0,
+    1,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-11-24",
+    "Portsmouth",
+    "West Ham",
+    1,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-11-25",
+    "Stoke City",
+    "Millwall",
+    2,
+    0,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-11-28",
+    "Millwall",
+    "Burnley",
+    0,
+    0,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-11-28",
+    "Wrexham",
+    "Portsmouth",
+    1,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-12-05",
+    "Portsmouth",
+    "West Bromwich",
+    0,
+    1,
+    0,
+    2,
+    ""
+   ],
+   [
+    "2026-12-05",
+    "Watford",
+    "Millwall",
+    1,
+    0,
+    1,
+    2,
+    ""
+   ],
+   [
+    "2026-12-08",
+    "Millwall",
+    "Sheffield United",
+    1,
+    0,
+    2,
+    2,
+    ""
+   ],
+   [
+    "2026-12-09",
+    "Preston",
+    "Portsmouth",
+    0,
+    0,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-12-12",
+    "Portsmouth",
+    "Birmingham",
+    0,
+    0,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-12-12",
+    "Wolverhampton",
+    "Millwall",
+    0,
+    0,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-12-19",
+    "Middlesbrough",
+    "Portsmouth",
+    0,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-12-19",
+    "Millwall",
+    "Charlton",
+    1,
+    1,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-12-26",
+    "Cardiff City",
+    "Millwall",
+    0,
+    1,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-12-26",
+    "Portsmouth",
+    "Watford",
+    3,
+    1,
+    4,
+    4,
+    ""
+   ]
+  ],
+  "3414404": [
+   [
+    "2026-09-02",
+    "Burnley",
+    "Middlesbrough",
+    0,
+    1,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-09-05",
+    "Burnley",
+    "Bristol City",
+    0,
+    0,
+    1,
+    2,
+    ""
+   ],
+   [
+    "2026-09-05",
+    "Lincoln City",
+    "Southampton",
+    0,
+    1,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-09-08",
+    "Bournemouth",
+    "Lincoln City",
+    1,
+    0,
+    4,
+    0,
+    ""
+   ],
+   [
+    "2026-09-08",
+    "Wrexham",
+    "Burnley",
+    0,
+    1,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-09-12",
+    "Preston",
+    "Lincoln City",
+    0,
+    0,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-09-12",
+    "Swansea City",
+    "Burnley",
     2,
     0,
     3,
+    1,
+    ""
+   ],
+   [
+    "2026-09-15",
+    "Bristol City",
+    "Lincoln City",
+    0,
+    0,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-09-19",
+    "Burnley",
+    "Derby County",
+    1,
+    0,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-09-19",
+    "Lincoln City",
+    "Swansea City",
+    1,
+    0,
+    1,
+    2,
+    ""
+   ],
+   [
+    "2026-10-10",
+    "Sheffield United",
+    "Lincoln City",
+    1,
+    0,
+    3,
+    0,
+    ""
+   ],
+   [
+    "2026-10-10",
+    "Watford",
+    "Burnley",
+    0,
+    3,
+    0,
+    4,
+    ""
+   ],
+   [
+    "2026-10-13",
+    "Burnley",
+    "Charlton",
+    1,
+    0,
+    2,
+    2,
+    ""
+   ],
+   [
+    "2026-10-14",
+    "Lincoln City",
+    "West Ham",
+    0,
+    1,
+    0,
+    6,
+    ""
+   ],
+   [
+    "2026-10-16",
+    "Burnley",
+    "Wolverhampton",
+    1,
+    1,
+    1,
+    2,
+    ""
+   ],
+   [
+    "2026-10-17",
+    "Millwall",
+    "Lincoln City",
+    0,
+    2,
+    2,
+    2,
+    ""
+   ],
+   [
+    "2026-10-24",
+    "Lincoln City",
+    "Burnley",
+    1,
+    1,
+    4,
+    1,
+    ""
+   ],
+   [
+    "2026-10-31",
+    "Burnley",
+    "Portsmouth",
+    0,
+    0,
+    0,
+    0,
+    ""
+   ],
+   [
+    "2026-10-31",
+    "Lincoln City",
+    "Birmingham",
+    0,
+    1,
+    1,
+    3,
+    ""
+   ],
+   [
+    "2026-11-03",
+    "Queens Park Rangers",
+    "Burnley",
+    0,
+    1,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-11-03",
+    "Watford",
+    "Lincoln City",
+    0,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-11-07",
+    "Cardiff City",
+    "Burnley",
+    1,
+    2,
+    5,
+    4,
+    ""
+   ],
+   [
+    "2026-11-07",
+    "Queens Park Rangers",
+    "Lincoln City",
+    1,
+    1,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-11-21",
+    "Lincoln City",
+    "Wrexham",
+    0,
+    0,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-11-22",
+    "Burnley",
+    "Blackburn Rovers",
+    1,
+    1,
+    2,
+    2,
+    ""
+   ],
+   [
+    "2026-11-24",
+    "Charlton",
+    "Lincoln City",
+    2,
+    0,
+    4,
+    0,
+    ""
+   ],
+   [
+    "2026-11-25",
+    "Burnley",
+    "Birmingham",
+    0,
+    1,
+    0,
+    2,
+    ""
+   ],
+   [
+    "2026-11-28",
+    "Lincoln City",
+    "Wolverhampton",
+    0,
+    0,
+    0,
+    0,
+    ""
+   ],
+   [
+    "2026-11-28",
+    "Millwall",
+    "Burnley",
+    0,
+    0,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-12-05",
+    "Cardiff City",
+    "Lincoln City",
+    3,
+    0,
+    3,
+    2,
+    ""
+   ],
+   [
+    "2026-12-06",
+    "Burnley",
+    "Preston",
+    1,
+    0,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-12-09",
+    "Lincoln City",
+    "Stoke City",
+    2,
+    0,
+    2,
+    0,
+    ""
+   ],
+   [
+    "2026-12-09",
+    "Southampton",
+    "Burnley",
+    0,
+    0,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-12-12",
+    "Sheffield United",
+    "Burnley",
+    3,
+    0,
+    3,
+    0,
+    ""
+   ],
+   [
+    "2026-12-13",
+    "Lincoln City",
+    "Norwich City",
+    2,
+    1,
+    2,
+    2,
+    ""
+   ],
+   [
+    "2026-12-19",
+    "Burnley",
+    "Stoke City",
+    0,
+    2,
+    3,
+    3,
+    ""
+   ],
+   [
+    "2026-12-19",
+    "Derby County",
+    "Lincoln City",
+    0,
+    0,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-12-26",
+    "Bolton",
+    "Burnley",
+    0,
+    0,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-12-26",
+    "Lincoln City",
+    "West Bromwich",
+    0,
+    0,
+    0,
+    0,
+    ""
+   ]
+  ],
+  "3409917": [
+   [
+    "2025-01-05",
+    "Casa Pia",
+    "Famalicao",
+    1,
+    1,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2025-05-16",
+    "Famalicao",
+    "Casa Pia",
+    1,
+    0,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2025-09-21",
+    "Casa Pia",
+    "Famalicao",
+    0,
+    0,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-02-23",
+    "Famalicao",
+    "Casa Pia",
+    1,
+    0,
+    2,
+    0,
+    ""
+   ],
+   [
+    "2026-05-20",
+    "SC Uniao Torreense",
+    "Casa Pia",
+    0,
+    0,
+    0,
+    0,
+    ""
+   ],
+   [
+    "2026-05-28",
+    "Casa Pia",
+    "SC Uniao Torreense",
+    1,
+    0,
+    2,
     0,
     ""
    ],
    [
     "2026-07-22",
     "Famalicao",
-    "Arouca",
+    "FC Arouca",
     0,
     0,
     0,
@@ -475,29 +4695,49 @@
     ""
    ],
    [
-    "2026-07-22",
-    "Gil Vicente",
-    "Porto",
+    "2026-07-25",
+    "Famalicao",
+    "CD Tondela",
     0,
     0,
     1,
     0,
+    ""
+   ],
+   [
+    "2026-07-31",
+    "Famalicao",
+    "Como",
+    1,
+    3,
+    2,
+    3,
+    ""
+   ],
+   [
+    "2026-08-01",
+    "Leixoes",
+    "Casa Pia",
+    3,
+    2,
+    6,
+    2,
+    ""
+   ],
+   [
+    "2026-08-07",
+    "Estoril Praia",
+    "Famalicao",
+    0,
+    1,
+    1,
+    1,
     ""
    ],
    [
     "2026-08-08",
-    "Vitoria de Guimaraes",
-    "Arouca",
-    0,
-    0,
-    0,
-    1,
-    ""
-   ],
-   [
-    "2026-08-09",
-    "Gil Vicente",
-    "Rio Ave",
+    "Marítimo",
+    "Casa Pia",
     0,
     0,
     1,
@@ -506,21 +4746,31 @@
    ],
    [
     "2026-08-16",
-    "Arouca",
-    "Moreirense FC",
-    3,
+    "Famalicao",
+    "Marítimo",
+    1,
+    1,
+    1,
+    2,
+    ""
+   ],
+   [
+    "2026-08-17",
+    "Casa Pia",
+    "Benfica",
     0,
-    4,
+    2,
     0,
+    7,
     ""
    ],
    [
     "2026-08-23",
-    "Porto",
-    "Arouca",
+    "Santa Clara",
+    "Famalicao",
+    1,
     0,
-    0,
-    2,
+    1,
     0,
     ""
    ],
@@ -535,445 +4785,43 @@
     ""
    ],
    [
-    "2026-08-29",
-    "Arouca",
-    "Maritimo",
-    1,
-    1,
-    2,
-    1,
-    ""
-   ],
-   [
     "2026-08-30",
-    "Famalicao",
-    "Gil Vicente",
-    0,
-    0,
-    0,
-    0,
-    ""
-   ],
-   [
-    "2026-09-06",
-    "Gil Vicente",
-    "Académico de Viseu",
-    0,
-    1,
-    0,
-    1,
-    ""
-   ],
-   [
-    "2026-09-07",
-    "Estoril-Praia",
-    "Arouca",
-    0,
-    0,
-    0,
-    0,
-    ""
-   ],
-   [
-    "2026-09-13",
-    "Arouca",
-    "Santa Clara",
-    0,
-    2,
-    1,
-    2,
-    ""
-   ],
-   [
-    "2026-09-13",
-    "Benfica",
-    "Gil Vicente",
-    1,
-    1,
-    3,
-    1,
-    ""
-   ],
-   [
-    "2026-09-19",
-    "Gil Vicente",
-    "Maritimo",
-    1,
-    0,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-09-19",
-    "Sporting Lizbon",
-    "Arouca",
-    2,
-    0,
-    2,
-    2,
-    ""
-   ],
-   [
-    "2026-10-09",
-    "Moreirense FC",
-    "Gil Vicente",
-    0,
-    0,
-    0,
-    1,
-    ""
-   ],
-   [
-    "2026-10-11",
-    "Arouca",
-    "CF Estrela",
-    1,
-    0,
-    1,
-    0,
-    ""
-   ],
-   [
-    "2026-10-14",
-    "UD Santarem",
-    "Gil Vicente",
-    0,
-    0,
-    2,
-    3,
-    ""
-   ],
-   [
-    "2026-10-18",
-    "CF Os Belenenses",
-    "Arouca",
-    0,
-    1,
-    3,
-    4,
-    ""
-   ],
-   [
-    "2026-10-19",
-    "Braga",
-    "Gil Vicente",
-    1,
-    0,
-    1,
-    2,
-    ""
-   ],
-   [
-    "2026-10-24",
-    "Alverca",
-    "Arouca",
-    0,
-    1,
-    0,
-    1,
-    ""
-   ],
-   [
-    "2026-10-24",
-    "Gil Vicente",
-    "Porto",
-    0,
-    0,
-    0,
-    1,
-    ""
-   ],
-   [
-    "2026-10-29",
-    "Benfica",
-    "Gil Vicente",
-    2,
-    0,
-    4,
-    1,
-    ""
-   ],
-   [
-    "2026-11-01",
-    "Arouca",
-    "N. Madeira",
-    0,
-    0,
-    1,
-    0,
-    ""
-   ],
-   [
-    "2026-11-02",
-    "Gil Vicente",
-    "Vitoria de Guimaraes",
-    0,
-    0,
-    0,
-    0,
-    ""
-   ],
-   [
-    "2026-11-06",
-    "Famalicao",
-    "Arouca",
-    0,
-    0,
-    1,
-    0,
-    ""
-   ],
-   [
-    "2026-11-08",
-    "Santa Clara",
-    "Gil Vicente",
-    1,
-    0,
-    1,
-    2,
-    ""
-   ],
-   [
-    "2026-11-21",
-    "CD Mafra",
-    "Arouca",
-    1,
-    0,
-    2,
-    1,
-    ""
-   ],
-   [
-    "2026-11-22",
-    "Gil Vicente",
-    "SC Olhanense",
-    1,
-    1,
-    3,
-    1,
-    ""
-   ],
-   [
-    "2026-11-28",
-    "Arouca",
-    "Rio Ave",
-    0,
-    0,
-    0,
-    0,
-    ""
-   ],
-   [
-    "2026-11-29",
-    "Gil Vicente",
-    "Estoril-Praia",
-    1,
-    0,
-    4,
-    1,
-    ""
-   ],
-   [
-    "2026-12-05",
-    "Braga",
-    "Arouca",
-    2,
-    1,
-    3,
-    2,
-    ""
-   ],
-   [
-    "2026-12-06",
-    "CF Estrela",
-    "Gil Vicente",
-    1,
-    0,
-    1,
-    0,
-    ""
-   ],
-   [
-    "2026-12-11",
-    "Académico de Viseu",
-    "Arouca",
-    0,
-    1,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-12-12",
-    "Gil Vicente",
-    "Sporting Lizbon",
-    0,
-    0,
-    0,
-    4,
-    ""
-   ],
-   [
-    "2026-12-19",
-    "Alverca",
-    "Gil Vicente",
-    0,
-    0,
-    0,
-    1,
-    ""
-   ],
-   [
-    "2026-12-19",
-    "Arouca",
     "Casa Pia",
-    1,
-    1,
-    1,
-    1,
-    ""
-   ]
-  ],
-  "3409910": [
-   [
-    "2025-01-03",
-    "N. Madeira",
-    "Porto",
-    2,
-    0,
-    2,
-    0,
-    ""
-   ],
-   [
-    "2025-05-17",
-    "Porto",
-    "N. Madeira",
-    1,
-    0,
-    3,
-    0,
-    ""
-   ],
-   [
-    "2025-09-13",
-    "Porto",
-    "N. Madeira",
-    1,
+    "Moreirense FC",
     0,
     1,
     0,
-    ""
-   ],
-   [
-    "2026-02-15",
-    "N. Madeira",
-    "Porto",
-    0,
-    0,
-    0,
     1,
-    ""
-   ],
-   [
-    "2026-05-02",
-    "N. Madeira",
-    "AVS Futebol SAD",
-    1,
-    1,
-    1,
-    2,
-    ""
-   ],
-   [
-    "2026-05-11",
-    "Santa Clara",
-    "N. Madeira",
-    1,
-    0,
-    2,
-    0,
-    ""
-   ],
-   [
-    "2026-05-16",
-    "N. Madeira",
-    "Vitoria de Guimaraes",
-    0,
-    0,
-    2,
-    0,
-    ""
-   ],
-   [
-    "2026-07-22",
-    "N. Madeira",
-    "Leganes",
-    0,
-    0,
-    0,
-    0,
-    ""
-   ],
-   [
-    "2026-08-10",
-    "Santa Clara",
-    "N. Madeira",
-    2,
-    2,
-    2,
-    2,
-    ""
-   ],
-   [
-    "2026-08-16",
-    "N. Madeira",
-    "Estoril-Praia",
-    0,
-    0,
-    2,
-    0,
-    ""
-   ],
-   [
-    "2026-08-23",
-    "Vitoria de Guimaraes",
-    "N. Madeira",
-    1,
-    0,
-    1,
-    0,
     ""
    ],
    [
     "2026-08-30",
-    "N. Madeira",
-    "CF Estrela",
-    1,
-    1,
-    2,
-    3,
+    "Famalicao",
+    "Gil Vicente",
+    0,
+    0,
+    0,
+    0,
     ""
    ],
    [
     "2026-09-05",
-    "Sporting Lizbon",
-    "N. Madeira",
+    "CF Estrela",
+    "Famalicao",
+    0,
     1,
-    0,
     2,
-    0,
+    2,
     ""
    ],
    [
-    "2026-09-08",
-    "Porto",
-    "Manchester City",
+    "2026-09-06",
+    "Vitoria de Guimaraes",
+    "Casa Pia",
     0,
     0,
     0,
-    2,
+    0,
     ""
    ],
    [
@@ -987,13 +4835,13 @@
     ""
    ],
    [
-    "2026-09-12",
-    "N. Madeira",
-    "Alverca",
+    "2026-09-13",
+    "Famalicao",
+    "Sporting Lizbon",
     0,
-    3,
+    0,
     1,
-    3,
+    1,
     ""
    ],
    [
@@ -1008,118 +4856,108 @@
    ],
    [
     "2026-09-20",
-    "Porto",
-    "Benfica",
-    1,
+    "Estoril Praia",
+    "Casa Pia",
     0,
-    3,
-    1,
-    ""
-   ],
-   [
-    "2026-10-02",
-    "Deportivo La Coruna",
-    "Porto",
-    1,
     0,
     1,
-    3,
+    2,
     ""
    ],
    [
     "2026-10-10",
-    "Maritimo",
-    "Porto",
+    "Casa Pia",
+    "Santa Clara",
+    0,
+    0,
+    0,
     1,
-    1,
-    1,
-    2,
     ""
    ],
    [
-    "2026-10-11",
-    "Rio Ave",
-    "N. Madeira",
+    "2026-10-12",
+    "Famalicao",
+    "Alverca FC",
     1,
     1,
-    3,
-    2,
+    1,
+    4,
     ""
    ],
    [
-    "2026-10-14",
-    "Real Betis",
-    "Porto",
-    0,
-    0,
-    3,
-    2,
-    ""
-   ],
-   [
-    "2026-10-17",
-    "AD Sanjoanense",
-    "N. Madeira",
-    0,
-    0,
-    1,
-    0,
-    ""
-   ],
-   [
-    "2026-10-20",
-    "Porto",
-    "PSV",
+    "2026-10-18",
+    "FC Alpendorada",
+    "Casa Pia",
     0,
     0,
     0,
     1,
+    ""
+   ],
+   [
+    "2026-10-18",
+    "Uniao SC Paredes",
+    "Famalicao",
+    1,
+    0,
+    1,
+    0,
     ""
    ],
    [
     "2026-10-24",
-    "Gil Vicente",
-    "Porto",
-    0,
-    0,
+    "CF Estrela",
+    "Casa Pia",
     0,
     1,
+    0,
+    2,
     ""
    ],
    [
     "2026-10-25",
-    "N. Madeira",
-    "Braga",
-    1,
+    "Rio Ave",
+    "Famalicao",
     0,
-    1,
     0,
-    ""
-   ],
-   [
-    "2026-10-28",
-    "Porto",
-    "Académico de Viseu",
-    1,
-    0,
-    1,
-    0,
-    ""
-   ],
-   [
-    "2026-10-31",
-    "Porto",
-    "Estoril-Praia",
-    1,
     0,
     4,
+    ""
+   ],
+   [
+    "2026-10-29",
+    "Sporting de Braga",
+    "Famalicao",
+    1,
+    2,
+    2,
+    2,
+    ""
+   ],
+   [
+    "2026-10-30",
+    "Casa Pia",
+    "Sporting Lizbon",
     0,
+    1,
+    0,
+    2,
     ""
    ],
    [
     "2026-11-01",
+    "Sporting de Braga",
+    "Famalicao",
+    0,
+    0,
+    3,
+    0,
+    ""
+   ],
+   [
+    "2026-11-06",
+    "Famalicao",
     "FC Arouca",
-    "N. Madeira",
     0,
     0,
     1,
@@ -1127,102 +4965,62 @@
     ""
    ],
    [
-    "2026-11-04",
-    "Porto",
-    "Napoli",
-    1,
-    1,
-    4,
-    1,
-    ""
-   ],
-   [
-    "2026-11-08",
-    "N. Madeira",
-    "Académico de Viseu",
-    0,
+    "2026-11-07",
+    "Alverca FC",
+    "Casa Pia",
     0,
     1,
-    0,
-    ""
-   ],
-   [
-    "2026-11-08",
-    "Vitoria de Guimaraes",
-    "Porto",
-    0,
-    1,
-    1,
-    2,
-    ""
-   ],
-   [
-    "2026-11-20",
-    "Porto",
-    "Uniao SC Paredes",
-    1,
-    0,
     1,
     1,
     ""
    ],
    [
-    "2026-11-24",
-    "Feyenoord",
-    "Porto",
-    0,
+    "2026-11-21",
+    "Atletico CP",
+    "Casa Pia",
     1,
     0,
     1,
-    ""
-   ],
-   [
-    "2026-11-27",
-    "Maritimo",
-    "N. Madeira",
-    0,
-    1,
-    1,
-    2,
-    ""
-   ],
-   [
-    "2026-11-29",
-    "Porto",
-    "Sporting Lizbon",
-    2,
-    0,
-    2,
     0,
     ""
    ],
    [
-    "2026-12-05",
-    "N. Madeira",
+    "2026-11-30",
     "Benfica",
-    0,
-    2,
+    "Famalicao",
+    1,
     0,
     4,
+    0,
     ""
    ],
    [
-    "2026-12-05",
-    "Santa Clara",
-    "Porto",
-    0,
-    0,
-    2,
-    2,
-    ""
-   ],
-   [
-    "2026-12-09",
-    "Liverpool",
-    "Porto",
-    0,
+    "2026-11-30",
+    "Casa Pia",
+    "Sporting de Braga",
+    1,
     0,
     1,
+    1,
+    ""
+   ],
+   [
+    "2026-12-06",
+    "Famalicao",
+    "Académico de Viseu",
+    1,
+    0,
+    3,
+    1,
+    ""
+   ],
+   [
+    "2026-12-06",
+    "Rio Ave",
+    "Casa Pia",
+    2,
+    1,
+    2,
     2,
     ""
    ],
@@ -1238,29 +5036,19 @@
    ],
    [
     "2026-12-13",
-    "Porto",
-    "CF Estrela",
-    1,
-    1,
-    3,
-    2,
-    ""
-   ],
-   [
-    "2026-12-17",
-    "Uniao de Leiria",
-    "Porto",
-    0,
-    0,
-    0,
-    2,
-    ""
-   ],
-   [
-    "2026-12-20",
-    "N. Madeira",
     "Moreirense FC",
-    0,
+    "Famalicao",
+    2,
+    1,
+    2,
+    2,
+    ""
+   ],
+   [
+    "2026-12-19",
+    "FC Arouca",
+    "Casa Pia",
+    1,
     1,
     1,
     1,
@@ -1274,6 +5062,2136 @@
     3,
     3,
     4,
+    ""
+   ]
+  ],
+  "3414409": [
+   [
+    "2026-09-01",
+    "Swansea City",
+    "Watford",
+    2,
+    0,
+    2,
+    0,
+    ""
+   ],
+   [
+    "2026-09-01",
+    "West Ham",
+    "Wolverhampton",
+    2,
+    1,
+    4,
+    2,
+    ""
+   ],
+   [
+    "2026-09-05",
+    "West Bromwich",
+    "Watford",
+    1,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-09-06",
+    "Birmingham",
+    "Wolverhampton",
+    2,
+    2,
+    2,
+    2,
+    ""
+   ],
+   [
+    "2026-09-08",
+    "Watford",
+    "Preston",
+    0,
+    1,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-09-12",
+    "Watford",
+    "Stoke City",
+    0,
+    1,
+    1,
+    2,
+    ""
+   ],
+   [
+    "2026-09-13",
+    "Sheffield United",
+    "Wolverhampton",
+    0,
+    0,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-09-18",
+    "Bristol City",
+    "Watford",
+    1,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-09-20",
+    "Wolverhampton",
+    "West Bromwich",
+    0,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-10-10",
+    "Middlesbrough",
+    "Wolverhampton",
+    0,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-10-10",
+    "Watford",
+    "Burnley",
+    0,
+    3,
+    0,
+    4,
+    ""
+   ],
+   [
+    "2026-10-13",
+    "Cardiff City",
+    "Watford",
+    4,
+    0,
+    5,
+    1,
+    ""
+   ],
+   [
+    "2026-10-13",
+    "Wolverhampton",
+    "Bolton",
+    0,
+    1,
+    1,
+    3,
+    ""
+   ],
+   [
+    "2026-10-16",
+    "Burnley",
+    "Wolverhampton",
+    1,
+    1,
+    1,
+    2,
+    ""
+   ],
+   [
+    "2026-10-17",
+    "Watford",
+    "Charlton",
+    0,
+    0,
+    2,
+    0,
+    ""
+   ],
+   [
+    "2026-10-20",
+    "Wolverhampton",
+    "Portsmouth",
+    0,
+    0,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-10-24",
+    "Wolverhampton",
+    "Watford",
+    1,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-10-31",
+    "Norwich City",
+    "Watford",
+    0,
+    2,
+    3,
+    2,
+    ""
+   ],
+   [
+    "2026-10-31",
+    "Wolverhampton",
+    "Cardiff City",
+    2,
+    0,
+    3,
+    0,
+    ""
+   ],
+   [
+    "2026-11-03",
+    "Watford",
+    "Lincoln City",
+    0,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-11-04",
+    "Bristol City",
+    "Wolverhampton",
+    1,
+    0,
+    1,
+    2,
+    ""
+   ],
+   [
+    "2026-11-07",
+    "Watford",
+    "Middlesbrough",
+    0,
+    0,
+    0,
+    0,
+    ""
+   ],
+   [
+    "2026-11-07",
+    "Wrexham",
+    "Wolverhampton",
+    1,
+    1,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-11-21",
+    "Sheffield United",
+    "Watford",
+    2,
+    0,
+    4,
+    0,
+    ""
+   ],
+   [
+    "2026-11-21",
+    "Wolverhampton",
+    "Charlton",
+    0,
+    0,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-11-24",
+    "Wolverhampton",
+    "Derby County",
+    1,
+    0,
+    3,
+    0,
+    ""
+   ],
+   [
+    "2026-11-25",
+    "Watford",
+    "Blackburn Rovers",
+    0,
+    0,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-11-28",
+    "Derby County",
+    "Watford",
+    0,
+    0,
+    0,
+    0,
+    ""
+   ],
+   [
+    "2026-11-28",
+    "Lincoln City",
+    "Wolverhampton",
+    0,
+    0,
+    0,
+    0,
+    ""
+   ],
+   [
+    "2026-12-05",
+    "Watford",
+    "Millwall",
+    1,
+    0,
+    1,
+    2,
+    ""
+   ],
+   [
+    "2026-12-05",
+    "Wolverhampton",
+    "Southampton",
+    2,
+    0,
+    4,
+    1,
+    ""
+   ],
+   [
+    "2026-12-08",
+    "Birmingham",
+    "Watford",
+    2,
+    0,
+    3,
+    3,
+    ""
+   ],
+   [
+    "2026-12-08",
+    "Queens Park Rangers",
+    "Wolverhampton",
+    0,
+    0,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-12-12",
+    "Queens Park Rangers",
+    "Watford",
+    2,
+    1,
+    3,
+    2,
+    ""
+   ],
+   [
+    "2026-12-12",
+    "Wolverhampton",
+    "Millwall",
+    0,
+    0,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-12-19",
+    "Norwich City",
+    "Wolverhampton",
+    1,
+    1,
+    3,
+    1,
+    ""
+   ],
+   [
+    "2026-12-19",
+    "Watford",
+    "Bolton",
+    3,
+    1,
+    3,
+    2,
+    ""
+   ],
+   [
+    "2026-12-26",
+    "Portsmouth",
+    "Watford",
+    3,
+    1,
+    4,
+    4,
+    ""
+   ],
+   [
+    "2026-12-26",
+    "Wolverhampton",
+    "Swansea City",
+    1,
+    0,
+    2,
+    2,
+    ""
+   ]
+  ],
+  "3414426": [
+   [
+    "2024-10-06",
+    "Brighton",
+    "Tottenham",
+    0,
+    2,
+    3,
+    2,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2025-05-25",
+    "Tottenham",
+    "Brighton",
+    1,
+    0,
+    1,
+    4,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2025-09-20",
+    "Brighton",
+    "Tottenham",
+    2,
+    1,
+    2,
+    2,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-04-18",
+    "Tottenham",
+    "Brighton",
+    1,
+    1,
+    2,
+    2,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-08-16",
+    "Tottenham",
+    "Hoffenheim",
+    2,
+    1,
+    2,
+    2,
+    ""
+   ],
+   [
+    "2026-08-22",
+    "Brentford",
+    "Tottenham",
+    2,
+    0,
+    3,
+    0,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-08-26",
+    "Tottenham",
+    "Charlton",
+    2,
+    0,
+    5,
+    1,
+    ""
+   ],
+   [
+    "2026-08-29",
+    "Tottenham",
+    "Newcastle United",
+    0,
+    0,
+    0,
+    2,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-09-05",
+    "Nottingham Forest",
+    "Tottenham",
+    0,
+    0,
+    0,
+    0,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-09-12",
+    "Tottenham",
+    "Everton",
+    0,
+    0,
+    0,
+    0,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-09-15",
+    "Liverpool",
+    "Tottenham",
+    1,
+    0,
+    3,
+    1,
+    ""
+   ],
+   [
+    "2026-09-19",
+    "Brighton",
+    "Arsenal",
+    2,
+    0,
+    3,
+    0,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-09-19",
+    "Tottenham",
+    "Aston Villa",
+    0,
+    1,
+    2,
+    3,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-10-10",
+    "Manchester United",
+    "Tottenham",
+    0,
+    0,
+    1,
+    1,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-10-10",
+    "Sunderland",
+    "Brighton",
+    0,
+    0,
+    0,
+    2,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-10-15",
+    "Brighton",
+    "Zalgiris Kaunas",
+    2,
+    0,
+    4,
+    0,
+    ""
+   ],
+   [
+    "2026-10-18",
+    "Brighton",
+    "Crystal Palace",
+    3,
+    0,
+    5,
+    0,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-10-19",
+    "Tottenham",
+    "Coventry",
+    1,
+    0,
+    3,
+    1,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-10-22",
+    "Jablonec",
+    "Brighton",
+    0,
+    0,
+    0,
+    0,
+    ""
+   ],
+   [
+    "2026-10-24",
+    "Chelsea",
+    "Tottenham",
+    0,
+    0,
+    0,
+    2,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-10-25",
+    "Liverpool",
+    "Brighton",
+    2,
+    0,
+    2,
+    0,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-10-28",
+    "Manchester City",
+    "Brighton",
+    1,
+    1,
+    2,
+    2,
+    ""
+   ],
+   [
+    "2026-10-31",
+    "Manchester City",
+    "Brighton",
+    0,
+    1,
+    0,
+    1,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-10-31",
+    "Tottenham",
+    "Crystal Palace",
+    1,
+    0,
+    2,
+    0,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-11-05",
+    "Getafe",
+    "Brighton",
+    0,
+    0,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-11-07",
+    "Leeds United",
+    "Tottenham",
+    0,
+    0,
+    1,
+    0,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-11-08",
+    "Brighton",
+    "Brentford",
+    2,
+    0,
+    2,
+    0,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-11-21",
+    "Tottenham",
+    "Ipswich Town",
+    1,
+    0,
+    2,
+    0,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-11-22",
+    "Hull City",
+    "Brighton",
+    0,
+    0,
+    2,
+    0,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-11-26",
+    "Brighton",
+    "CS Universitatea Craiova",
+    2,
+    0,
+    4,
+    0,
+    ""
+   ],
+   [
+    "2026-11-29",
+    "Brighton",
+    "Newcastle United",
+    0,
+    1,
+    0,
+    1,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-11-29",
+    "Sunderland",
+    "Tottenham",
+    0,
+    1,
+    0,
+    2,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-12-02",
+    "Bournemouth",
+    "Brighton",
+    0,
+    0,
+    0,
+    0,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-12-03",
+    "Tottenham",
+    "Fulham",
+    0,
+    1,
+    1,
+    1,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-12-05",
+    "Nottingham Forest",
+    "Brighton",
+    0,
+    0,
+    0,
+    0,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-12-06",
+    "Tottenham",
+    "Arsenal",
+    1,
+    0,
+    1,
+    1,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-12-10",
+    "Brighton",
+    "Monaco",
+    1,
+    0,
+    2,
+    2,
+    ""
+   ],
+   [
+    "2026-12-13",
+    "Brighton",
+    "Everton",
+    1,
+    0,
+    2,
+    1,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-12-14",
+    "Hull City",
+    "Tottenham",
+    2,
+    0,
+    2,
+    0,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-12-17",
+    "Panathinaikos",
+    "Brighton",
+    0,
+    1,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-12-19",
+    "Liverpool",
+    "Tottenham",
+    1,
+    0,
+    2,
+    1,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-12-20",
+    "Brighton",
+    "Ipswich Town",
+    1,
+    0,
+    4,
+    0,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-12-26",
+    "Fulham",
+    "Brighton",
+    0,
+    1,
+    0,
+    4,
+    "İngiltere Premier Lig"
+   ],
+   [
+    "2026-12-26",
+    "Tottenham",
+    "Bournemouth",
+    1,
+    0,
+    1,
+    0,
+    "İngiltere Premier Lig"
+   ]
+  ],
+  "3414407": [
+   [
+    "2024-09-21",
+    "Sheffield Utd",
+    "Derby County",
+    0,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2025-02-01",
+    "Derby County",
+    "Sheffield Utd",
+    0,
+    0,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2025-11-01",
+    "Sheffield Utd",
+    "Derby County",
+    0,
+    1,
+    1,
+    3,
+    ""
+   ],
+   [
+    "2026-05-02",
+    "Derby County",
+    "Sheffield Utd",
+    1,
+    0,
+    1,
+    2,
+    ""
+   ],
+   [
+    "2026-09-01",
+    "Portsmouth",
+    "Derby County",
+    0,
+    1,
+    0,
+    2,
+    ""
+   ],
+   [
+    "2026-09-05",
+    "Sheffield Utd",
+    "Norwich City",
+    1,
+    2,
+    1,
+    3,
+    ""
+   ],
+   [
+    "2026-09-05",
+    "West Ham",
+    "Derby County",
+    1,
+    0,
+    3,
+    0,
+    ""
+   ],
+   [
+    "2026-09-08",
+    "Blackburn Rovers",
+    "Sheffield Utd",
+    1,
+    2,
+    1,
+    2,
+    ""
+   ],
+   [
+    "2026-09-09",
+    "Derby County",
+    "West Bromwich",
+    0,
+    1,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-09-12",
+    "Derby County",
+    "Birmingham",
+    1,
+    1,
+    1,
+    2,
+    ""
+   ],
+   [
+    "2026-09-13",
+    "Sheffield Utd",
+    "Wolverhampton",
+    0,
+    0,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-09-16",
+    "Fleetwood",
+    "Sheffield Utd",
+    0,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-09-19",
+    "Burnley",
+    "Derby County",
+    1,
+    0,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-09-19",
+    "Stoke City",
+    "Sheffield Utd",
+    0,
+    0,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-10-10",
+    "Derby County",
+    "Wrexham",
+    1,
+    0,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-10-10",
+    "Sheffield Utd",
+    "Lincoln City",
+    1,
+    0,
+    3,
+    0,
+    ""
+   ],
+   [
+    "2026-10-14",
+    "Portsmouth",
+    "Sheffield Utd",
+    1,
+    0,
+    3,
+    2,
+    ""
+   ],
+   [
+    "2026-10-14",
+    "Queens Park Rangers",
+    "Derby County",
+    3,
+    0,
+    4,
+    1,
+    ""
+   ],
+   [
+    "2026-10-17",
+    "Bristol City",
+    "Sheffield Utd",
+    0,
+    1,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-10-17",
+    "Derby County",
+    "Stoke City",
+    0,
+    0,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-10-24",
+    "Sheffield Utd",
+    "Derby County",
+    0,
+    1,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-10-30",
+    "Sheffield Utd",
+    "Wrexham",
+    1,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-10-31",
+    "Millwall",
+    "Derby County",
+    3,
+    0,
+    4,
+    1,
+    ""
+   ],
+   [
+    "2026-11-03",
+    "Derby County",
+    "Norwich City",
+    0,
+    3,
+    0,
+    4,
+    ""
+   ],
+   [
+    "2026-11-03",
+    "Preston",
+    "Sheffield Utd",
+    1,
+    3,
+    2,
+    3,
+    ""
+   ],
+   [
+    "2026-11-06",
+    "Derby County",
+    "Bolton",
+    0,
+    1,
+    3,
+    1,
+    ""
+   ],
+   [
+    "2026-11-07",
+    "Charlton",
+    "Sheffield Utd",
+    1,
+    1,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-11-21",
+    "Sheffield Utd",
+    "Watford",
+    2,
+    0,
+    4,
+    0,
+    ""
+   ],
+   [
+    "2026-11-21",
+    "Southampton",
+    "Derby County",
+    0,
+    0,
+    2,
+    0,
+    ""
+   ],
+   [
+    "2026-11-24",
+    "Sheffield Utd",
+    "Southampton",
+    0,
+    1,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-11-24",
+    "Wolverhampton",
+    "Derby County",
+    1,
+    0,
+    3,
+    0,
+    ""
+   ],
+   [
+    "2026-11-28",
+    "Derby County",
+    "Watford",
+    0,
+    0,
+    0,
+    0,
+    ""
+   ],
+   [
+    "2026-11-28",
+    "Queens Park Rangers",
+    "Sheffield Utd",
+    0,
+    1,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-12-04",
+    "Sheffield Utd",
+    "West Ham",
+    1,
+    0,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-12-05",
+    "Middlesbrough",
+    "Derby County",
+    0,
+    1,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-12-08",
+    "Millwall",
+    "Sheffield Utd",
+    1,
+    0,
+    2,
+    2,
+    ""
+   ],
+   [
+    "2026-12-09",
+    "Derby County",
+    "Bristol City",
+    1,
+    0,
+    3,
+    0,
+    ""
+   ],
+   [
+    "2026-12-12",
+    "Blackburn Rovers",
+    "Derby County",
+    0,
+    0,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-12-12",
+    "Sheffield Utd",
+    "Burnley",
+    3,
+    0,
+    3,
+    0,
+    ""
+   ],
+   [
+    "2026-12-18",
+    "West Bromwich",
+    "Sheffield Utd",
+    1,
+    0,
+    2,
+    0,
+    ""
+   ],
+   [
+    "2026-12-19",
+    "Derby County",
+    "Lincoln City",
+    0,
+    0,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-12-26",
+    "Preston",
+    "Derby County",
+    0,
+    0,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-12-26",
+    "Sheffield Utd",
+    "Middlesbrough",
+    1,
+    0,
+    1,
+    0,
+    ""
+   ]
+  ],
+  "3414401": [
+   [
+    "2024-10-22",
+    "Stoke City",
+    "Bristol City",
+    2,
+    0,
+    2,
+    2,
+    ""
+   ],
+   [
+    "2025-02-12",
+    "Bristol City",
+    "Stoke City",
+    1,
+    0,
+    2,
+    0,
+    ""
+   ],
+   [
+    "2025-11-01",
+    "Stoke City",
+    "Bristol City",
+    3,
+    0,
+    5,
+    1,
+    ""
+   ],
+   [
+    "2026-05-02",
+    "Bristol City",
+    "Stoke City",
+    1,
+    0,
+    2,
+    0,
+    ""
+   ],
+   [
+    "2026-09-01",
+    "Stoke City",
+    "Norwich City",
+    1,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-09-05",
+    "Burnley",
+    "Bristol City",
+    0,
+    0,
+    1,
+    2,
+    ""
+   ],
+   [
+    "2026-09-05",
+    "Stoke City",
+    "Charlton",
+    4,
+    0,
+    4,
+    0,
+    ""
+   ],
+   [
+    "2026-09-08",
+    "Cardiff City",
+    "Stoke City",
+    0,
+    1,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-09-12",
+    "Southampton",
+    "Bristol City",
+    1,
+    0,
+    4,
+    1,
+    ""
+   ],
+   [
+    "2026-09-12",
+    "Watford",
+    "Stoke City",
+    0,
+    1,
+    1,
+    2,
+    ""
+   ],
+   [
+    "2026-09-15",
+    "Bristol City",
+    "Lincoln City",
+    0,
+    0,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-09-18",
+    "Bristol City",
+    "Watford",
+    1,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-09-19",
+    "Stoke City",
+    "Sheffield United",
+    0,
+    0,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-10-03",
+    "Crystal Palace",
+    "Bristol City",
+    0,
+    1,
+    0,
+    2,
+    ""
+   ],
+   [
+    "2026-10-10",
+    "Bolton",
+    "Stoke City",
+    0,
+    1,
+    1,
+    2,
+    ""
+   ],
+   [
+    "2026-10-10",
+    "Charlton",
+    "Bristol City",
+    1,
+    1,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-10-13",
+    "Bristol City",
+    "Blackburn Rovers",
+    0,
+    1,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-10-13",
+    "Stoke City",
+    "Middlesbrough",
+    0,
+    0,
+    2,
+    3,
+    ""
+   ],
+   [
+    "2026-10-17",
+    "Bristol City",
+    "Sheffield United",
+    0,
+    1,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-10-17",
+    "Derby County",
+    "Stoke City",
+    0,
+    0,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-10-24",
+    "Stoke City",
+    "Bristol City",
+    0,
+    0,
+    0,
+    0,
+    ""
+   ],
+   [
+    "2026-10-31",
+    "Bolton",
+    "Bristol City",
+    1,
+    1,
+    2,
+    3,
+    ""
+   ],
+   [
+    "2026-10-31",
+    "Stoke City",
+    "Preston",
+    1,
+    0,
+    2,
+    0,
+    ""
+   ],
+   [
+    "2026-11-03",
+    "Blackburn Rovers",
+    "Stoke City",
+    0,
+    1,
+    1,
+    2,
+    ""
+   ],
+   [
+    "2026-11-04",
+    "Bristol City",
+    "Wolverhampton",
+    1,
+    0,
+    1,
+    2,
+    ""
+   ],
+   [
+    "2026-11-07",
+    "Bristol City",
+    "Norwich City",
+    0,
+    1,
+    0,
+    5,
+    ""
+   ],
+   [
+    "2026-11-07",
+    "Portsmouth",
+    "Stoke City",
+    1,
+    0,
+    1,
+    2,
+    ""
+   ],
+   [
+    "2026-11-21",
+    "Middlesbrough",
+    "Bristol City",
+    1,
+    0,
+    2,
+    0,
+    ""
+   ],
+   [
+    "2026-11-21",
+    "Stoke City",
+    "Birmingham",
+    0,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-11-24",
+    "Bristol City",
+    "Wrexham",
+    0,
+    1,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-11-25",
+    "Stoke City",
+    "Millwall",
+    2,
+    0,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-11-28",
+    "West Bromwich",
+    "Bristol City",
+    0,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-11-28",
+    "West Ham",
+    "Stoke City",
+    0,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-12-05",
+    "Bristol City",
+    "Swansea City",
+    1,
+    2,
+    2,
+    4,
+    ""
+   ],
+   [
+    "2026-12-05",
+    "Stoke City",
+    "Queens Park Rangers",
+    1,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-12-09",
+    "Derby County",
+    "Bristol City",
+    1,
+    0,
+    3,
+    0,
+    ""
+   ],
+   [
+    "2026-12-09",
+    "Lincoln City",
+    "Stoke City",
+    2,
+    0,
+    2,
+    0,
+    ""
+   ],
+   [
+    "2026-12-12",
+    "Stoke City",
+    "West Bromwich",
+    1,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-12-12",
+    "West Ham",
+    "Bristol City",
+    0,
+    0,
+    2,
+    0,
+    ""
+   ],
+   [
+    "2026-12-19",
+    "Bristol City",
+    "Cardiff City",
+    1,
+    1,
+    1,
+    4,
+    ""
+   ],
+   [
+    "2026-12-19",
+    "Burnley",
+    "Stoke City",
+    0,
+    2,
+    3,
+    3,
+    ""
+   ],
+   [
+    "2026-12-26",
+    "Queens Park Rangers",
+    "Bristol City",
+    0,
+    0,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-12-26",
+    "Stoke City",
+    "Wrexham",
+    0,
+    2,
+    1,
+    2,
+    ""
+   ]
+  ],
+  "3414408": [
+   [
+    "2024-11-30",
+    "Preston",
+    "W. Bromwich",
+    0,
+    1,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2025-01-01",
+    "W. Bromwich",
+    "Preston",
+    3,
+    0,
+    3,
+    1,
+    ""
+   ],
+   [
+    "2025-10-18",
+    "W. Bromwich",
+    "Preston",
+    1,
+    0,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-04-18",
+    "Preston",
+    "W. Bromwich",
+    0,
+    1,
+    0,
+    2,
+    ""
+   ],
+   [
+    "2026-09-01",
+    "Preston",
+    "Bristol City",
+    0,
+    1,
+    1,
+    3,
+    ""
+   ],
+   [
+    "2026-09-02",
+    "W. Bromwich",
+    "Charlton",
+    0,
+    0,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-09-05",
+    "Preston",
+    "Blackburn Rovers",
+    2,
+    0,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-09-05",
+    "W. Bromwich",
+    "Watford",
+    1,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-09-08",
+    "Watford",
+    "Preston",
+    0,
+    1,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-09-09",
+    "Derby County",
+    "W. Bromwich",
+    0,
+    1,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-09-12",
+    "Preston",
+    "Lincoln City",
+    0,
+    0,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-09-12",
+    "W. Bromwich",
+    "Queens Park Rangers",
+    1,
+    1,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-09-19",
+    "Queens Park Rangers",
+    "Preston",
+    0,
+    2,
+    2,
+    2,
+    ""
+   ],
+   [
+    "2026-09-20",
+    "Wolverhampton",
+    "W. Bromwich",
+    0,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-10-10",
+    "Preston",
+    "Millwall",
+    0,
+    0,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-10-10",
+    "W. Bromwich",
+    "Birmingham",
+    0,
+    1,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-10-13",
+    "Birmingham",
+    "Preston",
+    3,
+    0,
+    4,
+    0,
+    ""
+   ],
+   [
+    "2026-10-13",
+    "Wrexham",
+    "W. Bromwich",
+    0,
+    0,
+    1,
+    2,
+    ""
+   ],
+   [
+    "2026-10-17",
+    "W. Bromwich",
+    "Blackburn Rovers",
+    1,
+    2,
+    3,
+    2,
+    ""
+   ],
+   [
+    "2026-10-17",
+    "Wrexham",
+    "Preston",
+    2,
+    1,
+    4,
+    1,
+    ""
+   ],
+   [
+    "2026-10-24",
+    "Preston",
+    "W. Bromwich",
+    0,
+    0,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-10-31",
+    "Stoke City",
+    "Preston",
+    1,
+    0,
+    2,
+    0,
+    ""
+   ],
+   [
+    "2026-10-31",
+    "West Ham",
+    "W. Bromwich",
+    1,
+    1,
+    1,
+    3,
+    ""
+   ],
+   [
+    "2026-11-03",
+    "Preston",
+    "Sheffield United",
+    1,
+    3,
+    2,
+    3,
+    ""
+   ],
+   [
+    "2026-11-03",
+    "W. Bromwich",
+    "Southampton",
+    1,
+    0,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-11-07",
+    "Preston",
+    "Southampton",
+    1,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-11-07",
+    "W. Bromwich",
+    "Millwall",
+    0,
+    0,
+    3,
+    0,
+    ""
+   ],
+   [
+    "2026-11-21",
+    "Swansea City",
+    "W. Bromwich",
+    2,
+    2,
+    2,
+    2,
+    ""
+   ],
+   [
+    "2026-11-21",
+    "West Ham",
+    "Preston",
+    0,
+    1,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-11-24",
+    "Cardiff City",
+    "Preston",
+    0,
+    2,
+    0,
+    4,
+    ""
+   ],
+   [
+    "2026-11-25",
+    "Bolton",
+    "W. Bromwich",
+    0,
+    1,
+    1,
+    3,
+    ""
+   ],
+   [
+    "2026-11-28",
+    "Preston",
+    "Norwich City",
+    0,
+    0,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-11-28",
+    "W. Bromwich",
+    "Bristol City",
+    0,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-12-05",
+    "Portsmouth",
+    "W. Bromwich",
+    0,
+    1,
+    0,
+    2,
+    ""
+   ],
+   [
+    "2026-12-06",
+    "Burnley",
+    "Preston",
+    1,
+    0,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-12-08",
+    "W. Bromwich",
+    "Cardiff City",
+    1,
+    0,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-12-09",
+    "Preston",
+    "Portsmouth",
+    0,
+    0,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-12-12",
+    "Preston",
+    "Middlesbrough",
+    0,
+    1,
+    1,
+    3,
+    ""
+   ],
+   [
+    "2026-12-12",
+    "Stoke City",
+    "W. Bromwich",
+    1,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-12-18",
+    "W. Bromwich",
+    "Sheffield United",
+    1,
+    0,
+    2,
+    0,
+    ""
+   ],
+   [
+    "2026-12-19",
+    "Swansea City",
+    "Preston",
+    1,
+    0,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-12-26",
+    "Lincoln City",
+    "W. Bromwich",
+    0,
+    0,
+    0,
+    0,
+    ""
+   ],
+   [
+    "2026-12-26",
+    "Preston",
+    "Derby County",
+    0,
+    0,
+    1,
+    1,
     ""
    ]
   ]

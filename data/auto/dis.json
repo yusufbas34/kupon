@@ -1,110 +1,1331 @@
 {
- "gun": "2026-12-28",
+ "gun": "2026-12-29",
  "kaynak": {
+  "bsd": {
+   "3409915": {
+    "eksik": {
+     "Benfica": [
+      "Jhon Durán (sakat)",
+      "Leandro Barreiro (sakat)"
+     ],
+     "Sporting CP": []
+    }
+   },
+   "3409917": {
+    "eksik": {
+     "Casa Pia": [],
+     "Famalicao": [
+      "Finn van Breemen (sakat)"
+     ]
+    }
+   },
+   "3414398": {
+    "eksik": {
+     "Swansea City": [
+      "Adam Idah (sakat)",
+      "Gonçalo Franco (sakat)",
+      "Jay Fulton (sakat)",
+      "Marko Stamenić (sakat)",
+      "Moussa Kounfolo Yeo (sakat)",
+      "Tiago Parente (sakat)"
+     ],
+     "QPR": [
+      "Alfie Lloyd (sakat)",
+      "Amadou Salif Mbengue (sakat)",
+      "Dennis Cirkin (sakat)",
+      "Jake Clarke-Salter (sakat)",
+      "Jimmy Dunne (sakat)",
+      "Kwame Poku (sakat)"
+     ]
+    }
+   },
+   "3414399": {
+    "eksik": {
+     "Norwich City": [
+      "Ali Ahmed (sakat)",
+      "Anis Ben Slimane (sakat)",
+      "Kenny McLean (cezalı)",
+      "Mohamed Touré (sakat)",
+      "Oscar Schwartau (sakat)",
+      "Ruairi McConville (sakat)"
+     ],
+     "Charlton": [
+      "Collins Sichenje (sakat)",
+      "Danny McNamara (sakat)",
+      "Harvey Knibbs (sakat)",
+      "Joe Rankin-Costello (sakat)",
+      "Nathaniel Chalobah (sakat)",
+      "Robert Apter (sakat)",
+      "William Mannion (sakat)"
+     ]
+    }
+   },
+   "3414400": {
+    "eksik": {
+     "Southampton": [
+      "Flynn Downes (sakat)",
+      "James Bree (sakat)",
+      "Welington (sakat)"
+     ],
+     "West Ham": [
+      "Alphonse Aréola (sakat)",
+      "Edson Álvarez (sakat)",
+      "Edvin Austbø (sakat)",
+      "Jarrod Bowen (sakat)",
+      "Kyle Walker-Peters (sakat)",
+      "Manor Solomon (sakat)"
+     ]
+    }
+   },
+   "3414401": {
+    "eksik": {
+     "Bristol City": [
+      "Cameron Pring (sakat)",
+      "Lorent Tolaj (sakat)",
+      "Scott Twine (sakat)"
+     ],
+     "Stoke City": [
+      "Ato Ampah (sakat)",
+      "Djibril Soumaré (sakat)",
+      "Eric Bocat (sakat)",
+      "Lamine Cissé (sakat)"
+     ]
+    }
+   },
+   "3414402": {
+    "eksik": {
+     "Millwall": [
+      "Caleb Taylor (sakat)",
+      "Daniel Kelly (sakat)",
+      "Filip Marschall (sakat)",
+      "Josh Coburn (sakat)",
+      "Zak Sturge (sakat)"
+     ],
+     "Portsmouth": [
+      "Colby Bishop (sakat)",
+      "Conor Shaughnessy (sakat)",
+      "Jayden Meghoma (sakat)",
+      "Josh Murphy (sakat)",
+      "Keshi Anderson (sakat)",
+      "Luke Brooke-Smith (sakat)",
+      "Marko Milovanović (sakat)",
+      "Nicolas Schmid (sakat)",
+      "Thomas Waddingham (sakat)"
+     ]
+    }
+   },
+   "3414403": {
+    "eksik": {
+     "Wrexham": [
+      "Callum O'Hare (sakat)",
+      "Josh Windass (sakat)",
+      "Oliver Rathbone (sakat)",
+      "Sam Smith (sakat)",
+      "Zak Vyner (sakat)"
+     ],
+     "Blackburn R.": [
+      "Adam Forshaw (sakat)",
+      "Balázs Tóth (sakat)",
+      "Mathias Jørgensen (sakat)",
+      "Ryan Alebiosu (sakat)",
+      "Scott Wharton (sakat)",
+      "Todd Cantwell (cezalı)"
+     ]
+    }
+   },
+   "3414404": {
+    "eksik": {
+     "Burnley": [
+      "Hannibal Mejbri (sakat)",
+      "Hjalmar Ekdal (sakat)",
+      "Jacob Bruun Larsen (sakat)",
+      "Jordan Beyer (sakat)",
+      "Kyle Walker (sakat)",
+      "Mike Trésor (sakat)",
+      "Reo Hatate (sakat)"
+     ],
+     "Lincoln City": [
+      "Conor McGrandles (sakat)",
+      "Daniel Oyegoke (sakat)",
+      "Deji Elerewe (sakat)"
+     ]
+    }
+   },
+   "3414405": {
+    "eksik": {
+     "Birmingham": [
+      "Ethan Laird (sakat)",
+      "Marc Leonard (sakat)"
+     ],
+     "Cardiff City": [
+      "Dylan Lawlor (sakat)",
+      "Gabriel Osho (sakat)",
+      "Perry Ng (sakat)",
+      "William Fish (sakat)"
+     ]
+    }
+   },
+   "3414406": {
+    "eksik": {
+     "Middlesbrough": [
+      "Alfie Jones (sakat)",
+      "Connor Barron (sakat)",
+      "Myles Peart-Harris (sakat)",
+      "Will Lankshear (sakat)"
+     ],
+     "Bolton": [
+      "John McAtee (sakat)",
+      "Sam Dalby (sakat)"
+     ]
+    }
+   },
+   "3414407": {
+    "eksik": {
+     "Derby County": [
+      "Craig Forsyth (sakat)",
+      "David Ozoh (sakat)",
+      "Derry Murkin (sakat)",
+      "Henrik Wendel Meister (sakat)",
+      "Matt Clarke (sakat)",
+      "Sondre Langås (sakat)"
+     ],
+     "Sheffield Utd": [
+      "Femi Seriki (sakat)",
+      "Harrison Burrows (sakat)",
+      "Joe Rothwell (sakat)",
+      "Matt Doherty (sakat)",
+      "Ryan One (sakat)",
+      "Tahith Chong (sakat)"
+     ]
+    }
+   },
+   "3414408": {
+    "eksik": {
+     "W. Bromwich": [
+      "Brayann Pereira (sakat)",
+      "Conor Townsend (sakat)",
+      "Isaac Price (sakat)",
+      "Nolan Galves (sakat)",
+      "Ousmane Diakité (sakat)",
+      "Rabby Nzingoula (cezalı)",
+      "Tammer Bany (sakat)",
+      "Toby Collyer (sakat)"
+     ],
+     "Preston": [
+      "Andrew Hughes (sakat)",
+      "Callum Lang (sakat)",
+      "Harry Clarke (sakat)",
+      "Johnny Kenny (sakat)",
+      "Liam Lindsay (sakat)",
+      "Pol Valentín (sakat)"
+     ]
+    }
+   },
+   "3414409": {
+    "eksik": {
+     "Watford": [
+      "Jeremy Ngakia (sakat)",
+      "Jordan Zemura (sakat)",
+      "Marc Bola (sakat)",
+      "Nikoloz Chikovani (sakat)",
+      "Othmane Maamma (sakat)",
+      "Soumaila Coulibaly (sakat)"
+     ],
+     "Wolverhampton": [
+      "Ghislain Konan (sakat)",
+      "Jordan James (sakat)",
+      "Ladislav Krejčí (sakat)",
+      "Nasser Djiga (sakat)",
+      "Raúl Jiménez (sakat)"
+     ]
+    }
+   },
+   "3414425": {
+    "eksik": {
+     "Everton": [
+      "Christian Nørgaard (sakat)",
+      "Jack Grealish (sakat)"
+     ],
+     "Man. City": [
+      "Mateo Kovačić (sakat)"
+     ]
+    }
+   },
+   "3414426": {
+    "eksik": {
+     "Tottenham": [
+      "Mykhailo Mudryk (sakat)",
+      "Richarlison (sakat)",
+      "Sávio (sakat)",
+      "Tosin Adarabioyo (sakat)",
+      "Wilson Odobert (sakat)",
+      "Xavi Simons (sakat)"
+     ],
+     "Brighton": [
+      "Kaoru Mitoma (sakat)",
+      "Lewis Dunk (sakat)",
+      "Malick Yalcouyé (sakat)",
+      "Stefanos Tzimas (sakat)"
+     ]
+    }
+   },
+   "3414427": {
+    "eksik": {
+     "Hull City": [
+      "Brooke Norton-Cuffy (cezalı)",
+      "Eliot Matazo (sakat)",
+      "Elliot Stroud (sakat)",
+      "Hidemasa Morita (sakat)",
+      "Lewie Coyle (sakat)",
+      "Lucas Gourna-Douath (cezalı)",
+      "Matt Targett (sakat)",
+      "Oliver McBurnie (sakat)",
+      "Tim Iroegbunam (sakat)"
+     ],
+     "Leeds Utd": [
+      "Anton Stach (sakat)",
+      "Brenden Aaronson (sakat)",
+      "Gabriel Gudmundsson (sakat)",
+      "Mateo Joseph (sakat)"
+     ]
+    }
+   }
+  },
   "football_analytics": {
-   "3409910": {
+   "3409915": {
     "lam": [
-     2.473,
-     0.512
+     1.869,
+     1.364
     ]
    },
-   "3409911": {
+   "3409917": {
     "lam": [
-     1.031,
-     2.129
+     0.824,
+     1.544
     ]
    },
-   "3409916": {
+   "3414401": {
     "lam": [
-     1.365,
-     1.116
+     1.231,
+     1.311
+    ]
+   },
+   "3414402": {
+    "lam": [
+     1.573,
+     1.122
+    ]
+   },
+   "3414404": {
+    "lam": [
+     1.866,
+     1.238
+    ]
+   },
+   "3414407": {
+    "lam": [
+     1.38,
+     1.546
+    ]
+   },
+   "3414409": {
+    "lam": [
+     0.924,
+     1.782
+    ]
+   },
+   "3414425": {
+    "lam": [
+     1.089,
+     1.602
+    ]
+   },
+   "3414427": {
+    "lam": [
+     1.234,
+     0.942
     ]
    }
   },
   "odds_api": {
-   "3409910": {
+   "3414398": {
     "ms": {
-     "0": 0.8651,
-     "2": 0.0419,
-     "1": 0.093
+     "2": 0.284,
+     "0": 0.452,
+     "1": 0.264
     },
     "au": {
-     "3.5": 0.5117
+     "2.5": 0.5512
     },
     "oran": {
-     "1": 1.079,
-     "2": 22.787,
-     "X": 10.114,
-     "3.5 Over": 1.825,
-     "3.5 Under": 1.912
+     "2": 3.272,
+     "1": 2.055,
+     "X": 3.519,
+     "2.5 Over": 1.688,
+     "2.5 Under": 2.073
+    },
+    "n": 22
+   },
+   "3414399": {
+    "ms": {
+     "2": 0.162,
+     "0": 0.6286,
+     "1": 0.2094
+    },
+    "au": {
+     "2.5": 0.6013
+    },
+    "oran": {
+     "2": 5.761,
+     "1": 1.48,
+     "X": 4.447,
+     "2.5 Over": 1.557,
+     "2.5 Under": 2.348
+    },
+    "n": 22
+   },
+   "3414400": {
+    "ms": {
+     "0": 0.3635,
+     "2": 0.382,
+     "1": 0.2545
+    },
+    "au": {
+     "2.5": 0.6023,
+     "3.5": 0.4039
+    },
+    "oran": {
+     "1": 2.553,
+     "2": 2.43,
+     "X": 3.647,
+     "2.5 Over": 1.533,
+     "2.5 Under": 2.323,
+     "3.5 Over": 2.3,
+     "3.5 Under": 1.558
+    },
+    "n": 22
+   },
+   "3414401": {
+    "ms": {
+     "0": 0.3038,
+     "2": 0.414,
+     "1": 0.2822
+    },
+    "au": {
+     "2.5": 0.4623
+    },
+    "oran": {
+     "1": 3.065,
+     "2": 2.249,
+     "X": 3.299,
+     "2.5 Over": 2.017,
+     "2.5 Under": 1.734
+    },
+    "n": 22
+   },
+   "3414402": {
+    "ms": {
+     "0": 0.4613,
+     "2": 0.2578,
+     "1": 0.2809
+    },
+    "au": {
+     "2.5": 0.4596
+    },
+    "oran": {
+     "1": 2.018,
+     "2": 3.618,
+     "X": 3.315,
+     "2.5 Over": 2.031,
+     "2.5 Under": 1.726
+    },
+    "n": 22
+   },
+   "3414403": {
+    "ms": {
+     "2": 0.2075,
+     "0": 0.529,
+     "1": 0.2636
+    },
+    "au": {
+     "2.5": 0.4723
+    },
+    "oran": {
+     "2": 4.495,
+     "1": 1.76,
+     "X": 3.533,
+     "2.5 Over": 1.965,
+     "2.5 Under": 1.759
+    },
+    "n": 22
+   },
+   "3414404": {
+    "ms": {
+     "0": 0.422,
+     "2": 0.2976,
+     "1": 0.2804
+    },
+    "au": {
+     "2.5": 0.5007
+    },
+    "oran": {
+     "1": 2.206,
+     "2": 3.134,
+     "X": 3.32,
+     "2.5 Over": 1.87,
+     "2.5 Under": 1.874
+    },
+    "n": 22
+   },
+   "3414405": {
+    "ms": {
+     "0": 0.5143,
+     "2": 0.255,
+     "1": 0.2307
+    },
+    "au": {
+     "3.5": 0.48
+    },
+    "oran": {
+     "1": 1.807,
+     "2": 3.647,
+     "X": 4.028,
+     "3.5 Over": 1.945,
+     "3.5 Under": 1.797
+    },
+    "n": 22
+   },
+   "3414406": {
+    "ms": {
+     "2": 0.1317,
+     "0": 0.6897,
+     "1": 0.1786
+    },
+    "au": {
+     "3.5": 0.4588
+    },
+    "oran": {
+     "2": 7.121,
+     "1": 1.349,
+     "X": 5.215,
+     "3.5 Over": 2.018,
+     "3.5 Under": 1.711
+    },
+    "n": 22
+   },
+   "3414407": {
+    "ms": {
+     "0": 0.2871,
+     "2": 0.431,
+     "1": 0.282
+    },
+    "au": {
+     "2.5": 0.4817
+    },
+    "oran": {
+     "1": 3.243,
+     "2": 2.157,
+     "X": 3.297,
+     "2.5 Over": 1.943,
+     "2.5 Under": 1.805
+    },
+    "n": 22
+   },
+   "3414408": {
+    "ms": {
+     "2": 0.1276,
+     "0": 0.6668,
+     "1": 0.2057
+    },
+    "au": {
+     "2.5": 0.5367
+    },
+    "oran": {
+     "2": 7.337,
+     "1": 1.397,
+     "X": 4.53,
+     "2.5 Over": 1.729,
+     "2.5 Under": 2.002
+    },
+    "n": 22
+   },
+   "3414409": {
+    "ms": {
+     "0": 0.1746,
+     "2": 0.6035,
+     "1": 0.2219
+    },
+    "au": {
+     "2.5": 0.567
+    },
+    "oran": {
+     "1": 5.334,
+     "2": 1.539,
+     "X": 4.186,
+     "2.5 Over": 1.647,
+     "2.5 Under": 2.157
+    },
+    "n": 22
+   },
+   "3414476": {
+    "ms": {
+     "2": 0.3345,
+     "0": 0.6655
+    },
+    "hnd": {
+     "-5.5": 0.4964
+    },
+    "au": {
+     "180.5": 0.522,
+     "181.5": 0.498
+    },
+    "oran": {
+     "2": 2.811,
+     "1": 1.411,
+     "hnd -5.5 2": 1.873,
+     "hnd -5.5 1": 1.9,
+     "180.5 Over": 1.784,
+     "180.5 Under": 1.948,
+     "181.5 Over": 1.881,
+     "181.5 Under": 1.866
     },
     "n": 20
    },
-   "3409911": {
+   "3414477": {
     "ms": {
-     "2": 0.5573,
-     "0": 0.1925,
-     "1": 0.2502
+     "0": 0.3462,
+     "2": 0.6538
     },
     "au": {
-     "2.5": 0.5039
+     "184.5": 0.5073,
+     "183.5": 0.5041
+    },
+    "hnd": {
+     "4.5": 0.4942,
+     "5.5": 0.5038
     },
     "oran": {
-     "2": 1.665,
-     "1": 4.83,
-     "X": 3.708,
-     "2.5 Over": 1.856,
-     "2.5 Under": 1.888
+     "1": 2.725,
+     "2": 1.441,
+     "184.5 Over": 1.853,
+     "184.5 Under": 1.907,
+     "hnd 4.5 1": 1.912,
+     "hnd 4.5 2": 1.868,
+     "hnd 5.5 1": 1.874,
+     "hnd 5.5 2": 1.903,
+     "183.5 Over": 1.827,
+     "183.5 Under": 1.857
     },
     "n": 20
    },
-   "3409916": {
+   "3414478": {
     "ms": {
-     "2": 0.2646,
-     "0": 0.4512,
-     "1": 0.2842
+     "0": 0.604,
+     "2": 0.396
+    },
+    "hnd": {
+     "-3.5": 0.5057
     },
     "au": {
-     "2.5": 0.4551
+     "161.5": 0.503,
+     "162.5": 0.498
     },
     "oran": {
-     "2": 3.495,
-     "1": 2.05,
-     "X": 3.253,
-     "2.5 Over": 2.048,
-     "2.5 Under": 1.71
+     "1": 1.564,
+     "2": 2.388,
+     "hnd -3.5 1": 1.863,
+     "hnd -3.5 2": 1.906,
+     "161.5 Over": 1.875,
+     "161.5 Under": 1.897,
+     "162.5 Over": 1.871,
+     "162.5 Under": 1.856
     },
     "n": 20
+   },
+   "3414479": {
+    "ms": {
+     "0": 0.5429,
+     "2": 0.4571
+    },
+    "hnd": {
+     "-2.5": 0.4829,
+     "-1.5": 0.5102
+    },
+    "au": {
+     "168.5": 0.5032
+    },
+    "oran": {
+     "1": 1.729,
+     "2": 2.054,
+     "hnd -2.5 1": 1.934,
+     "hnd -2.5 2": 1.806,
+     "hnd -1.5 1": 1.85,
+     "hnd -1.5 2": 1.927,
+     "168.5 Over": 1.857,
+     "168.5 Under": 1.881
+    },
+    "n": 20
+   },
+   "3414480": {
+    "ms": {
+     "0": 0.7092,
+     "2": 0.2908
+    },
+    "hnd": {
+     "-6.5": 0.516
+    },
+    "au": {
+     "176.5": 0.4978
+    },
+    "oran": {
+     "1": 1.328,
+     "2": 3.24,
+     "hnd -6.5 1": 1.819,
+     "hnd -6.5 2": 1.939,
+     "176.5 Over": 1.873,
+     "176.5 Under": 1.857
+    },
+    "n": 20
+   },
+   "3414582": {
+    "ms": {
+     "0": 0.6644,
+     "2": 0.3356
+    },
+    "hnd": {
+     "-5.5": 0.5083,
+     "-6.5": 0.4921
+    },
+    "au": {
+     "230.5": 0.4873,
+     "229.5": 0.5021
+    },
+    "oran": {
+     "1": 1.439,
+     "2": 2.85,
+     "hnd -5.5 1": 1.88,
+     "hnd -5.5 2": 1.944,
+     "230.5 Over": 1.925,
+     "230.5 Under": 1.83,
+     "229.5 Over": 1.885,
+     "229.5 Under": 1.901,
+     "hnd -6.5 1": 1.91,
+     "hnd -6.5 2": 1.85
+    },
+    "n": 25
+   },
+   "3414583": {
+    "ms": {
+     "2": 0.2468,
+     "0": 0.7532
+    },
+    "hnd": {
+     "-9.5": 0.4968
+    },
+    "au": {
+     "219.5": 0.5011,
+     "218.5": 0.5053
+    },
+    "oran": {
+     "2": 3.872,
+     "1": 1.268,
+     "hnd -9.5 2": 1.898,
+     "hnd -9.5 1": 1.922,
+     "219.5 Over": 1.889,
+     "219.5 Under": 1.897,
+     "218.5 Over": 1.877,
+     "218.5 Under": 1.917
+    },
+    "n": 25
+   },
+   "3414584": {
+    "ms": {
+     "2": 0.3866,
+     "0": 0.6134
+    },
+    "au": {
+     "222.5": 0.5039,
+     "223.5": 0.4968
+    },
+    "hnd": {
+     "-4.5": 0.4976
+    },
+    "oran": {
+     "2": 2.479,
+     "1": 1.562,
+     "222.5 Over": 1.887,
+     "222.5 Under": 1.916,
+     "hnd -4.5 2": 1.897,
+     "hnd -4.5 1": 1.916,
+     "223.5 Over": 1.872,
+     "223.5 Under": 1.848
+    },
+    "n": 25
+   },
+   "3414585": {
+    "ms": {
+     "0": 0.7678,
+     "2": 0.2322
+    },
+    "hnd": {
+     "-10.5": 0.4941,
+     "-9.5": 0.5102
+    },
+    "au": {
+     "222.5": 0.5005,
+     "221.5": 0.5097
+    },
+    "oran": {
+     "1": 1.242,
+     "2": 4.111,
+     "hnd -10.5 1": 1.92,
+     "hnd -10.5 2": 1.876,
+     "222.5 Over": 1.906,
+     "222.5 Under": 1.911,
+     "hnd -9.5 1": 1.852,
+     "hnd -9.5 2": 1.928,
+     "221.5 Over": 1.81,
+     "221.5 Under": 1.882
+    },
+    "n": 25
+   },
+   "3414425": {
+    "ms": {
+     "0": 0.1878,
+     "2": 0.589,
+     "1": 0.2231
+    },
+    "au": {
+     "2.5": 0.5966
+    },
+    "oran": {
+     "1": 5.08,
+     "2": 1.616,
+     "X": 4.271,
+     "2.5 Over": 1.585,
+     "2.5 Under": 2.346
+    },
+    "n": 25
+   },
+   "3414426": {
+    "ms": {
+     "2": 0.385,
+     "0": 0.3302,
+     "1": 0.2848
+    },
+    "au": {
+     "2.5": 0.5226
+    },
+    "oran": {
+     "2": 2.47,
+     "1": 2.88,
+     "X": 3.339,
+     "2.5 Over": 1.818,
+     "2.5 Under": 1.989
+    },
+    "n": 25
+   },
+   "3414427": {
+    "ms": {
+     "0": 0.2172,
+     "2": 0.514,
+     "1": 0.2688
+    },
+    "au": {
+     "2.5": 0.4579
+    },
+    "oran": {
+     "1": 4.38,
+     "2": 1.848,
+     "X": 3.536,
+     "2.5 Over": 2.063,
+     "2.5 Under": 1.743
+    },
+    "n": 25
+   },
+   "3409917": {
+    "ms": {
+     "0": 0.3302,
+     "2": 0.3812,
+     "1": 0.2887
+    },
+    "au": {
+     "2.5": 0.4587
+    },
+    "oran": {
+     "1": 2.813,
+     "2": 2.438,
+     "X": 3.218,
+     "2.5 Over": 2.028,
+     "2.5 Under": 1.718
+    },
+    "n": 20
+   },
+   "3414453": {
+    "ms": {
+     "2": 0.4488,
+     "0": 0.5512
+    },
+    "hnd": {
+     "-2.5": 0.4953
+    },
+    "au": {
+     "189.5": 0.5
+    },
+    "oran": {
+     "2": 2.077,
+     "1": 1.69,
+     "hnd -2.5 2": 1.855,
+     "hnd -2.5 1": 1.89,
+     "189.5 Over": 1.87,
+     "189.5 Under": 1.87
+    },
+    "n": 6
    }
   },
-  "sportmonks_oran": {},
-  "bsd": {
-   "3409910": {
-    "eksik": {
-     "Porto": [
-      "Santiago Giménez (sakat)"
-     ],
-     "N. Madeira": [
-      "Filipe Soares (sakat)"
-     ]
-    }
+  "sportmonks_oran": {
+   "3414425": {
+    "o": {
+     "iy 2.5 Alt": 1.1433,
+     "iy 2.5 Üst": 5.0917,
+     "kor 6.5 Alt": 6.64,
+     "kor 6.5 Üst": 1.05,
+     "kor 14.5 Üst": 5.7667,
+     "kor 14.5 Alt": 1.0767,
+     "ust 2.5 Alt": 2.3817,
+     "ust 2.5 Üst": 1.5867,
+     "ms 0 X": 4.2544,
+     "ms 0 1": 4.99,
+     "ms 0 2": 1.6025,
+     "kg 0 Var": 1.615,
+     "kg 0 Yok": 2.205,
+     "ust 3.5 Üst": 2.4417,
+     "ust 3.5 Alt": 1.54,
+     "ust 4.5 Alt": 1.2,
+     "ust 4.5 Üst": 4.158,
+     "ev 1.5 Alt": 1.345,
+     "ev 1.5 Üst": 3.1325,
+     "ev 2.5 Üst": 7.6667,
+     "ev 2.5 Alt": 1.0667,
+     "dep 2.5 Üst": 2.72,
+     "dep 2.5 Alt": 1.438,
+     "dep 3.5 Üst": 5.3667,
+     "dep 3.5 Alt": 1.13,
+     "depkor 6.5 Üst": 2.1,
+     "depkor 6.5 Alt": 1.66,
+     "iy 3.5 Üst": 13.0,
+     "iy 3.5 Alt": 1.03,
+     "iy 1.5 Üst": 2.2886,
+     "iy 1.5 Alt": 1.59,
+     "kor 10.5 Üst": 1.878,
+     "kor 10.5 Alt": 1.844,
+     "kor 7.5 Üst": 1.1333,
+     "kor 7.5 Alt": 4.4567,
+     "kor 12.5 Alt": 1.2833,
+     "kor 12.5 Üst": 3.0633,
+     "dep 1.5 Üst": 1.542,
+     "dep 1.5 Alt": 2.43,
+     "kor 11.5 Üst": 2.3575,
+     "kor 11.5 Alt": 1.51,
+     "kor 13.5 Üst": 4.0,
+     "kor 13.5 Alt": 1.155,
+     "ust 6.5 Üst": 14.9333,
+     "ust 6.5 Alt": 1.0167,
+     "kor 8.5 Üst": 1.28,
+     "kor 8.5 Alt": 3.0667,
+     "ust 5.5 Alt": 1.054,
+     "ust 5.5 Üst": 8.08,
+     "kor 9.5 Üst": 1.5325,
+     "kor 9.5 Alt": 2.3075,
+     "dep 0.5 Üst": 1.0767,
+     "dep 0.5 Alt": 6.1667,
+     "ev 0.5 Alt": 2.7,
+     "ev 0.5 Üst": 1.42,
+     "ust 0.5 Üst": 1.02,
+     "ust 0.5 Alt": 17.5,
+     "ust 1.5 Alt": 4.692,
+     "ust 1.5 Üst": 1.164,
+     "iy 0.5 Üst": 1.2733,
+     "iy 0.5 Alt": 3.62,
+     "ust 7.5 Üst": 36.0,
+     "ust 7.5 Alt": 1.01,
+     "iy 4.5 Üst": 36.0,
+     "iy 4.5 Alt": 1.01,
+     "evkor 4.5 Üst": 2.1,
+     "evkor 4.5 Alt": 1.66,
+     "kor 5.5 Üst": 1.01,
+     "kor 5.5 Alt": 11.0,
+     "kor 15.5 Üst": 8.0,
+     "kor 15.5 Alt": 1.05
+    },
+    "pd": {
+     "iy 2.5 Alt": 0.8158,
+     "iy 2.5 Üst": 0.1842,
+     "kor 6.5 Alt": 0.1388,
+     "kor 6.5 Üst": 0.8612,
+     "kor 14.5 Üst": 0.1602,
+     "kor 14.5 Alt": 0.8398,
+     "ust 2.5 Alt": 0.3999,
+     "ust 2.5 Üst": 0.6001,
+     "ms 0 X": 0.2219,
+     "ms 0 1": 0.1893,
+     "ms 0 2": 0.5888,
+     "kg 0 Var": 0.577,
+     "kg 0 Yok": 0.423,
+     "ust 3.5 Üst": 0.3869,
+     "ust 3.5 Alt": 0.6131,
+     "ust 4.5 Alt": 0.7757,
+     "ust 4.5 Üst": 0.2243,
+     "ev 1.5 Alt": 0.6996,
+     "ev 1.5 Üst": 0.3004,
+     "ev 2.5 Üst": 0.1222,
+     "ev 2.5 Alt": 0.8778,
+     "dep 2.5 Üst": 0.3459,
+     "dep 2.5 Alt": 0.6541,
+     "dep 3.5 Üst": 0.1748,
+     "dep 3.5 Alt": 0.8252,
+     "depkor 6.5 Üst": 0.4415,
+     "depkor 6.5 Alt": 0.5585,
+     "iy 3.5 Üst": 0.075,
+     "iy 3.5 Alt": 0.925,
+     "iy 1.5 Üst": 0.41,
+     "iy 1.5 Alt": 0.59,
+     "kor 10.5 Üst": 0.4954,
+     "kor 10.5 Alt": 0.5046,
+     "kor 7.5 Üst": 0.7964,
+     "kor 7.5 Alt": 0.2036,
+     "kor 12.5 Alt": 0.7039,
+     "kor 12.5 Üst": 0.2961,
+     "dep 1.5 Üst": 0.6118,
+     "dep 1.5 Alt": 0.3882,
+     "kor 11.5 Üst": 0.3906,
+     "kor 11.5 Alt": 0.6094,
+     "kor 13.5 Üst": 0.2259,
+     "kor 13.5 Alt": 0.7741,
+     "ust 6.5 Üst": 0.068,
+     "ust 6.5 Alt": 0.932,
+     "kor 8.5 Üst": 0.7054,
+     "kor 8.5 Alt": 0.2946,
+     "ust 5.5 Alt": 0.8843,
+     "ust 5.5 Üst": 0.1157,
+     "kor 9.5 Üst": 0.6009,
+     "kor 9.5 Alt": 0.3991,
+     "dep 0.5 Üst": 0.8512,
+     "dep 0.5 Alt": 0.1488,
+     "ev 0.5 Alt": 0.3447,
+     "ev 0.5 Üst": 0.6553,
+     "ust 0.5 Üst": 0.9438,
+     "ust 0.5 Alt": 0.0562,
+     "ust 1.5 Alt": 0.1997,
+     "ust 1.5 Üst": 0.8003,
+     "iy 0.5 Üst": 0.7396,
+     "iy 0.5 Alt": 0.2604,
+     "ust 7.5 Üst": 0.0273,
+     "ust 7.5 Alt": 0.9727,
+     "iy 4.5 Üst": 0.0273,
+     "iy 4.5 Alt": 0.9727,
+     "evkor 4.5 Üst": 0.4415,
+     "evkor 4.5 Alt": 0.5585,
+     "kor 5.5 Üst": 0.9159,
+     "kor 5.5 Alt": 0.0841,
+     "kor 15.5 Üst": 0.116,
+     "kor 15.5 Alt": 0.884
+    },
+    "n": 16
    },
-   "3409911": {
-    "eksik": {
-     "Maritimo": [],
-     "Braga": [
-      "Adrian Leon Barišić (sakat)",
-      "Gustaf Lagerbielke (sakat)",
-      "Jonas Wind (sakat)",
-      "Tomás Marqués (sakat)"
-     ]
-    }
+   "3414426": {
+    "o": {
+     "ms 0 2": 2.4643,
+     "ms 0 X": 3.3586,
+     "ms 0 1": 2.8129,
+     "depkor 4.5 Alt": 1.72,
+     "depkor 4.5 Üst": 2.0,
+     "evkor 5.5 Üst": 2.0,
+     "evkor 5.5 Alt": 1.72,
+     "ust 2.5 Üst": 1.8433,
+     "ust 2.5 Alt": 1.98,
+     "iy 0.5 Üst": 1.36,
+     "iy 0.5 Alt": 3.075,
+     "iy 3.5 Alt": 1.0267,
+     "iy 3.5 Üst": 15.3333,
+     "ust 0.5 Üst": 1.03,
+     "ust 0.5 Alt": 11.05,
+     "ust 6.5 Üst": 19.6,
+     "ust 6.5 Alt": 1.0133,
+     "ev 2.5 Üst": 5.425,
+     "ev 2.5 Alt": 1.125,
+     "ust 1.5 Alt": 3.7467,
+     "ust 1.5 Üst": 1.2567,
+     "ust 3.5 Üst": 2.9933,
+     "ust 3.5 Alt": 1.3733,
+     "kor 9.5 Üst": 1.636,
+     "kor 9.5 Alt": 2.134,
+     "kor 11.5 Alt": 1.4267,
+     "kor 11.5 Üst": 2.5467,
+     "kor 12.5 Üst": 3.3833,
+     "kor 12.5 Alt": 1.2367,
+     "ust 4.5 Üst": 5.652,
+     "ust 4.5 Alt": 1.118,
+     "ust 5.5 Üst": 10.6167,
+     "ust 5.5 Alt": 1.0433,
+     "iy 2.5 Üst": 6.3667,
+     "iy 2.5 Alt": 1.095,
+     "dep 2.5 Üst": 4.725,
+     "dep 2.5 Alt": 1.16,
+     "dep 0.5 Üst": 1.225,
+     "dep 0.5 Alt": 3.875,
+     "iy 1.5 Üst": 2.6043,
+     "iy 1.5 Alt": 1.4643,
+     "kg 0 Var": 1.6167,
+     "kg 0 Yok": 2.1867,
+     "ev 1.5 Üst": 2.434,
+     "ev 1.5 Alt": 1.542,
+     "ev 0.5 Üst": 1.27,
+     "ev 0.5 Alt": 3.464,
+     "dep 1.5 Üst": 2.212,
+     "dep 1.5 Alt": 1.65,
+     "dep 3.5 Üst": 8.9,
+     "dep 3.5 Alt": 1.03,
+     "kor 10.5 Üst": 2.0125,
+     "kor 10.5 Alt": 1.725,
+     "kor 6.5 Üst": 1.0633,
+     "kor 6.5 Alt": 6.1067,
+     "kor 14.5 Alt": 1.0567,
+     "kor 14.5 Üst": 6.53,
+     "iykor 4.5 Üst": 1.9,
+     "iykor 4.5 Alt": 1.9,
+     "kor 8.5 Üst": 1.33,
+     "kor 8.5 Alt": 2.8667,
+     "kor 13.5 Üst": 4.7,
+     "kor 13.5 Alt": 1.1233,
+     "kor 15.5 Üst": 10.0,
+     "kor 15.5 Alt": 1.02,
+     "kor 7.5 Alt": 4.09,
+     "kor 7.5 Üst": 1.1633,
+     "kor 5.5 Üst": 1.01,
+     "kor 5.5 Alt": 11.0
+    },
+    "pd": {
+     "ms 0 2": 0.383,
+     "ms 0 X": 0.2811,
+     "ms 0 1": 0.3358,
+     "depkor 4.5 Alt": 0.5376,
+     "depkor 4.5 Üst": 0.4624,
+     "evkor 5.5 Üst": 0.4624,
+     "evkor 5.5 Alt": 0.5376,
+     "ust 2.5 Üst": 0.5179,
+     "ust 2.5 Alt": 0.4821,
+     "iy 0.5 Üst": 0.6926,
+     "iy 0.5 Alt": 0.3074,
+     "iy 3.5 Alt": 0.9343,
+     "iy 3.5 Üst": 0.0657,
+     "ust 0.5 Üst": 0.9127,
+     "ust 0.5 Alt": 0.0873,
+     "ust 6.5 Üst": 0.0579,
+     "ust 6.5 Alt": 0.9421,
+     "ev 2.5 Üst": 0.1724,
+     "ev 2.5 Alt": 0.8276,
+     "ust 1.5 Alt": 0.2521,
+     "ust 1.5 Üst": 0.7479,
+     "ust 3.5 Üst": 0.3146,
+     "ust 3.5 Alt": 0.6854,
+     "kor 9.5 Üst": 0.566,
+     "kor 9.5 Alt": 0.434,
+     "kor 11.5 Alt": 0.6408,
+     "kor 11.5 Üst": 0.3592,
+     "kor 12.5 Üst": 0.2684,
+     "kor 12.5 Alt": 0.7316,
+     "ust 4.5 Üst": 0.1658,
+     "ust 4.5 Alt": 0.8342,
+     "ust 5.5 Üst": 0.0907,
+     "ust 5.5 Alt": 0.9093,
+     "iy 2.5 Üst": 0.1481,
+     "iy 2.5 Alt": 0.8519,
+     "dep 2.5 Üst": 0.1974,
+     "dep 2.5 Alt": 0.8026,
+     "dep 0.5 Üst": 0.7597,
+     "dep 0.5 Alt": 0.2403,
+     "iy 1.5 Üst": 0.3602,
+     "iy 1.5 Alt": 0.6398,
+     "kg 0 Var": 0.5748,
+     "kg 0 Yok": 0.4252,
+     "ev 1.5 Üst": 0.3879,
+     "ev 1.5 Alt": 0.6121,
+     "ev 0.5 Üst": 0.7316,
+     "ev 0.5 Alt": 0.2684,
+     "dep 1.5 Üst": 0.4272,
+     "dep 1.5 Alt": 0.5728,
+     "dep 3.5 Üst": 0.1037,
+     "dep 3.5 Alt": 0.8963,
+     "kor 10.5 Üst": 0.4616,
+     "kor 10.5 Alt": 0.5384,
+     "kor 6.5 Üst": 0.8493,
+     "kor 6.5 Alt": 0.1507,
+     "kor 14.5 Alt": 0.8573,
+     "kor 14.5 Üst": 0.1427,
+     "iykor 4.5 Üst": 0.5,
+     "iykor 4.5 Alt": 0.5,
+     "kor 8.5 Üst": 0.6829,
+     "kor 8.5 Alt": 0.3171,
+     "kor 13.5 Üst": 0.1947,
+     "kor 13.5 Alt": 0.8053,
+     "kor 15.5 Üst": 0.0926,
+     "kor 15.5 Alt": 0.9074,
+     "kor 7.5 Alt": 0.2225,
+     "kor 7.5 Üst": 0.7775,
+     "kor 5.5 Üst": 0.9159,
+     "kor 5.5 Alt": 0.0841
+    },
+    "n": 15
    },
-   "3409916": {
-    "eksik": {
-     "Gil Vicente": [],
-     "Arouca": []
-    }
+   "3414427": {
+    "o": {
+     "iy 1.5 Alt": 1.3886,
+     "iy 1.5 Üst": 2.8714,
+     "ust 4.5 Üst": 7.244,
+     "ust 4.5 Alt": 1.07,
+     "ust 5.5 Üst": 14.2833,
+     "ust 5.5 Alt": 1.02,
+     "iy 0.5 Alt": 2.8314,
+     "iy 0.5 Üst": 1.3957,
+     "iy 3.5 Üst": 16.3333,
+     "iy 3.5 Alt": 1.0167,
+     "iy 2.5 Üst": 7.4833,
+     "iy 2.5 Alt": 1.0717,
+     "kor 9.5 Üst": 1.756,
+     "kor 9.5 Alt": 1.97,
+     "kor 8.5 Üst": 1.4425,
+     "kor 8.5 Alt": 2.545,
+     "kor 6.5 Üst": 1.0967,
+     "kor 6.5 Alt": 5.14,
+     "kor 13.5 Üst": 5.6,
+     "kor 13.5 Alt": 1.0833,
+     "kor 12.5 Alt": 1.1833,
+     "kor 12.5 Üst": 3.85,
+     "ms 0 1": 4.2394,
+     "ms 0 X": 3.4906,
+     "ms 0 2": 1.8687,
+     "ev 0.5 Alt": 2.408,
+     "ev 0.5 Üst": 1.526,
+     "kor 7.5 Alt": 3.5167,
+     "kor 7.5 Üst": 1.2167,
+     "ust 3.5 Üst": 3.576,
+     "ust 3.5 Alt": 1.268,
+     "ust 2.5 Üst": 2.0867,
+     "ust 2.5 Alt": 1.765,
+     "ust 0.5 Üst": 1.038,
+     "ust 0.5 Alt": 9.19,
+     "ev 1.5 Alt": 1.26,
+     "ev 1.5 Üst": 3.676,
+     "dep 1.5 Üst": 2.02,
+     "dep 1.5 Alt": 1.774,
+     "dep 3.5 Üst": 8.5,
+     "dep 3.5 Alt": 1.04,
+     "dep 2.5 Üst": 4.17,
+     "dep 2.5 Alt": 1.208,
+     "kor 10.5 Alt": 1.58,
+     "kor 10.5 Üst": 2.2225,
+     "ust 6.5 Üst": 41.0,
+     "ust 6.5 Alt": 1.01,
+     "ust 1.5 Üst": 1.3333,
+     "ust 1.5 Alt": 3.1983,
+     "kg 0 Var": 1.885,
+     "kg 0 Yok": 1.87,
+     "ev 2.5 Üst": 9.2,
+     "ev 2.5 Alt": 1.0367,
+     "kor 5.5 Üst": 1.02,
+     "kor 5.5 Alt": 8.85,
+     "kor 11.5 Üst": 2.8967,
+     "kor 11.5 Alt": 1.3267,
+     "iykor 4.5 Üst": 1.9,
+     "iykor 4.5 Alt": 1.9,
+     "dep 0.5 Alt": 4.515,
+     "dep 0.5 Üst": 1.1775,
+     "evkor 4.5 Alt": 1.61,
+     "evkor 4.5 Üst": 2.2,
+     "depkor 5.5 Üst": 1.83,
+     "depkor 5.5 Alt": 1.83,
+     "kor 14.5 Üst": 8.0,
+     "kor 14.5 Alt": 1.05,
+     "kor 15.5 Üst": 11.0,
+     "kor 15.5 Alt": 1.01,
+     "kor 4.5 Üst": 1.01,
+     "kor 4.5 Alt": 17.0
+    },
+    "pd": {
+     "iy 1.5 Alt": 0.6737,
+     "iy 1.5 Üst": 0.3263,
+     "ust 4.5 Üst": 0.1291,
+     "ust 4.5 Alt": 0.8709,
+     "ust 5.5 Üst": 0.0704,
+     "ust 5.5 Alt": 0.9296,
+     "iy 0.5 Alt": 0.3305,
+     "iy 0.5 Üst": 0.6695,
+     "iy 3.5 Üst": 0.0625,
+     "iy 3.5 Alt": 0.9375,
+     "iy 2.5 Üst": 0.1268,
+     "iy 2.5 Alt": 0.8732,
+     "kor 9.5 Üst": 0.5288,
+     "kor 9.5 Alt": 0.4712,
+     "kor 8.5 Üst": 0.6383,
+     "kor 8.5 Alt": 0.3617,
+     "kor 6.5 Üst": 0.8231,
+     "kor 6.5 Alt": 0.1769,
+     "kor 13.5 Üst": 0.1653,
+     "kor 13.5 Alt": 0.8347,
+     "kor 12.5 Alt": 0.7638,
+     "kor 12.5 Üst": 0.2362,
+     "ms 0 1": 0.2236,
+     "ms 0 X": 0.2707,
+     "ms 0 2": 0.5057,
+     "ev 0.5 Alt": 0.3879,
+     "ev 0.5 Üst": 0.6121,
+     "kor 7.5 Alt": 0.2576,
+     "kor 7.5 Üst": 0.7424,
+     "ust 3.5 Üst": 0.2621,
+     "ust 3.5 Alt": 0.7379,
+     "ust 2.5 Üst": 0.4583,
+     "ust 2.5 Alt": 0.5417,
+     "ust 0.5 Üst": 0.8978,
+     "ust 0.5 Alt": 0.1022,
+     "ev 1.5 Alt": 0.7444,
+     "ev 1.5 Üst": 0.2556,
+     "dep 1.5 Üst": 0.4675,
+     "dep 1.5 Alt": 0.5325,
+     "dep 3.5 Üst": 0.1096,
+     "dep 3.5 Alt": 0.8904,
+     "dep 2.5 Üst": 0.2255,
+     "dep 2.5 Alt": 0.7745,
+     "kor 10.5 Alt": 0.5844,
+     "kor 10.5 Üst": 0.4156,
+     "ust 6.5 Üst": 0.024,
+     "ust 6.5 Alt": 0.976,
+     "ust 1.5 Üst": 0.7054,
+     "ust 1.5 Alt": 0.2946,
+     "kg 0 Var": 0.498,
+     "kg 0 Yok": 0.502,
+     "ev 2.5 Üst": 0.1016,
+     "ev 2.5 Alt": 0.8984,
+     "kor 5.5 Üst": 0.8966,
+     "kor 5.5 Alt": 0.1034,
+     "kor 11.5 Üst": 0.3144,
+     "kor 11.5 Alt": 0.6856,
+     "iykor 4.5 Üst": 0.5,
+     "iykor 4.5 Alt": 0.5,
+     "dep 0.5 Alt": 0.2069,
+     "dep 0.5 Üst": 0.7931,
+     "evkor 4.5 Alt": 0.5774,
+     "evkor 4.5 Üst": 0.4226,
+     "depkor 5.5 Üst": 0.5,
+     "depkor 5.5 Alt": 0.5,
+     "kor 14.5 Üst": 0.116,
+     "kor 14.5 Alt": 0.884,
+     "kor 15.5 Üst": 0.0841,
+     "kor 15.5 Alt": 0.9159,
+     "kor 4.5 Üst": 0.9439,
+     "kor 4.5 Alt": 0.0561
+    },
+    "n": 16
    }
   }
  },

@@ -1,5 +1,5 @@
 {
- "zaman": "2026-12-28T23:14+03:00",
+ "zaman": "2026-12-29T00:43+03:00",
  "esik": {
   "n": 20,
   "z": -2,
@@ -34,14 +34,14 @@
    "ad": "1,5 Üst"
   },
   "korner": {
-   "n": 7,
-   "tutan": 7,
-   "beklenen": 5.5,
+   "n": 8,
+   "tutan": 8,
+   "beklenen": 6.2,
    "cesit": {
     "Korner Üst": {
-     "n": 4,
-     "tutan": 4,
-     "beklenen": 3.1,
+     "n": 5,
+     "tutan": 5,
+     "beklenen": 3.8,
      "okuma": 0,
      "ders": null
     },
@@ -164,11 +164,11 @@
    "ad": "Korner beklentisi çizgiye 1 kornerden yakın"
   },
   "oran": {
-   "n": 16,
-   "tutan": 14,
-   "beklenen": 11.9,
-   "son_n": 16,
-   "z": 1.18,
+   "n": 17,
+   "tutan": 15,
+   "beklenen": 12.7,
+   "son_n": 17,
+   "z": 1.28,
    "dinlenme": null,
    "suphe": false,
    "ad": "Oran 1,07 ve altı"
@@ -213,7 +213,7 @@
   ]
  ],
  "kapanis": {
-  "n": 19,
+  "n": 21,
   "dustu": {
    "n": 6,
    "tutan": 2
@@ -223,42 +223,33 @@
    "tutan": 5
   },
   "cikti": {
-   "n": 5,
-   "tutan": 2
+   "n": 7,
+   "tutan": 3
   },
-  "ort": -0.1,
+  "ort": -0.21,
   "tur": {
    "gol": [
     6,
     -0.3
    ],
    "korner": [
-    1,
-    4.72
+    2,
+    1.89
    ],
    "sonuc": [
     5,
     0.57
    ],
    "genel": [
-    7,
-    -1.1
+    8,
+    -1.16
    ]
   }
  },
- "uyari": {
-  "3409916|Korner 6,5 Üst": [
-   "oran"
-  ],
-  "g3409916|MS 1": [],
-  "g3409910|KG Var": [],
-  "3409910|MS 1": [
-   "dn"
-  ]
- },
+ "uyari": {},
  "sayim": {
   "sans": 7,
-  "okuma": 9,
+  "okuma": 10,
   "arada": 4,
   "belirsiz": 23
  },
@@ -281,6 +272,22 @@
     "veri"
    ],
    "kapanis": 1.87
+  },
+  {
+   "tur": "genel",
+   "gun": "2026-12-28",
+   "kupon": "Genel Kupon",
+   "kod": "g3409916",
+   "m": "Gil Vicente – Arouca",
+   "l": "Portekiz Premier Lig",
+   "p": "MS 1",
+   "o": "1,86",
+   "pr": 43,
+   "skor": "İY 1-1, MS 1-1",
+   "karar": "okuma",
+   "neden": "Rakip daha üstündü (xG 0,79–1,52 · isabetli şut 3–5).",
+   "isaret": [],
+   "kapanis": 1.89
   },
   {
    "tur": "genel",
