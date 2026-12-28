@@ -284,7 +284,7 @@
     "n": 0,
     "tutan": 0,
     "beklenen": 0,
-    "bekleyen": 0
+    "bekleyen": 2
    }
   },
   "kupon": {
@@ -298,7 +298,7 @@
     "n": 3,
     "tutan": 2,
     "beklenen": 1.8,
-    "bekleyen": 1
+    "bekleyen": 3
    }
   },
   "gun": [
@@ -329,7 +329,7 @@
      "n": 0,
      "tutan": 0,
      "beklenen": 0,
-     "bekleyen": 1
+     "bekleyen": 3
     }
    }
   ],
