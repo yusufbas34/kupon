@@ -1,5 +1,5 @@
 {
- "zaman": "2026-12-28T20:55+03:00",
+ "zaman": "2026-12-28T22:55+03:00",
  "mac": {
   "3409857": {
    "h": "Mechelen",
@@ -11908,16 +11908,16 @@
      67.7
     ],
     "Ev 3,5 Alt": [
-     1.3,
-     64.1
+     1.29,
+     64.4
     ],
     "KG Yok": [
-     1.34,
-     62.1
+     1.35,
+     61.6
     ],
     "Dep 0,5 Alt": [
-     1.38,
-     60.2
+     1.4,
+     59.5
     ],
     "Korner 11,5 Alt": [
      1.36,
@@ -11928,8 +11928,8 @@
      58.9
     ],
     "Ev 2,5 Üst": [
-     1.44,
-     57.8
+     1.45,
+     57.5
     ],
     "Korner 9,5 Üst": [
      1.32,
@@ -11976,12 +11976,16 @@
      44.1
     ],
     "Ev 2,5 Alt": [
-     1.97,
-     42.2
+     1.96,
+     42.5
     ],
     "Dep 0,5 Üst": [
-     2.09,
-     39.8
+     2.06,
+     40.5
+    ],
+    "KG Var": [
+     2.17,
+     38.4
     ],
     "Korner 9,5 Alt": [
      2.09,
@@ -11995,10 +11999,6 @@
      1.48,
      54.6
     ],
-    "KG Var": [
-     2.2,
-     37.9
-    ],
     "Dep Korner 2,5 Alt": [
      1.56,
      51.9
@@ -12008,8 +12008,8 @@
      40.7
     ],
     "Ev 3,5 Üst": [
-     2.32,
-     35.9
+     2.33,
+     35.6
     ],
     "2,5 Alt": [
      2.58,
@@ -12036,7 +12036,7 @@
      22.4
     ]
    },
-   "zaman": "2026-12-28T20:55+03:00",
+   "zaman": "2026-12-28T22:55+03:00",
    "iz": {
     "Dep 0,5 Üst": [
      [
@@ -12073,6 +12073,11 @@
       "2026-12-28T20:55+03:00",
       2.09,
       39.8
+     ],
+     [
+      "2026-12-28T22:55+03:00",
+      2.06,
+      40.5
      ]
     ],
     "Dep Korner 2,5 Üst": [
@@ -12119,6 +12124,11 @@
       "2026-12-28T20:55+03:00",
       2.2,
       37.9
+     ],
+     [
+      "2026-12-28T22:55+03:00",
+      2.17,
+      38.4
      ]
     ],
     "MS 1": []
@@ -12664,40 +12674,432 @@
       "Filipe Soares (sakat)"
      ]
     },
-    "durum": "tahmini",
+    "durum": "açıklandı",
     "dizilis": {
      "h": "4-3-3",
-     "a": "4-2-3-1"
+     "a": "4-1-4-1"
     },
     "on1": {
      "h": [
       "D. Costa",
-      "Z. Sanusi",
+      "A. Costa",
       "J. Bednarek",
       "J. Kiwior",
-      "A. Costa",
+      "Z. Sanusi",
+      "V. Froholdt",
       "P. Rosario",
       "G. Veiga",
-      "V. Froholdt",
-      "B. Sainz",
+      "Pepê",
       "S. Aghehowa",
-      "Pepê"
+      "B. Sainz"
      ],
      "a": [
       "R. B. Marin",
-      "W. Kokolo",
+      "D. S. Brito",
       "F. Gonçalves",
       "Zé Vitor",
-      "Wesley Gasolina",
-      "C. Labidi",
+      "J. Gomes",
       "Matheus Dias",
-      "M. Song",
-      "M. Baeza",
       "M. Jensen",
+      "M. Baeza",
+      "C. Labidi",
+      "M. Song",
       "A. K. Njoya"
      ]
     },
-    "zaman": "2026-12-28T20:10+03:00"
+    "zaman": "2026-12-28T22:55+03:00",
+    "surpriz": {
+     "h": [],
+     "a": [
+      "W. Kokolo",
+      "Wesley Gasolina"
+     ]
+    }
+   },
+   "kadro": {
+    "h": {
+     "n": "Porto",
+     "lu": "https://smart-images.iddaa.com/soccer-team-logo/2f185db4-d8f2-48cc-a331-d0a577f2c314.png",
+     "m": "F.Farioli",
+     "f": "4-3-3",
+     "jc": "ffffff",
+     "jnc": "013388",
+     "p": [
+      {
+       "spi": "936350",
+       "n": "D.Costa",
+       "p": "Kaleci",
+       "j": 99,
+       "r": false
+      },
+      {
+       "spi": "116372",
+       "n": "C.Ramos",
+       "p": "Kaleci",
+       "j": 14,
+       "r": true
+      },
+      {
+       "spi": "2263053",
+       "n": "M.Fernandes",
+       "p": "Savunma",
+       "j": 52,
+       "r": true,
+       "mp": 9,
+       "gs": 1
+      },
+      {
+       "spi": "2399961",
+       "n": "A.Oliveira Baio",
+       "p": "Savunma",
+       "j": 20,
+       "r": false
+      },
+      {
+       "spi": "2714232",
+       "n": "Souza",
+       "p": "Savunma",
+       "j": 33,
+       "r": true,
+       "mp": 1,
+       "gs": 0
+      },
+      {
+       "spi": "286085",
+       "n": "J.Bednarek",
+       "p": "Savunma",
+       "j": 5,
+       "r": false
+      },
+      {
+       "spi": "1091644",
+       "n": "J.Kiwior",
+       "p": "Savunma",
+       "j": 4,
+       "r": false
+      },
+      {
+       "spi": "1359536",
+       "n": "Z.Sanusi",
+       "p": "Savunma",
+       "j": 12,
+       "r": false
+      },
+      {
+       "spi": "1360408",
+       "n": "P.Perez",
+       "p": "Savunma",
+       "j": 18,
+       "r": true,
+       "mp": 7,
+       "gs": 1
+      },
+      {
+       "spi": "1404161",
+       "n": "F.Moura",
+       "p": "Savunma",
+       "j": 74,
+       "r": true,
+       "mp": 5,
+       "gs": 0
+      },
+      {
+       "spi": "47741",
+       "n": "C.Smalling",
+       "p": "Savunma",
+       "j": 6,
+       "i": true,
+       "s": false,
+       "m": true
+      },
+      {
+       "spi": "2446729",
+       "n": "V.M.Froholdt",
+       "p": "Orta Saha",
+       "j": 8,
+       "r": false
+      },
+      {
+       "spi": "2069995",
+       "n": "A.Varela",
+       "p": "Orta Saha",
+       "j": 22,
+       "r": true,
+       "mp": 10,
+       "gs": 0
+      },
+      {
+       "spi": "2805241",
+       "n": "O.Pietuszewski",
+       "p": "Orta Saha",
+       "j": 77,
+       "r": true,
+       "mp": 6,
+       "gs": 1
+      },
+      {
+       "spi": "2946757",
+       "n": "G.Mec",
+       "p": "Orta Saha",
+       "j": 37,
+       "r": true,
+       "mp": 1,
+       "gs": 0
+      },
+      {
+       "spi": "191188",
+       "n": "S.Fofana",
+       "p": "Orta Saha",
+       "j": 42,
+       "r": true,
+       "mp": 4,
+       "gs": 0
+      },
+      {
+       "spi": "868968",
+       "n": "P.Rosario",
+       "p": "Orta Saha",
+       "j": 13,
+       "r": false
+      },
+      {
+       "spi": "1243310",
+       "n": "H.In-beom",
+       "p": "Orta Saha",
+       "j": 16,
+       "r": true,
+       "mp": 10,
+       "gs": 1
+      },
+      {
+       "spi": "2067765",
+       "n": "G.Veiga",
+       "p": "Orta Saha",
+       "j": 10,
+       "r": false
+      },
+      {
+       "spi": "2199956",
+       "n": "V.J.Cardoso Sousa",
+       "p": "Orta Saha",
+       "j": 15,
+       "i": true,
+       "s": false,
+       "m": true
+      },
+      {
+       "spi": "2639269",
+       "n": "S.Omorodion",
+       "p": "Hücum",
+       "j": 9,
+       "r": false
+      },
+      {
+       "spi": "2582823",
+       "n": "W.G.Carvalho Santos",
+       "p": "Hücum",
+       "j": 7,
+       "r": true,
+       "mp": 12,
+       "gs": 2
+      },
+      {
+       "spi": "190159",
+       "n": "A.Silva",
+       "p": "Hücum",
+       "j": 19,
+       "r": true,
+       "mp": 14,
+       "gs": 4
+      },
+      {
+       "spi": "1138137",
+       "n": "Pepe",
+       "p": "Hücum",
+       "j": 11,
+       "r": false
+      },
+      {
+       "spi": "1860048",
+       "n": "B.Sainz",
+       "p": "Hücum",
+       "j": 17,
+       "r": false
+      }
+     ]
+    },
+    "a": {
+     "n": "N. Madeira",
+     "lu": "https://smart-images.iddaa.com/soccer-team-logo/4d9ddffe-b67c-4f3f-aee4-793189a6cc52.png",
+     "m": "J.Henriques",
+     "jc": "f7f6f3",
+     "jnc": "fbdf02",
+     "p": [
+      {
+       "spi": "2755341",
+       "n": "R.Marin",
+       "p": "Kaleci",
+       "j": 1,
+       "r": false
+      },
+      {
+       "spi": "1839802",
+       "n": "J.Goncalves",
+       "p": "Kaleci",
+       "j": 13,
+       "r": true
+      },
+      {
+       "spi": "2116302",
+       "n": "W.Kokolo",
+       "p": "Savunma",
+       "j": 21,
+       "r": true,
+       "mp": 13,
+       "gs": 0
+      },
+      {
+       "spi": "2178254",
+       "n": "Ze Vitor",
+       "p": "Savunma",
+       "j": 38,
+       "r": false
+      },
+      {
+       "spi": "2410267",
+       "n": "F.Goncalves",
+       "p": "Savunma",
+       "j": 33,
+       "r": false
+      },
+      {
+       "spi": "1248252",
+       "n": "Ulisses",
+       "p": "Savunma",
+       "j": 4,
+       "r": true,
+       "mp": 1,
+       "gs": 0
+      },
+      {
+       "spi": "344181",
+       "n": "J.M.Mendes Gomes",
+       "p": "Savunma",
+       "j": 5,
+       "r": false
+      },
+      {
+       "spi": "1322998",
+       "n": "Wesley",
+       "p": "Savunma",
+       "j": 52,
+       "r": true,
+       "mp": 10,
+       "gs": 1
+      },
+      {
+       "spi": "1634244",
+       "n": "S.Gavriel",
+       "p": "Savunma",
+       "j": 11,
+       "r": true,
+       "mp": 14,
+       "gs": 0
+      },
+      {
+       "spi": "2170314",
+       "n": "M.Dias",
+       "p": "Orta Saha",
+       "j": 6,
+       "r": false
+      },
+      {
+       "spi": "2344939",
+       "n": "C.Labidi",
+       "p": "Orta Saha",
+       "j": 15,
+       "r": false
+      },
+      {
+       "spi": "2355029",
+       "n": "M.G.Jensen",
+       "p": "Orta Saha",
+       "j": 7,
+       "r": false
+      },
+      {
+       "spi": "3017632",
+       "n": "Deivison",
+       "p": "Orta Saha",
+       "j": 88,
+       "r": false
+      },
+      {
+       "spi": "918694",
+       "n": "Liziero",
+       "p": "Orta Saha",
+       "j": 28,
+       "r": true,
+       "mp": 6,
+       "gs": 1
+      },
+      {
+       "spi": "1046781",
+       "n": "F.Soares",
+       "p": "Orta Saha",
+       "j": 22,
+       "r": true,
+       "mp": 4,
+       "gs": 0
+      },
+      {
+       "spi": "1300434",
+       "n": "M.Baeza",
+       "p": "Orta Saha",
+       "j": 8,
+       "r": false
+      },
+      {
+       "spi": "2412119",
+       "n": "A.Obando",
+       "p": "Hücum",
+       "j": 9,
+       "r": true,
+       "mp": 11,
+       "gs": 1
+      },
+      {
+       "spi": "2773391",
+       "n": "A.K.Njoya",
+       "p": "Hücum",
+       "j": 29,
+       "r": false
+      },
+      {
+       "spi": "1840422",
+       "n": "M.Djalo",
+       "p": "Hücum",
+       "j": 20,
+       "r": true,
+       "mp": 12,
+       "gs": 2
+      },
+      {
+       "spi": "2021601",
+       "n": "S.Min-kyu",
+       "p": "Hücum",
+       "j": 12,
+       "r": false
+      }
+     ]
+    },
+    "pm": false,
+    "pl": false,
+    "seid": "72531100",
+    "src": "Mixed",
+    "ei": 3409910,
+    "sp": 1,
+    "bp": 0
    }
   },
   "3414583": {
@@ -12875,7 +13277,7 @@
      43.6
     ]
    },
-   "zaman": "2026-12-28T20:55+03:00",
+   "zaman": "2026-12-28T22:55+03:00",
    "iz": {
     "MS 1 (Phoenix kazanır)": [
      [

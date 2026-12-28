@@ -1,21 +1,21 @@
 {
- "deneme": "2026-12-28T14:30+03:00",
- "zaman": "2026-12-28T14:30+03:00",
+ "deneme": "2026-12-28T22:55+03:00",
+ "zaman": "2026-12-28T22:55+03:00",
  "takim": {
   "Atlanta Hawks": [
    [
-    "Corey Kispert",
-    "F",
+    "CJ McCollum",
+    "G",
     "yok",
-    "Personal",
+    "Calf Strain",
     "2026-12-29"
    ],
    [
-    "Aaron Wiggins",
-    "G",
-    "yok",
-    "Achilles Tendinitis",
-    "2027-01-10"
+    "Corey Kispert",
+    "F",
+    "şüpheli",
+    "Personal",
+    "2026-12-29"
    ],
    [
     "Mouhamed Gueye",
@@ -25,11 +25,11 @@
     "2027-01-07"
    ],
    [
-    "CJ McCollum",
+    "Aaron Wiggins",
     "G",
     "yok",
-    "Calf Strain",
-    "2026-12-29"
+    "Achilles Tendinitis",
+    "2027-01-10"
    ],
    [
     "Jalen Johnson",
@@ -64,9 +64,16 @@
   ],
   "Charlotte Hornets": [
    [
+    "Coby White",
+    "G",
+    "şüpheli",
+    "Groin Strain",
+    "2026-12-29"
+   ],
+   [
     "Naz Reid",
     "C",
-    "yok",
+    "şüpheli",
     "Knee Tendinitis",
     "2026-12-29"
    ],
@@ -75,13 +82,6 @@
     "F",
     "yok",
     "Concussion",
-    "2026-12-29"
-   ],
-   [
-    "Coby White",
-    "G",
-    "yok",
-    "Groin Strain",
     "2026-12-29"
    ],
    [
@@ -126,6 +126,13 @@
   ],
   "Dallas Mavericks": [
    [
+    "Kyrie Irving",
+    "G",
+    "yok",
+    "Knee Not Specified",
+    "2026-12-29"
+   ],
+   [
     "Dereck Lively II",
     "C",
     "yok",
@@ -140,18 +147,11 @@
     "2026-12-29"
    ],
    [
-    "Kyrie Irving",
-    "G",
-    "yok",
-    "Knee Not Specified",
-    "2026-12-29"
-   ],
-   [
     "Jett Howard",
     "G",
     "yok",
     "Knee Sprain",
-    "2026-12-29"
+    "2027-01-01"
    ],
    [
     "P.J. Washington",
@@ -165,7 +165,7 @@
    [
     "Rui Hachimura",
     "F",
-    "yok",
+    "şüpheli",
     "Illness",
     "2026-12-28"
    ],
@@ -182,21 +182,21 @@
     "yok",
     "Thumb Sprain",
     "2026-12-28"
-   ],
-   [
-    "DeMar DeRozan",
-    "G",
-    "yok",
-    "Personal",
-    "2027-01-02"
    ]
   ],
   "Detroit Pistons": [
    [
     "Tolu Smith",
     "F",
-    "yok",
+    "şüpheli",
     "Knee Sprain",
+    "2026-12-30"
+   ],
+   [
+    "John Collins",
+    "F",
+    "şüpheli",
+    "Ankle Sprain",
     "2026-12-30"
    ],
    [
@@ -205,13 +205,6 @@
     "yok",
     "Knee Surgery",
     "2027-01-05"
-   ],
-   [
-    "John Collins",
-    "F",
-    "yok",
-    "Ankle Sprain",
-    "2026-12-30"
    ],
    [
     "Jalen Duren",
@@ -276,29 +269,29 @@
     "C",
     "yok",
     "Illness",
-    "2027-01-02"
+    "2027-01-06"
    ]
   ],
   "Indiana Pacers": [
    [
-    "Johnny Furphy",
-    "G",
-    "yok",
-    "Knee",
+    "Pascal Siakam",
+    "F",
+    "şüpheli",
+    "Personal",
     "2026-12-29"
    ],
    [
     "Aaron Nesmith",
     "G",
-    "yok",
+    "şüpheli",
     "Ankle Soreness",
     "2026-12-29"
    ],
    [
-    "Pascal Siakam",
-    "F",
-    "yok",
-    "Personal",
+    "Johnny Furphy",
+    "G",
+    "şüpheli",
+    "Knee",
     "2026-12-29"
    ],
    [
@@ -320,15 +313,29 @@
     "G",
     "yok",
     "Knee",
-    "2027-01-02"
+    "2027-01-04"
    ]
   ],
   "LA Clippers": [
    [
     "Baba Miller",
     "F",
-    "yok",
+    "şüpheli",
     "Foot Soreness",
+    "2026-12-29"
+   ],
+   [
+    "Brandon Ingram",
+    "F",
+    "şüpheli",
+    "Heel",
+    "2026-12-29"
+   ],
+   [
+    "Darius Garland",
+    "G",
+    "şüpheli",
+    "Ankle Sprain",
     "2026-12-29"
    ],
    [
@@ -336,20 +343,6 @@
     "F",
     "yok",
     "Illness",
-    "2026-12-29"
-   ],
-   [
-    "Brandon Ingram",
-    "F",
-    "yok",
-    "Heel",
-    "2026-12-29"
-   ],
-   [
-    "Darius Garland",
-    "G",
-    "yok",
-    "Ankle Sprain",
     "2026-12-29"
    ],
    [
@@ -371,14 +364,14 @@
    [
     "Cameron Carr",
     "G",
-    "yok",
+    "şüpheli",
     "Hip Bruise",
     "2026-12-29"
    ],
    [
     "Luka Doncic",
     "G",
-    "yok",
+    "şüpheli",
     "Quadriceps Bruise",
     "2026-12-29"
    ]
@@ -387,7 +380,7 @@
    [
     "Kris Murray",
     "F",
-    "yok",
+    "şüpheli",
     "Back Soreness",
     "2026-12-29"
    ],
@@ -417,7 +410,7 @@
     "G",
     "yok",
     "Hamstring Strain",
-    "2027-01-03"
+    "2027-01-05"
    ],
    [
     "GG Jackson",
@@ -438,14 +431,14 @@
    [
     "Kyle Kuzma",
     "F",
-    "yok",
+    "şüpheli",
     "Abdomen Soreness",
     "2026-12-29"
    ],
    [
     "Ousmane Dieng",
     "F",
-    "yok",
+    "şüpheli",
     "Finger Fracture",
     "2026-12-29"
    ],
@@ -466,6 +459,27 @@
   ],
   "Minnesota Timberwolves": [
    [
+    "Donte DiVincenzo",
+    "G",
+    "şüpheli",
+    "Achilles",
+    "2026-12-28"
+   ],
+   [
+    "Bones Hyland",
+    "G",
+    "şüpheli",
+    "Ankle Sprain",
+    "2026-12-28"
+   ],
+   [
+    "Jaylen Clark",
+    "G",
+    "şüpheli",
+    "Hamstring Strain",
+    "2026-12-28"
+   ],
+   [
     "Jonathan Kuminga",
     "F",
     "şüpheli",
@@ -477,27 +491,6 @@
     "G",
     "yok",
     "Wrist Bruise",
-    "2026-12-28"
-   ],
-   [
-    "Bones Hyland",
-    "G",
-    "yok",
-    "Ankle Sprain",
-    "2026-12-28"
-   ],
-   [
-    "Donte DiVincenzo",
-    "G",
-    "yok",
-    "Achilles",
-    "2026-12-28"
-   ],
-   [
-    "Jaylen Clark",
-    "G",
-    "yok",
-    "Hamstring Strain",
     "2026-12-28"
    ],
    [
@@ -516,6 +509,13 @@
    ]
   ],
   "New York Knicks": [
+   [
+    "Tyler Nickel",
+    "F",
+    "şüpheli",
+    "Hamstring",
+    "2026-12-29"
+   ],
    [
     "Mohamed Diawara",
     "F",
@@ -598,6 +598,20 @@
   ],
   "Orlando Magic": [
    [
+    "Jonathan Isaac",
+    "F",
+    "yok",
+    "Knee Not Specified",
+    "2026-12-29"
+   ],
+   [
+    "Paolo Banchero",
+    "F",
+    "yok",
+    "Ankle Sprain",
+    "2027-01-05"
+   ],
+   [
     "Jase Richardson",
     "G",
     "yok",
@@ -609,14 +623,7 @@
     "F",
     "yok",
     "Ankle Sprain",
-    "2026-12-29"
-   ],
-   [
-    "Paolo Banchero",
-    "F",
-    "yok",
-    "Ankle Sprain",
-    "2026-12-29"
+    "2026-12-31"
    ],
    [
     "Goga Bitadze",
@@ -630,14 +637,7 @@
     "F",
     "yok",
     "Hamstring Strain",
-    "2027-01-06"
-   ],
-   [
-    "Jonathan Isaac",
-    "F",
-    "yok",
-    "Knee Not Specified",
-    "2026-12-29"
+    "2027-01-12"
    ],
    [
     "Izaiyah Nelson",
@@ -651,7 +651,7 @@
    [
     "LeBron James",
     "F",
-    "yok",
+    "şüpheli",
     "Back",
     "2026-12-29"
    ],
@@ -688,17 +688,17 @@
   ],
   "Portland Trail Blazers": [
    [
+    "Robert Williams III",
+    "C",
+    "şüpheli",
+    "Rest",
+    "2026-12-29"
+   ],
+   [
     "Donovan Clingan",
     "C",
     "şüpheli",
     "Ankle",
-    "2026-12-29"
-   ],
-   [
-    "Robert Williams III",
-    "C",
-    "yok",
-    "Rest",
     "2026-12-29"
    ],
    [
@@ -727,7 +727,7 @@
    [
     "Leaky Black",
     "F",
-    "yok",
+    "şüpheli",
     "Ankle Soreness",
     "2026-12-29"
    ],
@@ -748,17 +748,17 @@
   ],
   "San Antonio Spurs": [
    [
-    "Jordan McLaughlin",
-    "G",
-    "yok",
-    "Illness",
+    "Victor Wembanyama",
+    "F",
+    "şüpheli",
+    "Ankle Sprain",
     "2026-12-29"
    ],
    [
-    "Victor Wembanyama",
-    "F",
-    "yok",
-    "Ankle Sprain",
+    "Jordan McLaughlin",
+    "G",
+    "şüpheli",
+    "Illness",
     "2026-12-29"
    ],
    [
@@ -792,6 +792,20 @@
   ],
   "Toronto Raptors": [
    [
+    "Scottie Barnes",
+    "F",
+    "yok",
+    "Knee",
+    "2027-01-05"
+   ],
+   [
+    "Nate Bittle",
+    "C",
+    "şüpheli",
+    "Lower Leg Inflammation",
+    "2026-12-28"
+   ],
+   [
     "Jamison Battle",
     "F",
     "şüpheli",
@@ -806,13 +820,6 @@
     "2026-12-30"
    ],
    [
-    "Scottie Barnes",
-    "F",
-    "yok",
-    "Knee",
-    "2026-12-30"
-   ],
-   [
     "Kawhi Leonard",
     "F",
     "yok",
@@ -822,17 +829,17 @@
   ],
   "Utah Jazz": [
    [
+    "Jusuf Nurkic",
+    "C",
+    "şüpheli",
+    "Foot",
+    "2026-12-30"
+   ],
+   [
     "Josh Okogie",
     "G",
     "şüpheli",
     "Back",
-    "2026-12-30"
-   ],
-   [
-    "Jusuf Nurkic",
-    "C",
-    "yok",
-    "Foot",
     "2026-12-30"
    ],
    [
@@ -852,6 +859,13 @@
   ],
   "Washington Wizards": [
    [
+    "Kyshawn George",
+    "F",
+    "şüpheli",
+    "Groin Soreness",
+    "2026-12-30"
+   ],
+   [
     "Will Riley",
     "G",
     "şüpheli",
@@ -864,13 +878,6 @@
     "yok",
     "Hip Pinched Nerve",
     "2027-01-05"
-   ],
-   [
-    "Kyshawn George",
-    "F",
-    "yok",
-    "Groin Soreness",
-    "2026-12-30"
    ],
    [
     "Justin Champagnie",
@@ -896,8 +903,8 @@
    "h": "Toronto",
    "a": "New Orleans",
    "eh": [
-    "Trayce Jackson-Davis",
     "Scottie Barnes",
+    "Trayce Jackson-Davis",
     "Kawhi Leonard"
    ],
    "ea": []
@@ -939,16 +946,11 @@
    "h": "Denver",
    "a": "Minnesota",
    "eh": [
-    "Rui Hachimura",
     "Spencer Jones",
-    "Trevon Brazile",
-    "DeMar DeRozan"
+    "Trevon Brazile"
    ],
    "ea": [
     "Terrence Shannon Jr.",
-    "Bones Hyland",
-    "Donte DiVincenzo",
-    "Jaylen Clark",
     "Joan Beringer",
     "Anthony Edwards"
    ]

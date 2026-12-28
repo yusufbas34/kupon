@@ -91,7 +91,7 @@
    ]
   },
   "3409910|KG Var": {
-   "zaman": "2026-12-28T20:55+03:00",
+   "zaman": "2026-12-28T22:55+03:00",
    "eksik0": {
     "h": [
      "Santiago Giménez (sakat)"
@@ -100,19 +100,21 @@
      "Filipe Soares (sakat)"
     ]
    },
+   "kadro": true,
    "oran": [
     2.15,
-    2.2
+    2.17
    ],
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
+   "durum": "tamam",
+   "son": true,
+   "hazir": true,
    "not_": [
-    "Oran 2,15 → 2,20, belirgin değişiklik yok"
+    "N. Madeira: beklenen 11'den 2 değişiklik, olağan",
+    "Oran 2,15 → 2,17, belirgin değişiklik yok"
    ]
   },
   "3409910|MS 1": {
-   "zaman": "2026-12-28T20:55+03:00",
+   "zaman": "2026-12-28T22:55+03:00",
    "eksik0": {
     "h": [
      "Santiago Giménez (sakat)"
@@ -121,13 +123,16 @@
      "Filipe Soares (sakat)"
     ]
    },
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
-   "not_": []
+   "kadro": true,
+   "durum": "tamam",
+   "son": true,
+   "hazir": true,
+   "not_": [
+    "N. Madeira: beklenen 11'den 2 değişiklik, olağan"
+   ]
   },
   "3414583|MS 1 (Phoenix kazanır)": {
-   "zaman": "2026-12-28T20:55+03:00",
+   "zaman": "2026-12-28T22:55+03:00",
    "nba0": {
     "h": [
      "Dillon Brooks",
