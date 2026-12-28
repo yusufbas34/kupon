@@ -1,5 +1,5 @@
 {
- "zaman": "2026-12-28T14:38+03:00",
+ "zaman": "2026-12-28T23:14+03:00",
  "esik": {
   "n": 20,
   "z": -2,
@@ -34,14 +34,14 @@
    "ad": "1,5 Üst"
   },
   "korner": {
-   "n": 6,
-   "tutan": 6,
-   "beklenen": 4.8,
+   "n": 7,
+   "tutan": 7,
+   "beklenen": 5.5,
    "cesit": {
     "Korner Üst": {
-     "n": 3,
-     "tutan": 3,
-     "beklenen": 2.4,
+     "n": 4,
+     "tutan": 4,
+     "beklenen": 3.1,
      "okuma": 0,
      "ders": null
     },
@@ -213,10 +213,10 @@
   ]
  ],
  "kapanis": {
-  "n": 17,
+  "n": 19,
   "dustu": {
-   "n": 4,
-   "tutan": 1
+   "n": 6,
+   "tutan": 2
   },
   "ayni": {
    "n": 8,
@@ -226,19 +226,23 @@
    "n": 5,
    "tutan": 2
   },
-  "ort": -0.99,
+  "ort": -0.1,
   "tur": {
    "gol": [
     6,
     -0.3
+   ],
+   "korner": [
+    1,
+    4.72
    ],
    "sonuc": [
     5,
     0.57
    ],
    "genel": [
-    6,
-    -2.98
+    7,
+    -1.1
    ]
   }
  },
@@ -246,12 +250,7 @@
   "3409916|Korner 6,5 Üst": [
    "oran"
   ],
-  "3409911|Korner 6,5 Üst": [],
   "g3409916|MS 1": [],
-  "g3409911|Korner 9,5 Üst": [
-   "ayrisma",
-   "veri"
-  ],
   "g3409910|KG Var": [],
   "3409910|MS 1": [
    "dn"
@@ -259,11 +258,30 @@
  },
  "sayim": {
   "sans": 7,
-  "okuma": 8,
+  "okuma": 9,
   "arada": 4,
   "belirsiz": 23
  },
  "yatan": [
+  {
+   "tur": "genel",
+   "gun": "2026-12-28",
+   "kupon": "Genel Kupon",
+   "kod": "g3409911",
+   "m": "Maritimo – Braga",
+   "l": "Portekiz Premier Lig",
+   "p": "Korner 9,5 Üst",
+   "o": "2,06",
+   "pr": 38,
+   "skor": "İY 0-0, MS 0-2, İY korner 2-2",
+   "karar": "okuma",
+   "neden": "Maçta 7 korner oldu, çizgi 9,5. Korner beklentimiz tutmadı.",
+   "isaret": [
+    "ayrisma",
+    "veri"
+   ],
+   "kapanis": 1.87
+  },
   {
    "tur": "genel",
    "gun": "2026-12-27",
