@@ -1030,9 +1030,9 @@ def dan_al(gunler):
     yaz(y, H); return H
 
 def danis(gun):
-    """Oynanabilir en yüksek puanlı 3 kuponu Danışman'a sorar (günde 16 hak), cevapları bekler ve yazar. Kuponlar sitede yayında olmalı."""
-    C = [c for c in oku(os.path.join(VERI, gun + ".json"), {}).get("coupons", []) if oynanir(c) and c["status"] == "pending"]; dan_al([gun])
-    C = sorted(C, key=lambda c: -puan_ort_ham(c.get("puan") or {}))[:3]; bek = [c for c in C if ank(c["items"][0]) not in dan_puan(gun)]
+    """Yayındaki bütün bekleyen kuponları Danışman'a sorar (günde 16 hak; puanı yüksek olan önce, Genel Kupon en son), cevapları bekler ve yazar. Ortak karara en yüksek puanlı 3 oynanabilir kupon aday olur. Kuponlar sitede yayında olmalı."""
+    C = [c for c in oku(os.path.join(VERI, gun + ".json"), {}).get("coupons", []) if c["status"] == "pending"]; dan_al([gun])
+    C.sort(key=lambda c: (not oynanir(c), -puan_ort_ham(c.get("puan") or {}))); bek = [c for c in C if ank(c["items"][0]) not in dan_puan(gun)]; C = [c for c in C if oynanir(c)][:3]
     for c in bek[:]:
         d = dan_istek("/kupon/" + ank(c["items"][0]), True)
         if d.get("durum") == "hata": print(f"DANIŞMAN CEVAP VERMEDİ: {c['name']}: {d.get('neden')}"); bek.remove(c)
