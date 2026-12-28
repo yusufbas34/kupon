@@ -1,5 +1,5 @@
 {
- "zaman": "2026-12-28T05:39+03:00",
+ "zaman": "2026-12-28T05:40+03:00",
  "mac": {
   "3409857": {
    "h": "Mechelen",
@@ -9564,7 +9564,7 @@
      23.7
     ]
    },
-   "zaman": "2026-12-28T05:39+03:00",
+   "zaman": "2026-12-28T05:40+03:00",
    "iz": {
     "Korner 6,5 Üst": [
      [
@@ -10327,7 +10327,7 @@
      19.6
     ]
    },
-   "zaman": "2026-12-28T05:39+03:00",
+   "zaman": "2026-12-28T05:40+03:00",
    "iz": {
     "Korner 10,5 Alt": [
      [
@@ -11080,7 +11080,7 @@
      24.3
     ]
    },
-   "zaman": "2026-12-28T05:39+03:00",
+   "zaman": "2026-12-28T05:40+03:00",
    "iz": {
     "Dep 0,5 Üst": [
      [
@@ -11596,6 +11596,94 @@
      ]
     ],
     "a": []
+   },
+   "bsd": {
+    "hakem": {
+     "ad": "Joao Pedro Pinheiro",
+     "mac": 118,
+     "sari": 4.4,
+     "kirmizi": 0.25,
+     "gol": 3.01,
+     "faul": 25.9
+    },
+    "ort": {
+     "h": {
+      "korner": [
+       6.2,
+       8
+      ],
+      "sari": [
+       3.4,
+       10
+      ],
+      "xg": [
+       2.0,
+       8
+      ]
+     },
+     "a": {
+      "korner": [
+       4.6,
+       9
+      ],
+      "sari": [
+       2.7,
+       10
+      ],
+      "xg": [
+       0.8,
+       9
+      ]
+     }
+    },
+    "hava": {
+     "ne": "rain",
+     "c": 13,
+     "ruzgar": 5.4
+    },
+    "gun": "2026-12-28",
+    "eksik": {
+     "h": [
+      "Santiago Giménez (sakat)"
+     ],
+     "a": [
+      "Filipe Soares (sakat)"
+     ]
+    },
+    "durum": "tahmini",
+    "dizilis": {
+     "h": "4-3-3",
+     "a": "4-2-3-1"
+    },
+    "on1": {
+     "h": [
+      "D. Costa",
+      "Z. Sanusi",
+      "J. Bednarek",
+      "J. Kiwior",
+      "A. Costa",
+      "P. Rosario",
+      "G. Veiga",
+      "V. Froholdt",
+      "B. Sainz",
+      "S. Aghehowa",
+      "Pepê"
+     ],
+     "a": [
+      "R. B. Marin",
+      "W. Kokolo",
+      "F. Gonçalves",
+      "Zé Vitor",
+      "Wesley Gasolina",
+      "C. Labidi",
+      "Matheus Dias",
+      "M. Song",
+      "M. Baeza",
+      "M. Jensen",
+      "A. K. Njoya"
+     ]
+    },
+    "zaman": "2026-12-28T05:40+03:00"
    }
   }
  }

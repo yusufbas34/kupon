@@ -1,4 +1,4 @@
-# 2026-12-28 taslak · oranlar 28 Ara 05.39 (Nesine)
+# 2026-12-28 taslak · oranlar 28 Ara 05.40 (Nesine)
 Seçili liglerde 3 futbol maçı var (bültende 75); 2 aday; güven yüzünden 1, MBS yüzünden 0 maç elendi.
 En güvenilir kupon %54,0; art arda 5 basamak ≈ %4,6. Şu türlerde 2 kupon çıkmadı, uyan maç az: 1,5 Üst, Korner, Maç Sonucu. Ek hata kontrolü: Maçta 1,5 Üst; 0 aday geçti.
 
@@ -23,7 +23,7 @@ g3409910 | 23:45 Porto – N. Madeira | Portekiz Premier Lig | Dep 0,5 Üst 2,06
   birleşik: gol 2,6 (1,5Ü %74, 2,5Ü %49, 3,5Ü %27) | korner 9,7 (7,5Ü %72, 8,5Ü %61, 9,5Ü %49, 10,5Ü %38)
 
 ## Bu sabahki kaynaklar
-Geldi: nesine_skor (1), nesine_bulten (107), iddaa_lab (170), arsiv (1267), iddaa_gecmis (3), football_analytics (2), odds_api (13), sportmonks (511), openligadb (144), sportmonks_oran (0), canli_oneri (22), bsd (2), nba (26)
+Geldi: nesine_skor (0), nesine_bulten (107), iddaa_lab (170), arsiv (1267), iddaa_gecmis (3), football_analytics (2), odds_api (13), sportmonks (511), openligadb (144), sportmonks_oran (0), canli_oneri (22), bsd (2), nba (26)
 Gelmedi: clubelo (URLError)
 Yoklanan açık kaynaklar: OpenLigaDB yanıt verdi, TheSportsDB yanıt verdi. Tüm liste ve nedenleri: data/kaynak_listesi.json
 
@@ -60,6 +60,7 @@ Birleşik istatistiği olan maç: 3/3
 ## Kadro, hakem ve son 10 maç ortalaması (BSD)
 3409916 | Gil Vicente eksik: bildirilen yok | Arouca eksik: bildirilen yok | ilk 11 tahmini | hakem Joao Antonio Ferreira Goncalves (79 maç: 5.06 sarı, 26.6 faul, 2.8 gol) | Gil Vicente son 10: kendi kullandığı korner (rakibinki hariç) 3.8, gördüğü sarı 1.6, ürettiği xG 1.1 | Arouca son 10: kendi kullandığı korner (rakibinki hariç) 4.8, gördüğü sarı 2.5, ürettiği xG 1.3
 3409911 | Maritimo eksik: bildirilen yok | Braga eksik: Adrian Leon Barišić (sakat), Gustaf Lagerbielke (sakat), Jonas Wind (sakat), Tomás Marqués (sakat) | ilk 11 tahmini | hakem Miguel Andre Monteiro Fonseca (55 maç: 4.93 sarı, 29.6 faul, 2.62 gol) | Maritimo son 10: kendi kullandığı korner (rakibinki hariç) 5.6, gördüğü sarı 3.5, ürettiği xG 1.3 | Braga son 10: kendi kullandığı korner (rakibinki hariç) 7.8, gördüğü sarı 1.9, ürettiği xG 1.9
+3409910 | Porto eksik: Santiago Giménez (sakat) | N. Madeira eksik: Filipe Soares (sakat) | ilk 11 tahmini | hakem Joao Pedro Pinheiro (118 maç: 4.4 sarı, 25.9 faul, 3.01 gol) | Porto son 10: kendi kullandığı korner (rakibinki hariç) 6.2, gördüğü sarı 3.4, ürettiği xG 2.0 | N. Madeira son 10: kendi kullandığı korner (rakibinki hariç) 4.6, gördüğü sarı 2.7, ürettiği xG 0.8
 
 ## NBA eksik oyuncular (Realtime Sports)
 Liste saati: 2026-12-28 04:42
