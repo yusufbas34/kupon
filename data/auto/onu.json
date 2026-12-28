@@ -1,7 +1,7 @@
 {
  "2026-12-28": {
   "3409916|Korner 6,5 Üst": {
-   "zaman": "2026-12-28T16:00+03:00",
+   "zaman": "2026-12-28T20:10+03:00",
    "eksik0": {
     "h": [],
     "a": []
@@ -18,7 +18,7 @@
    ]
   },
   "3409911|Korner 6,5 Üst": {
-   "zaman": "2026-12-28T16:00+03:00",
+   "zaman": "2026-12-28T20:10+03:00",
    "eksik0": {
     "h": [],
     "a": [
@@ -28,36 +28,39 @@
      "Tomás Marqués (sakat)"
     ]
    },
+   "kadro": true,
    "oran": [
     1.11,
-    1.08
+    1.06
    ],
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
+   "durum": "tamam",
+   "son": true,
+   "hazir": true,
    "not_": [
-    "Oran 1,11 → 1,08, belirgin değişiklik yok"
+    "Maritimo: beklenen 11'den 3 değişiklik, olağan",
+    "Braga: beklenen 11'den 1 değişiklik, olağan",
+    "Oran 1,11 → 1,06 düştü: piyasa bu seçime daha çok güveniyor"
    ]
   },
   "3409916|MS 1": {
-   "zaman": "2026-12-28T16:00+03:00",
+   "zaman": "2026-12-28T20:10+03:00",
    "eksik0": {
     "h": [],
     "a": []
    },
    "oran": [
     1.86,
-    1.83
+    1.89
    ],
    "durum": "bekliyor",
    "son": false,
    "hazir": false,
    "not_": [
-    "Oran 1,86 → 1,83, belirgin değişiklik yok"
+    "Oran 1,86 → 1,89, belirgin değişiklik yok"
    ]
   },
   "3409911|Korner 9,5 Üst": {
-   "zaman": "2026-12-28T16:00+03:00",
+   "zaman": "2026-12-28T20:10+03:00",
    "eksik0": {
     "h": [],
     "a": [
@@ -67,19 +70,22 @@
      "Tomás Marqués (sakat)"
     ]
    },
+   "kadro": true,
    "oran": [
     2.06,
-    1.96
+    1.87
    ],
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
+   "durum": "tamam",
+   "son": true,
+   "hazir": true,
    "not_": [
-    "Oran 2,06 → 1,96, belirgin değişiklik yok"
+    "Maritimo: beklenen 11'den 3 değişiklik, olağan",
+    "Braga: beklenen 11'den 1 değişiklik, olağan",
+    "Oran 2,06 → 1,87 düştü: piyasa bu seçime daha çok güveniyor"
    ]
   },
   "3409910|KG Var": {
-   "zaman": "2026-12-28T16:00+03:00",
+   "zaman": "2026-12-28T20:10+03:00",
    "eksik0": {
     "h": [
      "Santiago Giménez (sakat)"
@@ -90,17 +96,17 @@
    },
    "oran": [
     2.15,
-    2.06
+    2.17
    ],
    "durum": "bekliyor",
    "son": false,
    "hazir": false,
    "not_": [
-    "Oran 2,15 → 2,06, belirgin değişiklik yok"
+    "Oran 2,15 → 2,17, belirgin değişiklik yok"
    ]
   },
   "3409910|MS 1": {
-   "zaman": "2026-12-28T16:00+03:00",
+   "zaman": "2026-12-28T20:10+03:00",
    "eksik0": {
     "h": [
      "Santiago Giménez (sakat)"
@@ -115,7 +121,7 @@
    "not_": []
   },
   "3414583|MS 1 (Phoenix kazanır)": {
-   "zaman": "2026-12-28T16:00+03:00",
+   "zaman": "2026-12-28T20:10+03:00",
    "nba0": {
     "h": [
      "Dillon Brooks",
@@ -134,13 +140,13 @@
    },
    "oran": [
     1.05,
-    1.06
+    1.07
    ],
    "durum": "bekliyor",
    "son": false,
    "hazir": false,
    "not_": [
-    "Oran 1,05 → 1,06, belirgin değişiklik yok"
+    "Oran 1,05 → 1,07, belirgin değişiklik yok"
    ]
   }
  }
