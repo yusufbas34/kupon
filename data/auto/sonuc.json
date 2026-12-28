@@ -677,5 +677,28 @@
    "res": "elle",
    "score": "İY 0-0, MS 1-1"
   }
+ },
+ "2026-12-28": {
+  "3409911|Korner 6,5 Üst": {
+   "m": "Maritimo – Braga",
+   "p": "Korner 6,5 Üst",
+   "pr": 72,
+   "res": "won",
+   "score": "İY 0-0, MS 0-2, İY korner 2-2"
+  },
+  "3409911|Korner 9,5 Üst": {
+   "m": "Maritimo – Braga",
+   "p": "Korner 9,5 Üst",
+   "pr": 38,
+   "res": "lost",
+   "score": "İY 0-0, MS 0-2, İY korner 2-2"
+  },
+  "3409911|MS 1": {
+   "m": "Maritimo – Braga",
+   "p": "MS 1",
+   "pr": 19,
+   "res": "lost",
+   "score": "İY 0-0, MS 0-2"
+  }
  }
 }
