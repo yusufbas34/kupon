@@ -1342,7 +1342,7 @@ def yayinla(ladder, yorum, cikti):
 
 def ekle(ladder, istek, cikti):
     """Yusuf isteyince güne elle seçilmiş tek maç ya da basket kuponu ekler; merdivene ve öteki kuponlara dokunmaz, güveni hesap ne diyorsa öyle yazar.
-    istek: [{"tur": "tek" | "basket", "kod": maç kodu, "p": seçim, "not": "...", "why": ["Yorum: ..."]}]"""
+    istek: [{"tur": "tek" | "basket", "kod": maç kodu, "p": seçim, "puan": {"sef": [puan, neden]}, "not": "...", "why": ["Yorum: ..."]}]; koordinatör puanı zorunlu, öteki ajanlar varsa aynı alana yazılır"""
     with open(ladder, encoding="utf8") as f: ham = f.read()
     try: H = json.loads(ham)
     except ValueError: H = next(json.loads(s) for s in ham.splitlines() if s.startswith("{"))
@@ -1350,6 +1350,7 @@ def ekle(ladder, istek, cikti):
     if not any(r["date"] == gun for r in L["rungs"]): sys.exit("Bugünün kuponları yayında değil; elle ekleme yayından sonra yapılır.")
     X = L.setdefault("extra", {}).setdefault(gun, []); var = {c["name"] for c in X} | {c["name"] for r in L["rungs"] if r["date"] == gun for c in r["coupons"]}
     for s in oku(istek):
+        if not s.get("puan", {}).get("sef"): sys.exit(f"{s['kod']}: koordinatör puanı eksik")
         e = next((e for e in ev if e["C"] == s["kod"]), None)
         if not e or e["_t"] <= t: sys.exit(f"{s['kod']}: maç bültende yok ya da başladı")
         if s["tur"] == "tek":
@@ -1365,7 +1366,7 @@ def ekle(ladder, istek, cikti):
         i = c["items"][0]; i["why"] += s.get("why", [])
         for k in ("tur", "_s", "_uyari", "_b", "_eksik", "_hata"): i.pop(k, None)
         n = ["İstek üzerine gün içinde eklendi."] + ([f"Güven %{i['pr']}, %{KURAL['pr_min']} sınırımızın altında."] if i["pr"] < KURAL["pr_min"] else [])
-        c["note"] = " ".join(filter(None, [*n, s.get("not", ""), c["note"]])); c["note"] = risk_notu(c, {}); c.update(elle=True, played=False, puan=puanla(c)); X.append(c); var.add(c["name"])
+        c["note"] = " ".join(filter(None, [*n, s.get("not", ""), c["note"]])); c["note"] = risk_notu(c, {}); c.update(elle=True, played=False, puan=puanla(c, {"puan": {ank(i): s["puan"]}})); X.append(c); var.add(c["name"])
         print(f"Eklendi: {c['name']} | {i['m']} {i['p']} {i['o']} %{i['pr']}")
     y = os.path.join(cikti, "ladder-ekli.json"); os.makedirs(cikti, exist_ok=True); yaz(y, H); yayinla(y, None, cikti)
 
