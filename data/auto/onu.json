@@ -1,7 +1,7 @@
 {
  "2026-12-28": {
   "3409916|Korner 6,5 Üst": {
-   "zaman": "2026-12-28T10:20+03:00",
+   "zaman": "2026-12-28T12:41+03:00",
    "eksik0": {
     "h": [],
     "a": []
@@ -18,7 +18,7 @@
    ]
   },
   "3409911|Korner 6,5 Üst": {
-   "zaman": "2026-12-28T10:20+03:00",
+   "zaman": "2026-12-28T12:41+03:00",
    "eksik0": {
     "h": [],
     "a": [
@@ -40,24 +40,24 @@
    ]
   },
   "3409916|MS 1": {
-   "zaman": "2026-12-28T10:20+03:00",
+   "zaman": "2026-12-28T12:41+03:00",
    "eksik0": {
     "h": [],
     "a": []
    },
    "oran": [
     1.86,
-    1.86
+    1.79
    ],
    "durum": "bekliyor",
    "son": false,
    "hazir": false,
    "not_": [
-    "Oran 1,86 → 1,86, belirgin değişiklik yok"
+    "Oran 1,86 → 1,79, belirgin değişiklik yok"
    ]
   },
   "3409911|Korner 9,5 Üst": {
-   "zaman": "2026-12-28T10:20+03:00",
+   "zaman": "2026-12-28T12:41+03:00",
    "eksik0": {
     "h": [],
     "a": [
@@ -79,7 +79,7 @@
    ]
   },
   "3409910|KG Var": {
-   "zaman": "2026-12-28T10:20+03:00",
+   "zaman": "2026-12-28T12:41+03:00",
    "eksik0": {
     "h": [
      "Santiago Giménez (sakat)"
@@ -90,13 +90,13 @@
    },
    "oran": [
     2.15,
-    2.15
+    2.2
    ],
    "durum": "bekliyor",
    "son": false,
    "hazir": false,
    "not_": [
-    "Oran 2,15 → 2,15, belirgin değişiklik yok"
+    "Oran 2,15 → 2,20, belirgin değişiklik yok"
    ]
   }
  }
