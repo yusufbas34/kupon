@@ -194,7 +194,7 @@ esit([{i["id"]: (i["res"], i["skor"]) for i in c["mac"]} for c in _h["kupon"]], 
 _od = [dict(res="pending", pr=80, sira=1, id=1, lig=13, ev="Rangers", dep="Celtic", bas="2027-01-03T15:00+03:00", p=p, o=o) for p, o in (("1,5 Üst", 1), ("1,5 Üst", 1.1), ("Korner 8,5 Üst", None), ("İY 0,5 Üst", None))]
 _sm = [dict(league_id=501, starting_at_timestamp=dt.datetime(2027, 1, 3, 12, tzinfo=dt.timezone.utc).timestamp(), participants=[dict(name="Rangers", meta=dict(location="home")), dict(name="Celtic", meta=dict(location="away"))], odds=[dict(market_id=67, label=l, total="8.5", value=v, bookmaker_id=1) for l, v in (("Over", "1.25"), ("Under", "3.6"))])]
 _hd = {"kupon": [{"mac": _od}]}; HF.dis_oranla(_hd, _t0, lambda y: {"odds": {"over_15_goals": 1.2}}, _sm); HF.ozetle(_hd); _hz = _hd["kupon"][0]["hepsi"]
-esit([[HF.deger(i) for i in _od], _hz["oran"], _hz["ort"], (_hz["nes"], _hz["dis"], _hz["bir"])], [[(1.2, "dis"), (1.1, "nes"), (1.25, "dis"), (1, "bir")], 1.65, 80, (1, 2, 1)], "haftalık değer: Nesine, yoksa dış bahis, yoksa 1")
+esit([_hz["ic"], _hz["dis"], _hz["ort"]], [[1.1, 1], [1.8, 3], 80], "haftalık değer: iç yalnızca Nesine, dış yalnızca dış bahis, oransız 1")
 _oe = lambda o: {"MA": [{"MST": 101, "SOV": 1.5, "OCA": [{"N": 1, "O": 6}, {"N": 2, "O": o}]}]}
 esit([HF.oran_bul(_oe(1.08), "1,5 Üst"), HF.oran_bul(_oe(1), "1,5 Üst"), HF.oran_bul(_oe(1.08), "Korner 8,5 Üst")], [1.08, 1, None], "haftalık oran: 1,00 kapalı, pazar yoksa bekliyor")
 esit([c["hepsi"]["res"] for c in _h["kupon"]], ["won", "lost", "lost"], "haftalık kupon durumu")

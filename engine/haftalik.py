@@ -118,8 +118,8 @@ def sm_mac(H):
     return M
 
 def dis_oranla(H, simdi, al=korner.al, SMM=()):
-    """Nesine'nin oran vermediği ya da oynatmadığı seçime dış bahis şirketlerinin ortalama oranı (x): 1,5 Üst BSD'den, korner ve ilk yarı Sportmonks'tan."""
-    for i in (i for c in H["kupon"] for i in c["mac"] if i["res"] == "pending" and not (i["o"] or 0) > 1):
+    """Seçimlerin dış bahis şirketlerindeki ortalama oranı (x): 1,5 Üst BSD'den, korner ve ilk yarı Sportmonks'tan."""
+    for i in (i for c in H["kupon"] for i in c["mac"] if i["res"] == "pending"):
         bas = dt.datetime.fromisoformat(i["bas"]); v = None
         if bas <= simdi: continue
         if i["p"] == "1,5 Üst": v = (al(f"/events/{i['id']}/odds/").get("odds") or {}).get("over_15_goals")
@@ -129,16 +129,16 @@ def dis_oranla(H, simdi, al=korner.al, SMM=()):
             if m: v = dis.sm_oran(m.get("odds") or [])[0].get("iy 0.5 Üst" if i["p"].startswith("İY") else "kor 8.5 Üst")
         if v and v > 1: i["x"] = round(v, 2)
 
-def deger(i):
-    """Yusuf'un kuralı (29.12.2026): Nesine oranı, yoksa dış bahis oranı, o da yoksa 1."""
-    return (i["o"], "nes") if (i["o"] or 0) > 1 else (i["x"], "dis") if (i.get("x") or 0) > 1 else (1, "bir")
+def deger(L, k):
+    """Yusuf'un kuralı (29.12.2026): iç değer (k="o") yalnızca Nesine, dış değer (k="x") yalnızca dış bahis oranlarının çarpımı; oranı olmayan maç 1 sayılır. -> [değer, oranı olan maç]"""
+    V = [i[k] for i in L if (i.get(k) or 0) > 1]; return [round(math.prod(V), 2), len(V)]
 
 def ozetle(H):
     """Her kuponun durumu, değeri, güven ortalaması ve birlikte tutma ihtimali; ayrıca en güçlü 8 maçın aynı hesabı."""
     for c in H["kupon"]:
         for ad, L in (("hepsi", c["mac"]), ("guclu", [i for i in c["mac"] if i["sira"] <= GUCLU])):
-            V = [i for i in L if i["res"] != "void"]; r = [i["res"] for i in V]; D = [deger(i) for i in V]; say = [d[1] for d in D]
-            c[ad] = dict(n=len(L), pr=round(100 * math.prod(i["pr"] / 100 for i in V), 1), ort=round(sum(i["pr"] for i in V) / len(V), 1) if V else None, oran=round(math.prod(d[0] for d in D), 2), nes=say.count("nes"), dis=say.count("dis"), bir=say.count("bir"),
+            V = [i for i in L if i["res"] != "void"]; r = [i["res"] for i in V]
+            c[ad] = dict(n=len(L), pr=round(100 * math.prod(i["pr"] / 100 for i in V), 1), ort=round(sum(i["pr"] for i in V) / len(V), 1) if V else None, ic=deger(V, "o"), dis=deger(V, "x"),
                          tutan=r.count("won"), yatan=r.count("lost"), res="lost" if "lost" in r else "pending" if "pending" in r else "won" if r else "void")
 
 def main():
