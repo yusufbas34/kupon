@@ -163,7 +163,7 @@
  },
  "2026-12-29": {
   "3414425|1,5 Üst": {
-   "zaman": "2026-12-29T21:40+03:00",
+   "zaman": "2026-12-29T21:55+03:00",
    "eksik0": {
     "h": [
      "Christian Nørgaard (sakat)",
@@ -179,7 +179,7 @@
    "not_": []
   },
   "3414426|1,5 Üst": {
-   "zaman": "2026-12-29T21:40+03:00",
+   "zaman": "2026-12-29T21:55+03:00",
    "eksik0": {
     "h": [
      "Mykhailo Mudryk (sakat)",
@@ -199,7 +199,7 @@
    "kadro": true,
    "oran": [
     1.09,
-    1.09
+    1.1
    ],
    "durum": "dikkat",
    "son": true,
@@ -207,11 +207,11 @@
    "not_": [
     "Tottenham: beklenen 11'den 4 oyuncu yok (S. Tonali, J. Maddison, M. Kudus, D. Solanke)",
     "Brighton: beklenen 11'den 3 değişiklik, olağan",
-    "Oran 1,09 → 1,09, belirgin değişiklik yok"
+    "Oran 1,09 → 1,10, belirgin değişiklik yok"
    ]
   },
   "3414404|1,5 Üst": {
-   "zaman": "2026-12-29T21:40+03:00",
+   "zaman": "2026-12-29T21:55+03:00",
    "eksik0": {
     "h": [
      "Hannibal Mejbri (sakat)",
@@ -231,19 +231,19 @@
    "kadro": true,
    "oran": [
     1.12,
-    1.12
+    1.15
    ],
    "durum": "dikkat",
-   "son": false,
-   "hazir": false,
+   "son": true,
+   "hazir": true,
    "not_": [
     "Burnley: beklenen 11'den 4 oyuncu yok (L. Pires, U. Raghouber, A. Ramsey, M. Edwards)",
     "Lincoln City: beklenen 11'den 2 değişiklik, olağan",
-    "Oran 1,12 → 1,12, belirgin değişiklik yok"
+    "Oran 1,12 → 1,15, belirgin değişiklik yok"
    ]
   },
   "3414407|1,5 Üst": {
-   "zaman": "2026-12-29T21:40+03:00",
+   "zaman": "2026-12-29T21:55+03:00",
    "eksik0": {
     "h": [
      "Craig Forsyth (sakat)",
@@ -265,19 +265,19 @@
    "kadro": true,
    "oran": [
     1.15,
-    1.18
+    1.11
    ],
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
+   "durum": "tamam",
+   "son": true,
+   "hazir": true,
    "not_": [
     "Derby County: beklenen 11'den 2 değişiklik, olağan",
     "Sheffield Utd: beklenen 11'den 3 değişiklik, olağan",
-    "Oran 1,15 → 1,18, belirgin değişiklik yok"
+    "Oran 1,15 → 1,11 düştü: piyasa bu seçime daha çok güveniyor"
    ]
   },
   "3414427|Korner 13,5 Alt": {
-   "zaman": "2026-12-29T21:40+03:00",
+   "zaman": "2026-12-29T21:55+03:00",
    "eksik0": {
     "h": [
      "Brooke Norton-Cuffy (cezalı)",
@@ -307,7 +307,7 @@
    ]
   },
   "3414398|Korner 7,5 Üst": {
-   "zaman": "2026-12-29T21:40+03:00",
+   "zaman": "2026-12-29T21:55+03:00",
    "eksik0": {
     "h": [
      "Adam Idah (sakat)",
@@ -332,8 +332,8 @@
     1.07
    ],
    "durum": "dikkat",
-   "son": false,
-   "hazir": false,
+   "son": true,
+   "hazir": true,
    "not_": [
     "Swansea City: kupondan sonra eksik listesine giren Cameron Burgess (sakat)",
     "Swansea City: beklenen 11'den 1 değişiklik, olağan",
@@ -342,7 +342,7 @@
    ]
   },
   "3414401|Korner 7,5 Üst": {
-   "zaman": "2026-12-29T21:40+03:00",
+   "zaman": "2026-12-29T21:55+03:00",
    "eksik0": {
     "h": [
      "Cameron Pring (sakat)",
@@ -358,15 +358,15 @@
    },
    "kadro": true,
    "durum": "dikkat",
-   "son": false,
-   "hazir": false,
+   "son": true,
+   "hazir": true,
    "not_": [
     "Bristol City: beklenen 11'den 4 oyuncu yok (R. Cardines, R. Dickie, A. Randell, S. Bell)",
     "Stoke City: beklenen 11'den 1 değişiklik, olağan"
    ]
   },
   "3414400|Korner 8,5 Üst": {
-   "zaman": "2026-12-29T21:40+03:00",
+   "zaman": "2026-12-29T21:55+03:00",
    "eksik0": {
     "h": [
      "Flynn Downes (sakat)",
@@ -394,7 +394,7 @@
    ]
   },
   "3414408|ÇŞ 1-X": {
-   "zaman": "2026-12-29T21:40+03:00",
+   "zaman": "2026-12-29T21:55+03:00",
    "eksik0": {
     "h": [
      "Brayann Pereira (sakat)",
@@ -416,16 +416,16 @@
     ]
    },
    "kadro": true,
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
+   "durum": "tamam",
+   "son": true,
+   "hazir": true,
    "not_": [
     "W. Bromwich: beklenen 11'den 1 değişiklik, olağan",
     "Preston: beklenen 11'den 2 değişiklik, olağan"
    ]
   },
   "3414406|ÇŞ 1-X": {
-   "zaman": "2026-12-29T21:40+03:00",
+   "zaman": "2026-12-29T21:55+03:00",
    "eksik0": {
     "h": [
      "Alfie Jones (sakat)",
@@ -440,15 +440,15 @@
    },
    "kadro": true,
    "durum": "dikkat",
-   "son": false,
-   "hazir": false,
+   "son": true,
+   "hazir": true,
    "not_": [
     "Middlesbrough: beklenen 11'den 1 değişiklik, olağan",
     "Bolton: beklenen 11'den 4 oyuncu yok (A. Famewo, J. Sheehan, G. Larrazabal, T. Bair)"
    ]
   },
   "3414399|ÇŞ 1-X": {
-   "zaman": "2026-12-29T21:40+03:00",
+   "zaman": "2026-12-29T21:55+03:00",
    "eksik0": {
     "h": [
      "Ali Ahmed (sakat)",
@@ -469,15 +469,15 @@
     ]
    },
    "kadro": true,
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
+   "durum": "tamam",
+   "son": true,
+   "hazir": true,
    "not_": [
     "Charlton: beklenen 11'den 3 değişiklik, olağan"
    ]
   },
   "3414409|ÇŞ X-2": {
-   "zaman": "2026-12-29T21:40+03:00",
+   "zaman": "2026-12-29T21:55+03:00",
    "eksik0": {
     "h": [
      "Jeremy Ngakia (sakat)",
@@ -496,16 +496,16 @@
     ]
    },
    "kadro": true,
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
+   "durum": "tamam",
+   "son": true,
+   "hazir": true,
    "not_": [
     "Watford: beklenen 11'den 2 değişiklik, olağan",
     "Wolverhampton: beklenen 11'den 2 değişiklik, olağan"
    ]
   },
   "3414405|ÇŞ 1-2": {
-   "zaman": "2026-12-29T21:40+03:00",
+   "zaman": "2026-12-29T21:55+03:00",
    "eksik0": {
     "h": [
      "Ethan Laird (sakat)",
@@ -518,6 +518,7 @@
      "William Fish (sakat)"
     ]
    },
+   "kadro": true,
    "oran": [
     1.1,
     1.1
@@ -526,11 +527,13 @@
    "son": false,
    "hazir": false,
    "not_": [
+    "Birmingham: beklenen 11'den 1 değişiklik, olağan",
+    "Cardiff City: beklenen 11'den 2 değişiklik, olağan",
     "Oran 1,10 → 1,10, belirgin değişiklik yok"
    ]
   },
   "3409915|3,5 Üst": {
-   "zaman": "2026-12-29T21:40+03:00",
+   "zaman": "2026-12-29T21:55+03:00",
    "eksik0": {
     "h": [
      "Jhon Durán (sakat)",
@@ -550,7 +553,7 @@
    ]
   },
   "3414425|İY 1,5 Üst": {
-   "zaman": "2026-12-29T21:40+03:00",
+   "zaman": "2026-12-29T21:55+03:00",
    "eksik0": {
     "h": [
      "Christian Nørgaard (sakat)",
