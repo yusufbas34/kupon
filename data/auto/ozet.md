@@ -12,7 +12,7 @@ En güvenilir kupon %76,0; art arda 5 basamak ≈ %25,4. Ek hata kontrolü: Maç
 3414426 | 22:30 Tottenham – Brighton | İngiltere Premier Lig | 1,5 Üst 1,09 | piyasa 76.3 model 75.9 geçmiş 75.1 · Avrupa piyasası 74.8 → %75 (başa baş %91,7) | alt: - | ⚠ hata analisti: ek kontrolü geçmedi (beklenen toplam gol hem modelde hem bizim veride en az 2,9 olmalı)
   birleşik: gol 2,7 (1,5Ü %75, 2,5Ü %51, 3,5Ü %29) | korner 10,3 (7,5Ü %78, 8,5Ü %67, 9,5Ü %56, 10,5Ü %45) | sari 4,1 (3,5Ü %59, 4,5Ü %39)
   eksik (BSD): Tottenham: Mykhailo Mudryk (sakat), Richarlison (sakat), Sávio (sakat), Tosin Adarabioyo (sakat), Wilson Odobert (sakat), Xavi Simons (sakat); Brighton: Kaoru Mitoma (sakat), Lewis Dunk (sakat), Malick Yalcouyé (sakat), Stefanos Tzimas (sakat)
-  oran hareketi: MS 2 2,17→1,97, Dep 1,5 Üst 1,96→1,80, Ev 0,5 Alt 3,12→2,97, ÇŞ X-2 1,25→1,19
+  oran hareketi: MS 2 2,17→1,97, Dep 1,5 Üst 1,96→1,78, 3,5 Üst 2,63→2,47, ÇŞ X-2 1,25→1,19
 
 ## 1,5 Üst Kuponu 2 · oran 1,29 · güven %53.3 · risk: pas (başa baş için güven %77,5 gerekir)
 3414404 | 22:45 Burnley – Lincoln City | İngiltere Championship | 1,5 Üst 1,12 | piyasa 74.0 model 75.3 geçmiş 74.8 · Football Analytics 81.6 · Avrupa piyasası 74.4 → %74 (başa baş %89,3) | alt: - | ⚠ güven %75 altında, hata analisti: ek kontrolü geçmedi (beklenen toplam gol hem modelde hem bizim veride en az 2,9 olmalı)
@@ -81,13 +81,13 @@ g3414425 | 23:15 Everton – Man. City | İngiltere Premier Lig | İY 1,5 Üst 2
 g3414403 | 21:00 Wrexham – Blackburn R. | İngiltere Championship | Korner 10,5 Üst 1,98 | piyasa 40.7 model - geçmiş 43.5 → %39 (başa baş %50,5) | alt: İY Korner 4,5 Üst 1,65 (%48); Korner 9,5 Üst 1,58 (%50); İY 1,5 Üst 2,62 (%29); 2,5 Üst 1,80 (%42); KG Var 1,72 (%47)
   birleşik: gol 2,6 (1,5Ü %73, 2,5Ü %48, 3,5Ü %26) | korner 10,2 (7,5Ü %77, 8,5Ü %66, 9,5Ü %55, 10,5Ü %43)
   eksik (BSD): Wrexham: Callum O'Hare (sakat), Josh Windass (sakat), Oliver Rathbone (sakat), Sam Smith (sakat), Zak Vyner (sakat); Blackburn R.: Adam Forshaw (sakat), Balázs Tóth (sakat), Mathias Jørgensen (sakat), Ryan Alebiosu (sakat), Scott Wharton (sakat), Todd Cantwell (cezalı)
-  oran hareketi: Korner 7,5 Alt 3,10→2,95, Korner 8,5 Alt 2,24→2,14, Korner 10,5 Üst 1,90→1,98, Korner 11,5 Üst 2,46→2,58
+  oran hareketi: Korner 7,5 Alt 3,10→2,95, Korner 8,5 Alt 2,24→2,14, 1,5 Alt 2,96→2,83, Korner 10,5 Üst 1,90→1,98
 
 ## Yedek: Korner (yalnızca bu türün kuponuna ve Günün Tek Maçı kuponuna girer)
 3414403 | 21:00 Wrexham – Blackburn R. | İngiltere Championship | Korner 7,5 Üst 1,11 | piyasa 72.7 model - geçmiş 76.9 → %71 (başa baş %90,1) | alt: - | ⚠ güven %75 altında, model yok
   birleşik: gol 2,6 (1,5Ü %73, 2,5Ü %48, 3,5Ü %26) | korner 10,2 (7,5Ü %77, 8,5Ü %66, 9,5Ü %55, 10,5Ü %43)
   eksik (BSD): Wrexham: Callum O'Hare (sakat), Josh Windass (sakat), Oliver Rathbone (sakat), Sam Smith (sakat), Zak Vyner (sakat); Blackburn R.: Adam Forshaw (sakat), Balázs Tóth (sakat), Mathias Jørgensen (sakat), Ryan Alebiosu (sakat), Scott Wharton (sakat), Todd Cantwell (cezalı)
-  oran hareketi: Korner 7,5 Alt 3,10→2,95, Korner 8,5 Alt 2,24→2,14, Korner 10,5 Üst 1,90→1,98, Korner 11,5 Üst 2,46→2,58
+  oran hareketi: Korner 7,5 Alt 3,10→2,95, Korner 8,5 Alt 2,24→2,14, 1,5 Alt 2,96→2,83, Korner 10,5 Üst 1,90→1,98
 3409917 | 21:45 Casa Pia – Famalicao | Portekiz Premier Lig | Korner 7,5 Üst 1,13 | piyasa 71.5 model - geçmiş 72.7 → %70 (başa baş %88,5) | alt: - | ⚠ güven %75 altında, model yok
   birleşik: gol 2,7 (1,5Ü %74, 2,5Ü %50, 3,5Ü %28) | korner 9,7 (7,5Ü %73, 8,5Ü %61, 9,5Ü %50, 10,5Ü %38)
   eksik (BSD): Casa Pia: bildirilen eksik yok; Famalicao: Finn van Breemen (sakat)
@@ -105,7 +105,7 @@ g3414403 | 21:00 Wrexham – Blackburn R. | İngiltere Championship | Korner 10,
 3414403 | 21:00 Wrexham – Blackburn R. | İngiltere Championship | ÇŞ 1-2 1,13 | piyasa 73.9 model 70.9 geçmiş 73.6 · Avrupa piyasası 73.7 → %72 (başa baş %88,5) | alt: - | ⚠ güven %75 altında
   birleşik: gol 2,6 (1,5Ü %73, 2,5Ü %48, 3,5Ü %26) | korner 10,2 (7,5Ü %77, 8,5Ü %66, 9,5Ü %55, 10,5Ü %43)
   eksik (BSD): Wrexham: Callum O'Hare (sakat), Josh Windass (sakat), Oliver Rathbone (sakat), Sam Smith (sakat), Zak Vyner (sakat); Blackburn R.: Adam Forshaw (sakat), Balázs Tóth (sakat), Mathias Jørgensen (sakat), Ryan Alebiosu (sakat), Scott Wharton (sakat), Todd Cantwell (cezalı)
-  oran hareketi: Korner 7,5 Alt 3,10→2,95, Korner 8,5 Alt 2,24→2,14, Korner 10,5 Üst 1,90→1,98, Korner 11,5 Üst 2,46→2,58
+  oran hareketi: Korner 7,5 Alt 3,10→2,95, Korner 8,5 Alt 2,24→2,14, 1,5 Alt 2,96→2,83, Korner 10,5 Üst 1,90→1,98
 3409917 | 21:45 Casa Pia – Famalicao | Portekiz Premier Lig | ÇŞ 1-2 1,17 | piyasa 71.2 model 72.0 geçmiş 72.1 · Football Analytics 74.3 · Avrupa piyasası 71.1 → %71 (başa baş %85,5) | alt: - | ⚠ güven %75 altında
   birleşik: gol 2,7 (1,5Ü %74, 2,5Ü %50, 3,5Ü %28) | korner 9,7 (7,5Ü %73, 8,5Ü %61, 9,5Ü %50, 10,5Ü %38)
   eksik (BSD): Casa Pia: bildirilen eksik yok; Famalicao: Finn van Breemen (sakat)
@@ -133,7 +133,7 @@ g3414409 | 22:45 Watford – Wolverhampton | İngiltere Championship | Korner 10
   oran hareketi: MS 1 5,35→4,32, Ev 1,5 Üst 3,59→2,92, ÇŞ 1-X 2,20→1,94, Korner 11,5 Üst 2,38→2,13
 
 ## Bu sabahki kaynaklar
-Geldi: nesine_skor (0), nesine_bulten (339), iddaa_lab (174), arsiv (1344), iddaa_gecmis (17), football_analytics (9), odds_api (26), sportmonks (511), openligadb (144), sportmonks_oran (3), canli_oneri (22), bsd (17), nba (26)
+Geldi: nesine_skor (0), nesine_bulten (345), iddaa_lab (174), arsiv (1344), iddaa_gecmis (17), football_analytics (9), odds_api (26), sportmonks (511), openligadb (144), sportmonks_oran (3), canli_oneri (22), bsd (17), nba (26)
 Gelmedi: clubelo (URLError)
 Yoklanan açık kaynaklar: OpenLigaDB yanıt verdi, TheSportsDB yanıt verdi. Tüm liste ve nedenleri: data/kaynak_listesi.json
 
@@ -183,7 +183,7 @@ Birleşik istatistiği olan maç: 17/17
 3414404 | Burnley eksik: Hannibal Mejbri (sakat), Hjalmar Ekdal (sakat), Jacob Bruun Larsen (sakat), Jordan Beyer (sakat), Kyle Walker (sakat), Mike Trésor (sakat), Reo Hatate (sakat) | Lincoln City eksik: Conor McGrandles (sakat), Daniel Oyegoke (sakat), Deji Elerewe (sakat) | ilk 11 tahmini | Burnley son 10: kendi kullandığı korner (rakibinki hariç) 4.6, gördüğü sarı 2.6, ürettiği xG 1.2 | Lincoln City son 10: kendi kullandığı korner (rakibinki hariç) 4.3, gördüğü sarı 1.7, ürettiği xG 0.9
 3414407 | Derby County eksik: Craig Forsyth (sakat), David Ozoh (sakat), Derry Murkin (sakat), Henrik Wendel Meister (sakat), Matt Clarke (sakat), Sondre Langås (sakat) | Sheffield Utd eksik: Femi Seriki (sakat), Harrison Burrows (sakat), Joe Rothwell (sakat), Matt Doherty (sakat), Ryan One (sakat), Tahith Chong (sakat) | ilk 11 tahmini | Derby County son 10: kendi kullandığı korner (rakibinki hariç) 3.8, gördüğü sarı 1.4, ürettiği xG 1.1 | Sheffield Utd son 10: kendi kullandığı korner (rakibinki hariç) 4.2, gördüğü sarı 2.5, ürettiği xG 1.3
 3414427 | Hull City eksik: Brooke Norton-Cuffy (cezalı), Eliot Matazo (sakat), Elliot Stroud (sakat), Hidemasa Morita (sakat), Lewie Coyle (sakat), Lucas Gourna-Douath (cezalı), Matt Targett (sakat), Oliver McBurnie (sakat) | Leeds Utd eksik: Anton Stach (sakat), Brenden Aaronson (sakat), Gabriel Gudmundsson (sakat), Mateo Joseph (sakat) | ilk 11 tahmini | hakem Thomas Bramall (79 maç: 4.03 sarı, 21.6 faul, 2.66 gol) | Hull City son 10: kendi kullandığı korner (rakibinki hariç) 4.4, gördüğü sarı 3.0, ürettiği xG 1.2 | Leeds Utd son 10: kendi kullandığı korner (rakibinki hariç) 4.7, gördüğü sarı 1.8, ürettiği xG 1.6
-3414398 | Swansea City eksik: Adam Idah (sakat), Gonçalo Franco (sakat), Jay Fulton (sakat), Marko Stamenić (sakat), Moussa Kounfolo Yeo (sakat), Tiago Parente (sakat) | QPR eksik: Alfie Lloyd (sakat), Amadou Salif Mbengue (sakat), Dennis Cirkin (sakat), Jake Clarke-Salter (sakat), Jimmy Dunne (sakat), Kwame Poku (sakat) | ilk 11 tahmini | Swansea City son 10: kendi kullandığı korner (rakibinki hariç) 6.1, gördüğü sarı 1.8, ürettiği xG 1.4 | QPR son 10: kendi kullandığı korner (rakibinki hariç) 7.1, gördüğü sarı 1.1, ürettiği xG 1.4
+3414398 | Swansea City eksik: Adam Idah (sakat), Cameron Burgess (sakat), Gonçalo Franco (sakat), Jay Fulton (sakat), Marko Stamenić (sakat), Moussa Kounfolo Yeo (sakat), Tiago Parente (sakat) | QPR eksik: Alfie Lloyd (sakat), Amadou Salif Mbengue (sakat), Dennis Cirkin (sakat), Jake Clarke-Salter (sakat), Jimmy Dunne (sakat), Kwame Poku (sakat) | ilk 11 tahmini | Swansea City son 10: kendi kullandığı korner (rakibinki hariç) 6.1, gördüğü sarı 1.8, ürettiği xG 1.4 | QPR son 10: kendi kullandığı korner (rakibinki hariç) 7.1, gördüğü sarı 1.1, ürettiği xG 1.4
 3414401 | Bristol City eksik: Cameron Pring (sakat), Lorent Tolaj (sakat), Scott Twine (sakat) | Stoke City eksik: Ato Ampah (sakat), Djibril Soumaré (sakat), Eric Bocat (sakat), Lamine Cissé (sakat) | ilk 11 tahmini | Bristol City son 10: kendi kullandığı korner (rakibinki hariç) 4.6, gördüğü sarı 1.6, ürettiği xG 0.9 | Stoke City son 10: kendi kullandığı korner (rakibinki hariç) 4.1, gördüğü sarı 2.2, ürettiği xG 1.4
 3414400 | Southampton eksik: Flynn Downes (sakat), James Bree (sakat), Welington (sakat) | West Ham eksik: Alphonse Aréola (sakat), Edson Álvarez (sakat), Edvin Austbø (sakat), Jarrod Bowen (sakat), Kyle Walker-Peters (sakat), Manor Solomon (sakat) | ilk 11 tahmini | Southampton son 10: kendi kullandığı korner (rakibinki hariç) 6.8, gördüğü sarı 2.2, ürettiği xG 1.9 | West Ham son 10: kendi kullandığı korner (rakibinki hariç) 7.2, gördüğü sarı 1.5, ürettiği xG 1.8
 3414408 | W. Bromwich eksik: Brayann Pereira (sakat), Conor Townsend (sakat), Isaac Price (sakat), Nolan Galves (sakat), Ousmane Diakité (sakat), Rabby Nzingoula (cezalı), Tammer Bany (sakat), Toby Collyer (sakat) | Preston eksik: Andrew Hughes (sakat), Callum Lang (sakat), Harry Clarke (sakat), Johnny Kenny (sakat), Liam Lindsay (sakat), Pol Valentín (sakat) | ilk 11 tahmini | W. Bromwich son 10: kendi kullandığı korner (rakibinki hariç) 6.6, gördüğü sarı 2.0, ürettiği xG 2.2 | Preston son 10: kendi kullandığı korner (rakibinki hariç) 5.2, gördüğü sarı 2.7, ürettiği xG 1.4
