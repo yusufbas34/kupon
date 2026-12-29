@@ -1,5 +1,5 @@
 {
- "zaman": "2026-12-29T23:50+03:00",
+ "zaman": "2026-12-30T00:05+03:00",
  "esik": {
   "n": 20,
   "z": -2,
@@ -205,9 +205,9 @@
   ]
  ],
  "kapanis": {
-  "n": 23,
+  "n": 24,
   "dustu": {
-   "n": 7,
+   "n": 8,
    "tutan": 3
   },
   "ayni": {
@@ -218,7 +218,7 @@
    "n": 8,
    "tutan": 3
   },
-  "ort": -0.47,
+  "ort": -0.39,
   "tur": {
    "gol": [
     6,
@@ -233,52 +233,17 @@
     0.57
    ],
    "genel": [
-    10,
-    -1.58
+    11,
+    -1.3
    ]
   }
  },
- "uyari": {
-  "3414425|1,5 Üst": [
-   "dn"
-  ],
-  "3414426|1,5 Üst": [],
-  "3414404|1,5 Üst": [],
-  "3414407|1,5 Üst": [],
-  "3414427|Korner 13,5 Alt": [
-   "dn"
-  ],
-  "3414398|Korner 7,5 Üst": [
-   "oran"
-  ],
-  "3414401|Korner 7,5 Üst": [
-   "oran"
-  ],
-  "3414400|Korner 8,5 Üst": [],
-  "3414408|ÇŞ 1-X": [
-   "oran",
-   "dn"
-  ],
-  "3414406|ÇŞ 1-X": [
-   "oran",
-   "dn"
-  ],
-  "3414399|ÇŞ 1-X": [
-   "dn"
-  ],
-  "3414409|ÇŞ X-2": [
-   "ayrisma",
-   "dn"
-  ],
-  "3414405|ÇŞ 1-2": [],
-  "g3409915|3,5 Üst": [],
-  "g3414425|İY 1,5 Üst": []
- },
+ "uyari": {},
  "sayim": {
   "sans": 7,
   "okuma": 10,
   "arada": 5,
-  "belirsiz": 23
+  "belirsiz": 24
  },
  "yatan": [
   {
@@ -298,6 +263,22 @@
     "korner"
    ],
    "kapanis": 2.16
+  },
+  {
+   "tur": "genel",
+   "gun": "2026-12-29",
+   "kupon": "Genel Kupon",
+   "kod": "g3414425",
+   "m": "Everton – Man. City",
+   "l": "İngiltere Premier Lig",
+   "p": "İY 1,5 Üst",
+   "o": "2,02",
+   "pr": 38,
+   "skor": "İY 0-0",
+   "karar": "belirsiz",
+   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "isaret": [],
+   "kapanis": 1.99
   },
   {
    "tur": "genel",
