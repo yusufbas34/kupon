@@ -132,7 +132,7 @@
    ]
   },
   "3414583|MS 1 (Phoenix kazanır)": {
-   "zaman": "2026-12-29T02:21+03:00",
+   "zaman": "2026-12-29T04:10+03:00",
    "nba0": {
     "h": [
      "Dillon Brooks",
@@ -151,13 +151,13 @@
    },
    "oran": [
     1.05,
-    1.07
+    1.09
    ],
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
+   "durum": "dikkat",
+   "son": true,
+   "hazir": true,
    "not_": [
-    "Oran 1,05 → 1,07, belirgin değişiklik yok"
+    "Oran 1,05 → 1,09 yükseldi: piyasa bu seçime 3 puan daha az güveniyor"
    ]
   }
  }
