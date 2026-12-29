@@ -2,23 +2,23 @@
  "nesine_skor": {
   "ok": true,
   "durum": "HTTP 200",
-  "adet": 1,
-  "denendi": "2026-12-29T07:32+03:00",
-  "basarili": "2026-12-29T07:32+03:00"
+  "adet": 0,
+  "denendi": "2026-12-29T10:38+03:00",
+  "basarili": "2026-12-29T10:38+03:00"
  },
  "nesine_bulten": {
   "ok": true,
   "durum": "HTTP 200",
-  "adet": 319,
-  "denendi": "2026-12-29T07:10+03:00",
-  "basarili": "2026-12-29T07:10+03:00"
+  "adet": 334,
+  "denendi": "2026-12-29T10:38+03:00",
+  "basarili": "2026-12-29T10:38+03:00"
  },
  "iddaa_lab": {
   "ok": true,
   "durum": "HTTP 200",
   "adet": 174,
-  "denendi": "2026-12-29T07:10+03:00",
-  "basarili": "2026-12-29T07:10+03:00"
+  "denendi": "2026-12-29T10:38+03:00",
+  "basarili": "2026-12-29T10:38+03:00"
  },
  "arsiv": {
   "ok": true,
@@ -31,8 +31,8 @@
   "ok": true,
   "durum": "HTTP 200",
   "adet": 17,
-  "denendi": "2026-12-29T07:10+03:00",
-  "basarili": "2026-12-29T07:10+03:00"
+  "denendi": "2026-12-29T10:38+03:00",
+  "basarili": "2026-12-29T10:38+03:00"
  },
  "football_analytics": {
   "ok": true,
@@ -65,8 +65,8 @@
   "ok": true,
   "durum": "HTTP 200",
   "adet": 144,
-  "denendi": "2026-12-29T07:10+03:00",
-  "basarili": "2026-12-29T07:10+03:00"
+  "denendi": "2026-12-29T10:38+03:00",
+  "basarili": "2026-12-29T10:38+03:00"
  },
  "sportmonks_oran": {
   "ok": true,
@@ -79,8 +79,8 @@
   "ok": true,
   "durum": "HTTP 200",
   "adet": 22,
-  "denendi": "2026-12-29T07:32+03:00",
-  "basarili": "2026-12-29T07:32+03:00"
+  "denendi": "2026-12-29T10:38+03:00",
+  "basarili": "2026-12-29T10:38+03:00"
  },
  "bsd": {
   "ok": true,
@@ -93,7 +93,7 @@
   "ok": true,
   "durum": "",
   "adet": 26,
-  "denendi": "2026-12-29T07:11+03:00",
-  "basarili": "2026-12-29T07:11+03:00"
+  "denendi": "2026-12-29T10:38+03:00",
+  "basarili": "2026-12-29T10:38+03:00"
  }
 }
