@@ -7,34 +7,179 @@
  "status": "pending",
  "coupons": [
   {
-   "tur": "gol",
-   "name": "1,5 Üst Kuponu 1",
-   "odd": "1,26",
    "conf": 58.5,
-   "status": "pending",
-   "note": "Nesine'de olmayan seçim: Everton – Man. City (1,5 Üst). Bu maçta yazan oran Avrupa ortalamasıdır, kupon bu haliyle Nesine'de oynanamaz. Risk: pas (başa baş için güven %79,4 gerekir). Pas: 1,26 oran %58,5 güveni karşılamıyor (başa baş %79,4) ve Everton ayağı dış oran.",
+   "id": "d29k1",
    "items": [
     {
-     "id": "3414425",
+     "alt": [],
      "code": 3414425,
-     "m": "Everton – Man. City",
-     "l": "İngiltere Premier Lig",
-     "t": "23:15",
-     "mbs": 1,
-     "p": "1,5 Üst",
-     "o": "1,16",
-     "pm": 80.0,
-     "pl": 77.7,
-     "pf": null,
-     "px": null,
-     "xf": null,
-     "xo": "1,16",
      "dn": true,
+     "form": {
+      "a": {
+       "last": [
+        {
+         "d": "2026-12-26",
+         "ft": "2-1",
+         "ht": "2-1",
+         "opp": "Newcastle United (D)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-19",
+         "ft": "2-1",
+         "ht": "1-0",
+         "opp": "Hull City (İ)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-15",
+         "ft": "5-0",
+         "ht": "2-0",
+         "opp": "Bradford (İ)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-12",
+         "ft": "3-3",
+         "ht": "0-1",
+         "opp": "Chelsea (İ)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-08",
+         "ft": "1-2",
+         "ht": "0-1",
+         "opp": "Barcelona (D)",
+         "r": "M"
+        }
+       ],
+       "side": "maç",
+       "team": "Man. City"
+      },
+      "h": {
+       "last": [
+        {
+         "d": "2026-12-26",
+         "ft": "0-2",
+         "ht": "0-1",
+         "opp": "Sunderland (İ)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-20",
+         "ft": "1-2",
+         "ht": "0-1",
+         "opp": "Nottingham Forest (D)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-17",
+         "ft": "4-0",
+         "ht": "1-0",
+         "opp": "Fleetwood (D)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-13",
+         "ft": "1-2",
+         "ht": "0-1",
+         "opp": "Brighton (D)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-06",
+         "ft": "2-2",
+         "ht": "1-1",
+         "opp": "Fulham (İ)",
+         "r": "B"
+        }
+       ],
+       "side": "maç",
+       "team": "Everton"
+      }
+     },
+     "ham": {
+      "aralarinda": [
+       "05-04 iç Manchester City 3-3 PL",
+       "10-18 dep Manchester City 0-2 PL",
+       "04-19 iç Manchester City 0-2 PL",
+       "12-26 dep Manchester City 1-1 PL"
+      ],
+      "dep": [
+       "12-26 dep Newcastle United 2-1 PL",
+       "12-19 iç Hull City 2-1 PL",
+       "12-15 iç Bradford 5-0 İLK",
+       "12-12 iç Chelsea 3-3 PL",
+       "12-08 dep Barcelona 1-2 UŞL",
+       "12-05 dep Brentford 1-1 PL",
+       "12-02 iç Leeds United 2-0 PL",
+       "11-29 dep Arsenal 2-2 PL",
+       "11-24 iç Napoli 2-2 UŞL",
+       "11-21 iç Fulham 1-1 PL"
+      ],
+      "ev": [
+       "12-26 iç Sunderland 0-2 PL",
+       "12-20 dep Nottingham Forest 1-2 PL",
+       "12-17 dep Fleetwood 4-0 İLK",
+       "12-13 dep Brighton 1-2 PL",
+       "12-06 iç Fulham 2-2 PL",
+       "12-02 dep Aston Villa 1-2 PL",
+       "11-29 iç Liverpool 1-1 PL",
+       "11-23 dep Brentford 0-4 PL",
+       "11-06 iç Coventry 3-1 PL",
+       "11-02 dep Newcastle United 1-0 PL"
+      ],
+      "tablo": {
+       "a": {
+        "d": 4,
+        "f": "Şampiyonlar Ligi",
+        "ga": 22,
+        "gf": 34,
+        "l": 3,
+        "p": 17,
+        "pt": 34,
+        "r": 2,
+        "w": 10
+       },
+       "h": {
+        "d": 6,
+        "ga": 25,
+        "gf": 18,
+        "l": 7,
+        "p": 17,
+        "pt": 18,
+        "r": 14,
+        "w": 4
+       },
+       "lig": "Premier Lig 26/27",
+       "n": 20
+      }
+     },
+     "id": "3414425",
+     "l": "İngiltere Premier Lig",
+     "m": "Everton – Man. City",
+     "mbs": 1,
+     "o": "1,16",
+     "p": "1,5 Üst",
+     "pf": null,
+     "pl": 77.7,
+     "pm": 80,
      "pr": 78,
-     "vt": 85.0,
+     "px": 80.4,
      "res": "pending",
      "score": "",
-     "alt": [],
+     "src": [
+      "Nesine bülteni (29 Ara 00.40)",
+      "iddaa·lab modeli (29 Ara 00.40)",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner: BSD, bu sezonun maçları",
+      "Dış görüş: Football Analytics",
+      "Dış görüş: Avrupa piyasası",
+      "Kadro: otomatik kontrol edilmedi",
+      "BetExplorer dış piyasa (29 Ara 06.55): 2 şirket, pay ayıklandı; piyasa %80,4, ort. dış oran 1,17, adil oran 1,24"
+     ],
+     "t": "23:15",
+     "vt": 85,
      "why": [
       "Seçim: maçta en az 2 gol olursa tutar, aksi halde yatar.",
       "Piyasa: Nesine bu seçime oran vermiyor. Avrupa bahis şirketlerinin ortalama oranı 1,16 → pay ayıklanınca %80,0.",
@@ -58,178 +203,178 @@
       "Kadro: BSD'ye göre Everton'da Nørgaard ve Grealish, City'de Kovačić sakat; ilk 11 tahmini.",
       "Eksik veri: güncel önizleme ve rotasyon haberi bulunamadı. Maç bazlı ek kontrol (beklenen gol iki kaynakta da en az 2,9) geçmedi."
      ],
+     "xf": "1,24",
+     "xo": "1,17"
+    },
+    {
+     "alt": [],
+     "code": 3414426,
+     "dn": false,
+     "form": {
+      "a": {
+       "last": [
+        {
+         "d": "2026-12-26",
+         "ft": "4-0",
+         "ht": "1-0",
+         "opp": "Fulham (D)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-20",
+         "ft": "4-0",
+         "ht": "1-0",
+         "opp": "Ipswich Town (İ)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-17",
+         "ft": "1-1",
+         "ht": "1-0",
+         "opp": "Panathinaikos (D)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-13",
+         "ft": "2-1",
+         "ht": "1-0",
+         "opp": "Everton (İ)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-10",
+         "ft": "2-2",
+         "ht": "1-0",
+         "opp": "Monaco (İ)",
+         "r": "B"
+        }
+       ],
+       "side": "maç",
+       "team": "Brighton"
+      },
+      "h": {
+       "last": [
+        {
+         "d": "2026-12-26",
+         "ft": "1-0",
+         "ht": "1-0",
+         "opp": "Bournemouth (İ)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-19",
+         "ft": "1-2",
+         "ht": "0-1",
+         "opp": "Liverpool (D)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-14",
+         "ft": "0-2",
+         "ht": "0-2",
+         "opp": "Hull City (D)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-06",
+         "ft": "1-1",
+         "ht": "1-0",
+         "opp": "Arsenal (İ)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-03",
+         "ft": "1-1",
+         "ht": "0-1",
+         "opp": "Fulham (İ)",
+         "r": "B"
+        }
+       ],
+       "side": "maç",
+       "team": "Tottenham"
+      }
+     },
+     "ham": {
+      "aralarinda": [
+       "04-18 iç Brighton 2-2 PL",
+       "09-20 dep Brighton 2-2 PL",
+       "05-25 iç Brighton 1-4 PL",
+       "10-06 dep Brighton 2-3 PL"
+      ],
+      "dep": [
+       "12-26 dep Fulham 4-0 PL",
+       "12-20 iç Ipswich Town 4-0 PL",
+       "12-17 dep Panathinaikos 1-1 UAK",
+       "12-13 iç Everton 2-1 PL",
+       "12-10 iç Monaco 2-2 UAK",
+       "12-05 dep Nottingham Forest 0-0 PL",
+       "12-02 dep Bournemouth 0-0 PL",
+       "11-29 iç Newcastle United 0-1 PL",
+       "11-26 iç CS Universitatea Craiova 4-0 UAK",
+       "11-22 dep Hull City 0-2 PL"
+      ],
+      "ev": [
+       "12-26 iç Bournemouth 1-0 PL",
+       "12-19 dep Liverpool 1-2 PL",
+       "12-14 dep Hull City 0-2 PL",
+       "12-06 iç Arsenal 1-1 PL",
+       "12-03 iç Fulham 1-1 PL",
+       "11-29 dep Sunderland 2-0 PL",
+       "11-21 iç Ipswich Town 2-0 PL",
+       "11-07 dep Leeds United 0-1 PL",
+       "10-31 iç Crystal Palace 2-0 PL",
+       "10-24 dep Chelsea 2-0 PL"
+      ],
+      "tablo": {
+       "a": {
+        "d": 3,
+        "f": "Şampiyonlar Ligi",
+        "ga": 11,
+        "gf": 36,
+        "l": 4,
+        "p": 17,
+        "pt": 33,
+        "r": 3,
+        "w": 10
+       },
+       "h": {
+        "d": 5,
+        "ga": 17,
+        "gf": 18,
+        "l": 6,
+        "p": 17,
+        "pt": 23,
+        "r": 11,
+        "w": 6
+       },
+       "lig": "Premier Lig 26/27",
+       "n": 20
+      }
+     },
+     "id": "3414426",
+     "l": "İngiltere Premier Lig",
+     "m": "Tottenham – Brighton",
+     "mbs": 1,
+     "o": "1,09",
+     "p": "1,5 Üst",
+     "pf": null,
+     "pl": 75.9,
+     "pm": 76.3,
+     "pr": 75,
+     "px": 75.7,
+     "res": "pending",
+     "score": "",
      "src": [
       "Nesine bülteni (29 Ara 00.40)",
       "iddaa·lab modeli (29 Ara 00.40)",
       "iddaa.com takım geçmişi (son 20 maç)",
-      "Korner: BSD, bu sezonun maçları",
-      "Dış görüş: Football Analytics",
+      "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
       "Dış görüş: Avrupa piyasası",
-      "Kadro: otomatik kontrol edilmedi"
+      "Kadro: otomatik kontrol edilmedi",
+      "BetExplorer dış piyasa (29 Ara 06.55): 2 şirket, pay ayıklandı; piyasa %75,7, ort. dış oran 1,25, adil oran 1,32"
      ],
-     "form": {
-      "h": {
-       "team": "Everton",
-       "side": "maç",
-       "last": [
-        {
-         "r": "M",
-         "d": "2026-12-26",
-         "opp": "Sunderland (İ)",
-         "ft": "0-2",
-         "ht": "0-1"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-20",
-         "opp": "Nottingham Forest (D)",
-         "ft": "1-2",
-         "ht": "0-1"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-17",
-         "opp": "Fleetwood (D)",
-         "ft": "4-0",
-         "ht": "1-0"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-13",
-         "opp": "Brighton (D)",
-         "ft": "1-2",
-         "ht": "0-1"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-06",
-         "opp": "Fulham (İ)",
-         "ft": "2-2",
-         "ht": "1-1"
-        }
-       ]
-      },
-      "a": {
-       "team": "Man. City",
-       "side": "maç",
-       "last": [
-        {
-         "r": "G",
-         "d": "2026-12-26",
-         "opp": "Newcastle United (D)",
-         "ft": "2-1",
-         "ht": "2-1"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-19",
-         "opp": "Hull City (İ)",
-         "ft": "2-1",
-         "ht": "1-0"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-15",
-         "opp": "Bradford (İ)",
-         "ft": "5-0",
-         "ht": "2-0"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-12",
-         "opp": "Chelsea (İ)",
-         "ft": "3-3",
-         "ht": "0-1"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-08",
-         "opp": "Barcelona (D)",
-         "ft": "1-2",
-         "ht": "0-1"
-        }
-       ]
-      }
-     },
-     "ham": {
-      "ev": [
-       "12-26 iç Sunderland 0-2 PL",
-       "12-20 dep Nottingham Forest 1-2 PL",
-       "12-17 dep Fleetwood 4-0 İLK",
-       "12-13 dep Brighton 1-2 PL",
-       "12-06 iç Fulham 2-2 PL",
-       "12-02 dep Aston Villa 1-2 PL",
-       "11-29 iç Liverpool 1-1 PL",
-       "11-23 dep Brentford 0-4 PL",
-       "11-06 iç Coventry 3-1 PL",
-       "11-02 dep Newcastle United 1-0 PL"
-      ],
-      "dep": [
-       "12-26 dep Newcastle United 2-1 PL",
-       "12-19 iç Hull City 2-1 PL",
-       "12-15 iç Bradford 5-0 İLK",
-       "12-12 iç Chelsea 3-3 PL",
-       "12-08 dep Barcelona 1-2 UŞL",
-       "12-05 dep Brentford 1-1 PL",
-       "12-02 iç Leeds United 2-0 PL",
-       "11-29 dep Arsenal 2-2 PL",
-       "11-24 iç Napoli 2-2 UŞL",
-       "11-21 iç Fulham 1-1 PL"
-      ],
-      "aralarinda": [
-       "05-04 iç Manchester City 3-3 PL",
-       "10-18 dep Manchester City 0-2 PL",
-       "04-19 iç Manchester City 0-2 PL",
-       "12-26 dep Manchester City 1-1 PL"
-      ],
-      "tablo": {
-       "lig": "Premier Lig 26/27",
-       "n": 20,
-       "h": {
-        "r": 14,
-        "p": 17,
-        "w": 4,
-        "d": 6,
-        "l": 7,
-        "gf": 18,
-        "ga": 25,
-        "pt": 18
-       },
-       "a": {
-        "r": 2,
-        "p": 17,
-        "w": 10,
-        "d": 4,
-        "l": 3,
-        "gf": 34,
-        "ga": 22,
-        "pt": 34,
-        "f": "Şampiyonlar Ligi"
-       }
-      }
-     }
-    },
-    {
-     "id": "3414426",
-     "code": 3414426,
-     "m": "Tottenham – Brighton",
-     "l": "İngiltere Premier Lig",
      "t": "22:30",
-     "mbs": 1,
-     "p": "1,5 Üst",
-     "o": "1,09",
-     "pm": 76.3,
-     "pl": 75.9,
-     "pf": null,
-     "px": null,
-     "xf": null,
-     "xo": "1,26",
-     "dn": false,
-     "pr": 75,
      "vt": 75.4,
-     "res": "pending",
-     "score": "",
-     "alt": [],
      "why": [
       "Seçim: maçta en az 2 gol olursa tutar, aksi halde yatar.",
       "Piyasa: Nesine oranı 1,09 → pay ayıklanınca %76,3.",
@@ -256,172 +401,22 @@
       "Kadro: Tottenham'da 6 (Richarlison, Xavi Simons dahil), Brighton'da 4 (Mitoma, Dunk dahil) sakat oyuncu var.",
       "Eksik veri: maça ait teyitli kadro haberi bulunamadı. Oran 1,09 için başa baş %91,7, güvenden çok yukarıda."
      ],
-     "src": [
-      "Nesine bülteni (29 Ara 00.40)",
-      "iddaa·lab modeli (29 Ara 00.40)",
-      "iddaa.com takım geçmişi (son 20 maç)",
-      "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
-      "Dış görüş: Avrupa piyasası",
-      "Kadro: otomatik kontrol edilmedi"
-     ],
-     "form": {
-      "h": {
-       "team": "Tottenham",
-       "side": "maç",
-       "last": [
-        {
-         "r": "G",
-         "d": "2026-12-26",
-         "opp": "Bournemouth (İ)",
-         "ft": "1-0",
-         "ht": "1-0"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-19",
-         "opp": "Liverpool (D)",
-         "ft": "1-2",
-         "ht": "0-1"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-14",
-         "opp": "Hull City (D)",
-         "ft": "0-2",
-         "ht": "0-2"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-06",
-         "opp": "Arsenal (İ)",
-         "ft": "1-1",
-         "ht": "1-0"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-03",
-         "opp": "Fulham (İ)",
-         "ft": "1-1",
-         "ht": "0-1"
-        }
-       ]
-      },
-      "a": {
-       "team": "Brighton",
-       "side": "maç",
-       "last": [
-        {
-         "r": "G",
-         "d": "2026-12-26",
-         "opp": "Fulham (D)",
-         "ft": "4-0",
-         "ht": "1-0"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-20",
-         "opp": "Ipswich Town (İ)",
-         "ft": "4-0",
-         "ht": "1-0"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-17",
-         "opp": "Panathinaikos (D)",
-         "ft": "1-1",
-         "ht": "1-0"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-13",
-         "opp": "Everton (İ)",
-         "ft": "2-1",
-         "ht": "1-0"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-10",
-         "opp": "Monaco (İ)",
-         "ft": "2-2",
-         "ht": "1-0"
-        }
-       ]
-      }
-     },
-     "ham": {
-      "ev": [
-       "12-26 iç Bournemouth 1-0 PL",
-       "12-19 dep Liverpool 1-2 PL",
-       "12-14 dep Hull City 0-2 PL",
-       "12-06 iç Arsenal 1-1 PL",
-       "12-03 iç Fulham 1-1 PL",
-       "11-29 dep Sunderland 2-0 PL",
-       "11-21 iç Ipswich Town 2-0 PL",
-       "11-07 dep Leeds United 0-1 PL",
-       "10-31 iç Crystal Palace 2-0 PL",
-       "10-24 dep Chelsea 2-0 PL"
-      ],
-      "dep": [
-       "12-26 dep Fulham 4-0 PL",
-       "12-20 iç Ipswich Town 4-0 PL",
-       "12-17 dep Panathinaikos 1-1 UAK",
-       "12-13 iç Everton 2-1 PL",
-       "12-10 iç Monaco 2-2 UAK",
-       "12-05 dep Nottingham Forest 0-0 PL",
-       "12-02 dep Bournemouth 0-0 PL",
-       "11-29 iç Newcastle United 0-1 PL",
-       "11-26 iç CS Universitatea Craiova 4-0 UAK",
-       "11-22 dep Hull City 0-2 PL"
-      ],
-      "aralarinda": [
-       "04-18 iç Brighton 2-2 PL",
-       "09-20 dep Brighton 2-2 PL",
-       "05-25 iç Brighton 1-4 PL",
-       "10-06 dep Brighton 2-3 PL"
-      ],
-      "tablo": {
-       "lig": "Premier Lig 26/27",
-       "n": 20,
-       "h": {
-        "r": 11,
-        "p": 17,
-        "w": 6,
-        "d": 5,
-        "l": 6,
-        "gf": 18,
-        "ga": 17,
-        "pt": 23
-       },
-       "a": {
-        "r": 3,
-        "p": 17,
-        "w": 10,
-        "d": 3,
-        "l": 4,
-        "gf": 36,
-        "ga": 11,
-        "pt": 33,
-        "f": "Şampiyonlar Ligi"
-       }
-      }
-     }
+     "xf": "1,32",
+     "xo": "1,25"
     }
    ],
-   "id": "d29k1",
+   "name": "1,5 Üst Kuponu 1",
+   "note": "Nesine'de olmayan seçim: Everton – Man. City (1,5 Üst). Bu maçta yazan oran Avrupa ortalamasıdır, kupon bu haliyle Nesine'de oynanamaz. Risk: pas (başa baş için güven %79,4 gerekir). Pas: 1,26 oran %58,5 güveni karşılamıyor (başa baş %79,4) ve Everton ayağı dış oran.",
+   "odd": "1,26",
    "puan": {
-    "sef": [
-     4.5,
-     "City ayağı sağlam, Tottenham ayağı az gollü; iki maç birlikte 1,26'ya değmiyor.",
-     "ajan"
-    ],
-    "arastirmaci": [
-     3.0,
-     "Everton ve City için Aralık 2026 önizlemesi bulunamadı, Tottenham'da 6 eksik ve ek kontrol iki maçta da geçmedi, güven pas düzeyinde.",
-     "ajan"
-    ],
     "analizci": [
      5.5,
      "Gol beklentisi iyi (3,0 ve 2,7), ama 1,26 oran için başa baş %79,4, güven %58,5.",
+     "ajan"
+    ],
+    "arastirmaci": [
+     3,
+     "Everton ve City için Aralık 2026 önizlemesi bulunamadı, Tottenham'da 6 eksik ve ek kontrol iki maçta da geçmedi, güven pas düzeyinde.",
      "ajan"
     ],
     "risk": [
@@ -429,47 +424,196 @@
      "Oran 1,26 ve güven %58,5 yetmiyor; Everton ayağı dış oran, 100 birimde yaklaşık 74 birim döner.",
      "ajan"
     ],
-    "veri": [
-     1.1,
-     "2 seçimin 1 tanesinde dış oranla karşılaştırdım, Nesine ortalama %13 az veriyor.",
-     "hesap"
+    "sef": [
+     4.5,
+     "City ayağı sağlam, Tottenham ayağı az gollü; iki maç birlikte 1,26'ya değmiyor.",
+     "ajan"
     ],
     "skor": [
      5,
      "Karnede bu türden 8 seçim var, yorum için az.",
      "hesap"
+    ],
+    "veri": [
+     1.1,
+     "2 seçimin 1 tanesinde dış oranla karşılaştırdım, Nesine ortalama %13 az veriyor.",
+     "hesap"
     ]
-   }
+   },
+   "status": "pending",
+   "tur": "gol"
   },
   {
-   "tur": "gol",
-   "name": "1,5 Üst Kuponu 2",
-   "odd": "1,29",
    "conf": 53.3,
-   "status": "pending",
-   "note": "Risk: pas (başa baş için güven %77,5 gerekir). Pas: 1,29 oran %53,3 güvenle riski karşılamıyor; Burnley eksik listesi haberle çelişiyor.",
+   "id": "d29k2",
    "items": [
     {
-     "id": "3414404",
+     "alt": [],
      "code": 3414404,
-     "m": "Burnley – Lincoln City",
-     "l": "İngiltere Championship",
-     "t": "22:45",
-     "mbs": 1,
-     "p": "1,5 Üst",
-     "o": "1,12",
-     "pm": 74.0,
-     "pl": 75.3,
-     "pf": null,
-     "px": null,
-     "xf": "1,34",
-     "xo": null,
      "dn": false,
+     "form": {
+      "a": {
+       "last": [
+        {
+         "d": "2026-12-26",
+         "ft": "0-0",
+         "ht": "0-0",
+         "opp": "West Bromwich (İ)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-19",
+         "ft": "1-1",
+         "ht": "0-0",
+         "opp": "Derby County (D)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-13",
+         "ft": "2-2",
+         "ht": "2-1",
+         "opp": "Norwich City (İ)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-09",
+         "ft": "2-0",
+         "ht": "2-0",
+         "opp": "Stoke City (İ)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-05",
+         "ft": "2-3",
+         "ht": "0-3",
+         "opp": "Cardiff City (D)",
+         "r": "M"
+        }
+       ],
+       "side": "maç",
+       "team": "Lincoln City"
+      },
+      "h": {
+       "last": [
+        {
+         "d": "2026-12-26",
+         "ft": "1-2",
+         "ht": "0-0",
+         "opp": "Bolton (D)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-19",
+         "ft": "3-3",
+         "ht": "0-2",
+         "opp": "Stoke City (İ)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-12",
+         "ft": "0-3",
+         "ht": "0-3",
+         "opp": "Sheffield United (D)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-09",
+         "ft": "1-1",
+         "ht": "0-0",
+         "opp": "Southampton (D)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-06",
+         "ft": "1-1",
+         "ht": "1-0",
+         "opp": "Preston (İ)",
+         "r": "B"
+        }
+       ],
+       "side": "maç",
+       "team": "Burnley"
+      }
+     },
+     "ham": {
+      "aralarinda": [
+       "10-24 dep Lincoln City 1-4 ŞAM"
+      ],
+      "dep": [
+       "12-26 iç West Bromwich 0-0 ŞAM",
+       "12-19 dep Derby County 1-1 ŞAM",
+       "12-13 iç Norwich City 2-2 ŞAM",
+       "12-09 iç Stoke City 2-0 ŞAM",
+       "12-05 dep Cardiff City 2-3 ŞAM",
+       "11-28 iç Wolverhampton 0-0 ŞAM",
+       "11-24 dep Charlton 0-4 ŞAM",
+       "11-21 iç Wrexham 0-1 ŞAM",
+       "11-07 dep Queens Park Rangers 1-2 ŞAM",
+       "11-03 dep Watford 0-1 ŞAM"
+      ],
+      "ev": [
+       "12-26 dep Bolton 1-2 ŞAM",
+       "12-19 iç Stoke City 3-3 ŞAM",
+       "12-12 dep Sheffield United 0-3 ŞAM",
+       "12-09 dep Southampton 1-1 ŞAM",
+       "12-06 iç Preston 1-1 ŞAM",
+       "11-28 dep Millwall 1-0 ŞAM",
+       "11-25 iç Birmingham 0-2 ŞAM",
+       "11-22 iç Blackburn Rovers 2-2 ŞAM",
+       "11-07 dep Cardiff City 4-5 ŞAM",
+       "11-03 dep Queens Park Rangers 1-1 ŞAM"
+      ],
+      "tablo": {
+       "a": {
+        "d": 7,
+        "ga": 37,
+        "gf": 22,
+        "l": 11,
+        "p": 23,
+        "pt": 22,
+        "r": 19,
+        "w": 5
+       },
+       "h": {
+        "d": 11,
+        "f": "Düşme",
+        "ga": 45,
+        "gf": 31,
+        "l": 10,
+        "p": 23,
+        "pt": 17,
+        "r": 23,
+        "w": 2
+       },
+       "lig": "Şampiyona 26/27",
+       "n": 24
+      }
+     },
+     "id": "3414404",
+     "l": "İngiltere Championship",
+     "m": "Burnley – Lincoln City",
+     "mbs": 1,
+     "o": "1,12",
+     "p": "1,5 Üst",
+     "pf": null,
+     "pl": 75.3,
+     "pm": 74,
      "pr": 74,
-     "vt": 78.0,
+     "px": 73.6,
      "res": "pending",
      "score": "",
-     "alt": [],
+     "src": [
+      "Nesine bülteni (29 Ara 00.40)",
+      "iddaa·lab modeli (29 Ara 00.40)",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner: BSD, bu sezonun maçları",
+      "Dış görüş: Football Analytics",
+      "Dış görüş: Avrupa piyasası",
+      "Kadro: otomatik kontrol edilmedi",
+      "BetExplorer dış piyasa (29 Ara 06.55): 2 şirket, pay ayıklandı; piyasa %73,6, ort. dış oran 1,28, adil oran 1,36"
+     ],
+     "t": "22:45",
+     "vt": 78,
      "why": [
       "Seçim: maçta en az 2 gol olursa tutar, aksi halde yatar.",
       "Piyasa: Nesine oranı 1,12 → pay ayıklanınca %74,0.",
@@ -492,6 +636,167 @@
       "Kadro: Burnley'de 7 (Kyle Walker, Trésor dahil), Lincoln'da 3 sakat.",
       "Eksik veri: güncel haber bulunamadı; bir haber sayfası eksik listesiyle uyuşmuyor."
      ],
+     "xf": "1,36",
+     "xo": "1,28"
+    },
+    {
+     "alt": [],
+     "code": 3414407,
+     "dn": false,
+     "form": {
+      "a": {
+       "last": [
+        {
+         "d": "2026-12-26",
+         "ft": "1-0",
+         "ht": "1-0",
+         "opp": "Middlesbrough (İ)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-18",
+         "ft": "0-2",
+         "ht": "0-1",
+         "opp": "West Bromwich (D)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-12",
+         "ft": "3-0",
+         "ht": "3-0",
+         "opp": "Burnley (İ)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-08",
+         "ft": "2-2",
+         "ht": "0-1",
+         "opp": "Millwall (D)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-04",
+         "ft": "1-1",
+         "ht": "1-0",
+         "opp": "West Ham (İ)",
+         "r": "B"
+        }
+       ],
+       "side": "maç",
+       "team": "Sheffield Utd"
+      },
+      "h": {
+       "last": [
+        {
+         "d": "2026-12-26",
+         "ft": "1-1",
+         "ht": "0-0",
+         "opp": "Preston (D)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-19",
+         "ft": "1-1",
+         "ht": "0-0",
+         "opp": "Lincoln City (İ)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-12",
+         "ft": "1-0",
+         "ht": "0-0",
+         "opp": "Blackburn Rovers (D)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-09",
+         "ft": "3-0",
+         "ht": "1-0",
+         "opp": "Bristol City (İ)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-05",
+         "ft": "1-1",
+         "ht": "1-0",
+         "opp": "Middlesbrough (D)",
+         "r": "B"
+        }
+       ],
+       "side": "maç",
+       "team": "Derby County"
+      }
+     },
+     "ham": {
+      "aralarinda": [
+       "10-24 dep Sheffield United 1-1 ŞAM",
+       "05-02 iç Sheffield United 1-2 ŞAM",
+       "11-01 dep Sheffield United 3-1 ŞAM",
+       "02-01 iç Sheffield United 0-1 ŞAM",
+       "09-21 dep Sheffield United 0-1 ŞAM"
+      ],
+      "dep": [
+       "12-26 iç Middlesbrough 1-0 ŞAM",
+       "12-18 dep West Bromwich 0-2 ŞAM",
+       "12-12 iç Burnley 3-0 ŞAM",
+       "12-08 dep Millwall 2-2 ŞAM",
+       "12-04 iç West Ham 1-1 ŞAM",
+       "11-28 dep Queens Park Rangers 1-1 ŞAM",
+       "11-24 iç Southampton 1-1 ŞAM",
+       "11-21 iç Watford 4-0 ŞAM",
+       "11-07 dep Charlton 1-2 ŞAM",
+       "11-03 dep Preston 3-2 ŞAM"
+      ],
+      "ev": [
+       "12-26 dep Preston 1-1 ŞAM",
+       "12-19 iç Lincoln City 1-1 ŞAM",
+       "12-12 dep Blackburn Rovers 1-0 ŞAM",
+       "12-09 iç Bristol City 3-0 ŞAM",
+       "12-05 dep Middlesbrough 1-1 ŞAM",
+       "11-28 iç Watford 0-0 ŞAM",
+       "11-24 dep Wolverhampton 0-3 ŞAM",
+       "11-21 dep Southampton 0-2 ŞAM",
+       "11-06 iç Bolton 3-1 ŞAM",
+       "11-03 iç Norwich City 0-4 ŞAM"
+      ],
+      "tablo": {
+       "a": {
+        "d": 8,
+        "ga": 26,
+        "gf": 34,
+        "l": 6,
+        "p": 23,
+        "pt": 35,
+        "r": 9,
+        "w": 9
+       },
+       "h": {
+        "d": 8,
+        "ga": 38,
+        "gf": 21,
+        "l": 11,
+        "p": 23,
+        "pt": 20,
+        "r": 21,
+        "w": 4
+       },
+       "lig": "Şampiyona 26/27",
+       "n": 24
+      }
+     },
+     "id": "3414407",
+     "l": "İngiltere Championship",
+     "m": "Derby County – Sheffield Utd",
+     "mbs": 1,
+     "o": "1,15",
+     "p": "1,5 Üst",
+     "pf": null,
+     "pl": 72.8,
+     "pm": 72.6,
+     "pr": 72,
+     "px": 72.3,
+     "res": "pending",
+     "score": "",
      "src": [
       "Nesine bülteni (29 Ara 00.40)",
       "iddaa·lab modeli (29 Ara 00.40)",
@@ -499,168 +804,11 @@
       "Korner: BSD, bu sezonun maçları",
       "Dış görüş: Football Analytics",
       "Dış görüş: Avrupa piyasası",
-      "Kadro: otomatik kontrol edilmedi"
+      "Kadro: otomatik kontrol edilmedi",
+      "BetExplorer dış piyasa (29 Ara 06.55): 2 şirket, pay ayıklandı; piyasa %72,3, ort. dış oran 1,29, adil oran 1,38"
      ],
-     "form": {
-      "h": {
-       "team": "Burnley",
-       "side": "maç",
-       "last": [
-        {
-         "r": "M",
-         "d": "2026-12-26",
-         "opp": "Bolton (D)",
-         "ft": "1-2",
-         "ht": "0-0"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-19",
-         "opp": "Stoke City (İ)",
-         "ft": "3-3",
-         "ht": "0-2"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-12",
-         "opp": "Sheffield United (D)",
-         "ft": "0-3",
-         "ht": "0-3"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-09",
-         "opp": "Southampton (D)",
-         "ft": "1-1",
-         "ht": "0-0"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-06",
-         "opp": "Preston (İ)",
-         "ft": "1-1",
-         "ht": "1-0"
-        }
-       ]
-      },
-      "a": {
-       "team": "Lincoln City",
-       "side": "maç",
-       "last": [
-        {
-         "r": "B",
-         "d": "2026-12-26",
-         "opp": "West Bromwich (İ)",
-         "ft": "0-0",
-         "ht": "0-0"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-19",
-         "opp": "Derby County (D)",
-         "ft": "1-1",
-         "ht": "0-0"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-13",
-         "opp": "Norwich City (İ)",
-         "ft": "2-2",
-         "ht": "2-1"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-09",
-         "opp": "Stoke City (İ)",
-         "ft": "2-0",
-         "ht": "2-0"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-05",
-         "opp": "Cardiff City (D)",
-         "ft": "2-3",
-         "ht": "0-3"
-        }
-       ]
-      }
-     },
-     "ham": {
-      "ev": [
-       "12-26 dep Bolton 1-2 ŞAM",
-       "12-19 iç Stoke City 3-3 ŞAM",
-       "12-12 dep Sheffield United 0-3 ŞAM",
-       "12-09 dep Southampton 1-1 ŞAM",
-       "12-06 iç Preston 1-1 ŞAM",
-       "11-28 dep Millwall 1-0 ŞAM",
-       "11-25 iç Birmingham 0-2 ŞAM",
-       "11-22 iç Blackburn Rovers 2-2 ŞAM",
-       "11-07 dep Cardiff City 4-5 ŞAM",
-       "11-03 dep Queens Park Rangers 1-1 ŞAM"
-      ],
-      "dep": [
-       "12-26 iç West Bromwich 0-0 ŞAM",
-       "12-19 dep Derby County 1-1 ŞAM",
-       "12-13 iç Norwich City 2-2 ŞAM",
-       "12-09 iç Stoke City 2-0 ŞAM",
-       "12-05 dep Cardiff City 2-3 ŞAM",
-       "11-28 iç Wolverhampton 0-0 ŞAM",
-       "11-24 dep Charlton 0-4 ŞAM",
-       "11-21 iç Wrexham 0-1 ŞAM",
-       "11-07 dep Queens Park Rangers 1-2 ŞAM",
-       "11-03 dep Watford 0-1 ŞAM"
-      ],
-      "aralarinda": [
-       "10-24 dep Lincoln City 1-4 ŞAM"
-      ],
-      "tablo": {
-       "lig": "Şampiyona 26/27",
-       "n": 24,
-       "h": {
-        "r": 23,
-        "p": 23,
-        "w": 2,
-        "d": 11,
-        "l": 10,
-        "gf": 31,
-        "ga": 45,
-        "pt": 17,
-        "f": "Düşme"
-       },
-       "a": {
-        "r": 19,
-        "p": 23,
-        "w": 5,
-        "d": 7,
-        "l": 11,
-        "gf": 22,
-        "ga": 37,
-        "pt": 22
-       }
-      }
-     }
-    },
-    {
-     "id": "3414407",
-     "code": 3414407,
-     "m": "Derby County – Sheffield Utd",
-     "l": "İngiltere Championship",
      "t": "22:45",
-     "mbs": 1,
-     "p": "1,5 Üst",
-     "o": "1,15",
-     "pm": 72.6,
-     "pl": 72.8,
-     "pf": null,
-     "px": null,
-     "xf": "1,37",
-     "xo": null,
-     "dn": false,
-     "pr": 72,
      "vt": 75.9,
-     "res": "pending",
-     "score": "",
-     "alt": [],
      "why": [
       "Seçim: maçta en az 2 gol olursa tutar, aksi halde yatar.",
       "Piyasa: Nesine oranı 1,15 → pay ayıklanınca %72,6.",
@@ -684,173 +832,22 @@
       "Kadro: iki takımda da 6'şar sakat oyuncu var.",
       "Eksik veri: aralık ayına ait kadro haberi bulunamadı."
      ],
-     "src": [
-      "Nesine bülteni (29 Ara 00.40)",
-      "iddaa·lab modeli (29 Ara 00.40)",
-      "iddaa.com takım geçmişi (son 20 maç)",
-      "Korner: BSD, bu sezonun maçları",
-      "Dış görüş: Football Analytics",
-      "Dış görüş: Avrupa piyasası",
-      "Kadro: otomatik kontrol edilmedi"
-     ],
-     "form": {
-      "h": {
-       "team": "Derby County",
-       "side": "maç",
-       "last": [
-        {
-         "r": "B",
-         "d": "2026-12-26",
-         "opp": "Preston (D)",
-         "ft": "1-1",
-         "ht": "0-0"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-19",
-         "opp": "Lincoln City (İ)",
-         "ft": "1-1",
-         "ht": "0-0"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-12",
-         "opp": "Blackburn Rovers (D)",
-         "ft": "1-0",
-         "ht": "0-0"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-09",
-         "opp": "Bristol City (İ)",
-         "ft": "3-0",
-         "ht": "1-0"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-05",
-         "opp": "Middlesbrough (D)",
-         "ft": "1-1",
-         "ht": "1-0"
-        }
-       ]
-      },
-      "a": {
-       "team": "Sheffield Utd",
-       "side": "maç",
-       "last": [
-        {
-         "r": "G",
-         "d": "2026-12-26",
-         "opp": "Middlesbrough (İ)",
-         "ft": "1-0",
-         "ht": "1-0"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-18",
-         "opp": "West Bromwich (D)",
-         "ft": "0-2",
-         "ht": "0-1"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-12",
-         "opp": "Burnley (İ)",
-         "ft": "3-0",
-         "ht": "3-0"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-08",
-         "opp": "Millwall (D)",
-         "ft": "2-2",
-         "ht": "0-1"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-04",
-         "opp": "West Ham (İ)",
-         "ft": "1-1",
-         "ht": "1-0"
-        }
-       ]
-      }
-     },
-     "ham": {
-      "ev": [
-       "12-26 dep Preston 1-1 ŞAM",
-       "12-19 iç Lincoln City 1-1 ŞAM",
-       "12-12 dep Blackburn Rovers 1-0 ŞAM",
-       "12-09 iç Bristol City 3-0 ŞAM",
-       "12-05 dep Middlesbrough 1-1 ŞAM",
-       "11-28 iç Watford 0-0 ŞAM",
-       "11-24 dep Wolverhampton 0-3 ŞAM",
-       "11-21 dep Southampton 0-2 ŞAM",
-       "11-06 iç Bolton 3-1 ŞAM",
-       "11-03 iç Norwich City 0-4 ŞAM"
-      ],
-      "dep": [
-       "12-26 iç Middlesbrough 1-0 ŞAM",
-       "12-18 dep West Bromwich 0-2 ŞAM",
-       "12-12 iç Burnley 3-0 ŞAM",
-       "12-08 dep Millwall 2-2 ŞAM",
-       "12-04 iç West Ham 1-1 ŞAM",
-       "11-28 dep Queens Park Rangers 1-1 ŞAM",
-       "11-24 iç Southampton 1-1 ŞAM",
-       "11-21 iç Watford 4-0 ŞAM",
-       "11-07 dep Charlton 1-2 ŞAM",
-       "11-03 dep Preston 3-2 ŞAM"
-      ],
-      "aralarinda": [
-       "10-24 dep Sheffield United 1-1 ŞAM",
-       "05-02 iç Sheffield United 1-2 ŞAM",
-       "11-01 dep Sheffield United 3-1 ŞAM",
-       "02-01 iç Sheffield United 0-1 ŞAM",
-       "09-21 dep Sheffield United 0-1 ŞAM"
-      ],
-      "tablo": {
-       "lig": "Şampiyona 26/27",
-       "n": 24,
-       "h": {
-        "r": 21,
-        "p": 23,
-        "w": 4,
-        "d": 8,
-        "l": 11,
-        "gf": 21,
-        "ga": 38,
-        "pt": 20
-       },
-       "a": {
-        "r": 9,
-        "p": 23,
-        "w": 9,
-        "d": 8,
-        "l": 6,
-        "gf": 34,
-        "ga": 26,
-        "pt": 35
-       }
-      }
-     }
+     "xf": "1,38",
+     "xo": "1,29"
     }
    ],
-   "id": "d29k2",
+   "name": "1,5 Üst Kuponu 2",
+   "note": "Risk: pas (başa baş için güven %77,5 gerekir). Pas: 1,29 oran %53,3 güvenle riski karşılamıyor; Burnley eksik listesi haberle çelişiyor.",
+   "odd": "1,29",
    "puan": {
-    "sef": [
-     3.5,
-     "Derby maçı günün en az gol beklenen 1,5 Üst ayağı, Burnley kadrosu da net değil.",
+    "analizci": [
+     4,
+     "İki maç da %75'in altında ve Derby ayağının gol beklentisi 2,5 ile düşük.",
      "ajan"
     ],
     "arastirmaci": [
-     2.0,
+     2,
      "Burnley 7 ve Derby 6 eksik ve haber yok, Squawka ile BSD çelişiyor, ek kontrol geçmedi, güven pas düzeyinde.",
-     "ajan"
-    ],
-    "analizci": [
-     4.0,
-     "İki maç da %75'in altında ve Derby ayağının gol beklentisi 2,5 ile düşük.",
      "ajan"
     ],
     "risk": [
@@ -858,51 +855,199 @@
      "Ayaklarda dış oran ya da model eksiği yok, ama güven %53,3 ile 1,29 oranı 100 birimde yaklaşık 69 birim döndürüyor.",
      "ajan"
     ],
-    "veri": [
-     1,
-     "2 seçimin 2 tanesinde dış oranla karşılaştırdım, Nesine ortalama %16 az veriyor.",
-     "hesap"
+    "sef": [
+     3.5,
+     "Derby maçı günün en az gol beklenen 1,5 Üst ayağı, Burnley kadrosu da net değil.",
+     "ajan"
     ],
     "skor": [
      5,
      "Karnede bu türden 8 seçim var, yorum için az.",
      "hesap"
+    ],
+    "veri": [
+     1,
+     "2 seçimin 2 tanesinde dış oranla karşılaştırdım, Nesine ortalama %16 az veriyor.",
+     "hesap"
     ]
-   }
+   },
+   "status": "pending",
+   "tur": "gol"
   },
   {
-   "tur": "korner",
-   "name": "Korner Kuponu 1",
-   "odd": "1,16",
    "conf": 60.7,
-   "status": "pending",
-   "note": "Nesine'de olmayan seçim: Hull City – Leeds Utd (Korner 13,5 Alt). Bu maçta yazan oran Avrupa ortalamasıdır, kupon bu haliyle Nesine'de oynanamaz. Risk: pas (başa baş için güven %86,2 gerekir). Pas: 1,16 oran %60,7 güvenle yetmiyor; 13,5 Alt Nesine'de yok ve diğer ayakta model ile korner geçmişi yok.",
+   "id": "d29k3",
    "items": [
     {
-     "id": "3414427",
-     "code": 3414427,
-     "m": "Hull City – Leeds Utd",
-     "l": "İngiltere Premier Lig",
-     "t": "22:30",
-     "mbs": 1,
-     "p": "Korner 13,5 Alt",
-     "o": "1,08",
-     "pm": 83.5,
-     "pl": null,
-     "pf": null,
-     "px": null,
-     "xf": null,
-     "xo": "1,08",
-     "dn": true,
-     "pr": 82,
-     "vt": 88.3,
-     "res": "pending",
-     "score": "",
      "alt": [
       "Korner 6,5 Üst 1,10 (Nesine yok) (%81)",
       "Korner 12,5 Alt 1,18 (Nesine yok) (%75)",
       "Korner 7,5 Üst 1,10 (%72)"
      ],
+     "code": 3414427,
+     "dn": true,
+     "form": {
+      "a": {
+       "last": [
+        {
+         "d": "2026-12-26",
+         "ft": "0-2",
+         "ht": "0-2",
+         "opp": "Aston Villa (D)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-19",
+         "ft": "3-0",
+         "ht": "0-0",
+         "opp": "Fulham (İ)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-12",
+         "ft": "0-0",
+         "ht": "0-0",
+         "opp": "Liverpool (D)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-05",
+         "ft": "2-1",
+         "ht": "1-0",
+         "opp": "Ipswich Town (İ)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-02",
+         "ft": "0-2",
+         "ht": "0-2",
+         "opp": "Manchester City (D)",
+         "r": "M"
+        }
+       ],
+       "side": "maç",
+       "team": "Leeds Utd"
+      },
+      "h": {
+       "last": [
+        {
+         "d": "2026-12-26",
+         "ft": "1-1",
+         "ht": "0-1",
+         "opp": "Liverpool (İ)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-19",
+         "ft": "1-2",
+         "ht": "0-1",
+         "opp": "Manchester City (D)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-14",
+         "ft": "2-0",
+         "ht": "2-0",
+         "opp": "Tottenham (İ)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-05",
+         "ft": "2-0",
+         "ht": "1-0",
+         "opp": "Bournemouth (D)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-02",
+         "ft": "1-1",
+         "ht": "1-1",
+         "opp": "Nottingham Forest (İ)",
+         "r": "B"
+        }
+       ],
+       "side": "maç",
+       "team": "Hull City"
+      }
+     },
+     "ham": {
+      "aralarinda": [
+       "01-04 iç Leeds United 3-3 ŞAM",
+       "08-31 dep Leeds United 0-2 ŞAM"
+      ],
+      "dep": [
+       "12-26 dep Aston Villa 0-2 PL",
+       "12-19 iç Fulham 3-0 PL",
+       "12-12 dep Liverpool 0-0 PL",
+       "12-05 iç Ipswich Town 2-1 PL",
+       "12-02 dep Manchester City 0-2 PL",
+       "11-28 iç Coventry 3-0 PL",
+       "11-21 dep Chelsea 4-1 PL",
+       "11-07 iç Tottenham 1-0 PL",
+       "10-31 dep Bournemouth 0-2 PL",
+       "10-25 dep Sunderland 0-0 PL"
+      ],
+      "ev": [
+       "12-26 iç Liverpool 1-1 PL",
+       "12-19 dep Manchester City 1-2 PL",
+       "12-14 iç Tottenham 2-0 PL",
+       "12-05 dep Bournemouth 2-0 PL",
+       "12-02 iç Nottingham Forest 1-1 PL",
+       "11-29 dep Crystal Palace 3-2 PL",
+       "11-22 iç Brighton 2-0 PL",
+       "11-07 dep Arsenal 0-1 PL",
+       "10-31 iç Ipswich Town 2-2 PL",
+       "10-25 iç Brentford 1-1 PL"
+      ],
+      "tablo": {
+       "a": {
+        "d": 6,
+        "ga": 14,
+        "gf": 22,
+        "l": 4,
+        "p": 17,
+        "pt": 27,
+        "r": 6,
+        "w": 7
+       },
+       "h": {
+        "d": 7,
+        "ga": 17,
+        "gf": 23,
+        "l": 4,
+        "p": 17,
+        "pt": 25,
+        "r": 9,
+        "w": 6
+       },
+       "lig": "Premier Lig 26/27",
+       "n": 20
+      }
+     },
+     "id": "3414427",
+     "l": "İngiltere Premier Lig",
+     "m": "Hull City – Leeds Utd",
+     "mbs": 1,
+     "o": "1,08",
+     "p": "Korner 13,5 Alt",
+     "pf": null,
+     "pl": null,
+     "pm": 83.5,
+     "pr": 82,
+     "px": null,
+     "res": "pending",
+     "score": "",
+     "src": [
+      "Nesine bülteni (29 Ara 00.40)",
+      "iddaa·lab modeli (29 Ara 00.40)",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
+      "Dış görüş: Avrupa piyasası",
+      "Kadro: otomatik kontrol edilmedi",
+      "BetExplorer dış piyasa (29 Ara 06.55): korner pazarı sitede yok, dış oran alınamadı"
+     ],
+     "t": "22:30",
+     "vt": 88.3,
      "why": [
       "Seçim: maçta toplam en fazla 13 korner olursa tutar, aksi halde yatar.",
       "Piyasa: Nesine bu seçime oran vermiyor. Avrupa bahis şirketlerinin ortalama oranı 1,08 → pay ayıklanınca %83,5.",
@@ -926,174 +1071,178 @@
       "Kadro: Hull'da 2 cezalı ve 6 sakat, Leeds'te 4 sakat oyuncu var.",
       "Eksik veri: güncel haber aranmadı. Oran 1,08 Nesine'de yok, dış oran."
      ],
+     "xf": null,
+     "xo": "1,08"
+    },
+    {
+     "alt": [],
+     "code": 3414398,
+     "dn": false,
+     "form": {
+      "a": {
+       "last": [
+        {
+         "d": "2026-12-26",
+         "ft": "1-1",
+         "ht": "0-0",
+         "opp": "Bristol City (İ)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-19",
+         "ft": "1-2",
+         "ht": "0-0",
+         "opp": "Wrexham (D)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-12",
+         "ft": "3-2",
+         "ht": "2-1",
+         "opp": "Watford (İ)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-08",
+         "ft": "0-1",
+         "ht": "0-0",
+         "opp": "Wolverhampton (İ)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-05",
+         "ft": "0-1",
+         "ht": "0-1",
+         "opp": "Stoke City (D)",
+         "r": "M"
+        }
+       ],
+       "side": "maç",
+       "team": "QPR"
+      },
+      "h": {
+       "last": [
+        {
+         "d": "2026-12-26",
+         "ft": "2-2",
+         "ht": "0-1",
+         "opp": "Wolverhampton (D)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-19",
+         "ft": "1-1",
+         "ht": "1-0",
+         "opp": "Preston (İ)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-12",
+         "ft": "1-1",
+         "ht": "0-1",
+         "opp": "Charlton (D)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-08",
+         "ft": "1-2",
+         "ht": "0-1",
+         "opp": "Bolton (İ)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-05",
+         "ft": "4-2",
+         "ht": "2-1",
+         "opp": "Bristol City (D)",
+         "r": "G"
+        }
+       ],
+       "side": "maç",
+       "team": "Swansea City"
+      }
+     },
+     "ham": {
+      "aralarinda": [
+       "10-24 dep Queens Park Rangers 0-5 ŞAM",
+       "04-21 dep Queens Park Rangers 2-1 ŞAM",
+       "10-22 iç Queens Park Rangers 0-1 ŞAM",
+       "04-21 dep Queens Park Rangers 2-1 ŞAM",
+       "12-26 iç Queens Park Rangers 3-0 ŞAM"
+      ],
+      "dep": [
+       "12-26 iç Bristol City 1-1 ŞAM",
+       "12-19 dep Wrexham 1-2 ŞAM",
+       "12-12 iç Watford 3-2 ŞAM",
+       "12-08 iç Wolverhampton 0-1 ŞAM",
+       "12-05 dep Stoke City 0-1 ŞAM",
+       "11-28 iç Sheffield United 1-1 ŞAM",
+       "11-24 dep Norwich City 1-1 ŞAM",
+       "11-21 dep Millwall 1-0 ŞAM",
+       "11-07 iç Lincoln City 2-1 ŞAM",
+       "11-03 iç Burnley 1-1 ŞAM"
+      ],
+      "ev": [
+       "12-26 dep Wolverhampton 2-2 ŞAM",
+       "12-19 iç Preston 1-1 ŞAM",
+       "12-12 dep Charlton 1-1 ŞAM",
+       "12-08 iç Bolton 1-2 ŞAM",
+       "12-05 dep Bristol City 4-2 ŞAM",
+       "11-29 iç Cardiff City 3-0 ŞAM",
+       "11-24 dep Middlesbrough 1-2 ŞAM",
+       "11-21 iç West Bromwich 2-2 ŞAM",
+       "11-07 dep Birmingham 1-2 ŞAM",
+       "11-03 dep Portsmouth 1-3 ŞAM"
+      ],
+      "tablo": {
+       "a": {
+        "d": 9,
+        "ga": 27,
+        "gf": 32,
+        "l": 6,
+        "p": 23,
+        "pt": 33,
+        "r": 12,
+        "w": 8
+       },
+       "h": {
+        "d": 6,
+        "f": "Eleme Playoffları",
+        "ga": 30,
+        "gf": 37,
+        "l": 7,
+        "p": 23,
+        "pt": 36,
+        "r": 6,
+        "w": 10
+       },
+       "lig": "Şampiyona 26/27",
+       "n": 24
+      }
+     },
+     "id": "3414398",
+     "l": "İngiltere Championship",
+     "m": "Swansea City – QPR",
+     "mbs": 1,
+     "o": "1,07",
+     "p": "Korner 7,5 Üst",
+     "pf": null,
+     "pl": null,
+     "pm": 75.5,
+     "pr": 74,
+     "px": null,
+     "res": "pending",
+     "score": "",
      "src": [
       "Nesine bülteni (29 Ara 00.40)",
       "iddaa·lab modeli (29 Ara 00.40)",
       "iddaa.com takım geçmişi (son 20 maç)",
-      "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
-      "Dış görüş: Avrupa piyasası",
-      "Kadro: otomatik kontrol edilmedi"
+      "Korner: BSD, bu sezonun maçları",
+      "Kadro: otomatik kontrol edilmedi",
+      "BetExplorer dış piyasa (29 Ara 06.55): korner pazarı sitede yok, dış oran alınamadı"
      ],
-     "form": {
-      "h": {
-       "team": "Hull City",
-       "side": "maç",
-       "last": [
-        {
-         "r": "B",
-         "d": "2026-12-26",
-         "opp": "Liverpool (İ)",
-         "ft": "1-1",
-         "ht": "0-1"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-19",
-         "opp": "Manchester City (D)",
-         "ft": "1-2",
-         "ht": "0-1"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-14",
-         "opp": "Tottenham (İ)",
-         "ft": "2-0",
-         "ht": "2-0"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-05",
-         "opp": "Bournemouth (D)",
-         "ft": "2-0",
-         "ht": "1-0"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-02",
-         "opp": "Nottingham Forest (İ)",
-         "ft": "1-1",
-         "ht": "1-1"
-        }
-       ]
-      },
-      "a": {
-       "team": "Leeds Utd",
-       "side": "maç",
-       "last": [
-        {
-         "r": "M",
-         "d": "2026-12-26",
-         "opp": "Aston Villa (D)",
-         "ft": "0-2",
-         "ht": "0-2"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-19",
-         "opp": "Fulham (İ)",
-         "ft": "3-0",
-         "ht": "0-0"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-12",
-         "opp": "Liverpool (D)",
-         "ft": "0-0",
-         "ht": "0-0"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-05",
-         "opp": "Ipswich Town (İ)",
-         "ft": "2-1",
-         "ht": "1-0"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-02",
-         "opp": "Manchester City (D)",
-         "ft": "0-2",
-         "ht": "0-2"
-        }
-       ]
-      }
-     },
-     "ham": {
-      "ev": [
-       "12-26 iç Liverpool 1-1 PL",
-       "12-19 dep Manchester City 1-2 PL",
-       "12-14 iç Tottenham 2-0 PL",
-       "12-05 dep Bournemouth 2-0 PL",
-       "12-02 iç Nottingham Forest 1-1 PL",
-       "11-29 dep Crystal Palace 3-2 PL",
-       "11-22 iç Brighton 2-0 PL",
-       "11-07 dep Arsenal 0-1 PL",
-       "10-31 iç Ipswich Town 2-2 PL",
-       "10-25 iç Brentford 1-1 PL"
-      ],
-      "dep": [
-       "12-26 dep Aston Villa 0-2 PL",
-       "12-19 iç Fulham 3-0 PL",
-       "12-12 dep Liverpool 0-0 PL",
-       "12-05 iç Ipswich Town 2-1 PL",
-       "12-02 dep Manchester City 0-2 PL",
-       "11-28 iç Coventry 3-0 PL",
-       "11-21 dep Chelsea 4-1 PL",
-       "11-07 iç Tottenham 1-0 PL",
-       "10-31 dep Bournemouth 0-2 PL",
-       "10-25 dep Sunderland 0-0 PL"
-      ],
-      "aralarinda": [
-       "01-04 iç Leeds United 3-3 ŞAM",
-       "08-31 dep Leeds United 0-2 ŞAM"
-      ],
-      "tablo": {
-       "lig": "Premier Lig 26/27",
-       "n": 20,
-       "h": {
-        "r": 9,
-        "p": 17,
-        "w": 6,
-        "d": 7,
-        "l": 4,
-        "gf": 23,
-        "ga": 17,
-        "pt": 25
-       },
-       "a": {
-        "r": 6,
-        "p": 17,
-        "w": 7,
-        "d": 6,
-        "l": 4,
-        "gf": 22,
-        "ga": 14,
-        "pt": 27
-       }
-      }
-     }
-    },
-    {
-     "id": "3414398",
-     "code": 3414398,
-     "m": "Swansea City – QPR",
-     "l": "İngiltere Championship",
      "t": "22:45",
-     "mbs": 1,
-     "p": "Korner 7,5 Üst",
-     "o": "1,07",
-     "pm": 75.5,
-     "pl": null,
-     "pf": null,
-     "px": null,
-     "xf": null,
-     "xo": null,
-     "dn": false,
-     "pr": 74,
      "vt": null,
-     "res": "pending",
-     "score": "",
-     "alt": [],
      "why": [
       "Seçim: maçta toplam en az 8 korner olursa tutar, aksi halde yatar.",
       "Piyasa: Nesine oranı 1,07 → pay ayıklanınca %75,5.",
@@ -1113,220 +1262,222 @@
       "Kadro: iki takımda da 6'şar sakat oyuncu var.",
       "Eksik veri: güncel haber aranmadı. Güven %75 hedefinin altında."
      ],
-     "src": [
-      "Nesine bülteni (29 Ara 00.40)",
-      "iddaa·lab modeli (29 Ara 00.40)",
-      "iddaa.com takım geçmişi (son 20 maç)",
-      "Korner: BSD, bu sezonun maçları",
-      "Kadro: otomatik kontrol edilmedi"
-     ],
-     "form": {
-      "h": {
-       "team": "Swansea City",
-       "side": "maç",
-       "last": [
-        {
-         "r": "B",
-         "d": "2026-12-26",
-         "opp": "Wolverhampton (D)",
-         "ft": "2-2",
-         "ht": "0-1"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-19",
-         "opp": "Preston (İ)",
-         "ft": "1-1",
-         "ht": "1-0"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-12",
-         "opp": "Charlton (D)",
-         "ft": "1-1",
-         "ht": "0-1"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-08",
-         "opp": "Bolton (İ)",
-         "ft": "1-2",
-         "ht": "0-1"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-05",
-         "opp": "Bristol City (D)",
-         "ft": "4-2",
-         "ht": "2-1"
-        }
-       ]
-      },
-      "a": {
-       "team": "QPR",
-       "side": "maç",
-       "last": [
-        {
-         "r": "B",
-         "d": "2026-12-26",
-         "opp": "Bristol City (İ)",
-         "ft": "1-1",
-         "ht": "0-0"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-19",
-         "opp": "Wrexham (D)",
-         "ft": "1-2",
-         "ht": "0-0"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-12",
-         "opp": "Watford (İ)",
-         "ft": "3-2",
-         "ht": "2-1"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-08",
-         "opp": "Wolverhampton (İ)",
-         "ft": "0-1",
-         "ht": "0-0"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-05",
-         "opp": "Stoke City (D)",
-         "ft": "0-1",
-         "ht": "0-1"
-        }
-       ]
-      }
-     },
-     "ham": {
-      "ev": [
-       "12-26 dep Wolverhampton 2-2 ŞAM",
-       "12-19 iç Preston 1-1 ŞAM",
-       "12-12 dep Charlton 1-1 ŞAM",
-       "12-08 iç Bolton 1-2 ŞAM",
-       "12-05 dep Bristol City 4-2 ŞAM",
-       "11-29 iç Cardiff City 3-0 ŞAM",
-       "11-24 dep Middlesbrough 1-2 ŞAM",
-       "11-21 iç West Bromwich 2-2 ŞAM",
-       "11-07 dep Birmingham 1-2 ŞAM",
-       "11-03 dep Portsmouth 1-3 ŞAM"
-      ],
-      "dep": [
-       "12-26 iç Bristol City 1-1 ŞAM",
-       "12-19 dep Wrexham 1-2 ŞAM",
-       "12-12 iç Watford 3-2 ŞAM",
-       "12-08 iç Wolverhampton 0-1 ŞAM",
-       "12-05 dep Stoke City 0-1 ŞAM",
-       "11-28 iç Sheffield United 1-1 ŞAM",
-       "11-24 dep Norwich City 1-1 ŞAM",
-       "11-21 dep Millwall 1-0 ŞAM",
-       "11-07 iç Lincoln City 2-1 ŞAM",
-       "11-03 iç Burnley 1-1 ŞAM"
-      ],
-      "aralarinda": [
-       "10-24 dep Queens Park Rangers 0-5 ŞAM",
-       "04-21 dep Queens Park Rangers 2-1 ŞAM",
-       "10-22 iç Queens Park Rangers 0-1 ŞAM",
-       "04-21 dep Queens Park Rangers 2-1 ŞAM",
-       "12-26 iç Queens Park Rangers 3-0 ŞAM"
-      ],
-      "tablo": {
-       "lig": "Şampiyona 26/27",
-       "n": 24,
-       "h": {
-        "r": 6,
-        "p": 23,
-        "w": 10,
-        "d": 6,
-        "l": 7,
-        "gf": 37,
-        "ga": 30,
-        "pt": 36,
-        "f": "Eleme Playoffları"
-       },
-       "a": {
-        "r": 12,
-        "p": 23,
-        "w": 8,
-        "d": 9,
-        "l": 6,
-        "gf": 32,
-        "ga": 27,
-        "pt": 33
-       }
-      }
-     }
+     "xf": null,
+     "xo": null
     }
    ],
-   "id": "d29k3",
+   "name": "Korner Kuponu 1",
+   "note": "Nesine'de olmayan seçim: Hull City – Leeds Utd (Korner 13,5 Alt). Bu maçta yazan oran Avrupa ortalamasıdır, kupon bu haliyle Nesine'de oynanamaz. Risk: pas (başa baş için güven %86,2 gerekir). Pas: 1,16 oran %60,7 güvenle yetmiyor; 13,5 Alt Nesine'de yok ve diğer ayakta model ile korner geçmişi yok.",
+   "odd": "1,16",
    "puan": {
-    "sef": [
-     5.5,
-     "Hull–Leeds altı rahat paylı, Swansea ayağında korner kaydı tek maçtan ibaret.",
-     "ajan"
-    ],
-    "arastirmaci": [
-     3.0,
-     "Hull'da 2 cezalı ve 6 sakat, korner 13,5 Alt Nesine'de yok ve haber doğrulanmadı.",
-     "ajan"
-    ],
     "analizci": [
      5.5,
      "Hull-Leeds altı güçlü (%82, geçmiş %88), Swansea ayağında ise korner geçmişi yok.",
      "ajan"
     ],
+    "arastirmaci": [
+     3,
+     "Hull'da 2 cezalı ve 6 sakat, korner 13,5 Alt Nesine'de yok ve haber doğrulanmadı.",
+     "ajan"
+    ],
     "risk": [
-     2.0,
+     2,
      "Korner 13,5 Alt Nesine'de yok (dış oran), öbür ayakta model yok; 100 birimde yaklaşık 70 birim döner.",
      "ajan"
     ],
-    "veri": [
-     4,
-     "Karşılaştıracak dış oran yok.",
-     "hesap"
+    "sef": [
+     5.5,
+     "Hull–Leeds altı rahat paylı, Swansea ayağında korner kaydı tek maçtan ibaret.",
+     "ajan"
     ],
     "skor": [
      7.3,
      "Bu tür seçimlerimiz 8/11 tuttu, beklediğimiz 7,5.",
      "hesap"
+    ],
+    "veri": [
+     4,
+     "Karşılaştıracak dış oran yok.",
+     "hesap"
     ]
-   }
+   },
+   "status": "pending",
+   "tur": "korner"
   },
   {
-   "tur": "korner",
-   "name": "Korner Kuponu 2",
-   "odd": "1,19",
    "conf": 53.3,
-   "status": "pending",
-   "note": "Risk: pas (başa baş için güven %84,0 gerekir). Pas: 1,19 oran %53,3 güvenle yetmiyor; iki ayakta da model yok, korner geçmişi birer maç.",
+   "id": "d29k4",
    "items": [
     {
-     "id": "3414401",
+     "alt": [],
      "code": 3414401,
-     "m": "Bristol City – Stoke City",
-     "l": "İngiltere Championship",
-     "t": "22:45",
-     "mbs": 1,
-     "p": "Korner 7,5 Üst",
-     "o": "1,07",
-     "pm": 75.5,
-     "pl": null,
-     "pf": null,
-     "px": null,
-     "xf": null,
-     "xo": null,
      "dn": false,
+     "form": {
+      "a": {
+       "last": [
+        {
+         "d": "2026-12-26",
+         "ft": "1-2",
+         "ht": "0-2",
+         "opp": "Wrexham (İ)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-19",
+         "ft": "3-3",
+         "ht": "2-0",
+         "opp": "Burnley (D)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-12",
+         "ft": "1-0",
+         "ht": "1-0",
+         "opp": "West Bromwich (İ)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-09",
+         "ft": "0-2",
+         "ht": "0-2",
+         "opp": "Lincoln City (D)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-05",
+         "ft": "1-0",
+         "ht": "1-0",
+         "opp": "Queens Park Rangers (İ)",
+         "r": "G"
+        }
+       ],
+       "side": "maç",
+       "team": "Stoke City"
+      },
+      "h": {
+       "last": [
+        {
+         "d": "2026-12-26",
+         "ft": "1-1",
+         "ht": "0-0",
+         "opp": "Queens Park Rangers (D)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-19",
+         "ft": "1-4",
+         "ht": "1-1",
+         "opp": "Cardiff City (İ)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-12",
+         "ft": "0-2",
+         "ht": "0-0",
+         "opp": "West Ham (D)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-09",
+         "ft": "0-3",
+         "ht": "0-1",
+         "opp": "Derby County (D)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-05",
+         "ft": "2-4",
+         "ht": "1-2",
+         "opp": "Swansea City (İ)",
+         "r": "M"
+        }
+       ],
+       "side": "maç",
+       "team": "Bristol City"
+      }
+     },
+     "ham": {
+      "aralarinda": [
+       "10-24 dep Stoke City 0-0 ŞAM",
+       "05-02 iç Stoke City 2-0 ŞAM",
+       "11-01 dep Stoke City 1-5 ŞAM",
+       "02-12 iç Stoke City 2-0 ŞAM",
+       "10-22 dep Stoke City 2-2 ŞAM"
+      ],
+      "dep": [
+       "12-26 iç Wrexham 1-2 ŞAM",
+       "12-19 dep Burnley 3-3 ŞAM",
+       "12-12 iç West Bromwich 1-0 ŞAM",
+       "12-09 dep Lincoln City 0-2 ŞAM",
+       "12-05 iç Queens Park Rangers 1-0 ŞAM",
+       "11-28 dep West Ham 0-1 ŞAM",
+       "11-25 iç Millwall 2-1 ŞAM",
+       "11-21 iç Birmingham 1-0 ŞAM",
+       "11-07 dep Portsmouth 2-1 ŞAM",
+       "11-03 dep Blackburn Rovers 2-1 ŞAM"
+      ],
+      "ev": [
+       "12-26 dep Queens Park Rangers 1-1 ŞAM",
+       "12-19 iç Cardiff City 1-4 ŞAM",
+       "12-12 dep West Ham 0-2 ŞAM",
+       "12-09 dep Derby County 0-3 ŞAM",
+       "12-05 iç Swansea City 2-4 ŞAM",
+       "11-28 dep West Bromwich 0-1 ŞAM",
+       "11-24 iç Wrexham 1-1 ŞAM",
+       "11-21 dep Middlesbrough 0-2 ŞAM",
+       "11-07 iç Norwich City 0-5 ŞAM",
+       "11-04 iç Wolverhampton 1-2 ŞAM"
+      ],
+      "tablo": {
+       "a": {
+        "d": 3,
+        "f": "Yükselme Playoffları",
+        "ga": 27,
+        "gf": 33,
+        "l": 7,
+        "p": 23,
+        "pt": 42,
+        "r": 4,
+        "w": 13
+       },
+       "h": {
+        "d": 5,
+        "f": "Düşme",
+        "ga": 42,
+        "gf": 21,
+        "l": 13,
+        "p": 23,
+        "pt": 20,
+        "r": 22,
+        "w": 5
+       },
+       "lig": "Şampiyona 26/27",
+       "n": 24
+      }
+     },
+     "id": "3414401",
+     "l": "İngiltere Championship",
+     "m": "Bristol City – Stoke City",
+     "mbs": 1,
+     "o": "1,07",
+     "p": "Korner 7,5 Üst",
+     "pf": null,
+     "pl": null,
+     "pm": 75.5,
      "pr": 74,
-     "vt": null,
+     "px": null,
      "res": "pending",
      "score": "",
-     "alt": [],
+     "src": [
+      "Nesine bülteni (29 Ara 00.40)",
+      "iddaa·lab modeli (29 Ara 00.40)",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner: BSD, bu sezonun maçları",
+      "Kadro: otomatik kontrol edilmedi",
+      "BetExplorer dış piyasa (29 Ara 06.55): korner pazarı sitede yok, dış oran alınamadı"
+     ],
+     "t": "22:45",
+     "vt": null,
      "why": [
       "Seçim: maçta toplam en az 8 korner olursa tutar, aksi halde yatar.",
       "Piyasa: Nesine oranı 1,07 → pay ayıklanınca %75,5.",
@@ -1346,178 +1497,178 @@
       "Kadro: Bristol City'de 3, Stoke'ta 4 sakat oyuncu var.",
       "Eksik veri: güncel haber aranmadı; model görüşü yok."
      ],
+     "xf": null,
+     "xo": null
+    },
+    {
+     "alt": [],
+     "code": 3414400,
+     "dn": false,
+     "form": {
+      "a": {
+       "last": [
+        {
+         "d": "2026-12-26",
+         "ft": "1-1",
+         "ht": "1-1",
+         "opp": "Norwich City (İ)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-19",
+         "ft": "2-0",
+         "ht": "1-0",
+         "opp": "Birmingham (D)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-12",
+         "ft": "2-0",
+         "ht": "0-0",
+         "opp": "Bristol City (İ)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-08",
+         "ft": "0-2",
+         "ht": "0-1",
+         "opp": "Middlesbrough (İ)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-04",
+         "ft": "1-1",
+         "ht": "0-1",
+         "opp": "Sheffield United (D)",
+         "r": "B"
+        }
+       ],
+       "side": "maç",
+       "team": "West Ham"
+      },
+      "h": {
+       "last": [
+        {
+         "d": "2026-12-26",
+         "ft": "1-2",
+         "ht": "1-1",
+         "opp": "Charlton (D)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-19",
+         "ft": "3-2",
+         "ht": "1-1",
+         "opp": "Blackburn Rovers (İ)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-12",
+         "ft": "1-4",
+         "ht": "0-0",
+         "opp": "Cardiff City (D)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-09",
+         "ft": "1-1",
+         "ht": "0-0",
+         "opp": "Burnley (İ)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-05",
+         "ft": "1-4",
+         "ht": "0-2",
+         "opp": "Wolverhampton (D)",
+         "r": "M"
+        }
+       ],
+       "side": "maç",
+       "team": "Southampton"
+      }
+     },
+     "ham": {
+      "aralarinda": [
+       "10-24 dep West Ham 3-2 ŞAM",
+       "08-25 iç West Ham 1-4 İLK",
+       "04-19 dep West Ham 1-1 PL",
+       "12-26 iç West Ham 0-1 PL"
+      ],
+      "dep": [
+       "12-26 iç Norwich City 1-1 ŞAM",
+       "12-19 dep Birmingham 2-0 ŞAM",
+       "12-12 iç Bristol City 2-0 ŞAM",
+       "12-08 iç Middlesbrough 0-2 ŞAM",
+       "12-04 dep Sheffield United 1-1 ŞAM",
+       "11-28 iç Stoke City 1-0 ŞAM",
+       "11-24 dep Portsmouth 0-1 ŞAM",
+       "11-21 iç Preston 1-1 ŞAM",
+       "11-07 dep Blackburn Rovers 1-2 ŞAM",
+       "11-04 dep Cardiff City 3-3 ŞAM"
+      ],
+      "ev": [
+       "12-26 dep Charlton 1-2 ŞAM",
+       "12-19 iç Blackburn Rovers 3-2 ŞAM",
+       "12-12 dep Cardiff City 1-4 ŞAM",
+       "12-09 iç Burnley 1-1 ŞAM",
+       "12-05 dep Wolverhampton 1-4 ŞAM",
+       "11-27 iç Middlesbrough 2-0 ŞAM",
+       "11-24 dep Sheffield United 1-1 ŞAM",
+       "11-21 iç Derby County 2-0 ŞAM",
+       "11-07 dep Preston 0-1 ŞAM",
+       "11-03 dep West Bromwich 1-1 ŞAM"
+      ],
+      "tablo": {
+       "a": {
+        "d": 8,
+        "f": "Eleme Playoffları",
+        "ga": 29,
+        "gf": 45,
+        "l": 6,
+        "p": 23,
+        "pt": 35,
+        "r": 7,
+        "w": 9
+       },
+       "h": {
+        "d": 6,
+        "f": "Eleme Playoffları",
+        "ga": 29,
+        "gf": 41,
+        "l": 6,
+        "p": 23,
+        "pt": 35,
+        "r": 8,
+        "w": 11
+       },
+       "lig": "Şampiyona 26/27",
+       "n": 24
+      }
+     },
+     "id": "3414400",
+     "l": "İngiltere Championship",
+     "m": "Southampton – West Ham",
+     "mbs": 1,
+     "o": "1,11",
+     "p": "Korner 8,5 Üst",
+     "pf": null,
+     "pl": null,
+     "pm": 73.1,
+     "pr": 72,
+     "px": null,
+     "res": "pending",
+     "score": "",
      "src": [
       "Nesine bülteni (29 Ara 00.40)",
       "iddaa·lab modeli (29 Ara 00.40)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner: BSD, bu sezonun maçları",
-      "Kadro: otomatik kontrol edilmedi"
+      "Kadro: otomatik kontrol edilmedi",
+      "BetExplorer dış piyasa (29 Ara 06.55): korner pazarı sitede yok, dış oran alınamadı"
      ],
-     "form": {
-      "h": {
-       "team": "Bristol City",
-       "side": "maç",
-       "last": [
-        {
-         "r": "B",
-         "d": "2026-12-26",
-         "opp": "Queens Park Rangers (D)",
-         "ft": "1-1",
-         "ht": "0-0"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-19",
-         "opp": "Cardiff City (İ)",
-         "ft": "1-4",
-         "ht": "1-1"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-12",
-         "opp": "West Ham (D)",
-         "ft": "0-2",
-         "ht": "0-0"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-09",
-         "opp": "Derby County (D)",
-         "ft": "0-3",
-         "ht": "0-1"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-05",
-         "opp": "Swansea City (İ)",
-         "ft": "2-4",
-         "ht": "1-2"
-        }
-       ]
-      },
-      "a": {
-       "team": "Stoke City",
-       "side": "maç",
-       "last": [
-        {
-         "r": "M",
-         "d": "2026-12-26",
-         "opp": "Wrexham (İ)",
-         "ft": "1-2",
-         "ht": "0-2"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-19",
-         "opp": "Burnley (D)",
-         "ft": "3-3",
-         "ht": "2-0"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-12",
-         "opp": "West Bromwich (İ)",
-         "ft": "1-0",
-         "ht": "1-0"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-09",
-         "opp": "Lincoln City (D)",
-         "ft": "0-2",
-         "ht": "0-2"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-05",
-         "opp": "Queens Park Rangers (İ)",
-         "ft": "1-0",
-         "ht": "1-0"
-        }
-       ]
-      }
-     },
-     "ham": {
-      "ev": [
-       "12-26 dep Queens Park Rangers 1-1 ŞAM",
-       "12-19 iç Cardiff City 1-4 ŞAM",
-       "12-12 dep West Ham 0-2 ŞAM",
-       "12-09 dep Derby County 0-3 ŞAM",
-       "12-05 iç Swansea City 2-4 ŞAM",
-       "11-28 dep West Bromwich 0-1 ŞAM",
-       "11-24 iç Wrexham 1-1 ŞAM",
-       "11-21 dep Middlesbrough 0-2 ŞAM",
-       "11-07 iç Norwich City 0-5 ŞAM",
-       "11-04 iç Wolverhampton 1-2 ŞAM"
-      ],
-      "dep": [
-       "12-26 iç Wrexham 1-2 ŞAM",
-       "12-19 dep Burnley 3-3 ŞAM",
-       "12-12 iç West Bromwich 1-0 ŞAM",
-       "12-09 dep Lincoln City 0-2 ŞAM",
-       "12-05 iç Queens Park Rangers 1-0 ŞAM",
-       "11-28 dep West Ham 0-1 ŞAM",
-       "11-25 iç Millwall 2-1 ŞAM",
-       "11-21 iç Birmingham 1-0 ŞAM",
-       "11-07 dep Portsmouth 2-1 ŞAM",
-       "11-03 dep Blackburn Rovers 2-1 ŞAM"
-      ],
-      "aralarinda": [
-       "10-24 dep Stoke City 0-0 ŞAM",
-       "05-02 iç Stoke City 2-0 ŞAM",
-       "11-01 dep Stoke City 1-5 ŞAM",
-       "02-12 iç Stoke City 2-0 ŞAM",
-       "10-22 dep Stoke City 2-2 ŞAM"
-      ],
-      "tablo": {
-       "lig": "Şampiyona 26/27",
-       "n": 24,
-       "h": {
-        "r": 22,
-        "p": 23,
-        "w": 5,
-        "d": 5,
-        "l": 13,
-        "gf": 21,
-        "ga": 42,
-        "pt": 20,
-        "f": "Düşme"
-       },
-       "a": {
-        "r": 4,
-        "p": 23,
-        "w": 13,
-        "d": 3,
-        "l": 7,
-        "gf": 33,
-        "ga": 27,
-        "pt": 42,
-        "f": "Yükselme Playoffları"
-       }
-      }
-     }
-    },
-    {
-     "id": "3414400",
-     "code": 3414400,
-     "m": "Southampton – West Ham",
-     "l": "İngiltere Championship",
      "t": "23:15",
-     "mbs": 1,
-     "p": "Korner 8,5 Üst",
-     "o": "1,11",
-     "pm": 73.1,
-     "pl": null,
-     "pf": null,
-     "px": null,
-     "xf": null,
-     "xo": null,
-     "dn": false,
-     "pr": 72,
      "vt": null,
-     "res": "pending",
-     "score": "",
-     "alt": [],
      "why": [
       "Seçim: maçta toplam en az 9 korner olursa tutar, aksi halde yatar.",
       "Piyasa: Nesine oranı 1,11 → pay ayıklanınca %73,1.",
@@ -1537,172 +1688,22 @@
       "Kadro: Southampton'da 3, West Ham'da 6 sakat (Bowen dahil).",
       "Eksik veri: güncel haber aranmadı; model görüşü yok."
      ],
-     "src": [
-      "Nesine bülteni (29 Ara 00.40)",
-      "iddaa·lab modeli (29 Ara 00.40)",
-      "iddaa.com takım geçmişi (son 20 maç)",
-      "Korner: BSD, bu sezonun maçları",
-      "Kadro: otomatik kontrol edilmedi"
-     ],
-     "form": {
-      "h": {
-       "team": "Southampton",
-       "side": "maç",
-       "last": [
-        {
-         "r": "M",
-         "d": "2026-12-26",
-         "opp": "Charlton (D)",
-         "ft": "1-2",
-         "ht": "1-1"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-19",
-         "opp": "Blackburn Rovers (İ)",
-         "ft": "3-2",
-         "ht": "1-1"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-12",
-         "opp": "Cardiff City (D)",
-         "ft": "1-4",
-         "ht": "0-0"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-09",
-         "opp": "Burnley (İ)",
-         "ft": "1-1",
-         "ht": "0-0"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-05",
-         "opp": "Wolverhampton (D)",
-         "ft": "1-4",
-         "ht": "0-2"
-        }
-       ]
-      },
-      "a": {
-       "team": "West Ham",
-       "side": "maç",
-       "last": [
-        {
-         "r": "B",
-         "d": "2026-12-26",
-         "opp": "Norwich City (İ)",
-         "ft": "1-1",
-         "ht": "1-1"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-19",
-         "opp": "Birmingham (D)",
-         "ft": "2-0",
-         "ht": "1-0"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-12",
-         "opp": "Bristol City (İ)",
-         "ft": "2-0",
-         "ht": "0-0"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-08",
-         "opp": "Middlesbrough (İ)",
-         "ft": "0-2",
-         "ht": "0-1"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-04",
-         "opp": "Sheffield United (D)",
-         "ft": "1-1",
-         "ht": "0-1"
-        }
-       ]
-      }
-     },
-     "ham": {
-      "ev": [
-       "12-26 dep Charlton 1-2 ŞAM",
-       "12-19 iç Blackburn Rovers 3-2 ŞAM",
-       "12-12 dep Cardiff City 1-4 ŞAM",
-       "12-09 iç Burnley 1-1 ŞAM",
-       "12-05 dep Wolverhampton 1-4 ŞAM",
-       "11-27 iç Middlesbrough 2-0 ŞAM",
-       "11-24 dep Sheffield United 1-1 ŞAM",
-       "11-21 iç Derby County 2-0 ŞAM",
-       "11-07 dep Preston 0-1 ŞAM",
-       "11-03 dep West Bromwich 1-1 ŞAM"
-      ],
-      "dep": [
-       "12-26 iç Norwich City 1-1 ŞAM",
-       "12-19 dep Birmingham 2-0 ŞAM",
-       "12-12 iç Bristol City 2-0 ŞAM",
-       "12-08 iç Middlesbrough 0-2 ŞAM",
-       "12-04 dep Sheffield United 1-1 ŞAM",
-       "11-28 iç Stoke City 1-0 ŞAM",
-       "11-24 dep Portsmouth 0-1 ŞAM",
-       "11-21 iç Preston 1-1 ŞAM",
-       "11-07 dep Blackburn Rovers 1-2 ŞAM",
-       "11-04 dep Cardiff City 3-3 ŞAM"
-      ],
-      "aralarinda": [
-       "10-24 dep West Ham 3-2 ŞAM",
-       "08-25 iç West Ham 1-4 İLK",
-       "04-19 dep West Ham 1-1 PL",
-       "12-26 iç West Ham 0-1 PL"
-      ],
-      "tablo": {
-       "lig": "Şampiyona 26/27",
-       "n": 24,
-       "h": {
-        "r": 8,
-        "p": 23,
-        "w": 11,
-        "d": 6,
-        "l": 6,
-        "gf": 41,
-        "ga": 29,
-        "pt": 35,
-        "f": "Eleme Playoffları"
-       },
-       "a": {
-        "r": 7,
-        "p": 23,
-        "w": 9,
-        "d": 8,
-        "l": 6,
-        "gf": 45,
-        "ga": 29,
-        "pt": 35,
-        "f": "Eleme Playoffları"
-       }
-      }
-     }
+     "xf": null,
+     "xo": null
     }
    ],
-   "id": "d29k4",
+   "name": "Korner Kuponu 2",
+   "note": "Risk: pas (başa baş için güven %84,0 gerekir). Pas: 1,19 oran %53,3 güvenle yetmiyor; iki ayakta da model yok, korner geçmişi birer maç.",
+   "odd": "1,19",
    "puan": {
-    "sef": [
-     4.0,
-     "İki ayakta da korner kaydı birer maç; dayanak neredeyse yalnızca piyasa.",
-     "ajan"
-    ],
-    "arastirmaci": [
-     4.0,
-     "Eksik listeler orta düzeyde, haber aranmadı, güven 53,3 ile pas düzeyinde.",
-     "ajan"
-    ],
     "analizci": [
      4.5,
      "İki ayakta da korner geçmişi ve model yok; Bristol-Stoke'un kendi korner ortalaması çizgiye yakın.",
+     "ajan"
+    ],
+    "arastirmaci": [
+     4,
+     "Eksik listeler orta düzeyde, haber aranmadı, güven 53,3 ile pas düzeyinde.",
      "ajan"
     ],
     "risk": [
@@ -1710,49 +1711,202 @@
      "En düşük döndürme (100 birimde yaklaşık 63), iki ayakta da model yok ve korner geçmişi birer maç.",
      "ajan"
     ],
-    "veri": [
+    "sef": [
      4,
-     "Karşılaştıracak dış oran yok.",
-     "hesap"
+     "İki ayakta da korner kaydı birer maç; dayanak neredeyse yalnızca piyasa.",
+     "ajan"
     ],
     "skor": [
      7.3,
      "Bu tür seçimlerimiz 8/11 tuttu, beklediğimiz 7,5.",
      "hesap"
+    ],
+    "veri": [
+     4,
+     "Karşılaştıracak dış oran yok.",
+     "hesap"
     ]
-   }
+   },
+   "status": "pending",
+   "tur": "korner"
   },
   {
-   "tur": "sonuc",
-   "name": "Maç Sonucu Kuponu 1",
-   "odd": "1,14",
    "conf": 71.4,
-   "status": "pending",
-   "note": "Nesine'de olmayan seçim: W. Bromwich – Preston (ÇŞ 1-X), Middlesbrough – Bolton (ÇŞ 1-X). Bu maçta yazan oran Avrupa ortalamasıdır, kupon bu haliyle Nesine'de oynanamaz. Risk: pas (başa baş için güven %87,7 gerekir). Pas: 1,14 oran %71,4 güvenle başa baş %87,7'nin altında kalıyor; iki ayak da Nesine'de yok.",
+   "id": "d29k5",
    "items": [
     {
-     "id": "3414408",
-     "code": 3414408,
-     "m": "W. Bromwich – Preston",
-     "l": "İngiltere Championship",
-     "t": "22:45",
-     "mbs": 1,
-     "p": "ÇŞ 1-X",
-     "o": "1,07",
-     "pm": 87.2,
-     "pl": 83.9,
-     "pf": null,
-     "px": null,
-     "xf": null,
-     "xo": "1,07",
-     "dn": true,
-     "pr": 85,
-     "vt": 85.8,
-     "res": "pending",
-     "score": "",
      "alt": [
       "ÇŞ 1-2 1,17 (Nesine yok) (%77)"
      ],
+     "code": 3414408,
+     "dn": true,
+     "form": {
+      "a": {
+       "last": [
+        {
+         "d": "2026-12-26",
+         "ft": "1-1",
+         "ht": "0-0",
+         "opp": "Derby County (İ)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-19",
+         "ft": "1-1",
+         "ht": "0-1",
+         "opp": "Swansea City (D)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-12",
+         "ft": "1-3",
+         "ht": "0-1",
+         "opp": "Middlesbrough (İ)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-09",
+         "ft": "0-1",
+         "ht": "0-0",
+         "opp": "Portsmouth (İ)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-06",
+         "ft": "1-1",
+         "ht": "0-1",
+         "opp": "Burnley (D)",
+         "r": "B"
+        }
+       ],
+       "side": "maç",
+       "team": "Preston"
+      },
+      "h": {
+       "last": [
+        {
+         "d": "2026-12-26",
+         "ft": "0-0",
+         "ht": "0-0",
+         "opp": "Lincoln City (D)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-18",
+         "ft": "2-0",
+         "ht": "1-0",
+         "opp": "Sheffield United (İ)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-12",
+         "ft": "0-1",
+         "ht": "0-1",
+         "opp": "Stoke City (D)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-08",
+         "ft": "1-1",
+         "ht": "1-0",
+         "opp": "Cardiff City (İ)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-05",
+         "ft": "2-0",
+         "ht": "1-0",
+         "opp": "Portsmouth (D)",
+         "r": "G"
+        }
+       ],
+       "side": "maç",
+       "team": "W. Bromwich"
+      }
+     },
+     "ham": {
+      "aralarinda": [
+       "10-24 dep Preston 1-1 ŞAM",
+       "04-18 dep Preston 2-0 ŞAM",
+       "10-18 iç Preston 2-1 ŞAM",
+       "01-01 iç Preston 3-1 ŞAM",
+       "11-30 dep Preston 1-1 ŞAM"
+      ],
+      "dep": [
+       "12-26 iç Derby County 1-1 ŞAM",
+       "12-19 dep Swansea City 1-1 ŞAM",
+       "12-12 iç Middlesbrough 1-3 ŞAM",
+       "12-09 iç Portsmouth 0-1 ŞAM",
+       "12-06 dep Burnley 1-1 ŞAM",
+       "11-28 iç Norwich City 1-1 ŞAM",
+       "11-24 dep Cardiff City 4-0 ŞAM",
+       "11-21 dep West Ham 1-1 ŞAM",
+       "11-07 iç Southampton 1-0 ŞAM",
+       "11-03 iç Sheffield United 2-3 ŞAM"
+      ],
+      "ev": [
+       "12-26 dep Lincoln City 0-0 ŞAM",
+       "12-18 iç Sheffield United 2-0 ŞAM",
+       "12-12 dep Stoke City 0-1 ŞAM",
+       "12-08 iç Cardiff City 1-1 ŞAM",
+       "12-05 dep Portsmouth 2-0 ŞAM",
+       "11-28 iç Bristol City 1-0 ŞAM",
+       "11-25 dep Bolton 3-1 ŞAM",
+       "11-21 dep Swansea City 2-2 ŞAM",
+       "11-07 iç Millwall 3-0 ŞAM",
+       "11-03 iç Southampton 1-1 ŞAM"
+      ],
+      "tablo": {
+       "a": {
+        "d": 7,
+        "f": "Düşme",
+        "ga": 39,
+        "gf": 23,
+        "l": 13,
+        "p": 23,
+        "pt": 16,
+        "r": 24,
+        "w": 3
+       },
+       "h": {
+        "d": 7,
+        "f": "Yükselme Playoffları",
+        "ga": 20,
+        "gf": 34,
+        "l": 4,
+        "p": 23,
+        "pt": 43,
+        "r": 3,
+        "w": 12
+       },
+       "lig": "Şampiyona 26/27",
+       "n": 24
+      }
+     },
+     "id": "3414408",
+     "l": "İngiltere Championship",
+     "m": "W. Bromwich – Preston",
+     "mbs": 1,
+     "o": "1,07",
+     "p": "ÇŞ 1-X",
+     "pf": null,
+     "pl": 83.9,
+     "pm": 87.2,
+     "pr": 85,
+     "px": 86.5,
+     "res": "pending",
+     "score": "",
+     "src": [
+      "Nesine bülteni (29 Ara 00.40)",
+      "iddaa·lab modeli (29 Ara 00.40)",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner: BSD, bu sezonun maçları",
+      "Dış görüş: Avrupa piyasası",
+      "Kadro: otomatik kontrol edilmedi",
+      "BetExplorer dış piyasa (29 Ara 06.55): 2 şirket, pay ayıklandı; piyasa %86,5, ort. dış oran 1,10, adil oran 1,16"
+     ],
+     "t": "22:45",
+     "vt": 85.8,
      "why": [
       "Seçim: deplasman kazanmazsa tutar, aksi halde yatar.",
       "Piyasa: Nesine bu seçime oran vermiyor. Avrupa bahis şirketlerinin ortalama oranı 1,07 → pay ayıklanınca %87,2.",
@@ -1776,181 +1930,177 @@
       "Kadro: W. Bromwich'te 7 sakat ve 1 cezalı, Preston'da 6 sakat var.",
       "Eksik veri: güncel haber aranmadı. Oran 1,07 Nesine'de yok, dış oran."
      ],
+     "xf": "1,16",
+     "xo": "1,10"
+    },
+    {
+     "alt": [
+      "ÇŞ 1-2 1,13 (Nesine yok) (%79)"
+     ],
+     "code": 3414406,
+     "dn": true,
+     "form": {
+      "a": {
+       "last": [
+        {
+         "d": "2026-12-26",
+         "ft": "2-1",
+         "ht": "0-0",
+         "opp": "Burnley (İ)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-19",
+         "ft": "2-3",
+         "ht": "1-3",
+         "opp": "Watford (D)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-11",
+         "ft": "1-0",
+         "ht": "1-0",
+         "opp": "Wrexham (İ)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-08",
+         "ft": "2-1",
+         "ht": "1-0",
+         "opp": "Swansea City (D)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-05",
+         "ft": "3-1",
+         "ht": "3-0",
+         "opp": "Blackburn Rovers (İ)",
+         "r": "G"
+        }
+       ],
+       "side": "maç",
+       "team": "Bolton"
+      },
+      "h": {
+       "last": [
+        {
+         "d": "2026-12-26",
+         "ft": "0-1",
+         "ht": "0-1",
+         "opp": "Sheffield United (D)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-19",
+         "ft": "1-0",
+         "ht": "0-0",
+         "opp": "Portsmouth (İ)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-12",
+         "ft": "3-1",
+         "ht": "1-0",
+         "opp": "Preston (D)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-08",
+         "ft": "2-0",
+         "ht": "1-0",
+         "opp": "West Ham (D)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-05",
+         "ft": "1-1",
+         "ht": "0-1",
+         "opp": "Derby County (İ)",
+         "r": "B"
+        }
+       ],
+       "side": "maç",
+       "team": "Middlesbrough"
+      }
+     },
+     "ham": {
+      "aralarinda": [
+       "10-23 dep Bolton 5-1 ŞAM"
+      ],
+      "dep": [
+       "12-26 iç Burnley 2-1 ŞAM",
+       "12-19 dep Watford 2-3 ŞAM",
+       "12-11 iç Wrexham 1-0 ŞAM",
+       "12-08 dep Swansea City 2-1 ŞAM",
+       "12-05 iç Blackburn Rovers 3-1 ŞAM",
+       "11-28 dep Birmingham 4-2 ŞAM",
+       "11-25 iç West Bromwich 1-3 ŞAM",
+       "11-21 iç Portsmouth 1-1 ŞAM",
+       "11-06 dep Derby County 1-3 ŞAM",
+       "11-03 dep Charlton 1-0 ŞAM"
+      ],
+      "ev": [
+       "12-26 dep Sheffield United 0-1 ŞAM",
+       "12-19 iç Portsmouth 1-0 ŞAM",
+       "12-12 dep Preston 3-1 ŞAM",
+       "12-08 dep West Ham 2-0 ŞAM",
+       "12-05 iç Derby County 1-1 ŞAM",
+       "11-27 dep Southampton 0-2 ŞAM",
+       "11-24 iç Swansea City 2-1 ŞAM",
+       "11-21 iç Bristol City 2-0 ŞAM",
+       "11-07 dep Watford 0-0 ŞAM",
+       "11-04 dep Wrexham 0-2 ŞAM"
+      ],
+      "tablo": {
+       "a": {
+        "d": 3,
+        "ga": 41,
+        "gf": 36,
+        "l": 10,
+        "p": 23,
+        "pt": 33,
+        "r": 13,
+        "w": 10
+       },
+       "h": {
+        "d": 6,
+        "f": "Yükselme",
+        "ga": 25,
+        "gf": 41,
+        "l": 4,
+        "p": 23,
+        "pt": 45,
+        "r": 1,
+        "w": 13
+       },
+       "lig": "Şampiyona 26/27",
+       "n": 24
+      }
+     },
+     "id": "3414406",
+     "l": "İngiltere Championship",
+     "m": "Middlesbrough – Bolton",
+     "mbs": 1,
+     "o": "1,07",
+     "p": "ÇŞ 1-X",
+     "pf": null,
+     "pl": 81.3,
+     "pm": 86.8,
+     "pr": 84,
+     "px": 87.0,
+     "res": "pending",
+     "score": "",
      "src": [
       "Nesine bülteni (29 Ara 00.40)",
       "iddaa·lab modeli (29 Ara 00.40)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner: BSD, bu sezonun maçları",
       "Dış görüş: Avrupa piyasası",
-      "Kadro: otomatik kontrol edilmedi"
+      "Kadro: otomatik kontrol edilmedi",
+      "BetExplorer dış piyasa (29 Ara 06.55): 2 şirket, pay ayıklandı; piyasa %87,0, ort. dış oran 1,10, adil oran 1,15"
      ],
-     "form": {
-      "h": {
-       "team": "W. Bromwich",
-       "side": "maç",
-       "last": [
-        {
-         "r": "B",
-         "d": "2026-12-26",
-         "opp": "Lincoln City (D)",
-         "ft": "0-0",
-         "ht": "0-0"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-18",
-         "opp": "Sheffield United (İ)",
-         "ft": "2-0",
-         "ht": "1-0"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-12",
-         "opp": "Stoke City (D)",
-         "ft": "0-1",
-         "ht": "0-1"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-08",
-         "opp": "Cardiff City (İ)",
-         "ft": "1-1",
-         "ht": "1-0"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-05",
-         "opp": "Portsmouth (D)",
-         "ft": "2-0",
-         "ht": "1-0"
-        }
-       ]
-      },
-      "a": {
-       "team": "Preston",
-       "side": "maç",
-       "last": [
-        {
-         "r": "B",
-         "d": "2026-12-26",
-         "opp": "Derby County (İ)",
-         "ft": "1-1",
-         "ht": "0-0"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-19",
-         "opp": "Swansea City (D)",
-         "ft": "1-1",
-         "ht": "0-1"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-12",
-         "opp": "Middlesbrough (İ)",
-         "ft": "1-3",
-         "ht": "0-1"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-09",
-         "opp": "Portsmouth (İ)",
-         "ft": "0-1",
-         "ht": "0-0"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-06",
-         "opp": "Burnley (D)",
-         "ft": "1-1",
-         "ht": "0-1"
-        }
-       ]
-      }
-     },
-     "ham": {
-      "ev": [
-       "12-26 dep Lincoln City 0-0 ŞAM",
-       "12-18 iç Sheffield United 2-0 ŞAM",
-       "12-12 dep Stoke City 0-1 ŞAM",
-       "12-08 iç Cardiff City 1-1 ŞAM",
-       "12-05 dep Portsmouth 2-0 ŞAM",
-       "11-28 iç Bristol City 1-0 ŞAM",
-       "11-25 dep Bolton 3-1 ŞAM",
-       "11-21 dep Swansea City 2-2 ŞAM",
-       "11-07 iç Millwall 3-0 ŞAM",
-       "11-03 iç Southampton 1-1 ŞAM"
-      ],
-      "dep": [
-       "12-26 iç Derby County 1-1 ŞAM",
-       "12-19 dep Swansea City 1-1 ŞAM",
-       "12-12 iç Middlesbrough 1-3 ŞAM",
-       "12-09 iç Portsmouth 0-1 ŞAM",
-       "12-06 dep Burnley 1-1 ŞAM",
-       "11-28 iç Norwich City 1-1 ŞAM",
-       "11-24 dep Cardiff City 4-0 ŞAM",
-       "11-21 dep West Ham 1-1 ŞAM",
-       "11-07 iç Southampton 1-0 ŞAM",
-       "11-03 iç Sheffield United 2-3 ŞAM"
-      ],
-      "aralarinda": [
-       "10-24 dep Preston 1-1 ŞAM",
-       "04-18 dep Preston 2-0 ŞAM",
-       "10-18 iç Preston 2-1 ŞAM",
-       "01-01 iç Preston 3-1 ŞAM",
-       "11-30 dep Preston 1-1 ŞAM"
-      ],
-      "tablo": {
-       "lig": "Şampiyona 26/27",
-       "n": 24,
-       "h": {
-        "r": 3,
-        "p": 23,
-        "w": 12,
-        "d": 7,
-        "l": 4,
-        "gf": 34,
-        "ga": 20,
-        "pt": 43,
-        "f": "Yükselme Playoffları"
-       },
-       "a": {
-        "r": 24,
-        "p": 23,
-        "w": 3,
-        "d": 7,
-        "l": 13,
-        "gf": 23,
-        "ga": 39,
-        "pt": 16,
-        "f": "Düşme"
-       }
-      }
-     }
-    },
-    {
-     "id": "3414406",
-     "code": 3414406,
-     "m": "Middlesbrough – Bolton",
-     "l": "İngiltere Championship",
      "t": "22:45",
-     "mbs": 1,
-     "p": "ÇŞ 1-X",
-     "o": "1,07",
-     "pm": 86.8,
-     "pl": 81.3,
-     "pf": null,
-     "px": null,
-     "xf": null,
-     "xo": "1,07",
-     "dn": true,
-     "pr": 84,
      "vt": 73.9,
-     "res": "pending",
-     "score": "",
-     "alt": [
-      "ÇŞ 1-2 1,13 (Nesine yok) (%79)"
-     ],
      "why": [
       "Seçim: deplasman kazanmazsa tutar, aksi halde yatar.",
       "Piyasa: Nesine bu seçime oran vermiyor. Avrupa bahis şirketlerinin ortalama oranı 1,07 → pay ayıklanınca %86,8.",
@@ -1973,169 +2123,22 @@
       "Kadro: Middlesbrough'da 4, Bolton'da 2 sakat oyuncu var.",
       "Eksik veri: güncel haber aranmadı. Oran 1,07 Nesine'de yok, dış oran."
      ],
-     "src": [
-      "Nesine bülteni (29 Ara 00.40)",
-      "iddaa·lab modeli (29 Ara 00.40)",
-      "iddaa.com takım geçmişi (son 20 maç)",
-      "Korner: BSD, bu sezonun maçları",
-      "Dış görüş: Avrupa piyasası",
-      "Kadro: otomatik kontrol edilmedi"
-     ],
-     "form": {
-      "h": {
-       "team": "Middlesbrough",
-       "side": "maç",
-       "last": [
-        {
-         "r": "M",
-         "d": "2026-12-26",
-         "opp": "Sheffield United (D)",
-         "ft": "0-1",
-         "ht": "0-1"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-19",
-         "opp": "Portsmouth (İ)",
-         "ft": "1-0",
-         "ht": "0-0"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-12",
-         "opp": "Preston (D)",
-         "ft": "3-1",
-         "ht": "1-0"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-08",
-         "opp": "West Ham (D)",
-         "ft": "2-0",
-         "ht": "1-0"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-05",
-         "opp": "Derby County (İ)",
-         "ft": "1-1",
-         "ht": "0-1"
-        }
-       ]
-      },
-      "a": {
-       "team": "Bolton",
-       "side": "maç",
-       "last": [
-        {
-         "r": "G",
-         "d": "2026-12-26",
-         "opp": "Burnley (İ)",
-         "ft": "2-1",
-         "ht": "0-0"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-19",
-         "opp": "Watford (D)",
-         "ft": "2-3",
-         "ht": "1-3"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-11",
-         "opp": "Wrexham (İ)",
-         "ft": "1-0",
-         "ht": "1-0"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-08",
-         "opp": "Swansea City (D)",
-         "ft": "2-1",
-         "ht": "1-0"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-05",
-         "opp": "Blackburn Rovers (İ)",
-         "ft": "3-1",
-         "ht": "3-0"
-        }
-       ]
-      }
-     },
-     "ham": {
-      "ev": [
-       "12-26 dep Sheffield United 0-1 ŞAM",
-       "12-19 iç Portsmouth 1-0 ŞAM",
-       "12-12 dep Preston 3-1 ŞAM",
-       "12-08 dep West Ham 2-0 ŞAM",
-       "12-05 iç Derby County 1-1 ŞAM",
-       "11-27 dep Southampton 0-2 ŞAM",
-       "11-24 iç Swansea City 2-1 ŞAM",
-       "11-21 iç Bristol City 2-0 ŞAM",
-       "11-07 dep Watford 0-0 ŞAM",
-       "11-04 dep Wrexham 0-2 ŞAM"
-      ],
-      "dep": [
-       "12-26 iç Burnley 2-1 ŞAM",
-       "12-19 dep Watford 2-3 ŞAM",
-       "12-11 iç Wrexham 1-0 ŞAM",
-       "12-08 dep Swansea City 2-1 ŞAM",
-       "12-05 iç Blackburn Rovers 3-1 ŞAM",
-       "11-28 dep Birmingham 4-2 ŞAM",
-       "11-25 iç West Bromwich 1-3 ŞAM",
-       "11-21 iç Portsmouth 1-1 ŞAM",
-       "11-06 dep Derby County 1-3 ŞAM",
-       "11-03 dep Charlton 1-0 ŞAM"
-      ],
-      "aralarinda": [
-       "10-23 dep Bolton 5-1 ŞAM"
-      ],
-      "tablo": {
-       "lig": "Şampiyona 26/27",
-       "n": 24,
-       "h": {
-        "r": 1,
-        "p": 23,
-        "w": 13,
-        "d": 6,
-        "l": 4,
-        "gf": 41,
-        "ga": 25,
-        "pt": 45,
-        "f": "Yükselme"
-       },
-       "a": {
-        "r": 13,
-        "p": 23,
-        "w": 10,
-        "d": 3,
-        "l": 10,
-        "gf": 36,
-        "ga": 41,
-        "pt": 33
-       }
-      }
-     }
+     "xf": "1,15",
+     "xo": "1,10"
     }
    ],
-   "id": "d29k5",
+   "name": "Maç Sonucu Kuponu 1",
+   "note": "Nesine'de olmayan seçim: W. Bromwich – Preston (ÇŞ 1-X), Middlesbrough – Bolton (ÇŞ 1-X). Bu maçta yazan oran Avrupa ortalamasıdır, kupon bu haliyle Nesine'de oynanamaz. Risk: pas (başa baş için güven %87,7 gerekir). Pas: 1,14 oran %71,4 güvenle başa baş %87,7'nin altında kalıyor; iki ayak da Nesine'de yok.",
+   "odd": "1,14",
    "puan": {
-    "sef": [
-     6.5,
-     "İki ev sahibi de evinde uzun süredir yenilmiyor; iki maçlık kuponların en sağlamı, ama oranı düşük ve Nesine'de yok.",
-     "ajan"
-    ],
-    "arastirmaci": [
-     3.0,
-     "W. Bromwich'te 8 eksik ve etkisi belirsiz, ÇŞ 1-X dış oran, haber yok.",
-     "ajan"
-    ],
     "analizci": [
      6.5,
      "Günün en güvenli ikilisi (%85 ve %84), görüşler uyumlu; yine de 1,14 oran riski tam karşılamıyor.",
+     "ajan"
+    ],
+    "arastirmaci": [
+     3,
+     "W. Bromwich'te 8 eksik ve etkisi belirsiz, ÇŞ 1-X dış oran, haber yok.",
      "ajan"
     ],
     "risk": [
@@ -2143,47 +2146,196 @@
      "İki ÇŞ ayağı güçlü (%85 ve %84), 100 birimde yaklaşık 81 birim döner; ama ikisi de Nesine'de yok, dış oran riski ekliyor.",
      "ajan"
     ],
-    "veri": [
+    "sef": [
      6.5,
-     "Oran zaten dış piyasadan, Nesine bu seçime oran vermiyor.",
-     "hesap"
+     "İki ev sahibi de evinde uzun süredir yenilmiyor; iki maçlık kuponların en sağlamı, ama oranı düşük ve Nesine'de yok.",
+     "ajan"
     ],
     "skor": [
      5,
      "Karnede bu türden 7 seçim var, yorum için az.",
      "hesap"
+    ],
+    "veri": [
+     6.5,
+     "Oran zaten dış piyasadan, Nesine bu seçime oran vermiyor.",
+     "hesap"
     ]
-   }
+   },
+   "status": "pending",
+   "tur": "sonuc"
   },
   {
-   "tur": "sonuc",
-   "name": "Maç Sonucu Kuponu 2",
-   "odd": "1,24",
    "conf": 61.6,
-   "status": "pending",
-   "note": "Nesine'de olmayan seçim: Norwich City – Charlton (ÇŞ 1-X), Watford – Wolverhampton (ÇŞ X-2). Bu maçta yazan oran Avrupa ortalamasıdır, kupon bu haliyle Nesine'de oynanamaz. Risk: pas (başa baş için güven %80,6 gerekir). Pas: 1,24 oran %61,6 güvenle yetmiyor; 3414409 ayağında piyasa ile model arasında 12 puan fark var.",
+   "id": "d29k6",
    "items": [
     {
-     "id": "3414399",
+     "alt": [],
      "code": 3414399,
-     "m": "Norwich City – Charlton",
-     "l": "İngiltere Championship",
-     "t": "22:45",
-     "mbs": 1,
-     "p": "ÇŞ 1-X",
-     "o": "1,11",
-     "pm": 83.8,
-     "pl": 79.6,
-     "pf": null,
-     "px": null,
-     "xf": null,
-     "xo": "1,11",
      "dn": true,
+     "form": {
+      "a": {
+       "last": [
+        {
+         "d": "2026-12-26",
+         "ft": "2-1",
+         "ht": "1-1",
+         "opp": "Southampton (İ)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-19",
+         "ft": "1-1",
+         "ht": "1-1",
+         "opp": "Millwall (D)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-12",
+         "ft": "1-1",
+         "ht": "1-0",
+         "opp": "Swansea City (İ)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-08",
+         "ft": "0-2",
+         "ht": "0-0",
+         "opp": "Wrexham (D)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-05",
+         "ft": "2-1",
+         "ht": "1-1",
+         "opp": "Birmingham (İ)",
+         "r": "G"
+        }
+       ],
+       "side": "maç",
+       "team": "Charlton"
+      },
+      "h": {
+       "last": [
+        {
+         "d": "2026-12-26",
+         "ft": "1-1",
+         "ht": "1-1",
+         "opp": "West Ham (D)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-19",
+         "ft": "3-1",
+         "ht": "1-1",
+         "opp": "Wolverhampton (İ)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-13",
+         "ft": "2-2",
+         "ht": "1-2",
+         "opp": "Lincoln City (D)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-08",
+         "ft": "2-2",
+         "ht": "1-0",
+         "opp": "Blackburn Rovers (D)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-05",
+         "ft": "1-1",
+         "ht": "0-0",
+         "opp": "Wrexham (İ)",
+         "r": "B"
+        }
+       ],
+       "side": "maç",
+       "team": "Norwich City"
+      }
+     },
+     "ham": {
+      "aralarinda": [
+       "10-24 dep Charlton 3-1 ŞAM",
+       "03-21 dep Charlton 1-0 ŞAM",
+       "12-26 iç Charlton 1-0 ŞAM"
+      ],
+      "dep": [
+       "12-26 iç Southampton 2-1 ŞAM",
+       "12-19 dep Millwall 1-1 ŞAM",
+       "12-12 iç Swansea City 1-1 ŞAM",
+       "12-08 dep Wrexham 0-2 ŞAM",
+       "12-05 iç Birmingham 2-1 ŞAM",
+       "11-28 dep Blackburn Rovers 0-1 ŞAM",
+       "11-24 iç Lincoln City 4-0 ŞAM",
+       "11-21 dep Wolverhampton 1-2 ŞAM",
+       "11-07 iç Sheffield United 2-1 ŞAM",
+       "11-03 iç Bolton 0-1 ŞAM"
+      ],
+      "ev": [
+       "12-26 dep West Ham 1-1 ŞAM",
+       "12-19 iç Wolverhampton 3-1 ŞAM",
+       "12-13 dep Lincoln City 2-2 ŞAM",
+       "12-08 dep Blackburn Rovers 2-2 ŞAM",
+       "12-05 iç Wrexham 1-1 ŞAM",
+       "11-28 dep Preston 1-1 ŞAM",
+       "11-24 iç Queens Park Rangers 1-1 ŞAM",
+       "11-21 iç Cardiff City 2-1 ŞAM",
+       "11-07 dep Bristol City 5-0 ŞAM",
+       "11-03 dep Derby County 4-0 ŞAM"
+      ],
+      "tablo": {
+       "a": {
+        "d": 7,
+        "ga": 32,
+        "gf": 24,
+        "l": 9,
+        "p": 23,
+        "pt": 28,
+        "r": 17,
+        "w": 7
+       },
+       "h": {
+        "d": 6,
+        "ga": 34,
+        "gf": 45,
+        "l": 8,
+        "p": 23,
+        "pt": 33,
+        "r": 11,
+        "w": 9
+       },
+       "lig": "Şampiyona 26/27",
+       "n": 24
+      }
+     },
+     "id": "3414399",
+     "l": "İngiltere Championship",
+     "m": "Norwich City – Charlton",
+     "mbs": 1,
+     "o": "1,11",
+     "p": "ÇŞ 1-X",
+     "pf": null,
+     "pl": 79.6,
+     "pm": 83.8,
      "pr": 81,
-     "vt": 77.9,
+     "px": 83.7,
      "res": "pending",
      "score": "",
-     "alt": [],
+     "src": [
+      "Nesine bülteni (29 Ara 00.40)",
+      "iddaa·lab modeli (29 Ara 00.40)",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner: BSD, bu sezonun maçları",
+      "Dış görüş: Avrupa piyasası",
+      "Kadro: otomatik kontrol edilmedi",
+      "BetExplorer dış piyasa (29 Ara 06.55): 2 şirket, pay ayıklandı; piyasa %83,7, ort. dış oran 1,14, adil oran 1,19"
+     ],
+     "t": "22:45",
+     "vt": 77.9,
      "why": [
       "Seçim: deplasman kazanmazsa tutar, aksi halde yatar.",
       "Piyasa: Nesine bu seçime oran vermiyor. Avrupa bahis şirketlerinin ortalama oranı 1,11 → pay ayıklanınca %83,8.",
@@ -2207,177 +2359,178 @@
       "Kadro: Norwich'te 5 sakat ve 1 cezalı, Charlton'da 7 sakat var.",
       "Eksik veri: güncel haber aranmadı. Oran 1,11 Nesine'de yok, dış oran."
      ],
+     "xf": "1,19",
+     "xo": "1,14"
+    },
+    {
+     "alt": [
+      "ÇŞ 1-2 1,07 (%76)"
+     ],
+     "code": 3414409,
+     "dn": true,
+     "form": {
+      "a": {
+       "last": [
+        {
+         "d": "2026-12-26",
+         "ft": "2-2",
+         "ht": "1-0",
+         "opp": "Swansea City (İ)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-19",
+         "ft": "1-3",
+         "ht": "1-1",
+         "opp": "Norwich City (D)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-12",
+         "ft": "1-1",
+         "ht": "0-0",
+         "opp": "Millwall (İ)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-08",
+         "ft": "1-0",
+         "ht": "0-0",
+         "opp": "Queens Park Rangers (D)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-05",
+         "ft": "4-1",
+         "ht": "2-0",
+         "opp": "Southampton (İ)",
+         "r": "G"
+        }
+       ],
+       "side": "maç",
+       "team": "Wolverhampton"
+      },
+      "h": {
+       "last": [
+        {
+         "d": "2026-12-26",
+         "ft": "4-4",
+         "ht": "1-3",
+         "opp": "Portsmouth (D)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-19",
+         "ft": "3-2",
+         "ht": "3-1",
+         "opp": "Bolton (İ)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-12",
+         "ft": "2-3",
+         "ht": "1-2",
+         "opp": "Queens Park Rangers (D)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-08",
+         "ft": "3-3",
+         "ht": "0-2",
+         "opp": "Birmingham (D)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-05",
+         "ft": "1-2",
+         "ht": "1-0",
+         "opp": "Millwall (İ)",
+         "r": "M"
+        }
+       ],
+       "side": "maç",
+       "team": "Watford"
+      }
+     },
+     "ham": {
+      "aralarinda": [
+       "10-24 dep Wolverhampton 0-1 ŞAM"
+      ],
+      "dep": [
+       "12-26 iç Swansea City 2-2 ŞAM",
+       "12-19 dep Norwich City 1-3 ŞAM",
+       "12-12 iç Millwall 1-1 ŞAM",
+       "12-08 dep Queens Park Rangers 1-0 ŞAM",
+       "12-05 iç Southampton 4-1 ŞAM",
+       "11-28 dep Lincoln City 0-0 ŞAM",
+       "11-24 iç Derby County 3-0 ŞAM",
+       "11-21 iç Charlton 2-1 ŞAM",
+       "11-07 dep Wrexham 1-1 ŞAM",
+       "11-04 dep Bristol City 2-1 ŞAM"
+      ],
+      "ev": [
+       "12-26 dep Portsmouth 4-4 ŞAM",
+       "12-19 iç Bolton 3-2 ŞAM",
+       "12-12 dep Queens Park Rangers 2-3 ŞAM",
+       "12-08 dep Birmingham 3-3 ŞAM",
+       "12-05 iç Millwall 1-2 ŞAM",
+       "11-28 dep Derby County 0-0 ŞAM",
+       "11-25 iç Blackburn Rovers 0-1 ŞAM",
+       "11-21 dep Sheffield United 0-4 ŞAM",
+       "11-07 iç Middlesbrough 0-0 ŞAM",
+       "11-03 iç Lincoln City 1-0 ŞAM"
+      ],
+      "tablo": {
+       "a": {
+        "d": 7,
+        "f": "Yükselme",
+        "ga": 26,
+        "gf": 40,
+        "l": 4,
+        "p": 23,
+        "pt": 43,
+        "r": 2,
+        "w": 12
+       },
+       "h": {
+        "d": 6,
+        "ga": 42,
+        "gf": 26,
+        "l": 12,
+        "p": 23,
+        "pt": 21,
+        "r": 20,
+        "w": 5
+       },
+       "lig": "Şampiyona 26/27",
+       "n": 24
+      }
+     },
+     "id": "3414409",
+     "l": "İngiltere Championship",
+     "m": "Watford – Wolverhampton",
+     "mbs": 1,
+     "o": "1,12",
+     "p": "ÇŞ X-2",
+     "pf": null,
+     "pl": 70.8,
+     "pm": 82.5,
+     "pr": 76,
+     "px": 82.5,
+     "res": "pending",
+     "score": "",
      "src": [
       "Nesine bülteni (29 Ara 00.40)",
       "iddaa·lab modeli (29 Ara 00.40)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner: BSD, bu sezonun maçları",
+      "Dış görüş: Football Analytics",
       "Dış görüş: Avrupa piyasası",
-      "Kadro: otomatik kontrol edilmedi"
+      "Kadro: otomatik kontrol edilmedi",
+      "BetExplorer dış piyasa (29 Ara 06.55): 2 şirket, pay ayıklandı; piyasa %82,5, ort. dış oran 1,14, adil oran 1,21"
      ],
-     "form": {
-      "h": {
-       "team": "Norwich City",
-       "side": "maç",
-       "last": [
-        {
-         "r": "B",
-         "d": "2026-12-26",
-         "opp": "West Ham (D)",
-         "ft": "1-1",
-         "ht": "1-1"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-19",
-         "opp": "Wolverhampton (İ)",
-         "ft": "3-1",
-         "ht": "1-1"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-13",
-         "opp": "Lincoln City (D)",
-         "ft": "2-2",
-         "ht": "1-2"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-08",
-         "opp": "Blackburn Rovers (D)",
-         "ft": "2-2",
-         "ht": "1-0"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-05",
-         "opp": "Wrexham (İ)",
-         "ft": "1-1",
-         "ht": "0-0"
-        }
-       ]
-      },
-      "a": {
-       "team": "Charlton",
-       "side": "maç",
-       "last": [
-        {
-         "r": "G",
-         "d": "2026-12-26",
-         "opp": "Southampton (İ)",
-         "ft": "2-1",
-         "ht": "1-1"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-19",
-         "opp": "Millwall (D)",
-         "ft": "1-1",
-         "ht": "1-1"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-12",
-         "opp": "Swansea City (İ)",
-         "ft": "1-1",
-         "ht": "1-0"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-08",
-         "opp": "Wrexham (D)",
-         "ft": "0-2",
-         "ht": "0-0"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-05",
-         "opp": "Birmingham (İ)",
-         "ft": "2-1",
-         "ht": "1-1"
-        }
-       ]
-      }
-     },
-     "ham": {
-      "ev": [
-       "12-26 dep West Ham 1-1 ŞAM",
-       "12-19 iç Wolverhampton 3-1 ŞAM",
-       "12-13 dep Lincoln City 2-2 ŞAM",
-       "12-08 dep Blackburn Rovers 2-2 ŞAM",
-       "12-05 iç Wrexham 1-1 ŞAM",
-       "11-28 dep Preston 1-1 ŞAM",
-       "11-24 iç Queens Park Rangers 1-1 ŞAM",
-       "11-21 iç Cardiff City 2-1 ŞAM",
-       "11-07 dep Bristol City 5-0 ŞAM",
-       "11-03 dep Derby County 4-0 ŞAM"
-      ],
-      "dep": [
-       "12-26 iç Southampton 2-1 ŞAM",
-       "12-19 dep Millwall 1-1 ŞAM",
-       "12-12 iç Swansea City 1-1 ŞAM",
-       "12-08 dep Wrexham 0-2 ŞAM",
-       "12-05 iç Birmingham 2-1 ŞAM",
-       "11-28 dep Blackburn Rovers 0-1 ŞAM",
-       "11-24 iç Lincoln City 4-0 ŞAM",
-       "11-21 dep Wolverhampton 1-2 ŞAM",
-       "11-07 iç Sheffield United 2-1 ŞAM",
-       "11-03 iç Bolton 0-1 ŞAM"
-      ],
-      "aralarinda": [
-       "10-24 dep Charlton 3-1 ŞAM",
-       "03-21 dep Charlton 1-0 ŞAM",
-       "12-26 iç Charlton 1-0 ŞAM"
-      ],
-      "tablo": {
-       "lig": "Şampiyona 26/27",
-       "n": 24,
-       "h": {
-        "r": 11,
-        "p": 23,
-        "w": 9,
-        "d": 6,
-        "l": 8,
-        "gf": 45,
-        "ga": 34,
-        "pt": 33
-       },
-       "a": {
-        "r": 17,
-        "p": 23,
-        "w": 7,
-        "d": 7,
-        "l": 9,
-        "gf": 24,
-        "ga": 32,
-        "pt": 28
-       }
-      }
-     }
-    },
-    {
-     "id": "3414409",
-     "code": 3414409,
-     "m": "Watford – Wolverhampton",
-     "l": "İngiltere Championship",
      "t": "22:45",
-     "mbs": 1,
-     "p": "ÇŞ X-2",
-     "o": "1,12",
-     "pm": 82.5,
-     "pl": 70.8,
-     "pf": null,
-     "px": null,
-     "xf": null,
-     "xo": "1,12",
-     "dn": true,
-     "pr": 76,
      "vt": 80.8,
-     "res": "pending",
-     "score": "",
-     "alt": [
-      "ÇŞ 1-2 1,07 (%76)"
-     ],
      "why": [
       "Seçim: ev sahibi kazanmazsa tutar, aksi halde yatar.",
       "Piyasa: Nesine bu seçime oran vermiyor. Avrupa bahis şirketlerinin ortalama oranı 1,12 → pay ayıklanınca %82,5.",
@@ -2400,220 +2553,220 @@
       "Kadro: Watford'da 6, Wolves'ta 5 sakat (Raúl Jiménez dahil).",
       "Eksik veri: güncel haber aranmadı. Oran 1,12 Nesine'de yok, dış oran; ev galibiyeti oranı 5,35'ten 4,65'e indi."
      ],
-     "src": [
-      "Nesine bülteni (29 Ara 00.40)",
-      "iddaa·lab modeli (29 Ara 00.40)",
-      "iddaa.com takım geçmişi (son 20 maç)",
-      "Korner: BSD, bu sezonun maçları",
-      "Dış görüş: Football Analytics",
-      "Dış görüş: Avrupa piyasası",
-      "Kadro: otomatik kontrol edilmedi"
-     ],
-     "form": {
-      "h": {
-       "team": "Watford",
-       "side": "maç",
-       "last": [
-        {
-         "r": "B",
-         "d": "2026-12-26",
-         "opp": "Portsmouth (D)",
-         "ft": "4-4",
-         "ht": "1-3"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-19",
-         "opp": "Bolton (İ)",
-         "ft": "3-2",
-         "ht": "3-1"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-12",
-         "opp": "Queens Park Rangers (D)",
-         "ft": "2-3",
-         "ht": "1-2"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-08",
-         "opp": "Birmingham (D)",
-         "ft": "3-3",
-         "ht": "0-2"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-05",
-         "opp": "Millwall (İ)",
-         "ft": "1-2",
-         "ht": "1-0"
-        }
-       ]
-      },
-      "a": {
-       "team": "Wolverhampton",
-       "side": "maç",
-       "last": [
-        {
-         "r": "B",
-         "d": "2026-12-26",
-         "opp": "Swansea City (İ)",
-         "ft": "2-2",
-         "ht": "1-0"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-19",
-         "opp": "Norwich City (D)",
-         "ft": "1-3",
-         "ht": "1-1"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-12",
-         "opp": "Millwall (İ)",
-         "ft": "1-1",
-         "ht": "0-0"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-08",
-         "opp": "Queens Park Rangers (D)",
-         "ft": "1-0",
-         "ht": "0-0"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-05",
-         "opp": "Southampton (İ)",
-         "ft": "4-1",
-         "ht": "2-0"
-        }
-       ]
-      }
-     },
-     "ham": {
-      "ev": [
-       "12-26 dep Portsmouth 4-4 ŞAM",
-       "12-19 iç Bolton 3-2 ŞAM",
-       "12-12 dep Queens Park Rangers 2-3 ŞAM",
-       "12-08 dep Birmingham 3-3 ŞAM",
-       "12-05 iç Millwall 1-2 ŞAM",
-       "11-28 dep Derby County 0-0 ŞAM",
-       "11-25 iç Blackburn Rovers 0-1 ŞAM",
-       "11-21 dep Sheffield United 0-4 ŞAM",
-       "11-07 iç Middlesbrough 0-0 ŞAM",
-       "11-03 iç Lincoln City 1-0 ŞAM"
-      ],
-      "dep": [
-       "12-26 iç Swansea City 2-2 ŞAM",
-       "12-19 dep Norwich City 1-3 ŞAM",
-       "12-12 iç Millwall 1-1 ŞAM",
-       "12-08 dep Queens Park Rangers 1-0 ŞAM",
-       "12-05 iç Southampton 4-1 ŞAM",
-       "11-28 dep Lincoln City 0-0 ŞAM",
-       "11-24 iç Derby County 3-0 ŞAM",
-       "11-21 iç Charlton 2-1 ŞAM",
-       "11-07 dep Wrexham 1-1 ŞAM",
-       "11-04 dep Bristol City 2-1 ŞAM"
-      ],
-      "aralarinda": [
-       "10-24 dep Wolverhampton 0-1 ŞAM"
-      ],
-      "tablo": {
-       "lig": "Şampiyona 26/27",
-       "n": 24,
-       "h": {
-        "r": 20,
-        "p": 23,
-        "w": 5,
-        "d": 6,
-        "l": 12,
-        "gf": 26,
-        "ga": 42,
-        "pt": 21
-       },
-       "a": {
-        "r": 2,
-        "p": 23,
-        "w": 12,
-        "d": 7,
-        "l": 4,
-        "gf": 40,
-        "ga": 26,
-        "pt": 43,
-        "f": "Yükselme"
-       }
-      }
-     }
+     "xf": "1,21",
+     "xo": "1,14"
     }
    ],
-   "id": "d29k6",
+   "name": "Maç Sonucu Kuponu 2",
+   "note": "Nesine'de olmayan seçim: Norwich City – Charlton (ÇŞ 1-X), Watford – Wolverhampton (ÇŞ X-2). Bu maçta yazan oran Avrupa ortalamasıdır, kupon bu haliyle Nesine'de oynanamaz. Risk: pas (başa baş için güven %80,6 gerekir). Pas: 1,24 oran %61,6 güvenle yetmiyor; 3414409 ayağında piyasa ile model arasında 12 puan fark var.",
+   "odd": "1,24",
    "puan": {
-    "sef": [
-     5.0,
-     "Norwich ayağı düzgün, Watford–Wolves'ta model piyasadan 12 puan geride.",
-     "ajan"
-    ],
-    "arastirmaci": [
-     4.0,
-     "Charlton'da 7 eksik ve Norwich tarafına kayıyor, ama ÇŞ dış oran ve haber aranmadı.",
-     "ajan"
-    ],
     "analizci": [
-     5.0,
+     5,
      "Norwich ayağı formla destekli, Watford-Wolves'ta piyasa ile model 12 puan ayrışıyor.",
      "ajan"
     ],
+    "arastirmaci": [
+     4,
+     "Charlton'da 7 eksik ve Norwich tarafına kayıyor, ama ÇŞ dış oran ve haber aranmadı.",
+     "ajan"
+    ],
     "risk": [
-     3.0,
+     3,
      "100 birimde yaklaşık 76 birim döner; 3414399 ayağı dış oran, 3414409'da piyasa ile model arasında 12 puan fark var.",
      "ajan"
     ],
-    "veri": [
-     6.5,
-     "Oran zaten dış piyasadan, Nesine bu seçime oran vermiyor.",
-     "hesap"
+    "sef": [
+     5,
+     "Norwich ayağı düzgün, Watford–Wolves'ta model piyasadan 12 puan geride.",
+     "ajan"
     ],
     "skor": [
      5,
      "Karnede bu türden 7 seçim var, yorum için az.",
      "hesap"
+    ],
+    "veri": [
+     6.5,
+     "Oran zaten dış piyasadan, Nesine bu seçime oran vermiyor.",
+     "hesap"
     ]
-   }
+   },
+   "status": "pending",
+   "tur": "sonuc"
   },
   {
-   "tur": "tek",
-   "name": "Günün Tek Maçı",
-   "odd": "1,10",
-   "conf": 76.0,
-   "status": "pending",
-   "note": "Risk: pas (başa baş için güven %90,9 gerekir). Pas (ozet) ama en iyi aday: %76 tutma ihtimali ve 1,10 oran başa baş %90,9'a yetmiyor; ille oynanacaksa bu, en çok kasanın %0,5'i.",
+   "conf": 76,
+   "id": "d29t1",
    "items": [
     {
-     "id": "3414405",
-     "code": 3414405,
-     "m": "Birmingham – Cardiff City",
-     "l": "İngiltere Championship",
-     "t": "23:00",
-     "mbs": 1,
-     "p": "ÇŞ 1-2",
-     "o": "1,10",
-     "pm": 76.5,
-     "pl": 77.1,
-     "pf": null,
-     "px": null,
-     "xf": null,
-     "xo": "1,21",
-     "dn": false,
-     "pr": 76,
-     "vt": 78.8,
-     "res": "pending",
-     "score": "",
      "alt": [
       "ÇŞ 1-X 1,11 (%74)"
      ],
+     "code": 3414405,
+     "dn": false,
+     "form": {
+      "a": {
+       "last": [
+        {
+         "d": "2026-12-26",
+         "ft": "0-1",
+         "ht": "0-1",
+         "opp": "Millwall (İ)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-19",
+         "ft": "4-1",
+         "ht": "1-1",
+         "opp": "Bristol City (D)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-12",
+         "ft": "4-1",
+         "ht": "0-0",
+         "opp": "Southampton (İ)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-08",
+         "ft": "1-1",
+         "ht": "0-1",
+         "opp": "West Bromwich (D)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-05",
+         "ft": "3-2",
+         "ht": "3-0",
+         "opp": "Lincoln City (İ)",
+         "r": "G"
+        }
+       ],
+       "side": "maç",
+       "team": "Cardiff City"
+      },
+      "h": {
+       "last": [
+        {
+         "d": "2026-12-26",
+         "ft": "2-0",
+         "ht": "1-0",
+         "opp": "Blackburn Rovers (D)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-19",
+         "ft": "0-2",
+         "ht": "0-1",
+         "opp": "West Ham (İ)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-12",
+         "ft": "1-0",
+         "ht": "0-0",
+         "opp": "Portsmouth (D)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-08",
+         "ft": "3-3",
+         "ht": "2-0",
+         "opp": "Watford (İ)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-05",
+         "ft": "1-2",
+         "ht": "1-1",
+         "opp": "Charlton (D)",
+         "r": "M"
+        }
+       ],
+       "side": "maç",
+       "team": "Birmingham"
+      }
+     },
+     "ham": {
+      "aralarinda": [
+       "10-24 dep Cardiff City 0-1 ŞAM"
+      ],
+      "dep": [
+       "12-26 iç Millwall 0-1 ŞAM",
+       "12-19 dep Bristol City 4-1 ŞAM",
+       "12-12 iç Southampton 4-1 ŞAM",
+       "12-08 dep West Bromwich 1-1 ŞAM",
+       "12-05 iç Lincoln City 3-2 ŞAM",
+       "11-29 dep Swansea City 0-3 ŞAM",
+       "11-24 iç Preston 0-4 ŞAM",
+       "11-21 dep Norwich City 1-2 ŞAM",
+       "11-07 iç Burnley 5-4 ŞAM",
+       "11-04 iç West Ham 3-3 ŞAM"
+      ],
+      "ev": [
+       "12-26 dep Blackburn Rovers 2-0 ŞAM",
+       "12-19 iç West Ham 0-2 ŞAM",
+       "12-12 dep Portsmouth 1-0 ŞAM",
+       "12-08 iç Watford 3-3 ŞAM",
+       "12-05 dep Charlton 1-2 ŞAM",
+       "11-28 iç Bolton 2-4 ŞAM",
+       "11-25 dep Burnley 2-0 ŞAM",
+       "11-21 dep Stoke City 0-1 ŞAM",
+       "11-07 iç Swansea City 2-1 ŞAM",
+       "11-03 iç Millwall 3-0 ŞAM"
+      ],
+      "tablo": {
+       "a": {
+        "d": 7,
+        "ga": 42,
+        "gf": 40,
+        "l": 9,
+        "p": 23,
+        "pt": 28,
+        "r": 16,
+        "w": 7
+       },
+       "h": {
+        "d": 6,
+        "f": "Eleme Playoffları",
+        "ga": 26,
+        "gf": 39,
+        "l": 6,
+        "p": 23,
+        "pt": 39,
+        "r": 5,
+        "w": 11
+       },
+       "lig": "Şampiyona 26/27",
+       "n": 24
+      }
+     },
+     "id": "3414405",
+     "l": "İngiltere Championship",
+     "m": "Birmingham – Cardiff City",
+     "mbs": 1,
+     "o": "1,10",
+     "p": "ÇŞ 1-2",
+     "pf": null,
+     "pl": 77.1,
+     "pm": 76.5,
+     "pr": 76,
+     "px": 77.4,
+     "res": "pending",
+     "score": "",
+     "src": [
+      "Nesine bülteni (29 Ara 00.40)",
+      "iddaa·lab modeli (29 Ara 00.40)",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner: BSD, bu sezonun maçları",
+      "Dış görüş: Avrupa piyasası",
+      "Kadro: otomatik kontrol edilmedi",
+      "BetExplorer dış piyasa (29 Ara 06.55): 2 şirket, pay ayıklandı; piyasa %77,4, ort. dış oran 1,22, adil oran 1,29"
+     ],
+     "t": "23:00",
+     "vt": 78.8,
      "why": [
       "Seçim: maç berabere bitmezse tutar, aksi halde yatar.",
       "Piyasa: Nesine oranı 1,10 → pay ayıklanınca %76,5.",
@@ -2637,169 +2790,22 @@
       "Kadro: Birmingham'da 2, Cardiff'te 4 sakat oyuncu var.",
       "Eksik veri: güncel haber aranmadı. Başa baş %90,9, güvenin belirgin üstünde."
      ],
-     "src": [
-      "Nesine bülteni (29 Ara 00.40)",
-      "iddaa·lab modeli (29 Ara 00.40)",
-      "iddaa.com takım geçmişi (son 20 maç)",
-      "Korner: BSD, bu sezonun maçları",
-      "Dış görüş: Avrupa piyasası",
-      "Kadro: otomatik kontrol edilmedi"
-     ],
-     "form": {
-      "h": {
-       "team": "Birmingham",
-       "side": "maç",
-       "last": [
-        {
-         "r": "G",
-         "d": "2026-12-26",
-         "opp": "Blackburn Rovers (D)",
-         "ft": "2-0",
-         "ht": "1-0"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-19",
-         "opp": "West Ham (İ)",
-         "ft": "0-2",
-         "ht": "0-1"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-12",
-         "opp": "Portsmouth (D)",
-         "ft": "1-0",
-         "ht": "0-0"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-08",
-         "opp": "Watford (İ)",
-         "ft": "3-3",
-         "ht": "2-0"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-05",
-         "opp": "Charlton (D)",
-         "ft": "1-2",
-         "ht": "1-1"
-        }
-       ]
-      },
-      "a": {
-       "team": "Cardiff City",
-       "side": "maç",
-       "last": [
-        {
-         "r": "M",
-         "d": "2026-12-26",
-         "opp": "Millwall (İ)",
-         "ft": "0-1",
-         "ht": "0-1"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-19",
-         "opp": "Bristol City (D)",
-         "ft": "4-1",
-         "ht": "1-1"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-12",
-         "opp": "Southampton (İ)",
-         "ft": "4-1",
-         "ht": "0-0"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-08",
-         "opp": "West Bromwich (D)",
-         "ft": "1-1",
-         "ht": "0-1"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-05",
-         "opp": "Lincoln City (İ)",
-         "ft": "3-2",
-         "ht": "3-0"
-        }
-       ]
-      }
-     },
-     "ham": {
-      "ev": [
-       "12-26 dep Blackburn Rovers 2-0 ŞAM",
-       "12-19 iç West Ham 0-2 ŞAM",
-       "12-12 dep Portsmouth 1-0 ŞAM",
-       "12-08 iç Watford 3-3 ŞAM",
-       "12-05 dep Charlton 1-2 ŞAM",
-       "11-28 iç Bolton 2-4 ŞAM",
-       "11-25 dep Burnley 2-0 ŞAM",
-       "11-21 dep Stoke City 0-1 ŞAM",
-       "11-07 iç Swansea City 2-1 ŞAM",
-       "11-03 iç Millwall 3-0 ŞAM"
-      ],
-      "dep": [
-       "12-26 iç Millwall 0-1 ŞAM",
-       "12-19 dep Bristol City 4-1 ŞAM",
-       "12-12 iç Southampton 4-1 ŞAM",
-       "12-08 dep West Bromwich 1-1 ŞAM",
-       "12-05 iç Lincoln City 3-2 ŞAM",
-       "11-29 dep Swansea City 0-3 ŞAM",
-       "11-24 iç Preston 0-4 ŞAM",
-       "11-21 dep Norwich City 1-2 ŞAM",
-       "11-07 iç Burnley 5-4 ŞAM",
-       "11-04 iç West Ham 3-3 ŞAM"
-      ],
-      "aralarinda": [
-       "10-24 dep Cardiff City 0-1 ŞAM"
-      ],
-      "tablo": {
-       "lig": "Şampiyona 26/27",
-       "n": 24,
-       "h": {
-        "r": 5,
-        "p": 23,
-        "w": 11,
-        "d": 6,
-        "l": 6,
-        "gf": 39,
-        "ga": 26,
-        "pt": 39,
-        "f": "Eleme Playoffları"
-       },
-       "a": {
-        "r": 16,
-        "p": 23,
-        "w": 7,
-        "d": 7,
-        "l": 9,
-        "gf": 40,
-        "ga": 42,
-        "pt": 28
-       }
-      }
-     }
+     "xf": "1,29",
+     "xo": "1,22"
     }
    ],
-   "id": "d29t1",
+   "name": "Günün Tek Maçı",
+   "note": "Risk: pas (başa baş için güven %90,9 gerekir). Pas (ozet) ama en iyi aday: %76 tutma ihtimali ve 1,10 oran başa baş %90,9'a yetmiyor; ille oynanacaksa bu, en çok kasanın %0,5'i.",
+   "odd": "1,10",
    "puan": {
-    "sef": [
-     6.5,
-     "Tek maç, üç görüş aynı yerde ve Nesine'de oynanabiliyor; tek düşmanı beraberlik.",
-     "ajan"
-    ],
-    "arastirmaci": [
-     5.0,
-     "Cardiff'ta 2 savunmacı eksik, haber aranmadı, ÇŞ 1-2 dış oran.",
-     "ajan"
-    ],
     "analizci": [
      5.5,
      "Üç görüş %76'da birleşiyor, fakat 1,10 oran için başa baş %90,9 ve beraberlik riski var.",
+     "ajan"
+    ],
+    "arastirmaci": [
+     5,
+     "Cardiff'ta 2 savunmacı eksik, haber aranmadı, ÇŞ 1-2 dış oran.",
      "ajan"
     ],
     "risk": [
@@ -2807,53 +2813,206 @@
      "Piyasa, model ve geçmiş aynı yerde, dış oran yok ve 100 birimde yaklaşık 84 birimle en yüksek döndürme; yine de oran başa baş için yetmiyor.",
      "ajan"
     ],
-    "veri": [
-     2.9,
-     "1 seçimin 1 tanesinde dış oranla karşılaştırdım, Nesine ortalama %9 az veriyor.",
-     "hesap"
+    "sef": [
+     6.5,
+     "Tek maç, üç görüş aynı yerde ve Nesine'de oynanabiliyor; tek düşmanı beraberlik.",
+     "ajan"
     ],
     "skor": [
      5,
      "Karnede bu türden 7 seçim var, yorum için az.",
      "hesap"
+    ],
+    "veri": [
+     2.9,
+     "1 seçimin 1 tanesinde dış oranla karşılaştırdım, Nesine ortalama %9 az veriyor.",
+     "hesap"
     ]
-   }
+   },
+   "status": "pending",
+   "tur": "tek"
   },
   {
-   "id": "d29g1",
-   "tur": "genel",
-   "name": "Genel Kupon",
-   "odd": "8,04",
    "conf": 5.6,
-   "status": "pending",
-   "note": "Sürpriz kupon: 3 maç, gol ve korner performansına göre; taraf seçimi yok, güven sınırı yok. Risk: pas (başa baş için güven %12,4 gerekir). Pas: 8,04 oran %5,6 güvenle karşılanmıyor; merdivene uygun değil, sürpriz kupon.",
+   "id": "d29g1",
    "items": [
     {
-     "id": "g3409915",
-     "code": 3409915,
-     "m": "Benfica – Sporting CP",
-     "l": "Portekiz Premier Lig",
-     "t": "23:45",
-     "mbs": 1,
-     "p": "3,5 Üst",
-     "o": "2,01",
-     "pm": 41.4,
-     "pl": 37.8,
-     "pf": null,
-     "px": null,
-     "xf": null,
-     "xo": null,
-     "dn": false,
-     "pr": 38,
-     "vt": 57.1,
-     "res": "pending",
-     "score": "",
      "alt": [
       "İY 1,5 Üst 1,93 (%41)",
       "Korner 10,5 Üst 2,02 (%35)",
       "İY Korner 4,5 Üst 1,67 (%45)",
       "Korner 9,5 Üst 1,60 (%46)"
      ],
+     "code": 3409915,
+     "dn": false,
+     "form": {
+      "a": {
+       "last": [
+        {
+         "d": "2026-12-22",
+         "ft": "3-1",
+         "ht": "0-1",
+         "opp": "Estoril Praia (İ)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-16",
+         "ft": "7-1",
+         "ht": "2-1",
+         "opp": "Atletico CP (İ)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-12",
+         "ft": "4-0",
+         "ht": "0-0",
+         "opp": "Gil Vicente (D)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-08",
+         "ft": "0-0",
+         "ht": "0-0",
+         "opp": "AS Roma (D)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-04",
+         "ft": "3-2",
+         "ht": "1-2",
+         "opp": "Maritimo (İ)",
+         "r": "G"
+        }
+       ],
+       "side": "maç",
+       "team": "Sporting CP"
+      },
+      "h": {
+       "last": [
+        {
+         "d": "2026-12-21",
+         "ft": "5-2",
+         "ht": "2-1",
+         "opp": "Rio Ave (D)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-17",
+         "ft": "3-1",
+         "ht": "0-1",
+         "opp": "CD Tondela (İ)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-14",
+         "ft": "3-2",
+         "ht": "1-0",
+         "opp": "Braga (İ)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-10",
+         "ft": "6-1",
+         "ht": "3-0",
+         "opp": "OFI Crete (İ)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-05",
+         "ft": "4-0",
+         "ht": "2-0",
+         "opp": "N. Madeira (D)",
+         "r": "G"
+        }
+       ],
+       "side": "maç",
+       "team": "Benfica"
+      }
+     },
+     "ham": {
+      "aralarinda": [
+       "04-19 dep Sporting Lizbon 2-1 LP",
+       "12-05 iç Sporting Lizbon 1-1 LP",
+       "07-31 dep Sporting Lizbon 1-0 SK",
+       "05-25 iç Sporting Lizbon 1-3 TDP",
+       "05-10 iç Sporting Lizbon 1-1 LP",
+       "01-11 dep Sporting Lizbon 1-1 LK"
+      ],
+      "dep": [
+       "12-22 iç Estoril Praia 3-1 LP",
+       "12-16 iç Atletico CP 7-1 TDP",
+       "12-12 dep Gil Vicente 4-0 LP",
+       "12-08 dep AS Roma 0-0 UŞL",
+       "12-04 iç Maritimo 3-2 LP",
+       "11-29 dep Porto 0-2 LP",
+       "11-25 iç Manchester United 2-2 UŞL",
+       "11-21 iç Uniao Serra 4-0 TDP",
+       "11-07 iç Moreirense FC 1-0 LP",
+       "11-03 dep Shakhtar Donetsk 1-0 UŞL"
+      ],
+      "ev": [
+       "12-21 dep Rio Ave 5-2 LP",
+       "12-17 iç CD Tondela 3-1 TDP",
+       "12-14 iç Braga 3-2 LP",
+       "12-10 iç OFI Crete 6-1 UAL",
+       "12-05 dep N. Madeira 4-0 LP",
+       "11-30 iç Famalicao 4-0 LP",
+       "11-26 dep FC Viktoria Plzen 0-4 UAL",
+       "11-22 dep SC Uniao Torreense 3-1 TDP",
+       "11-08 dep CF Estrela 3-2 LP",
+       "11-05 iç Lech Poznan 3-1 UAL"
+      ],
+      "tablo": {
+       "a": {
+        "d": 3,
+        "f": "Şampiyonlar Ligi Ön Elemeleri",
+        "ga": 16,
+        "gf": 34,
+        "l": 2,
+        "p": 15,
+        "pt": 33,
+        "r": 3,
+        "w": 10
+       },
+       "h": {
+        "d": 1,
+        "f": "Şampiyonlar Ligi",
+        "ga": 14,
+        "gf": 46,
+        "l": 1,
+        "p": 15,
+        "pt": 40,
+        "r": 2,
+        "w": 13
+       },
+       "lig": "Liga Portugal 26/27",
+       "n": 18
+      }
+     },
+     "id": "g3409915",
+     "k": "g3409915",
+     "l": "Portekiz Premier Lig",
+     "m": "Benfica – Sporting CP",
+     "mbs": 1,
+     "o": "2,01",
+     "p": "3,5 Üst",
+     "pf": null,
+     "pl": 37.8,
+     "pm": 41.4,
+     "pr": 38,
+     "px": null,
+     "res": "pending",
+     "score": "",
+     "src": [
+      "Nesine bülteni (29 Ara 00.40)",
+      "iddaa·lab modeli (29 Ara 00.40)",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner: BSD, bu sezonun maçları",
+      "Dış görüş: Football Analytics",
+      "Kadro: otomatik kontrol edilmedi"
+     ],
+     "t": "23:45",
+     "vt": 57.1,
      "why": [
       "Seçim: maçta en az 4 gol olursa tutar, aksi halde yatar.",
       "Piyasa: Nesine oranı 2,01 → pay ayıklanınca %41,4.",
@@ -2877,184 +3036,182 @@
       "Kadro: Benfica'da Durán ve Barreiro sakat; Sporting'de bildirilen eksik yok.",
       "Eksik veri: hücumcu ve kaleci verisi bulunamadı."
      ],
+     "xf": null,
+     "xo": null
+    },
+    {
+     "alt": [
+      "3,5 Üst 2,16 (%34)",
+      "Korner 10,5 Üst 1,65 (%47)"
+     ],
+     "code": 3414425,
+     "dn": false,
+     "form": {
+      "a": {
+       "last": [
+        {
+         "d": "2026-12-26",
+         "ft": "2-1",
+         "ht": "2-1",
+         "opp": "Newcastle United (D)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-19",
+         "ft": "2-1",
+         "ht": "1-0",
+         "opp": "Hull City (İ)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-15",
+         "ft": "5-0",
+         "ht": "2-0",
+         "opp": "Bradford (İ)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-12",
+         "ft": "3-3",
+         "ht": "0-1",
+         "opp": "Chelsea (İ)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-08",
+         "ft": "1-2",
+         "ht": "0-1",
+         "opp": "Barcelona (D)",
+         "r": "M"
+        }
+       ],
+       "side": "maç",
+       "team": "Man. City"
+      },
+      "h": {
+       "last": [
+        {
+         "d": "2026-12-26",
+         "ft": "0-2",
+         "ht": "0-1",
+         "opp": "Sunderland (İ)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-20",
+         "ft": "1-2",
+         "ht": "0-1",
+         "opp": "Nottingham Forest (D)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-17",
+         "ft": "4-0",
+         "ht": "1-0",
+         "opp": "Fleetwood (D)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-13",
+         "ft": "1-2",
+         "ht": "0-1",
+         "opp": "Brighton (D)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-06",
+         "ft": "2-2",
+         "ht": "1-1",
+         "opp": "Fulham (İ)",
+         "r": "B"
+        }
+       ],
+       "side": "maç",
+       "team": "Everton"
+      }
+     },
+     "ham": {
+      "aralarinda": [
+       "05-04 iç Manchester City 3-3 PL",
+       "10-18 dep Manchester City 0-2 PL",
+       "04-19 iç Manchester City 0-2 PL",
+       "12-26 dep Manchester City 1-1 PL"
+      ],
+      "dep": [
+       "12-26 dep Newcastle United 2-1 PL",
+       "12-19 iç Hull City 2-1 PL",
+       "12-15 iç Bradford 5-0 İLK",
+       "12-12 iç Chelsea 3-3 PL",
+       "12-08 dep Barcelona 1-2 UŞL",
+       "12-05 dep Brentford 1-1 PL",
+       "12-02 iç Leeds United 2-0 PL",
+       "11-29 dep Arsenal 2-2 PL",
+       "11-24 iç Napoli 2-2 UŞL",
+       "11-21 iç Fulham 1-1 PL"
+      ],
+      "ev": [
+       "12-26 iç Sunderland 0-2 PL",
+       "12-20 dep Nottingham Forest 1-2 PL",
+       "12-17 dep Fleetwood 4-0 İLK",
+       "12-13 dep Brighton 1-2 PL",
+       "12-06 iç Fulham 2-2 PL",
+       "12-02 dep Aston Villa 1-2 PL",
+       "11-29 iç Liverpool 1-1 PL",
+       "11-23 dep Brentford 0-4 PL",
+       "11-06 iç Coventry 3-1 PL",
+       "11-02 dep Newcastle United 1-0 PL"
+      ],
+      "tablo": {
+       "a": {
+        "d": 4,
+        "f": "Şampiyonlar Ligi",
+        "ga": 22,
+        "gf": 34,
+        "l": 3,
+        "p": 17,
+        "pt": 34,
+        "r": 2,
+        "w": 10
+       },
+       "h": {
+        "d": 6,
+        "ga": 25,
+        "gf": 18,
+        "l": 7,
+        "p": 17,
+        "pt": 18,
+        "r": 14,
+        "w": 4
+       },
+       "lig": "Premier Lig 26/27",
+       "n": 20
+      }
+     },
+     "id": "g3414425",
+     "k": "g3414425",
+     "l": "İngiltere Premier Lig",
+     "m": "Everton – Man. City",
+     "mbs": 1,
+     "o": "2,02",
+     "p": "İY 1,5 Üst",
+     "pf": null,
+     "pl": 36.6,
+     "pm": 41.1,
+     "pr": 38,
+     "px": null,
+     "res": "pending",
+     "score": "",
      "src": [
       "Nesine bülteni (29 Ara 00.40)",
       "iddaa·lab modeli (29 Ara 00.40)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner: BSD, bu sezonun maçları",
       "Dış görüş: Football Analytics",
+      "Dış görüş: Avrupa piyasası",
       "Kadro: otomatik kontrol edilmedi"
      ],
-     "form": {
-      "h": {
-       "team": "Benfica",
-       "side": "maç",
-       "last": [
-        {
-         "r": "G",
-         "d": "2026-12-21",
-         "opp": "Rio Ave (D)",
-         "ft": "5-2",
-         "ht": "2-1"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-17",
-         "opp": "CD Tondela (İ)",
-         "ft": "3-1",
-         "ht": "0-1"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-14",
-         "opp": "Braga (İ)",
-         "ft": "3-2",
-         "ht": "1-0"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-10",
-         "opp": "OFI Crete (İ)",
-         "ft": "6-1",
-         "ht": "3-0"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-05",
-         "opp": "N. Madeira (D)",
-         "ft": "4-0",
-         "ht": "2-0"
-        }
-       ]
-      },
-      "a": {
-       "team": "Sporting CP",
-       "side": "maç",
-       "last": [
-        {
-         "r": "G",
-         "d": "2026-12-22",
-         "opp": "Estoril Praia (İ)",
-         "ft": "3-1",
-         "ht": "0-1"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-16",
-         "opp": "Atletico CP (İ)",
-         "ft": "7-1",
-         "ht": "2-1"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-12",
-         "opp": "Gil Vicente (D)",
-         "ft": "4-0",
-         "ht": "0-0"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-08",
-         "opp": "AS Roma (D)",
-         "ft": "0-0",
-         "ht": "0-0"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-04",
-         "opp": "Maritimo (İ)",
-         "ft": "3-2",
-         "ht": "1-2"
-        }
-       ]
-      }
-     },
-     "k": "g3409915",
-     "ham": {
-      "ev": [
-       "12-21 dep Rio Ave 5-2 LP",
-       "12-17 iç CD Tondela 3-1 TDP",
-       "12-14 iç Braga 3-2 LP",
-       "12-10 iç OFI Crete 6-1 UAL",
-       "12-05 dep N. Madeira 4-0 LP",
-       "11-30 iç Famalicao 4-0 LP",
-       "11-26 dep FC Viktoria Plzen 0-4 UAL",
-       "11-22 dep SC Uniao Torreense 3-1 TDP",
-       "11-08 dep CF Estrela 3-2 LP",
-       "11-05 iç Lech Poznan 3-1 UAL"
-      ],
-      "dep": [
-       "12-22 iç Estoril Praia 3-1 LP",
-       "12-16 iç Atletico CP 7-1 TDP",
-       "12-12 dep Gil Vicente 4-0 LP",
-       "12-08 dep AS Roma 0-0 UŞL",
-       "12-04 iç Maritimo 3-2 LP",
-       "11-29 dep Porto 0-2 LP",
-       "11-25 iç Manchester United 2-2 UŞL",
-       "11-21 iç Uniao Serra 4-0 TDP",
-       "11-07 iç Moreirense FC 1-0 LP",
-       "11-03 dep Shakhtar Donetsk 1-0 UŞL"
-      ],
-      "aralarinda": [
-       "04-19 dep Sporting Lizbon 2-1 LP",
-       "12-05 iç Sporting Lizbon 1-1 LP",
-       "07-31 dep Sporting Lizbon 1-0 SK",
-       "05-25 iç Sporting Lizbon 1-3 TDP",
-       "05-10 iç Sporting Lizbon 1-1 LP",
-       "01-11 dep Sporting Lizbon 1-1 LK"
-      ],
-      "tablo": {
-       "lig": "Liga Portugal 26/27",
-       "n": 18,
-       "h": {
-        "r": 2,
-        "p": 15,
-        "w": 13,
-        "d": 1,
-        "l": 1,
-        "gf": 46,
-        "ga": 14,
-        "pt": 40,
-        "f": "Şampiyonlar Ligi"
-       },
-       "a": {
-        "r": 3,
-        "p": 15,
-        "w": 10,
-        "d": 3,
-        "l": 2,
-        "gf": 34,
-        "ga": 16,
-        "pt": 33,
-        "f": "Şampiyonlar Ligi Ön Elemeleri"
-       }
-      }
-     }
-    },
-    {
-     "id": "g3414425",
-     "code": 3414425,
-     "m": "Everton – Man. City",
-     "l": "İngiltere Premier Lig",
      "t": "23:15",
-     "mbs": 1,
-     "p": "İY 1,5 Üst",
-     "o": "2,02",
-     "pm": 41.1,
-     "pl": 36.6,
-     "pf": null,
-     "px": null,
-     "xf": null,
-     "xo": "2,29",
-     "dn": false,
-     "pr": 38,
-     "vt": 37.0,
-     "res": "pending",
-     "score": "",
-     "alt": [
-      "3,5 Üst 2,16 (%34)",
-      "Korner 10,5 Üst 1,65 (%47)"
-     ],
+     "vt": 37,
      "why": [
       "Seçim: ilk yarıda en az 2 gol olursa tutar, aksi halde yatar.",
       "Piyasa: Nesine oranı 2,02 → pay ayıklanınca %41,1.",
@@ -3079,178 +3236,10 @@
       "Kadro: Everton'da Nørgaard ve Grealish, City'de Kovačić sakat.",
       "Eksik veri: güncel haber ve hücumcu verisi bulunamadı."
      ],
-     "src": [
-      "Nesine bülteni (29 Ara 00.40)",
-      "iddaa·lab modeli (29 Ara 00.40)",
-      "iddaa.com takım geçmişi (son 20 maç)",
-      "Korner: BSD, bu sezonun maçları",
-      "Dış görüş: Football Analytics",
-      "Dış görüş: Avrupa piyasası",
-      "Kadro: otomatik kontrol edilmedi"
-     ],
-     "form": {
-      "h": {
-       "team": "Everton",
-       "side": "maç",
-       "last": [
-        {
-         "r": "M",
-         "d": "2026-12-26",
-         "opp": "Sunderland (İ)",
-         "ft": "0-2",
-         "ht": "0-1"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-20",
-         "opp": "Nottingham Forest (D)",
-         "ft": "1-2",
-         "ht": "0-1"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-17",
-         "opp": "Fleetwood (D)",
-         "ft": "4-0",
-         "ht": "1-0"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-13",
-         "opp": "Brighton (D)",
-         "ft": "1-2",
-         "ht": "0-1"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-06",
-         "opp": "Fulham (İ)",
-         "ft": "2-2",
-         "ht": "1-1"
-        }
-       ]
-      },
-      "a": {
-       "team": "Man. City",
-       "side": "maç",
-       "last": [
-        {
-         "r": "G",
-         "d": "2026-12-26",
-         "opp": "Newcastle United (D)",
-         "ft": "2-1",
-         "ht": "2-1"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-19",
-         "opp": "Hull City (İ)",
-         "ft": "2-1",
-         "ht": "1-0"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-15",
-         "opp": "Bradford (İ)",
-         "ft": "5-0",
-         "ht": "2-0"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-12",
-         "opp": "Chelsea (İ)",
-         "ft": "3-3",
-         "ht": "0-1"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-08",
-         "opp": "Barcelona (D)",
-         "ft": "1-2",
-         "ht": "0-1"
-        }
-       ]
-      }
-     },
-     "k": "g3414425",
-     "ham": {
-      "ev": [
-       "12-26 iç Sunderland 0-2 PL",
-       "12-20 dep Nottingham Forest 1-2 PL",
-       "12-17 dep Fleetwood 4-0 İLK",
-       "12-13 dep Brighton 1-2 PL",
-       "12-06 iç Fulham 2-2 PL",
-       "12-02 dep Aston Villa 1-2 PL",
-       "11-29 iç Liverpool 1-1 PL",
-       "11-23 dep Brentford 0-4 PL",
-       "11-06 iç Coventry 3-1 PL",
-       "11-02 dep Newcastle United 1-0 PL"
-      ],
-      "dep": [
-       "12-26 dep Newcastle United 2-1 PL",
-       "12-19 iç Hull City 2-1 PL",
-       "12-15 iç Bradford 5-0 İLK",
-       "12-12 iç Chelsea 3-3 PL",
-       "12-08 dep Barcelona 1-2 UŞL",
-       "12-05 dep Brentford 1-1 PL",
-       "12-02 iç Leeds United 2-0 PL",
-       "11-29 dep Arsenal 2-2 PL",
-       "11-24 iç Napoli 2-2 UŞL",
-       "11-21 iç Fulham 1-1 PL"
-      ],
-      "aralarinda": [
-       "05-04 iç Manchester City 3-3 PL",
-       "10-18 dep Manchester City 0-2 PL",
-       "04-19 iç Manchester City 0-2 PL",
-       "12-26 dep Manchester City 1-1 PL"
-      ],
-      "tablo": {
-       "lig": "Premier Lig 26/27",
-       "n": 20,
-       "h": {
-        "r": 14,
-        "p": 17,
-        "w": 4,
-        "d": 6,
-        "l": 7,
-        "gf": 18,
-        "ga": 25,
-        "pt": 18
-       },
-       "a": {
-        "r": 2,
-        "p": 17,
-        "w": 10,
-        "d": 4,
-        "l": 3,
-        "gf": 34,
-        "ga": 22,
-        "pt": 34,
-        "f": "Şampiyonlar Ligi"
-       }
-      }
-     }
+     "xf": null,
+     "xo": "2,29"
     },
     {
-     "id": "g3414403",
-     "code": 3414403,
-     "m": "Wrexham – Blackburn R.",
-     "l": "İngiltere Championship",
-     "t": "21:00",
-     "mbs": 1,
-     "p": "Korner 10,5 Üst",
-     "o": "1,98",
-     "pm": 40.7,
-     "pl": null,
-     "pf": null,
-     "px": null,
-     "xf": null,
-     "xo": null,
-     "dn": false,
-     "pr": 39,
-     "vt": null,
-     "res": "pending",
-     "score": "",
      "alt": [
       "İY Korner 4,5 Üst 1,65 (%48)",
       "Korner 9,5 Üst 1,58 (%50)",
@@ -3258,6 +3247,170 @@
       "2,5 Üst 1,80 (%42)",
       "KG Var 1,72 (%47)"
      ],
+     "code": 3414403,
+     "dn": false,
+     "form": {
+      "a": {
+       "last": [
+        {
+         "d": "2026-12-26",
+         "ft": "0-2",
+         "ht": "0-1",
+         "opp": "Birmingham (İ)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-19",
+         "ft": "2-3",
+         "ht": "1-1",
+         "opp": "Southampton (D)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-12",
+         "ft": "0-1",
+         "ht": "0-0",
+         "opp": "Derby County (İ)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-08",
+         "ft": "2-2",
+         "ht": "0-1",
+         "opp": "Norwich City (İ)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-05",
+         "ft": "1-3",
+         "ht": "0-3",
+         "opp": "Bolton (D)",
+         "r": "M"
+        }
+       ],
+       "side": "maç",
+       "team": "Blackburn R."
+      },
+      "h": {
+       "last": [
+        {
+         "d": "2026-12-26",
+         "ft": "2-1",
+         "ht": "2-0",
+         "opp": "Stoke City (D)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-19",
+         "ft": "2-1",
+         "ht": "0-0",
+         "opp": "Queens Park Rangers (İ)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-11",
+         "ft": "0-1",
+         "ht": "0-1",
+         "opp": "Bolton (D)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-08",
+         "ft": "2-0",
+         "ht": "0-0",
+         "opp": "Charlton (İ)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-05",
+         "ft": "1-1",
+         "ht": "0-0",
+         "opp": "Norwich City (D)",
+         "r": "B"
+        }
+       ],
+       "side": "maç",
+       "team": "Wrexham"
+      }
+     },
+     "ham": {
+      "aralarinda": [
+       "10-24 dep Blackburn Rovers 0-2 ŞAM",
+       "01-01 dep Blackburn Rovers 2-0 ŞAM",
+       "11-29 iç Blackburn Rovers 1-1 ŞAM"
+      ],
+      "dep": [
+       "12-26 iç Birmingham 0-2 ŞAM",
+       "12-19 dep Southampton 2-3 ŞAM",
+       "12-12 iç Derby County 0-1 ŞAM",
+       "12-08 iç Norwich City 2-2 ŞAM",
+       "12-05 dep Bolton 1-3 ŞAM",
+       "11-28 iç Charlton 1-0 ŞAM",
+       "11-25 dep Watford 1-0 ŞAM",
+       "11-22 dep Burnley 2-2 ŞAM",
+       "11-07 iç West Ham 2-1 ŞAM",
+       "11-03 iç Stoke City 1-2 ŞAM"
+      ],
+      "ev": [
+       "12-26 dep Stoke City 2-1 ŞAM",
+       "12-19 iç Queens Park Rangers 2-1 ŞAM",
+       "12-11 dep Bolton 0-1 ŞAM",
+       "12-08 iç Charlton 2-0 ŞAM",
+       "12-05 dep Norwich City 1-1 ŞAM",
+       "11-28 iç Portsmouth 1-0 ŞAM",
+       "11-24 dep Bristol City 1-1 ŞAM",
+       "11-21 dep Lincoln City 1-0 ŞAM",
+       "11-07 iç Wolverhampton 1-1 ŞAM",
+       "11-04 iç Middlesbrough 2-0 ŞAM"
+      ],
+      "tablo": {
+       "a": {
+        "d": 5,
+        "ga": 36,
+        "gf": 31,
+        "l": 10,
+        "p": 23,
+        "pt": 29,
+        "r": 15,
+        "w": 8
+       },
+       "h": {
+        "d": 8,
+        "ga": 25,
+        "gf": 28,
+        "l": 6,
+        "p": 23,
+        "pt": 35,
+        "r": 10,
+        "w": 9
+       },
+       "lig": "Şampiyona 26/27",
+       "n": 24
+      }
+     },
+     "id": "g3414403",
+     "k": "g3414403",
+     "l": "İngiltere Championship",
+     "m": "Wrexham – Blackburn R.",
+     "mbs": 1,
+     "o": "1,98",
+     "p": "Korner 10,5 Üst",
+     "pf": null,
+     "pl": null,
+     "pm": 40.7,
+     "pr": 39,
+     "px": null,
+     "res": "pending",
+     "score": "",
+     "src": [
+      "Nesine bülteni (29 Ara 00.40)",
+      "iddaa·lab modeli (29 Ara 00.40)",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner: BSD, bu sezonun maçları",
+      "Kadro: otomatik kontrol edilmedi"
+     ],
+     "t": "21:00",
+     "vt": null,
      "why": [
       "Seçim: maçta toplam en az 11 korner olursa tutar, aksi halde yatar.",
       "Piyasa: Nesine oranı 1,98 → pay ayıklanınca %40,7.",
@@ -3278,169 +3431,22 @@
       "Kadro: Wrexham'da 5 sakat, Blackburn'de 5 sakat ve 1 cezalı.",
       "Eksik veri: güncel haber bulunamadı; korner geçmişi yok, elde 3 maç var."
      ],
-     "src": [
-      "Nesine bülteni (29 Ara 00.40)",
-      "iddaa·lab modeli (29 Ara 00.40)",
-      "iddaa.com takım geçmişi (son 20 maç)",
-      "Korner: BSD, bu sezonun maçları",
-      "Kadro: otomatik kontrol edilmedi"
-     ],
-     "form": {
-      "h": {
-       "team": "Wrexham",
-       "side": "maç",
-       "last": [
-        {
-         "r": "G",
-         "d": "2026-12-26",
-         "opp": "Stoke City (D)",
-         "ft": "2-1",
-         "ht": "2-0"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-19",
-         "opp": "Queens Park Rangers (İ)",
-         "ft": "2-1",
-         "ht": "0-0"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-11",
-         "opp": "Bolton (D)",
-         "ft": "0-1",
-         "ht": "0-1"
-        },
-        {
-         "r": "G",
-         "d": "2026-12-08",
-         "opp": "Charlton (İ)",
-         "ft": "2-0",
-         "ht": "0-0"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-05",
-         "opp": "Norwich City (D)",
-         "ft": "1-1",
-         "ht": "0-0"
-        }
-       ]
-      },
-      "a": {
-       "team": "Blackburn R.",
-       "side": "maç",
-       "last": [
-        {
-         "r": "M",
-         "d": "2026-12-26",
-         "opp": "Birmingham (İ)",
-         "ft": "0-2",
-         "ht": "0-1"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-19",
-         "opp": "Southampton (D)",
-         "ft": "2-3",
-         "ht": "1-1"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-12",
-         "opp": "Derby County (İ)",
-         "ft": "0-1",
-         "ht": "0-0"
-        },
-        {
-         "r": "B",
-         "d": "2026-12-08",
-         "opp": "Norwich City (İ)",
-         "ft": "2-2",
-         "ht": "0-1"
-        },
-        {
-         "r": "M",
-         "d": "2026-12-05",
-         "opp": "Bolton (D)",
-         "ft": "1-3",
-         "ht": "0-3"
-        }
-       ]
-      }
-     },
-     "k": "g3414403",
-     "ham": {
-      "ev": [
-       "12-26 dep Stoke City 2-1 ŞAM",
-       "12-19 iç Queens Park Rangers 2-1 ŞAM",
-       "12-11 dep Bolton 0-1 ŞAM",
-       "12-08 iç Charlton 2-0 ŞAM",
-       "12-05 dep Norwich City 1-1 ŞAM",
-       "11-28 iç Portsmouth 1-0 ŞAM",
-       "11-24 dep Bristol City 1-1 ŞAM",
-       "11-21 dep Lincoln City 1-0 ŞAM",
-       "11-07 iç Wolverhampton 1-1 ŞAM",
-       "11-04 iç Middlesbrough 2-0 ŞAM"
-      ],
-      "dep": [
-       "12-26 iç Birmingham 0-2 ŞAM",
-       "12-19 dep Southampton 2-3 ŞAM",
-       "12-12 iç Derby County 0-1 ŞAM",
-       "12-08 iç Norwich City 2-2 ŞAM",
-       "12-05 dep Bolton 1-3 ŞAM",
-       "11-28 iç Charlton 1-0 ŞAM",
-       "11-25 dep Watford 1-0 ŞAM",
-       "11-22 dep Burnley 2-2 ŞAM",
-       "11-07 iç West Ham 2-1 ŞAM",
-       "11-03 iç Stoke City 1-2 ŞAM"
-      ],
-      "aralarinda": [
-       "10-24 dep Blackburn Rovers 0-2 ŞAM",
-       "01-01 dep Blackburn Rovers 2-0 ŞAM",
-       "11-29 iç Blackburn Rovers 1-1 ŞAM"
-      ],
-      "tablo": {
-       "lig": "Şampiyona 26/27",
-       "n": 24,
-       "h": {
-        "r": 10,
-        "p": 23,
-        "w": 9,
-        "d": 8,
-        "l": 6,
-        "gf": 28,
-        "ga": 25,
-        "pt": 35
-       },
-       "a": {
-        "r": 15,
-        "p": 23,
-        "w": 8,
-        "d": 5,
-        "l": 10,
-        "gf": 31,
-        "ga": 36,
-        "pt": 29
-       }
-      }
-     }
+     "xf": null,
+     "xo": null
     }
    ],
+   "name": "Genel Kupon",
+   "note": "Sürpriz kupon: 3 maç, gol ve korner performansına göre; taraf seçimi yok, güven sınırı yok. Risk: pas (başa baş için güven %12,4 gerekir). Pas: 8,04 oran %5,6 güvenle karşılanmıyor; merdivene uygun değil, sürpriz kupon.",
+   "odd": "8,04",
    "puan": {
-    "sef": [
-     3.0,
-     "Üç ayak da yarının altında; korner ayağını sayılar değil, oran kuralı tutuyor.",
+    "analizci": [
+     3,
+     "Korner ayağının beklentisi çizginin altında ve 8,04 oran %5,6 ihtimali karşılamıyor.",
      "ajan"
     ],
     "arastirmaci": [
-     2.0,
+     2,
      "Üç maçta da hücumcu ve kaleci verisi bulunamadı, Everton–City ve Wrexham için haber yok, oran 8,04 ile tutma olasılığı çok düşük.",
-     "ajan"
-    ],
-    "analizci": [
-     3.0,
-     "Korner ayağının beklentisi çizginin altında ve 8,04 oran %5,6 ihtimali karşılamıyor.",
      "ajan"
     ],
     "risk": [
@@ -3448,17 +3454,24 @@
      "Oran 8,04 ile güven %5,6 ayrışıyor; 100 birimde yaklaşık 45 birim döner, merdivene uygun değil.",
      "ajan"
     ],
-    "veri": [
-     1,
-     "3 seçimin 1 tanesinde dış oranla karşılaştırdım, Nesine ortalama %12 az veriyor.",
-     "hesap"
+    "sef": [
+     3,
+     "Üç ayak da yarının altında; korner ayağını sayılar değil, oran kuralı tutuyor.",
+     "ajan"
     ],
     "skor": [
      6.3,
      "Bu tür seçimlerimiz 13/19 tuttu, beklediğimiz 12,8.",
      "hesap"
+    ],
+    "veri": [
+     1,
+     "3 seçimin 1 tanesinde dış oranla karşılaştırdım, Nesine ortalama %12 az veriyor.",
+     "hesap"
     ]
-   }
+   },
+   "status": "pending",
+   "tur": "genel"
   }
  ]
 }

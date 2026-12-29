@@ -11,96 +11,10 @@
    "id": "d25k1",
    "items": [
     {
-     "alt": [
-      "ÇŞ 1-2 1,10 (%72)",
-      "İY 0,5 Üst 1,12 (%70)"
-     ],
+     "alt": [],
      "code": 3407191,
-     "form": {
-      "a": {
-       "last": [
-        {
-         "d": "2026-12-13",
-         "ft": "0-2",
-         "ht": "0-2",
-         "opp": "AL Ittihad Kalba (D)",
-         "r": "M"
-        },
-        {
-         "d": "2026-12-09",
-         "ft": "2-1",
-         "ht": "1-0",
-         "opp": "FC Nasaf (İ)",
-         "r": "G"
-        },
-        {
-         "d": "2026-12-03",
-         "ft": "1-2",
-         "ht": "0-1",
-         "opp": "Al-Wasl FC (İ)",
-         "r": "M"
-        },
-        {
-         "d": "2026-11-25",
-         "ft": "2-1",
-         "ht": "0-0",
-         "opp": "Al Kuveyt SC (D)",
-         "r": "G"
-        },
-        {
-         "d": "2026-11-21",
-         "ft": "1-1",
-         "ht": "0-1",
-         "opp": "Dubai United (D)",
-         "r": "B"
-        }
-       ],
-       "side": "maç",
-       "team": "AL Wahda"
-      },
-      "h": {
-       "last": [
-        {
-         "d": "2026-12-12",
-         "ft": "3-1",
-         "ht": "2-0",
-         "opp": "FC Baniyas (D)",
-         "r": "G"
-        },
-        {
-         "d": "2026-12-08",
-         "ft": "0-4",
-         "ht": "0-1",
-         "opp": "Al Ahli Jeddah (D)",
-         "r": "M"
-        },
-        {
-         "d": "2026-12-04",
-         "ft": "1-0",
-         "ht": "1-0",
-         "opp": "Al-Nasr Dubai SC (D)",
-         "r": "G"
-        },
-        {
-         "d": "2026-11-29",
-         "ft": "1-2",
-         "ht": "1-1",
-         "opp": "AL Ain FC (D)",
-         "r": "M"
-        },
-        {
-         "d": "2026-11-24",
-         "ft": "1-5",
-         "ht": "0-2",
-         "opp": "Al-Qadisiyah (İ)",
-         "r": "M"
-        }
-       ],
-       "side": "maç",
-       "team": "Al Ahli Dubai"
-      }
-     },
      "id": "3407191",
+     "kisa": true,
      "l": "BAE - Arap Körfez Ligi",
      "m": "Al Ahli Dubai – AL Wahda",
      "mbs": 2,
@@ -113,121 +27,20 @@
      "px": null,
      "res": "won",
      "score": "İY 0-0, MS 1-2",
-     "src": [
-      "Nesine bülteni (25 Ara 05.21)",
-      "iddaa·lab: bu maç yok",
-      "iddaa.com takım geçmişi (son 20 maç)",
-      "Korner ve kart: arşivde yeterli maç yok",
-      "Dış piyasa ve kadro: kontrol edilmedi",
-      "BetExplorer dış piyasa (25 Ara 06.55): maç sayfası var ama henüz hiçbir şirket oran açmamış; dış oran ve Poisson tahmini yapılamadı"
-     ],
+     "src": [],
      "t": "18:35",
      "why": [
       "Seçim: Al Ahli Dubai en fazla 2 gol atarsa tutar, aksi halde yatar.",
-      "Piyasa: Nesine oranı 1,08 → pay ayıklanınca %74,2.",
-      "Model: iddaa·lab bu maçı kapsamıyor, ikinci görüş yok.",
-      "Al Ahli Dubai son 5 maç: FC Baniyas 3-1 (D) · Al Ahli Jeddah 0-4 (D) · Al-Nasr Dubai SC 1-0 (D) · AL Ain FC 1-2 (D) · Al-Qadisiyah 1-5 (İ) → maç başı 1,2 attı, 2,4 yedi; 2,5 üst 4/5, KG var 3/5.",
-      "AL Wahda son 5 maç: AL Ittihad Kalba 0-2 (D) · FC Nasaf 2-1 (İ) · Al-Wasl FC 1-2 (İ) · Al Kuveyt SC 2-1 (D) · Dubai United 1-1 (D) → maç başı 1,2 attı, 1,4 yedi; 2,5 üst 3/5, KG var 4/5.",
-      "Gol istatistiği: Al Ahli Dubai maç başı genelde 1,2 attı / 2,4 rakip (son 5), iç sahada 2,2 attı / 1,6 rakip (son 5); AL Wahda maç başı genelde 1,2 attı / 1,4 rakip (son 5), dış sahada 1,2 attı / 1,0 rakip (son 5).",
-      "Gol birleşik: beklenen toplam 3,0 (1,4 + 1,6) → 1,5 üst %81, 2,5 üst %59, 3,5 üst %36.",
-      "Aralarındaki son 4 maç istatistiği: Al Ahli Dubai 1-1 AL Wahda · AL Wahda 0-0 Al Ahli Dubai · AL Wahda 2-2 Al Ahli Dubai · Al Ahli Dubai 5-4 AL Wahda; 2,5 üst 2/4.",
-      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %82,1.",
-      "Risk: Seçimin yatma ihtimali %27.",
-      "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
       "Güven: %74,2 piyasa − 1 puan (model yok) → %73.",
-      "Yorum: Birleşik tabloda Al Ahli Dubai'nin beklentisi 1,4 gol; 3 gol atması geçmişe göre %18 civarı. Toplam beklenti 3,0 olduğu için maç üstü yerine ev sahibi 2,5 altı daha mantıklı.",
-      "Kadro: arandı, bu maça ait güncel haber bulunamadı."
+      "Yorum: Birleşik tabloda Al Ahli Dubai'nin beklentisi 1,4 gol; 3 gol atması geçmişe göre %18 civarı. Toplam beklenti 3,0 olduğu için maç üstü yerine ev sahibi 2,5 altı daha mantıklı."
      ],
      "xf": null
     },
     {
      "alt": [],
      "code": 3407118,
-     "form": {
-      "a": {
-       "last": [
-        {
-         "d": "2026-12-19",
-         "ft": "0-1",
-         "ht": "0-1",
-         "opp": "Persepolis (İ)",
-         "r": "M"
-        },
-        {
-         "d": "2026-12-14",
-         "ft": "2-1",
-         "ht": "0-1",
-         "opp": "SN Abadan  (D)",
-         "r": "G"
-        },
-        {
-         "d": "2026-12-09",
-         "ft": "0-0",
-         "ht": "0-0",
-         "opp": "Al-Muharraq SC (İ)",
-         "r": "B"
-        },
-        {
-         "d": "2026-12-04",
-         "ft": "1-1",
-         "ht": "0-1",
-         "opp": "Mes Shahr-e Babak (D)",
-         "r": "B"
-        },
-        {
-         "d": "2026-11-30",
-         "ft": "1-1",
-         "ht": "1-0",
-         "opp": "Fajr Sepasi FC (İ)",
-         "r": "B"
-        }
-       ],
-       "side": "maç",
-       "team": "GOL Gohar"
-      },
-      "h": {
-       "last": [
-        {
-         "d": "2026-12-18",
-         "ft": "1-1",
-         "ht": "0-0",
-         "opp": "Esteghlal K. (D)",
-         "r": "B"
-        },
-        {
-         "d": "2026-12-02",
-         "ft": "0-0",
-         "ht": "0-0",
-         "opp": "TS Tabriz (İ)",
-         "r": "B"
-        },
-        {
-         "d": "2026-11-27",
-         "ft": "0-0",
-         "ht": "0-0",
-         "opp": "Paykan Fc (D)",
-         "r": "B"
-        },
-        {
-         "d": "2026-11-21",
-         "ft": "2-2",
-         "ht": "2-2",
-         "opp": "Mobarake Sep (İ)",
-         "r": "B"
-        },
-        {
-         "d": "2026-11-06",
-         "ft": "1-1",
-         "ht": "0-0",
-         "opp": "Chador Malu Yazd (D)",
-         "r": "B"
-        }
-       ],
-       "side": "maç",
-       "team": "F. Khuzestan"
-      }
-     },
      "id": "3407118",
+     "kisa": true,
      "l": "İran Pro Ligi",
      "m": "F. Khuzestan – GOL Gohar",
      "mbs": 2,
@@ -240,30 +53,12 @@
      "px": null,
      "res": "won",
      "score": "İY 0-0, MS 0-0",
-     "src": [
-      "Nesine bülteni (25 Ara 05.21)",
-      "iddaa·lab: bu maç yok",
-      "iddaa.com takım geçmişi (son 20 maç)",
-      "Korner ve kart: arşivde yeterli maç yok",
-      "Dış piyasa ve kadro: kontrol edilmedi",
-      "BetExplorer dış piyasa (25 Ara 06.55): maç sayfası var ama henüz hiçbir şirket oran açmamış; dış oran ve Poisson tahmini yapılamadı"
-     ],
+     "src": [],
      "t": "16:30",
      "why": [
       "Seçim: deplasman kazanmazsa tutar, aksi halde yatar.",
-      "Piyasa: Nesine oranı 1,07 → pay ayıklanınca %76,0.",
-      "Model: iddaa·lab bu maçı kapsamıyor, ikinci görüş yok.",
-      "F. Khuzestan son 5 maç: Esteghlal K. 1-1 (D) · TS Tabriz 0-0 (İ) · Paykan Fc 0-0 (D) · Mobarake Sep 2-2 (İ) · Chador Malu Yazd 1-1 (D) → maç başı 0,8 attı, 0,8 yedi; 2,5 üst 1/5, KG var 3/5.",
-      "GOL Gohar son 5 maç: Persepolis 0-1 (İ) · SN Abadan  2-1 (D) · Al-Muharraq SC 0-0 (İ) · Mes Shahr-e Babak 1-1 (D) · Fajr Sepasi FC 1-1 (İ) → maç başı 0,8 attı, 0,8 yedi; 2,5 üst 1/5, KG var 3/5.",
-      "Gol istatistiği: F. Khuzestan maç başı genelde 0,8 attı / 0,8 rakip (son 5), iç sahada 1,0 attı / 0,6 rakip (son 5); GOL Gohar maç başı genelde 0,8 attı / 0,8 rakip (son 5), dış sahada 1,0 attı / 1,0 rakip (son 5).",
-      "Gol birleşik: beklenen toplam 1,7 (0,9 + 0,8) → 1,5 üst %51, 2,5 üst %24, 3,5 üst %9.",
-      "Aralarındaki son 4 maç istatistiği: F. Khuzestan 3-1 GOL Gohar · GOL Gohar 0-0 F. Khuzestan · F. Khuzestan 1-1 GOL Gohar · GOL Gohar 0-1 F. Khuzestan; 2,5 üst 1/4.",
-      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %69,8.",
-      "Risk: Seçimin yatma ihtimali %28.",
-      "Kadro ve sakatlık: otomatik sistem kontrol etmedi.",
       "Güven: %76,0 piyasa − 1 puan (model yok), geçmiş maç istatistiği daha düşük olduğu için aşağı çekildi → %72.",
-      "Yorum: Birleşik beklenti 1,7 gol (0,9 - 0,8), 2,5 üst yalnızca %24. F. Khuzestan son 5 maçta 5 beraberlik aldı; düşük skor beraberliği, yani 1-X'i destekliyor. Geçmiş istatistiği (%69,8) piyasanın altında, zayıf halka bu.",
-      "Kadro: kontrol edilmedi."
+      "Yorum: Birleşik beklenti 1,7 gol (0,9 - 0,8), 2,5 üst yalnızca %24. F. Khuzestan son 5 maçta 5 beraberlik aldı; düşük skor beraberliği, yani 1-X'i destekliyor. Geçmiş istatistiği (%69,8) piyasanın altında, zayıf halka bu."
      ],
      "xf": null
     }
@@ -278,13 +73,10 @@
    "id": "d25k6",
    "items": [
     {
-     "alt": [
-      "LA Lakers – Philadelphia: Hnd (5,5) 1: LA Lakers +5,5 1,27 (%62)",
-      "Golden State – Denver: MS 2 (Denver kazanır) 1,29 (%62)",
-      "Minnesota – Oklahoma: Hnd (-1,5) 1: Minnesota -1,5 1,32 (%60)"
-     ],
+     "alt": [],
      "code": 3407463,
      "id": "3407463",
+     "kisa": true,
      "l": "NBA",
      "m": "Minnesota – Oklahoma",
      "mbs": 1,
@@ -294,15 +86,10 @@
      "pr": 63,
      "res": "lost",
      "score": "İY 56-52, MS 107-114",
-     "src": [
-      "Nesine basket bülteni (25 Ara 05.21)",
-      "Sakatlık listesi: kontrol edilmedi"
-     ],
+     "src": [],
      "t": "04:00",
      "why": [
       "Seçim: MS 1 (Minnesota kazanır); uzatmalar dahil sonuca göre.",
-      "Piyasa: Nesine oranı 1,26 → pay ayıklanınca %63,4. 1,25 ve üstü tekli adayların en yükseği.",
-      "Risk: Yatma ihtimali %37; ikinci görüş ve sakatlık bilgisi yok.",
       "Güven: sadece piyasa → %63."
      ]
     }
