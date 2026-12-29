@@ -89,7 +89,8 @@
        "kod": 3416316,
        "res": "pending",
        "skor": null,
-       "m": "Aberdeen – Motherwell"
+       "m": "Aberdeen – Motherwell",
+       "x": 1.18
       },
       {
        "id": 211226,
@@ -109,7 +110,8 @@
        "kod": 3416314,
        "res": "pending",
        "skor": null,
-       "m": "Dundee Utd – Celtic"
+       "m": "Dundee Utd – Celtic",
+       "x": 1.15
       },
       {
        "id": 211228,
@@ -129,7 +131,8 @@
        "kod": 3416315,
        "res": "pending",
        "skor": null,
-       "m": "Kilmarnock – Falkirk"
+       "m": "Kilmarnock – Falkirk",
+       "x": 1.33
       },
       {
        "id": 211229,
@@ -149,7 +152,8 @@
        "kod": 3416313,
        "res": "pending",
        "skor": null,
-       "m": "Rangers – Dundee"
+       "m": "Rangers – Dundee",
+       "x": 1.21
       },
       {
        "id": 211230,
@@ -169,7 +173,8 @@
        "kod": 3416317,
        "res": "pending",
        "skor": null,
-       "m": "St. Johnstone – Hearts"
+       "m": "St. Johnstone – Hearts",
+       "x": 1.2
       },
       {
        "id": 214267,
@@ -404,10 +409,10 @@
       "n": 20,
       "pr": 0.4,
       "ort": 75.8,
-      "oran": 1.4,
+      "oran": 3.68,
       "nes": 3,
-      "dis": 0,
-      "bir": 17,
+      "dis": 5,
+      "bir": 12,
       "tutan": 0,
       "yatan": 0,
       "res": "pending"
@@ -416,10 +421,10 @@
       "n": 8,
       "pr": 14.0,
       "ort": 78.2,
-      "oran": 1,
+      "oran": 1.8,
       "nes": 0,
-      "dis": 0,
-      "bir": 8,
+      "dis": 3,
+      "bir": 5,
       "tutan": 0,
       "yatan": 0,
       "res": "pending"
@@ -924,7 +929,8 @@
        "kod": 3416314,
        "res": "pending",
        "skor": null,
-       "m": "Dundee Utd – Celtic"
+       "m": "Dundee Utd – Celtic",
+       "x": 1.16
       },
       {
        "id": 211228,
@@ -964,7 +970,8 @@
        "kod": 3416313,
        "res": "pending",
        "skor": null,
-       "m": "Rangers – Dundee"
+       "m": "Rangers – Dundee",
+       "x": 1.14
       },
       {
        "id": 211230,
@@ -1060,7 +1067,8 @@
        "o": null,
        "kod": null,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "x": 1.27
       },
       {
        "id": 210221,
@@ -1098,7 +1106,8 @@
        "o": null,
        "kod": null,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "x": 1.17
       },
       {
        "id": 210217,
@@ -1136,7 +1145,8 @@
        "o": null,
        "kod": null,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "x": 1.27
       },
       {
        "id": 210223,
@@ -1212,7 +1222,8 @@
        "o": null,
        "kod": null,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "x": 1.21
       },
       {
        "id": 210220,
@@ -1257,10 +1268,10 @@
       "n": 20,
       "pr": 0.6,
       "ort": 77.7,
-      "oran": 1.45,
+      "oran": 4.39,
       "nes": 3,
-      "dis": 0,
-      "bir": 17,
+      "dis": 6,
+      "bir": 11,
       "tutan": 0,
       "yatan": 0,
       "res": "pending"
@@ -1269,10 +1280,10 @@
       "n": 8,
       "pr": 16.6,
       "ort": 79.9,
-      "oran": 1.1,
+      "oran": 1.9,
       "nes": 1,
-      "dis": 0,
-      "bir": 7,
+      "dis": 3,
+      "bir": 4,
       "tutan": 0,
       "yatan": 0,
       "res": "pending"
@@ -1281,5 +1292,5 @@
    ]
   }
  ],
- "zaman": "2026-12-29T14:03+03:00"
+ "zaman": "2026-12-29T14:04+03:00"
 }

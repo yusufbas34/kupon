@@ -937,6 +937,34 @@
     "Kyle Kuzma",
     "Myles Turner"
    ]
+  },
+  {
+   "c": 3416614,
+   "t": "2026-12-30T06:00+03:00",
+   "h": "Sacramento",
+   "a": "Philadelphia",
+   "eh": [
+    "Leaky Black",
+    "Keegan Murray",
+    "Ben Simmons"
+   ],
+   "ea": [
+    "Ariel Hukporti"
+   ]
+  },
+  {
+   "c": 3416615,
+   "t": "2026-12-30T06:00+03:00",
+   "h": "Portland",
+   "a": "Brooklyn",
+   "eh": [
+    "Damian Lillard",
+    "Vit Krejci",
+    "Shaedon Sharpe"
+   ],
+   "ea": [
+    "Nolan Traore"
+   ]
   }
  ]
 }
