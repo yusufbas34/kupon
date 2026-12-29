@@ -38,7 +38,7 @@ jobs:
         env: {BSD_KEY: '${{ secrets.BSD_KEY }}', RSA_KEY: '${{ secrets.RSA_KEY }}'}
         continue-on-error: true
       - run: python3 engine/haftalik.py      # hafta başında kuponu kurar, sonra oran ve sonuç doldurur
-        env: {BSD_KEY: '${{ secrets.BSD_KEY }}', SPORTMONKS_TOKEN: '${{ secrets.SPORTMONKS_TOKEN }}'}
+        env: {BSD_KEY: '${{ secrets.BSD_KEY }}', SPORTMONKS_TOKEN: '${{ secrets.SPORTMONKS_TOKEN }}', ODDS_API_KEY: '${{ secrets.ODDS_API_KEY }}'}
         continue-on-error: true
       - if: always()
         run: |

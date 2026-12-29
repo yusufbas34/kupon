@@ -3,7 +3,7 @@
 Pazarı pazartesiye bağlayan gece bir kez kurulur, seçimler sonra değişmez; oranlar Nesine maçı açtıkça, sonuçlar maç bittikçe dolar.
 Yusuf'un kuralı (29.12.2026): 10 ve üstü korner ortalaması, 1,5 Üst ve İY gol yüzdesi %85 (az çıkarsa %80) üstü takımların maçları; rakip de hesaba girer, kupon başına en çok 20 maç.
 Yüzde: lig ortalamasına yarı yarıya çekilmiş son 20 maç gol beklentisi. 66 haftada (7.911 maç, 20 lig) her haftanın ilk 20 maçı: 1,5 Üst beklenen %83,4, gerçek %83,2; İY 0,5 Üst %77,4, %77,9."""
-import datetime as dt, json, math, os, sys, urllib.error
+import calendar, datetime as dt, json, math, os, sys, urllib.error, urllib.request
 import dis_gorus as dis, korner, kupon as K
 
 YOL = os.path.join(K.AUTO, "haftalik.json")
@@ -129,6 +129,38 @@ def dis_oranla(H, simdi, al=korner.al, SMM=()):
             if m: v = dis.sm_oran(m.get("odds") or [])[0].get("iy 0.5 Üst" if i["p"].startswith("İY") else "kor 8.5 Üst")
         if v and v > 1: i["x"] = round(v, 2)
 
+U_OA = "https://api.the-odds-api.com/v4/sports/{}/events{}?apiKey={}"
+def oa(sp, yol="", ek=""):
+    """The Odds API -> (yanıt, kalan hak, bu ay kullanılan hak). Maç listesi ve boş yanıt haktan düşmez."""
+    with urllib.request.urlopen(U_OA.format(sp, yol, os.environ.get("ODDS_API_KEY", "").strip()) + ek, timeout=20) as r:
+        return json.load(r), *(int(float(r.headers.get("x-requests-" + k) or 0)) for k in ("remaining", "used"))
+
+def bos_doldur(H, simdi, sor=oa):
+    """Öteki kaynakların oran vermediği korner ve ilk yarı seçimlerini The Odds API'den tamamlar; başlamasına 3 gün kalanlar, bulunan oran bir daha sorulmaz.
+    Ayın kalan günlerine günlük kuponların hakkı ayrılır. Şirketler başka çizgi yazıyorsa seçim başına en çok 2 kez sorulur (o yanıt haktan düşer)."""
+    G = {}
+    for i in (i for c in H["kupon"] for i in c["mac"] if i["res"] == "pending" and not i.get("x") and i.get("xs", 0) < 2 and i["p"] != "1,5 Üst"):
+        if simdi < (b := dt.datetime.fromisoformat(i["bas"])) <= simdi + dt.timedelta(days=3) and (s := dis.lig(i["l"])[1]): G.setdefault(s, []).append((i, b))
+    bul = n = 0; kalan = None
+    for s, L in G.items():
+        M, kalan, kul = sor(s); ay = calendar.monthrange(simdi.year, simdi.month)[1]; ayir = kul / simdi.day * (ay - simdi.day)
+        for i, b in L:
+            Y = [m for m in M if abs((dt.datetime.fromisoformat(m["commence_time"].replace("Z", "+00:00")) - b).total_seconds()) <= 3600]
+            h, a = dis.esle(i["ev"], {m["home_team"] for m in Y}), dis.esle(i["dep"], {m["away_team"] for m in Y})
+            m = next((m for m in Y if (m["home_team"], m["away_team"]) == (h, a)), None)
+            if not m: continue
+            pz, cz = ("alternate_totals_h1", .5) if i["p"].startswith("İY") else ("alternate_totals_corners", 8.5)
+            for bolge in ("eu", "uk"):
+                if kalan - ayir < 1: print(f"haftalık dış oran: hak günlük kuponlara ayrıldı ({kalan} kaldı)"); return bul
+                d, kalan, _ = sor(s, f"/{m['id']}/odds", f"&regions={bolge}&markets={pz}&oddsFormat=decimal"); n += 1
+                Q = [o for k in d.get("bookmakers") or [] for q in k["markets"] if q["key"] == pz for o in q["outcomes"] if o["price"] > 1]
+                V = [o["price"] for o in Q if o["name"] == "Over" and o.get("point") == cz]
+                if V: i["x"] = round(sum(V) / len(V), 2); bul += 1
+                elif Q: i["xs"] = i.get("xs", 0) + 1
+                if Q: break
+    if n: print(f"haftalık dış oran (The Odds API): {n} soru, {bul} oran bulundu, {kalan} hak kaldı")
+    return bul
+
 def deger(L, k):
     """Yusuf'un kuralı (29.12.2026): iç değer (k="o") yalnızca Nesine, dış değer (k="x") yalnızca dış bahis oranlarının çarpımı; oranı olmayan maç 1 sayılır. -> [değer, oranı olan maç]"""
     V = [i[k] for i in L if (i.get(k) or 0) > 1]; return [round(math.prod(V), 2), len(V)]
@@ -154,6 +186,9 @@ def main():
         except (korner.Doldu, OSError, KeyError, TypeError) as x: print("haftalık sonuç:", type(x).__name__, x)
         try: dis_oranla(h, simdi, SMM=sm_mac(h))
         except (korner.Doldu, OSError, KeyError, TypeError, ValueError) as x: print("haftalık dış oran:", type(x).__name__, x)
+        if os.environ.get("ODDS_API_KEY", "").strip():
+            try: bos_doldur(h, simdi)
+            except (OSError, KeyError, TypeError, ValueError) as x: print("haftalık dış oran (The Odds API):", type(x).__name__, getattr(x, "code", ""))
     for h in HL: ozetle(h)
     D["haftalar"] = HL[:12]; D["zaman"] = simdi.isoformat(timespec="minutes"); K.yaz(YOL, D)
 
