@@ -403,9 +403,11 @@
      "hepsi": {
       "n": 20,
       "pr": 0.4,
-      "acik": 3,
-      "kapali": 0,
-      "oran": null,
+      "ort": 75.8,
+      "oran": 1.4,
+      "nes": 3,
+      "dis": 0,
+      "bir": 17,
       "tutan": 0,
       "yatan": 0,
       "res": "pending"
@@ -413,9 +415,11 @@
      "guclu": {
       "n": 8,
       "pr": 14.0,
-      "acik": 0,
-      "kapali": 0,
-      "oran": null,
+      "ort": 78.2,
+      "oran": 1,
+      "nes": 0,
+      "dis": 0,
+      "bir": 8,
       "tutan": 0,
       "yatan": 0,
       "res": "pending"
@@ -444,7 +448,8 @@
        "kod": 3409915,
        "res": "pending",
        "skor": null,
-       "m": "Benfica – Sporting CP"
+       "m": "Benfica – Sporting CP",
+       "x": 1.14
       },
       {
        "id": 211229,
@@ -464,7 +469,8 @@
        "kod": 3416313,
        "res": "pending",
        "skor": null,
-       "m": "Rangers – Dundee"
+       "m": "Rangers – Dundee",
+       "x": 1.07
       },
       {
        "id": 211230,
@@ -484,7 +490,8 @@
        "kod": 3416317,
        "res": "pending",
        "skor": null,
-       "m": "St. Johnstone – Hearts"
+       "m": "St. Johnstone – Hearts",
+       "x": 1.13
       },
       {
        "id": 209711,
@@ -504,7 +511,8 @@
        "kod": 3416410,
        "res": "pending",
        "skor": null,
-       "m": "Ipswich Town – Chelsea"
+       "m": "Ipswich Town – Chelsea",
+       "x": 1.16
       },
       {
        "id": 654349,
@@ -544,7 +552,8 @@
        "kod": 3418708,
        "res": "pending",
        "skor": null,
-       "m": "AL Khlood – AL Hazem"
+       "m": "AL Khlood – AL Hazem",
+       "x": 1.19
       },
       {
        "id": 654237,
@@ -563,7 +572,8 @@
        "o": null,
        "kod": null,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "x": 1.14
       },
       {
        "id": 654350,
@@ -582,7 +592,8 @@
        "o": null,
        "kod": null,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "x": 1.14
       },
       {
        "id": 211231,
@@ -601,7 +612,8 @@
        "o": null,
        "kod": null,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "x": 1.17
       },
       {
        "id": 215694,
@@ -620,7 +632,8 @@
        "o": null,
        "kod": null,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "x": 1.2
       },
       {
        "id": 210221,
@@ -639,7 +652,8 @@
        "o": null,
        "kod": null,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "x": 1.17
       },
       {
        "id": 211233,
@@ -658,7 +672,8 @@
        "o": null,
        "kod": null,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "x": 1.09
       },
       {
        "id": 210217,
@@ -677,7 +692,8 @@
        "o": null,
        "kod": null,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "x": 1.04
       },
       {
        "id": 210223,
@@ -696,7 +712,8 @@
        "o": null,
        "kod": null,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "x": 1.22
       },
       {
        "id": 210571,
@@ -715,7 +732,8 @@
        "o": null,
        "kod": null,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "x": 1.17
       },
       {
        "id": 215691,
@@ -734,7 +752,8 @@
        "o": null,
        "kod": null,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "x": 1.07
       },
       {
        "id": 210222,
@@ -753,7 +772,8 @@
        "o": null,
        "kod": null,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "x": 1.07
       },
       {
        "id": 209719,
@@ -772,7 +792,8 @@
        "o": null,
        "kod": null,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "x": 1.15
       },
       {
        "id": 210226,
@@ -791,7 +812,8 @@
        "o": null,
        "kod": null,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "x": 1.17
       },
       {
        "id": 215697,
@@ -810,15 +832,18 @@
        "o": null,
        "kod": null,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "x": 1.13
       }
      ],
      "hepsi": {
       "n": 20,
       "pr": 2.6,
-      "acik": 1,
-      "kapali": 5,
-      "oran": null,
+      "ort": 83.3,
+      "oran": 12.13,
+      "nes": 1,
+      "dis": 19,
+      "bir": 0,
       "tutan": 0,
       "yatan": 0,
       "res": "pending"
@@ -826,9 +851,11 @@
      "guclu": {
       "n": 8,
       "pr": 27.9,
-      "acik": 0,
-      "kapali": 2,
-      "oran": null,
+      "ort": 85.2,
+      "oran": 2.39,
+      "nes": 0,
+      "dis": 8,
+      "bir": 0,
       "tutan": 0,
       "yatan": 0,
       "res": "pending"
@@ -1229,9 +1256,11 @@
      "hepsi": {
       "n": 20,
       "pr": 0.6,
-      "acik": 3,
-      "kapali": 3,
-      "oran": null,
+      "ort": 77.7,
+      "oran": 1.45,
+      "nes": 3,
+      "dis": 0,
+      "bir": 17,
       "tutan": 0,
       "yatan": 0,
       "res": "pending"
@@ -1239,9 +1268,11 @@
      "guclu": {
       "n": 8,
       "pr": 16.6,
-      "acik": 1,
-      "kapali": 1,
-      "oran": null,
+      "ort": 79.9,
+      "oran": 1.1,
+      "nes": 1,
+      "dis": 0,
+      "bir": 7,
       "tutan": 0,
       "yatan": 0,
       "res": "pending"
@@ -1250,5 +1281,5 @@
    ]
   }
  ],
- "zaman": "2026-12-29T13:43+03:00"
+ "zaman": "2026-12-29T14:03+03:00"
 }

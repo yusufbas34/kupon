@@ -4,7 +4,7 @@ Pazarı pazartesiye bağlayan gece bir kez kurulur, seçimler sonra değişmez; 
 Yusuf'un kuralı (29.12.2026): 10 ve üstü korner ortalaması, 1,5 Üst ve İY gol yüzdesi %85 (az çıkarsa %80) üstü takımların maçları; rakip de hesaba girer, kupon başına en çok 20 maç.
 Yüzde: lig ortalamasına yarı yarıya çekilmiş son 20 maç gol beklentisi. 66 haftada (7.911 maç, 20 lig) her haftanın ilk 20 maçı: 1,5 Üst beklenen %83,4, gerçek %83,2; İY 0,5 Üst %77,4, %77,9."""
 import datetime as dt, json, math, os, sys, urllib.error
-import korner, kupon as K
+import dis_gorus as dis, korner, kupon as K
 
 YOL = os.path.join(K.AUTO, "haftalik.json")
 EN_COK, YETER, EN_AZ, GUCLU = 20, 10, 5, 8      # kupon başına maç, bu sayının altında kalırsa eşik iner, takım başına maç, "en güçlü" bölümü
@@ -106,12 +106,39 @@ def sonucla(H, simdi, al=korner.al):
             i["skor"] = f"İY {m['home_score_ht']}-{m['away_score_ht']}" if iy else f"{m['home_score']}-{m['away_score']}"
         i["res"] = "won" if n > c else "lost"
 
+SM = {8: 1, 82: 5, 501: 13, 271: 84}      # Sportmonks lig kimliği -> BSD lig kimliği
+def sm_mac(H):
+    """Haftanın Sportmonks maçları (korner ve ilk yarı oranları için). Anahtar yalnızca sunucudadır; yoksa ya da kaynak düşerse boş."""
+    T = os.environ.get("SPORTMONKS_TOKEN", "").strip(); M = []
+    for n in range(1, 6 if T else 1):
+        b = K.cek("sportmonks_oran", dis.U_SM.format(H["hafta"], dt.date.fromisoformat(H["son"]) + dt.timedelta(days=1), n, T))
+        if b is None: break
+        d = json.loads(b); M += d.get("data") or []
+        if not (d.get("pagination") or {}).get("has_more"): break
+    return M
+
+def dis_oranla(H, simdi, al=korner.al, SMM=()):
+    """Nesine'nin oran vermediği ya da oynatmadığı seçime dış bahis şirketlerinin ortalama oranı (x): 1,5 Üst BSD'den, korner ve ilk yarı Sportmonks'tan."""
+    for i in (i for c in H["kupon"] for i in c["mac"] if i["res"] == "pending" and not (i["o"] or 0) > 1):
+        bas = dt.datetime.fromisoformat(i["bas"]); v = None
+        if bas <= simdi: continue
+        if i["p"] == "1,5 Üst": v = (al(f"/events/{i['id']}/odds/").get("odds") or {}).get("over_15_goals")
+        else:
+            Y = [(next((p["name"] for p in m["participants"] if (p.get("meta") or {}).get("location") == "home"), ""), next((p["name"] for p in m["participants"] if (p.get("meta") or {}).get("location") == "away"), ""), m) for m in SMM if SM.get(m["league_id"]) == i["lig"] and abs(m["starting_at_timestamp"] - bas.timestamp()) <= 3600]
+            z = dis.esle(i["ev"], {y[0] for y in Y}), dis.esle(i["dep"], {y[1] for y in Y}); m = next((y[2] for y in Y if y[:2] == z), None)
+            if m: v = dis.sm_oran(m.get("odds") or [])[0].get("iy 0.5 Üst" if i["p"].startswith("İY") else "kor 8.5 Üst")
+        if v and v > 1: i["x"] = round(v, 2)
+
+def deger(i):
+    """Yusuf'un kuralı (29.12.2026): Nesine oranı, yoksa dış bahis oranı, o da yoksa 1."""
+    return (i["o"], "nes") if (i["o"] or 0) > 1 else (i["x"], "dis") if (i.get("x") or 0) > 1 else (1, "bir")
+
 def ozetle(H):
-    """Her kuponun durumu, birlikte tutma ihtimali, oranı; ayrıca en güçlü 8 maçın aynı hesabı."""
+    """Her kuponun durumu, değeri, güven ortalaması ve birlikte tutma ihtimali; ayrıca en güçlü 8 maçın aynı hesabı."""
     for c in H["kupon"]:
         for ad, L in (("hepsi", c["mac"]), ("guclu", [i for i in c["mac"] if i["sira"] <= GUCLU])):
-            V = [i for i in L if i["res"] != "void"]; r = [i["res"] for i in V]
-            c[ad] = dict(n=len(L), pr=round(100 * math.prod(i["pr"] / 100 for i in V), 1), acik=sum((i["o"] or 0) > 1 for i in V), kapali=sum(i["o"] == 1 for i in V), oran=round(math.prod(i["o"] for i in V), 2) if V and all(i["o"] for i in V) and any(i["o"] > 1 for i in V) else None,
+            V = [i for i in L if i["res"] != "void"]; r = [i["res"] for i in V]; D = [deger(i) for i in V]; say = [d[1] for d in D]
+            c[ad] = dict(n=len(L), pr=round(100 * math.prod(i["pr"] / 100 for i in V), 1), ort=round(sum(i["pr"] for i in V) / len(V), 1) if V else None, oran=round(math.prod(d[0] for d in D), 2), nes=say.count("nes"), dis=say.count("dis"), bir=say.count("bir"),
                          tutan=r.count("won"), yatan=r.count("lost"), res="lost" if "lost" in r else "pending" if "pending" in r else "won" if r else "void")
 
 def main():
@@ -125,6 +152,8 @@ def main():
     for h in A:
         try: sonucla(h, simdi)
         except (korner.Doldu, OSError, KeyError, TypeError) as x: print("haftalık sonuç:", type(x).__name__, x)
+        try: dis_oranla(h, simdi, SMM=sm_mac(h))
+        except (korner.Doldu, OSError, KeyError, TypeError, ValueError) as x: print("haftalık dış oran:", type(x).__name__, x)
     for h in HL: ozetle(h)
     D["haftalar"] = HL[:12]; D["zaman"] = simdi.isoformat(timespec="minutes"); K.yaz(YOL, D)
 
