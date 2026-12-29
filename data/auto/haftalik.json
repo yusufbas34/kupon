@@ -3,7 +3,7 @@
   {
    "hafta": "2026-12-28",
    "son": "2027-01-03",
-   "hazir": "2026-12-29T12:50+03:00",
+   "hazir": "2026-12-29T12:57+03:00",
    "bakilan": 105,
    "kupon": [
     {
@@ -18,14 +18,14 @@
        "ev": "West Bromwich Albion",
        "dep": "Preston North End",
        "bas": "2026-12-29T22:45+03:00",
-       "p": "Korner 7,5 Üst",
-       "pr": 83,
+       "p": "Korner 8,5 Üst",
+       "pr": 75,
        "s": [
         11.0,
         11.5
        ],
        "sira": 12,
-       "o": null,
+       "o": 1.1,
        "kod": 3414408,
        "res": "pending",
        "skor": null,
@@ -38,14 +38,14 @@
        "ev": "Birmingham City",
        "dep": "Cardiff City",
        "bas": "2026-12-29T23:00+03:00",
-       "p": "Korner 7,5 Üst",
-       "pr": 83,
+       "p": "Korner 8,5 Üst",
+       "pr": 74,
        "s": [
         9.9,
         12.4
        ],
        "sira": 17,
-       "o": null,
+       "o": 1.15,
        "kod": 3414405,
        "res": "pending",
        "skor": null,
@@ -58,14 +58,14 @@
        "ev": "Southampton",
        "dep": "West Ham United",
        "bas": "2026-12-29T23:15+03:00",
-       "p": "Korner 7,5 Üst",
-       "pr": 83,
+       "p": "Korner 8,5 Üst",
+       "pr": 75,
        "s": [
         11.2,
         11.3
        ],
        "sira": 13,
-       "o": null,
+       "o": 1.11,
        "kod": 3414400,
        "res": "pending",
        "skor": null,
@@ -138,8 +138,8 @@
        "ev": "Rangers",
        "dep": "Dundee FC",
        "bas": "2026-12-30T22:45+03:00",
-       "p": "Korner 7,5 Üst",
-       "pr": 83,
+       "p": "Korner 8,5 Üst",
+       "pr": 74,
        "s": [
         11.6,
         10.1
@@ -158,8 +158,8 @@
        "ev": "St. Johnstone",
        "dep": "Heart of Midlothian",
        "bas": "2026-12-30T22:45+03:00",
-       "p": "Korner 7,5 Üst",
-       "pr": 82,
+       "p": "Korner 8,5 Üst",
+       "pr": 73,
        "s": [
         11.2,
         10.3
@@ -178,8 +178,8 @@
        "ev": "Millwall",
        "dep": "Wolverhampton",
        "bas": "2027-01-01T15:30+03:00",
-       "p": "Korner 7,5 Üst",
-       "pr": 83,
+       "p": "Korner 8,5 Üst",
+       "pr": 74,
        "s": [
         11.7,
         10.7
@@ -235,8 +235,8 @@
        "ev": "Al-Nassr",
        "dep": "Al-Hilal",
        "bas": "2027-01-01T19:30+03:00",
-       "p": "Korner 7,5 Üst",
-       "pr": 82,
+       "p": "Korner 8,5 Üst",
+       "pr": 73,
        "s": [
         12.3,
         10.1
@@ -292,8 +292,8 @@
        "ev": "Heart of Midlothian",
        "dep": "Kilmarnock",
        "bas": "2027-01-02T18:00+03:00",
-       "p": "Korner 7,5 Üst",
-       "pr": 83,
+       "p": "Korner 8,5 Üst",
+       "pr": 73,
        "s": [
         10.3,
         11.2
@@ -330,8 +330,8 @@
        "ev": "AS Roma",
        "dep": "Frosinone",
        "bas": "2027-01-02T20:00+03:00",
-       "p": "Korner 7,5 Üst",
-       "pr": 83,
+       "p": "Korner 8,5 Üst",
+       "pr": 75,
        "s": [
         10.2,
         12.8
@@ -402,8 +402,9 @@
      ],
      "hepsi": {
       "n": 20,
-      "pr": 1.1,
-      "acik": 0,
+      "pr": 0.4,
+      "acik": 3,
+      "kapali": 0,
       "oran": null,
       "tutan": 0,
       "yatan": 0,
@@ -413,6 +414,7 @@
       "n": 8,
       "pr": 14.0,
       "acik": 0,
+      "kapali": 0,
       "oran": null,
       "tutan": 0,
       "yatan": 0,
@@ -438,7 +440,7 @@
         93
        ],
        "sira": 10,
-       "o": null,
+       "o": 1,
        "kod": 3409915,
        "res": "pending",
        "skor": null,
@@ -458,7 +460,7 @@
         90
        ],
        "sira": 18,
-       "o": null,
+       "o": 1,
        "kod": 3416313,
        "res": "pending",
        "skor": null,
@@ -478,7 +480,7 @@
         95
        ],
        "sira": 3,
-       "o": null,
+       "o": 1,
        "kod": 3416317,
        "res": "pending",
        "skor": null,
@@ -498,7 +500,7 @@
         94
        ],
        "sira": 16,
-       "o": null,
+       "o": 1,
        "kod": 3416410,
        "res": "pending",
        "skor": null,
@@ -538,7 +540,7 @@
         69
        ],
        "sira": 6,
-       "o": null,
+       "o": 1,
        "kod": 3418708,
        "res": "pending",
        "skor": null,
@@ -815,6 +817,7 @@
       "n": 20,
       "pr": 2.6,
       "acik": 1,
+      "kapali": 5,
       "oran": null,
       "tutan": 0,
       "yatan": 0,
@@ -824,6 +827,7 @@
       "n": 8,
       "pr": 27.9,
       "acik": 0,
+      "kapali": 2,
       "oran": null,
       "tutan": 0,
       "yatan": 0,
@@ -869,7 +873,7 @@
         87
        ],
        "sira": 15,
-       "o": null,
+       "o": 1,
        "kod": 3414405,
        "res": "pending",
        "skor": null,
@@ -889,7 +893,7 @@
         74
        ],
        "sira": 5,
-       "o": null,
+       "o": 1,
        "kod": 3416314,
        "res": "pending",
        "skor": null,
@@ -929,7 +933,7 @@
         85
        ],
        "sira": 17,
-       "o": null,
+       "o": 1,
        "kod": 3416313,
        "res": "pending",
        "skor": null,
@@ -1226,6 +1230,7 @@
       "n": 20,
       "pr": 0.6,
       "acik": 3,
+      "kapali": 3,
       "oran": null,
       "tutan": 0,
       "yatan": 0,
@@ -1235,6 +1240,7 @@
       "n": 8,
       "pr": 16.6,
       "acik": 1,
+      "kapali": 1,
       "oran": null,
       "tutan": 0,
       "yatan": 0,
@@ -1244,5 +1250,5 @@
    ]
   }
  ],
- "zaman": "2026-12-29T12:56+03:00"
+ "zaman": "2026-12-29T12:57+03:00"
 }

@@ -28,7 +28,7 @@ def aday(m, biten, tur, KR):
         T = [KR.get("takim", {}).get(str(t)) for t in (h, a)]; o = (KR.get("lig", {}).get(str(m["league_id"])) or {}).get("ort", [0])
         if None in T or min(t["g"][0] for t in T) < EN_AZ: return None
         lh, la = o[1:] if o[0] >= 30 else K.KORNER_LIG; b = lh + la + K.KOR_AGIRLIK * (sum(t["g"][1] + t["g"][2] for t in T) / 2 - lh - la)
-        c = next((c for c in (8.5, 7.5) if K.korner_p(b, c, "Üst") >= 75), 7.5)
+        c = 8.5      # Nesine 7,5 çizgisini çok kornerli maçların çoğunda açmıyor (29.12.2026)
         return [round(t["g"][1] + t["g"][2], 1) for t in T], b, f"Korner {K.tr(c, 1)} Üst", K.korner_p(b, c, "Üst")
     c = 1.5 if tur == "ust" else .5; V = [[g for q in biten if t in (q["home_team_id"], q["away_team_id"]) and (g := gol(q, tur)) is not None] for t in (h, a)]; L = [g for q in biten[-300:] if (g := gol(q, tur)) is not None]
     if min(map(len, V)) < EN_AZ: return None
@@ -65,9 +65,9 @@ def kur(simdi, al=korner.al, KR=None):
     return dict(hafta=str(p), son=str(p + dt.timedelta(days=6)), hazir=simdi.isoformat(timespec="minutes"), bakilan=n, kupon=C)
 
 def oran_bul(e, p):
-    """Nesine maçında seçimin oranı."""
+    """Nesine maçında seçimin oranı; 1 ise Nesine o seçimi oynatmıyor, pazar açılmadıysa None."""
     mst, c = (48, K.sayi(p.split()[1])) if p.startswith("Korner") else (60, .5) if p.startswith("İY") else (101, 1.5)
-    o = next((x["O"] for m in e.get("MA", []) if m.get("MST") == mst and m.get("SOV") == c for x in m["OCA"] if x["N"] == 2), None); return o if o and o > 1 else None
+    o = next((x["O"] for m in e.get("MA", []) if m.get("MST") == mst and m.get("SOV") == c for x in m["OCA"] if x["N"] == 2), None); return o or None
 
 def oranla(H, ev, KR, simdi):
     """Nesine'nin açtığı maçların adı, kodu ve oranı; maç başlayınca donar."""
@@ -111,7 +111,7 @@ def ozetle(H):
     for c in H["kupon"]:
         for ad, L in (("hepsi", c["mac"]), ("guclu", [i for i in c["mac"] if i["sira"] <= GUCLU])):
             V = [i for i in L if i["res"] != "void"]; r = [i["res"] for i in V]
-            c[ad] = dict(n=len(L), pr=round(100 * math.prod(i["pr"] / 100 for i in V), 1), acik=sum(bool(i["o"]) for i in V), oran=round(math.prod(i["o"] for i in V), 2) if V and all(i["o"] for i in V) else None,
+            c[ad] = dict(n=len(L), pr=round(100 * math.prod(i["pr"] / 100 for i in V), 1), acik=sum((i["o"] or 0) > 1 for i in V), kapali=sum(i["o"] == 1 for i in V), oran=round(math.prod(i["o"] for i in V), 2) if V and all(i["o"] for i in V) and any(i["o"] > 1 for i in V) else None,
                          tutan=r.count("won"), yatan=r.count("lost"), res="lost" if "lost" in r else "pending" if "pending" in r else "won" if r else "void")
 
 def main():
