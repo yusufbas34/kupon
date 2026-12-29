@@ -80,6 +80,11 @@
   "duzeltme": [
    {
     "gun": "2026-12-29",
+    "sorun": "Araştırmacı ortak kararda oy vermemişti, sitede yalnızca 3 oy görünüyordu.",
+    "yapilan": "Araştırmacının görevine oy vermek eklendi. Sitede 5 oy hakkının her birinin ne dediği yazıyor."
+   },
+   {
+    "gun": "2026-12-29",
     "sorun": "Sürpriz kuponda taraf ve oyuncu seçimleri tutmuyordu, 8–30 oran hedefi de çok yüksekti.",
     "yapilan": "Oran 8–15'e indi. Taraf ve oyuncu seçimi kalktı; gol ve korner performansına göre seçiliyor."
    },
@@ -202,6 +207,11 @@
    ],
    "yorum": null,
    "duzeltme": [
+    {
+     "gun": "2026-12-29",
+     "sorun": "Araştırmacı ortak kararda oy vermemişti, sitede yalnızca 3 oy görünüyordu.",
+     "yapilan": "Araştırmacının görevine oy vermek eklendi. Sitede 5 oy hakkının her birinin ne dediği yazıyor."
+    },
     {
      "gun": "2026-12-29",
      "sorun": "Sürpriz kuponda taraf ve oyuncu seçimleri tutmuyordu, 8–30 oran hedefi de çok yüksekti.",

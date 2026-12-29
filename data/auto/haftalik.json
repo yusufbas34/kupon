@@ -25,11 +25,12 @@
         11.5
        ],
        "sira": 12,
-       "o": 1.1,
+       "o": 1.12,
        "kod": 3414408,
        "res": "pending",
        "skor": null,
-       "m": "W. Bromwich – Preston"
+       "m": "W. Bromwich – Preston",
+       "x": 1.26
       },
       {
        "id": 214250,
@@ -49,7 +50,8 @@
        "kod": 3414405,
        "res": "pending",
        "skor": null,
-       "m": "Birmingham – Cardiff City"
+       "m": "Birmingham – Cardiff City",
+       "x": 1.29
       },
       {
        "id": 214257,
@@ -65,11 +67,12 @@
         11.3
        ],
        "sira": 13,
-       "o": 1.11,
+       "o": 1.13,
        "kod": 3414400,
        "res": "pending",
        "skor": null,
-       "m": "Southampton – West Ham"
+       "m": "Southampton – West Ham",
+       "x": 1.27
       },
       {
        "id": 211225,
@@ -410,12 +413,12 @@
       "pr": 0.4,
       "ort": 75.8,
       "ic": [
-       1.4,
+       1.46,
        3
       ],
       "dis": [
-       2.62,
-       5
+       5.41,
+       8
       ],
       "tutan": 0,
       "yatan": 0,
@@ -462,7 +465,7 @@
        "res": "pending",
        "skor": null,
        "m": "Benfica – Sporting CP",
-       "x": 1.14
+       "x": 1.16
       },
       {
        "id": 211229,
@@ -859,7 +862,7 @@
        1
       ],
       "dis": [
-       13.84,
+       14.09,
        20
       ],
       "tutan": 0,
@@ -902,11 +905,12 @@
         74
        ],
        "sira": 19,
-       "o": 1.15,
+       "o": 1.14,
        "kod": 3414398,
        "res": "pending",
        "skor": null,
-       "m": "Swansea City – QPR"
+       "m": "Swansea City – QPR",
+       "x": 1.25
       },
       {
        "id": 214250,
@@ -926,7 +930,8 @@
        "kod": 3414405,
        "res": "pending",
        "skor": null,
-       "m": "Birmingham – Cardiff City"
+       "m": "Birmingham – Cardiff City",
+       "x": 1.16
       },
       {
        "id": 211226,
@@ -1288,12 +1293,12 @@
       "pr": 0.6,
       "ort": 77.7,
       "ic": [
-       1.45,
+       1.44,
        3
       ],
       "dis": [
-       4.72,
-       8
+       6.84,
+       10
       ],
       "tutan": 0,
       "yatan": 0,
@@ -1319,5 +1324,5 @@
    ]
   }
  ],
- "zaman": "2026-12-29T14:06+03:00"
+ "zaman": "2026-12-29T15:00+03:00"
 }
