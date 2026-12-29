@@ -11,11 +11,11 @@
   },
   "tur": {
    "Sürpriz": {
-    "n": 3,
+    "n": 4,
     "tutan": 0,
     "beklenen": 0.2,
     "donus": 0.0,
-    "bekleyen": 1
+    "bekleyen": 0
    },
    "Günün Tek Maçı": {
     "n": 1,
@@ -153,11 +153,11 @@
    },
    "tur": {
     "Sürpriz": {
-     "n": 1,
+     "n": 2,
      "tutan": 0,
      "beklenen": 0.1,
      "donus": 0.0,
-     "bekleyen": 1
+     "bekleyen": 0
     },
     "Günün Tek Maçı": {
      "n": 1,

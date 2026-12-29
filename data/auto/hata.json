@@ -1,5 +1,5 @@
 {
- "zaman": "2026-12-29T21:50+03:00",
+ "zaman": "2026-12-29T22:56+03:00",
  "esik": {
   "n": 20,
   "z": -2,
@@ -205,7 +205,7 @@
   ]
  ],
  "kapanis": {
-  "n": 22,
+  "n": 23,
   "dustu": {
    "n": 7,
    "tutan": 3
@@ -215,10 +215,10 @@
    "tutan": 5
   },
   "cikti": {
-   "n": 7,
+   "n": 8,
    "tutan": 3
   },
-  "ort": -0.12,
+  "ort": -0.47,
   "tur": {
    "gol": [
     6,
@@ -233,8 +233,8 @@
     0.57
    ],
    "genel": [
-    9,
-    -0.82
+    10,
+    -1.58
    ]
   }
  },
@@ -272,18 +272,33 @@
   ],
   "3414405|ÇŞ 1-2": [],
   "g3409915|3,5 Üst": [],
-  "g3414425|İY 1,5 Üst": [],
-  "g3414403|Korner 10,5 Üst": [
-   "korner"
-  ]
+  "g3414425|İY 1,5 Üst": []
  },
  "sayim": {
   "sans": 7,
   "okuma": 10,
   "arada": 4,
-  "belirsiz": 23
+  "belirsiz": 24
  },
  "yatan": [
+  {
+   "tur": "genel",
+   "gun": "2026-12-29",
+   "kupon": "Genel Kupon",
+   "kod": "g3414403",
+   "m": "Wrexham – Blackburn R.",
+   "l": "İngiltere Championship",
+   "p": "Korner 10,5 Üst",
+   "o": "1,98",
+   "pr": 39,
+   "skor": "İY 0-0, MS 0-1, İY korner 4-0",
+   "karar": "belirsiz",
+   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "isaret": [
+    "korner"
+   ],
+   "kapanis": 2.16
+  },
   {
    "tur": "genel",
    "gun": "2026-12-28",
