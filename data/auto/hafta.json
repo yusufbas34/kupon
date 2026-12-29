@@ -61,9 +61,9 @@
    }
   },
   "secim": {
-   "n": 26,
-   "tutan": 21,
-   "beklenen": 19.6
+   "n": 27,
+   "tutan": 22,
+   "beklenen": 20.4
   },
   "neden": {
    "sans": 1,
@@ -196,9 +196,9 @@
     }
    },
    "secim": {
-    "n": 4,
-    "tutan": 4,
-    "beklenen": 3.0
+    "n": 5,
+    "tutan": 5,
+    "beklenen": 3.7
    },
    "neden": {},
    "satir": [

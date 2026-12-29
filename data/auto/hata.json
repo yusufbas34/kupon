@@ -1,5 +1,5 @@
 {
- "zaman": "2026-12-30T00:05+03:00",
+ "zaman": "2026-12-30T00:21+03:00",
  "esik": {
   "n": 20,
   "z": -2,
@@ -9,14 +9,14 @@
  },
  "tur": {
   "gol": {
-   "n": 6,
-   "tutan": 4,
-   "beklenen": 4.6,
+   "n": 7,
+   "tutan": 5,
+   "beklenen": 5.3,
    "cesit": {
     "Maçta 1,5 Üst": {
-     "n": 6,
-     "tutan": 4,
-     "beklenen": 4.6,
+     "n": 7,
+     "tutan": 5,
+     "beklenen": 5.3,
      "okuma": 2,
      "ders": "beklenen toplam gol hem modelde hem bizim veride en az 2,9 olmalı"
     },
@@ -205,7 +205,7 @@
   ]
  ],
  "kapanis": {
-  "n": 24,
+  "n": 25,
   "dustu": {
    "n": 8,
    "tutan": 3
@@ -215,14 +215,14 @@
    "tutan": 5
   },
   "cikti": {
-   "n": 8,
-   "tutan": 3
+   "n": 9,
+   "tutan": 4
   },
-  "ort": -0.39,
+  "ort": -0.45,
   "tur": {
    "gol": [
-    6,
-    -0.3
+    7,
+    -0.51
    ],
    "korner": [
     2,
