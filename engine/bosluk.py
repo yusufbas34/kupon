@@ -2,7 +2,7 @@
 
 Önce BSD (ücretsiz: gol çizgisi, KG, maç sonucu, çifte şans), sonra The Odds API'nin maç başı pazarları (korner, ilk yarı, takım golü, handikap ve kalanlar).
 The Odds API'de maç listesi ve boş yanıt haktan düşmez. Güven yüzdesine girmez, yalnızca dış oran olarak yazılır. Sonuç data/auto/bosluk.json'da durur, bulunan bir daha sorulmaz."""
-import calendar, datetime as dt, json, os, urllib.request
+import calendar, datetime as dt, json, os, time, urllib.error, urllib.request
 import dis_gorus as dis
 
 U = "https://api.the-odds-api.com/v4/sports/{}/events{}?apiKey={}"
@@ -10,10 +10,18 @@ PAZAR = {"kor": "alternate_totals_corners", "evkor": "alternate_team_totals_corn
          "ev": "alternate_team_totals", "dep": "alternate_team_totals", "kg": "btts", "ms": "h2h", "cs": "h2h", "hnd": "alternate_spreads"}
 DENE = 3      # şirketler yalnızca başka çizgi yazıyorsa yanıt haktan düşer: günde bir, toplam en çok bu kadar
 
+KOR_GUN = 2     # şirketler uzak maçta tek korner çizgisi yazıyor, ötekileri maça yakın açıyor (29.12.2026)
+
 def oa(sp, yol="", ek=""):
     """The Odds API -> (yanıt, kalan hak, bu ay kullanılan hak)."""
-    with urllib.request.urlopen(U.format(sp, yol, os.environ.get("ODDS_API_KEY", "").strip()) + ek, timeout=20) as r:
-        return json.load(r), *(int(float(r.headers.get("x-requests-" + k) or 0)) for k in ("remaining", "used"))
+    for d in (1, 0):
+        try:
+            time.sleep(.3)
+            with urllib.request.urlopen(U.format(sp, yol, os.environ.get("ODDS_API_KEY", "").strip()) + ek, timeout=20) as r:
+                return json.load(r), *(int(float(r.headers.get("x-requests-" + k) or 0)) for k in ("remaining", "used"))
+        except urllib.error.HTTPError as h:
+            if h.code != 429 or not d: raise
+            time.sleep(3)      # hız sınırı: bekleyip bir kez daha
 
 def cs(F, y):
     a, b = (F.get(k) for k in y.split("-")); return round(1 / (1 / a + 1 / b), 3) if a and b else None
@@ -32,7 +40,7 @@ def sor(L, simdi, ayir=True, al=oa):
     G, B = {}, {}; n = 0; kalan = None
     for q, i in enumerate(L):
         z = dis.secim_coz(i["p"]); s = dis.lig(i["l"])[1]
-        if s and z and z[0] in PAZAR and i["bas"] > simdi and i["r"].get("xs", 0) < DENE and i["r"].get("xg") != str(simdi.date()): G.setdefault(s, []).append((q, i, z))
+        if s and z and z[0] in PAZAR and simdi < i["bas"] <= simdi + dt.timedelta(days=KOR_GUN if z[0].endswith("kor") else 8) and i["r"].get("xs", 0) < DENE and i["r"].get("xg") != str(simdi.date()): G.setdefault(s, []).append((q, i, z))
     for s, X in G.items():
         try: M, kalan, kul = al(s)
         except OSError as h: print("boş dış oran:", s, type(h).__name__, getattr(h, "code", "")); continue
