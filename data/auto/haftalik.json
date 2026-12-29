@@ -967,7 +967,8 @@
        "kod": 3416315,
        "res": "pending",
        "skor": null,
-       "m": "Kilmarnock – Falkirk"
+       "m": "Kilmarnock – Falkirk",
+       "x": 1.28
       },
       {
        "id": 211229,
@@ -1008,7 +1009,8 @@
        "kod": 3416317,
        "res": "pending",
        "skor": null,
-       "m": "St. Johnstone – Hearts"
+       "m": "St. Johnstone – Hearts",
+       "x": 1.22
       },
       {
        "id": 654237,
@@ -1290,8 +1292,8 @@
        3
       ],
       "dis": [
-       3.02,
-       6
+       4.72,
+       8
       ],
       "tutan": 0,
       "yatan": 0,
@@ -1306,8 +1308,8 @@
        1
       ],
       "dis": [
-       1.72,
-       3
+       2.1,
+       4
       ],
       "tutan": 0,
       "yatan": 0,
@@ -1317,5 +1319,5 @@
    ]
   }
  ],
- "zaman": "2026-12-29T14:05+03:00"
+ "zaman": "2026-12-29T14:06+03:00"
 }
