@@ -163,7 +163,7 @@
  },
  "2026-12-29": {
   "3414425|1,5 Üst": {
-   "zaman": "2026-12-29T21:55+03:00",
+   "zaman": "2026-12-29T22:10+03:00",
    "eksik0": {
     "h": [
      "Christian Nørgaard (sakat)",
@@ -173,13 +173,17 @@
      "Mateo Kovačić (sakat)"
     ]
    },
-   "durum": "bekliyor",
+   "kadro": true,
+   "durum": "dikkat",
    "son": false,
    "hazir": false,
-   "not_": []
+   "not_": [
+    "Everton: beklenen 11'den 3 değişiklik, olağan",
+    "Man. City: beklenen 11'den 5 oyuncu yok (G. Donnarumma, J. Gvardiol, A. Khusanov, E. Fernández, I. Ndiaye)"
+   ]
   },
   "3414426|1,5 Üst": {
-   "zaman": "2026-12-29T21:55+03:00",
+   "zaman": "2026-12-29T22:10+03:00",
    "eksik0": {
     "h": [
      "Mykhailo Mudryk (sakat)",
@@ -199,7 +203,7 @@
    "kadro": true,
    "oran": [
     1.09,
-    1.1
+    1.11
    ],
    "durum": "dikkat",
    "son": true,
@@ -207,11 +211,11 @@
    "not_": [
     "Tottenham: beklenen 11'den 4 oyuncu yok (S. Tonali, J. Maddison, M. Kudus, D. Solanke)",
     "Brighton: beklenen 11'den 3 değişiklik, olağan",
-    "Oran 1,09 → 1,10, belirgin değişiklik yok"
+    "Oran 1,09 → 1,11, belirgin değişiklik yok"
    ]
   },
   "3414404|1,5 Üst": {
-   "zaman": "2026-12-29T21:55+03:00",
+   "zaman": "2026-12-29T22:10+03:00",
    "eksik0": {
     "h": [
      "Hannibal Mejbri (sakat)",
@@ -243,7 +247,7 @@
    ]
   },
   "3414407|1,5 Üst": {
-   "zaman": "2026-12-29T21:55+03:00",
+   "zaman": "2026-12-29T22:10+03:00",
    "eksik0": {
     "h": [
      "Craig Forsyth (sakat)",
@@ -277,7 +281,7 @@
    ]
   },
   "3414427|Korner 13,5 Alt": {
-   "zaman": "2026-12-29T21:55+03:00",
+   "zaman": "2026-12-29T22:10+03:00",
    "eksik0": {
     "h": [
      "Brooke Norton-Cuffy (cezalı)",
@@ -307,7 +311,7 @@
    ]
   },
   "3414398|Korner 7,5 Üst": {
-   "zaman": "2026-12-29T21:55+03:00",
+   "zaman": "2026-12-29T22:10+03:00",
    "eksik0": {
     "h": [
      "Adam Idah (sakat)",
@@ -342,7 +346,7 @@
    ]
   },
   "3414401|Korner 7,5 Üst": {
-   "zaman": "2026-12-29T21:55+03:00",
+   "zaman": "2026-12-29T22:10+03:00",
    "eksik0": {
     "h": [
      "Cameron Pring (sakat)",
@@ -366,7 +370,7 @@
    ]
   },
   "3414400|Korner 8,5 Üst": {
-   "zaman": "2026-12-29T21:55+03:00",
+   "zaman": "2026-12-29T22:10+03:00",
    "eksik0": {
     "h": [
      "Flynn Downes (sakat)",
@@ -382,6 +386,7 @@
      "Manor Solomon (sakat)"
     ]
    },
+   "kadro": true,
    "oran": [
     1.11,
     1.13
@@ -390,11 +395,13 @@
    "son": false,
    "hazir": false,
    "not_": [
+    "Southampton: beklenen 11'den 3 değişiklik, olağan",
+    "West Ham: beklenen 11'den 3 değişiklik, olağan",
     "Oran 1,11 → 1,13, belirgin değişiklik yok"
    ]
   },
   "3414408|ÇŞ 1-X": {
-   "zaman": "2026-12-29T21:55+03:00",
+   "zaman": "2026-12-29T22:10+03:00",
    "eksik0": {
     "h": [
      "Brayann Pereira (sakat)",
@@ -425,7 +432,7 @@
    ]
   },
   "3414406|ÇŞ 1-X": {
-   "zaman": "2026-12-29T21:55+03:00",
+   "zaman": "2026-12-29T22:10+03:00",
    "eksik0": {
     "h": [
      "Alfie Jones (sakat)",
@@ -448,7 +455,7 @@
    ]
   },
   "3414399|ÇŞ 1-X": {
-   "zaman": "2026-12-29T21:55+03:00",
+   "zaman": "2026-12-29T22:10+03:00",
    "eksik0": {
     "h": [
      "Ali Ahmed (sakat)",
@@ -477,7 +484,7 @@
    ]
   },
   "3414409|ÇŞ X-2": {
-   "zaman": "2026-12-29T21:55+03:00",
+   "zaman": "2026-12-29T22:10+03:00",
    "eksik0": {
     "h": [
      "Jeremy Ngakia (sakat)",
@@ -505,7 +512,7 @@
    ]
   },
   "3414405|ÇŞ 1-2": {
-   "zaman": "2026-12-29T21:55+03:00",
+   "zaman": "2026-12-29T22:10+03:00",
    "eksik0": {
     "h": [
      "Ethan Laird (sakat)",
@@ -523,9 +530,9 @@
     1.1,
     1.1
    ],
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
+   "durum": "tamam",
+   "son": true,
+   "hazir": true,
    "not_": [
     "Birmingham: beklenen 11'den 1 değişiklik, olağan",
     "Cardiff City: beklenen 11'den 2 değişiklik, olağan",
@@ -533,7 +540,7 @@
    ]
   },
   "3409915|3,5 Üst": {
-   "zaman": "2026-12-29T21:55+03:00",
+   "zaman": "2026-12-29T22:10+03:00",
    "eksik0": {
     "h": [
      "Jhon Durán (sakat)",
@@ -553,7 +560,7 @@
    ]
   },
   "3414425|İY 1,5 Üst": {
-   "zaman": "2026-12-29T21:55+03:00",
+   "zaman": "2026-12-29T22:10+03:00",
    "eksik0": {
     "h": [
      "Christian Nørgaard (sakat)",
@@ -563,15 +570,18 @@
      "Mateo Kovačić (sakat)"
     ]
    },
+   "kadro": true,
    "oran": [
     2.02,
-    2.05
+    2.04
    ],
-   "durum": "bekliyor",
+   "durum": "dikkat",
    "son": false,
    "hazir": false,
    "not_": [
-    "Oran 2,02 → 2,05, belirgin değişiklik yok"
+    "Everton: beklenen 11'den 3 değişiklik, olağan",
+    "Man. City: beklenen 11'den 5 oyuncu yok (G. Donnarumma, J. Gvardiol, A. Khusanov, E. Fernández, I. Ndiaye)",
+    "Oran 2,02 → 2,04, belirgin değişiklik yok"
    ]
   },
   "3414403|Korner 10,5 Üst": {
