@@ -1,5 +1,5 @@
 {
- "zaman": "2026-12-29T06:13+03:00",
+ "zaman": "2026-12-29T07:11+03:00",
  "esik": {
   "n": 20,
   "z": -2,
@@ -144,11 +144,11 @@
    "ad": "Kornerde kendi verimiz güvenden 5 puan ya da daha düşük"
   },
   "haber": {
-   "n": 20,
-   "tutan": 13,
-   "beklenen": 14.8,
-   "son_n": 20,
-   "z": -0.95,
+   "n": 6,
+   "tutan": 5,
+   "beklenen": 4.4,
+   "son_n": 6,
+   "z": 0.55,
    "dinlenme": null,
    "suphe": false,
    "ad": "Güncel kadro haberi yok"
@@ -246,7 +246,45 @@
    ]
   }
  },
- "uyari": {},
+ "uyari": {
+  "3414425|1,5 Üst": [
+   "dn"
+  ],
+  "3414426|1,5 Üst": [],
+  "3414404|1,5 Üst": [],
+  "3414407|1,5 Üst": [],
+  "3414427|Korner 13,5 Alt": [
+   "dn"
+  ],
+  "3414398|Korner 7,5 Üst": [
+   "oran"
+  ],
+  "3414401|Korner 7,5 Üst": [
+   "oran"
+  ],
+  "3414400|Korner 8,5 Üst": [],
+  "3414408|ÇŞ 1-X": [
+   "oran",
+   "dn"
+  ],
+  "3414406|ÇŞ 1-X": [
+   "oran",
+   "dn"
+  ],
+  "3414399|ÇŞ 1-X": [
+   "dn"
+  ],
+  "3414409|ÇŞ X-2": [
+   "ayrisma",
+   "dn"
+  ],
+  "3414405|ÇŞ 1-2": [],
+  "g3409915|3,5 Üst": [],
+  "g3414425|İY 1,5 Üst": [],
+  "g3414403|Korner 10,5 Üst": [
+   "korner"
+  ]
+ },
  "sayim": {
   "sans": 7,
   "okuma": 10,
@@ -366,9 +404,7 @@
    "skor": "İY 0-1, MS 1-1, İY korner 1-7",
    "karar": "sans",
    "neden": "Kıl payı: maçta 10 korner oldu, çizgi 10,5.",
-   "isaret": [
-    "haber"
-   ],
+   "isaret": [],
    "kapanis": 1.54
   },
   {
@@ -385,8 +421,7 @@
    "karar": "arada",
    "neden": "Denk bir maçtı (xG 0,90–0,89 · isabetli şut 2–2).",
    "isaret": [
-    "ayrisma",
-    "haber"
+    "ayrisma"
    ],
    "kapanis": 3.03
   },
@@ -403,9 +438,7 @@
    "skor": "İY 0-1, MS 0-2",
    "karar": "sans",
    "neden": "Seçtiğimiz taraf daha çok pozisyon buldu (xG 1,56–0,92 · isabetli şut 2–5).",
-   "isaret": [
-    "haber"
-   ],
+   "isaret": [],
    "kapanis": 1.06
   },
   {
@@ -421,9 +454,7 @@
    "skor": "İY 0-0, MS 0-1",
    "karar": "okuma",
    "neden": "Maç kapalı geçti (xG 0,97–0,42 · isabetli şut 2–3). Gol beklentisi yüksek kalmış.",
-   "isaret": [
-    "haber"
-   ],
+   "isaret": [],
    "kapanis": 1.08
   },
   {
@@ -439,9 +470,7 @@
    "skor": "İY 0-0, MS 0-1",
    "karar": "okuma",
    "neden": "Maç kapalı geçti (xG 0,23–0,56 · isabetli şut 1–5). Gol beklentisi yüksek kalmış.",
-   "isaret": [
-    "haber"
-   ],
+   "isaret": [],
    "kapanis": 1.09
   },
   {
@@ -489,9 +518,7 @@
    "skor": "İY 0-0, MS 2-0",
    "karar": "sans",
    "neden": "Seçtiğimiz taraf daha çok pozisyon buldu (xG 0,33–0,81 · isabetli şut 4–4).",
-   "isaret": [
-    "haber"
-   ],
+   "isaret": [],
    "kapanis": null
   },
   {
@@ -507,9 +534,7 @@
    "skor": "İY 1-1, MS 1-2",
    "karar": "belirsiz",
    "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
-   "isaret": [
-    "haber"
-   ],
+   "isaret": [],
    "kapanis": null
   },
   {
@@ -526,7 +551,6 @@
    "karar": "belirsiz",
    "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
    "isaret": [
-    "haber",
     "oran"
    ],
    "kapanis": null

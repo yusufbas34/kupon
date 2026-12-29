@@ -296,12 +296,12 @@
     "n": 8,
     "tutan": 7,
     "beklenen": 6.1,
-    "bekleyen": 0
+    "bekleyen": 13
    },
    "cikan": {
-    "n": 2,
-    "tutan": 2,
-    "beklenen": 1.5,
+    "n": 3,
+    "tutan": 3,
+    "beklenen": 2.3,
     "bekleyen": 0
    },
    "giren": {
@@ -313,16 +313,16 @@
   },
   "kupon": {
    "taslak": {
-    "n": 5,
-    "tutan": 4,
-    "beklenen": 2.9,
-    "bekleyen": 0
+    "n": 6,
+    "tutan": 5,
+    "beklenen": 3.7,
+    "bekleyen": 7
    },
    "yayin": {
     "n": 5,
     "tutan": 4,
     "beklenen": 3.2,
-    "bekleyen": 1
+    "bekleyen": 8
    }
   },
   "gun": [
@@ -354,6 +354,21 @@
      "tutan": 2,
      "beklenen": 1.4,
      "bekleyen": 1
+    }
+   },
+   {
+    "gun": "2026-12-29",
+    "taslak": {
+     "n": 1,
+     "tutan": 1,
+     "beklenen": 0.7,
+     "bekleyen": 7
+    },
+    "yayin": {
+     "n": 0,
+     "tutan": 0,
+     "beklenen": 0,
+     "bekleyen": 7
     }
    }
   ],

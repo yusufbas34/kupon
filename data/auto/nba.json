@@ -833,24 +833,5 @@
   ]
  },
  "ok": true,
- "gece": [
-  {
-   "c": 3414582,
-   "t": "2026-12-29T06:30+03:00",
-   "h": "Denver",
-   "a": "Minnesota",
-   "eh": [
-    "Trevon Brazile",
-    "Spencer Jones"
-   ],
-   "ea": [
-    "Jonathan Kuminga",
-    "Joan Beringer",
-    "Jaylen Clark",
-    "Terrence Shannon Jr.",
-    "Bones Hyland",
-    "Anthony Edwards"
-   ]
-  }
- ]
+ "gece": []
 }
