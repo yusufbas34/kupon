@@ -163,7 +163,7 @@
  },
  "2026-12-29": {
   "3414425|1,5 Üst": {
-   "zaman": "2026-12-29T22:25+03:00",
+   "zaman": "2026-12-29T22:55+03:00",
    "eksik0": {
     "h": [
      "Christian Nørgaard (sakat)",
@@ -370,7 +370,7 @@
    ]
   },
   "3414400|Korner 8,5 Üst": {
-   "zaman": "2026-12-29T22:25+03:00",
+   "zaman": "2026-12-29T22:55+03:00",
    "eksik0": {
     "h": [
      "Flynn Downes (sakat)",
@@ -512,7 +512,7 @@
    ]
   },
   "3414405|ÇŞ 1-2": {
-   "zaman": "2026-12-29T22:25+03:00",
+   "zaman": "2026-12-29T22:55+03:00",
    "eksik0": {
     "h": [
      "Ethan Laird (sakat)",
@@ -528,7 +528,7 @@
    "kadro": true,
    "oran": [
     1.1,
-    1.1
+    1.11
    ],
    "durum": "tamam",
    "son": true,
@@ -536,11 +536,11 @@
    "not_": [
     "Birmingham: beklenen 11'den 1 değişiklik, olağan",
     "Cardiff City: beklenen 11'den 2 değişiklik, olağan",
-    "Oran 1,10 → 1,10, belirgin değişiklik yok"
+    "Oran 1,10 → 1,11, belirgin değişiklik yok"
    ]
   },
   "3409915|3,5 Üst": {
-   "zaman": "2026-12-29T22:25+03:00",
+   "zaman": "2026-12-29T22:55+03:00",
    "eksik0": {
     "h": [
      "Jhon Durán (sakat)",
@@ -548,19 +548,22 @@
     ],
     "a": []
    },
+   "kadro": true,
    "oran": [
     2.01,
-    2.17
+    2.11
    ],
-   "durum": "dikkat",
-   "son": false,
-   "hazir": false,
+   "durum": "tamam",
+   "son": true,
+   "hazir": true,
    "not_": [
-    "Oran 2,01 → 2,17 yükseldi: piyasa bu seçime 4 puan daha az güveniyor"
+    "Benfica: beklenen 11'den 1 değişiklik, olağan",
+    "Sporting CP: beklenen 11'den 2 değişiklik, olağan",
+    "Oran 2,01 → 2,11, belirgin değişiklik yok"
    ]
   },
   "3414425|İY 1,5 Üst": {
-   "zaman": "2026-12-29T22:25+03:00",
+   "zaman": "2026-12-29T22:55+03:00",
    "eksik0": {
     "h": [
      "Christian Nørgaard (sakat)",
