@@ -1,0 +1,18 @@
+{
+ "duzeltme": [
+  {"gun": "2026-12-25", "sorun": "Az bilinen liglerden de kupon çıkıyordu; İran, Mısır gibi liglerde kadro ve istatistik bilgisi çok azdı.", "yapilan": "Yalnızca seçilen 23 futbol ve 18 basketbol ligine bakılıyor."},
+  {"gun": "2026-12-25", "sorun": "Takımın gol formu yalnızca son 5 maçtan hesaplanıyordu, birkaç uç skor tahmini bozuyordu.", "yapilan": "Son 20 maç ve lig ortalaması birlikte kullanılıyor. 4.194 maçlık denemede eskisinden isabetli çıktı."},
+  {"gun": "2026-12-26", "sorun": "Kullandığımız modelin ev sahibi ve beraberlik yüzdeleri birbirine karışıyordu.", "yapilan": "Yüzdeler doğru yerine alındı, o gün etkilenen iki seçimin güveni yeniden yazıldı."},
+  {"gun": "2026-12-27", "sorun": "Gol ve maç sonucunda, iki takımın son maçlarda en çok tutturduğu seçimi öne alıyorduk. 2.678 seçimde sınadık: bu oran çok parlakken seçimlerin %76'sı beklenirken %71'i tuttu.", "yapilan": "Bu sayı gol ve maç sonucunda artık sırayı ve güveni etkilemiyor."},
+  {"gun": "2026-12-27", "sorun": "Çifte şanslar yatıyordu: hesap beraberliği olduğundan az gösteriyordu (beklenen %24,3, gerçek %26,1).", "yapilan": "Maç sonucu hesabı 45.857 maçla yeniden ayarlandı."},
+  {"gun": "2026-12-27", "sorun": "1,5 Üst'te iki kapalı maçı gollü sandık (Kortrijk – Cercle ve La Louviere – Beveren, ikisi de 0-1).", "yapilan": "1,5 Üst'e ek kontrol geldi: beklenen toplam golü en az 2,9 olan maçlar öne alınıyor."},
+  {"gun": "2026-12-27", "sorun": "Birçok takımın korner geçmişi eksikti.", "yapilan": "Korner ortalamaları yeni bir kaynaktan her gece dolduruluyor."},
+  {"gun": "2026-12-27", "sorun": "Canlı önerilerde goller maça eşit dağılıyor sayılıyordu, bu yüzden öneri hep alta kayıyordu.", "yapilan": "Gollerin %55'inin ikinci yarıda geldiği hesaba katılıyor."},
+  {"gun": "2026-12-28", "sorun": "N. Madeira gibi bazı takımların adı kaynaklarla eşleşmiyor, verisi boş kalıyordu.", "yapilan": "Adlar eşleştirildi. Ayrıca maçtan önce kadro ve oran bir kez daha kontrol ediliyor."},
+  {"gun": "2026-12-28", "sorun": "Gün içinde eklenen kuponlarda bazı çalışanların puanı eksikti.", "yapilan": "Dört ajanın puanı olmadan kupon eklenemiyor, Danışman da her kuponu puanlıyor."},
+  {"gun": "2026-12-29", "sorun": "Sürpriz kuponda taraf ve oyuncu seçimleri tutmuyordu, 8–30 oran hedefi de çok yüksekti.", "yapilan": "Oran 8–15'e indi. Taraf ve oyuncu seçimi kalktı; gol ve korner performansına göre seçiliyor."}
+ ],
+ "yorum": {
+  "2026-12-21": "Ajanların ilk üç günü. Korner üç kuponun üçünü de tutturdu. 1,5 Üst'te iki maçta gol beklentimiz yüksek kaldı, çifte şansta bir maçı yanlış okuduk, bir maçta da şanssızdık. Sürpriz kupon iki kez yattı. Bu hatalardan gol, maç sonucu ve 1,5 Üst hesaplarına düzeltme çıktı."
+ }
+}

@@ -1,0 +1,341 @@
+{
+ "tum": {
+  "bas": "2026-12-25",
+  "son": "2026-12-29",
+  "kupon": {
+   "n": 15,
+   "tutan": 10,
+   "beklenen": 9.3,
+   "donus": 11.59,
+   "bekleyen": 7
+  },
+  "tur": {
+   "Sürpriz": {
+    "n": 3,
+    "tutan": 0,
+    "beklenen": 0.2,
+    "donus": 0.0,
+    "bekleyen": 1
+   },
+   "Günün Tek Maçı": {
+    "n": 1,
+    "tutan": 1,
+    "beklenen": 0.8,
+    "donus": 1.08,
+    "bekleyen": 1
+   },
+   "Basket": {
+    "n": 3,
+    "tutan": 2,
+    "beklenen": 2.0,
+    "donus": 2.13,
+    "bekleyen": 0
+   },
+   "1,5 Üst": {
+    "n": 3,
+    "tutan": 1,
+    "beklenen": 1.7,
+    "donus": 1.16,
+    "bekleyen": 2
+   },
+   "Korner": {
+    "n": 4,
+    "tutan": 4,
+    "beklenen": 2.4,
+    "donus": 4.93,
+    "bekleyen": 2
+   },
+   "Maç Sonucu": {
+    "n": 3,
+    "tutan": 1,
+    "beklenen": 1.7,
+    "donus": 1.13,
+    "bekleyen": 2
+   },
+   "Karışık": {
+    "n": 1,
+    "tutan": 1,
+    "beklenen": 0.5,
+    "donus": 1.16,
+    "bekleyen": 0
+   }
+  },
+  "secim": {
+   "n": 26,
+   "tutan": 21,
+   "beklenen": 19.6
+  },
+  "neden": {
+   "sans": 1,
+   "okuma": 3,
+   "belirsiz": 1
+  },
+  "satir": [
+   "15 kuponun 10 tanesi tuttu, beklenen 9,3: beklendiği kadar. Sayı az, hüküm vermek için erken.",
+   "Hepsi eşit oynansaydı 100 birimin 77 birimi dönerdi.",
+   "En iyi giden: Korner (4/4).",
+   "En çok zorlanan: 1,5 Üst (1/3)."
+  ],
+  "yorum": null,
+  "duzeltme": [
+   {
+    "gun": "2026-12-29",
+    "sorun": "Sürpriz kuponda taraf ve oyuncu seçimleri tutmuyordu, 8–30 oran hedefi de çok yüksekti.",
+    "yapilan": "Oran 8–15'e indi. Taraf ve oyuncu seçimi kalktı; gol ve korner performansına göre seçiliyor."
+   },
+   {
+    "gun": "2026-12-28",
+    "sorun": "Gün içinde eklenen kuponlarda bazı çalışanların puanı eksikti.",
+    "yapilan": "Dört ajanın puanı olmadan kupon eklenemiyor, Danışman da her kuponu puanlıyor."
+   },
+   {
+    "gun": "2026-12-28",
+    "sorun": "N. Madeira gibi bazı takımların adı kaynaklarla eşleşmiyor, verisi boş kalıyordu.",
+    "yapilan": "Adlar eşleştirildi. Ayrıca maçtan önce kadro ve oran bir kez daha kontrol ediliyor."
+   },
+   {
+    "gun": "2026-12-27",
+    "sorun": "Canlı önerilerde goller maça eşit dağılıyor sayılıyordu, bu yüzden öneri hep alta kayıyordu.",
+    "yapilan": "Gollerin %55'inin ikinci yarıda geldiği hesaba katılıyor."
+   },
+   {
+    "gun": "2026-12-27",
+    "sorun": "Birçok takımın korner geçmişi eksikti.",
+    "yapilan": "Korner ortalamaları yeni bir kaynaktan her gece dolduruluyor."
+   },
+   {
+    "gun": "2026-12-27",
+    "sorun": "1,5 Üst'te iki kapalı maçı gollü sandık (Kortrijk – Cercle ve La Louviere – Beveren, ikisi de 0-1).",
+    "yapilan": "1,5 Üst'e ek kontrol geldi: beklenen toplam golü en az 2,9 olan maçlar öne alınıyor."
+   },
+   {
+    "gun": "2026-12-27",
+    "sorun": "Çifte şanslar yatıyordu: hesap beraberliği olduğundan az gösteriyordu (beklenen %24,3, gerçek %26,1).",
+    "yapilan": "Maç sonucu hesabı 45.857 maçla yeniden ayarlandı."
+   },
+   {
+    "gun": "2026-12-27",
+    "sorun": "Gol ve maç sonucunda, iki takımın son maçlarda en çok tutturduğu seçimi öne alıyorduk. 2.678 seçimde sınadık: bu oran çok parlakken seçimlerin %76'sı beklenirken %71'i tuttu.",
+    "yapilan": "Bu sayı gol ve maç sonucunda artık sırayı ve güveni etkilemiyor."
+   },
+   {
+    "gun": "2026-12-26",
+    "sorun": "Kullandığımız modelin ev sahibi ve beraberlik yüzdeleri birbirine karışıyordu.",
+    "yapilan": "Yüzdeler doğru yerine alındı, o gün etkilenen iki seçimin güveni yeniden yazıldı."
+   },
+   {
+    "gun": "2026-12-25",
+    "sorun": "Takımın gol formu yalnızca son 5 maçtan hesaplanıyordu, birkaç uç skor tahmini bozuyordu.",
+    "yapilan": "Son 20 maç ve lig ortalaması birlikte kullanılıyor. 4.194 maçlık denemede eskisinden isabetli çıktı."
+   },
+   {
+    "gun": "2026-12-25",
+    "sorun": "Az bilinen liglerden de kupon çıkıyordu; İran, Mısır gibi liglerde kadro ve istatistik bilgisi çok azdı.",
+    "yapilan": "Yalnızca seçilen 23 futbol ve 18 basketbol ligine bakılıyor."
+   }
+  ]
+ },
+ "hafta": [
+  {
+   "bas": "2026-12-28",
+   "son": "2027-01-03",
+   "kupon": {
+    "n": 3,
+    "tutan": 3,
+    "beklenen": 2.0,
+    "donus": 3.31,
+    "bekleyen": 7
+   },
+   "tur": {
+    "Sürpriz": {
+     "n": 1,
+     "tutan": 0,
+     "beklenen": 0.1,
+     "donus": 0.0,
+     "bekleyen": 1
+    },
+    "Günün Tek Maçı": {
+     "n": 1,
+     "tutan": 1,
+     "beklenen": 0.8,
+     "donus": 1.08,
+     "bekleyen": 1
+    },
+    "Basket": {
+     "n": 1,
+     "tutan": 1,
+     "beklenen": 0.7,
+     "donus": 1.05,
+     "bekleyen": 0
+    },
+    "1,5 Üst": {
+     "n": 0,
+     "tutan": 0,
+     "beklenen": 0.0,
+     "donus": 0.0,
+     "bekleyen": 2
+    },
+    "Korner": {
+     "n": 1,
+     "tutan": 1,
+     "beklenen": 0.5,
+     "donus": 1.18,
+     "bekleyen": 2
+    },
+    "Maç Sonucu": {
+     "n": 0,
+     "tutan": 0,
+     "beklenen": 0.0,
+     "donus": 0.0,
+     "bekleyen": 2
+    }
+   },
+   "secim": {
+    "n": 4,
+    "tutan": 4,
+    "beklenen": 3.0
+   },
+   "neden": {},
+   "satir": [
+    "3 kuponun 3 tanesi tuttu, beklenen 2,0: beklenenden iyi. Sayı az, hüküm vermek için erken.",
+    "Hepsi eşit oynansaydı 100 birimin 110 birimi dönerdi."
+   ],
+   "yorum": null,
+   "duzeltme": [
+    {
+     "gun": "2026-12-29",
+     "sorun": "Sürpriz kuponda taraf ve oyuncu seçimleri tutmuyordu, 8–30 oran hedefi de çok yüksekti.",
+     "yapilan": "Oran 8–15'e indi. Taraf ve oyuncu seçimi kalktı; gol ve korner performansına göre seçiliyor."
+    },
+    {
+     "gun": "2026-12-28",
+     "sorun": "Gün içinde eklenen kuponlarda bazı çalışanların puanı eksikti.",
+     "yapilan": "Dört ajanın puanı olmadan kupon eklenemiyor, Danışman da her kuponu puanlıyor."
+    },
+    {
+     "gun": "2026-12-28",
+     "sorun": "N. Madeira gibi bazı takımların adı kaynaklarla eşleşmiyor, verisi boş kalıyordu.",
+     "yapilan": "Adlar eşleştirildi. Ayrıca maçtan önce kadro ve oran bir kez daha kontrol ediliyor."
+    }
+   ],
+   "hafta": "2026-12-28",
+   "bitti": false
+  },
+  {
+   "bas": "2026-12-25",
+   "son": "2026-12-27",
+   "kupon": {
+    "n": 12,
+    "tutan": 7,
+    "beklenen": 7.2,
+    "donus": 8.28,
+    "bekleyen": 0
+   },
+   "tur": {
+    "Sürpriz": {
+     "n": 2,
+     "tutan": 0,
+     "beklenen": 0.1,
+     "donus": 0.0,
+     "bekleyen": 0
+    },
+    "Basket": {
+     "n": 2,
+     "tutan": 1,
+     "beklenen": 1.4,
+     "donus": 1.08,
+     "bekleyen": 0
+    },
+    "1,5 Üst": {
+     "n": 3,
+     "tutan": 1,
+     "beklenen": 1.7,
+     "donus": 1.16,
+     "bekleyen": 0
+    },
+    "Korner": {
+     "n": 3,
+     "tutan": 3,
+     "beklenen": 1.9,
+     "donus": 3.75,
+     "bekleyen": 0
+    },
+    "Maç Sonucu": {
+     "n": 3,
+     "tutan": 1,
+     "beklenen": 1.7,
+     "donus": 1.13,
+     "bekleyen": 0
+    },
+    "Karışık": {
+     "n": 1,
+     "tutan": 1,
+     "beklenen": 0.5,
+     "donus": 1.16,
+     "bekleyen": 0
+    }
+   },
+   "secim": {
+    "n": 22,
+    "tutan": 17,
+    "beklenen": 16.7
+   },
+   "neden": {
+    "sans": 1,
+    "okuma": 3,
+    "belirsiz": 1
+   },
+   "satir": [
+    "12 kuponun 7 tanesi tuttu, beklenen 7,2: beklendiği kadar. Sayı az, hüküm vermek için erken.",
+    "Hepsi eşit oynansaydı 100 birimin 69 birimi dönerdi.",
+    "En iyi giden: Korner (3/3).",
+    "En çok zorlanan: 1,5 Üst (1/3)."
+   ],
+   "yorum": "Ajanların ilk üç günü. Korner üç kuponun üçünü de tutturdu. 1,5 Üst'te iki maçta gol beklentimiz yüksek kaldı, çifte şansta bir maçı yanlış okuduk, bir maçta da şanssızdık. Sürpriz kupon iki kez yattı. Bu hatalardan gol, maç sonucu ve 1,5 Üst hesaplarına düzeltme çıktı.",
+   "duzeltme": [
+    {
+     "gun": "2026-12-27",
+     "sorun": "Canlı önerilerde goller maça eşit dağılıyor sayılıyordu, bu yüzden öneri hep alta kayıyordu.",
+     "yapilan": "Gollerin %55'inin ikinci yarıda geldiği hesaba katılıyor."
+    },
+    {
+     "gun": "2026-12-27",
+     "sorun": "Birçok takımın korner geçmişi eksikti.",
+     "yapilan": "Korner ortalamaları yeni bir kaynaktan her gece dolduruluyor."
+    },
+    {
+     "gun": "2026-12-27",
+     "sorun": "1,5 Üst'te iki kapalı maçı gollü sandık (Kortrijk – Cercle ve La Louviere – Beveren, ikisi de 0-1).",
+     "yapilan": "1,5 Üst'e ek kontrol geldi: beklenen toplam golü en az 2,9 olan maçlar öne alınıyor."
+    },
+    {
+     "gun": "2026-12-27",
+     "sorun": "Çifte şanslar yatıyordu: hesap beraberliği olduğundan az gösteriyordu (beklenen %24,3, gerçek %26,1).",
+     "yapilan": "Maç sonucu hesabı 45.857 maçla yeniden ayarlandı."
+    },
+    {
+     "gun": "2026-12-27",
+     "sorun": "Gol ve maç sonucunda, iki takımın son maçlarda en çok tutturduğu seçimi öne alıyorduk. 2.678 seçimde sınadık: bu oran çok parlakken seçimlerin %76'sı beklenirken %71'i tuttu.",
+     "yapilan": "Bu sayı gol ve maç sonucunda artık sırayı ve güveni etkilemiyor."
+    },
+    {
+     "gun": "2026-12-26",
+     "sorun": "Kullandığımız modelin ev sahibi ve beraberlik yüzdeleri birbirine karışıyordu.",
+     "yapilan": "Yüzdeler doğru yerine alındı, o gün etkilenen iki seçimin güveni yeniden yazıldı."
+    },
+    {
+     "gun": "2026-12-25",
+     "sorun": "Takımın gol formu yalnızca son 5 maçtan hesaplanıyordu, birkaç uç skor tahmini bozuyordu.",
+     "yapilan": "Son 20 maç ve lig ortalaması birlikte kullanılıyor. 4.194 maçlık denemede eskisinden isabetli çıktı."
+    },
+    {
+     "gun": "2026-12-25",
+     "sorun": "Az bilinen liglerden de kupon çıkıyordu; İran, Mısır gibi liglerde kadro ve istatistik bilgisi çok azdı.",
+     "yapilan": "Yalnızca seçilen 23 futbol ve 18 basketbol ligine bakılıyor."
+    }
+   ],
+   "hafta": "2026-12-21",
+   "bitti": true
+  }
+ ]
+}

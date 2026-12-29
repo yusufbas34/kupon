@@ -18,8 +18,6 @@ ISARET = {"ayrisma": "Kaynaklar anlaşamıyor (piyasa ile model, kornerde kendi 
           "haber": "Güncel kadro haberi yok", "korner": "Korner beklentisi çizgiye 1 kornerden yakın", "oran": "Oran 1,07 ve altı", "dn": "Nesine'nin oran vermediği seçim"}
 # Ölçüldü (27.12.2026, BSD, 14 lig, bu sezon): bu durumlardaki maçlar da piyasanın beklediği kadar tuttu; oran bunları zaten hesaba katıyor. Ders sayılmaz.
 SUCSUZ = [["1,5 Üst'te maç başı 1 golden az atan takım", 404, 77.9, 78.7], ["ÇŞ 1-2'de son 10 maçta 4 ve üstü beraberlik", 239, 75.2, 75.3], ["ÇŞ 1-2'de denk güçler", 274, 72.9, 75.5]]
-# Ölçülüp düzeltilen kendi yanlışlarımız: (gün, ne yapıyorduk, ölçüm, ne değişti)
-DUZELTME = [["2026-12-27", "Gol ve maç sonucu seçimlerinde, iki takımın son maçlarda en çok tutturduğu seçimi öne alıyorduk.", "14 ligde 2.678 seçimde sınadık. Bu oran piyasadan belirgin yüksekken seçimlerin %76,1'i beklenirken %71,0'ı tuttu (259 seçim).", "Bu sayı gol ve maç sonucunda artık sırayı ve güveni etkilemiyor. Kornerde aynı sorun görünmedi, orada sürüyor."]]
 KARAR = {"sans": "Şanssızlık", "okuma": "Yanlış okuma", "arada": "Ortada", "belirsiz": "Veri yetersiz"}
 f1 = lambda x: K.tr(x, 1)
 
@@ -114,11 +112,53 @@ def kapanis(gun, i, OR, HR):
 
 def kaynak_oran(): return K.oku(os.path.join(K.AUTO, "oran.json"), {}), K.oku(os.path.join(K.AUTO, "hareket.json"), {}).get("kapanis", {})
 
+KUPON_AD = [("Genel Kupon", "Sürpriz"), ("Günün Tek Maçı", "Günün Tek Maçı"), ("Basket", "Basket"), ("1,5 Üst", "1,5 Üst"), ("Korner", "Korner"), ("Maç Sonucu", "Maç Sonucu")]
+def kupon_ad(n): return next((a for b, a in KUPON_AD if n.startswith(b)), "Karışık")
+
+def donem_ozet(bas, son, GK, Y, DZ, yorum=None):
+    """Bir dönemin (bas ve son dahil) karnesi. GK: [(gün, kuponlar)], Y: yatan seçimler, DZ: düzeltme defteri. Sürpriz kupon ayrı durur, toplama girmez."""
+    T = {}; SC = [0, 0, 0.0]; top = dict(n=0, tutan=0, beklenen=0.0, donus=0.0, bekleyen=0)
+    for g, C in GK:
+        if not bas <= g <= son: continue
+        for c in C:
+            ad = kupon_ad(c["name"]); t = T.setdefault(ad, dict(n=0, tutan=0, beklenen=0.0, donus=0.0, bekleyen=0))
+            for k in (t, *([top] if ad != "Sürpriz" else [])):
+                if c["status"] in ("won", "lost"): w = c["status"] == "won"; k["n"] += 1; k["tutan"] += w; k["beklenen"] += float(c["conf"]) / 100; k["donus"] += K.sayi(c["odd"]) * w
+                elif c["status"] == "pending": k["bekleyen"] += 1
+            if ad != "Sürpriz":
+                for i in c["items"]:
+                    if i["res"] in ("won", "lost") and i.get("pr"): SC[0] += 1; SC[1] += i["res"] == "won"; SC[2] += i["pr"] / 100
+    for k in (top, *T.values()): k["beklenen"], k["donus"] = round(k["beklenen"], 1), round(k["donus"], 2)
+    M = []; n, w, b = top["n"], top["tutan"], top["beklenen"]
+    if n:
+        s = (b * (1 - b / n)) ** .5 or 1; M.append(f"{n} kuponun {w} tanesi tuttu, beklenen {f1(b)}: {'beklenenden iyi' if w - b > s else 'beklenenden kötü' if b - w > s else 'beklendiği kadar'}." + (" Sayı az, hüküm vermek için erken." if n < 30 else ""))
+        M.append(f"Hepsi eşit oynansaydı 100 birimin {round(100 * top['donus'] / n)} birimi dönerdi.")
+        L = sorted(((v["tutan"] / v["n"] - v["beklenen"] / v["n"], a, v) for a, v in T.items() if v["n"] >= 2 and a != "Sürpriz"), key=lambda q: q[0])
+        if len(L) > 1 and L[-1][0] > 0: M.append(f"En iyi giden: {L[-1][1]} ({L[-1][2]['tutan']}/{L[-1][2]['n']}).")
+        if len(L) > 1 and L[0][0] < 0: M.append(f"En çok zorlanan: {L[0][1]} ({L[0][2]['tutan']}/{L[0][2]['n']}).")
+    return dict(bas=bas, son=son, kupon=top, tur={a: T[a] for a in [q[1] for q in KUPON_AD] + ["Karışık"] if a in T}, secim=dict(n=SC[0], tutan=SC[1], beklenen=round(SC[2], 1)),
+                neden={k: v for k in KARAR if (v := sum(y["karar"] == k and bas <= y["gun"] <= son and y["tur"] != "genel" for y in Y))}, satir=M, yorum=yorum, duzeltme=[d for d in DZ[::-1] if bas <= d["gun"] <= son])
+
+def haftalar(GK, Y, D, bugun):
+    """[baştan beri, bu hafta, geçen hafta, ...]; hafta pazartesiden pazara. Pazartesi günü geçen hafta kendiliğinden kapanır."""
+    b0 = dt.date.fromisoformat(K.KARNE_BAS); p = b0 - dt.timedelta(days=b0.weekday()); DZ, YR = D.get("duzeltme", []), D.get("yorum", {}); H = []
+    while p <= bugun:
+        q = p + dt.timedelta(days=6); H.append(donem_ozet(max(str(p), K.KARNE_BAS), str(q), GK, Y, DZ, YR.get(str(p))) | {"hafta": str(p), "bitti": q < bugun}); p += dt.timedelta(days=7)
+    return dict(tum=donem_ozet(K.KARNE_BAS, str(bugun), GK, Y, DZ), hafta=H[::-1])
+
+def pazartesi(bugun):
+    """Pazartesi sabahı koordinatöre: geçen haftanın sayıları ve yorum isteği. Yorum yazıldıysa ya da gün pazartesi değilse None."""
+    p = str(bugun - dt.timedelta(days=7)); h = next((h for h in K.oku(os.path.join(K.AUTO, "hafta.json"), {}).get("hafta", []) if h["hafta"] == p), None)
+    if bugun.weekday() or not h or h["yorum"] or not (h["kupon"]["n"] or h["tur"]): return None
+    return f"## PAZARTESİ: geçen haftanın değerlendirmesi ({h['bas']} – {h['son']})\n" + " ".join(h["satir"]) + " Türler: " + ", ".join(f"{a} {v['tutan']}/{v['n']}" for a, v in h["tur"].items()) + ". Yatanlar: " + (", ".join(f"{v} {KARAR[k].lower()}" for k, v in h["neden"].items()) or "yok") + \
+           f". Düzeltme: {len(h['duzeltme'])}.\nKoordinatör: SISTEM.md \"Haftalık değerlendirme\" bölümünü uygula (data/degerlendirme.json, yorum anahtarı {p})."
+
 def guncelle():
     S = K.oku(os.path.join(K.AUTO, "sonuc.json"), {}); A = {r["kod"]: r for r in K.arsiv_oku()}; OR, HR = kaynak_oran(); gun = str(K.simdi().date())
-    TG = {t: [] for t in (*K.TUR, "basket")}; IG = {k: [] for k in ISARET}; Y = []; KP = []; UY = {}
+    TG = {t: [] for t in (*K.TUR, "basket")}; IG = {k: [] for k in ISARET}; Y = []; KP = []; UY = {}; GK = []
     for y in sorted(glob.glob(K.VERI + "/20*.json")):
         d = K.oku(y, {}); g = d.get("date", ""); C = d.get("coupons", []); K.uygula(C, S.get(g, {})); I = {k: [] for k in ISARET}
+        if g >= K.KARNE_BAS: GK.append((g, C))
         for c in C:
             bk = "Basket" in c["name"]; gn = c["name"] == K.GENEL; t = "basket" if bk else c.get("tur")
             if t == "tek": t = K.secim_tur(c["items"][0]["p"])      # tek maç, seçiminin türünde sayılır
@@ -134,12 +174,13 @@ def guncelle():
                     kr, n = ("belirsiz", "Basket istatistiği henüz yorumlanmıyor.") if bk else otopsi(i, A.get(str(i.get("code"))))
                     Y.append(dict(tur=t, gun=g, kupon=c["name"], kod=K.ank(i), m=i["m"], l=i["l"].strip(), p=i["p"], o=i["o"], pr=i["pr"], skor=i["score"], karar=kr, neden=n, isaret=L, kapanis=k))
         for k in IG: IG[k].append((g, I[k])) if I[k] else None
+    K.yaz(os.path.join(K.AUTO, "hafta.json"), haftalar(GK, Y, K.oku(os.path.join(K.VERI, "degerlendirme.json"), {}), K.simdi().date()))
     say_ = lambda L: dict(n=len(L), tutan=sum(x["w"] for x in L))
     ay = lambda f: [x for x in KP if f(x["al"] / x["son"] - 1)]
     kp = dict(n=len(KP), dustu=say_(ay(lambda v: v > .004)), ayni=say_(ay(lambda v: abs(v) <= .004)), cikti=say_(ay(lambda v: v < -.004)), ort=round(100 * sum(x["al"] / x["son"] - 1 for x in KP) / len(KP), 2) if KP else None,
               tur={t: [len(v), round(100 * sum(v) / len(v), 2)] for t in (*K.TUR, "genel") if (v := [x["al"] / x["son"] - 1 for x in KP if x["t"] == t])})
     IS = {k: say(IG[k], gun, GUN["isaret"]) | {"ad": ISARET[k]} for k in ISARET}; TR = {t: tur_ozeti(t, TG[t], Y) | {"ad": "Basket" if t == "basket" else K.TUR[t][0]} for t in TG}
-    K.yaz(YOL, dict(zaman=K.simdi().isoformat(timespec="minutes"), esik=dict(n=N, z=Z, ders_n=DERS_N, ders_pencere=DERS_PENCERE, isaret_gun=GUN["isaret"]), tur=TR, isaret=IS, sucsuz=SUCSUZ, duzeltme=DUZELTME, kapanis=kp, uyari=UY, sayim={k: sum(y["karar"] == k for y in Y) for k in KARAR}, yatan=Y[::-1][:60]))
+    K.yaz(YOL, dict(zaman=K.simdi().isoformat(timespec="minutes"), esik=dict(n=N, z=Z, ders_n=DERS_N, ders_pencere=DERS_PENCERE, isaret_gun=GUN["isaret"]), tur=TR, isaret=IS, sucsuz=SUCSUZ, kapanis=kp, uyari=UY, sayim={k: sum(y["karar"] == k for y in Y) for k in KARAR}, yatan=Y[::-1][:60]))
 
 def durum(gun):
     """Sabah kupon kurulurken: (kural olan işaretler, şüpheli işaretler)"""
@@ -150,7 +191,7 @@ def ozet_satirlari():
     H = K.oku(YOL, {})
     if not H: return []
     g2 = str(K.simdi().date() - dt.timedelta(days=2)); sy = lambda v: f"{v['ad']} {v['tutan']}/{v['n']} (beklenen {f1(v['beklenen'])})"
-    o = ["\n## Hata analisti", "Son yatanlar: " + (" · ".join(f"{y['m']} {y['p']}: {KARAR[y['karar']].lower()}, {y['neden']}" for y in H["yatan"] if y["gun"] >= g2) or "yok")]
+    o = [*(["\n" + p] if (p := pazartesi(K.simdi().date())) else []), "\n## Hata analisti", "Son yatanlar: " + (" · ".join(f"{y['m']} {y['p']}: {KARAR[y['karar']].lower()}, {y['neden']}" for y in H["yatan"] if y["gun"] >= g2) or "yok")]
     if (L := [v for v in H["isaret"].values() if v.get("dinlenme")]): o.append("KURAL, bu işareti taşıyan seçim kupona alınmaz: " + " · ".join(map(sy, L)))
     if (L := [v for v in H["isaret"].values() if v.get("suphe") and not v.get("dinlenme")]): o.append("Şüpheli işaret (kural değil; bunu taşıyan seçimi savunmak için ek gerekçe iste): " + " · ".join(map(sy, L)))
     if (D := dersler()): o.append("Ek kontrol (yanlış okumadan sonra; güveni ve puanı düşürme, bu kontrolü geçen maçı öne al): " + " · ".join(f"{a}: {k}" for a, k in D.items()))

@@ -174,5 +174,10 @@ _sx = [r["coupons"][0]["items"][0] for r in _sl["rungs"]]; esit([_sx[0].get("ham
 esit(K.tamamla(_sl["rungs"][0]["coupons"], _tam["rungs"][0]["coupons"]), _tam["rungs"][0]["coupons"], "yayın dosyasında ayrıntı kaybolmaz")
 import dis_gorus as _dg
 esit([_dg.esle("N. Madeira", ["CS Marítimo", "CD Nacional", "FC Porto"]), _dg.esle("Maritimo", ["CS Marítimo", "CD Nacional"])], ["CD Nacional", "CS Marítimo"], "Nacional eşleşmesi")
+_hk = lambda n, st, o="1,20", cf=60: dict(name=n, status=st, odd=o, conf=cf, items=[dict(res=st, pr=77)])
+_hf = hata.haftalar([("2026-12-26", [_hk("Korner Kuponu 1", "won"), _hk("Korner Kuponu 2", "won"), _hk("1,5 Üst Kuponu 1", "lost"), _hk("1,5 Üst Kuponu 2", "lost"), _hk(K.GENEL, "lost", "9,00", 6)]), ("2026-12-28", [_hk("Basket Kuponu", "pending")])],
+                    [dict(gun="2026-12-26", karar="okuma", tur="gol")], {"duzeltme": [dict(gun="2026-12-27"), dict(gun="2026-12-28")], "yorum": {"2026-12-21": "y"}}, dt.date(2026, 12, 29))
+esit([[h["hafta"], h["bitti"], h["kupon"]["n"], h["kupon"]["tutan"], h["kupon"]["bekleyen"], h["yorum"], len(h["duzeltme"])] for h in _hf["hafta"]], [["2026-12-28", False, 0, 0, 1, None, 1], ["2026-12-21", True, 4, 2, 0, "y", 1]], "haftalık özet: hafta sınırı, sürpriz toplama girmez")
+esit([_hf["tum"]["kupon"]["donus"], _hf["tum"]["neden"], _hf["hafta"][1]["bas"], _hf["tum"]["satir"][2:]], [2.4, {"okuma": 1}, "2026-12-25", ["En iyi giden: Korner (2/2).", "En çok zorlanan: 1,5 Üst (0/2)."]], "haftalık özet satırları")
 print("kural testleri tamam" if not kotu else f"{kotu} hata")
 sys.exit(bool(kotu))
