@@ -1,5 +1,5 @@
 {
- "zaman": "2026-12-30T00:38+03:00",
+ "zaman": "2026-12-30T00:43+03:00",
  "esik": {
   "n": 20,
   "z": -2,
@@ -9,14 +9,14 @@
  },
  "tur": {
   "gol": {
-   "n": 7,
-   "tutan": 5,
-   "beklenen": 5.3,
+   "n": 9,
+   "tutan": 6,
+   "beklenen": 6.8,
    "cesit": {
     "Maçta 1,5 Üst": {
-     "n": 7,
-     "tutan": 5,
-     "beklenen": 5.3,
+     "n": 9,
+     "tutan": 6,
+     "beklenen": 6.8,
      "okuma": 2,
      "ders": "beklenen toplam gol hem modelde hem bizim veride en az 2,9 olmalı"
     },
@@ -29,19 +29,20 @@
     }
    },
    "neden": {
-    "okuma": 2
+    "okuma": 2,
+    "belirsiz": 1
    },
    "ad": "1,5 Üst"
   },
   "korner": {
-   "n": 9,
-   "tutan": 9,
-   "beklenen": 7.0,
+   "n": 11,
+   "tutan": 11,
+   "beklenen": 8.5,
    "cesit": {
     "Korner Üst": {
-     "n": 5,
-     "tutan": 5,
-     "beklenen": 3.8,
+     "n": 7,
+     "tutan": 7,
+     "beklenen": 5.3,
      "okuma": 0,
      "ders": null
     },
@@ -57,9 +58,9 @@
    "ad": "Korner"
   },
   "sonuc": {
-   "n": 10,
+   "n": 11,
    "tutan": 8,
-   "beklenen": 7.8,
+   "beklenen": 8.6,
    "cesit": {
     "ÇŞ 1-2": {
      "n": 3,
@@ -69,9 +70,9 @@
      "ders": null
     },
     "ÇŞ 1-X ve X-2": {
-     "n": 6,
+     "n": 7,
      "tutan": 5,
-     "beklenen": 4.7,
+     "beklenen": 5.5,
      "okuma": 0,
      "ders": null
     },
@@ -85,7 +86,8 @@
    },
    "neden": {
     "sans": 1,
-    "okuma": 1
+    "okuma": 1,
+    "belirsiz": 1
    },
    "ad": "Maç Sonucu"
   },
@@ -164,21 +166,21 @@
    "ad": "Korner beklentisi çizgiye 1 kornerden yakın"
   },
   "oran": {
-   "n": 18,
-   "tutan": 16,
-   "beklenen": 13.5,
-   "son_n": 18,
-   "z": 1.35,
+   "n": 21,
+   "tutan": 18,
+   "beklenen": 15.9,
+   "son_n": 21,
+   "z": 1.09,
    "dinlenme": null,
    "suphe": false,
    "ad": "Oran 1,07 ve altı"
   },
   "dn": {
-   "n": 11,
+   "n": 12,
    "tutan": 11,
-   "beklenen": 8.8,
-   "son_n": 11,
-   "z": 1.65,
+   "beklenen": 9.7,
+   "son_n": 12,
+   "z": 0.97,
    "dinlenme": null,
    "suphe": false,
    "ad": "Nesine'nin oran vermediği seçim"
@@ -205,28 +207,28 @@
   ]
  ],
  "kapanis": {
-  "n": 25,
+  "n": 28,
   "dustu": {
-   "n": 8,
-   "tutan": 3
-  },
-  "ayni": {
-   "n": 8,
-   "tutan": 5
-  },
-  "cikti": {
    "n": 9,
    "tutan": 4
   },
-  "ort": -0.45,
+  "ayni": {
+   "n": 9,
+   "tutan": 6
+  },
+  "cikti": {
+   "n": 10,
+   "tutan": 4
+  },
+  "ort": -0.36,
   "tur": {
    "gol": [
-    7,
-    -0.51
+    9,
+    -0.29
    ],
    "korner": [
-    2,
-    1.89
+    3,
+    1.26
    ],
    "sonuc": [
     5,
@@ -243,7 +245,7 @@
   "sans": 7,
   "okuma": 10,
   "arada": 5,
-  "belirsiz": 24
+  "belirsiz": 26
  },
  "yatan": [
   {
@@ -279,6 +281,41 @@
    "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
    "isaret": [],
    "kapanis": 1.99
+  },
+  {
+   "tur": "sonuc",
+   "gun": "2026-12-29",
+   "kupon": "Maç Sonucu Kuponu 1",
+   "kod": "3414408",
+   "m": "W. Bromwich – Preston",
+   "l": "İngiltere Championship",
+   "p": "ÇŞ 1-X",
+   "o": "1,07",
+   "pr": 85,
+   "skor": "İY 0-4, MS 0-6",
+   "karar": "belirsiz",
+   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "isaret": [
+    "oran",
+    "dn"
+   ],
+   "kapanis": null
+  },
+  {
+   "tur": "gol",
+   "gun": "2026-12-29",
+   "kupon": "1,5 Üst Kuponu 2",
+   "kod": "3414404",
+   "m": "Burnley – Lincoln City",
+   "l": "İngiltere Championship",
+   "p": "1,5 Üst",
+   "o": "1,12",
+   "pr": 74,
+   "skor": "İY 0-0, MS 1-0",
+   "karar": "belirsiz",
+   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "isaret": [],
+   "kapanis": 1.15
   },
   {
    "tur": "genel",

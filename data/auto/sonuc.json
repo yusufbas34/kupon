@@ -806,6 +806,41 @@
    "pr": 76,
    "res": "won",
    "score": "İY 0-0, MS 0-0"
+  },
+  "3414404|1,5 Üst": {
+   "m": "Burnley – Lincoln City",
+   "p": "1,5 Üst",
+   "pr": 74,
+   "res": "lost",
+   "score": "İY 0-0, MS 1-0"
+  },
+  "3414407|1,5 Üst": {
+   "m": "Derby County – Sheffield Utd",
+   "p": "1,5 Üst",
+   "pr": 72,
+   "res": "won",
+   "score": "İY 2-0, MS 2-2"
+  },
+  "3414398|Korner 7,5 Üst": {
+   "m": "Swansea City – QPR",
+   "p": "Korner 7,5 Üst",
+   "pr": 74,
+   "res": "won",
+   "score": "İY 1-1, MS 2-2, İY korner 2-2"
+  },
+  "3414401|Korner 7,5 Üst": {
+   "m": "Bristol City – Stoke City",
+   "p": "Korner 7,5 Üst",
+   "pr": 74,
+   "res": "won",
+   "score": "İY 0-0, MS 0-3, İY korner 2-2"
+  },
+  "3414408|ÇŞ 1-X": {
+   "m": "W. Bromwich – Preston",
+   "p": "ÇŞ 1-X",
+   "pr": 85,
+   "res": "lost",
+   "score": "İY 0-4, MS 0-6"
   }
  }
 }
