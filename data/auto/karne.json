@@ -53,10 +53,10 @@
  },
  "secim": {
   "Futbol": {
-   "n": 47,
-   "tutan": 30,
-   "beklenen": 31.8,
-   "donus": 34.61
+   "n": 48,
+   "tutan": 31,
+   "beklenen": 32.2,
+   "donus": 36.62
   },
   "Basket": {
    "n": 3,
@@ -103,10 +103,10 @@
    "donus": 8.76
   },
   "Portekiz Premier Lig": {
-   "n": 6,
-   "tutan": 4,
-   "beklenen": 3.5,
-   "donus": 5.4
+   "n": 7,
+   "tutan": 5,
+   "beklenen": 3.9,
+   "donus": 7.41
   }
  },
  "tur": {
@@ -123,10 +123,10 @@
    "donus": 9.74
   },
   "Üst": {
-   "n": 13,
-   "tutan": 7,
-   "beklenen": 8.7,
-   "donus": 8.46
+   "n": 14,
+   "tutan": 8,
+   "beklenen": 9.1,
+   "donus": 10.47
   },
   "Korner": {
    "n": 16,
@@ -161,10 +161,10 @@
    "donus": 12.33
   },
   "1,30 ve üstü": {
-   "n": 11,
-   "tutan": 2,
-   "beklenen": 4.2,
-   "donus": 4.04
+   "n": 12,
+   "tutan": 3,
+   "beklenen": 4.6,
+   "donus": 6.05
   }
  },
  "model": {
@@ -175,31 +175,31 @@
    "donus": 17.48
   },
   "Model görüşü var": {
-   "n": 27,
-   "tutan": 15,
-   "beklenen": 18.3,
-   "donus": 17.13
+   "n": 28,
+   "tutan": 16,
+   "beklenen": 18.6,
+   "donus": 19.14
   }
  },
  "olcum": {
-  "n": 47,
-  "brier": 0.1758,
-  "temel": 0.2309,
-  "kapanis_n": 30,
+  "n": 48,
+  "brier": 0.1801,
+  "temel": 0.2287,
+  "kapanis_n": 31,
   "dusen": 9,
-  "kapanis_ort": -0.43,
+  "kapanis_ort": -0.46,
   "aralik": [
-   49.5,
-   76.0
+   50.4,
+   76.6
   ],
-  "beklenen": 67.7
+  "beklenen": 67.1
  },
  "yaris": {
-  "n": 27,
-  "piyasa": 0.6355,
-  "model": 0.6492,
-  "fark": 0.0137,
-  "pay": 0.0303
+  "n": 28,
+  "piyasa": 0.6443,
+  "model": 0.6608,
+  "fark": 0.0164,
+  "pay": 0.0297
  },
  "pay": {
   "n": 467,
