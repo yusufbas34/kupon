@@ -26,9 +26,10 @@
        ],
        "sira": 12,
        "o": null,
-       "kod": null,
+       "kod": 3414408,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "m": "W. Bromwich – Preston"
       },
       {
        "id": 214250,
@@ -45,9 +46,10 @@
        ],
        "sira": 17,
        "o": null,
-       "kod": null,
+       "kod": 3414405,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "m": "Birmingham – Cardiff City"
       },
       {
        "id": 214257,
@@ -64,9 +66,10 @@
        ],
        "sira": 13,
        "o": null,
-       "kod": null,
+       "kod": 3414400,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "m": "Southampton – West Ham"
       },
       {
        "id": 211225,
@@ -83,9 +86,10 @@
        ],
        "sira": 5,
        "o": null,
-       "kod": null,
+       "kod": 3416316,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "m": "Aberdeen – Motherwell"
       },
       {
        "id": 211226,
@@ -102,9 +106,10 @@
        ],
        "sira": 1,
        "o": null,
-       "kod": null,
+       "kod": 3416314,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "m": "Dundee Utd – Celtic"
       },
       {
        "id": 211228,
@@ -121,9 +126,10 @@
        ],
        "sira": 6,
        "o": null,
-       "kod": null,
+       "kod": 3416315,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "m": "Kilmarnock – Falkirk"
       },
       {
        "id": 211229,
@@ -140,9 +146,10 @@
        ],
        "sira": 16,
        "o": null,
-       "kod": null,
+       "kod": 3416313,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "m": "Rangers – Dundee"
       },
       {
        "id": 211230,
@@ -159,9 +166,10 @@
        ],
        "sira": 19,
        "o": null,
-       "kod": null,
+       "kod": 3416317,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "m": "St. Johnstone – Hearts"
       },
       {
        "id": 214267,
@@ -431,9 +439,10 @@
        ],
        "sira": 10,
        "o": null,
-       "kod": null,
+       "kod": 3409915,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "m": "Benfica – Sporting CP"
       },
       {
        "id": 211229,
@@ -450,9 +459,10 @@
        ],
        "sira": 18,
        "o": null,
-       "kod": null,
+       "kod": 3416313,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "m": "Rangers – Dundee"
       },
       {
        "id": 211230,
@@ -469,9 +479,10 @@
        ],
        "sira": 3,
        "o": null,
-       "kod": null,
+       "kod": 3416317,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "m": "St. Johnstone – Hearts"
       },
       {
        "id": 209711,
@@ -488,9 +499,10 @@
        ],
        "sira": 16,
        "o": null,
-       "kod": null,
+       "kod": 3416410,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "m": "Ipswich Town – Chelsea"
       },
       {
        "id": 654349,
@@ -506,10 +518,11 @@
         88
        ],
        "sira": 19,
-       "o": null,
-       "kod": null,
+       "o": 1.06,
+       "kod": 3418709,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "m": "AL Ettifaq – AL Fayha"
       },
       {
        "id": 654234,
@@ -526,9 +539,10 @@
        ],
        "sira": 6,
        "o": null,
-       "kod": null,
+       "kod": 3418708,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "m": "AL Khlood – AL Hazem"
       },
       {
        "id": 654237,
@@ -800,7 +814,7 @@
      "hepsi": {
       "n": 20,
       "pr": 2.6,
-      "acik": 0,
+      "acik": 1,
       "oran": null,
       "tutan": 0,
       "yatan": 0,
@@ -835,10 +849,11 @@
         74
        ],
        "sira": 19,
-       "o": null,
-       "kod": null,
+       "o": 1.15,
+       "kod": 3414398,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "m": "Swansea City – QPR"
       },
       {
        "id": 214250,
@@ -855,9 +870,10 @@
        ],
        "sira": 15,
        "o": null,
-       "kod": null,
+       "kod": 3414405,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "m": "Birmingham – Cardiff City"
       },
       {
        "id": 211226,
@@ -874,9 +890,10 @@
        ],
        "sira": 5,
        "o": null,
-       "kod": null,
+       "kod": 3416314,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "m": "Dundee Utd – Celtic"
       },
       {
        "id": 211228,
@@ -892,10 +909,11 @@
         70
        ],
        "sira": 12,
-       "o": null,
-       "kod": null,
+       "o": 1.15,
+       "kod": 3416315,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "m": "Kilmarnock – Falkirk"
       },
       {
        "id": 211229,
@@ -912,9 +930,10 @@
        ],
        "sira": 17,
        "o": null,
-       "kod": null,
+       "kod": 3416313,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "m": "Rangers – Dundee"
       },
       {
        "id": 211230,
@@ -930,10 +949,11 @@
         89
        ],
        "sira": 4,
-       "o": null,
-       "kod": null,
+       "o": 1.1,
+       "kod": 3416317,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "m": "St. Johnstone – Hearts"
       },
       {
        "id": 654237,
@@ -1205,7 +1225,7 @@
      "hepsi": {
       "n": 20,
       "pr": 0.6,
-      "acik": 0,
+      "acik": 3,
       "oran": null,
       "tutan": 0,
       "yatan": 0,
@@ -1214,7 +1234,7 @@
      "guclu": {
       "n": 8,
       "pr": 16.6,
-      "acik": 0,
+      "acik": 1,
       "oran": null,
       "tutan": 0,
       "yatan": 0,
@@ -1224,5 +1244,5 @@
    ]
   }
  ],
- "zaman": "2026-12-29T12:52+03:00"
+ "zaman": "2026-12-29T12:56+03:00"
 }
