@@ -1,0 +1,3464 @@
+{
+ "date": "2026-12-29",
+ "n": 1,
+ "attempt": 2,
+ "oddsAt": "29 Ara 00.40 (Nesine)",
+ "note": "Merdivenin 1. basamağı (2. deneme). Basket maçı kupon yayınlanmadan başladığı için basket kuponu yok. Bugünün önerisi: bu hafta ara ver (son 7 gün net yaklaşık -6,4 birim, -5 eşiği aşıldı); ille oynanacaksa Günün Tek Maçı 3414405 (Birmingham-Cardiff ÇŞ 1-2), en çok kasanın %0,5'i, kayıptan sonra miktar artırma. En güvenilir kupon %76,0; art arda 5 basamak ≈ %25,4. Ek hata kontrolü: Maçta 1,5 Üst; 0 aday geçti. Kaybetmeyi göze alabileceğin kadarıyla oyna kral.",
+ "status": "pending",
+ "coupons": [
+  {
+   "tur": "gol",
+   "name": "1,5 Üst Kuponu 1",
+   "odd": "1,26",
+   "conf": 58.5,
+   "status": "pending",
+   "note": "Nesine'de olmayan seçim: Everton – Man. City (1,5 Üst). Bu maçta yazan oran Avrupa ortalamasıdır, kupon bu haliyle Nesine'de oynanamaz. Risk: pas (başa baş için güven %79,4 gerekir). Pas: 1,26 oran %58,5 güveni karşılamıyor (başa baş %79,4) ve Everton ayağı dış oran.",
+   "items": [
+    {
+     "id": "3414425",
+     "code": 3414425,
+     "m": "Everton – Man. City",
+     "l": "İngiltere Premier Lig",
+     "t": "23:15",
+     "mbs": 1,
+     "p": "1,5 Üst",
+     "o": "1,16",
+     "pm": 80.0,
+     "pl": 77.7,
+     "pf": null,
+     "px": null,
+     "xf": null,
+     "xo": "1,16",
+     "dn": true,
+     "pr": 78,
+     "vt": 85.0,
+     "res": "pending",
+     "score": "",
+     "alt": [],
+     "why": [
+      "Seçim: maçta en az 2 gol olursa tutar, aksi halde yatar.",
+      "Piyasa: Nesine bu seçime oran vermiyor. Avrupa bahis şirketlerinin ortalama oranı 1,16 → pay ayıklanınca %80,0.",
+      "Son maçlarda bu seçim: Everton 16/20 tutardı, Man. City 19/20 tutardı.",
+      "iddaa·lab modeli: beklenen gol 1,05 – 1,80, bu seçim %77,7.",
+      "En olası skorlar (model): 1-1 (%11), 0-1 (%10), 1-2 (%10), 0-2 (%9).",
+      "Everton son 5 maç: Sunderland 0-2 (İ) · Nottingham Forest 1-2 (D) · Fleetwood 4-0 (D) · Brighton 1-2 (D) · Fulham 2-2 (İ) → maç başı 1,6 attı, 1,6 yedi; 2,5 üst 4/5, KG var 3/5.",
+      "Man. City son 5 maç: Newcastle United 2-1 (D) · Hull City 2-1 (İ) · Bradford 5-0 (İ) · Chelsea 3-3 (İ) · Barcelona 1-2 (D) → maç başı 2,6 attı, 1,4 yedi; 2,5 üst 5/5, KG var 4/5.",
+      "Gol istatistiği: Everton maç başı genelde 1,6 attı / 1,6 rakip (son 5), iç sahada 1,8 attı / 1,4 rakip (son 5); Man. City maç başı genelde 2,6 attı / 1,4 rakip (son 5), dış sahada 1,4 attı / 1,8 rakip (son 5).",
+      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 3,0 (1,4 + 1,6) → 1,5 üst %80, 2,5 üst %58, 3,5 üst %35.",
+      "Korner istatistiği: Everton maç başı genelde 6,4 kullandı / 4,8 rakip (son 5), iç sahada 6,5 kullandı / 4,4 rakip (son 5); Man. City maç başı genelde 6,0 kullandı / 5,1 rakip (son 5), dış sahada 5,2 kullandı / 5,1 rakip (son 5).",
+      "Korner birleşik: beklenen toplam 10,4 (5,4 + 5,0) → 7,5 üst %79, 8,5 üst %69, 9,5 üst %58, 10,5 üst %46.",
+      "Aralarındaki son 4 maç istatistiği: Everton 3-3 Man. City · Man. City 2-0 Everton · Everton 0-2 Man. City · Man. City 1-1 Everton; 2,5 üst 1/4.",
+      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %80,2.",
+      "Dış görüş: Football Analytics %75,0, Avrupa piyasası %80,0.",
+      "Risk: Seçimin yatma ihtimali %22.",
+      "Kadro ve sakatlık (BSD): Everton: Christian Nørgaard (sakat), Jack Grealish (sakat); Man. City: Mateo Kovačić (sakat).",
+      "Hata kontrolü: beklenen toplam gol hem modelde hem bizim veride en az 2,9 olmalı; bu maç geçmedi.",
+      "Güven: (%80,0 piyasa + %77,7 model) / 2 → %78.",
+      "Yorum: Birleşik beklenen gol 3,0, 1,5 Üst %80; güven %78. City'nin son 10 maçının hepsinde, Everton'ınkilerin 9'unda en az 2 gol oldu. Oran 1,16 Nesine'de yok, dış oran; başa baş %86,2 güvenin üstünde.",
+      "Kadro: BSD'ye göre Everton'da Nørgaard ve Grealish, City'de Kovačić sakat; ilk 11 tahmini.",
+      "Eksik veri: güncel önizleme ve rotasyon haberi bulunamadı. Maç bazlı ek kontrol (beklenen gol iki kaynakta da en az 2,9) geçmedi."
+     ],
+     "src": [
+      "Nesine bülteni (29 Ara 00.40)",
+      "iddaa·lab modeli (29 Ara 00.40)",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner: BSD, bu sezonun maçları",
+      "Dış görüş: Football Analytics",
+      "Dış görüş: Avrupa piyasası",
+      "Kadro: otomatik kontrol edilmedi"
+     ],
+     "form": {
+      "h": {
+       "team": "Everton",
+       "side": "maç",
+       "last": [
+        {
+         "r": "M",
+         "d": "2026-12-26",
+         "opp": "Sunderland (İ)",
+         "ft": "0-2",
+         "ht": "0-1"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-20",
+         "opp": "Nottingham Forest (D)",
+         "ft": "1-2",
+         "ht": "0-1"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-17",
+         "opp": "Fleetwood (D)",
+         "ft": "4-0",
+         "ht": "1-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-13",
+         "opp": "Brighton (D)",
+         "ft": "1-2",
+         "ht": "0-1"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-06",
+         "opp": "Fulham (İ)",
+         "ft": "2-2",
+         "ht": "1-1"
+        }
+       ]
+      },
+      "a": {
+       "team": "Man. City",
+       "side": "maç",
+       "last": [
+        {
+         "r": "G",
+         "d": "2026-12-26",
+         "opp": "Newcastle United (D)",
+         "ft": "2-1",
+         "ht": "2-1"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-19",
+         "opp": "Hull City (İ)",
+         "ft": "2-1",
+         "ht": "1-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-15",
+         "opp": "Bradford (İ)",
+         "ft": "5-0",
+         "ht": "2-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-12",
+         "opp": "Chelsea (İ)",
+         "ft": "3-3",
+         "ht": "0-1"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-08",
+         "opp": "Barcelona (D)",
+         "ft": "1-2",
+         "ht": "0-1"
+        }
+       ]
+      }
+     },
+     "ham": {
+      "ev": [
+       "12-26 iç Sunderland 0-2 PL",
+       "12-20 dep Nottingham Forest 1-2 PL",
+       "12-17 dep Fleetwood 4-0 İLK",
+       "12-13 dep Brighton 1-2 PL",
+       "12-06 iç Fulham 2-2 PL",
+       "12-02 dep Aston Villa 1-2 PL",
+       "11-29 iç Liverpool 1-1 PL",
+       "11-23 dep Brentford 0-4 PL",
+       "11-06 iç Coventry 3-1 PL",
+       "11-02 dep Newcastle United 1-0 PL"
+      ],
+      "dep": [
+       "12-26 dep Newcastle United 2-1 PL",
+       "12-19 iç Hull City 2-1 PL",
+       "12-15 iç Bradford 5-0 İLK",
+       "12-12 iç Chelsea 3-3 PL",
+       "12-08 dep Barcelona 1-2 UŞL",
+       "12-05 dep Brentford 1-1 PL",
+       "12-02 iç Leeds United 2-0 PL",
+       "11-29 dep Arsenal 2-2 PL",
+       "11-24 iç Napoli 2-2 UŞL",
+       "11-21 iç Fulham 1-1 PL"
+      ],
+      "aralarinda": [
+       "05-04 iç Manchester City 3-3 PL",
+       "10-18 dep Manchester City 0-2 PL",
+       "04-19 iç Manchester City 0-2 PL",
+       "12-26 dep Manchester City 1-1 PL"
+      ],
+      "tablo": {
+       "lig": "Premier Lig 26/27",
+       "n": 20,
+       "h": {
+        "r": 14,
+        "p": 17,
+        "w": 4,
+        "d": 6,
+        "l": 7,
+        "gf": 18,
+        "ga": 25,
+        "pt": 18
+       },
+       "a": {
+        "r": 2,
+        "p": 17,
+        "w": 10,
+        "d": 4,
+        "l": 3,
+        "gf": 34,
+        "ga": 22,
+        "pt": 34,
+        "f": "Şampiyonlar Ligi"
+       }
+      }
+     }
+    },
+    {
+     "id": "3414426",
+     "code": 3414426,
+     "m": "Tottenham – Brighton",
+     "l": "İngiltere Premier Lig",
+     "t": "22:30",
+     "mbs": 1,
+     "p": "1,5 Üst",
+     "o": "1,09",
+     "pm": 76.3,
+     "pl": 75.9,
+     "pf": null,
+     "px": null,
+     "xf": null,
+     "xo": "1,26",
+     "dn": false,
+     "pr": 75,
+     "vt": 75.4,
+     "res": "pending",
+     "score": "",
+     "alt": [],
+     "why": [
+      "Seçim: maçta en az 2 gol olursa tutar, aksi halde yatar.",
+      "Piyasa: Nesine oranı 1,09 → pay ayıklanınca %76,3.",
+      "Son maçlarda bu seçim: Tottenham 16/20 tutardı, Brighton 14/20 tutardı.",
+      "iddaa·lab modeli: beklenen gol 1,33 – 1,42, bu seçim %75,9.",
+      "En olası skorlar (model): 1-1 (%12), 0-1 (%9), 1-2 (%9), 1-0 (%9).",
+      "Tottenham son 5 maç: Bournemouth 1-0 (İ) · Liverpool 1-2 (D) · Hull City 0-2 (D) · Arsenal 1-1 (İ) · Fulham 1-1 (İ) → maç başı 0,8 attı, 1,2 yedi; 2,5 üst 1/5, KG var 3/5.",
+      "Brighton son 5 maç: Fulham 4-0 (D) · Ipswich Town 4-0 (İ) · Panathinaikos 1-1 (D) · Everton 2-1 (İ) · Monaco 2-2 (İ) → maç başı 2,6 attı, 0,8 yedi; 2,5 üst 4/5, KG var 3/5.",
+      "Gol istatistiği: Tottenham maç başı genelde 0,8 attı / 1,2 rakip (son 5), iç sahada 1,4 attı / 0,4 rakip (son 5); Brighton maç başı genelde 2,6 attı / 0,8 rakip (son 5), dış sahada 1,0 attı / 0,6 rakip (son 5).",
+      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,7 (1,2 + 1,5) → 1,5 üst %75, 2,5 üst %51, 3,5 üst %29.",
+      "Korner istatistiği: Tottenham maç başı genelde 6,0 kullandı / 4,0 rakip (son 5), iç sahada 8,0 kullandı / 2,8 rakip (son 5); Brighton maç başı genelde 6,8 kullandı / 4,4 rakip (son 5), dış sahada 6,4 kullandı / 3,8 rakip (son 5).",
+      "Korner birleşik: beklenen toplam 10,3 (6,0 + 4,3) → 7,5 üst %78, 8,5 üst %67, 9,5 üst %56, 10,5 üst %45.",
+      "Sarı kart istatistiği: Tottenham maç başı genelde 2,2 gördü / 2,6 rakip (son 5), iç sahada 2,0 gördü / 1,4 rakip (son 5); Brighton maç başı genelde 2,0 gördü / 2,0 rakip (son 5), dış sahada 2,4 gördü / 1,8 rakip (son 5).",
+      "Sarı kart birleşik: beklenen toplam 4,1 (2,0 + 2,1) → 3,5 üst %59, 4,5 üst %39.",
+      "Aralarındaki son 4 maç istatistiği: Tottenham 2-2 Brighton · Brighton 2-2 Tottenham · Tottenham 1-4 Brighton · Brighton 3-2 Tottenham; 2,5 üst 4/4.",
+      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %75,1.",
+      "Dış piyasa: Avrupa bahis şirketlerinin ortalama oranı 1,26, Nesine 1,09.",
+      "Dış görüş: Avrupa piyasası %74,8.",
+      "Risk: Seçimin yatma ihtimali %25.",
+      "Kadro ve sakatlık (BSD): Tottenham: Mykhailo Mudryk (sakat), Richarlison (sakat), Sávio (sakat), Tosin Adarabioyo (sakat), Wilson Odobert (sakat), Xavi Simons (sakat); Brighton: Kaoru Mitoma (sakat), Lewis Dunk (sakat), Malick Yalcouyé (sakat), Stefanos Tzimas (sakat).",
+      "Hata kontrolü: beklenen toplam gol hem modelde hem bizim veride en az 2,9 olmalı; bu maç geçmedi.",
+      "Güven: (%76,3 piyasa + %75,9 model) / 2, geçmiş maçlar ve dış görüşler daha düşük olduğu için aşağı çekildi → %75.",
+      "Yorum: Piyasa 76,3, model 75,9, geçmiş 75,1 aynı yerde; güven %75. Beklenen gol 2,7 ile çizginin üstünde ama pay geniş değil. Tottenham'ın son 10 maçının 8'i, Brighton'ın 7'si 1,5 üstü bitti.",
+      "Kadro: Tottenham'da 6 (Richarlison, Xavi Simons dahil), Brighton'da 4 (Mitoma, Dunk dahil) sakat oyuncu var.",
+      "Eksik veri: maça ait teyitli kadro haberi bulunamadı. Oran 1,09 için başa baş %91,7, güvenden çok yukarıda."
+     ],
+     "src": [
+      "Nesine bülteni (29 Ara 00.40)",
+      "iddaa·lab modeli (29 Ara 00.40)",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
+      "Dış görüş: Avrupa piyasası",
+      "Kadro: otomatik kontrol edilmedi"
+     ],
+     "form": {
+      "h": {
+       "team": "Tottenham",
+       "side": "maç",
+       "last": [
+        {
+         "r": "G",
+         "d": "2026-12-26",
+         "opp": "Bournemouth (İ)",
+         "ft": "1-0",
+         "ht": "1-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-19",
+         "opp": "Liverpool (D)",
+         "ft": "1-2",
+         "ht": "0-1"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-14",
+         "opp": "Hull City (D)",
+         "ft": "0-2",
+         "ht": "0-2"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-06",
+         "opp": "Arsenal (İ)",
+         "ft": "1-1",
+         "ht": "1-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-03",
+         "opp": "Fulham (İ)",
+         "ft": "1-1",
+         "ht": "0-1"
+        }
+       ]
+      },
+      "a": {
+       "team": "Brighton",
+       "side": "maç",
+       "last": [
+        {
+         "r": "G",
+         "d": "2026-12-26",
+         "opp": "Fulham (D)",
+         "ft": "4-0",
+         "ht": "1-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-20",
+         "opp": "Ipswich Town (İ)",
+         "ft": "4-0",
+         "ht": "1-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-17",
+         "opp": "Panathinaikos (D)",
+         "ft": "1-1",
+         "ht": "1-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-13",
+         "opp": "Everton (İ)",
+         "ft": "2-1",
+         "ht": "1-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-10",
+         "opp": "Monaco (İ)",
+         "ft": "2-2",
+         "ht": "1-0"
+        }
+       ]
+      }
+     },
+     "ham": {
+      "ev": [
+       "12-26 iç Bournemouth 1-0 PL",
+       "12-19 dep Liverpool 1-2 PL",
+       "12-14 dep Hull City 0-2 PL",
+       "12-06 iç Arsenal 1-1 PL",
+       "12-03 iç Fulham 1-1 PL",
+       "11-29 dep Sunderland 2-0 PL",
+       "11-21 iç Ipswich Town 2-0 PL",
+       "11-07 dep Leeds United 0-1 PL",
+       "10-31 iç Crystal Palace 2-0 PL",
+       "10-24 dep Chelsea 2-0 PL"
+      ],
+      "dep": [
+       "12-26 dep Fulham 4-0 PL",
+       "12-20 iç Ipswich Town 4-0 PL",
+       "12-17 dep Panathinaikos 1-1 UAK",
+       "12-13 iç Everton 2-1 PL",
+       "12-10 iç Monaco 2-2 UAK",
+       "12-05 dep Nottingham Forest 0-0 PL",
+       "12-02 dep Bournemouth 0-0 PL",
+       "11-29 iç Newcastle United 0-1 PL",
+       "11-26 iç CS Universitatea Craiova 4-0 UAK",
+       "11-22 dep Hull City 0-2 PL"
+      ],
+      "aralarinda": [
+       "04-18 iç Brighton 2-2 PL",
+       "09-20 dep Brighton 2-2 PL",
+       "05-25 iç Brighton 1-4 PL",
+       "10-06 dep Brighton 2-3 PL"
+      ],
+      "tablo": {
+       "lig": "Premier Lig 26/27",
+       "n": 20,
+       "h": {
+        "r": 11,
+        "p": 17,
+        "w": 6,
+        "d": 5,
+        "l": 6,
+        "gf": 18,
+        "ga": 17,
+        "pt": 23
+       },
+       "a": {
+        "r": 3,
+        "p": 17,
+        "w": 10,
+        "d": 3,
+        "l": 4,
+        "gf": 36,
+        "ga": 11,
+        "pt": 33,
+        "f": "Şampiyonlar Ligi"
+       }
+      }
+     }
+    }
+   ],
+   "id": "d29k1",
+   "puan": {
+    "sef": [
+     4.5,
+     "City ayağı sağlam, Tottenham ayağı az gollü; iki maç birlikte 1,26'ya değmiyor.",
+     "ajan"
+    ],
+    "arastirmaci": [
+     3.0,
+     "Everton ve City için Aralık 2026 önizlemesi bulunamadı, Tottenham'da 6 eksik ve ek kontrol iki maçta da geçmedi, güven pas düzeyinde.",
+     "ajan"
+    ],
+    "analizci": [
+     5.5,
+     "Gol beklentisi iyi (3,0 ve 2,7), ama 1,26 oran için başa baş %79,4, güven %58,5.",
+     "ajan"
+    ],
+    "risk": [
+     2.5,
+     "Oran 1,26 ve güven %58,5 yetmiyor; Everton ayağı dış oran, 100 birimde yaklaşık 74 birim döner.",
+     "ajan"
+    ],
+    "veri": [
+     1.1,
+     "2 seçimin 1 tanesinde dış oranla karşılaştırdım, Nesine ortalama %13 az veriyor.",
+     "hesap"
+    ],
+    "skor": [
+     5,
+     "Karnede bu türden 8 seçim var, yorum için az.",
+     "hesap"
+    ]
+   }
+  },
+  {
+   "tur": "gol",
+   "name": "1,5 Üst Kuponu 2",
+   "odd": "1,29",
+   "conf": 53.3,
+   "status": "pending",
+   "note": "Risk: pas (başa baş için güven %77,5 gerekir). Pas: 1,29 oran %53,3 güvenle riski karşılamıyor; Burnley eksik listesi haberle çelişiyor.",
+   "items": [
+    {
+     "id": "3414404",
+     "code": 3414404,
+     "m": "Burnley – Lincoln City",
+     "l": "İngiltere Championship",
+     "t": "22:45",
+     "mbs": 1,
+     "p": "1,5 Üst",
+     "o": "1,12",
+     "pm": 74.0,
+     "pl": 75.3,
+     "pf": null,
+     "px": null,
+     "xf": "1,34",
+     "xo": null,
+     "dn": false,
+     "pr": 74,
+     "vt": 78.0,
+     "res": "pending",
+     "score": "",
+     "alt": [],
+     "why": [
+      "Seçim: maçta en az 2 gol olursa tutar, aksi halde yatar.",
+      "Piyasa: Nesine oranı 1,12 → pay ayıklanınca %74,0.",
+      "Son maçlarda bu seçim: Burnley 18/20 tutardı, Lincoln City 14/20 tutardı.",
+      "iddaa·lab modeli: beklenen gol 1,53 – 1,18, bu seçim %75,3.",
+      "En olası skorlar (model): 1-1 (%12), 1-0 (%10), 2-1 (%9), 0-1 (%8).",
+      "Burnley son 5 maç: Bolton 1-2 (D) · Stoke City 3-3 (İ) · Sheffield United 0-3 (D) · Southampton 1-1 (D) · Preston 1-1 (İ) → maç başı 1,2 attı, 2,0 yedi; 2,5 üst 3/5, KG var 4/5.",
+      "Lincoln City son 5 maç: West Bromwich 0-0 (İ) · Derby County 1-1 (D) · Norwich City 2-2 (İ) · Stoke City 2-0 (İ) · Cardiff City 2-3 (D) → maç başı 1,4 attı, 1,2 yedi; 2,5 üst 2/5, KG var 3/5.",
+      "Gol istatistiği: Burnley maç başı genelde 1,2 attı / 2,0 rakip (son 5), iç sahada 1,2 attı / 1,6 rakip (son 5); Lincoln City maç başı genelde 1,4 attı / 1,2 rakip (son 5), dış sahada 0,8 attı / 2,2 rakip (son 5).",
+      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,7 (1,5 + 1,2) → 1,5 üst %75, 2,5 üst %50, 3,5 üst %28.",
+      "Korner istatistiği: Burnley maç başı genelde 4,4 kullandı / 5,2 rakip (son 5), iç sahada 5,3 kullandı / 4,5 rakip (son 5); Lincoln City maç başı genelde 3,8 kullandı / 5,7 rakip (son 5), dış sahada 4,9 kullandı / 7,4 rakip (son 5).",
+      "Korner birleşik: beklenen toplam 10,2 (6,1 + 4,1) → 7,5 üst %78, 8,5 üst %67, 9,5 üst %56, 10,5 üst %45.",
+      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %74,8.",
+      "Dış görüş: Football Analytics %81,6, Avrupa piyasası %74,4.",
+      "Risk: Seçimin yatma ihtimali %26.",
+      "Kadro ve sakatlık (BSD): Burnley: Hannibal Mejbri (sakat), Hjalmar Ekdal (sakat), Jacob Bruun Larsen (sakat), Jordan Beyer (sakat), Kyle Walker (sakat), Mike Trésor (sakat), Reo Hatate (sakat); Lincoln City: Conor McGrandles (sakat), Daniel Oyegoke (sakat), Deji Elerewe (sakat).",
+      "Hata kontrolü: beklenen toplam gol hem modelde hem bizim veride en az 2,9 olmalı; bu maç geçmedi.",
+      "Güven: (%74,0 piyasa + %75,3 model) / 2 → %74.",
+      "Yorum: Güven %74, beklenen gol 2,7 ve 1,5 Üst %75. Burnley'nin son 10 maçının 9'unda en az 2 gol oldu, Lincoln'da bu 6. Başa baş %89,3; güven %75 hedefinin de altında.",
+      "Kadro: Burnley'de 7 (Kyle Walker, Trésor dahil), Lincoln'da 3 sakat.",
+      "Eksik veri: güncel haber bulunamadı; bir haber sayfası eksik listesiyle uyuşmuyor."
+     ],
+     "src": [
+      "Nesine bülteni (29 Ara 00.40)",
+      "iddaa·lab modeli (29 Ara 00.40)",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner: BSD, bu sezonun maçları",
+      "Dış görüş: Football Analytics",
+      "Dış görüş: Avrupa piyasası",
+      "Kadro: otomatik kontrol edilmedi"
+     ],
+     "form": {
+      "h": {
+       "team": "Burnley",
+       "side": "maç",
+       "last": [
+        {
+         "r": "M",
+         "d": "2026-12-26",
+         "opp": "Bolton (D)",
+         "ft": "1-2",
+         "ht": "0-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-19",
+         "opp": "Stoke City (İ)",
+         "ft": "3-3",
+         "ht": "0-2"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-12",
+         "opp": "Sheffield United (D)",
+         "ft": "0-3",
+         "ht": "0-3"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-09",
+         "opp": "Southampton (D)",
+         "ft": "1-1",
+         "ht": "0-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-06",
+         "opp": "Preston (İ)",
+         "ft": "1-1",
+         "ht": "1-0"
+        }
+       ]
+      },
+      "a": {
+       "team": "Lincoln City",
+       "side": "maç",
+       "last": [
+        {
+         "r": "B",
+         "d": "2026-12-26",
+         "opp": "West Bromwich (İ)",
+         "ft": "0-0",
+         "ht": "0-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-19",
+         "opp": "Derby County (D)",
+         "ft": "1-1",
+         "ht": "0-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-13",
+         "opp": "Norwich City (İ)",
+         "ft": "2-2",
+         "ht": "2-1"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-09",
+         "opp": "Stoke City (İ)",
+         "ft": "2-0",
+         "ht": "2-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-05",
+         "opp": "Cardiff City (D)",
+         "ft": "2-3",
+         "ht": "0-3"
+        }
+       ]
+      }
+     },
+     "ham": {
+      "ev": [
+       "12-26 dep Bolton 1-2 ŞAM",
+       "12-19 iç Stoke City 3-3 ŞAM",
+       "12-12 dep Sheffield United 0-3 ŞAM",
+       "12-09 dep Southampton 1-1 ŞAM",
+       "12-06 iç Preston 1-1 ŞAM",
+       "11-28 dep Millwall 1-0 ŞAM",
+       "11-25 iç Birmingham 0-2 ŞAM",
+       "11-22 iç Blackburn Rovers 2-2 ŞAM",
+       "11-07 dep Cardiff City 4-5 ŞAM",
+       "11-03 dep Queens Park Rangers 1-1 ŞAM"
+      ],
+      "dep": [
+       "12-26 iç West Bromwich 0-0 ŞAM",
+       "12-19 dep Derby County 1-1 ŞAM",
+       "12-13 iç Norwich City 2-2 ŞAM",
+       "12-09 iç Stoke City 2-0 ŞAM",
+       "12-05 dep Cardiff City 2-3 ŞAM",
+       "11-28 iç Wolverhampton 0-0 ŞAM",
+       "11-24 dep Charlton 0-4 ŞAM",
+       "11-21 iç Wrexham 0-1 ŞAM",
+       "11-07 dep Queens Park Rangers 1-2 ŞAM",
+       "11-03 dep Watford 0-1 ŞAM"
+      ],
+      "aralarinda": [
+       "10-24 dep Lincoln City 1-4 ŞAM"
+      ],
+      "tablo": {
+       "lig": "Şampiyona 26/27",
+       "n": 24,
+       "h": {
+        "r": 23,
+        "p": 23,
+        "w": 2,
+        "d": 11,
+        "l": 10,
+        "gf": 31,
+        "ga": 45,
+        "pt": 17,
+        "f": "Düşme"
+       },
+       "a": {
+        "r": 19,
+        "p": 23,
+        "w": 5,
+        "d": 7,
+        "l": 11,
+        "gf": 22,
+        "ga": 37,
+        "pt": 22
+       }
+      }
+     }
+    },
+    {
+     "id": "3414407",
+     "code": 3414407,
+     "m": "Derby County – Sheffield Utd",
+     "l": "İngiltere Championship",
+     "t": "22:45",
+     "mbs": 1,
+     "p": "1,5 Üst",
+     "o": "1,15",
+     "pm": 72.6,
+     "pl": 72.8,
+     "pf": null,
+     "px": null,
+     "xf": "1,37",
+     "xo": null,
+     "dn": false,
+     "pr": 72,
+     "vt": 75.9,
+     "res": "pending",
+     "score": "",
+     "alt": [],
+     "why": [
+      "Seçim: maçta en az 2 gol olursa tutar, aksi halde yatar.",
+      "Piyasa: Nesine oranı 1,15 → pay ayıklanınca %72,6.",
+      "Son maçlarda bu seçim: Derby County 16/20 tutardı, Sheffield Utd 15/20 tutardı.",
+      "iddaa·lab modeli: beklenen gol 1,19 – 1,39, bu seçim %72,8.",
+      "En olası skorlar (model): 1-1 (%13), 0-1 (%11), 1-0 (%9), 1-2 (%9).",
+      "Derby County son 5 maç: Preston 1-1 (D) · Lincoln City 1-1 (İ) · Blackburn Rovers 1-0 (D) · Bristol City 3-0 (İ) · Middlesbrough 1-1 (D) → maç başı 1,4 attı, 0,6 yedi; 2,5 üst 1/5, KG var 3/5.",
+      "Sheffield Utd son 5 maç: Middlesbrough 1-0 (İ) · West Bromwich 0-2 (D) · Burnley 3-0 (İ) · Millwall 2-2 (D) · West Ham 1-1 (İ) → maç başı 1,4 attı, 1,0 yedi; 2,5 üst 2/5, KG var 2/5.",
+      "Gol istatistiği: Derby County maç başı genelde 1,4 attı / 0,6 rakip (son 5), iç sahada 1,4 attı / 1,2 rakip (son 5); Sheffield Utd maç başı genelde 1,4 attı / 1,0 rakip (son 5), dış sahada 1,4 attı / 1,8 rakip (son 5).",
+      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,5 (1,1 + 1,4) → 1,5 üst %72, 2,5 üst %46, 3,5 üst %25.",
+      "Korner istatistiği: Derby County maç başı genelde 4,1 kullandı / 5,9 rakip (son 5), iç sahada 6,0 kullandı / 5,7 rakip (son 5); Sheffield Utd maç başı genelde 3,9 kullandı / 5,0 rakip (son 5), dış sahada 4,0 kullandı / 6,3 rakip (son 5).",
+      "Korner birleşik: beklenen toplam 10,2 (5,7 + 4,5) → 7,5 üst %77, 8,5 üst %67, 9,5 üst %55, 10,5 üst %44.",
+      "Aralarındaki son 5 maç istatistiği: Sheffield Utd 1-1 Derby County · Derby County 1-2 Sheffield Utd · Sheffield Utd 1-3 Derby County · Derby County 0-1 Sheffield Utd · Sheffield Utd 1-0 Derby County; 2,5 üst 2/5.",
+      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %71,9.",
+      "Dış görüş: Football Analytics %79,0, Avrupa piyasası %73,0.",
+      "Risk: Seçimin yatma ihtimali %28.",
+      "Kadro ve sakatlık (BSD): Derby County: Craig Forsyth (sakat), David Ozoh (sakat), Derry Murkin (sakat), Henrik Wendel Meister (sakat), Matt Clarke (sakat), Sondre Langås (sakat); Sheffield Utd: Femi Seriki (sakat), Harrison Burrows (sakat), Joe Rothwell (sakat), Matt Doherty (sakat), Ryan One (sakat), Tahith Chong (sakat).",
+      "Hata kontrolü: beklenen toplam gol hem modelde hem bizim veride en az 2,9 olmalı; bu maç geçmedi.",
+      "Güven: (%72,6 piyasa + %72,8 model) / 2 → %72.",
+      "Yorum: Güven %72 ile kuponun zayıf ayağı; beklenen gol 2,5 ve 1,5 Üst %72. Derby'nin son 5 maçında yalnızca biri 2 golü geçti, ama 4'ü en az 2 golle bitti. Football Analytics %79 ile daha iyimser.",
+      "Kadro: iki takımda da 6'şar sakat oyuncu var.",
+      "Eksik veri: aralık ayına ait kadro haberi bulunamadı."
+     ],
+     "src": [
+      "Nesine bülteni (29 Ara 00.40)",
+      "iddaa·lab modeli (29 Ara 00.40)",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner: BSD, bu sezonun maçları",
+      "Dış görüş: Football Analytics",
+      "Dış görüş: Avrupa piyasası",
+      "Kadro: otomatik kontrol edilmedi"
+     ],
+     "form": {
+      "h": {
+       "team": "Derby County",
+       "side": "maç",
+       "last": [
+        {
+         "r": "B",
+         "d": "2026-12-26",
+         "opp": "Preston (D)",
+         "ft": "1-1",
+         "ht": "0-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-19",
+         "opp": "Lincoln City (İ)",
+         "ft": "1-1",
+         "ht": "0-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-12",
+         "opp": "Blackburn Rovers (D)",
+         "ft": "1-0",
+         "ht": "0-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-09",
+         "opp": "Bristol City (İ)",
+         "ft": "3-0",
+         "ht": "1-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-05",
+         "opp": "Middlesbrough (D)",
+         "ft": "1-1",
+         "ht": "1-0"
+        }
+       ]
+      },
+      "a": {
+       "team": "Sheffield Utd",
+       "side": "maç",
+       "last": [
+        {
+         "r": "G",
+         "d": "2026-12-26",
+         "opp": "Middlesbrough (İ)",
+         "ft": "1-0",
+         "ht": "1-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-18",
+         "opp": "West Bromwich (D)",
+         "ft": "0-2",
+         "ht": "0-1"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-12",
+         "opp": "Burnley (İ)",
+         "ft": "3-0",
+         "ht": "3-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-08",
+         "opp": "Millwall (D)",
+         "ft": "2-2",
+         "ht": "0-1"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-04",
+         "opp": "West Ham (İ)",
+         "ft": "1-1",
+         "ht": "1-0"
+        }
+       ]
+      }
+     },
+     "ham": {
+      "ev": [
+       "12-26 dep Preston 1-1 ŞAM",
+       "12-19 iç Lincoln City 1-1 ŞAM",
+       "12-12 dep Blackburn Rovers 1-0 ŞAM",
+       "12-09 iç Bristol City 3-0 ŞAM",
+       "12-05 dep Middlesbrough 1-1 ŞAM",
+       "11-28 iç Watford 0-0 ŞAM",
+       "11-24 dep Wolverhampton 0-3 ŞAM",
+       "11-21 dep Southampton 0-2 ŞAM",
+       "11-06 iç Bolton 3-1 ŞAM",
+       "11-03 iç Norwich City 0-4 ŞAM"
+      ],
+      "dep": [
+       "12-26 iç Middlesbrough 1-0 ŞAM",
+       "12-18 dep West Bromwich 0-2 ŞAM",
+       "12-12 iç Burnley 3-0 ŞAM",
+       "12-08 dep Millwall 2-2 ŞAM",
+       "12-04 iç West Ham 1-1 ŞAM",
+       "11-28 dep Queens Park Rangers 1-1 ŞAM",
+       "11-24 iç Southampton 1-1 ŞAM",
+       "11-21 iç Watford 4-0 ŞAM",
+       "11-07 dep Charlton 1-2 ŞAM",
+       "11-03 dep Preston 3-2 ŞAM"
+      ],
+      "aralarinda": [
+       "10-24 dep Sheffield United 1-1 ŞAM",
+       "05-02 iç Sheffield United 1-2 ŞAM",
+       "11-01 dep Sheffield United 3-1 ŞAM",
+       "02-01 iç Sheffield United 0-1 ŞAM",
+       "09-21 dep Sheffield United 0-1 ŞAM"
+      ],
+      "tablo": {
+       "lig": "Şampiyona 26/27",
+       "n": 24,
+       "h": {
+        "r": 21,
+        "p": 23,
+        "w": 4,
+        "d": 8,
+        "l": 11,
+        "gf": 21,
+        "ga": 38,
+        "pt": 20
+       },
+       "a": {
+        "r": 9,
+        "p": 23,
+        "w": 9,
+        "d": 8,
+        "l": 6,
+        "gf": 34,
+        "ga": 26,
+        "pt": 35
+       }
+      }
+     }
+    }
+   ],
+   "id": "d29k2",
+   "puan": {
+    "sef": [
+     3.5,
+     "Derby maçı günün en az gol beklenen 1,5 Üst ayağı, Burnley kadrosu da net değil.",
+     "ajan"
+    ],
+    "arastirmaci": [
+     2.0,
+     "Burnley 7 ve Derby 6 eksik ve haber yok, Squawka ile BSD çelişiyor, ek kontrol geçmedi, güven pas düzeyinde.",
+     "ajan"
+    ],
+    "analizci": [
+     4.0,
+     "İki maç da %75'in altında ve Derby ayağının gol beklentisi 2,5 ile düşük.",
+     "ajan"
+    ],
+    "risk": [
+     2.8,
+     "Ayaklarda dış oran ya da model eksiği yok, ama güven %53,3 ile 1,29 oranı 100 birimde yaklaşık 69 birim döndürüyor.",
+     "ajan"
+    ],
+    "veri": [
+     1,
+     "2 seçimin 2 tanesinde dış oranla karşılaştırdım, Nesine ortalama %16 az veriyor.",
+     "hesap"
+    ],
+    "skor": [
+     5,
+     "Karnede bu türden 8 seçim var, yorum için az.",
+     "hesap"
+    ]
+   }
+  },
+  {
+   "tur": "korner",
+   "name": "Korner Kuponu 1",
+   "odd": "1,16",
+   "conf": 60.7,
+   "status": "pending",
+   "note": "Nesine'de olmayan seçim: Hull City – Leeds Utd (Korner 13,5 Alt). Bu maçta yazan oran Avrupa ortalamasıdır, kupon bu haliyle Nesine'de oynanamaz. Risk: pas (başa baş için güven %86,2 gerekir). Pas: 1,16 oran %60,7 güvenle yetmiyor; 13,5 Alt Nesine'de yok ve diğer ayakta model ile korner geçmişi yok.",
+   "items": [
+    {
+     "id": "3414427",
+     "code": 3414427,
+     "m": "Hull City – Leeds Utd",
+     "l": "İngiltere Premier Lig",
+     "t": "22:30",
+     "mbs": 1,
+     "p": "Korner 13,5 Alt",
+     "o": "1,08",
+     "pm": 83.5,
+     "pl": null,
+     "pf": null,
+     "px": null,
+     "xf": null,
+     "xo": "1,08",
+     "dn": true,
+     "pr": 82,
+     "vt": 88.3,
+     "res": "pending",
+     "score": "",
+     "alt": [
+      "Korner 6,5 Üst 1,10 (Nesine yok) (%81)",
+      "Korner 12,5 Alt 1,18 (Nesine yok) (%75)",
+      "Korner 7,5 Üst 1,10 (%72)"
+     ],
+     "why": [
+      "Seçim: maçta toplam en fazla 13 korner olursa tutar, aksi halde yatar.",
+      "Piyasa: Nesine bu seçime oran vermiyor. Avrupa bahis şirketlerinin ortalama oranı 1,08 → pay ayıklanınca %83,5.",
+      "Son maçlarda bu seçim: Hull City 14/17 tutardı, Leeds Utd 17/17 tutardı.",
+      "Korner beklentisi: Hull City 4,8, Leeds Utd 4,8, maç geneli 9,6, ilk yarı 4,6.",
+      "Hull City son 5 maç: Liverpool 1-1 (İ) · Manchester City 1-2 (D) · Tottenham 2-0 (İ) · Bournemouth 2-0 (D) · Nottingham Forest 1-1 (İ) → maç başı 1,4 attı, 0,8 yedi; 2,5 üst 1/5, KG var 3/5.",
+      "Leeds Utd son 5 maç: Aston Villa 0-2 (D) · Fulham 3-0 (İ) · Liverpool 0-0 (D) · Ipswich Town 2-1 (İ) · Manchester City 0-2 (D) → maç başı 1,0 attı, 1,0 yedi; 2,5 üst 2/5, KG var 1/5.",
+      "Gol istatistiği: Hull City maç başı genelde 1,4 attı / 0,8 rakip (son 5), iç sahada 1,6 attı / 0,8 rakip (son 5); Leeds Utd maç başı genelde 1,0 attı / 1,0 rakip (son 5), dış sahada 0,8 attı / 1,4 rakip (son 5).",
+      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,7 (1,4 + 1,3) → 1,5 üst %75, 2,5 üst %50, 3,5 üst %28.",
+      "Korner istatistiği: Hull City maç başı genelde 4,2 kullandı / 8,0 rakip (son 5), iç sahada 4,8 kullandı / 5,8 rakip (son 5); Leeds Utd maç başı genelde 4,2 kullandı / 4,4 rakip (son 5), dış sahada 3,8 kullandı / 5,2 rakip (son 5).",
+      "Korner birleşik: beklenen toplam 9,6 (4,8 + 4,8) → 7,5 üst %72, 8,5 üst %61, 9,5 üst %49, 10,5 üst %37.",
+      "Sarı kart istatistiği: Hull City maç başı genelde 3,2 gördü / 1,4 rakip (son 5), iç sahada 3,0 gördü / 2,2 rakip (son 5); Leeds Utd maç başı genelde 1,6 gördü / 2,0 rakip (son 5), dış sahada 1,6 gördü / 1,6 rakip (son 5).",
+      "Sarı kart birleşik: beklenen toplam 4,2 (2,5 + 1,7) → 3,5 üst %60, 4,5 üst %40.",
+      "Aralarındaki son 2 maç istatistiği: Hull City 3-3 Leeds Utd · Leeds Utd 2-0 Hull City; 2,5 üst 1/2.",
+      "Geçmiş maç istatistiği: iki takımın birleşik korner beklentisine göre bu seçim %87,1.",
+      "Dış görüş: Avrupa piyasası %83,5.",
+      "Risk: Seçimin yatma ihtimali %18.",
+      "Kadro ve sakatlık (BSD): Hull City: Brooke Norton-Cuffy (cezalı), Eliot Matazo (sakat), Elliot Stroud (sakat), Hidemasa Morita (sakat), Lewie Coyle (sakat), Lucas Gourna-Douath (cezalı), Matt Targett (sakat), Oliver McBurnie (sakat); Leeds Utd: Anton Stach (sakat), Brenden Aaronson (sakat), Gabriel Gudmundsson (sakat), Mateo Joseph (sakat).",
+      "Güven: %83,5 piyasa − 1 puan (model yok) → %82.",
+      "Yorum: Beklenen korner 9,6, çizgi 13,5'in yaklaşık 4 altında. İki takımın son 20'şer maçında seçim %88,3 tuttu; Leeds'in 17 maçının 17'si, Hull'un 14'ü altta kaldı. Hull'un son 10 maçında iki kez 13,5 aşıldı (17 ve 15).",
+      "Kadro: Hull'da 2 cezalı ve 6 sakat, Leeds'te 4 sakat oyuncu var.",
+      "Eksik veri: güncel haber aranmadı. Oran 1,08 Nesine'de yok, dış oran."
+     ],
+     "src": [
+      "Nesine bülteni (29 Ara 00.40)",
+      "iddaa·lab modeli (29 Ara 00.40)",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner, kart ve xG: bu sezonun maçları (Sportmonks) ve kendi arşivimiz",
+      "Dış görüş: Avrupa piyasası",
+      "Kadro: otomatik kontrol edilmedi"
+     ],
+     "form": {
+      "h": {
+       "team": "Hull City",
+       "side": "maç",
+       "last": [
+        {
+         "r": "B",
+         "d": "2026-12-26",
+         "opp": "Liverpool (İ)",
+         "ft": "1-1",
+         "ht": "0-1"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-19",
+         "opp": "Manchester City (D)",
+         "ft": "1-2",
+         "ht": "0-1"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-14",
+         "opp": "Tottenham (İ)",
+         "ft": "2-0",
+         "ht": "2-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-05",
+         "opp": "Bournemouth (D)",
+         "ft": "2-0",
+         "ht": "1-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-02",
+         "opp": "Nottingham Forest (İ)",
+         "ft": "1-1",
+         "ht": "1-1"
+        }
+       ]
+      },
+      "a": {
+       "team": "Leeds Utd",
+       "side": "maç",
+       "last": [
+        {
+         "r": "M",
+         "d": "2026-12-26",
+         "opp": "Aston Villa (D)",
+         "ft": "0-2",
+         "ht": "0-2"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-19",
+         "opp": "Fulham (İ)",
+         "ft": "3-0",
+         "ht": "0-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-12",
+         "opp": "Liverpool (D)",
+         "ft": "0-0",
+         "ht": "0-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-05",
+         "opp": "Ipswich Town (İ)",
+         "ft": "2-1",
+         "ht": "1-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-02",
+         "opp": "Manchester City (D)",
+         "ft": "0-2",
+         "ht": "0-2"
+        }
+       ]
+      }
+     },
+     "ham": {
+      "ev": [
+       "12-26 iç Liverpool 1-1 PL",
+       "12-19 dep Manchester City 1-2 PL",
+       "12-14 iç Tottenham 2-0 PL",
+       "12-05 dep Bournemouth 2-0 PL",
+       "12-02 iç Nottingham Forest 1-1 PL",
+       "11-29 dep Crystal Palace 3-2 PL",
+       "11-22 iç Brighton 2-0 PL",
+       "11-07 dep Arsenal 0-1 PL",
+       "10-31 iç Ipswich Town 2-2 PL",
+       "10-25 iç Brentford 1-1 PL"
+      ],
+      "dep": [
+       "12-26 dep Aston Villa 0-2 PL",
+       "12-19 iç Fulham 3-0 PL",
+       "12-12 dep Liverpool 0-0 PL",
+       "12-05 iç Ipswich Town 2-1 PL",
+       "12-02 dep Manchester City 0-2 PL",
+       "11-28 iç Coventry 3-0 PL",
+       "11-21 dep Chelsea 4-1 PL",
+       "11-07 iç Tottenham 1-0 PL",
+       "10-31 dep Bournemouth 0-2 PL",
+       "10-25 dep Sunderland 0-0 PL"
+      ],
+      "aralarinda": [
+       "01-04 iç Leeds United 3-3 ŞAM",
+       "08-31 dep Leeds United 0-2 ŞAM"
+      ],
+      "tablo": {
+       "lig": "Premier Lig 26/27",
+       "n": 20,
+       "h": {
+        "r": 9,
+        "p": 17,
+        "w": 6,
+        "d": 7,
+        "l": 4,
+        "gf": 23,
+        "ga": 17,
+        "pt": 25
+       },
+       "a": {
+        "r": 6,
+        "p": 17,
+        "w": 7,
+        "d": 6,
+        "l": 4,
+        "gf": 22,
+        "ga": 14,
+        "pt": 27
+       }
+      }
+     }
+    },
+    {
+     "id": "3414398",
+     "code": 3414398,
+     "m": "Swansea City – QPR",
+     "l": "İngiltere Championship",
+     "t": "22:45",
+     "mbs": 1,
+     "p": "Korner 7,5 Üst",
+     "o": "1,07",
+     "pm": 75.5,
+     "pl": null,
+     "pf": null,
+     "px": null,
+     "xf": null,
+     "xo": null,
+     "dn": false,
+     "pr": 74,
+     "vt": null,
+     "res": "pending",
+     "score": "",
+     "alt": [],
+     "why": [
+      "Seçim: maçta toplam en az 8 korner olursa tutar, aksi halde yatar.",
+      "Piyasa: Nesine oranı 1,07 → pay ayıklanınca %75,5.",
+      "Korner beklentisi: Swansea City 5,3, QPR 4,8, maç geneli 10,2, ilk yarı 4,8.",
+      "Swansea City son 5 maç: Wolverhampton 2-2 (D) · Preston 1-1 (İ) · Charlton 1-1 (D) · Bolton 1-2 (İ) · Bristol City 4-2 (D) → maç başı 1,8 attı, 1,6 yedi; 2,5 üst 3/5, KG var 5/5.",
+      "QPR son 5 maç: Bristol City 1-1 (İ) · Wrexham 1-2 (D) · Watford 3-2 (İ) · Wolverhampton 0-1 (İ) · Stoke City 0-1 (D) → maç başı 1,0 attı, 1,4 yedi; 2,5 üst 2/5, KG var 3/5.",
+      "Gol istatistiği: Swansea City maç başı genelde 1,8 attı / 1,6 rakip (son 5), iç sahada 2,2 attı / 1,0 rakip (son 5); QPR maç başı genelde 1,0 attı / 1,4 rakip (son 5), dış sahada 0,8 attı / 1,6 rakip (son 5).",
+      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,5 (1,5 + 1,0) → 1,5 üst %72, 2,5 üst %47, 3,5 üst %25.",
+      "Korner istatistiği: Swansea City maç başı genelde 6,2 kullandı / 4,5 rakip (son 5), iç sahada 6,5 kullandı / 4,1 rakip (son 5); QPR maç başı genelde 6,8 kullandı / 5,2 rakip (son 5), dış sahada 5,1 kullandı / 4,0 rakip (son 5).",
+      "Korner birleşik: beklenen toplam 10,2 (5,3 + 4,8) → 7,5 üst %77, 8,5 üst %66, 9,5 üst %55, 10,5 üst %44.",
+      "Aralarındaki son 5 maç istatistiği: QPR 5-0 Swansea City · QPR 1-2 Swansea City · Swansea City 0-1 QPR · QPR 1-2 Swansea City · Swansea City 3-0 QPR; 2,5 üst 4/5.",
+      "Geçmiş maç istatistiği: iki takımın birleşik korner beklentisine göre bu seçim %77,0.",
+      "Risk: Seçimin yatma ihtimali %26.",
+      "Kadro ve sakatlık (BSD): Swansea City: Adam Idah (sakat), Gonçalo Franco (sakat), Jay Fulton (sakat), Marko Stamenić (sakat), Moussa Kounfolo Yeo (sakat), Tiago Parente (sakat); QPR: Alfie Lloyd (sakat), Amadou Salif Mbengue (sakat), Dennis Cirkin (sakat), Jake Clarke-Salter (sakat), Jimmy Dunne (sakat), Kwame Poku (sakat).",
+      "Güven: %75,5 piyasa − 1 puan (model yok) → %74.",
+      "Yorum: Beklenen korner 10,2, 7,5 Üst %77; güven %74. İki takımın kendi korner ortalaması toplamı 13,2 (Swansea 6,1, QPR 7,1). Korner geçmişi yok uyarısı var: elde birer maç bulunuyor, model görüşü de yok.",
+      "Kadro: iki takımda da 6'şar sakat oyuncu var.",
+      "Eksik veri: güncel haber aranmadı. Güven %75 hedefinin altında."
+     ],
+     "src": [
+      "Nesine bülteni (29 Ara 00.40)",
+      "iddaa·lab modeli (29 Ara 00.40)",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner: BSD, bu sezonun maçları",
+      "Kadro: otomatik kontrol edilmedi"
+     ],
+     "form": {
+      "h": {
+       "team": "Swansea City",
+       "side": "maç",
+       "last": [
+        {
+         "r": "B",
+         "d": "2026-12-26",
+         "opp": "Wolverhampton (D)",
+         "ft": "2-2",
+         "ht": "0-1"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-19",
+         "opp": "Preston (İ)",
+         "ft": "1-1",
+         "ht": "1-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-12",
+         "opp": "Charlton (D)",
+         "ft": "1-1",
+         "ht": "0-1"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-08",
+         "opp": "Bolton (İ)",
+         "ft": "1-2",
+         "ht": "0-1"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-05",
+         "opp": "Bristol City (D)",
+         "ft": "4-2",
+         "ht": "2-1"
+        }
+       ]
+      },
+      "a": {
+       "team": "QPR",
+       "side": "maç",
+       "last": [
+        {
+         "r": "B",
+         "d": "2026-12-26",
+         "opp": "Bristol City (İ)",
+         "ft": "1-1",
+         "ht": "0-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-19",
+         "opp": "Wrexham (D)",
+         "ft": "1-2",
+         "ht": "0-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-12",
+         "opp": "Watford (İ)",
+         "ft": "3-2",
+         "ht": "2-1"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-08",
+         "opp": "Wolverhampton (İ)",
+         "ft": "0-1",
+         "ht": "0-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-05",
+         "opp": "Stoke City (D)",
+         "ft": "0-1",
+         "ht": "0-1"
+        }
+       ]
+      }
+     },
+     "ham": {
+      "ev": [
+       "12-26 dep Wolverhampton 2-2 ŞAM",
+       "12-19 iç Preston 1-1 ŞAM",
+       "12-12 dep Charlton 1-1 ŞAM",
+       "12-08 iç Bolton 1-2 ŞAM",
+       "12-05 dep Bristol City 4-2 ŞAM",
+       "11-29 iç Cardiff City 3-0 ŞAM",
+       "11-24 dep Middlesbrough 1-2 ŞAM",
+       "11-21 iç West Bromwich 2-2 ŞAM",
+       "11-07 dep Birmingham 1-2 ŞAM",
+       "11-03 dep Portsmouth 1-3 ŞAM"
+      ],
+      "dep": [
+       "12-26 iç Bristol City 1-1 ŞAM",
+       "12-19 dep Wrexham 1-2 ŞAM",
+       "12-12 iç Watford 3-2 ŞAM",
+       "12-08 iç Wolverhampton 0-1 ŞAM",
+       "12-05 dep Stoke City 0-1 ŞAM",
+       "11-28 iç Sheffield United 1-1 ŞAM",
+       "11-24 dep Norwich City 1-1 ŞAM",
+       "11-21 dep Millwall 1-0 ŞAM",
+       "11-07 iç Lincoln City 2-1 ŞAM",
+       "11-03 iç Burnley 1-1 ŞAM"
+      ],
+      "aralarinda": [
+       "10-24 dep Queens Park Rangers 0-5 ŞAM",
+       "04-21 dep Queens Park Rangers 2-1 ŞAM",
+       "10-22 iç Queens Park Rangers 0-1 ŞAM",
+       "04-21 dep Queens Park Rangers 2-1 ŞAM",
+       "12-26 iç Queens Park Rangers 3-0 ŞAM"
+      ],
+      "tablo": {
+       "lig": "Şampiyona 26/27",
+       "n": 24,
+       "h": {
+        "r": 6,
+        "p": 23,
+        "w": 10,
+        "d": 6,
+        "l": 7,
+        "gf": 37,
+        "ga": 30,
+        "pt": 36,
+        "f": "Eleme Playoffları"
+       },
+       "a": {
+        "r": 12,
+        "p": 23,
+        "w": 8,
+        "d": 9,
+        "l": 6,
+        "gf": 32,
+        "ga": 27,
+        "pt": 33
+       }
+      }
+     }
+    }
+   ],
+   "id": "d29k3",
+   "puan": {
+    "sef": [
+     5.5,
+     "Hull–Leeds altı rahat paylı, Swansea ayağında korner kaydı tek maçtan ibaret.",
+     "ajan"
+    ],
+    "arastirmaci": [
+     3.0,
+     "Hull'da 2 cezalı ve 6 sakat, korner 13,5 Alt Nesine'de yok ve haber doğrulanmadı.",
+     "ajan"
+    ],
+    "analizci": [
+     5.5,
+     "Hull-Leeds altı güçlü (%82, geçmiş %88), Swansea ayağında ise korner geçmişi yok.",
+     "ajan"
+    ],
+    "risk": [
+     2.0,
+     "Korner 13,5 Alt Nesine'de yok (dış oran), öbür ayakta model yok; 100 birimde yaklaşık 70 birim döner.",
+     "ajan"
+    ],
+    "veri": [
+     4,
+     "Karşılaştıracak dış oran yok.",
+     "hesap"
+    ],
+    "skor": [
+     7.3,
+     "Bu tür seçimlerimiz 8/11 tuttu, beklediğimiz 7,5.",
+     "hesap"
+    ]
+   }
+  },
+  {
+   "tur": "korner",
+   "name": "Korner Kuponu 2",
+   "odd": "1,19",
+   "conf": 53.3,
+   "status": "pending",
+   "note": "Risk: pas (başa baş için güven %84,0 gerekir). Pas: 1,19 oran %53,3 güvenle yetmiyor; iki ayakta da model yok, korner geçmişi birer maç.",
+   "items": [
+    {
+     "id": "3414401",
+     "code": 3414401,
+     "m": "Bristol City – Stoke City",
+     "l": "İngiltere Championship",
+     "t": "22:45",
+     "mbs": 1,
+     "p": "Korner 7,5 Üst",
+     "o": "1,07",
+     "pm": 75.5,
+     "pl": null,
+     "pf": null,
+     "px": null,
+     "xf": null,
+     "xo": null,
+     "dn": false,
+     "pr": 74,
+     "vt": null,
+     "res": "pending",
+     "score": "",
+     "alt": [],
+     "why": [
+      "Seçim: maçta toplam en az 8 korner olursa tutar, aksi halde yatar.",
+      "Piyasa: Nesine oranı 1,07 → pay ayıklanınca %75,5.",
+      "Korner beklentisi: Bristol City 5,8, Stoke City 4,8, maç geneli 10,6, ilk yarı 5,0.",
+      "Bristol City son 5 maç: Queens Park Rangers 1-1 (D) · Cardiff City 1-4 (İ) · West Ham 0-2 (D) · Derby County 0-3 (D) · Swansea City 2-4 (İ) → maç başı 0,8 attı, 2,8 yedi; 2,5 üst 3/5, KG var 3/5.",
+      "Stoke City son 5 maç: Wrexham 1-2 (İ) · Burnley 3-3 (D) · West Bromwich 1-0 (İ) · Lincoln City 0-2 (D) · Queens Park Rangers 1-0 (İ) → maç başı 1,2 attı, 1,4 yedi; 2,5 üst 2/5, KG var 2/5.",
+      "Gol istatistiği: Bristol City maç başı genelde 0,8 attı / 2,8 rakip (son 5), iç sahada 1,0 attı / 3,2 rakip (son 5); Stoke City maç başı genelde 1,2 attı / 1,4 rakip (son 5), dış sahada 1,4 attı / 1,6 rakip (son 5).",
+      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,5 (1,0 + 1,6) → 1,5 üst %72, 2,5 üst %47, 3,5 üst %25.",
+      "Korner istatistiği: Bristol City maç başı genelde 5,1 kullandı / 7,5 rakip (son 5), iç sahada 4,7 kullandı / 6,1 rakip (son 5); Stoke City maç başı genelde 4,6 kullandı / 5,3 rakip (son 5), dış sahada 4,0 kullandı / 5,9 rakip (son 5).",
+      "Korner birleşik: beklenen toplam 10,6 (5,8 + 4,8) → 7,5 üst %81, 8,5 üst %71, 9,5 üst %60, 10,5 üst %49.",
+      "Aralarındaki son 5 maç istatistiği: Stoke City 0-0 Bristol City · Bristol City 2-0 Stoke City · Stoke City 5-1 Bristol City · Bristol City 2-0 Stoke City · Stoke City 2-2 Bristol City; 2,5 üst 2/5.",
+      "Geçmiş maç istatistiği: iki takımın birleşik korner beklentisine göre bu seçim %80,6.",
+      "Risk: Seçimin yatma ihtimali %26.",
+      "Kadro ve sakatlık (BSD): Bristol City: Cameron Pring (sakat), Lorent Tolaj (sakat), Scott Twine (sakat); Stoke City: Ato Ampah (sakat), Djibril Soumaré (sakat), Eric Bocat (sakat), Lamine Cissé (sakat).",
+      "Güven: %75,5 piyasa − 1 puan (model yok) → %74.",
+      "Yorum: Beklenen korner 10,6, 7,5 Üst %81; güven %74. Buna karşılık takımların kendi korner ortalaması toplamı 8,7 (Bristol 4,6, Stoke 4,1) ve çizgiye yakın. Korner geçmişi yok, elde birer maç var (21 ve 8 korner).",
+      "Kadro: Bristol City'de 3, Stoke'ta 4 sakat oyuncu var.",
+      "Eksik veri: güncel haber aranmadı; model görüşü yok."
+     ],
+     "src": [
+      "Nesine bülteni (29 Ara 00.40)",
+      "iddaa·lab modeli (29 Ara 00.40)",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner: BSD, bu sezonun maçları",
+      "Kadro: otomatik kontrol edilmedi"
+     ],
+     "form": {
+      "h": {
+       "team": "Bristol City",
+       "side": "maç",
+       "last": [
+        {
+         "r": "B",
+         "d": "2026-12-26",
+         "opp": "Queens Park Rangers (D)",
+         "ft": "1-1",
+         "ht": "0-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-19",
+         "opp": "Cardiff City (İ)",
+         "ft": "1-4",
+         "ht": "1-1"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-12",
+         "opp": "West Ham (D)",
+         "ft": "0-2",
+         "ht": "0-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-09",
+         "opp": "Derby County (D)",
+         "ft": "0-3",
+         "ht": "0-1"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-05",
+         "opp": "Swansea City (İ)",
+         "ft": "2-4",
+         "ht": "1-2"
+        }
+       ]
+      },
+      "a": {
+       "team": "Stoke City",
+       "side": "maç",
+       "last": [
+        {
+         "r": "M",
+         "d": "2026-12-26",
+         "opp": "Wrexham (İ)",
+         "ft": "1-2",
+         "ht": "0-2"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-19",
+         "opp": "Burnley (D)",
+         "ft": "3-3",
+         "ht": "2-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-12",
+         "opp": "West Bromwich (İ)",
+         "ft": "1-0",
+         "ht": "1-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-09",
+         "opp": "Lincoln City (D)",
+         "ft": "0-2",
+         "ht": "0-2"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-05",
+         "opp": "Queens Park Rangers (İ)",
+         "ft": "1-0",
+         "ht": "1-0"
+        }
+       ]
+      }
+     },
+     "ham": {
+      "ev": [
+       "12-26 dep Queens Park Rangers 1-1 ŞAM",
+       "12-19 iç Cardiff City 1-4 ŞAM",
+       "12-12 dep West Ham 0-2 ŞAM",
+       "12-09 dep Derby County 0-3 ŞAM",
+       "12-05 iç Swansea City 2-4 ŞAM",
+       "11-28 dep West Bromwich 0-1 ŞAM",
+       "11-24 iç Wrexham 1-1 ŞAM",
+       "11-21 dep Middlesbrough 0-2 ŞAM",
+       "11-07 iç Norwich City 0-5 ŞAM",
+       "11-04 iç Wolverhampton 1-2 ŞAM"
+      ],
+      "dep": [
+       "12-26 iç Wrexham 1-2 ŞAM",
+       "12-19 dep Burnley 3-3 ŞAM",
+       "12-12 iç West Bromwich 1-0 ŞAM",
+       "12-09 dep Lincoln City 0-2 ŞAM",
+       "12-05 iç Queens Park Rangers 1-0 ŞAM",
+       "11-28 dep West Ham 0-1 ŞAM",
+       "11-25 iç Millwall 2-1 ŞAM",
+       "11-21 iç Birmingham 1-0 ŞAM",
+       "11-07 dep Portsmouth 2-1 ŞAM",
+       "11-03 dep Blackburn Rovers 2-1 ŞAM"
+      ],
+      "aralarinda": [
+       "10-24 dep Stoke City 0-0 ŞAM",
+       "05-02 iç Stoke City 2-0 ŞAM",
+       "11-01 dep Stoke City 1-5 ŞAM",
+       "02-12 iç Stoke City 2-0 ŞAM",
+       "10-22 dep Stoke City 2-2 ŞAM"
+      ],
+      "tablo": {
+       "lig": "Şampiyona 26/27",
+       "n": 24,
+       "h": {
+        "r": 22,
+        "p": 23,
+        "w": 5,
+        "d": 5,
+        "l": 13,
+        "gf": 21,
+        "ga": 42,
+        "pt": 20,
+        "f": "Düşme"
+       },
+       "a": {
+        "r": 4,
+        "p": 23,
+        "w": 13,
+        "d": 3,
+        "l": 7,
+        "gf": 33,
+        "ga": 27,
+        "pt": 42,
+        "f": "Yükselme Playoffları"
+       }
+      }
+     }
+    },
+    {
+     "id": "3414400",
+     "code": 3414400,
+     "m": "Southampton – West Ham",
+     "l": "İngiltere Championship",
+     "t": "23:15",
+     "mbs": 1,
+     "p": "Korner 8,5 Üst",
+     "o": "1,11",
+     "pm": 73.1,
+     "pl": null,
+     "pf": null,
+     "px": null,
+     "xf": null,
+     "xo": null,
+     "dn": false,
+     "pr": 72,
+     "vt": null,
+     "res": "pending",
+     "score": "",
+     "alt": [],
+     "why": [
+      "Seçim: maçta toplam en az 9 korner olursa tutar, aksi halde yatar.",
+      "Piyasa: Nesine oranı 1,11 → pay ayıklanınca %73,1.",
+      "Korner beklentisi: Southampton 5,7, West Ham 5,3, maç geneli 11,0, ilk yarı 5,2.",
+      "Southampton son 5 maç: Charlton 1-2 (D) · Blackburn Rovers 3-2 (İ) · Cardiff City 1-4 (D) · Burnley 1-1 (İ) · Wolverhampton 1-4 (D) → maç başı 1,4 attı, 2,6 yedi; 2,5 üst 4/5, KG var 5/5.",
+      "West Ham son 5 maç: Norwich City 1-1 (İ) · Birmingham 2-0 (D) · Bristol City 2-0 (İ) · Middlesbrough 0-2 (İ) · Sheffield United 1-1 (D) → maç başı 1,2 attı, 0,8 yedi; 2,5 üst 0/5, KG var 2/5.",
+      "Gol istatistiği: Southampton maç başı genelde 1,4 attı / 2,6 rakip (son 5), iç sahada 2,4 attı / 0,8 rakip (son 5); West Ham maç başı genelde 1,2 attı / 0,8 rakip (son 5), dış sahada 1,4 attı / 1,4 rakip (son 5).",
+      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,8 (1,3 + 1,4) → 1,5 üst %76, 2,5 üst %52, 3,5 üst %30.",
+      "Korner istatistiği: Southampton maç başı genelde 6,5 kullandı / 5,9 rakip (son 5), iç sahada 6,8 kullandı / 4,5 rakip (son 5); West Ham maç başı genelde 6,5 kullandı / 4,4 rakip (son 5), dış sahada 5,9 kullandı / 5,1 rakip (son 5).",
+      "Korner birleşik: beklenen toplam 11,0 (5,7 + 5,3) → 7,5 üst %83, 8,5 üst %75, 9,5 üst %64, 10,5 üst %53.",
+      "Aralarındaki son 4 maç istatistiği: West Ham 2-3 Southampton · Southampton 1-4 West Ham · West Ham 1-1 Southampton · Southampton 0-1 West Ham; 2,5 üst 2/4.",
+      "Geçmiş maç istatistiği: iki takımın birleşik korner beklentisine göre bu seçim %74,5.",
+      "Risk: Seçimin yatma ihtimali %28.",
+      "Kadro ve sakatlık (BSD): Southampton: Flynn Downes (sakat), James Bree (sakat), Welington (sakat); West Ham: Alphonse Aréola (sakat), Edson Álvarez (sakat), Edvin Austbø (sakat), Jarrod Bowen (sakat), Kyle Walker-Peters (sakat), Manor Solomon (sakat).",
+      "Güven: %73,1 piyasa − 1 puan (model yok) → %72.",
+      "Yorum: Beklenen korner 11,0, 8,5 Üst %75; güven %72. Kendi korner ortalamaları toplamı 14,0 (Southampton 6,8, West Ham 7,2), çizgiden rahat uzak. Korner geçmişi yok, elde birer maç var (10 ve 11 korner).",
+      "Kadro: Southampton'da 3, West Ham'da 6 sakat (Bowen dahil).",
+      "Eksik veri: güncel haber aranmadı; model görüşü yok."
+     ],
+     "src": [
+      "Nesine bülteni (29 Ara 00.40)",
+      "iddaa·lab modeli (29 Ara 00.40)",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner: BSD, bu sezonun maçları",
+      "Kadro: otomatik kontrol edilmedi"
+     ],
+     "form": {
+      "h": {
+       "team": "Southampton",
+       "side": "maç",
+       "last": [
+        {
+         "r": "M",
+         "d": "2026-12-26",
+         "opp": "Charlton (D)",
+         "ft": "1-2",
+         "ht": "1-1"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-19",
+         "opp": "Blackburn Rovers (İ)",
+         "ft": "3-2",
+         "ht": "1-1"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-12",
+         "opp": "Cardiff City (D)",
+         "ft": "1-4",
+         "ht": "0-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-09",
+         "opp": "Burnley (İ)",
+         "ft": "1-1",
+         "ht": "0-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-05",
+         "opp": "Wolverhampton (D)",
+         "ft": "1-4",
+         "ht": "0-2"
+        }
+       ]
+      },
+      "a": {
+       "team": "West Ham",
+       "side": "maç",
+       "last": [
+        {
+         "r": "B",
+         "d": "2026-12-26",
+         "opp": "Norwich City (İ)",
+         "ft": "1-1",
+         "ht": "1-1"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-19",
+         "opp": "Birmingham (D)",
+         "ft": "2-0",
+         "ht": "1-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-12",
+         "opp": "Bristol City (İ)",
+         "ft": "2-0",
+         "ht": "0-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-08",
+         "opp": "Middlesbrough (İ)",
+         "ft": "0-2",
+         "ht": "0-1"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-04",
+         "opp": "Sheffield United (D)",
+         "ft": "1-1",
+         "ht": "0-1"
+        }
+       ]
+      }
+     },
+     "ham": {
+      "ev": [
+       "12-26 dep Charlton 1-2 ŞAM",
+       "12-19 iç Blackburn Rovers 3-2 ŞAM",
+       "12-12 dep Cardiff City 1-4 ŞAM",
+       "12-09 iç Burnley 1-1 ŞAM",
+       "12-05 dep Wolverhampton 1-4 ŞAM",
+       "11-27 iç Middlesbrough 2-0 ŞAM",
+       "11-24 dep Sheffield United 1-1 ŞAM",
+       "11-21 iç Derby County 2-0 ŞAM",
+       "11-07 dep Preston 0-1 ŞAM",
+       "11-03 dep West Bromwich 1-1 ŞAM"
+      ],
+      "dep": [
+       "12-26 iç Norwich City 1-1 ŞAM",
+       "12-19 dep Birmingham 2-0 ŞAM",
+       "12-12 iç Bristol City 2-0 ŞAM",
+       "12-08 iç Middlesbrough 0-2 ŞAM",
+       "12-04 dep Sheffield United 1-1 ŞAM",
+       "11-28 iç Stoke City 1-0 ŞAM",
+       "11-24 dep Portsmouth 0-1 ŞAM",
+       "11-21 iç Preston 1-1 ŞAM",
+       "11-07 dep Blackburn Rovers 1-2 ŞAM",
+       "11-04 dep Cardiff City 3-3 ŞAM"
+      ],
+      "aralarinda": [
+       "10-24 dep West Ham 3-2 ŞAM",
+       "08-25 iç West Ham 1-4 İLK",
+       "04-19 dep West Ham 1-1 PL",
+       "12-26 iç West Ham 0-1 PL"
+      ],
+      "tablo": {
+       "lig": "Şampiyona 26/27",
+       "n": 24,
+       "h": {
+        "r": 8,
+        "p": 23,
+        "w": 11,
+        "d": 6,
+        "l": 6,
+        "gf": 41,
+        "ga": 29,
+        "pt": 35,
+        "f": "Eleme Playoffları"
+       },
+       "a": {
+        "r": 7,
+        "p": 23,
+        "w": 9,
+        "d": 8,
+        "l": 6,
+        "gf": 45,
+        "ga": 29,
+        "pt": 35,
+        "f": "Eleme Playoffları"
+       }
+      }
+     }
+    }
+   ],
+   "id": "d29k4",
+   "puan": {
+    "sef": [
+     4.0,
+     "İki ayakta da korner kaydı birer maç; dayanak neredeyse yalnızca piyasa.",
+     "ajan"
+    ],
+    "arastirmaci": [
+     4.0,
+     "Eksik listeler orta düzeyde, haber aranmadı, güven 53,3 ile pas düzeyinde.",
+     "ajan"
+    ],
+    "analizci": [
+     4.5,
+     "İki ayakta da korner geçmişi ve model yok; Bristol-Stoke'un kendi korner ortalaması çizgiye yakın.",
+     "ajan"
+    ],
+    "risk": [
+     1.5,
+     "En düşük döndürme (100 birimde yaklaşık 63), iki ayakta da model yok ve korner geçmişi birer maç.",
+     "ajan"
+    ],
+    "veri": [
+     4,
+     "Karşılaştıracak dış oran yok.",
+     "hesap"
+    ],
+    "skor": [
+     7.3,
+     "Bu tür seçimlerimiz 8/11 tuttu, beklediğimiz 7,5.",
+     "hesap"
+    ]
+   }
+  },
+  {
+   "tur": "sonuc",
+   "name": "Maç Sonucu Kuponu 1",
+   "odd": "1,14",
+   "conf": 71.4,
+   "status": "pending",
+   "note": "Nesine'de olmayan seçim: W. Bromwich – Preston (ÇŞ 1-X), Middlesbrough – Bolton (ÇŞ 1-X). Bu maçta yazan oran Avrupa ortalamasıdır, kupon bu haliyle Nesine'de oynanamaz. Risk: pas (başa baş için güven %87,7 gerekir). Pas: 1,14 oran %71,4 güvenle başa baş %87,7'nin altında kalıyor; iki ayak da Nesine'de yok.",
+   "items": [
+    {
+     "id": "3414408",
+     "code": 3414408,
+     "m": "W. Bromwich – Preston",
+     "l": "İngiltere Championship",
+     "t": "22:45",
+     "mbs": 1,
+     "p": "ÇŞ 1-X",
+     "o": "1,07",
+     "pm": 87.2,
+     "pl": 83.9,
+     "pf": null,
+     "px": null,
+     "xf": null,
+     "xo": "1,07",
+     "dn": true,
+     "pr": 85,
+     "vt": 85.8,
+     "res": "pending",
+     "score": "",
+     "alt": [
+      "ÇŞ 1-2 1,17 (Nesine yok) (%77)"
+     ],
+     "why": [
+      "Seçim: deplasman kazanmazsa tutar, aksi halde yatar.",
+      "Piyasa: Nesine bu seçime oran vermiyor. Avrupa bahis şirketlerinin ortalama oranı 1,07 → pay ayıklanınca %87,2.",
+      "Son maçlarda bu seçim: W. Bromwich 17/20 tutardı, Preston 17/20 tutardı.",
+      "iddaa·lab modeli: beklenen gol 1,65 – 0,76, bu seçim %83,9.",
+      "En olası skorlar (model): 1-0 (%15), 2-0 (%12), 1-1 (%11), 2-1 (%9).",
+      "W. Bromwich son 5 maç: Lincoln City 0-0 (D) · Sheffield United 2-0 (İ) · Stoke City 0-1 (D) · Cardiff City 1-1 (İ) · Portsmouth 2-0 (D) → maç başı 1,0 attı, 0,4 yedi; 2,5 üst 0/5, KG var 1/5.",
+      "Preston son 5 maç: Derby County 1-1 (İ) · Swansea City 1-1 (D) · Middlesbrough 1-3 (İ) · Portsmouth 0-1 (İ) · Burnley 1-1 (D) → maç başı 0,8 attı, 1,4 yedi; 2,5 üst 1/5, KG var 4/5.",
+      "Gol istatistiği: W. Bromwich maç başı genelde 1,0 attı / 0,4 rakip (son 5), iç sahada 1,6 attı / 0,4 rakip (son 5); Preston maç başı genelde 0,8 attı / 1,4 rakip (son 5), dış sahada 1,4 attı / 1,0 rakip (son 5).",
+      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,6 (1,6 + 0,9) → 1,5 üst %73, 2,5 üst %47, 3,5 üst %26.",
+      "Korner istatistiği: W. Bromwich maç başı genelde 6,8 kullandı / 3,3 rakip (son 5), iç sahada 6,5 kullandı / 4,5 rakip (son 5); Preston maç başı genelde 5,9 kullandı / 5,8 rakip (son 5), dış sahada 4,6 kullandı / 7,3 rakip (son 5).",
+      "Korner birleşik: beklenen toplam 11,0 (6,5 + 4,5) → 7,5 üst %83, 8,5 üst %75, 9,5 üst %64, 10,5 üst %53.",
+      "Aralarındaki son 5 maç istatistiği: Preston 1-1 W. Bromwich · Preston 0-2 W. Bromwich · W. Bromwich 2-1 Preston · W. Bromwich 3-1 Preston · Preston 1-1 W. Bromwich; 2,5 üst 2/5.",
+      "Takım gücü (rakibe göre düzeltilmiş): beklenen gol 1,6 – 0,7.",
+      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %83,6.",
+      "Dış görüş: Avrupa piyasası %87,2.",
+      "Risk: Seçimin yatma ihtimali %15.",
+      "Kadro ve sakatlık (BSD): W. Bromwich: Brayann Pereira (sakat), Conor Townsend (sakat), Isaac Price (sakat), Nolan Galves (sakat), Ousmane Diakité (sakat), Rabby Nzingoula (cezalı), Tammer Bany (sakat), Toby Collyer (sakat); Preston: Andrew Hughes (sakat), Callum Lang (sakat), Harry Clarke (sakat), Johnny Kenny (sakat), Liam Lindsay (sakat), Pol Valentín (sakat).",
+      "Güven: (%87,2 piyasa + %83,9 model) / 2 → %85.",
+      "Yorum: Güven %85; piyasa 87,2, model 83,9, geçmiş 83,6 aynı yönde. W. Bromwich 3., Preston 24. sırada; Preston son 10 maçta 2 kez kazandı. Uyarı: deplasman galibiyeti oranı 7,23'ten 6,23'e indi.",
+      "Kadro: W. Bromwich'te 7 sakat ve 1 cezalı, Preston'da 6 sakat var.",
+      "Eksik veri: güncel haber aranmadı. Oran 1,07 Nesine'de yok, dış oran."
+     ],
+     "src": [
+      "Nesine bülteni (29 Ara 00.40)",
+      "iddaa·lab modeli (29 Ara 00.40)",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner: BSD, bu sezonun maçları",
+      "Dış görüş: Avrupa piyasası",
+      "Kadro: otomatik kontrol edilmedi"
+     ],
+     "form": {
+      "h": {
+       "team": "W. Bromwich",
+       "side": "maç",
+       "last": [
+        {
+         "r": "B",
+         "d": "2026-12-26",
+         "opp": "Lincoln City (D)",
+         "ft": "0-0",
+         "ht": "0-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-18",
+         "opp": "Sheffield United (İ)",
+         "ft": "2-0",
+         "ht": "1-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-12",
+         "opp": "Stoke City (D)",
+         "ft": "0-1",
+         "ht": "0-1"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-08",
+         "opp": "Cardiff City (İ)",
+         "ft": "1-1",
+         "ht": "1-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-05",
+         "opp": "Portsmouth (D)",
+         "ft": "2-0",
+         "ht": "1-0"
+        }
+       ]
+      },
+      "a": {
+       "team": "Preston",
+       "side": "maç",
+       "last": [
+        {
+         "r": "B",
+         "d": "2026-12-26",
+         "opp": "Derby County (İ)",
+         "ft": "1-1",
+         "ht": "0-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-19",
+         "opp": "Swansea City (D)",
+         "ft": "1-1",
+         "ht": "0-1"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-12",
+         "opp": "Middlesbrough (İ)",
+         "ft": "1-3",
+         "ht": "0-1"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-09",
+         "opp": "Portsmouth (İ)",
+         "ft": "0-1",
+         "ht": "0-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-06",
+         "opp": "Burnley (D)",
+         "ft": "1-1",
+         "ht": "0-1"
+        }
+       ]
+      }
+     },
+     "ham": {
+      "ev": [
+       "12-26 dep Lincoln City 0-0 ŞAM",
+       "12-18 iç Sheffield United 2-0 ŞAM",
+       "12-12 dep Stoke City 0-1 ŞAM",
+       "12-08 iç Cardiff City 1-1 ŞAM",
+       "12-05 dep Portsmouth 2-0 ŞAM",
+       "11-28 iç Bristol City 1-0 ŞAM",
+       "11-25 dep Bolton 3-1 ŞAM",
+       "11-21 dep Swansea City 2-2 ŞAM",
+       "11-07 iç Millwall 3-0 ŞAM",
+       "11-03 iç Southampton 1-1 ŞAM"
+      ],
+      "dep": [
+       "12-26 iç Derby County 1-1 ŞAM",
+       "12-19 dep Swansea City 1-1 ŞAM",
+       "12-12 iç Middlesbrough 1-3 ŞAM",
+       "12-09 iç Portsmouth 0-1 ŞAM",
+       "12-06 dep Burnley 1-1 ŞAM",
+       "11-28 iç Norwich City 1-1 ŞAM",
+       "11-24 dep Cardiff City 4-0 ŞAM",
+       "11-21 dep West Ham 1-1 ŞAM",
+       "11-07 iç Southampton 1-0 ŞAM",
+       "11-03 iç Sheffield United 2-3 ŞAM"
+      ],
+      "aralarinda": [
+       "10-24 dep Preston 1-1 ŞAM",
+       "04-18 dep Preston 2-0 ŞAM",
+       "10-18 iç Preston 2-1 ŞAM",
+       "01-01 iç Preston 3-1 ŞAM",
+       "11-30 dep Preston 1-1 ŞAM"
+      ],
+      "tablo": {
+       "lig": "Şampiyona 26/27",
+       "n": 24,
+       "h": {
+        "r": 3,
+        "p": 23,
+        "w": 12,
+        "d": 7,
+        "l": 4,
+        "gf": 34,
+        "ga": 20,
+        "pt": 43,
+        "f": "Yükselme Playoffları"
+       },
+       "a": {
+        "r": 24,
+        "p": 23,
+        "w": 3,
+        "d": 7,
+        "l": 13,
+        "gf": 23,
+        "ga": 39,
+        "pt": 16,
+        "f": "Düşme"
+       }
+      }
+     }
+    },
+    {
+     "id": "3414406",
+     "code": 3414406,
+     "m": "Middlesbrough – Bolton",
+     "l": "İngiltere Championship",
+     "t": "22:45",
+     "mbs": 1,
+     "p": "ÇŞ 1-X",
+     "o": "1,07",
+     "pm": 86.8,
+     "pl": 81.3,
+     "pf": null,
+     "px": null,
+     "xf": null,
+     "xo": "1,07",
+     "dn": true,
+     "pr": 84,
+     "vt": 73.9,
+     "res": "pending",
+     "score": "",
+     "alt": [
+      "ÇŞ 1-2 1,13 (Nesine yok) (%79)"
+     ],
+     "why": [
+      "Seçim: deplasman kazanmazsa tutar, aksi halde yatar.",
+      "Piyasa: Nesine bu seçime oran vermiyor. Avrupa bahis şirketlerinin ortalama oranı 1,07 → pay ayıklanınca %86,8.",
+      "Son maçlarda bu seçim: Middlesbrough 16/20 tutardı, Bolton 11/20 tutardı.",
+      "iddaa·lab modeli: beklenen gol 1,93 – 1,02, bu seçim %81,3.",
+      "En olası skorlar (model): 1-1 (%10), 1-0 (%10), 2-1 (%10), 2-0 (%10).",
+      "Middlesbrough son 5 maç: Sheffield United 0-1 (D) · Portsmouth 1-0 (İ) · Preston 3-1 (D) · West Ham 2-0 (D) · Derby County 1-1 (İ) → maç başı 1,4 attı, 0,6 yedi; 2,5 üst 1/5, KG var 2/5.",
+      "Bolton son 5 maç: Burnley 2-1 (İ) · Watford 2-3 (D) · Wrexham 1-0 (İ) · Swansea City 2-1 (D) · Blackburn Rovers 3-1 (İ) → maç başı 2,0 attı, 1,2 yedi; 2,5 üst 4/5, KG var 4/5.",
+      "Gol istatistiği: Middlesbrough maç başı genelde 1,4 attı / 0,6 rakip (son 5), iç sahada 1,8 attı / 0,4 rakip (son 5); Bolton maç başı genelde 2,0 attı / 1,2 rakip (son 5), dış sahada 2,0 attı / 1,8 rakip (son 5).",
+      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,9 (1,7 + 1,2) → 1,5 üst %78, 2,5 üst %55, 3,5 üst %32.",
+      "Korner istatistiği: Middlesbrough maç başı genelde 4,5 kullandı / 4,7 rakip (son 5), iç sahada 6,0 kullandı / 3,4 rakip (son 5); Bolton maç başı genelde 5,4 kullandı / 5,5 rakip (son 5), dış sahada 5,3 kullandı / 6,5 rakip (son 5).",
+      "Korner birleşik: beklenen toplam 10,4 (5,9 + 4,5) → 7,5 üst %79, 8,5 üst %69, 9,5 üst %58, 10,5 üst %46.",
+      "Takım gücü (rakibe göre düzeltilmiş): beklenen gol 2,0 – 1,0.",
+      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %82,2.",
+      "Dış görüş: Avrupa piyasası %86,8.",
+      "Risk: Seçimin yatma ihtimali %16.",
+      "Kadro ve sakatlık (BSD): Middlesbrough: Alfie Jones (sakat), Connor Barron (sakat), Myles Peart-Harris (sakat), Will Lankshear (sakat); Bolton: John McAtee (sakat), Sam Dalby (sakat).",
+      "Güven: (%86,8 piyasa + %81,3 model) / 2 → %84.",
+      "Yorum: Güven %84; lider Middlesbrough evinde son 9 maçta yenilmedi ve ekimde Bolton deplasmanında 5-1 kazandı. Karşı işaret: Bolton son 10 maçta 6 galibiyet aldı, xG ortalamaları da yakın (1,6 ve 1,5).",
+      "Kadro: Middlesbrough'da 4, Bolton'da 2 sakat oyuncu var.",
+      "Eksik veri: güncel haber aranmadı. Oran 1,07 Nesine'de yok, dış oran."
+     ],
+     "src": [
+      "Nesine bülteni (29 Ara 00.40)",
+      "iddaa·lab modeli (29 Ara 00.40)",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner: BSD, bu sezonun maçları",
+      "Dış görüş: Avrupa piyasası",
+      "Kadro: otomatik kontrol edilmedi"
+     ],
+     "form": {
+      "h": {
+       "team": "Middlesbrough",
+       "side": "maç",
+       "last": [
+        {
+         "r": "M",
+         "d": "2026-12-26",
+         "opp": "Sheffield United (D)",
+         "ft": "0-1",
+         "ht": "0-1"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-19",
+         "opp": "Portsmouth (İ)",
+         "ft": "1-0",
+         "ht": "0-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-12",
+         "opp": "Preston (D)",
+         "ft": "3-1",
+         "ht": "1-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-08",
+         "opp": "West Ham (D)",
+         "ft": "2-0",
+         "ht": "1-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-05",
+         "opp": "Derby County (İ)",
+         "ft": "1-1",
+         "ht": "0-1"
+        }
+       ]
+      },
+      "a": {
+       "team": "Bolton",
+       "side": "maç",
+       "last": [
+        {
+         "r": "G",
+         "d": "2026-12-26",
+         "opp": "Burnley (İ)",
+         "ft": "2-1",
+         "ht": "0-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-19",
+         "opp": "Watford (D)",
+         "ft": "2-3",
+         "ht": "1-3"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-11",
+         "opp": "Wrexham (İ)",
+         "ft": "1-0",
+         "ht": "1-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-08",
+         "opp": "Swansea City (D)",
+         "ft": "2-1",
+         "ht": "1-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-05",
+         "opp": "Blackburn Rovers (İ)",
+         "ft": "3-1",
+         "ht": "3-0"
+        }
+       ]
+      }
+     },
+     "ham": {
+      "ev": [
+       "12-26 dep Sheffield United 0-1 ŞAM",
+       "12-19 iç Portsmouth 1-0 ŞAM",
+       "12-12 dep Preston 3-1 ŞAM",
+       "12-08 dep West Ham 2-0 ŞAM",
+       "12-05 iç Derby County 1-1 ŞAM",
+       "11-27 dep Southampton 0-2 ŞAM",
+       "11-24 iç Swansea City 2-1 ŞAM",
+       "11-21 iç Bristol City 2-0 ŞAM",
+       "11-07 dep Watford 0-0 ŞAM",
+       "11-04 dep Wrexham 0-2 ŞAM"
+      ],
+      "dep": [
+       "12-26 iç Burnley 2-1 ŞAM",
+       "12-19 dep Watford 2-3 ŞAM",
+       "12-11 iç Wrexham 1-0 ŞAM",
+       "12-08 dep Swansea City 2-1 ŞAM",
+       "12-05 iç Blackburn Rovers 3-1 ŞAM",
+       "11-28 dep Birmingham 4-2 ŞAM",
+       "11-25 iç West Bromwich 1-3 ŞAM",
+       "11-21 iç Portsmouth 1-1 ŞAM",
+       "11-06 dep Derby County 1-3 ŞAM",
+       "11-03 dep Charlton 1-0 ŞAM"
+      ],
+      "aralarinda": [
+       "10-23 dep Bolton 5-1 ŞAM"
+      ],
+      "tablo": {
+       "lig": "Şampiyona 26/27",
+       "n": 24,
+       "h": {
+        "r": 1,
+        "p": 23,
+        "w": 13,
+        "d": 6,
+        "l": 4,
+        "gf": 41,
+        "ga": 25,
+        "pt": 45,
+        "f": "Yükselme"
+       },
+       "a": {
+        "r": 13,
+        "p": 23,
+        "w": 10,
+        "d": 3,
+        "l": 10,
+        "gf": 36,
+        "ga": 41,
+        "pt": 33
+       }
+      }
+     }
+    }
+   ],
+   "id": "d29k5",
+   "puan": {
+    "sef": [
+     6.5,
+     "İki ev sahibi de evinde uzun süredir yenilmiyor; iki maçlık kuponların en sağlamı, ama oranı düşük ve Nesine'de yok.",
+     "ajan"
+    ],
+    "arastirmaci": [
+     3.0,
+     "W. Bromwich'te 8 eksik ve etkisi belirsiz, ÇŞ 1-X dış oran, haber yok.",
+     "ajan"
+    ],
+    "analizci": [
+     6.5,
+     "Günün en güvenli ikilisi (%85 ve %84), görüşler uyumlu; yine de 1,14 oran riski tam karşılamıyor.",
+     "ajan"
+    ],
+    "risk": [
+     4.5,
+     "İki ÇŞ ayağı güçlü (%85 ve %84), 100 birimde yaklaşık 81 birim döner; ama ikisi de Nesine'de yok, dış oran riski ekliyor.",
+     "ajan"
+    ],
+    "veri": [
+     6.5,
+     "Oran zaten dış piyasadan, Nesine bu seçime oran vermiyor.",
+     "hesap"
+    ],
+    "skor": [
+     5,
+     "Karnede bu türden 7 seçim var, yorum için az.",
+     "hesap"
+    ]
+   }
+  },
+  {
+   "tur": "sonuc",
+   "name": "Maç Sonucu Kuponu 2",
+   "odd": "1,24",
+   "conf": 61.6,
+   "status": "pending",
+   "note": "Nesine'de olmayan seçim: Norwich City – Charlton (ÇŞ 1-X), Watford – Wolverhampton (ÇŞ X-2). Bu maçta yazan oran Avrupa ortalamasıdır, kupon bu haliyle Nesine'de oynanamaz. Risk: pas (başa baş için güven %80,6 gerekir). Pas: 1,24 oran %61,6 güvenle yetmiyor; 3414409 ayağında piyasa ile model arasında 12 puan fark var.",
+   "items": [
+    {
+     "id": "3414399",
+     "code": 3414399,
+     "m": "Norwich City – Charlton",
+     "l": "İngiltere Championship",
+     "t": "22:45",
+     "mbs": 1,
+     "p": "ÇŞ 1-X",
+     "o": "1,11",
+     "pm": 83.8,
+     "pl": 79.6,
+     "pf": null,
+     "px": null,
+     "xf": null,
+     "xo": "1,11",
+     "dn": true,
+     "pr": 81,
+     "vt": 77.9,
+     "res": "pending",
+     "score": "",
+     "alt": [],
+     "why": [
+      "Seçim: deplasman kazanmazsa tutar, aksi halde yatar.",
+      "Piyasa: Nesine bu seçime oran vermiyor. Avrupa bahis şirketlerinin ortalama oranı 1,11 → pay ayıklanınca %83,8.",
+      "Son maçlarda bu seçim: Norwich City 14/20 tutardı, Charlton 16/20 tutardı.",
+      "iddaa·lab modeli: beklenen gol 1,85 – 1,05, bu seçim %79,6.",
+      "En olası skorlar (model): 1-1 (%11), 1-0 (%10), 2-1 (%10), 2-0 (%9).",
+      "Norwich City son 5 maç: West Ham 1-1 (D) · Wolverhampton 3-1 (İ) · Lincoln City 2-2 (D) · Blackburn Rovers 2-2 (D) · Wrexham 1-1 (İ) → maç başı 1,8 attı, 1,4 yedi; 2,5 üst 3/5, KG var 5/5.",
+      "Charlton son 5 maç: Southampton 2-1 (İ) · Millwall 1-1 (D) · Swansea City 1-1 (İ) · Wrexham 0-2 (D) · Birmingham 2-1 (İ) → maç başı 1,2 attı, 1,2 yedi; 2,5 üst 2/5, KG var 4/5.",
+      "Gol istatistiği: Norwich City maç başı genelde 1,8 attı / 1,4 rakip (son 5), iç sahada 2,0 attı / 1,2 rakip (son 5); Charlton maç başı genelde 1,2 attı / 1,2 rakip (son 5), dış sahada 0,4 attı / 1,8 rakip (son 5).",
+      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,7 (1,7 + 1,0) → 1,5 üst %75, 2,5 üst %50, 3,5 üst %28.",
+      "Korner istatistiği: Norwich City maç başı genelde 3,9 kullandı / 5,4 rakip (son 5), iç sahada 4,6 kullandı / 4,2 rakip (son 5); Charlton maç başı genelde 4,1 kullandı / 7,5 rakip (son 5), dış sahada 3,9 kullandı / 8,3 rakip (son 5).",
+      "Korner birleşik: beklenen toplam 10,1 (6,0 + 4,1) → 7,5 üst %76, 8,5 üst %66, 9,5 üst %54, 10,5 üst %43.",
+      "Aralarındaki son 3 maç istatistiği: Charlton 1-3 Norwich City · Charlton 0-1 Norwich City · Norwich City 1-0 Charlton; 2,5 üst 1/3.",
+      "Takım gücü (rakibe göre düzeltilmiş): beklenen gol 2,0 – 0,9.",
+      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %84,7.",
+      "Dış görüş: Avrupa piyasası %83,8.",
+      "Risk: Seçimin yatma ihtimali %19.",
+      "Kadro ve sakatlık (BSD): Norwich City: Ali Ahmed (sakat), Anis Ben Slimane (sakat), Kenny McLean (cezalı), Mohamed Touré (sakat), Oscar Schwartau (sakat), Ruairi McConville (sakat); Charlton: Collins Sichenje (sakat), Danny McNamara (sakat), Harvey Knibbs (sakat), Joe Rankin-Costello (sakat), Nathaniel Chalobah (sakat), Robert Apter (sakat), William Mannion (sakat).",
+      "Güven: (%83,8 piyasa + %79,6 model) / 2 → %81.",
+      "Yorum: Güven %81. Norwich son 10 maçta yenilmedi (4 galibiyet, 6 beraberlik); Charlton son 10 deplasman maçında hiç kazanamadı. 11. ile 17. sıra arasında fark büyük değil.",
+      "Kadro: Norwich'te 5 sakat ve 1 cezalı, Charlton'da 7 sakat var.",
+      "Eksik veri: güncel haber aranmadı. Oran 1,11 Nesine'de yok, dış oran."
+     ],
+     "src": [
+      "Nesine bülteni (29 Ara 00.40)",
+      "iddaa·lab modeli (29 Ara 00.40)",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner: BSD, bu sezonun maçları",
+      "Dış görüş: Avrupa piyasası",
+      "Kadro: otomatik kontrol edilmedi"
+     ],
+     "form": {
+      "h": {
+       "team": "Norwich City",
+       "side": "maç",
+       "last": [
+        {
+         "r": "B",
+         "d": "2026-12-26",
+         "opp": "West Ham (D)",
+         "ft": "1-1",
+         "ht": "1-1"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-19",
+         "opp": "Wolverhampton (İ)",
+         "ft": "3-1",
+         "ht": "1-1"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-13",
+         "opp": "Lincoln City (D)",
+         "ft": "2-2",
+         "ht": "1-2"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-08",
+         "opp": "Blackburn Rovers (D)",
+         "ft": "2-2",
+         "ht": "1-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-05",
+         "opp": "Wrexham (İ)",
+         "ft": "1-1",
+         "ht": "0-0"
+        }
+       ]
+      },
+      "a": {
+       "team": "Charlton",
+       "side": "maç",
+       "last": [
+        {
+         "r": "G",
+         "d": "2026-12-26",
+         "opp": "Southampton (İ)",
+         "ft": "2-1",
+         "ht": "1-1"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-19",
+         "opp": "Millwall (D)",
+         "ft": "1-1",
+         "ht": "1-1"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-12",
+         "opp": "Swansea City (İ)",
+         "ft": "1-1",
+         "ht": "1-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-08",
+         "opp": "Wrexham (D)",
+         "ft": "0-2",
+         "ht": "0-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-05",
+         "opp": "Birmingham (İ)",
+         "ft": "2-1",
+         "ht": "1-1"
+        }
+       ]
+      }
+     },
+     "ham": {
+      "ev": [
+       "12-26 dep West Ham 1-1 ŞAM",
+       "12-19 iç Wolverhampton 3-1 ŞAM",
+       "12-13 dep Lincoln City 2-2 ŞAM",
+       "12-08 dep Blackburn Rovers 2-2 ŞAM",
+       "12-05 iç Wrexham 1-1 ŞAM",
+       "11-28 dep Preston 1-1 ŞAM",
+       "11-24 iç Queens Park Rangers 1-1 ŞAM",
+       "11-21 iç Cardiff City 2-1 ŞAM",
+       "11-07 dep Bristol City 5-0 ŞAM",
+       "11-03 dep Derby County 4-0 ŞAM"
+      ],
+      "dep": [
+       "12-26 iç Southampton 2-1 ŞAM",
+       "12-19 dep Millwall 1-1 ŞAM",
+       "12-12 iç Swansea City 1-1 ŞAM",
+       "12-08 dep Wrexham 0-2 ŞAM",
+       "12-05 iç Birmingham 2-1 ŞAM",
+       "11-28 dep Blackburn Rovers 0-1 ŞAM",
+       "11-24 iç Lincoln City 4-0 ŞAM",
+       "11-21 dep Wolverhampton 1-2 ŞAM",
+       "11-07 iç Sheffield United 2-1 ŞAM",
+       "11-03 iç Bolton 0-1 ŞAM"
+      ],
+      "aralarinda": [
+       "10-24 dep Charlton 3-1 ŞAM",
+       "03-21 dep Charlton 1-0 ŞAM",
+       "12-26 iç Charlton 1-0 ŞAM"
+      ],
+      "tablo": {
+       "lig": "Şampiyona 26/27",
+       "n": 24,
+       "h": {
+        "r": 11,
+        "p": 23,
+        "w": 9,
+        "d": 6,
+        "l": 8,
+        "gf": 45,
+        "ga": 34,
+        "pt": 33
+       },
+       "a": {
+        "r": 17,
+        "p": 23,
+        "w": 7,
+        "d": 7,
+        "l": 9,
+        "gf": 24,
+        "ga": 32,
+        "pt": 28
+       }
+      }
+     }
+    },
+    {
+     "id": "3414409",
+     "code": 3414409,
+     "m": "Watford – Wolverhampton",
+     "l": "İngiltere Championship",
+     "t": "22:45",
+     "mbs": 1,
+     "p": "ÇŞ X-2",
+     "o": "1,12",
+     "pm": 82.5,
+     "pl": 70.8,
+     "pf": null,
+     "px": null,
+     "xf": null,
+     "xo": "1,12",
+     "dn": true,
+     "pr": 76,
+     "vt": 80.8,
+     "res": "pending",
+     "score": "",
+     "alt": [
+      "ÇŞ 1-2 1,07 (%76)"
+     ],
+     "why": [
+      "Seçim: ev sahibi kazanmazsa tutar, aksi halde yatar.",
+      "Piyasa: Nesine bu seçime oran vermiyor. Avrupa bahis şirketlerinin ortalama oranı 1,12 → pay ayıklanınca %82,5.",
+      "Son maçlarda bu seçim: Watford 16/20 tutardı, Wolverhampton 16/20 tutardı.",
+      "iddaa·lab modeli: beklenen gol 1,21 – 1,55, bu seçim %70,8.",
+      "En olası skorlar (model): 1-1 (%12), 0-1 (%10), 1-2 (%9), 1-0 (%8).",
+      "Watford son 5 maç: Portsmouth 4-4 (D) · Bolton 3-2 (İ) · Queens Park Rangers 2-3 (D) · Birmingham 3-3 (D) · Millwall 1-2 (İ) → maç başı 2,6 attı, 2,8 yedi; 2,5 üst 5/5, KG var 5/5.",
+      "Wolverhampton son 5 maç: Swansea City 2-2 (İ) · Norwich City 1-3 (D) · Millwall 1-1 (İ) · Queens Park Rangers 1-0 (D) · Southampton 4-1 (İ) → maç başı 1,8 attı, 1,4 yedi; 2,5 üst 3/5, KG var 4/5.",
+      "Gol istatistiği: Watford maç başı genelde 2,6 attı / 2,8 rakip (son 5), iç sahada 1,0 attı / 1,0 rakip (son 5); Wolverhampton maç başı genelde 1,8 attı / 1,4 rakip (son 5), dış sahada 1,0 attı / 1,0 rakip (son 5).",
+      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,6 (1,1 + 1,5) → 1,5 üst %73, 2,5 üst %48, 3,5 üst %26.",
+      "Korner istatistiği: Watford maç başı genelde 4,6 kullandı / 5,0 rakip (son 5), iç sahada 5,0 kullandı / 6,0 rakip (son 5); Wolverhampton maç başı genelde 6,6 kullandı / 4,0 rakip (son 5), dış sahada 6,8 kullandı / 3,9 rakip (son 5).",
+      "Korner birleşik: beklenen toplam 10,3 (4,9 + 5,4) → 7,5 üst %78, 8,5 üst %68, 9,5 üst %57, 10,5 üst %45.",
+      "Takım gücü (rakibe göre düzeltilmiş): beklenen gol 1,1 – 1,9.",
+      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %78,9.",
+      "Dış görüş: Football Analytics %80,7, Avrupa piyasası %82,5.",
+      "Risk: Seçimin yatma ihtimali %24. Piyasa ile model arasında 12 puan fark var.",
+      "Kadro ve sakatlık (BSD): Watford: Jeremy Ngakia (sakat), Jordan Zemura (sakat), Marc Bola (sakat), Nikoloz Chikovani (sakat), Othmane Maamma (sakat), Soumaila Coulibaly (sakat); Wolverhampton: Ghislain Konan (sakat), Jordan James (sakat), Ladislav Krejčí (sakat), Nasser Djiga (sakat), Raúl Jiménez (sakat).",
+      "Güven: (%82,5 piyasa + %70,8 model) / 2 → %76.",
+      "Yorum: Güven %76. Wolves 2., Watford 20. sırada; son 10 maçta Wolves yalnızca 1 kez yenildi, Watford yalnızca 2 kez kazandı. Piyasa 82,5 ile model 70,8 arasında 12 puan fark var, bu yüzden şüpheli.",
+      "Kadro: Watford'da 6, Wolves'ta 5 sakat (Raúl Jiménez dahil).",
+      "Eksik veri: güncel haber aranmadı. Oran 1,12 Nesine'de yok, dış oran; ev galibiyeti oranı 5,35'ten 4,65'e indi."
+     ],
+     "src": [
+      "Nesine bülteni (29 Ara 00.40)",
+      "iddaa·lab modeli (29 Ara 00.40)",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner: BSD, bu sezonun maçları",
+      "Dış görüş: Football Analytics",
+      "Dış görüş: Avrupa piyasası",
+      "Kadro: otomatik kontrol edilmedi"
+     ],
+     "form": {
+      "h": {
+       "team": "Watford",
+       "side": "maç",
+       "last": [
+        {
+         "r": "B",
+         "d": "2026-12-26",
+         "opp": "Portsmouth (D)",
+         "ft": "4-4",
+         "ht": "1-3"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-19",
+         "opp": "Bolton (İ)",
+         "ft": "3-2",
+         "ht": "3-1"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-12",
+         "opp": "Queens Park Rangers (D)",
+         "ft": "2-3",
+         "ht": "1-2"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-08",
+         "opp": "Birmingham (D)",
+         "ft": "3-3",
+         "ht": "0-2"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-05",
+         "opp": "Millwall (İ)",
+         "ft": "1-2",
+         "ht": "1-0"
+        }
+       ]
+      },
+      "a": {
+       "team": "Wolverhampton",
+       "side": "maç",
+       "last": [
+        {
+         "r": "B",
+         "d": "2026-12-26",
+         "opp": "Swansea City (İ)",
+         "ft": "2-2",
+         "ht": "1-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-19",
+         "opp": "Norwich City (D)",
+         "ft": "1-3",
+         "ht": "1-1"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-12",
+         "opp": "Millwall (İ)",
+         "ft": "1-1",
+         "ht": "0-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-08",
+         "opp": "Queens Park Rangers (D)",
+         "ft": "1-0",
+         "ht": "0-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-05",
+         "opp": "Southampton (İ)",
+         "ft": "4-1",
+         "ht": "2-0"
+        }
+       ]
+      }
+     },
+     "ham": {
+      "ev": [
+       "12-26 dep Portsmouth 4-4 ŞAM",
+       "12-19 iç Bolton 3-2 ŞAM",
+       "12-12 dep Queens Park Rangers 2-3 ŞAM",
+       "12-08 dep Birmingham 3-3 ŞAM",
+       "12-05 iç Millwall 1-2 ŞAM",
+       "11-28 dep Derby County 0-0 ŞAM",
+       "11-25 iç Blackburn Rovers 0-1 ŞAM",
+       "11-21 dep Sheffield United 0-4 ŞAM",
+       "11-07 iç Middlesbrough 0-0 ŞAM",
+       "11-03 iç Lincoln City 1-0 ŞAM"
+      ],
+      "dep": [
+       "12-26 iç Swansea City 2-2 ŞAM",
+       "12-19 dep Norwich City 1-3 ŞAM",
+       "12-12 iç Millwall 1-1 ŞAM",
+       "12-08 dep Queens Park Rangers 1-0 ŞAM",
+       "12-05 iç Southampton 4-1 ŞAM",
+       "11-28 dep Lincoln City 0-0 ŞAM",
+       "11-24 iç Derby County 3-0 ŞAM",
+       "11-21 iç Charlton 2-1 ŞAM",
+       "11-07 dep Wrexham 1-1 ŞAM",
+       "11-04 dep Bristol City 2-1 ŞAM"
+      ],
+      "aralarinda": [
+       "10-24 dep Wolverhampton 0-1 ŞAM"
+      ],
+      "tablo": {
+       "lig": "Şampiyona 26/27",
+       "n": 24,
+       "h": {
+        "r": 20,
+        "p": 23,
+        "w": 5,
+        "d": 6,
+        "l": 12,
+        "gf": 26,
+        "ga": 42,
+        "pt": 21
+       },
+       "a": {
+        "r": 2,
+        "p": 23,
+        "w": 12,
+        "d": 7,
+        "l": 4,
+        "gf": 40,
+        "ga": 26,
+        "pt": 43,
+        "f": "Yükselme"
+       }
+      }
+     }
+    }
+   ],
+   "id": "d29k6",
+   "puan": {
+    "sef": [
+     5.0,
+     "Norwich ayağı düzgün, Watford–Wolves'ta model piyasadan 12 puan geride.",
+     "ajan"
+    ],
+    "arastirmaci": [
+     4.0,
+     "Charlton'da 7 eksik ve Norwich tarafına kayıyor, ama ÇŞ dış oran ve haber aranmadı.",
+     "ajan"
+    ],
+    "analizci": [
+     5.0,
+     "Norwich ayağı formla destekli, Watford-Wolves'ta piyasa ile model 12 puan ayrışıyor.",
+     "ajan"
+    ],
+    "risk": [
+     3.0,
+     "100 birimde yaklaşık 76 birim döner; 3414399 ayağı dış oran, 3414409'da piyasa ile model arasında 12 puan fark var.",
+     "ajan"
+    ],
+    "veri": [
+     6.5,
+     "Oran zaten dış piyasadan, Nesine bu seçime oran vermiyor.",
+     "hesap"
+    ],
+    "skor": [
+     5,
+     "Karnede bu türden 7 seçim var, yorum için az.",
+     "hesap"
+    ]
+   }
+  },
+  {
+   "tur": "tek",
+   "name": "Günün Tek Maçı",
+   "odd": "1,10",
+   "conf": 76.0,
+   "status": "pending",
+   "note": "Risk: pas (başa baş için güven %90,9 gerekir). Pas (ozet) ama en iyi aday: %76 tutma ihtimali ve 1,10 oran başa baş %90,9'a yetmiyor; ille oynanacaksa bu, en çok kasanın %0,5'i.",
+   "items": [
+    {
+     "id": "3414405",
+     "code": 3414405,
+     "m": "Birmingham – Cardiff City",
+     "l": "İngiltere Championship",
+     "t": "23:00",
+     "mbs": 1,
+     "p": "ÇŞ 1-2",
+     "o": "1,10",
+     "pm": 76.5,
+     "pl": 77.1,
+     "pf": null,
+     "px": null,
+     "xf": null,
+     "xo": "1,21",
+     "dn": false,
+     "pr": 76,
+     "vt": 78.8,
+     "res": "pending",
+     "score": "",
+     "alt": [
+      "ÇŞ 1-X 1,11 (%74)"
+     ],
+     "why": [
+      "Seçim: maç berabere bitmezse tutar, aksi halde yatar.",
+      "Piyasa: Nesine oranı 1,10 → pay ayıklanınca %76,5.",
+      "Son maçlarda bu seçim: Birmingham 16/20 tutardı, Cardiff City 16/20 tutardı.",
+      "iddaa·lab modeli: beklenen gol 1,88 – 1,33, bu seçim %77,1.",
+      "En olası skorlar (model): 1-1 (%10), 2-1 (%9), 1-0 (%8), 2-0 (%7).",
+      "Birmingham son 5 maç: Blackburn Rovers 2-0 (D) · West Ham 0-2 (İ) · Portsmouth 1-0 (D) · Watford 3-3 (İ) · Charlton 1-2 (D) → maç başı 1,4 attı, 1,4 yedi; 2,5 üst 2/5, KG var 2/5.",
+      "Cardiff City son 5 maç: Millwall 0-1 (İ) · Bristol City 4-1 (D) · Southampton 4-1 (İ) · West Bromwich 1-1 (D) · Lincoln City 3-2 (İ) → maç başı 2,4 attı, 1,2 yedi; 2,5 üst 3/5, KG var 4/5.",
+      "Gol istatistiği: Birmingham maç başı genelde 1,4 attı / 1,4 rakip (son 5), iç sahada 2,0 attı / 2,0 rakip (son 5); Cardiff City maç başı genelde 2,4 attı / 1,2 rakip (son 5), dış sahada 1,2 attı / 2,0 rakip (son 5).",
+      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,8 (1,7 + 1,1) → 1,5 üst %78, 2,5 üst %54, 3,5 üst %32.",
+      "Korner istatistiği: Birmingham maç başı genelde 4,8 kullandı / 5,1 rakip (son 5), iç sahada 5,6 kullandı / 3,4 rakip (son 5); Cardiff City maç başı genelde 8,2 kullandı / 5,5 rakip (son 5), dış sahada 6,2 kullandı / 6,2 rakip (son 5).",
+      "Korner birleşik: beklenen toplam 10,9 (5,8 + 5,1) → 7,5 üst %83, 8,5 üst %74, 9,5 üst %63, 10,5 üst %52.",
+      "Takım gücü (rakibe göre düzeltilmiş): beklenen gol 2,0 – 1,2.",
+      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %76,5.",
+      "Dış piyasa: Avrupa bahis şirketlerinin ortalama oranı 1,21, Nesine 1,10.",
+      "Dış görüş: Avrupa piyasası %76,9.",
+      "Risk: Seçimin yatma ihtimali %24.",
+      "Kadro ve sakatlık (BSD): Birmingham: Ethan Laird (sakat), Marc Leonard (sakat); Cardiff City: Dylan Lawlor (sakat), Gabriel Osho (sakat), Perry Ng (sakat), William Fish (sakat).",
+      "Güven: (%76,5 piyasa + %77,1 model) / 2 → %76.",
+      "Yorum: Güven %76; piyasa 76,5, model 77,1, geçmiş 76,5 neredeyse aynı. Beklenen gol 2,8, iki takım da gollü oynuyor (xG 1,8 ve 2,1). Risk beraberlik: Birmingham'ın evindeki son 10 maçın 4'ü berabere bitti.",
+      "Kadro: Birmingham'da 2, Cardiff'te 4 sakat oyuncu var.",
+      "Eksik veri: güncel haber aranmadı. Başa baş %90,9, güvenin belirgin üstünde."
+     ],
+     "src": [
+      "Nesine bülteni (29 Ara 00.40)",
+      "iddaa·lab modeli (29 Ara 00.40)",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner: BSD, bu sezonun maçları",
+      "Dış görüş: Avrupa piyasası",
+      "Kadro: otomatik kontrol edilmedi"
+     ],
+     "form": {
+      "h": {
+       "team": "Birmingham",
+       "side": "maç",
+       "last": [
+        {
+         "r": "G",
+         "d": "2026-12-26",
+         "opp": "Blackburn Rovers (D)",
+         "ft": "2-0",
+         "ht": "1-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-19",
+         "opp": "West Ham (İ)",
+         "ft": "0-2",
+         "ht": "0-1"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-12",
+         "opp": "Portsmouth (D)",
+         "ft": "1-0",
+         "ht": "0-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-08",
+         "opp": "Watford (İ)",
+         "ft": "3-3",
+         "ht": "2-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-05",
+         "opp": "Charlton (D)",
+         "ft": "1-2",
+         "ht": "1-1"
+        }
+       ]
+      },
+      "a": {
+       "team": "Cardiff City",
+       "side": "maç",
+       "last": [
+        {
+         "r": "M",
+         "d": "2026-12-26",
+         "opp": "Millwall (İ)",
+         "ft": "0-1",
+         "ht": "0-1"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-19",
+         "opp": "Bristol City (D)",
+         "ft": "4-1",
+         "ht": "1-1"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-12",
+         "opp": "Southampton (İ)",
+         "ft": "4-1",
+         "ht": "0-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-08",
+         "opp": "West Bromwich (D)",
+         "ft": "1-1",
+         "ht": "0-1"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-05",
+         "opp": "Lincoln City (İ)",
+         "ft": "3-2",
+         "ht": "3-0"
+        }
+       ]
+      }
+     },
+     "ham": {
+      "ev": [
+       "12-26 dep Blackburn Rovers 2-0 ŞAM",
+       "12-19 iç West Ham 0-2 ŞAM",
+       "12-12 dep Portsmouth 1-0 ŞAM",
+       "12-08 iç Watford 3-3 ŞAM",
+       "12-05 dep Charlton 1-2 ŞAM",
+       "11-28 iç Bolton 2-4 ŞAM",
+       "11-25 dep Burnley 2-0 ŞAM",
+       "11-21 dep Stoke City 0-1 ŞAM",
+       "11-07 iç Swansea City 2-1 ŞAM",
+       "11-03 iç Millwall 3-0 ŞAM"
+      ],
+      "dep": [
+       "12-26 iç Millwall 0-1 ŞAM",
+       "12-19 dep Bristol City 4-1 ŞAM",
+       "12-12 iç Southampton 4-1 ŞAM",
+       "12-08 dep West Bromwich 1-1 ŞAM",
+       "12-05 iç Lincoln City 3-2 ŞAM",
+       "11-29 dep Swansea City 0-3 ŞAM",
+       "11-24 iç Preston 0-4 ŞAM",
+       "11-21 dep Norwich City 1-2 ŞAM",
+       "11-07 iç Burnley 5-4 ŞAM",
+       "11-04 iç West Ham 3-3 ŞAM"
+      ],
+      "aralarinda": [
+       "10-24 dep Cardiff City 0-1 ŞAM"
+      ],
+      "tablo": {
+       "lig": "Şampiyona 26/27",
+       "n": 24,
+       "h": {
+        "r": 5,
+        "p": 23,
+        "w": 11,
+        "d": 6,
+        "l": 6,
+        "gf": 39,
+        "ga": 26,
+        "pt": 39,
+        "f": "Eleme Playoffları"
+       },
+       "a": {
+        "r": 16,
+        "p": 23,
+        "w": 7,
+        "d": 7,
+        "l": 9,
+        "gf": 40,
+        "ga": 42,
+        "pt": 28
+       }
+      }
+     }
+    }
+   ],
+   "id": "d29t1",
+   "puan": {
+    "sef": [
+     6.5,
+     "Tek maç, üç görüş aynı yerde ve Nesine'de oynanabiliyor; tek düşmanı beraberlik.",
+     "ajan"
+    ],
+    "arastirmaci": [
+     5.0,
+     "Cardiff'ta 2 savunmacı eksik, haber aranmadı, ÇŞ 1-2 dış oran.",
+     "ajan"
+    ],
+    "analizci": [
+     5.5,
+     "Üç görüş %76'da birleşiyor, fakat 1,10 oran için başa baş %90,9 ve beraberlik riski var.",
+     "ajan"
+    ],
+    "risk": [
+     5.5,
+     "Piyasa, model ve geçmiş aynı yerde, dış oran yok ve 100 birimde yaklaşık 84 birimle en yüksek döndürme; yine de oran başa baş için yetmiyor.",
+     "ajan"
+    ],
+    "veri": [
+     2.9,
+     "1 seçimin 1 tanesinde dış oranla karşılaştırdım, Nesine ortalama %9 az veriyor.",
+     "hesap"
+    ],
+    "skor": [
+     5,
+     "Karnede bu türden 7 seçim var, yorum için az.",
+     "hesap"
+    ]
+   }
+  },
+  {
+   "id": "d29g1",
+   "tur": "genel",
+   "name": "Genel Kupon",
+   "odd": "8,04",
+   "conf": 5.6,
+   "status": "pending",
+   "note": "Sürpriz kupon: 3 maç, gol ve korner performansına göre; taraf seçimi yok, güven sınırı yok. Risk: pas (başa baş için güven %12,4 gerekir). Pas: 8,04 oran %5,6 güvenle karşılanmıyor; merdivene uygun değil, sürpriz kupon.",
+   "items": [
+    {
+     "id": "g3409915",
+     "code": 3409915,
+     "m": "Benfica – Sporting CP",
+     "l": "Portekiz Premier Lig",
+     "t": "23:45",
+     "mbs": 1,
+     "p": "3,5 Üst",
+     "o": "2,01",
+     "pm": 41.4,
+     "pl": 37.8,
+     "pf": null,
+     "px": null,
+     "xf": null,
+     "xo": null,
+     "dn": false,
+     "pr": 38,
+     "vt": 57.1,
+     "res": "pending",
+     "score": "",
+     "alt": [
+      "İY 1,5 Üst 1,93 (%41)",
+      "Korner 10,5 Üst 2,02 (%35)",
+      "İY Korner 4,5 Üst 1,67 (%45)",
+      "Korner 9,5 Üst 1,60 (%46)"
+     ],
+     "why": [
+      "Seçim: maçta en az 4 gol olursa tutar, aksi halde yatar.",
+      "Piyasa: Nesine oranı 2,01 → pay ayıklanınca %41,4.",
+      "Performans: ortalamanın altında (kendi beklentimiz %34, piyasa %41; bu seçenekte olağan %34, güçlü sınırı %38).",
+      "Son maçlarda bu seçim: Benfica 16/20 tutardı, Sporting CP 10/20 tutardı.",
+      "iddaa·lab modeli: beklenen gol 1,67 – 1,44, bu seçim %37,8.",
+      "En olası skorlar (model): 1-1 (%11), 2-1 (%9), 1-2 (%8), 1-0 (%7).",
+      "Benfica son 5 maç: Rio Ave 5-2 (D) · CD Tondela 3-1 (İ) · Braga 3-2 (İ) · OFI Crete 6-1 (İ) · N. Madeira 4-0 (D) → maç başı 4,2 attı, 1,2 yedi; 2,5 üst 5/5, KG var 4/5.",
+      "Sporting CP son 5 maç: Estoril Praia 3-1 (İ) · Atletico CP 7-1 (İ) · Gil Vicente 4-0 (D) · AS Roma 0-0 (D) · Maritimo 3-2 (İ) → maç başı 3,4 attı, 0,8 yedi; 2,5 üst 4/5, KG var 3/5.",
+      "Gol istatistiği: Benfica maç başı genelde 4,2 attı / 1,2 rakip (son 5), iç sahada 3,8 attı / 1,0 rakip (son 5); Sporting CP maç başı genelde 3,4 attı / 0,8 rakip (son 5), dış sahada 1,4 attı / 0,4 rakip (son 5).",
+      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,9 (1,6 + 1,3) → 1,5 üst %79, 2,5 üst %56, 3,5 üst %34.",
+      "Korner istatistiği: Benfica maç başı genelde 6,7 kullandı / 3,1 rakip (son 5), iç sahada 9,7 kullandı / 2,9 rakip (son 5); Sporting CP maç başı genelde 5,7 kullandı / 3,2 rakip (son 5), dış sahada 4,0 kullandı / 3,0 rakip (son 5).",
+      "Korner birleşik: beklenen toplam 9,1 (5,6 + 3,5) → 7,5 üst %67, 8,5 üst %55, 9,5 üst %43, 10,5 üst %32.",
+      "Aralarındaki son 5 maç istatistiği: Sporting CP 1-2 Benfica · Benfica 1-1 Sporting CP · Sporting CP 0-1 Benfica · Benfica 1-3 Sporting CP · Benfica 1-1 Sporting CP; 2,5 üst 2/5.",
+      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %33,5.",
+      "Dış görüş: Football Analytics %40,5.",
+      "Risk: Seçimin yatma ihtimali %62.",
+      "Kadro ve sakatlık (BSD): Benfica: Jhon Durán (sakat), Leandro Barreiro (sakat); Sporting CP: bildirilen eksik yok.",
+      "Güven: (%41,4 piyasa + %37,8 model) / 2, geçmiş maçlar ve dış görüşler daha düşük olduğu için aşağı çekildi → %38.",
+      "Yorum: 3,5 Üst güveni %38. Beklenen gol 2,9; Benfica'nın listedeki son 10 maçının hepsi 4 ve üstü golle bitti, Sporting'de bu 6. Karşı işaret: aralarındaki listelenen son 5 maçın yalnızca 1'i 3,5 üstü.",
+      "Kadro: Benfica'da Durán ve Barreiro sakat; Sporting'de bildirilen eksik yok.",
+      "Eksik veri: hücumcu ve kaleci verisi bulunamadı."
+     ],
+     "src": [
+      "Nesine bülteni (29 Ara 00.40)",
+      "iddaa·lab modeli (29 Ara 00.40)",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner: BSD, bu sezonun maçları",
+      "Dış görüş: Football Analytics",
+      "Kadro: otomatik kontrol edilmedi"
+     ],
+     "form": {
+      "h": {
+       "team": "Benfica",
+       "side": "maç",
+       "last": [
+        {
+         "r": "G",
+         "d": "2026-12-21",
+         "opp": "Rio Ave (D)",
+         "ft": "5-2",
+         "ht": "2-1"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-17",
+         "opp": "CD Tondela (İ)",
+         "ft": "3-1",
+         "ht": "0-1"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-14",
+         "opp": "Braga (İ)",
+         "ft": "3-2",
+         "ht": "1-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-10",
+         "opp": "OFI Crete (İ)",
+         "ft": "6-1",
+         "ht": "3-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-05",
+         "opp": "N. Madeira (D)",
+         "ft": "4-0",
+         "ht": "2-0"
+        }
+       ]
+      },
+      "a": {
+       "team": "Sporting CP",
+       "side": "maç",
+       "last": [
+        {
+         "r": "G",
+         "d": "2026-12-22",
+         "opp": "Estoril Praia (İ)",
+         "ft": "3-1",
+         "ht": "0-1"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-16",
+         "opp": "Atletico CP (İ)",
+         "ft": "7-1",
+         "ht": "2-1"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-12",
+         "opp": "Gil Vicente (D)",
+         "ft": "4-0",
+         "ht": "0-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-08",
+         "opp": "AS Roma (D)",
+         "ft": "0-0",
+         "ht": "0-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-04",
+         "opp": "Maritimo (İ)",
+         "ft": "3-2",
+         "ht": "1-2"
+        }
+       ]
+      }
+     },
+     "k": "g3409915",
+     "ham": {
+      "ev": [
+       "12-21 dep Rio Ave 5-2 LP",
+       "12-17 iç CD Tondela 3-1 TDP",
+       "12-14 iç Braga 3-2 LP",
+       "12-10 iç OFI Crete 6-1 UAL",
+       "12-05 dep N. Madeira 4-0 LP",
+       "11-30 iç Famalicao 4-0 LP",
+       "11-26 dep FC Viktoria Plzen 0-4 UAL",
+       "11-22 dep SC Uniao Torreense 3-1 TDP",
+       "11-08 dep CF Estrela 3-2 LP",
+       "11-05 iç Lech Poznan 3-1 UAL"
+      ],
+      "dep": [
+       "12-22 iç Estoril Praia 3-1 LP",
+       "12-16 iç Atletico CP 7-1 TDP",
+       "12-12 dep Gil Vicente 4-0 LP",
+       "12-08 dep AS Roma 0-0 UŞL",
+       "12-04 iç Maritimo 3-2 LP",
+       "11-29 dep Porto 0-2 LP",
+       "11-25 iç Manchester United 2-2 UŞL",
+       "11-21 iç Uniao Serra 4-0 TDP",
+       "11-07 iç Moreirense FC 1-0 LP",
+       "11-03 dep Shakhtar Donetsk 1-0 UŞL"
+      ],
+      "aralarinda": [
+       "04-19 dep Sporting Lizbon 2-1 LP",
+       "12-05 iç Sporting Lizbon 1-1 LP",
+       "07-31 dep Sporting Lizbon 1-0 SK",
+       "05-25 iç Sporting Lizbon 1-3 TDP",
+       "05-10 iç Sporting Lizbon 1-1 LP",
+       "01-11 dep Sporting Lizbon 1-1 LK"
+      ],
+      "tablo": {
+       "lig": "Liga Portugal 26/27",
+       "n": 18,
+       "h": {
+        "r": 2,
+        "p": 15,
+        "w": 13,
+        "d": 1,
+        "l": 1,
+        "gf": 46,
+        "ga": 14,
+        "pt": 40,
+        "f": "Şampiyonlar Ligi"
+       },
+       "a": {
+        "r": 3,
+        "p": 15,
+        "w": 10,
+        "d": 3,
+        "l": 2,
+        "gf": 34,
+        "ga": 16,
+        "pt": 33,
+        "f": "Şampiyonlar Ligi Ön Elemeleri"
+       }
+      }
+     }
+    },
+    {
+     "id": "g3414425",
+     "code": 3414425,
+     "m": "Everton – Man. City",
+     "l": "İngiltere Premier Lig",
+     "t": "23:15",
+     "mbs": 1,
+     "p": "İY 1,5 Üst",
+     "o": "2,02",
+     "pm": 41.1,
+     "pl": 36.6,
+     "pf": null,
+     "px": null,
+     "xf": null,
+     "xo": "2,29",
+     "dn": false,
+     "pr": 38,
+     "vt": 37.0,
+     "res": "pending",
+     "score": "",
+     "alt": [
+      "3,5 Üst 2,16 (%34)",
+      "Korner 10,5 Üst 1,65 (%47)"
+     ],
+     "why": [
+      "Seçim: ilk yarıda en az 2 gol olursa tutar, aksi halde yatar.",
+      "Piyasa: Nesine oranı 2,02 → pay ayıklanınca %41,1.",
+      "Performans: ortalamanın üstünde (kendi beklentimiz %39, piyasa %41; bu seçenekte olağan %38, güçlü sınırı %41).",
+      "Son maçlarda bu seçim: Everton 4/20 tutardı, Man. City 10/20 tutardı.",
+      "iddaa·lab modeli: beklenen gol 1,05 – 1,80, bu seçim %36,6.",
+      "En olası skorlar (model): 1-1 (%11), 0-1 (%10), 1-2 (%10), 0-2 (%9).",
+      "Everton son 5 maç: Sunderland 0-2 (İ) · Nottingham Forest 1-2 (D) · Fleetwood 4-0 (D) · Brighton 1-2 (D) · Fulham 2-2 (İ) → maç başı 1,6 attı, 1,6 yedi; 2,5 üst 4/5, KG var 3/5.",
+      "Man. City son 5 maç: Newcastle United 2-1 (D) · Hull City 2-1 (İ) · Bradford 5-0 (İ) · Chelsea 3-3 (İ) · Barcelona 1-2 (D) → maç başı 2,6 attı, 1,4 yedi; 2,5 üst 5/5, KG var 4/5.",
+      "Gol istatistiği: Everton maç başı genelde 1,6 attı / 1,6 rakip (son 5), iç sahada 1,8 attı / 1,4 rakip (son 5); Man. City maç başı genelde 2,6 attı / 1,4 rakip (son 5), dış sahada 1,4 attı / 1,8 rakip (son 5).",
+      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 3,0 (1,4 + 1,6) → 1,5 üst %80, 2,5 üst %58, 3,5 üst %35.",
+      "Korner istatistiği: Everton maç başı genelde 6,4 kullandı / 4,8 rakip (son 5), iç sahada 6,5 kullandı / 4,4 rakip (son 5); Man. City maç başı genelde 6,0 kullandı / 5,1 rakip (son 5), dış sahada 5,2 kullandı / 5,1 rakip (son 5).",
+      "Korner birleşik: beklenen toplam 10,4 (5,4 + 5,0) → 7,5 üst %79, 8,5 üst %69, 9,5 üst %58, 10,5 üst %46.",
+      "Aralarındaki son 4 maç istatistiği: Everton 3-3 Man. City · Man. City 2-0 Everton · Everton 0-2 Man. City · Man. City 1-1 Everton; 2,5 üst 1/4.",
+      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %39,2.",
+      "Dış piyasa: Avrupa bahis şirketlerinin ortalama oranı 2,29, Nesine 2,02.",
+      "Dış görüş: Football Analytics %34,1, Avrupa piyasası %41,0.",
+      "Risk: Seçimin yatma ihtimali %62.",
+      "Kadro ve sakatlık (BSD): Everton: Christian Nørgaard (sakat), Jack Grealish (sakat); Man. City: Mateo Kovačić (sakat).",
+      "Güven: (%41,1 piyasa + %36,6 model) / 2 → %38.",
+      "Yorum: İY 1,5 Üst güveni %38. Beklenen gol 3,0 ve City'nin son 20 maçının 10'unda ilk yarıda 2 gol vardı. Everton'da bu yalnızca 20'de 4, bu yüzden ayak zayıf.",
+      "Kadro: Everton'da Nørgaard ve Grealish, City'de Kovačić sakat.",
+      "Eksik veri: güncel haber ve hücumcu verisi bulunamadı."
+     ],
+     "src": [
+      "Nesine bülteni (29 Ara 00.40)",
+      "iddaa·lab modeli (29 Ara 00.40)",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner: BSD, bu sezonun maçları",
+      "Dış görüş: Football Analytics",
+      "Dış görüş: Avrupa piyasası",
+      "Kadro: otomatik kontrol edilmedi"
+     ],
+     "form": {
+      "h": {
+       "team": "Everton",
+       "side": "maç",
+       "last": [
+        {
+         "r": "M",
+         "d": "2026-12-26",
+         "opp": "Sunderland (İ)",
+         "ft": "0-2",
+         "ht": "0-1"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-20",
+         "opp": "Nottingham Forest (D)",
+         "ft": "1-2",
+         "ht": "0-1"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-17",
+         "opp": "Fleetwood (D)",
+         "ft": "4-0",
+         "ht": "1-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-13",
+         "opp": "Brighton (D)",
+         "ft": "1-2",
+         "ht": "0-1"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-06",
+         "opp": "Fulham (İ)",
+         "ft": "2-2",
+         "ht": "1-1"
+        }
+       ]
+      },
+      "a": {
+       "team": "Man. City",
+       "side": "maç",
+       "last": [
+        {
+         "r": "G",
+         "d": "2026-12-26",
+         "opp": "Newcastle United (D)",
+         "ft": "2-1",
+         "ht": "2-1"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-19",
+         "opp": "Hull City (İ)",
+         "ft": "2-1",
+         "ht": "1-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-15",
+         "opp": "Bradford (İ)",
+         "ft": "5-0",
+         "ht": "2-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-12",
+         "opp": "Chelsea (İ)",
+         "ft": "3-3",
+         "ht": "0-1"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-08",
+         "opp": "Barcelona (D)",
+         "ft": "1-2",
+         "ht": "0-1"
+        }
+       ]
+      }
+     },
+     "k": "g3414425",
+     "ham": {
+      "ev": [
+       "12-26 iç Sunderland 0-2 PL",
+       "12-20 dep Nottingham Forest 1-2 PL",
+       "12-17 dep Fleetwood 4-0 İLK",
+       "12-13 dep Brighton 1-2 PL",
+       "12-06 iç Fulham 2-2 PL",
+       "12-02 dep Aston Villa 1-2 PL",
+       "11-29 iç Liverpool 1-1 PL",
+       "11-23 dep Brentford 0-4 PL",
+       "11-06 iç Coventry 3-1 PL",
+       "11-02 dep Newcastle United 1-0 PL"
+      ],
+      "dep": [
+       "12-26 dep Newcastle United 2-1 PL",
+       "12-19 iç Hull City 2-1 PL",
+       "12-15 iç Bradford 5-0 İLK",
+       "12-12 iç Chelsea 3-3 PL",
+       "12-08 dep Barcelona 1-2 UŞL",
+       "12-05 dep Brentford 1-1 PL",
+       "12-02 iç Leeds United 2-0 PL",
+       "11-29 dep Arsenal 2-2 PL",
+       "11-24 iç Napoli 2-2 UŞL",
+       "11-21 iç Fulham 1-1 PL"
+      ],
+      "aralarinda": [
+       "05-04 iç Manchester City 3-3 PL",
+       "10-18 dep Manchester City 0-2 PL",
+       "04-19 iç Manchester City 0-2 PL",
+       "12-26 dep Manchester City 1-1 PL"
+      ],
+      "tablo": {
+       "lig": "Premier Lig 26/27",
+       "n": 20,
+       "h": {
+        "r": 14,
+        "p": 17,
+        "w": 4,
+        "d": 6,
+        "l": 7,
+        "gf": 18,
+        "ga": 25,
+        "pt": 18
+       },
+       "a": {
+        "r": 2,
+        "p": 17,
+        "w": 10,
+        "d": 4,
+        "l": 3,
+        "gf": 34,
+        "ga": 22,
+        "pt": 34,
+        "f": "Şampiyonlar Ligi"
+       }
+      }
+     }
+    },
+    {
+     "id": "g3414403",
+     "code": 3414403,
+     "m": "Wrexham – Blackburn R.",
+     "l": "İngiltere Championship",
+     "t": "21:00",
+     "mbs": 1,
+     "p": "Korner 10,5 Üst",
+     "o": "1,98",
+     "pm": 40.7,
+     "pl": null,
+     "pf": null,
+     "px": null,
+     "xf": null,
+     "xo": null,
+     "dn": false,
+     "pr": 39,
+     "vt": null,
+     "res": "pending",
+     "score": "",
+     "alt": [
+      "İY Korner 4,5 Üst 1,65 (%48)",
+      "Korner 9,5 Üst 1,58 (%50)",
+      "İY 1,5 Üst 2,62 (%29)",
+      "2,5 Üst 1,80 (%42)",
+      "KG Var 1,72 (%47)"
+     ],
+     "why": [
+      "Seçim: maçta toplam en az 11 korner olursa tutar, aksi halde yatar.",
+      "Piyasa: Nesine oranı 1,98 → pay ayıklanınca %40,7.",
+      "Performans: ortalamanın altında (kendi beklentimiz %44, piyasa %41; bu seçenekte olağan %46, güçlü sınırı %52).",
+      "Korner beklentisi: Wrexham 5,6, Blackburn R. 4,5, maç geneli 10,2, ilk yarı 4,8.",
+      "Wrexham son 5 maç: Stoke City 2-1 (D) · Queens Park Rangers 2-1 (İ) · Bolton 0-1 (D) · Charlton 2-0 (İ) · Norwich City 1-1 (D) → maç başı 1,4 attı, 0,8 yedi; 2,5 üst 2/5, KG var 3/5.",
+      "Blackburn R. son 5 maç: Birmingham 0-2 (İ) · Southampton 2-3 (D) · Derby County 0-1 (İ) · Norwich City 2-2 (İ) · Bolton 1-3 (D) → maç başı 1,0 attı, 2,2 yedi; 2,5 üst 3/5, KG var 3/5.",
+      "Gol istatistiği: Wrexham maç başı genelde 1,4 attı / 0,8 rakip (son 5), iç sahada 1,6 attı / 0,4 rakip (son 5); Blackburn R. maç başı genelde 1,0 attı / 2,2 rakip (son 5), dış sahada 1,2 attı / 2,4 rakip (son 5).",
+      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,6 (1,6 + 1,1) → 1,5 üst %73, 2,5 üst %48, 3,5 üst %26.",
+      "Korner istatistiği: Wrexham maç başı genelde 3,7 kullandı / 4,5 rakip (son 5), iç sahada 4,0 kullandı / 4,1 rakip (son 5); Blackburn R. maç başı genelde 5,6 kullandı / 5,0 rakip (son 5), dış sahada 4,6 kullandı / 5,7 rakip (son 5).",
+      "Korner birleşik: beklenen toplam 10,2 (5,6 + 4,5) → 7,5 üst %77, 8,5 üst %66, 9,5 üst %55, 10,5 üst %43.",
+      "Aralarındaki son 3 maç istatistiği: Blackburn R. 2-0 Wrexham · Blackburn R. 0-2 Wrexham · Wrexham 1-1 Blackburn R.; 2,5 üst 0/3.",
+      "Geçmiş maç istatistiği: iki takımın birleşik korner beklentisine göre bu seçim %43,5.",
+      "Risk: Seçimin yatma ihtimali %61.",
+      "Kadro ve sakatlık (BSD): Wrexham: Callum O'Hare (sakat), Josh Windass (sakat), Oliver Rathbone (sakat), Sam Smith (sakat), Zak Vyner (sakat); Blackburn R.: Adam Forshaw (sakat), Balázs Tóth (sakat), Mathias Jørgensen (sakat), Ryan Alebiosu (sakat), Scott Wharton (sakat), Todd Cantwell (cezalı).",
+      "Güven: %40,7 piyasa − 1 puan (model yok) → %39.",
+      "Yorum: Korner 10,5 Üst güveni %39. Beklenen korner 10,2 çizginin altında, takımların kendi ortalaması toplamı da 9,0; oran 1,90'dan 1,98'e yükseldi. Daha güçlü korner ayakları toplam oranı 8'in altına düşürdüğü için kaldı.",
+      "Kadro: Wrexham'da 5 sakat, Blackburn'de 5 sakat ve 1 cezalı.",
+      "Eksik veri: güncel haber bulunamadı; korner geçmişi yok, elde 3 maç var."
+     ],
+     "src": [
+      "Nesine bülteni (29 Ara 00.40)",
+      "iddaa·lab modeli (29 Ara 00.40)",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner: BSD, bu sezonun maçları",
+      "Kadro: otomatik kontrol edilmedi"
+     ],
+     "form": {
+      "h": {
+       "team": "Wrexham",
+       "side": "maç",
+       "last": [
+        {
+         "r": "G",
+         "d": "2026-12-26",
+         "opp": "Stoke City (D)",
+         "ft": "2-1",
+         "ht": "2-0"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-19",
+         "opp": "Queens Park Rangers (İ)",
+         "ft": "2-1",
+         "ht": "0-0"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-11",
+         "opp": "Bolton (D)",
+         "ft": "0-1",
+         "ht": "0-1"
+        },
+        {
+         "r": "G",
+         "d": "2026-12-08",
+         "opp": "Charlton (İ)",
+         "ft": "2-0",
+         "ht": "0-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-05",
+         "opp": "Norwich City (D)",
+         "ft": "1-1",
+         "ht": "0-0"
+        }
+       ]
+      },
+      "a": {
+       "team": "Blackburn R.",
+       "side": "maç",
+       "last": [
+        {
+         "r": "M",
+         "d": "2026-12-26",
+         "opp": "Birmingham (İ)",
+         "ft": "0-2",
+         "ht": "0-1"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-19",
+         "opp": "Southampton (D)",
+         "ft": "2-3",
+         "ht": "1-1"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-12",
+         "opp": "Derby County (İ)",
+         "ft": "0-1",
+         "ht": "0-0"
+        },
+        {
+         "r": "B",
+         "d": "2026-12-08",
+         "opp": "Norwich City (İ)",
+         "ft": "2-2",
+         "ht": "0-1"
+        },
+        {
+         "r": "M",
+         "d": "2026-12-05",
+         "opp": "Bolton (D)",
+         "ft": "1-3",
+         "ht": "0-3"
+        }
+       ]
+      }
+     },
+     "k": "g3414403",
+     "ham": {
+      "ev": [
+       "12-26 dep Stoke City 2-1 ŞAM",
+       "12-19 iç Queens Park Rangers 2-1 ŞAM",
+       "12-11 dep Bolton 0-1 ŞAM",
+       "12-08 iç Charlton 2-0 ŞAM",
+       "12-05 dep Norwich City 1-1 ŞAM",
+       "11-28 iç Portsmouth 1-0 ŞAM",
+       "11-24 dep Bristol City 1-1 ŞAM",
+       "11-21 dep Lincoln City 1-0 ŞAM",
+       "11-07 iç Wolverhampton 1-1 ŞAM",
+       "11-04 iç Middlesbrough 2-0 ŞAM"
+      ],
+      "dep": [
+       "12-26 iç Birmingham 0-2 ŞAM",
+       "12-19 dep Southampton 2-3 ŞAM",
+       "12-12 iç Derby County 0-1 ŞAM",
+       "12-08 iç Norwich City 2-2 ŞAM",
+       "12-05 dep Bolton 1-3 ŞAM",
+       "11-28 iç Charlton 1-0 ŞAM",
+       "11-25 dep Watford 1-0 ŞAM",
+       "11-22 dep Burnley 2-2 ŞAM",
+       "11-07 iç West Ham 2-1 ŞAM",
+       "11-03 iç Stoke City 1-2 ŞAM"
+      ],
+      "aralarinda": [
+       "10-24 dep Blackburn Rovers 0-2 ŞAM",
+       "01-01 dep Blackburn Rovers 2-0 ŞAM",
+       "11-29 iç Blackburn Rovers 1-1 ŞAM"
+      ],
+      "tablo": {
+       "lig": "Şampiyona 26/27",
+       "n": 24,
+       "h": {
+        "r": 10,
+        "p": 23,
+        "w": 9,
+        "d": 8,
+        "l": 6,
+        "gf": 28,
+        "ga": 25,
+        "pt": 35
+       },
+       "a": {
+        "r": 15,
+        "p": 23,
+        "w": 8,
+        "d": 5,
+        "l": 10,
+        "gf": 31,
+        "ga": 36,
+        "pt": 29
+       }
+      }
+     }
+    }
+   ],
+   "puan": {
+    "sef": [
+     3.0,
+     "Üç ayak da yarının altında; korner ayağını sayılar değil, oran kuralı tutuyor.",
+     "ajan"
+    ],
+    "arastirmaci": [
+     2.0,
+     "Üç maçta da hücumcu ve kaleci verisi bulunamadı, Everton–City ve Wrexham için haber yok, oran 8,04 ile tutma olasılığı çok düşük.",
+     "ajan"
+    ],
+    "analizci": [
+     3.0,
+     "Korner ayağının beklentisi çizginin altında ve 8,04 oran %5,6 ihtimali karşılamıyor.",
+     "ajan"
+    ],
+    "risk": [
+     1,
+     "Oran 8,04 ile güven %5,6 ayrışıyor; 100 birimde yaklaşık 45 birim döner, merdivene uygun değil.",
+     "ajan"
+    ],
+    "veri": [
+     1,
+     "3 seçimin 1 tanesinde dış oranla karşılaştırdım, Nesine ortalama %12 az veriyor.",
+     "hesap"
+    ],
+    "skor": [
+     6.3,
+     "Bu tür seçimlerimiz 13/19 tuttu, beklediğimiz 12,8.",
+     "hesap"
+    ]
+   }
+  }
+ ]
+}

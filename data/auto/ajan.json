@@ -1,378 +1,1150 @@
 {
- "gun": "2026-12-28",
- "zaman": "2026-12-28T06:17+03:00",
+ "gun": "2026-12-29",
+ "zaman": "2026-12-29T06:24+03:00",
  "prova": false,
- "arastirma": "# 2026-12-28 araştırma\n\n## 3409916 Gil Vicente – Arouca (21:45)\nEksik: BSD (28 Ara sabah): iki takımda da bildirilen eksik yok. Haber teyidi bulunamadı. İlk 11 bulunamadı.\nMotivasyon: Gil Vicente 5. (7G 3B 5M, 15-14); Arouca 7. (6G 5B 4M, 17-13). Maçın özel önemi için haber bulunamadı.\nKaynak: BSD; haber: bulunamadı.\n\n## 3409911 Maritimo – Braga (21:00)\nEksik: BSD: Maritimo'da bildirilen eksik yok. Braga: Adrian Leon Barišić, Gustaf Lagerbielke, Jonas Wind, Tomás Marqués (dördü sakat). Haber teyidi ve rotasyon bilgisi bulunamadı.\nMotivasyon: Maritimo 17. (2G 3B 9M, 14-29; 14 maç); Braga 6. (7G 3B 5M, 22-19).\nKaynak: BSD; haber: bulunamadı.\n\n## 3409910 Porto – N. Madeira (23:45), yalnızca Genel Kupon\nEksik: BSD: Porto'da Santiago Giménez (sakat); N. Madeira'da Filipe Soares (sakat). Haber teyidi ve rotasyon bilgisi bulunamadı.\nMotivasyon: Porto 1. (14G 1B 0M, 38-12); N. Madeira 11. (5G 2B 8M, 15-25).\nKaynak: BSD; haber: bulunamadı.\n\n## Genel Kupon oyuncu verisi\nNais Djouahra (İsabetli şut 1+): şut ortalaması ve ilk 11 ihtimali bulunamadı. Ricardo Horta (İsabetli şut 2+): bulunamadı.\n\n## Gelmeyen veri\nclubelo (URLError); nesine_skor ve sportmonks_oran 0 kayıt; üç maçta da güncel haber bulunamadı; hava bilgisi yok.\n\n## Puan\nKorner Kuponu 1 | 2 | Güven %54, başa baş için gereken %84,7'nin çok altında; Maritimo–Braga'da güven %75 altında, model yok, haber teyidi yok.\nGenel Kupon | 1 | Güven %3,3, başa baş %5,9'un altında; oyuncu istatistikleri ve maç haberleri bulunamadı.\n",
+ "arastirma": "# 2026-12-29 araştırma · kupon maçları · 8 web araması kullanıldı (toplam en çok 12)\n\nNot: ozet.md başlığı \"oranlar 29 Ara 00.40\" diyor. Dosyada 06.13 yenilemesinin izi yok; oranlar 00.40 anlık görüntüsü olarak alındı. Basket maçı 04:00'te başlıyor; 06.13'te maç çoktan başlamış olabilir. Sonuç kontrol edilmedi.\n\n## 1,5 Üst Kuponu 1 · oran 1,26 · güven %58,5 (pas)\n\n3414425 Everton – Man. City\nEksik: Everton: Christian Nørgaard (sakat), Jack Grealish (sakat); Man. City: Mateo Kovačić (sakat). Kaynak: eksik (BSD). İlk 11 haberi bulunamadı.\nMotivasyon: Everton 14. (17 maç, 4G 6B 7M), ev sahibi; Man. City 2. (17 maç, 10G 4B 3M). Rotasyon bilgisi bulunamadı. Özet: ek kontrol geçmedi, 1,5 Üst modelinde beklenen gol 3,0 (birleşik).\nKaynak: bulunamadı. Aranan: \"Everton Manchester City preview December 2026 team news rotation\". Dönen önizlemeler 2024-2025 maçlarına ait.\n\n3414426 Tottenham – Brighton\nEksik: Tottenham: Mykhailo Mudryk, Richarlison, Sávio, Tosin Adarabioyo, Wilson Odobert, Xavi Simons (hepsi sakat); Brighton: Kaoru Mitoma, Lewis Dunk, Malick Yalcouyé, Stefanos Tzimas (sakat). Kaynak: eksik (BSD). Tottenham'da 6 eksik olması kadro etkisini belirsiz kılıyor.\nMotivasyon: Tottenham 11. (17 maç, 6G 5B 6M), ev sahibi; Brighton 3. (17 maç, 10G 3B 4M). Ek kontrol geçmedi (birleşik gol 2,7; eşik 2,9).\nKaynak: bulunamadı (Sports Mole Tottenham sakatlık listesi, dönen sayfa tarihi belirsiz; 26 Aralık 2026 maçına ait teyit yok). Aranan: \"Tottenham Brighton preview 26 December 2026 team news injuries\".\n\n## 1,5 Üst Kuponu 2 · oran 1,29 · güven %53,3 (pas)\n\n3414404 Burnley – Lincoln City\nEksik: Burnley: Hannibal Mejbri, Hjalmar Ekdal, Jacob Bruun Larsen, Jordan Beyer, Kyle Walker, Mike Trésor, Reo Hatate (sakat); Lincoln City: Conor McGrandles, Daniel Oyegoke, Deji Elerewe (sakat). Kaynak: eksik (BSD). Squawka sayfası \"eksik yok\" diyor ama bölümler \"henüz yok\" olarak görünüyor, BSD ile çelişiyor.\nMotivasyon: Burnley 23. (23 maç, 2G 11B 10M), ev sahibi; Lincoln City 19. (23 maç, 5G 7B 11M). Her iki takım da alt sıralarda. Ek kontrol geçmedi (birleşik gol 2,7).\nKaynak: bulunamadı (Squawka 29 Aralık maç sayfası, sakat bilgisi güncel değil). Oddschecker ve Sports Mole Ekim 2026 önizlemesi var, eski. Aranan: \"Burnley Lincoln City preview December 2026 team news injuries\".\n\n3414407 Derby County – Sheffield Utd\nEksik: Derby County: Craig Forsyth, David Ozoh, Derry Murkin, Henrik Wendel Meister, Matt Clarke, Sondre Langås (sakat); Sheffield Utd: Femi Seriki, Harrison Burrows, Joe Rothwell, Matt Doherty, Ryan One, Tahith Chong (sakat). Kaynak: eksik (BSD). Aralık için haber yok; Ekim 2026 önizlemesi Derby'de ek eksik (Charlie Taylor, Eiran Cashin, Patrick Agyemang, kaleci Zetterstrom) gösteriyor, eski.\nMotivasyon: Derby County 21. (23 maç, 4G 8B 11M), ev sahibi; Sheffield Utd 9. (23 maç, 9G 8B 6M). Sheffield için üst sıra yarışı; Derby için düşme hattı. Ek kontrol geçmedi (birleşik gol 2,5).\nKaynak: bulunamadı. Aranan: \"Derby County Sheffield United preview December 2026 team news injuries\". Dönen en yeni haber 24 Ekim 2026, eski.\n\n## Korner Kuponu 1 · oran 1,16 · güven %60,7 (pas)\n\n3414427 Hull City – Leeds Utd (Korner 13,5 Alt 1,08, Nesine'de yok)\nEksik: Hull City: Brooke Norton-Cuffy (cezalı), Lucas Gourna-Douath (cezalı), Eliot Matazo, Elliot Stroud, Hidemasa Morita, Lewie Coyle, Matt Targett, Oliver McBurnie (sakat); Leeds Utd: Anton Stach, Brenden Aaronson, Gabriel Gudmundsson, Mateo Joseph (sakat). Kaynak: eksik (BSD).\nMotivasyon: Hull City 9. (17 maç, 6G 7B 4M), ev sahibi; Leeds Utd 6. (17 maç, 7G 6B 4M). Hull'da 2 cezalı ve 6 sakat, kadro zayıf; Hull'un son 10 maç korneri ortalama 4,4.\nKaynak: bulunamadı. Aranan yok (eksik listesi var, rotasyon ve belirsizlik kriteri karşılanmadı). Ek sorgu yapılmadı.\n\n3414398 Swansea City – QPR (Korner 7,5 Üst 1,07)\nEksik: Swansea: Adam Idah, Gonçalo Franco, Jay Fulton, Marko Stamenić, Moussa Kounfolo Yeo, Tiago Parente (sakat); QPR: Alfie Lloyd, Amadou Salif Mbengue, Dennis Cirkin, Jake Clarke-Salter, Jimmy Dunne, Kwame Poku (sakat). Kaynak: eksik (BSD).\nMotivasyon: Swansea 6. (23 maç, 10G 6B 7M), ev sahibi; QPR 12. (23 maç, 8G 9B 6M). Her iki takımda da 6 sakat var.\nKaynak: bulunamadı. Ek sorgu yapılmadı.\n\n## Korner Kuponu 2 · oran 1,19 · güven %53,3 (pas)\n\n3414401 Bristol City – Stoke City (Korner 7,5 Üst 1,07)\nEksik: Bristol City: Cameron Pring, Lorent Tolaj, Scott Twine (sakat); Stoke City: Ato Ampah, Djibril Soumaré, Eric Bocat, Lamine Cissé (sakat). Kaynak: eksik (BSD).\nMotivasyon: Bristol City 22. (23 maç, 5G 5B 13M), ev sahibi; Stoke City 4. (23 maç, 13G 3B 7M). Stoke'un son 10 maç korneri 4,1, Bristol 4,6.\nKaynak: bulunamadı. Ek sorgu yapılmadı.\n\n3414400 Southampton – West Ham (Korner 8,5 Üst 1,11)\nEksik: Southampton: Flynn Downes, James Bree, Welington (sakat); West Ham: Alphonse Aréola, Edson Álvarez, Edvin Austbø, Jarrod Bowen, Kyle Walker-Peters, Manor Solomon (sakat). Kaynak: eksik (BSD).\nMotivasyon: Southampton 8. (23 maç, 11G 6B 6M), ev sahibi; West Ham 7. (23 maç, 9G 8B 6M). West Ham'da 6 sakat, Bowen ve Álvarez dahil. Ek sorgu yapılmadı.\nKaynak: bulunamadı.\n\n## Maç Sonucu Kuponu 1 · oran 1,14 · güven %71,4 (pas)\n\n3414408 W. Bromwich – Preston (ÇŞ 1-X 1,07, Nesine'de yok)\nEksik: W. Bromwich: Brayann Pereira, Conor Townsend, Isaac Price, Nolan Galves, Ousmane Diakité, Tammer Bany, Toby Collyer (sakat), Rabby Nzingoula (cezalı); Preston: Andrew Hughes, Callum Lang, Harry Clarke, Johnny Kenny, Liam Lindsay, Pol Valentín (sakat). Kaynak: eksik (BSD). W. Bromwich'te 8 eksik, etkisi belirsiz.\nMotivasyon: W. Bromwich 3. (23 maç, 12G 7B 4M), ev sahibi; Preston 24. (23 maç, 3G 7B 13M). Ev sahibi için üst sıra, konuk için düşme hattı.\nKaynak: bulunamadı. Ek sorgu yapılmadı, eksik listesi büyük olduğu halde sorgu kriteri (önemli eksik + belirsizlik) için yapılmadı.\n\n3414406 Middlesbrough – Bolton (ÇŞ 1-X 1,07)\nEksik: Middlesbrough: Alfie Jones, Connor Barron, Myles Peart-Harris, Will Lankshear (sakat); Bolton: John McAtee, Sam Dalby (sakat). Kaynak: eksik (BSD).\nMotivasyon: Middlesbrough 1. (23 maç, 13G 6B 4M), ev sahibi; Bolton 13. (23 maç, 10G 3B 10M). Ek sorgu yapılmadı.\nKaynak: bulunamadı.\n\n## Maç Sonucu Kuponu 2 · oran 1,24 · güven %61,6 (pas)\n\n3414399 Norwich City – Charlton (ÇŞ 1-X 1,11, Nesine'de yok)\nEksik: Norwich City: Ali Ahmed, Anis Ben Slimane, Mohamed Touré, Oscar Schwartau, Ruairi McConville (sakat), Kenny McLean (cezalı); Charlton: Collins Sichenje, Danny McNamara, Harvey Knibbs, Joe Rankin-Costello, Nathaniel Chalobah, Robert Apter, William Mannion (sakat). Kaynak: eksik (BSD).\nMotivasyon: Norwich City 11. (23 maç, 9G 6B 8M), ev sahibi; Charlton 17. (23 maç, 7G 7B 9M). Charlton'da 7 eksik. Ek sorgu yapılmadı.\nKaynak: bulunamadı.\n\n3414409 Watford – Wolverhampton (ÇŞ X-2 1,12, Nesine'de yok, piyasa-model farkı 12)\nEksik: Watford: Jeremy Ngakia, Jordan Zemura, Marc Bola, Nikoloz Chikovani, Othmane Maamma, Soumaila Coulibaly (sakat); Wolverhampton: Ghislain Konan, Jordan James, Ladislav Krejčí, Nasser Djiga, Raúl Jiménez (sakat). Kaynak: eksik (BSD).\nMotivasyon: Watford 20. (23 maç, 5G 6B 12M), ev sahibi; Wolverhampton 2. (23 maç, 12G 7B 4M). Konuk için üst sıra, ev sahibi için düşme hattı. Ek sorgu yapılmadı.\nKaynak: bulunamadı.\n\n## Günün Tek Maçı · oran 1,10 · güven %76 (pas)\n\n3414405 Birmingham – Cardiff City (ÇŞ 1-2 1,10)\nEksik: Birmingham: Ethan Laird, Marc Leonard (sakat); Cardiff City: Dylan Lawlor, Gabriel Osho, Perry Ng, William Fish (sakat). Kaynak: eksik (BSD).\nMotivasyon: Birmingham 5. (23 maç, 11G 6B 6M), ev sahibi; Cardiff City 16. (23 maç, 7G 7B 9M). Cardiff'ta 2 savunmacı eksik. Ek sorgu yapılmadı.\nKaynak: bulunamadı.\n\n## Basket Kuponu · oran 1,24 · güven %73 (pas)\n\n3414585 Boston – Cleveland (NBA, MS 1 Boston 1,24, 04:00)\nEksik: NBA eksik oyuncular (Realtime Sports) bölümü özette boş (\"Liste saati 04:10\", liste yok). Yerine haber araması yapıldı. Boston: bildirilen sakat yok. Cleveland: Jaylon Tyson (ayak bileği, out), Nae'Qwan Tomlin (sırt, out); iki G League çift yönlü oyuncu Zack Austin ve Norchad Omier de out.\nMotivasyon: Boston 3. (23-8), ev sahibi; Cleveland 19. (15-17 özette; kaynaklar 14-17 yazıyor). Boston, Cleveland'a karşı eksiksiz kadroyla oynuyor. Maç 28 Aralık 2026 saat 20:00 ET, yani 04:00 TR, veriler 06.13'te yenilendiyse maç büyük olasılıkla başlamış veya bitmiş; bu kontrol edilmedi.\nKaynak: Fox Sports (iHeart) \"Cavaliers vs. Celtics Injury Report\", 28 Aralık 2026 (https://foxsports1360.iheart.com/content/2026-12-28-cavaliers-vs-celtics-injury-report-dec-28/); Fear the Sword \"Cavs at Celtics: Preview, how to watch, odds and injury report\", 28 Aralık 2026 (https://www.fearthesword.com/cavs-injury-report/55948/cavs-at-celtics-preview-how-to-watch-odds-and-injury-report); Celtics Blog \"Cleveland Cavaliers (14-17) at Boston Celtics (23-8) Game #32\", 28 Aralık 2026 (https://celticsblog.com/boston-celtics-game-previews/153311/cleveland-cavaliers-14-17-at-boston-celtics-23-8-game-32-12-28-26). Arama modu: extended.\n\n## Genel Kupon · oran 8,04 · güven %5,6 (pas)\nGenel Kupon \"alt\" listesinde oyuncu adı yok; hücumcu ve kaleci istatistikleri her ana maç için ayrı aranmak zorunda kaldı. Üçü için de bulunamadı.\n\ng3409915 Benfica – Sporting CP (3,5 Üst 2,01)\nEksik: Benfica: Jhon Durán, Leandro Barreiro (sakat); Sporting CP: bildirilen eksik yok. Kaynak: eksik (BSD).\nMotivasyon: Benfica 2. (15 maç, 13G 1B 1M), ev sahibi; Sporting CP 3. (15 maç, 10G 3B 2M). Ek sorgu yapıldı.\nHücumcu ve kaleci: bulunamadı. Sonuçta maç başı şut, isabetli şut, kurtarış ve ilk 11 bilgisi bulunamadı. Kaynak: ESPN ve FotMob sayfaları, tarihleri belirsiz, Nisan 2026 maçı ve genel takım istatistikleri (Sporting ~6,9-8,0 isabetli şut; Benfica ~3,4-5,7 isabetli şut ortalaması) farklı tarihli görüntüler; bu sayılar kaynağı ve sezonu doğrulanmadığı için kullanılmadı.\nKaynak: bulunamadı (Benfica ve Sporting'in 2026-27 sakat ve hücumcu verisi). Aranan: \"Benfica Sporting CP Liga Portugal 2026 striker shots per game goalkeeper saves injuries\".\n\ng3414425 Everton – Man. City (İY 1,5 Üst 2,02)\nEksik: yukarıdaki 3414425 satırına bakın. Hücumcu ve kaleci: bulunamadı. Kaynak: bulunamadı (aynı arama).\n\ng3414403 Wrexham – Blackburn R. (Korner 10,5 Üst 1,98)\nEksik: Wrexham: Callum O'Hare, Josh Windass, Oliver Rathbone, Sam Smith, Zak Vyner (sakat); Blackburn R.: Adam Forshaw, Balázs Tóth, Mathias Jørgensen, Ryan Alebiosu, Scott Wharton (sakat), Todd Cantwell (cezalı). Kaynak: eksik (BSD).\nMotivasyon: Wrexham 10. (23 maç, 9G 8B 6M), ev sahibi; Blackburn R. 15. (23 maç, 8G 5B 10M). Wrexham'da 5 sakat, Blackburn'de 6 eksik.\nHücumcu ve kaleci: bulunamadı. Kaynak: bulunamadı. Aranan: \"Wrexham Blackburn Rovers preview December 2026 team news injuries\". Dönen en yeni haber 24 Ekim 2026, eski.\n\n## Gelmeyen veri\n- ClubElo (URLError): futbol maçlarında takım güç puanı yok. Hangi maç: tüm futbol kuponları, özellikle \"geçmiş\" dışındaki model karşılaştırmaları.\n- Realtime Sports NBA sakat listesi (özette): liste boş, Boston–Cleveland için yerine haber aranmış.\n- BSD'nin Aralık 2026 kadro haberleri: 27-29 Aralık önizlemeleri çoğu maç için bulunamadı; eksik listesi BSD'den alındı, haber ile teyit edilemedi.\n- Open-Meteo: dosyada yoktu, bu araştırmada kullanılmadı.\n\n## Puan\n1,5 Üst 1 | 3414425 | 3 | Everton ve City için Aralık 2026 önizlemesi bulunamadı, Tottenham'da 6 eksik ve ek kontrol iki maçta da geçmedi, güven pas düzeyinde.\n1,5 Üst 2 | 3414404 | 2 | Burnley 7 ve Derby 6 eksik ve haber yok, Squawka ile BSD çelişiyor, ek kontrol geçmedi, güven pas düzeyinde.\nKorner 1 | 3414427 | 3 | Hull'da 2 cezalı ve 6 sakat, korner 13,5 Alt Nesine'de yok ve haber doğrulanmadı.\nKorner 2 | 3414401 | 4 | Eksik listeler orta düzeyde, haber aranmadı, güven 53,3 ile pas düzeyinde.\nMS 1 | 3414408 | 3 | W. Bromwich'te 8 eksik ve etkisi belirsiz, ÇŞ 1-X dış oran, haber yok.\nMS 2 | 3414399 | 4 | Charlton'da 7 eksik ve Norwich tarafına kayıyor, ama ÇŞ dış oran ve haber aranmadı.\nGünün Tek Maçı | 3414405 | 5 | Cardiff'ta 2 savunmacı eksik, haber aranmadı, ÇŞ 1-2 dış oran.\nBasket | 3414585 | 7 | Cleveland'ın 2 çekirdek oyuncusu out, Boston'da sakat yok ve 28 Aralık kaynakları tutarlı; ancak maç 04:00'te başladı, sonuç ve oran kontrolü yapılmadı.\nGenel Kupon | g3409915 | 2 | Üç maçta da hücumcu ve kaleci verisi bulunamadı, Everton–City ve Wrexham için haber yok, oran 8,04 ile tutma olasılığı çok düşük.\n",
  "yorum": {
-  "not": "Seçili liglerde 3 futbol maçı var ve güncel haber bulunamadı. Korner Kuponu kural sınırında duruyor: güveni %54, başa baş için %84,7 gerekiyor. Genel Kupon sürpriz kuponudur; oyuncu verisi olmadığı için seçimleri değiştirildi. Günün önerisi: Korner Kuponu 1 (pas; ille oynanacaksa tek kupon olarak en çok kasanın %0,5'i), ama son 7 günde net yaklaşık −5,7 birim olduğu için bu hafta ara vermeni öneririm.",
+  "not": "Basket maçı kupon yayınlanmadan başladığı için basket kuponu yok. Bugünün önerisi: bu hafta ara ver (son 7 gün net yaklaşık -6,4 birim, -5 eşiği aşıldı); ille oynanacaksa Günün Tek Maçı 3414405 (Birmingham-Cardiff ÇŞ 1-2), en çok kasanın %0,5'i, kayıptan sonra miktar artırma.",
+  "cikar": [
+   "3414585"
+  ],
   "risk": {
-   "3409916": "Korner 1 güven %54 ve oran 1,18 ile başa baş %84,7'nin çok altında kalıyor; pas, ille oynanacaksa bu kupon ve en çok kasanın %0,5'i, tutma ihtimali bu sepetin en yüksekleri arasında.",
-   "g3409916": "Genel Kupon taslağı (16,81) güven %3,3 ile başa baş %5,9'un, analizcinin yeni hali (8,24, yaklaşık %6) ise başa baş %12,1'in altında; pas, oyuncu verisi yok, merdivene uygun değil ve bilerek sürpriz kalır."
+   "3414425": "Pas: 1,26 oran %58,5 güveni karşılamıyor (başa baş %79,4) ve Everton ayağı dış oran.",
+   "3414404": "Pas: 1,29 oran %53,3 güvenle riski karşılamıyor; Burnley eksik listesi haberle çelişiyor.",
+   "3414427": "Pas: 1,16 oran %60,7 güvenle yetmiyor; 13,5 Alt Nesine'de yok ve diğer ayakta model ile korner geçmişi yok.",
+   "3414401": "Pas: 1,19 oran %53,3 güvenle yetmiyor; iki ayakta da model yok, korner geçmişi birer maç.",
+   "3414408": "Pas: 1,14 oran %71,4 güvenle başa baş %87,7'nin altında kalıyor; iki ayak da Nesine'de yok.",
+   "3414399": "Pas: 1,24 oran %61,6 güvenle yetmiyor; 3414409 ayağında piyasa ile model arasında 12 puan fark var.",
+   "3414405": "Pas (ozet) ama en iyi aday: %76 tutma ihtimali ve 1,10 oran başa baş %90,9'a yetmiyor; ille oynanacaksa bu, en çok kasanın %0,5'i.",
+   "g3409915": "Pas: 8,04 oran %5,6 güvenle karşılanmıyor; merdivene uygun değil, sürpriz kupon."
   },
   "mac": {
-   "3409916": {
+   "3414425": {
     "why": [
-     "Yorum: Korner 6,5 Üst için güven %75 (piyasa 76,3, geçmiş 76,6), birleşik korner beklentisi 9,0 ile çizginin 2,5 üstünde. İki takımın son 10 maçta kendi kullandığı korner 3,8 ve 4,8, toplamı 8,6. Oran 1,06 için başa baş %94,3 gerekiyor, fiyat güvene göre zayıf.",
-     "Kadro: iki takımda da bildirilen eksik yok; haber teyidi ve ilk 11 bulunamadı.",
-     "Eksik veri: korner geçmişi yok (maç maç tutma oranı hesaplanamadı) ve model görüşü yok.",
-     "Tablo ve takvim: Gil Vicente 5. (15-14), Arouca 7. (17-13); ikisi de son 14 günde 1 maç oynadı."
+     "Yorum: Birleşik beklenen gol 3,0, 1,5 Üst %80; güven %78. City'nin son 10 maçının hepsinde, Everton'ınkilerin 9'unda en az 2 gol oldu. Oran 1,16 Nesine'de yok, dış oran; başa baş %86,2 güvenin üstünde.",
+     "Kadro: BSD'ye göre Everton'da Nørgaard ve Grealish, City'de Kovačić sakat; ilk 11 tahmini.",
+     "Eksik veri: güncel önizleme ve rotasyon haberi bulunamadı. Maç bazlı ek kontrol (beklenen gol iki kaynakta da en az 2,9) geçmedi."
     ]
    },
-   "3409911": {
+   "3414426": {
     "why": [
-     "Yorum: Korner 6,5 Üst için güven %72 (piyasa 73,1, geçmiş 75,1), %75 hedefinin altında. Birleşik beklenti 8,8; son 10 maçta kendi korneri Maritimo 5,6, Braga 7,8. İY Korner 5,5 Alt aynı güven ve oranda, ama iki takımın korner üretimi alt tarafı desteklemediği için üst kaldı.",
-     "Kadro: Braga'da Barišić, Lagerbielke, Wind ve Marqués sakat; Maritimo'da bildirilen eksik yok. Haber teyidi ve rotasyon bilgisi bulunamadı.",
-     "Eksik veri: korner geçmişi çok kısa (Maritimo 1, Braga 2 maç), model görüşü yok.",
-     "Tablo ve takvim: Maritimo 17. (14-29), Braga 6. (22-19); Braga son 14 günde 3 maç oynadı. Oran 1,11 için başa baş %90,1 gerekiyor."
+     "Yorum: Piyasa 76,3, model 75,9, geçmiş 75,1 aynı yerde; güven %75. Beklenen gol 2,7 ile çizginin üstünde ama pay geniş değil. Tottenham'ın son 10 maçının 8'i, Brighton'ın 7'si 1,5 üstü bitti.",
+     "Kadro: Tottenham'da 6 (Richarlison, Xavi Simons dahil), Brighton'da 4 (Mitoma, Dunk dahil) sakat oyuncu var.",
+     "Eksik veri: maça ait teyitli kadro haberi bulunamadı. Oran 1,09 için başa baş %91,7, güvenden çok yukarıda."
     ]
    },
-   "g3409916": {
-    "alt": "MS 1",
-    "neden": "İsabetli şut seçiminde oyuncunun maç başı ortalaması ve ilk 11 bilgisi bulunamadı; bu veri olmadan oyuncu seçimi alınmadı.",
+   "3414404": {
     "why": [
-     "Yorum: MS 1 oranı 1,86, güven %43, başa baş %52,1. Gil Vicente tabloda 5. ve son 5 lig maçının 3'ünü kazandı; Arouca son 5 lig maçında galibiyet alamadı (3 beraberlik, 2 yenilgi).",
-     "Kadro: iki takımda da bildirilen eksik yok; haber teyidi ve ilk 11 bulunamadı.",
-     "Eksik veri: model görüşü yok. Son 10 maç xG üretimi Arouca lehine (1,3'e karşı 1,1), bu seçime karşı duran sayı bu."
+     "Yorum: Güven %74, beklenen gol 2,7 ve 1,5 Üst %75. Burnley'nin son 10 maçının 9'unda en az 2 gol oldu, Lincoln'da bu 6. Başa baş %89,3; güven %75 hedefinin de altında.",
+     "Kadro: Burnley'de 7 (Kyle Walker, Trésor dahil), Lincoln'da 3 sakat.",
+     "Eksik veri: güncel haber bulunamadı; bir haber sayfası eksik listesiyle uyuşmuyor."
     ]
    },
-   "g3409911": {
-    "alt": "Korner 9,5 Üst",
-    "neden": "Maritimo galibiyeti yalnızca %19 ve takım 14 lig maçında 2 kez kazandı. Korner tarafında iki takımın üretimi ve düşen oran daha güçlü bir hikâye veriyor.",
+   "3414407": {
     "why": [
-     "Yorum: Korner 9,5 Üst oranı 2,06, güven %38, başa baş %48,5. Son 10 maçta kendi korneri Maritimo 5,6 ve Braga 7,8, toplamı 13,4; oran 2,20'den 2,06'ya düştü. Birleşik beklenti 8,8 ile çizginin altında, bu yüzden sürpriz seçimi.",
-     "Kadro: Braga'da Barišić, Lagerbielke, Wind ve Marqués sakat; Maritimo'da bildirilen eksik yok. Haber teyidi bulunamadı.",
-     "Eksik veri: korner geçmişi yalnızca 3 maç (toplamlar 12, 11, 12) ve model görüşü yok; güveni yükseltmek için kullanılmadı."
+     "Yorum: Güven %72 ile kuponun zayıf ayağı; beklenen gol 2,5 ve 1,5 Üst %72. Derby'nin son 5 maçında yalnızca biri 2 golü geçti, ama 4'ü en az 2 golle bitti. Football Analytics %79 ile daha iyimser.",
+     "Kadro: iki takımda da 6'şar sakat oyuncu var.",
+     "Eksik veri: aralık ayına ait kadro haberi bulunamadı."
     ]
    },
-   "g3409910": {
-    "alt": "KG Var",
-    "neden": "Dep 0,5 Üst ile aynı senaryoya (N. Madeira'nın gol bulması) dayanıyor. Öteki iki seçim değişince toplam oranın 8'in altına inmemesi için 2,15 oranlı KG Var alındı; güveni 2 puan daha düşük.",
+   "3414427": {
     "why": [
-     "Yorum: KG Var oranı 2,15, güven %37, başa baş %46,5. Porto son 10 maçın 7'sinde gol yedi, son üç lig maçında 3, 2 ve 2 gol yedi; N. Madeira son 10 maçın 6'sında gol attı. Karşı veri: N. Madeira'nın xG üretimi 0,8 ve aralarındaki 4 maçın yalnızca 1'inde gol bulabildi.",
-     "Kadro: Porto'da Santiago Giménez, N. Madeira'da Filipe Soares sakat; haber teyidi ve rotasyon bilgisi bulunamadı.",
-     "Eksik veri: model görüşü ve ilk 11 teyidi yok. Üç seçimin birlikte tutma ihtimali yaklaşık %6, başa baş için %12,1 gerekiyor."
+     "Yorum: Beklenen korner 9,6, çizgi 13,5'in yaklaşık 4 altında. İki takımın son 20'şer maçında seçim %88,3 tuttu; Leeds'in 17 maçının 17'si, Hull'un 14'ü altta kaldı. Hull'un son 10 maçında iki kez 13,5 aşıldı (17 ve 15).",
+     "Kadro: Hull'da 2 cezalı ve 6 sakat, Leeds'te 4 sakat oyuncu var.",
+     "Eksik veri: güncel haber aranmadı. Oran 1,08 Nesine'de yok, dış oran."
+    ]
+   },
+   "3414398": {
+    "why": [
+     "Yorum: Beklenen korner 10,2, 7,5 Üst %77; güven %74. İki takımın kendi korner ortalaması toplamı 13,2 (Swansea 6,1, QPR 7,1). Korner geçmişi yok uyarısı var: elde birer maç bulunuyor, model görüşü de yok.",
+     "Kadro: iki takımda da 6'şar sakat oyuncu var.",
+     "Eksik veri: güncel haber aranmadı. Güven %75 hedefinin altında."
+    ]
+   },
+   "3414401": {
+    "why": [
+     "Yorum: Beklenen korner 10,6, 7,5 Üst %81; güven %74. Buna karşılık takımların kendi korner ortalaması toplamı 8,7 (Bristol 4,6, Stoke 4,1) ve çizgiye yakın. Korner geçmişi yok, elde birer maç var (21 ve 8 korner).",
+     "Kadro: Bristol City'de 3, Stoke'ta 4 sakat oyuncu var.",
+     "Eksik veri: güncel haber aranmadı; model görüşü yok."
+    ]
+   },
+   "3414400": {
+    "why": [
+     "Yorum: Beklenen korner 11,0, 8,5 Üst %75; güven %72. Kendi korner ortalamaları toplamı 14,0 (Southampton 6,8, West Ham 7,2), çizgiden rahat uzak. Korner geçmişi yok, elde birer maç var (10 ve 11 korner).",
+     "Kadro: Southampton'da 3, West Ham'da 6 sakat (Bowen dahil).",
+     "Eksik veri: güncel haber aranmadı; model görüşü yok."
+    ]
+   },
+   "3414408": {
+    "why": [
+     "Yorum: Güven %85; piyasa 87,2, model 83,9, geçmiş 83,6 aynı yönde. W. Bromwich 3., Preston 24. sırada; Preston son 10 maçta 2 kez kazandı. Uyarı: deplasman galibiyeti oranı 7,23'ten 6,23'e indi.",
+     "Kadro: W. Bromwich'te 7 sakat ve 1 cezalı, Preston'da 6 sakat var.",
+     "Eksik veri: güncel haber aranmadı. Oran 1,07 Nesine'de yok, dış oran."
+    ]
+   },
+   "3414406": {
+    "why": [
+     "Yorum: Güven %84; lider Middlesbrough evinde son 9 maçta yenilmedi ve ekimde Bolton deplasmanında 5-1 kazandı. Karşı işaret: Bolton son 10 maçta 6 galibiyet aldı, xG ortalamaları da yakın (1,6 ve 1,5).",
+     "Kadro: Middlesbrough'da 4, Bolton'da 2 sakat oyuncu var.",
+     "Eksik veri: güncel haber aranmadı. Oran 1,07 Nesine'de yok, dış oran."
+    ]
+   },
+   "3414399": {
+    "why": [
+     "Yorum: Güven %81. Norwich son 10 maçta yenilmedi (4 galibiyet, 6 beraberlik); Charlton son 10 deplasman maçında hiç kazanamadı. 11. ile 17. sıra arasında fark büyük değil.",
+     "Kadro: Norwich'te 5 sakat ve 1 cezalı, Charlton'da 7 sakat var.",
+     "Eksik veri: güncel haber aranmadı. Oran 1,11 Nesine'de yok, dış oran."
+    ]
+   },
+   "3414409": {
+    "why": [
+     "Yorum: Güven %76. Wolves 2., Watford 20. sırada; son 10 maçta Wolves yalnızca 1 kez yenildi, Watford yalnızca 2 kez kazandı. Piyasa 82,5 ile model 70,8 arasında 12 puan fark var, bu yüzden şüpheli.",
+     "Kadro: Watford'da 6, Wolves'ta 5 sakat (Raúl Jiménez dahil).",
+     "Eksik veri: güncel haber aranmadı. Oran 1,12 Nesine'de yok, dış oran; ev galibiyeti oranı 5,35'ten 4,65'e indi."
+    ]
+   },
+   "3414405": {
+    "why": [
+     "Yorum: Güven %76; piyasa 76,5, model 77,1, geçmiş 76,5 neredeyse aynı. Beklenen gol 2,8, iki takım da gollü oynuyor (xG 1,8 ve 2,1). Risk beraberlik: Birmingham'ın evindeki son 10 maçın 4'ü berabere bitti.",
+     "Kadro: Birmingham'da 2, Cardiff'te 4 sakat oyuncu var.",
+     "Eksik veri: güncel haber aranmadı. Başa baş %90,9, güvenin belirgin üstünde."
+    ]
+   },
+   "g3409915": {
+    "why": [
+     "Yorum: 3,5 Üst güveni %38. Beklenen gol 2,9; Benfica'nın listedeki son 10 maçının hepsi 4 ve üstü golle bitti, Sporting'de bu 6. Karşı işaret: aralarındaki listelenen son 5 maçın yalnızca 1'i 3,5 üstü.",
+     "Kadro: Benfica'da Durán ve Barreiro sakat; Sporting'de bildirilen eksik yok.",
+     "Eksik veri: hücumcu ve kaleci verisi bulunamadı."
+    ]
+   },
+   "g3414425": {
+    "why": [
+     "Yorum: İY 1,5 Üst güveni %38. Beklenen gol 3,0 ve City'nin son 20 maçının 10'unda ilk yarıda 2 gol vardı. Everton'da bu yalnızca 20'de 4, bu yüzden ayak zayıf.",
+     "Kadro: Everton'da Nørgaard ve Grealish, City'de Kovačić sakat.",
+     "Eksik veri: güncel haber ve hücumcu verisi bulunamadı."
+    ]
+   },
+   "g3414403": {
+    "why": [
+     "Yorum: Korner 10,5 Üst güveni %39. Beklenen korner 10,2 çizginin altında, takımların kendi ortalaması toplamı da 9,0; oran 1,90'dan 1,98'e yükseldi. Daha güçlü korner ayakları toplam oranı 8'in altına düşürdüğü için kaldı.",
+     "Kadro: Wrexham'da 5 sakat, Blackburn'de 5 sakat ve 1 cezalı.",
+     "Eksik veri: güncel haber bulunamadı; korner geçmişi yok, elde 3 maç var."
     ]
    }
   },
   "tartisma": {
-   "3409916": {
+   "3414425": {
     "s": [
      {
       "k": "arastirmaci",
-      "t": "İki tarafta da bildirilen eksik yok. Ama bunu doğrulayan bir haber ya da ilk 11 bulamadım.",
+      "t": "Dönen önizlemeler eski sezonlara aitti, rotasyon haberi yok. Elimdeki tek şey eksik listesi: üç isim sakat.",
       "oy": "0"
      },
      {
       "k": "analizci",
       "kime": "arastirmaci",
-      "t": "Eksik olmaması seçime bir şey eklemiyor, sadece bozmuyor. Asıl boşluk iki takımın korner geçmişinin elimizde olmaması.",
-      "oy": "0"
-     },
-     {
-      "k": "analizci",
-      "t": "Gil Vicente Porto ve Estrela'ya tek golle, Sporting'e ise farklı yenildi. Arouca'nın son lig maçları beraberlik ve tek gollü sonuçlarla dolu.",
-      "oy": "0"
-     },
-     {
-      "k": "analizci",
-      "t": "Tabloda birbirine yakın iki takımdan dengeli, sabırlı bir maç bekliyorum. Denge uzun sürerse iki taraf da yüklenmek zorunda kalır ve çizgi geçilir.",
+      "t": "Everton son 10 maçın yalnızca ikisinde gol yemedi. City tarafında 2 golün altında kalan maç yok.",
       "oy": "+"
      },
      {
       "k": "analizci",
-      "t": "Seçimi yatıracak senaryo orta sahada sıkışan, sık faulle kesilen ve az şut çekilen bir oyun. Hakemin faul ortalaması bu ihtimali akılda tutturuyor.",
-      "oy": "-"
+      "t": "City deplasmanda her zaman ezmiyor: Brentford ve Arsenal'de berabere kaldı. Yine de o maçlarda bile en az iki gol oldu.",
+      "oy": "+"
      },
      {
       "k": "arastirmaci",
-      "t": "Bu maçın iki takım için özel bir önemi olduğuna dair bir şey bulamadım. Motivasyondan destek çıkaramayız.",
+      "t": "Eski buluşmaların dördünde de en az iki gol var, ama kadrolar değişmiş olabilir. Buna tek başına güvenmem.",
+      "oy": "0"
+     },
+     {
+      "k": "analizci",
+      "t": "Yatıracak senaryo, Everton'ın geriye yaslanıp maçı 1-0 ya da 0-0'da tutması. Gol beklentisi yüksek, fiyat ise pahalı.",
       "oy": "0"
      },
      {
       "k": "risk",
       "kime": "analizci",
-      "t": "Hakemin faul ortalaması korner sayısını açıklamaz, bu gerekçe seçimle bağlantısız. Gerekçedeki geçmiş 76,6 sayısı da maç bazında korner geçmişi olmadığı notuyla çelişiyor, neyi ölçtüğü belli değil.",
+      "t": "Everton'ın son dört ev maçında 1-0 ya da 0-0 yok (0-2, 2-2, 1-1, 3-1); '1-0 ya da 0-0' senaryosu bu veriyle örtüşmüyor.",
       "oy": "-"
      },
      {
       "k": "sef",
-      "t": "Beklenti çizginin üstünde, bu yüzden seçim kalıyor. Korner geçmişi ve haber olmadığı için temkinliyim. İlk 11'lere ve ilk yarıda iki tarafın kanatları kullanıp kullanmadığına bak."
+      "t": "Gol tarafı City'nin istikrarına dayanıyor, itiraz ise fiyata. Everton'ın erken kapanıp kapanmadığına ve City'nin ilk 11'ine bak."
      }
     ],
-    "z": "2026-12-28T06:17+03:00"
+    "z": "2026-12-29T06:24+03:00"
    },
-   "3409911": {
+   "3414426": {
     "s": [
      {
+      "k": "analizci",
+      "t": "Tottenham maçları az gollü: son 10'da yalnızca Liverpool yenilgisinde 3 gol çıktı. Brighton son iki lig maçında dörder atarken aralık başında iki golsüz deplasman oynadı.",
+      "oy": "0"
+     },
+     {
       "k": "arastirmaci",
-      "t": "Braga'da dört sakat görünüyor, Maritimo'da bildirilen eksik yok. Rotasyon bilgisi bulamadım.",
+      "t": "Tottenham'da hücum hattından birkaç isim listede. Haberle teyit edemedim.",
       "oy": "0"
      },
      {
       "k": "analizci",
       "kime": "arastirmaci",
-      "t": "Eksikler Braga'nın oyununu biraz zayıflatabilir. Yine de korner için baskıyı kimin kuracağı değişmiyor.",
+      "t": "Bu, ev sahibinin az gol atma eğilimiyle örtüşüyor. Gol yükünün bir kısmı Brighton'da kalıyor.",
       "oy": "+"
      },
      {
       "k": "analizci",
-      "t": "Maritimo ligde kaybetse de sık sık gol buluyor ve Rio Ave karşısında çok korner kullandı. Braga'nın son lig maçları da karşılıklı gollü geçti.",
-      "oy": "+"
-     },
-     {
-      "k": "analizci",
-      "t": "Braga'nın korner ortalamasında Avrupa ve kupa rakipleri de var. Bu yüzden o sayıyı olduğu gibi bu maça taşımıyorum.",
+      "t": "Tottenham maçı kontrole alırsa 1-0 ihtimali seçimi yatırır. Bournemouth'u da böyle geçtiler.",
       "oy": "0"
      },
      {
-      "k": "analizci",
-      "t": "Braga erken öne geçip tempoyu düşürürse ve Maritimo karşılık veremezse seçim zorlanır. Sık maç oynaması da bu ihtimali artırıyor.",
-      "oy": "-"
-     },
-     {
       "k": "arastirmaci",
-      "t": "Maritimo tablonun dibine yakın ve puana ihtiyacı var. Ama maç planına dair haber yok.",
+      "t": "Aralarındaki son dört maç gollü geçmiş. Geçmiş bir fikir verir, bugünkü kadroyu göstermez.",
       "oy": "0"
      },
      {
       "k": "risk",
       "kime": "analizci",
-      "t": "Maritimo'nun 10 korneri tek maçlık (Rio Ave) veri, Braga'nın gol sayısı da korner anlamına gelmez. Güven %72'de kalıyor ve sık gol hikâyesi bu açığı kapatmıyor.",
+      "t": "'Az gollü' iddiası Tottenham'ın son 10 maçının 8'inde 2 ve üstü gol olmasıyla çelişiyor. Tottenham'ın son 10'da 1-0 kazandığı tek maç Bournemouth.",
       "oy": "-"
      },
      {
       "k": "sef",
-      "t": "Kuponun zayıf halkası bu maç. Baskıyı Braga kurar diye bekliyoruz, ama dört sakat ve sık maç temposu düşürebilir. Braga'nın ilk 11'ine bak."
+      "t": "Tottenham'ın dar maçları ile Brighton'ın hücumu çekişiyor. Kuponun zayıf ayağı bu; Tottenham'ın hücum hattı açıklanınca bir daha bak."
      }
     ],
-    "z": "2026-12-28T06:17+03:00"
+    "z": "2026-12-29T06:24+03:00"
    },
-   "g3409916": {
+   "3414404": {
     "s": [
      {
+      "k": "analizci",
+      "t": "Burnley gol yiyor ve atıyor: Cardiff'te 4-5, Stoke ile 3-3. Kazanamaması gol seçimine engel değil.",
+      "oy": "+"
+     },
+     {
+      "k": "analizci",
+      "t": "Lincoln tarafı daha temkinli; West Brom ve Wolves ile golsüz kaldı. Seçimi bu tarafın ritmi yatırabilir.",
+      "oy": "0"
+     },
+     {
       "k": "arastirmaci",
-      "t": "Taslaktaki oyuncu için ne şut ortalaması ne ilk 11 ihtimali bulabildim.",
-      "oy": "-"
+      "t": "Burnley'de yedi sakat görünüyor ama başka bir sayfa bunu doğrulamıyor. Kadro resmi net değil.",
+      "oy": "0"
      },
      {
       "k": "analizci",
       "kime": "arastirmaci",
-      "t": "O zaman oyuncu seçimini bırakıyorum. Yerine ev sahibi galibiyetini alıyorum.",
+      "t": "Eksiklerin golü mü savunmayı mı etkileyeceğini bilmiyoruz. O yüzden güveni ne artırıyorum ne düşürüyorum.",
       "oy": "0"
      },
      {
       "k": "analizci",
-      "t": "Gil Vicente'nin farklı yenilgileri güçlü rakiplere karşı. Öteki maçlarda sonuç alabiliyor, Braga deplasmanında da kazanmıştı.",
+      "t": "İki alt sıra takımında gergin, temposuz bir maç da mümkün. Yine de Burnley'nin savunması 1,5 Üst'e yakın duruyor.",
       "oy": "+"
-     },
-     {
-      "k": "analizci",
-      "t": "Arouca ligde bir süredir kazanamıyor. Buna karşın kolay farklı yenilen bir takım da değil.",
-      "oy": "0"
-     },
-     {
-      "k": "analizci",
-      "t": "En büyük tehlike beraberlik. Aralarındaki son maçların çoğu öyle bitti.",
-      "oy": "-"
-     },
-     {
-      "k": "arastirmaci",
-      "t": "Kadroda bildirilen eksik yok, haber teyidi de yok. Seçimi ne doğruluyor ne bozuyor.",
-      "oy": "0"
      },
      {
       "k": "risk",
       "kime": "analizci",
-      "t": "Aralarındaki 4 maçın 3'ü beraberlikle bitti, MS 1 ise tam da bu sonucu yatırır. Analizci en büyük tehlikeyi beraberlik diye yazıyor ama bu risk MS 1 gerekçesine sayısal olarak girmiyor.",
-      "oy": "-"
+      "t": "Lincoln'ün temkinli olduğu iddiası iki golsüz maça (West Brom, Wolves) dayanıyor; son 10'un altısında 2 ve üstü gol var. Tek bir ritim tarifi seçimi yatırmaz.",
+      "oy": "0"
      },
      {
       "k": "sef",
-      "t": "Ev sahibi formda görünüyor, beraberlik tehlikesi ise gerçek. Sürpriz kuponu için kabul, güvenli seçim değil. Kadro açıklanınca hücum hattına bak."
+      "t": "Burnley maçı açar, Lincoln kapatır; ikisi de makul. Burnley'nin yedi eksiğinden kaçının gerçekten yok olduğu maç önü belli olur."
      }
     ],
-    "z": "2026-12-28T06:17+03:00"
+    "z": "2026-12-29T06:24+03:00"
    },
-   "g3409911": {
+   "3414407": {
     "s": [
      {
-      "k": "arastirmaci",
-      "t": "Braga'nın dört sakatı var. Maç için güncel haber bulamadım.",
+      "k": "analizci",
+      "t": "Derby'nin son altı maçı, Bristol City'ye atılan üç gol dışında sıkışık: 1-1, 1-1, 1-0, 1-1, 0-0. Farklı skorlar daha çok kasım ayındaki mağlubiyetlerden geliyor.",
       "oy": "0"
      },
      {
       "k": "analizci",
-      "t": "Ev sahibi galibiyetinin arkasında tutunacak bir hikâye yok, Maritimo ligde evinde de kaybediyor. Onun yerine maçın korner yönüne bakıyorum.",
-      "oy": "0"
-     },
-     {
-      "k": "analizci",
-      "t": "Elimizdeki az sayıda korner kaydında toplamlar yüksek. Maritimo geriye düşüp karşılık verirse korner iki taraftan da gelir.",
+      "t": "Sheffield tarafında tablo daha açık, Watford'a 4, Burnley'ye 3 attılar. Gol büyük ölçüde konuktan beklenir.",
       "oy": "+"
+     },
+     {
+      "k": "arastirmaci",
+      "t": "İki takımda altışar sakat var. Aralık ayına ait tek bir haber bulamadım.",
+      "oy": "0"
      },
      {
       "k": "analizci",
       "kime": "arastirmaci",
-      "t": "Sakatların korner sayısını nasıl etkileyeceğini söyleyemeyiz. Birleşik beklenti de çizginin altında, bunu saklamıyorum.",
-      "oy": "-"
+      "t": "O zaman elimizde yalnızca sayı var ve 2,5 beklenen gol kupondakilerin en düşüğü. Bu ayağı güvenli saymıyorum.",
+      "oy": "0"
      },
      {
       "k": "analizci",
-      "t": "Tek taraflı ve erken kopan bir Braga üstünlüğü bu seçimi yatırır. Sürpriz kuponu için yine de galibiyet seçiminden daha anlamlı.",
-      "oy": "+"
-     },
-     {
-      "k": "arastirmaci",
-      "t": "Braga yoğun bir dönemden geliyor. Rotasyon olup olmayacağını bilmiyoruz.",
-      "oy": "0"
+      "t": "Yatıracak senaryo belli: Derby maçı yavaşlatır, tek golle biter. Aralarındaki maçların bazıları böyle geçmiş.",
+      "oy": "-"
      },
      {
       "k": "risk",
       "kime": "analizci",
-      "t": "Üç maçlık korner örneği (12, 11, 12) 9,5 çizgisinin üstünde kalsa da birleşik beklenti 8,8 ve model görüşü yok. Düşen oran tek başına yeterli gerekçe değil, bu seçim sürpriz ayağı olarak kalmalı.",
-      "oy": "-"
+      "t": "Bristol City'nin 3-0'ı dışarıda bırakılmış; sayılınca son altı maçın dördünde 2 ve üstü gol var. 'Sıkışık' tarifi bu yüzden zayıf; 0-0 ve 1-0 yalnızca iki maçta.",
+      "oy": "0"
      },
      {
       "k": "sef",
-      "t": "Takımların korner üretimi umut veriyor, birleşik beklenti ise çizginin altında. Oranı için alınmış bir seçim. Maritimo'nun geriye düşünce yüklenip yüklenmediğine bak."
+      "t": "Analizcinin kendisi de bu ayağa güvenmiyor, haklı. Sheffield erken gol bulmazsa maç tek gole sıkışabilir."
      }
     ],
-    "z": "2026-12-28T06:17+03:00"
+    "z": "2026-12-29T06:24+03:00"
    },
-   "g3409910": {
+   "3414427": {
     "s": [
      {
+      "k": "analizci",
+      "t": "Hull'un yüksek korner sayıları çoğunlukla baskı yediği maçlardan: Liverpool, Tottenham, Bournemouth. Leeds o ölçüde korner yığan bir takım gibi görünmüyor; son 10 maçında en fazla 12 korner oldu.",
+      "oy": "+"
+     },
+     {
       "k": "arastirmaci",
-      "t": "Porto ligin yenilgisiz lideri. İki takımda birer sakat var, rotasyon bilgisi yok.",
+      "t": "Hull'da iki cezalı ve altı sakat var. Bunun korner sayısını nasıl etkileyeceği belli değil.",
       "oy": "0"
      },
      {
       "k": "analizci",
-      "t": "Porto kazanıyor ama son lig maçlarında kalesini kapatamadı. N. Madeira da Braga ve Maritimo karşısında gol bulup kazandı.",
+      "kime": "arastirmaci",
+      "t": "Zayıflayan Hull daha çok korner verebilir. Yine de çizgiye yaklaşık dört kornerlik pay var.",
       "oy": "+"
      },
      {
       "k": "analizci",
-      "t": "Öte yandan konuk takımın Benfica karşısında hiç varlık gösteremediği bir maç var. Büyük rakipte bu tekrarlanabilir.",
-      "oy": "-"
-     },
-     {
-      "k": "analizci",
-      "t": "Porto'nun gol atacağını bekliyorum, asıl soru konuk takımın karşılık verip vermeyeceği. Porto rahatlayıp geriye yaslanırsa şans doğar.",
-      "oy": "+"
+      "t": "Yatıracak senaryo erken gol ve geride kalanın uzun süre yüklenmesi. Hull bunu Tottenham maçında yaşadı, 17 korner çıktı.",
+      "oy": "0"
      },
      {
       "k": "arastirmaci",
-      "kime": "analizci",
-      "t": "Aralarındaki eski maçlar konuk takımın Porto karşısında zorlandığını gösteriyor. Bunu bozan bir haber bulamadım.",
-      "oy": "-"
-     },
-     {
-      "k": "analizci",
-      "t": "Bu yüzden bunu güvenli değil, oranı için alınan bir seçim sayıyorum. Porto gol yemezse üçlü yatar.",
+      "t": "Oran Nesine'de yok, oynanabilirlik ayrı bir soru. Sayı tarafı olumlu duruyor.",
       "oy": "0"
      },
      {
       "k": "risk",
       "kime": "analizci",
-      "t": "N. Madeira'nın Braga ve Maritimo galibiyetleri sonuç, üretim değil; son 10 maçta ürettiği xG 0,8 bu maçtaki en düşük değer. KG Var'ın gol yükü bu yüzden tek taraflı kalıyor.",
+      "t": "Liverpool maçını Hull'un yüksek korner örneği saymak yanlış: toplam 10, Hull 2. Asıl yüksek maçlar Tottenham (17) ve Bournemouth (15); kalan sekiz maçın ortalaması 9,6.",
       "oy": "-"
      },
      {
       "k": "sef",
-      "t": "Porto son lig maçlarında gol yedi, seçim buna dayanıyor. Konuk takımın hücum üretimi düşük olduğu için risk yüksek. Porto'nun savunmada rotasyon yapıp yapmadığına bak."
+      "t": "Çizgiye geniş pay var, günün en rahat korner seçimi. Tehlike Hull'un Tottenham maçındaki gibi kuşatılması; erken gole dikkat."
      }
     ],
-    "z": "2026-12-28T06:17+03:00"
+    "z": "2026-12-29T06:24+03:00"
+   },
+   "3414398": {
+    "s": [
+     {
+      "k": "analizci",
+      "t": "Swansea'nin maçları açık geçiyor, son 10'un hepsinde en az iki gol var. QPR ise dar skorlu; bu maçta ritmi ev sahibi belirler.",
+      "oy": "+"
+     },
+     {
+      "k": "arastirmaci",
+      "t": "İki takımda altışar eksik var, haber aramadım. Korner kaydı da birer maçtan ibaret.",
+      "oy": "0"
+     },
+     {
+      "k": "analizci",
+      "kime": "arastirmaci",
+      "t": "Haklısın, QPR'ın 21 kornerlik tek maçına ağırlık vermiyorum. Dayanağım piyasa ve takım ortalamaları.",
+      "oy": "+"
+     },
+     {
+      "k": "analizci",
+      "t": "Swansea'ye gelen para ev sahibinin baskı kuracağını düşündürüyor. QPR geriye düşerse o da yüklenir.",
+      "oy": "+"
+     },
+     {
+      "k": "analizci",
+      "t": "Yatıracak senaryo, orta sahada kilitlenen ve kanatlara az inilen bir maç. 7,5 düşük çizgi ama geçmişimiz zayıf.",
+      "oy": "0"
+     },
+     {
+      "k": "risk",
+      "kime": "analizci",
+      "t": "'Swansea'ye gelen para' yalnızca MS 1 oranının 1,98'den 1,86'ya inmesi; çizgiyle doğrudan ilgisi yok. Korner geçmişi iki maç (toplam 8 ve 21), 7,5 Üst için dayanak zayıf.",
+      "oy": "-"
+     },
+     {
+      "k": "sef",
+      "t": "Seçim geçmişe değil piyasaya yaslanıyor, bunu bilerek bak. Swansea ilk yarıda kanatlardan yüklenirse çizgi rahat geçilir."
+     }
+    ],
+    "z": "2026-12-29T06:24+03:00"
+   },
+   "3414401": {
+    "s": [
+     {
+      "k": "analizci",
+      "t": "Bristol City son 10 maçta kazanamadı, 0-5 ve 2-4 gibi ağır skorlar var. Stoke ise galibiyetlerini tek farkla alıyor.",
+      "oy": "0"
+     },
+     {
+      "k": "analizci",
+      "t": "Stoke öne geçip geri çekilirse Bristol'ün yüklenmesi korneri artırır. Maç tek taraflı açılırsa sayı düşebilir.",
+      "oy": "0"
+     },
+     {
+      "k": "arastirmaci",
+      "t": "Güncel haber aramadım; eksikler her iki takımda da orta düzeyde. Korner geçmişi birer maç.",
+      "oy": "0"
+     },
+     {
+      "k": "analizci",
+      "kime": "arastirmaci",
+      "t": "Takımların kendi korner ortalamaları düşük, çizgiden çok uzak değil. Birleşik beklenti daha yüksek diyor, iki kaynak tam anlaşmıyor.",
+      "oy": "0"
+     },
+     {
+      "k": "analizci",
+      "t": "Çizgi düşük olduğu için seçimi tutuyorum. Günün zayıf korner ayaklarından biri.",
+      "oy": "+"
+     },
+     {
+      "k": "risk",
+      "kime": "analizci",
+      "t": "Stoke öne geçerse / maç açılırsa diye iki yönlü senaryo yazılmış; hangisinin olacağı söylenmiyor, yani seçimi ne destekliyor ne çürütüyor.",
+      "oy": "0"
+     },
+     {
+      "k": "sef",
+      "t": "Korner kaydı birer maç, iki kaynak da anlaşamıyor. Stoke erken öne geçerse Bristol'ün baskısı belirleyici olur."
+     }
+    ],
+    "z": "2026-12-29T06:24+03:00"
+   },
+   "3414400": {
+    "s": [
+     {
+      "k": "analizci",
+      "t": "Yedinci ile sekizinci sıradaki iki takım da yukarıyı hedefliyor ve son maçlarında çok korner kullanıyor. Beraberliğe erken razı olmayacakları bir maç beklenebilir.",
+      "oy": "+"
+     },
+     {
+      "k": "arastirmaci",
+      "t": "West Ham'da Bowen ve Álvarez dahil altı sakat var. Kanat oyununa etkisini doğrulayamadım.",
+      "oy": "0"
+     },
+     {
+      "k": "analizci",
+      "kime": "arastirmaci",
+      "t": "West Ham'ın son maçlarda az gol atıp az gol yemesi temkinli bir konuk gösteriyor. Southampton evinde yüklenirse korner yine gelir.",
+      "oy": "+"
+     },
+     {
+      "k": "analizci",
+      "t": "Yatıracak senaryo erken gol sonrası ritmin düşmesi ya da ortadan oynanan bir maç. Korner kaydı yalnızca birer maç.",
+      "oy": "0"
+     },
+     {
+      "k": "analizci",
+      "t": "Sayısal payı en geniş açık çizgilerden biri, ama güven %75'in altında kaldığı için temkinliyim.",
+      "oy": "+"
+     },
+     {
+      "k": "risk",
+      "kime": "analizci",
+      "t": "'Beraberliğe erken razı olmayacaklar' anlatısı veriyle bağlanmıyor; korneri açıklayan bir kanıt değil. Kendi korner ortalamalarının toplamı 14,0 çizgiyi açık geçiyor, anlatıya gerek yok.",
+      "oy": "+"
+     },
+     {
+      "k": "sef",
+      "t": "Beklenti çizginin üstünde, ama West Ham'da Bowen'ın yokluğu kanat oyununu kısabilir. İlk 11'lerde kanatlara bak."
+     }
+    ],
+    "z": "2026-12-29T06:24+03:00"
+   },
+   "3414408": {
+    "s": [
+     {
+      "k": "analizci",
+      "t": "West Brom evinde son beş maçta yenilmedi ama beraberliği var: Cardiff ve Southampton 1-1. Çifte şans bunu karşılıyor.",
+      "oy": "+"
+     },
+     {
+      "k": "analizci",
+      "t": "Preston son sırada olsa da son dört deplasmanında kaybetmedi, Cardiff'te 4-0 kazandı. Tabloya bakıp rahat maç beklemek yanıltır.",
+      "oy": "0"
+     },
+     {
+      "k": "arastirmaci",
+      "t": "West Brom'da sekiz eksik var, etkisi belirsiz. Haber araması yapmadım.",
+      "oy": "0"
+     },
+     {
+      "k": "analizci",
+      "kime": "arastirmaci",
+      "t": "Deplasman oranındaki düşüş bu eksikleri yansıtıyor olabilir. Yine de üç görüş de %83 üstünde, seçimi tutuyorum.",
+      "oy": "+"
+     },
+     {
+      "k": "analizci",
+      "t": "Yatıracak senaryo, Preston'ın geriye yaslanıp tek pozisyondan golü bulması. Ev sahibi üretimde belirgin önde.",
+      "oy": "+"
+     },
+     {
+      "k": "risk",
+      "kime": "analizci",
+      "t": "Deplasman oranındaki düşüşü eksiklere bağlamak haber aranmadan yapılmış bir tahmin. West Brom da 12 Aralık'ta Stoke'a 0-1 yenilmişti; ev formu tek başına yetmez.",
+      "oy": "0"
+     },
+     {
+      "k": "sef",
+      "t": "Preston deplasmanda kolay yenilmiyor ama galibiyeti de seyrek; 1-X bunu karşılıyor. West Brom'un sekiz eksiği tek soru işareti, ilk 11'i bekle."
+     }
+    ],
+    "z": "2026-12-29T06:24+03:00"
+   },
+   "3414406": {
+    "s": [
+     {
+      "k": "analizci",
+      "t": "Middlesbrough'nun yenilgilerinin hepsi deplasmanda, evinde ise geçilmiyor. Ama evde 1-0 ve 1-1 gibi dar sonuçlar da var.",
+      "oy": "+"
+     },
+     {
+      "k": "analizci",
+      "t": "Bolton hafife alınacak durumda değil: Birmingham'ı deplasmanda 4-2, son maçta Burnley'yi 2-1 yendi.",
+      "oy": "0"
+     },
+     {
+      "k": "arastirmaci",
+      "t": "İki takımda da eksik sayısı az sayılır. Güncel haber aramadım.",
+      "oy": "0"
+     },
+     {
+      "k": "analizci",
+      "kime": "arastirmaci",
+      "t": "Kadro tarafında büyük soru yoksa belirleyici olan form. Liderin ev sahibi olması beni 1-X'te tutuyor.",
+      "oy": "+"
+     },
+     {
+      "k": "analizci",
+      "t": "Yatıracak senaryo, Bolton'ın hızlı başlayıp üstünlüğü koruması. Derby ve West Brom maçlarında üçer gol yediler, savunmaları da açık veriyor.",
+      "oy": "+"
+     },
+     {
+      "k": "risk",
+      "kime": "analizci",
+      "t": "'Liderin ev sahibi olması' 1-X için tek gerekçe olarak zayıf; tablo sırası form yerine geçmez. Bolton deplasmanda Birmingham'da 4-2 kazandı, ama Derby'de 1-3 kaybetti: deplasman tablosu karışık.",
+      "oy": "0"
+     },
+     {
+      "k": "sef",
+      "t": "Lider evinde yenilmiyor, Bolton ise formda. Seçim ayakta; tehlike Bolton'ın ilk golü bulması."
+     }
+    ],
+    "z": "2026-12-29T06:24+03:00"
+   },
+   "3414399": {
+    "s": [
+     {
+      "k": "analizci",
+      "t": "Norwich yenilmiyor ama kazanmakta zorlanıyor; son 10'da altı beraberlik var. Çifte şans bu takım için doğru pazar.",
+      "oy": "+"
+     },
+     {
+      "k": "analizci",
+      "t": "Charlton evinde Southampton ve Birmingham'ı yendi, deplasmanda ise Wrexham, Blackburn ve Wolves'a kaybetti.",
+      "oy": "+"
+     },
+     {
+      "k": "arastirmaci",
+      "t": "Charlton'da yedi eksik var. Norwich'te de altı oyuncu yok, haber aramadım.",
+      "oy": "0"
+     },
+     {
+      "k": "analizci",
+      "kime": "arastirmaci",
+      "t": "Eksik iki tarafta da kalabalık, birbirini götürüyor gibi. Ayrım deplasman formunda.",
+      "oy": "+"
+     },
+     {
+      "k": "analizci",
+      "t": "Yatıracak senaryo, Norwich'in baskıda golü bulamayıp kontradan yemesi. Charlton Lincoln'ü 4-0 yenebilen bir takım.",
+      "oy": "0"
+     },
+     {
+      "k": "risk",
+      "kime": "analizci",
+      "t": "Charlton bu maçta deplasmanda oynuyor; evinde kazandığı Southampton ve Birmingham sonuçları bu seçimi desteklemez. Norwich'in altı beraberliği de tek başına ÇŞ'nin gerekçesi olamaz.",
+      "oy": "0"
+     },
+     {
+      "k": "sef",
+      "t": "Norwich'in beraberlik alışkanlığı çifte şansa yarıyor, Charlton da deplasmanda zorlanıyor. Kadro açıklanınca iki tarafın eksiklerini karşılaştır."
+     }
+    ],
+    "z": "2026-12-29T06:24+03:00"
+   },
+   "3414409": {
+    "s": [
+     {
+      "k": "analizci",
+      "t": "Watford'un son dört maçı 4-4, 3-2, 2-3 ve 3-3; savunma dağınık. Wolves ise son 10'da yalnızca Norwich'e kaybetti.",
+      "oy": "+"
+     },
+     {
+      "k": "analizci",
+      "t": "Bu kadar açık oynayan ev sahibi her an gol de bulur. Model bu yüzden piyasadan daha temkinli olabilir.",
+      "oy": "0"
+     },
+     {
+      "k": "arastirmaci",
+      "t": "Wolves'ta Jiménez ve Krejčí dahil beş eksik var. Haberle teyit etmedim.",
+      "oy": "0"
+     },
+     {
+      "k": "analizci",
+      "kime": "arastirmaci",
+      "t": "Golcü eksiği deplasman galibiyetini zorlaştırır ama beraberlik de bize yetiyor. Seçim o yüzden X-2.",
+      "oy": "+"
+     },
+     {
+      "k": "analizci",
+      "t": "Yatıracak senaryo, Watford'un gol düellosunu evinde kazanması. Ev galibiyetine gelen para bu riski hatırlatıyor.",
+      "oy": "0"
+     },
+     {
+      "k": "risk",
+      "kime": "analizci",
+      "t": "Piyasa 82,5 ile model 70,8 arasındaki 12 puanlık fark 'model temkinli' diye geçiştiriliyor; açıklanmadan bu ayak zayıf kalır. Wolves'un yalnızca Norwich'e kaybetmesi bu farkı açıklamaz.",
+      "oy": "-"
+     },
+     {
+      "k": "sef",
+      "t": "Wolves daha güçlü, ama Watford'un açık maçları sürprize kapı bırakıyor. Model bu yüzden çekimser; Wolves'ta Jiménez'in yerine kimin oynadığına bak."
+     }
+    ],
+    "z": "2026-12-29T06:24+03:00"
+   },
+   "3414405": {
+    "s": [
+     {
+      "k": "analizci",
+      "t": "Cardiff'in maçlarında gol bol: Burnley ile 5-4, West Ham ile 3-3, aralıkta iki kez 4-1. Açık maç beraberlikten çok bir tarafa dönebilir.",
+      "oy": "+"
+     },
+     {
+      "k": "analizci",
+      "t": "Birmingham'ın son 10 maçında yalnızca bir beraberlik var, ama evindeki daha geniş dönemde beraberlik sık. Tek riskimiz bu.",
+      "oy": "0"
+     },
+     {
+      "k": "arastirmaci",
+      "t": "Cardiff'te dört sakat var, savunma tarafını etkileyebilir. Haber araması yapmadım.",
+      "oy": "0"
+     },
+     {
+      "k": "analizci",
+      "kime": "arastirmaci",
+      "t": "Savunma eksiği gollü maç ihtimalini artırır, kazanan çıkmasına da yarayabilir. Güveni bunun için yükseltmiyorum.",
+      "oy": "+"
+     },
+     {
+      "k": "analizci",
+      "t": "Yatıracak senaryo 1-1 ya da 2-2. Ekimdeki maçı Cardiff 1-0 almıştı.",
+      "oy": "0"
+     },
+     {
+      "k": "risk",
+      "kime": "analizci",
+      "t": "Evindeki beraberlik sıklığı iddiası son 10 ile ölçülmüyor; Birmingham son 10'da evinde 5 maç oynadı, bunların yalnızca biri berabere (3-3, Watford). Cardiff'ın dört eksiği de haberle teyit edilmedi.",
+      "oy": "+"
+     },
+     {
+      "k": "sef",
+      "t": "İki takım da maçı bir tarafa çeviriyor, son dönemde beraberlikleri az. Son yarım saate eşitlikle girilirse seçim zora girer."
+     }
+    ],
+    "z": "2026-12-29T06:24+03:00"
+   },
+   "g3409915": {
+    "s": [
+     {
+      "k": "analizci",
+      "t": "Benfica'nın gol yağmurunun bir kısmı kupa maçları ve görece zayıf rakiplere karşı, ama Braga maçı da 3-2 bitti. Sporting büyük maçlarda daha kapalı: Porto'ya 0-2, Roma ile 0-0.",
+      "oy": "0"
+     },
+     {
+      "k": "arastirmaci",
+      "t": "Hücumcu ve kaleci verisi bulamadım. Benfica'da iki sakat, Sporting'de eksik görünmüyor.",
+      "oy": "0"
+     },
+     {
+      "k": "analizci",
+      "kime": "arastirmaci",
+      "t": "O zaman dayanak takım golleri. Derbi geçmişi ise dar skorları gösteriyor.",
+      "oy": "0"
+     },
+     {
+      "k": "analizci",
+      "t": "Erken gol gelirse maç açılır ve dördüncü gol görülebilir. 1-1'de kilitlenen bir derbi seçimi yatırır.",
+      "oy": "0"
+     },
+     {
+      "k": "arastirmaci",
+      "t": "Bu ayak sürpriz sınıfında. Tutma ihtimali yarının belirgin altında.",
+      "oy": "0"
+     },
+     {
+      "k": "risk",
+      "kime": "analizci",
+      "t": "Gol yağmuru Benfica'nın Sporting dışındaki maçlarından geliyor; derbide son beş karşılaşmanın yalnızca biri 3,5 üstü (1-3). 'Gol yağmuru' gerekçesi derbi için yetersiz.",
+      "oy": "-"
+     },
+     {
+      "k": "sef",
+      "t": "Derbiler dar, Benfica ise gollü geliyor. Sürpriz ayağı olarak bak, güvenli seçim değil; ilk yarım saatte gol gelmezse iş zorlaşır."
+     }
+    ],
+    "z": "2026-12-29T06:24+03:00"
+   },
+   "g3414425": {
+    "s": [
+     {
+      "k": "analizci",
+      "t": "City'nin son maçları gollü, ama Everton tarafında ilk yarıda iki gol seyrek. Seçim City'nin erken bastırmasına bağlı.",
+      "oy": "0"
+     },
+     {
+      "k": "arastirmaci",
+      "t": "İlk yarıya ya da hücumculara dair güncel haber yok. Eksik listesi kısa.",
+      "oy": "0"
+     },
+     {
+      "k": "analizci",
+      "kime": "arastirmaci",
+      "t": "Kadro büyük ölçüde hazırsa maçı sayılar taşır. Onlar da üçte birin biraz üstünde bir ihtimal veriyor.",
+      "oy": "0"
+     },
+     {
+      "k": "analizci",
+      "t": "City erken öne geçer ve Everton karşılık vermek için açılırsa olur. Golsüz ya da tek gollü ilk yarı daha olası.",
+      "oy": "-"
+     },
+     {
+      "k": "arastirmaci",
+      "t": "Aralarındaki dört maçın yalnızca birinde ilk yarıda iki gol vardı. Temkinliyim.",
+      "oy": "-"
+     },
+     {
+      "k": "risk",
+      "kime": "analizci",
+      "t": "Everton'ın evinde İY 1,5 üstü 9 maçta yalnızca 3 kez; 'Everton karşılık vermek için açılır' senaryosu bu veriyle örtüşmüyor.",
+      "oy": "-"
+     },
+     {
+      "k": "sef",
+      "t": "City'nin hızlı başlamasına oynayan bir seçim. İhtimal yarının altında; ilk 20 dakikada gol şart gibi."
+     }
+    ],
+    "z": "2026-12-29T06:24+03:00"
+   },
+   "g3414403": {
+    "s": [
+     {
+      "k": "analizci",
+      "t": "Wrexham dar skorlarla kazanıyor, Blackburn son beş maçta galibiyet alamadı. Blackburn geride kalıp yüklenirse korner artar.",
+      "oy": "0"
+     },
+     {
+      "k": "arastirmaci",
+      "t": "İki takımda da kalabalık eksik listesi var, güncel haber yok. Korner kaydı üç maç.",
+      "oy": "0"
+     },
+     {
+      "k": "analizci",
+      "kime": "arastirmaci",
+      "t": "Sayılar da zayıf: beklenti 10,5'in altında ve üst oranı yükseldi. Bu ayağı toplam oran kuralı yüzünden tutuyorum.",
+      "oy": "-"
+     },
+     {
+      "k": "analizci",
+      "t": "Stoke deplasmanında Wrexham yedi korner verdi. Benzer bir baskı görürse 11 korner mümkün.",
+      "oy": "0"
+     },
+     {
+      "k": "arastirmaci",
+      "t": "Bolton'da ise toplam yalnızca yediydi. İki yöne de gidebilir.",
+      "oy": "0"
+     },
+     {
+      "k": "risk",
+      "kime": "analizci",
+      "t": "'Benzer baskıda 11 korner' senaryosu tek maça dayanıyor; Stoke maçının toplamı 8 (1-7), Bolton maçınınki 7. İki maç da 10,5'in altında kaldı.",
+      "oy": "-"
+     },
+     {
+      "k": "sef",
+      "t": "Bu ayağı sayılar değil, toplam oran kuralı tutuyor. Blackburn geriye düşüp yüklenirse şansı var."
+     }
+    ],
+    "z": "2026-12-29T06:24+03:00"
    }
   },
   "puan": {
-   "3409916": {
+   "3414425": {
     "risk": [
-     3.5,
-     "Oran riskin yaklaşık %64'ünü karşılıyor (güven %54, başa baş %84,7); iki ayakta da korner geçmişi zayıf, bu yüzden tek kupon için bile düşük puan."
+     2.5,
+     "Oran 1,26 ve güven %58,5 yetmiyor; Everton ayağı dış oran, 100 birimde yaklaşık 74 birim döner."
+    ],
+    "analizci": [
+     5.5,
+     "Gol beklentisi iyi (3,0 ve 2,7), ama 1,26 oran için başa baş %79,4, güven %58,5."
     ],
     "arastirmaci": [
-     2,
-     "Güven %54, başa baş için gereken %84,7'nin çok altında; Maritimo–Braga'da güven %75 altında, model yok, haber teyidi yok."
+     3,
+     "Everton ve City için Aralık 2026 önizlemesi bulunamadı, Tottenham'da 6 eksik ve ek kontrol iki maçta da geçmedi, güven pas düzeyinde."
+    ],
+    "sef": [
+     4.5,
+     "City ayağı sağlam, Tottenham ayağı az gollü; iki maç birlikte 1,26'ya değmiyor."
+    ]
+   },
+   "3414404": {
+    "risk": [
+     2.8,
+     "Ayaklarda dış oran ya da model eksiği yok, ama güven %53,3 ile 1,29 oranı 100 birimde yaklaşık 69 birim döndürüyor."
     ],
     "analizci": [
      4,
-     "Korner çizgileri beklentinin rahat altında, ama oranlar çok düşük, korner geçmişi yok ve ikinci maçın güveni %72."
+     "İki maç da %75'in altında ve Derby ayağının gol beklentisi 2,5 ile düşük."
+    ],
+    "arastirmaci": [
+     2,
+     "Burnley 7 ve Derby 6 eksik ve haber yok, Squawka ile BSD çelişiyor, ek kontrol geçmedi, güven pas düzeyinde."
     ],
     "sef": [
      3.5,
-     "Korner beklentisi çizginin üstünde, ama 1,18 oran %54 ihtimali karşılamıyor ve iki maçta da korner geçmişi çok eksik."
+     "Derby maçı günün en az gol beklenen 1,5 Üst ayağı, Burnley kadrosu da net değil."
     ]
    },
-   "g3409916": {
+   "3414427": {
     "risk": [
-     2,
-     "Oran riskin yaklaşık yarısını karşılıyor (taslak %3,3 karşı %5,9; yeni hali %6 karşı %12,1), oyuncu verisi olmadığı için sürpriz kalır."
+     2.0,
+     "Korner 13,5 Alt Nesine'de yok (dış oran), öbür ayakta model yok; 100 birimde yaklaşık 70 birim döner."
+    ],
+    "analizci": [
+     5.5,
+     "Hull-Leeds altı güçlü (%82, geçmiş %88), Swansea ayağında ise korner geçmişi yok."
     ],
     "arastirmaci": [
-     1,
-     "Güven %3,3, başa baş %5,9'un altında; oyuncu istatistikleri ve maç haberleri bulunamadı."
+     3,
+     "Hull'da 2 cezalı ve 6 sakat, korner 13,5 Alt Nesine'de yok ve haber doğrulanmadı."
+    ],
+    "sef": [
+     5.5,
+     "Hull–Leeds altı rahat paylı, Swansea ayağında korner kaydı tek maçtan ibaret."
+    ]
+   },
+   "3414401": {
+    "risk": [
+     1.5,
+     "En düşük döndürme (100 birimde yaklaşık 63), iki ayakta da model yok ve korner geçmişi birer maç."
+    ],
+    "analizci": [
+     4.5,
+     "İki ayakta da korner geçmişi ve model yok; Bristol-Stoke'un kendi korner ortalaması çizgiye yakın."
+    ],
+    "arastirmaci": [
+     4,
+     "Eksik listeler orta düzeyde, haber aranmadı, güven 53,3 ile pas düzeyinde."
+    ],
+    "sef": [
+     4,
+     "İki ayakta da korner kaydı birer maç; dayanak neredeyse yalnızca piyasa."
+    ]
+   },
+   "3414408": {
+    "risk": [
+     4.5,
+     "İki ÇŞ ayağı güçlü (%85 ve %84), 100 birimde yaklaşık 81 birim döner; ama ikisi de Nesine'de yok, dış oran riski ekliyor."
+    ],
+    "analizci": [
+     6.5,
+     "Günün en güvenli ikilisi (%85 ve %84), görüşler uyumlu; yine de 1,14 oran riski tam karşılamıyor."
+    ],
+    "arastirmaci": [
+     3,
+     "W. Bromwich'te 8 eksik ve etkisi belirsiz, ÇŞ 1-X dış oran, haber yok."
+    ],
+    "sef": [
+     6.5,
+     "İki ev sahibi de evinde uzun süredir yenilmiyor; iki maçlık kuponların en sağlamı, ama oranı düşük ve Nesine'de yok."
+    ]
+   },
+   "3414399": {
+    "risk": [
+     3.0,
+     "100 birimde yaklaşık 76 birim döner; 3414399 ayağı dış oran, 3414409'da piyasa ile model arasında 12 puan fark var."
+    ],
+    "analizci": [
+     5,
+     "Norwich ayağı formla destekli, Watford-Wolves'ta piyasa ile model 12 puan ayrışıyor."
+    ],
+    "arastirmaci": [
+     4,
+     "Charlton'da 7 eksik ve Norwich tarafına kayıyor, ama ÇŞ dış oran ve haber aranmadı."
+    ],
+    "sef": [
+     5,
+     "Norwich ayağı düzgün, Watford–Wolves'ta model piyasadan 12 puan geride."
+    ]
+   },
+   "3414405": {
+    "risk": [
+     5.5,
+     "Piyasa, model ve geçmiş aynı yerde, dış oran yok ve 100 birimde yaklaşık 84 birimle en yüksek döndürme; yine de oran başa baş için yetmiyor."
+    ],
+    "analizci": [
+     5.5,
+     "Üç görüş %76'da birleşiyor, fakat 1,10 oran için başa baş %90,9 ve beraberlik riski var."
+    ],
+    "arastirmaci": [
+     5,
+     "Cardiff'ta 2 savunmacı eksik, haber aranmadı, ÇŞ 1-2 dış oran."
+    ],
+    "sef": [
+     6.5,
+     "Tek maç, üç görüş aynı yerde ve Nesine'de oynanabiliyor; tek düşmanı beraberlik."
+    ]
+   },
+   "g3409915": {
+    "risk": [
+     1.0,
+     "Oran 8,04 ile güven %5,6 ayrışıyor; 100 birimde yaklaşık 45 birim döner, merdivene uygun değil."
     ],
     "analizci": [
      3,
-     "Seçim güvenleri %43, %38 ve %37; hikâyesi olan bir üçlü, fakat 8,24 oran yaklaşık %6'lık ihtimali karşılamıyor."
+     "Korner ayağının beklentisi çizginin altında ve 8,04 oran %5,6 ihtimali karşılamıyor."
+    ],
+    "arastirmaci": [
+     2,
+     "Üç maçta da hücumcu ve kaleci verisi bulunamadı, Everton–City ve Wrexham için haber yok, oran 8,04 ile tutma olasılığı çok düşük."
     ],
     "sef": [
-     2,
-     "Üçlünün tutması yaklaşık %6, başa baş için %12,1 gerekiyor; sürpriz olsun diye var, oranı riskini karşılamıyor."
+     3,
+     "Üç ayak da yarının altında; korner ayağını sayılar değil, oran kuralı tutuyor."
     ]
    }
   }
  },
  "maclar": {
-  "3409916": {
-   "m": "Gil Vicente – Arouca",
-   "l": "Portekiz Premier Lig",
-   "t": "21:45",
-   "p": "Korner 6,5 Üst",
-   "o": "1,06",
+  "3414425": {
+   "m": "Everton – Man. City",
+   "l": "İngiltere Premier Lig",
+   "t": "23:15",
+   "p": "1,5 Üst",
+   "o": "1,16",
+   "pr": 78
+  },
+  "3414426": {
+   "m": "Tottenham – Brighton",
+   "l": "İngiltere Premier Lig",
+   "t": "22:30",
+   "p": "1,5 Üst",
+   "o": "1,09",
    "pr": 75
   },
-  "3409911": {
-   "m": "Maritimo – Braga",
-   "l": "Portekiz Premier Lig",
-   "t": "21:00",
-   "p": "Korner 6,5 Üst",
+  "3414404": {
+   "m": "Burnley – Lincoln City",
+   "l": "İngiltere Championship",
+   "t": "22:45",
+   "p": "1,5 Üst",
+   "o": "1,12",
+   "pr": 74
+  },
+  "3414407": {
+   "m": "Derby County – Sheffield Utd",
+   "l": "İngiltere Championship",
+   "t": "22:45",
+   "p": "1,5 Üst",
+   "o": "1,15",
+   "pr": 72
+  },
+  "3414427": {
+   "m": "Hull City – Leeds Utd",
+   "l": "İngiltere Premier Lig",
+   "t": "22:30",
+   "p": "Korner 13,5 Alt",
+   "o": "1,08",
+   "pr": 82
+  },
+  "3414398": {
+   "m": "Swansea City – QPR",
+   "l": "İngiltere Championship",
+   "t": "22:45",
+   "p": "Korner 7,5 Üst",
+   "o": "1,07",
+   "pr": 74
+  },
+  "3414401": {
+   "m": "Bristol City – Stoke City",
+   "l": "İngiltere Championship",
+   "t": "22:45",
+   "p": "Korner 7,5 Üst",
+   "o": "1,07",
+   "pr": 74
+  },
+  "3414400": {
+   "m": "Southampton – West Ham",
+   "l": "İngiltere Championship",
+   "t": "23:15",
+   "p": "Korner 8,5 Üst",
    "o": "1,11",
    "pr": 72
   },
-  "g3409916": {
-   "m": "Gil Vicente – Arouca",
-   "l": "Portekiz Premier Lig",
-   "t": "21:45",
-   "p": "İsabetli şut: Nais Djouahra 1+",
-   "o": "1,92",
-   "pr": 44
+  "3414408": {
+   "m": "W. Bromwich – Preston",
+   "l": "İngiltere Championship",
+   "t": "22:45",
+   "p": "ÇŞ 1-X",
+   "o": "1,07",
+   "pr": 85
   },
-  "g3409911": {
-   "m": "Maritimo – Braga",
-   "l": "Portekiz Premier Lig",
-   "t": "21:00",
-   "p": "MS 1",
-   "o": "4,25",
-   "pr": 19
+  "3414406": {
+   "m": "Middlesbrough – Bolton",
+   "l": "İngiltere Championship",
+   "t": "22:45",
+   "p": "ÇŞ 1-X",
+   "o": "1,07",
+   "pr": 84
   },
-  "g3409910": {
-   "m": "Porto – N. Madeira",
+  "3414399": {
+   "m": "Norwich City – Charlton",
+   "l": "İngiltere Championship",
+   "t": "22:45",
+   "p": "ÇŞ 1-X",
+   "o": "1,11",
+   "pr": 81
+  },
+  "3414409": {
+   "m": "Watford – Wolverhampton",
+   "l": "İngiltere Championship",
+   "t": "22:45",
+   "p": "ÇŞ X-2",
+   "o": "1,12",
+   "pr": 76
+  },
+  "3414405": {
+   "m": "Birmingham – Cardiff City",
+   "l": "İngiltere Championship",
+   "t": "23:00",
+   "p": "ÇŞ 1-2",
+   "o": "1,10",
+   "pr": 76
+  },
+  "3414585": {
+   "m": "Boston – Cleveland",
+   "l": "NBA",
+   "t": "04:00",
+   "p": "MS 1 (Boston kazanır)",
+   "o": "1,24",
+   "pr": 73
+  },
+  "g3409915": {
+   "m": "Benfica – Sporting CP",
    "l": "Portekiz Premier Lig",
    "t": "23:45",
-   "p": "Dep 0,5 Üst",
-   "o": "2,06",
+   "p": "3,5 Üst",
+   "o": "2,01",
+   "pr": 38
+  },
+  "g3414425": {
+   "m": "Everton – Man. City",
+   "l": "İngiltere Premier Lig",
+   "t": "23:15",
+   "p": "İY 1,5 Üst",
+   "o": "2,02",
+   "pr": 38
+  },
+  "g3414403": {
+   "m": "Wrexham – Blackburn R.",
+   "l": "İngiltere Championship",
+   "t": "21:00",
+   "p": "Korner 10,5 Üst",
+   "o": "1,98",
    "pr": 39
   },
-  "3409910": {
-   "m": "Porto – N. Madeira",
+  "3414403": {
+   "m": "Wrexham – Blackburn R.",
+   "l": "İngiltere Championship",
+   "t": "21:00",
+   "p": "ÇŞ 1-2",
+   "o": "1,13",
+   "pr": 72
+  },
+  "3409917": {
+   "m": "Casa Pia – Famalicao",
+   "l": "Portekiz Premier Lig",
+   "t": "21:45",
+   "p": "ÇŞ 1-2",
+   "o": "1,17",
+   "pr": 71
+  },
+  "3409915": {
+   "m": "Benfica – Sporting CP",
    "l": "Portekiz Premier Lig",
    "t": "23:45",
-   "p": "MS 1",
+   "p": "ÇŞ 1-2",
    "o": "1,08",
-   "pr": 83
+   "pr": 76
+  },
+  "3414402": {
+   "m": "Millwall – Portsmouth",
+   "l": "İngiltere Championship",
+   "t": "22:45",
+   "p": "ÇŞ 1-X",
+   "o": "1,12",
+   "pr": 73
+  },
+  "g3414405": {
+   "m": "Birmingham – Cardiff City",
+   "l": "İngiltere Championship",
+   "t": "23:00",
+   "p": "İY 1,5 Üst",
+   "o": "1,76",
+   "pr": 43
+  },
+  "g3414406": {
+   "m": "Middlesbrough – Bolton",
+   "l": "İngiltere Championship",
+   "t": "22:45",
+   "p": "İY 1,5 Üst",
+   "o": "1,81",
+   "pr": 41
+  },
+  "g3414402": {
+   "m": "Millwall – Portsmouth",
+   "l": "İngiltere Championship",
+   "t": "22:45",
+   "p": "Korner 10,5 Üst",
+   "o": "1,61",
+   "pr": 49
+  },
+  "g3414400": {
+   "m": "Southampton – West Ham",
+   "l": "İngiltere Championship",
+   "t": "23:15",
+   "p": "3,5 Üst",
+   "o": "2,11",
+   "pr": 37
+  },
+  "g3414409": {
+   "m": "Watford – Wolverhampton",
+   "l": "İngiltere Championship",
+   "t": "22:45",
+   "p": "Korner 10,5 Üst",
+   "o": "1,68",
+   "pr": 46
   }
  }
 }
