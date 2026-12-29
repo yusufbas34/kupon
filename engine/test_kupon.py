@@ -201,6 +201,12 @@ _bm = [{"id": "z", "commence_time": "2026-12-29T19:45:00Z", "home_team": "Norwic
 _bs = lambda c, kalan=300, bol="uk": lambda s, y="", e="": (_bm if not y else _bq(c) if "regions=" + bol in e else {"bookmakers": []}, kalan, 100)
 _b1, _b2, _b3, _b4 = _bi(), _bi(), _bi(), _bi(x=1.5); esit([HF.bos_doldur(_b1, _bt, _bs(8.5)), HF.bos_doldur(_b2, _bt, _bs(9.5)), HF.bos_doldur(_b3, _bt, _bs(8.5, 5)), HF.bos_doldur(_b4, _bt, _bs(8.5))], [1, 0, 0, 0], "haftalık boş oran: bulur; başka çizgiyi yazmaz; hak azsa sormaz; oranı olana dokunmaz")
 esit([_b1["kupon"][0]["mac"][0]["x"], _b2["kupon"][0]["mac"][0].get("x"), _b2["kupon"][0]["mac"][0]["xs"], _b4["kupon"][0]["mac"][0]["x"]], [1.25, None, 1, 1.5], "haftalık boş oran değerleri")
+import bosluk as BO
+_bo = lambda n, p, c=None, **k: dict(name=n, price=p, point=c) | k
+esit([BO.oku([_bo("H", 2), _bo("Draw", 4), _bo("A", 4)], ("cs", 0, "1-X"), "H", "A"), BO.oku([_bo("H", 1.9, -1.5), _bo("A", 1.8, 1.5)], ("hnd", -1.5, "2"), "H", "A"), BO.oku([_bo("Over", 1.4, 1.5, description="H"), _bo("Over", 2, 1.5, description="A")], ("dep", 1.5, "Üst"), "H", "A"), BO.oku([_bo("Yes", 1.7), _bo("No", 2)], ("kg", 0, "Var"), "H", "A")], [1.333, 1.8, 2, 1.7], "boş oran pazarları")
+esit([BO.bsd_oran({"over_35_goals": 2.1, "home_win": 2, "draw": 4, "btts_no": 1.9}, p) for p in ("3,5 Üst", "ÇŞ 1-X", "KG Yok", "Korner 7,5 Üst", "MS 2")], [2.1, 1.333, 1.9, None, None], "boş oran BSD")
+_be = [dict(C=7, HN="Norwich City", AN="Charlton Athletic", _l="İngiltere Championship", _t=dt.datetime(2026, 12, 29, 22, 45, tzinfo=K.TSI))]; _bd = {}
+BO.doldur([dict(code=7, p="Korner 8,5 Üst"), dict(code=7, p="Korner 8,5 Üst"), dict(code=8, p="1,5 Üst")], _bd, _be, _bt, lambda *a: None, _bs(8.5, 5)); esit(_bd, {"7|Korner 8,5 Üst": {"x": 1.25}}, "boş oran günlük: hak az olsa da günlük kupon sorulur")
 _oe = lambda o: {"MA": [{"MST": 101, "SOV": 1.5, "OCA": [{"N": 1, "O": 6}, {"N": 2, "O": o}]}]}
 esit([HF.oran_bul(_oe(1.08), "1,5 Üst"), HF.oran_bul(_oe(1), "1,5 Üst"), HF.oran_bul(_oe(1.08), "Korner 8,5 Üst")], [1.08, 1, None], "haftalık oran: 1,00 kapalı, pazar yoksa bekliyor")
 esit([c["hepsi"]["res"] for c in _h["kupon"]], ["won", "lost", "lost"], "haftalık kupon durumu")

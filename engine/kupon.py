@@ -826,6 +826,16 @@ def sabah():
     if ESKI: M += [m for m in ESKI.get("maclar", []) if m["c"] not in {q["c"] for q in M}]      # başlamış maçlar istatistikten düşmesin
     d = dict(date=str(gun), puan=puan, disOran={k: [tr(v) if v else None for v in z] for k, z in yay.items() if any(z)}, oddsAt=damga(t) + " (Nesine)", note=note, coupons=C, basket=bk, yedek=yedek, maclar=sorted(M, key=lambda m: m["t"]),
              tarama=dict(futbol=len(fut), bulten=tum, basket=sum(e["GT"] == 2 for e in ev), gecmis=sum(bool(GM.get(str(e["C"]))) for e in fut), model=sum(bool(v) for v in X.values()), dis={ad: sum(ad in v for v in DG.values()) for ad, _ in dis.KAYNAK.values()}, aday=len({i["code"] for L in its.values() for i in L}), elenen=elenen))
+    try:      # dış oranı boş kalan seçimler: kupon yayındaysa yayındakiler, değilse taslak
+        import bosluk; YC = oku(os.path.join(VERI, f"{gun}.json"), {}).get("coupons", []); BY = os.path.join(AUTO, "bosluk.json"); BD = oku(BY, {}); BD = BD if BD.get("gun") == str(gun) else {"gun": str(gun), "oran": {}}
+        TC = [i for c in (ESKI if donuk else d).get("coupons", []) + (ESKI if donuk else d).get("basket", []) for i in c["items"]]; HI = [i for c in YC for i in c["items"]] or TC
+        bosluk.doldur([i for i in HI if i.get("code") and not i.get("xo") and not (d["disOran"].get(f"{i['code']}|{i['p']}") or [None])[0]], BD["oran"], ev, t, cek); yaz(BY, BD)
+        for k, r in BD["oran"].items():
+            if r.get("x"):
+                for i in TC:
+                    if f"{i.get('code')}|{i['p']}" == k and not i.get("xo"): i["xo"] = tr(r["x"])
+                if YC and not (d["disOran"].get(k) or [None])[0]: d["disOran"][k] = [tr(r["x"]), (d["disOran"].get(k) or [None, None])[1]]
+    except (OSError, KeyError, TypeError, ValueError, AttributeError) as h: print("boş dış oran:", type(h).__name__, h)
     if donuk: d.update({k: ESKI[k] for k in ("oddsAt", "note", "coupons", "basket", "yedek", "tarama") if k in ESKI}); print("Bugünün taslağı Analizci'ye verildi: yeni kupon üretilmedi, yalnızca veriler yenilendi.")
     yaz(os.path.join(AUTO, f"{gun}.json"), d); oran_izle(ev, gun); karne()
     eksik_olc(t)
