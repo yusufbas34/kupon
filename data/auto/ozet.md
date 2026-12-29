@@ -8,7 +8,7 @@ En güvenilir kupon %76,0; art arda 5 basamak ≈ %25,4. Ek hata kontrolü: Maç
 3414425 | 23:15 Everton – Man. City | İngiltere Premier Lig | 1,5 Üst 1,16 | piyasa 80.0 model 77.7 geçmiş 80.2 · Football Analytics 75.0 · Avrupa piyasası 80.0 → %78 (başa baş %86,2) | alt: - | ⚠ Nesine'de yok, dış oran, hata analisti: ek kontrolü geçmedi (beklenen toplam gol hem modelde hem bizim veride en az 2,9 olmalı)
   birleşik: gol 3,0 (1,5Ü %80, 2,5Ü %58, 3,5Ü %35) | korner 10,4 (7,5Ü %79, 8,5Ü %69, 9,5Ü %58, 10,5Ü %46)
   eksik (BSD): Everton: Christian Nørgaard (sakat), Jack Grealish (sakat); Man. City: Mateo Kovačić (sakat)
-  oran hareketi: 3,5 Üst 2,25→2,14, Korner 12,5 Üst 2,80→2,68, İY 0,5 Alt 3,16→3,29, Korner 8,5 Alt 2,56→2,67
+  oran hareketi: 3,5 Üst 2,25→2,12, Korner 12,5 Üst 2,80→2,68, Dep 1,5 Üst 1,41→1,35, Korner 8,5 Alt 2,56→2,67
 3414426 | 22:30 Tottenham – Brighton | İngiltere Premier Lig | 1,5 Üst 1,09 | piyasa 76.3 model 75.9 geçmiş 75.1 · Avrupa piyasası 74.8 → %75 (başa baş %91,7) | alt: - | ⚠ hata analisti: ek kontrolü geçmedi (beklenen toplam gol hem modelde hem bizim veride en az 2,9 olmalı)
   birleşik: gol 2,7 (1,5Ü %75, 2,5Ü %51, 3,5Ü %29) | korner 10,3 (7,5Ü %78, 8,5Ü %67, 9,5Ü %56, 10,5Ü %45) | sari 4,1 (3,5Ü %59, 4,5Ü %39)
   eksik (BSD): Tottenham: Mykhailo Mudryk (sakat), Richarlison (sakat), Sávio (sakat), Tosin Adarabioyo (sakat), Wilson Odobert (sakat), Xavi Simons (sakat); Brighton: Kaoru Mitoma (sakat), Lewis Dunk (sakat), Malick Yalcouyé (sakat), Stefanos Tzimas (sakat)
@@ -26,7 +26,7 @@ En güvenilir kupon %76,0; art arda 5 basamak ≈ %25,4. Ek hata kontrolü: Maç
 3414427 | 22:30 Hull City – Leeds Utd | İngiltere Premier Lig | Korner 13,5 Alt 1,08 | piyasa 83.5 model - geçmiş 87.1 bizim veri 88.3 · Avrupa piyasası 83.5 → %82 (başa baş %92,6) | alt: Korner 6,5 Üst 1,10 (Nesine yok) (%81); Korner 12,5 Alt 1,18 (Nesine yok) (%75); Korner 7,5 Üst 1,10 (%72) | ⚠ Nesine'de yok, dış oran
   birleşik: gol 2,7 (1,5Ü %75, 2,5Ü %50, 3,5Ü %28) | korner 9,6 (7,5Ü %72, 8,5Ü %61, 9,5Ü %49, 10,5Ü %37) | sari 4,2 (3,5Ü %60, 4,5Ü %40)
   eksik (BSD): Hull City: Brooke Norton-Cuffy (cezalı), Eliot Matazo (sakat), Elliot Stroud (sakat), Hidemasa Morita (sakat), Lewie Coyle (sakat), Lucas Gourna-Douath (cezalı), Matt Targett (sakat), Oliver McBurnie (sakat); Leeds Utd: Anton Stach (sakat), Brenden Aaronson (sakat), Gabriel Gudmundsson (sakat), Mateo Joseph (sakat)
-  oran hareketi: MS 2 1,62→1,55, ÇŞ 1-X 1,68→1,76, Ev 1,5 Üst 3,40→3,58, MS 1 3,85→4,12
+  oran hareketi: Ev 1,5 Üst 3,40→3,54, ÇŞ 1-X 1,68→1,75, Dep 0,5 Alt 3,82→4,00, MS 1 3,85→4,08
 3414398 | 22:45 Swansea City – QPR | İngiltere Championship | Korner 7,5 Üst 1,07 | piyasa 75.5 model - geçmiş 77.0 → %74 (başa baş %93,5) | alt: - | ⚠ güven %75 altında, model yok
   birleşik: gol 2,5 (1,5Ü %72, 2,5Ü %47, 3,5Ü %25) | korner 10,2 (7,5Ü %77, 8,5Ü %66, 9,5Ü %55, 10,5Ü %44)
   eksik (BSD): Swansea City: Adam Idah (sakat), Gonçalo Franco (sakat), Jay Fulton (sakat), Marko Stamenić (sakat), Moussa Kounfolo Yeo (sakat), Tiago Parente (sakat); QPR: Alfie Lloyd (sakat), Amadou Salif Mbengue (sakat), Dennis Cirkin (sakat), Jake Clarke-Salter (sakat), Jimmy Dunne (sakat), Kwame Poku (sakat)
@@ -73,11 +73,11 @@ En güvenilir kupon %76,0; art arda 5 basamak ≈ %25,4. Ek hata kontrolü: Maç
 g3409915 | 23:45 Benfica – Sporting CP | Portekiz Premier Lig | 3,5 Üst 2,01 | piyasa 41.4 model 37.8 geçmiş 33.5 · Football Analytics 40.5 → %38 (başa baş %49,8) | alt: İY 1,5 Üst 1,93 (%41); Korner 10,5 Üst 2,02 (%35); İY Korner 4,5 Üst 1,67 (%45); Korner 9,5 Üst 1,60 (%46)
   birleşik: gol 2,9 (1,5Ü %79, 2,5Ü %56, 3,5Ü %34) | korner 9,1 (7,5Ü %67, 8,5Ü %55, 9,5Ü %43, 10,5Ü %32)
   eksik (BSD): Benfica: Jhon Durán (sakat), Leandro Barreiro (sakat); Sporting CP: bildirilen eksik yok
-  oran hareketi: 2,5 Alt 2,20→2,05, Ev 1,5 Alt 2,10→1,97, MS X 3,70→3,49, İY 0,5 Alt 3,39→3,20
+  oran hareketi: 2,5 Alt 2,20→2,06, Ev 1,5 Alt 2,10→1,97, MS X 3,70→3,49, İY 0,5 Alt 3,39→3,21
 g3414425 | 23:15 Everton – Man. City | İngiltere Premier Lig | İY 1,5 Üst 2,02 | piyasa 41.1 model 36.6 geçmiş 39.2 · Football Analytics 34.1 · Avrupa piyasası 41.0 → %38 (başa baş %49,5) | alt: 3,5 Üst 2,16 (%34); Korner 10,5 Üst 1,65 (%47)
   birleşik: gol 3,0 (1,5Ü %80, 2,5Ü %58, 3,5Ü %35) | korner 10,4 (7,5Ü %79, 8,5Ü %69, 9,5Ü %58, 10,5Ü %46)
   eksik (BSD): Everton: Christian Nørgaard (sakat), Jack Grealish (sakat); Man. City: Mateo Kovačić (sakat)
-  oran hareketi: 3,5 Üst 2,25→2,14, Korner 12,5 Üst 2,80→2,68, İY 0,5 Alt 3,16→3,29, Korner 8,5 Alt 2,56→2,67
+  oran hareketi: 3,5 Üst 2,25→2,12, Korner 12,5 Üst 2,80→2,68, Dep 1,5 Üst 1,41→1,35, Korner 8,5 Alt 2,56→2,67
 g3414403 | 21:00 Wrexham – Blackburn R. | İngiltere Championship | Korner 10,5 Üst 1,98 | piyasa 40.7 model - geçmiş 43.5 → %39 (başa baş %50,5) | alt: İY Korner 4,5 Üst 1,65 (%48); Korner 9,5 Üst 1,58 (%50); İY 1,5 Üst 2,62 (%29); 2,5 Üst 1,80 (%42); KG Var 1,72 (%47)
   birleşik: gol 2,6 (1,5Ü %73, 2,5Ü %48, 3,5Ü %26) | korner 10,2 (7,5Ü %77, 8,5Ü %66, 9,5Ü %55, 10,5Ü %43)
   eksik (BSD): Wrexham: Callum O'Hare (sakat), Josh Windass (sakat), Oliver Rathbone (sakat), Sam Smith (sakat), Zak Vyner (sakat); Blackburn R.: Adam Forshaw (sakat), Balázs Tóth (sakat), Mathias Jørgensen (sakat), Ryan Alebiosu (sakat), Scott Wharton (sakat), Todd Cantwell (cezalı)
@@ -97,7 +97,7 @@ g3414403 | 21:00 Wrexham – Blackburn R. | İngiltere Championship | Korner 10,
 3409915 | 23:45 Benfica – Sporting CP | Portekiz Premier Lig | ÇŞ 1-2 1,08 | piyasa 77.4 model 75.9 geçmiş 79.1 · Football Analytics 77.5 → %76 (başa baş %92,6) | alt: -
   birleşik: gol 2,9 (1,5Ü %79, 2,5Ü %56, 3,5Ü %34) | korner 9,1 (7,5Ü %67, 8,5Ü %55, 9,5Ü %43, 10,5Ü %32)
   eksik (BSD): Benfica: Jhon Durán (sakat), Leandro Barreiro (sakat); Sporting CP: bildirilen eksik yok
-  oran hareketi: 2,5 Alt 2,20→2,05, Ev 1,5 Alt 2,10→1,97, MS X 3,70→3,49, İY 0,5 Alt 3,39→3,20
+  oran hareketi: 2,5 Alt 2,20→2,06, Ev 1,5 Alt 2,10→1,97, MS X 3,70→3,49, İY 0,5 Alt 3,39→3,21
 3414402 | 22:45 Millwall – Portsmouth | İngiltere Championship | ÇŞ 1-X 1,12 | piyasa 74.3 model 74.0 geçmiş 72.3 · Football Analytics 72.9 · Avrupa piyasası 74.2 → %73 (başa baş %89,3) | alt: ÇŞ 1-2 1,17 (%71) | ⚠ güven %75 altında
   birleşik: gol 2,5 (1,5Ü %70, 2,5Ü %44, 3,5Ü %23) | korner 10,7 (7,5Ü %81, 8,5Ü %72, 9,5Ü %61, 10,5Ü %50)
   eksik (BSD): Millwall: Caleb Taylor (sakat), Daniel Kelly (sakat), Filip Marschall (sakat), Josh Coburn (sakat), Zak Sturge (sakat); Portsmouth: Colby Bishop (sakat), Conor Shaughnessy (sakat), Jayden Meghoma (sakat), Josh Murphy (sakat), Keshi Anderson (sakat), Luke Brooke-Smith (sakat), Marko Milovanović (sakat), Nicolas Schmid (sakat)
