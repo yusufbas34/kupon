@@ -3,11 +3,11 @@
   "bas": "2026-12-25",
   "son": "2026-12-30",
   "kupon": {
-   "n": 20,
+   "n": 22,
    "tutan": 13,
-   "beklenen": 12.5,
+   "beklenen": 13.6,
    "donus": 15.09,
-   "bekleyen": 2
+   "bekleyen": 0
   },
   "tur": {
    "Sürpriz": {
@@ -32,18 +32,18 @@
     "bekleyen": 0
    },
    "1,5 Üst": {
-    "n": 4,
+    "n": 5,
     "tutan": 1,
-    "beklenen": 2.3,
+    "beklenen": 2.9,
     "donus": 1.16,
-    "bekleyen": 1
+    "bekleyen": 0
    },
    "Korner": {
-    "n": 5,
+    "n": 6,
     "tutan": 5,
-    "beklenen": 3.0,
+    "beklenen": 3.6,
     "donus": 6.09,
-    "bekleyen": 1
+    "bekleyen": 0
    },
    "Maç Sonucu": {
     "n": 5,
@@ -61,20 +61,20 @@
    }
   },
   "secim": {
-   "n": 37,
+   "n": 39,
    "tutan": 30,
-   "beklenen": 28.2
+   "beklenen": 29.7
   },
   "neden": {
    "sans": 1,
    "okuma": 3,
-   "belirsiz": 3
+   "belirsiz": 5
   },
   "satir": [
-   "20 kuponun 13 tanesi tuttu, beklenen 12,5: beklendiği kadar. Sayı az, hüküm vermek için erken.",
-   "Hepsi eşit oynansaydı 100 birimin 75 birimi dönerdi.",
-   "En iyi giden: Korner (5/5).",
-   "En çok zorlanan: 1,5 Üst (1/4)."
+   "22 kuponun 13 tanesi tuttu, beklenen 13,6: beklendiği kadar. Sayı az, hüküm vermek için erken.",
+   "Hepsi eşit oynansaydı 100 birimin 69 birimi dönerdi.",
+   "En iyi giden: Korner (5/6).",
+   "En çok zorlanan: 1,5 Üst (1/5)."
   ],
   "yorum": null,
   "duzeltme": [
@@ -145,11 +145,11 @@
    "bas": "2026-12-28",
    "son": "2027-01-03",
    "kupon": {
-    "n": 8,
+    "n": 10,
     "tutan": 6,
-    "beklenen": 5.3,
+    "beklenen": 6.4,
     "donus": 6.81,
-    "bekleyen": 2
+    "bekleyen": 0
    },
    "tur": {
     "Sürpriz": {
@@ -174,18 +174,18 @@
      "bekleyen": 0
     },
     "1,5 Üst": {
-     "n": 1,
+     "n": 2,
      "tutan": 0,
-     "beklenen": 0.5,
+     "beklenen": 1.1,
      "donus": 0.0,
-     "bekleyen": 1
+     "bekleyen": 0
     },
     "Korner": {
-     "n": 2,
+     "n": 3,
      "tutan": 2,
-     "beklenen": 1.1,
+     "beklenen": 1.7,
      "donus": 2.34,
-     "bekleyen": 1
+     "bekleyen": 0
     },
     "Maç Sonucu": {
      "n": 2,
@@ -196,18 +196,18 @@
     }
    },
    "secim": {
-    "n": 15,
+    "n": 17,
     "tutan": 13,
-    "beklenen": 11.5
+    "beklenen": 13.0
    },
    "neden": {
-    "belirsiz": 2
+    "belirsiz": 4
    },
    "satir": [
-    "8 kuponun 6 tanesi tuttu, beklenen 5,3: beklendiği kadar. Sayı az, hüküm vermek için erken.",
-    "Hepsi eşit oynansaydı 100 birimin 85 birimi dönerdi.",
-    "En iyi giden: Korner (2/2).",
-    "En çok zorlanan: Maç Sonucu (1/2)."
+    "10 kuponun 6 tanesi tuttu, beklenen 6,4: beklendiği kadar. Sayı az, hüküm vermek için erken.",
+    "Hepsi eşit oynansaydı 100 birimin 68 birimi dönerdi.",
+    "En iyi giden: Günün Tek Maçı (2/2).",
+    "En çok zorlanan: 1,5 Üst (0/2)."
    ],
    "yorum": null,
    "duzeltme": [

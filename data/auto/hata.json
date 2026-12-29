@@ -1,5 +1,5 @@
 {
- "zaman": "2026-12-30T01:01+03:00",
+ "zaman": "2026-12-30T01:11+03:00",
  "esik": {
   "n": 20,
   "z": -2,
@@ -9,14 +9,14 @@
  },
  "tur": {
   "gol": {
-   "n": 9,
+   "n": 10,
    "tutan": 6,
-   "beklenen": 6.8,
+   "beklenen": 7.6,
    "cesit": {
     "Maçta 1,5 Üst": {
-     "n": 9,
+     "n": 10,
      "tutan": 6,
-     "beklenen": 6.8,
+     "beklenen": 7.6,
      "okuma": 2,
      "ders": "beklenen toplam gol hem modelde hem bizim veride en az 2,9 olmalı"
     },
@@ -30,19 +30,19 @@
    },
    "neden": {
     "okuma": 2,
-    "belirsiz": 1
+    "belirsiz": 2
    },
    "ad": "1,5 Üst"
   },
   "korner": {
-   "n": 11,
+   "n": 12,
    "tutan": 11,
-   "beklenen": 8.5,
+   "beklenen": 9.2,
    "cesit": {
     "Korner Üst": {
-     "n": 7,
+     "n": 8,
      "tutan": 7,
-     "beklenen": 5.3,
+     "beklenen": 6.0,
      "okuma": 0,
      "ders": null
     },
@@ -54,7 +54,9 @@
      "ders": null
     }
    },
-   "neden": {},
+   "neden": {
+    "belirsiz": 1
+   },
    "ad": "Korner"
   },
   "sonuc": {
@@ -176,11 +178,11 @@
    "ad": "Oran 1,07 ve altı"
   },
   "dn": {
-   "n": 12,
+   "n": 13,
    "tutan": 11,
-   "beklenen": 9.7,
-   "son_n": 12,
-   "z": 0.97,
+   "beklenen": 10.4,
+   "son_n": 13,
+   "z": 0.39,
    "dinlenme": null,
    "suphe": false,
    "ad": "Nesine'nin oran vermediği seçim"
@@ -207,7 +209,7 @@
   ]
  ],
  "kapanis": {
-  "n": 29,
+  "n": 30,
   "dustu": {
    "n": 9,
    "tutan": 4
@@ -217,18 +219,18 @@
    "tutan": 6
   },
   "cikti": {
-   "n": 11,
+   "n": 12,
    "tutan": 5
   },
-  "ort": -0.38,
+  "ort": -0.43,
   "tur": {
    "gol": [
     9,
     -0.29
    ],
    "korner": [
-    3,
-    1.26
+    4,
+    0.5
    ],
    "sonuc": [
     6,
@@ -245,7 +247,7 @@
   "sans": 7,
   "okuma": 10,
   "arada": 5,
-  "belirsiz": 26
+  "belirsiz": 28
  },
  "yatan": [
   {
@@ -302,6 +304,22 @@
    "kapanis": null
   },
   {
+   "tur": "korner",
+   "gun": "2026-12-29",
+   "kupon": "Korner Kuponu 2",
+   "kod": "3414400",
+   "m": "Southampton – West Ham",
+   "l": "İngiltere Championship",
+   "p": "Korner 8,5 Üst",
+   "o": "1,11",
+   "pr": 72,
+   "skor": "İY 0-0, MS 0-3, İY korner 1-0",
+   "karar": "belirsiz",
+   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "isaret": [],
+   "kapanis": 1.13
+  },
+  {
    "tur": "gol",
    "gun": "2026-12-29",
    "kupon": "1,5 Üst Kuponu 2",
@@ -316,6 +334,24 @@
    "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
    "isaret": [],
    "kapanis": 1.15
+  },
+  {
+   "tur": "gol",
+   "gun": "2026-12-29",
+   "kupon": "1,5 Üst Kuponu 1",
+   "kod": "3414425",
+   "m": "Everton – Man. City",
+   "l": "İngiltere Premier Lig",
+   "p": "1,5 Üst",
+   "o": "1,16",
+   "pr": 78,
+   "skor": "İY 0-0, MS 0-0",
+   "karar": "belirsiz",
+   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "isaret": [
+    "dn"
+   ],
+   "kapanis": null
   },
   {
    "tur": "genel",

@@ -848,6 +848,20 @@
    "pr": 76,
    "res": "won",
    "score": "İY 1-2, MS 3-4"
+  },
+  "3414425|1,5 Üst": {
+   "m": "Everton – Man. City",
+   "p": "1,5 Üst",
+   "pr": 78,
+   "res": "lost",
+   "score": "İY 0-0, MS 0-0"
+  },
+  "3414400|Korner 8,5 Üst": {
+   "m": "Southampton – West Ham",
+   "p": "Korner 8,5 Üst",
+   "pr": 72,
+   "res": "lost",
+   "score": "İY 0-0, MS 0-3, İY korner 1-0"
   }
  }
 }
