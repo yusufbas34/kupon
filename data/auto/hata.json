@@ -1,5 +1,5 @@
 {
- "zaman": "2026-12-30T00:26+03:00",
+ "zaman": "2026-12-30T00:38+03:00",
  "esik": {
   "n": 20,
   "z": -2,
@@ -57,9 +57,9 @@
    "ad": "Korner"
   },
   "sonuc": {
-   "n": 7,
-   "tutan": 5,
-   "beklenen": 5.4,
+   "n": 10,
+   "tutan": 8,
+   "beklenen": 7.8,
    "cesit": {
     "ÇŞ 1-2": {
      "n": 3,
@@ -69,9 +69,9 @@
      "ders": null
     },
     "ÇŞ 1-X ve X-2": {
-     "n": 3,
-     "tutan": 2,
-     "beklenen": 2.2,
+     "n": 6,
+     "tutan": 5,
+     "beklenen": 4.7,
      "okuma": 0,
      "ders": null
     },
@@ -124,11 +124,11 @@
  },
  "isaret": {
   "ayrisma": {
-   "n": 9,
-   "tutan": 6,
-   "beklenen": 7.0,
-   "son_n": 9,
-   "z": -0.81,
+   "n": 10,
+   "tutan": 7,
+   "beklenen": 7.8,
+   "son_n": 10,
+   "z": -0.59,
    "dinlenme": null,
    "suphe": false,
    "ad": "Kaynaklar anlaşamıyor (piyasa ile model, kornerde kendi verimiz de, arasında 8 puan ve üstü fark)"
@@ -164,21 +164,21 @@
    "ad": "Korner beklentisi çizgiye 1 kornerden yakın"
   },
   "oran": {
-   "n": 17,
-   "tutan": 15,
-   "beklenen": 12.7,
-   "son_n": 17,
-   "z": 1.28,
+   "n": 18,
+   "tutan": 16,
+   "beklenen": 13.5,
+   "son_n": 18,
+   "z": 1.35,
    "dinlenme": null,
    "suphe": false,
    "ad": "Oran 1,07 ve altı"
   },
   "dn": {
-   "n": 8,
-   "tutan": 8,
-   "beklenen": 6.4,
-   "son_n": 8,
-   "z": 1.41,
+   "n": 11,
+   "tutan": 11,
+   "beklenen": 8.8,
+   "son_n": 11,
+   "z": 1.65,
    "dinlenme": null,
    "suphe": false,
    "ad": "Nesine'nin oran vermediği seçim"
