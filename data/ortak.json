@@ -30,5 +30,32 @@
     "1,5 Üst Kuponu 1"
    ]
   }
+ },
+ "2026-12-29": {
+  "kupon": "d29t1",
+  "ad": "Günün Tek Maçı",
+  "zaman": "2026-12-29T06:33+03:00",
+  "oy": {
+   "sef": [
+    "0",
+    "Tek maç, tutma ihtimali en yüksek (%76) ve Nesine'de oynanabiliyor. 1,10 oran riski karşılamıyor, o yüzden çekinceyle.",
+    "Günün Tek Maçı"
+   ],
+   "analizci": [
+    "-",
+    "En dengeli aday, %71,4. 1,14 oran riski karşılamıyor; iki ayak da dış oran ve Boro ayağında Bolton'ın formu çekincem.",
+    "Maç Sonucu Kuponu 1"
+   ],
+   "risk": [
+    "0",
+    "Üç aday içinde en yüksek tutma ihtimali (%76) ve en yüksek döndürme (100 birimde yaklaşık 84). Yalnızca ille oynanacaksa en az kötü seçenek, desteklemiyorum.",
+    "Günün Tek Maçı"
+   ],
+   "danisman": [
+    "p",
+    "Ben olsam bu kuponu geçerdim. Ev sahipleri favori, ama 1,14 oran yaklaşık her üç dört denemede bir yatacak kupona az. Merdivende tek yatış baştan başlatır; düşük oran burada güvenli demek değil.",
+    "Maç Sonucu Kuponu 1"
+   ]
+  }
  }
 }
