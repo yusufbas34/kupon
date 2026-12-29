@@ -64,7 +64,7 @@ def isle(yeni):
         K.sonuc(); K.karne()
         try: K.canli_isle()
         except Exception as x: print("canlı öneri:", x)
-        git("add", "data/auto/sonuc.json", "data/auto/karne.json", "data/auto/kaynaklar.json", "data/auto/devre.json", "data/auto/canli.json", "data/auto/kod.json")
+        git("add", "data/auto/sonuc.json", "data/auto/karne.json", "data/auto/hata.json", "data/auto/hafta.json", "data/auto/kaynaklar.json", "data/auto/devre.json", "data/auto/canli.json", "data/auto/kod.json")
         git("commit", "-qm", f"Maç sonucu {K.simdi():%Y-%m-%d %H.%M}")
         p = git("push", "-q", "origin", "HEAD:main")
         if p.returncode == 0: return True
