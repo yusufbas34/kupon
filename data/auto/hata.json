@@ -1,5 +1,5 @@
 {
- "zaman": "2026-12-29T22:56+03:00",
+ "zaman": "2026-12-29T23:14+03:00",
  "esik": {
   "n": 20,
   "z": -2,
@@ -277,8 +277,8 @@
  "sayim": {
   "sans": 7,
   "okuma": 10,
-  "arada": 4,
-  "belirsiz": 24
+  "arada": 5,
+  "belirsiz": 23
  },
  "yatan": [
   {
@@ -292,8 +292,8 @@
    "o": "1,98",
    "pr": 39,
    "skor": "İY 0-0, MS 0-1, İY korner 4-0",
-   "karar": "belirsiz",
-   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "karar": "arada",
+   "neden": "Maçta 9 korner oldu, çizgi 10,5. Korner beklentimiz tutmadı.",
    "isaret": [
     "korner"
    ],

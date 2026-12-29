@@ -93,7 +93,7 @@
        "res": "pending",
        "skor": null,
        "m": "Aberdeen – Motherwell",
-       "x": 1.18
+       "x": 1.21
       },
       {
        "id": 211226,
@@ -114,7 +114,7 @@
        "res": "pending",
        "skor": null,
        "m": "Dundee Utd – Celtic",
-       "x": 1.15
+       "x": 1.18
       },
       {
        "id": 211228,
@@ -135,7 +135,7 @@
        "res": "pending",
        "skor": null,
        "m": "Kilmarnock – Falkirk",
-       "x": 1.33
+       "x": 1.28
       },
       {
        "id": 211229,
@@ -156,7 +156,7 @@
        "res": "pending",
        "skor": null,
        "m": "Rangers – Dundee",
-       "x": 1.21
+       "x": 1.2
       },
       {
        "id": 211230,
@@ -177,7 +177,7 @@
        "res": "pending",
        "skor": null,
        "m": "St. Johnstone – Hearts",
-       "x": 1.2
+       "x": 1.21
       },
       {
        "id": 214267,
@@ -417,7 +417,7 @@
        3
       ],
       "dis": [
-       5.41,
+       5.48,
        8
       ],
       "tutan": 0,
@@ -433,7 +433,7 @@
        0
       ],
       "dis": [
-       1.8,
+       1.83,
        3
       ],
       "tutan": 0,
@@ -544,7 +544,7 @@
         88
        ],
        "sira": 19,
-       "o": 1.06,
+       "o": 1.05,
        "kod": 3418709,
        "res": "pending",
        "skor": null,
@@ -858,7 +858,7 @@
       "pr": 2.6,
       "ort": 83.3,
       "ic": [
-       1.06,
+       1.05,
        1
       ],
       "dis": [
@@ -994,7 +994,7 @@
        "res": "pending",
        "skor": null,
        "m": "Rangers – Dundee",
-       "x": 1.14
+       "x": 1.15
       },
       {
        "id": 211230,
@@ -1305,7 +1305,7 @@
        3
       ],
       "dis": [
-       33.14,
+       33.43,
        18
       ],
       "tutan": 0,
@@ -1332,5 +1332,5 @@
    ]
   }
  ],
- "zaman": "2026-12-29T15:08+03:00"
+ "zaman": "2026-12-29T23:14+03:00"
 }
