@@ -196,7 +196,9 @@
        "o": null,
        "kod": null,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "xs": 1,
+       "xg": "2026-12-29"
       },
       {
        "id": 214263,
@@ -215,7 +217,9 @@
        "o": null,
        "kod": null,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "xs": 1,
+       "xg": "2026-12-29"
       },
       {
        "id": 214269,
@@ -234,7 +238,9 @@
        "o": null,
        "kod": null,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "xs": 1,
+       "xg": "2026-12-29"
       },
       {
        "id": 654350,
@@ -253,7 +259,9 @@
        "o": null,
        "kod": null,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "xs": 1,
+       "xg": "2026-12-29"
       },
       {
        "id": 211231,
@@ -291,7 +299,9 @@
        "o": null,
        "kod": null,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "xs": 1,
+       "xg": "2026-12-29"
       },
       {
        "id": 211233,
@@ -310,7 +320,9 @@
        "o": null,
        "kod": null,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "xs": 1,
+       "xg": "2026-12-29"
       },
       {
        "id": 211234,
@@ -348,7 +360,9 @@
        "o": null,
        "kod": null,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "xs": 1,
+       "xg": "2026-12-29"
       },
       {
        "id": 211235,
@@ -367,7 +381,9 @@
        "o": null,
        "kod": null,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "xs": 1,
+       "xg": "2026-12-29"
       },
       {
        "id": 211236,
@@ -1034,7 +1050,8 @@
        "o": null,
        "kod": null,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "x": 1.24
       },
       {
        "id": 214270,
@@ -1053,7 +1070,8 @@
        "o": null,
        "kod": null,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "x": 1.29
       },
       {
        "id": 654350,
@@ -1072,7 +1090,8 @@
        "o": null,
        "kod": null,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "x": 1.24
       },
       {
        "id": 211231,
@@ -1111,7 +1130,8 @@
        "o": null,
        "kod": null,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "x": 1.27
       },
       {
        "id": 211233,
@@ -1189,7 +1209,8 @@
        "o": null,
        "kod": null,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "x": 1.29
       },
       {
        "id": 210571,
@@ -1227,7 +1248,8 @@
        "o": null,
        "kod": null,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "x": 1.13
       },
       {
        "id": 211235,
@@ -1266,7 +1288,8 @@
        "o": null,
        "kod": null,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "x": 1.2
       },
       {
        "id": 215697,
@@ -1297,8 +1320,8 @@
        3
       ],
       "dis": [
-       6.84,
-       10
+       30.13,
+       17
       ],
       "tutan": 0,
       "yatan": 0,
@@ -1313,8 +1336,8 @@
        1
       ],
       "dis": [
-       2.1,
-       4
+       3.23,
+       6
       ],
       "tutan": 0,
       "yatan": 0,
@@ -1324,5 +1347,5 @@
    ]
   }
  ],
- "zaman": "2026-12-29T15:00+03:00"
+ "zaman": "2026-12-29T15:07+03:00"
 }

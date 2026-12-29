@@ -45,6 +45,22 @@
   "3414425|İY 1,5 Üst": [
    "2,29",
    null
+  ],
+  "3414398|Korner 7,5 Üst": [
+   "1,21",
+   null
+  ],
+  "3414400|Korner 8,5 Üst": [
+   "1,27",
+   null
+  ],
+  "3409915|3,5 Üst": [
+   "2,34",
+   null
+  ],
+  "3414403|Korner 10,5 Üst": [
+   "2,30",
+   null
   ]
  },
  "oddsAt": "29 Ara 00.40 (Nesine)",
@@ -1141,7 +1157,7 @@
      "pf": null,
      "px": null,
      "xf": null,
-     "xo": null,
+     "xo": "1,21",
      "dn": false,
      "pr": 74,
      "vt": null,
@@ -1525,7 +1541,7 @@
      "pf": null,
      "px": null,
      "xf": null,
-     "xo": null,
+     "xo": "1,27",
      "dn": false,
      "pr": 72,
      "vt": null,
@@ -2844,7 +2860,7 @@
      "pf": null,
      "px": null,
      "xf": null,
-     "xo": null,
+     "xo": "2,34",
      "dn": false,
      "pr": 38,
      "vt": 57.1,
@@ -3318,7 +3334,7 @@
      "pf": null,
      "px": null,
      "xf": null,
-     "xo": null,
+     "xo": "2,30",
      "dn": false,
      "pr": 39,
      "vt": null,
