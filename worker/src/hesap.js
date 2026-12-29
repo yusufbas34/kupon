@@ -105,3 +105,28 @@ export function macIst(d) {
   }
   return R;
 }
+
+// ---- Site girişi ve merdiven işaretleri ----
+const bayt = s => new TextEncoder().encode(s), hex = b => [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, "0")).join("");
+export const ozetle = async s => hex(await crypto.subtle.digest("SHA-256", bayt(s)));
+/** Uzunluğu da süreyi de belli etmeden karşılaştırır */
+export async function ayni(a, b) { const [x, y] = await Promise.all([ozetle(a), ozetle(b)]); let f = 0; for (let i = 0; i < x.length; i++) f |= x.charCodeAt(i) ^ y.charCodeAt(i); return f === 0; }
+const imza = async (m, sifre) => hex(await crypto.subtle.sign("HMAC", await crypto.subtle.importKey("raw", bayt("kupon-giris:" + sifre), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]), bayt(m)));
+/** Cihazda duran giriş anahtarı: "bitiş.imza". 180 gün geçerli; şifre değişince eskilerin hepsi düşer */
+export async function anahtarUret(sifre, t = Date.now()) { const b = String(t + 180 * 864e5); return b + "." + (await imza(b, sifre)); }
+export async function anahtarGecerli(a, sifre, t = Date.now()) { const [, b, i] = /^(\d{13})\.([0-9a-f]{64})$/.exec(a || "") || []; return !!b && Number(b) > t && ayni(i, await imza(b, sifre)); }
+
+const yazi = (x, n) => String(x ?? "").slice(0, n);
+/** {gün: [değişiklik zamanı, işaret ya da null]}; yalnızca bilinen alanlar alınır, para ve başka bilgi saklanmaz */
+export function isaretDenetle(d, t = Date.now()) {
+  if (!d || typeof d !== "object" || Array.isArray(d)) return null;
+  const R = {};
+  for (const [g, v] of Object.entries(d).slice(0, 800)) {
+    if (!/^20\d\d-\d\d-\d\d$/.test(g) || !Array.isArray(v) || !(v[0] > 0)) continue;
+    const x = v[1], z = Math.min(Math.floor(v[0]), t);
+    if (x === null) R[g] = [z, null];
+    else if (x && Array.isArray(x.i) && x.i.length && x.i.length <= 25) R[g] = [z, { g, id: typeof x.id === "number" ? x.id : yazi(x.id, 60), ad: yazi(x.ad, 60), o: yazi(x.o, 12), c: Number(x.c) || 0, i: x.i.map(i => ({ k: yazi(i?.k, 60), m: yazi(i?.m, 90), p: yazi(i?.p, 60), o: yazi(i?.o, 12) })) }];
+  }
+  return R;
+}
+export function isaretBirlestir(eski, gelen) { const R = { ...eski }; for (const [g, v] of Object.entries(gelen)) if (!R[g] || v[0] > R[g][0]) R[g] = v; return Object.fromEntries(Object.entries(R).sort(([a], [b]) => (a < b ? 1 : -1)).slice(0, 800)); }

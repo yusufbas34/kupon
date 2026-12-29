@@ -179,5 +179,18 @@ _hf = hata.haftalar([("2026-12-26", [_hk("Korner Kuponu 1", "won"), _hk("Korner 
                     [dict(gun="2026-12-26", karar="okuma", tur="gol")], {"duzeltme": [dict(gun="2026-12-27"), dict(gun="2026-12-28")], "yorum": {"2026-12-21": "y"}}, dt.date(2026, 12, 29))
 esit([[h["hafta"], h["bitti"], h["kupon"]["n"], h["kupon"]["tutan"], h["kupon"]["bekleyen"], h["yorum"], len(h["duzeltme"])] for h in _hf["hafta"]], [["2026-12-28", False, 0, 0, 1, None, 1], ["2026-12-21", True, 4, 2, 0, "y", 1]], "haftalık özet: hafta sınırı, sürpriz toplama girmez")
 esit([_hf["tum"]["kupon"]["donus"], _hf["tum"]["neden"], _hf["hafta"][1]["bas"], _hf["tum"]["satir"][2:]], [2.4, {"okuma": 1}, "2026-12-25", ["En iyi giden: Korner (2/2).", "En çok zorlanan: 1,5 Üst (0/2)."]], "haftalık özet satırları")
+import haftalik as HF
+_t0 = dt.datetime(2026, 12, 28, 1, 10, tzinfo=K.TSI)
+_mc = lambda n, h, a, g, st="finished", hs=2, as_=1, hh=1, ah=0: dict(id=n, league_id=1, home_team_id=h, away_team_id=a, home_team=f"T{h}", away_team=f"T{a}", event_date=g + "T18:00:00+00:00", status=st, home_score=hs, away_score=as_, home_score_ht=hh, away_score_ht=ah)
+_bt = [_mc(n, 1 + n % 4, 5 + n % 4, f"2026-{9 + n // 28:02}-{1 + n % 28:02}", hs=2 if n % 4 < 2 else 0, as_=1 if n % 4 < 2 else 0, hh=int(n % 4 < 2)) for n in range(40)]
+_fk = [_mc(100, 1, 5, "2026-12-30", "notstarted"), _mc(101, 2, 7, "2027-01-03", "notstarted"), _mc(102, 3, 7, "2027-01-02", "notstarted"), _mc(103, 1, 6, "2027-01-04", "notstarted")]
+_kr = {"takim": {str(t): {"ad": f"T{t}", "l": 1, "g": [12, 6.5 if t < 3 else 4, 5 if t < 3 else 4]} for t in range(1, 9)}, "lig": {"1": {"ort": [170, 5.4, 4.4]}}}
+_al = lambda y: {"results": [] if "league_id=1&" not in y else _bt if "status=finished" in y else _fk, "next": None}
+_h = HF.kur(_t0, _al, _kr)
+esit([_h["hafta"], _h["son"], _h["bakilan"], [(c["tur"], c["esik"], sorted(i["id"] for i in c["mac"])) for c in _h["kupon"]]], ["2026-12-28", "2027-01-03", 3, [("korner", 9.5, [100, 101]), ("ust", 80, [100, 101]), ("iy", 80, [100, 101])]], "haftalık: pazartesi-pazar, eşik az maçta iner, eşik altı takımlar girmez")
+_fk2 = [_mc(100, 1, 5, "2026-12-30", hs=1, as_=0, hh=0), _mc(101, 2, 7, "2027-01-03", "postponed")]
+HF.sonucla(_h, dt.datetime(2027, 1, 4, 1, tzinfo=K.TSI), lambda y: {"stats": {"home": {"corner_kicks": 6}, "away": {"corner_kicks": 3}}} if "stats" in y else {"results": _fk2 if "league_id=1&" in y else []}); HF.ozetle(_h)
+esit([{i["id"]: (i["res"], i["skor"]) for i in c["mac"]} for c in _h["kupon"]], [{100: ("won", "9 korner"), 101: ("void", None)}, {100: ("lost", "1-0"), 101: ("void", None)}, {100: ("lost", "İY 0-0"), 101: ("void", None)}], "haftalık sonuç: korner, gol, ilk yarı, ertelenen iptal")
+esit([c["hepsi"]["res"] for c in _h["kupon"]], ["won", "lost", "lost"], "haftalık kupon durumu")
 print("kural testleri tamam" if not kotu else f"{kotu} hata")
 sys.exit(bool(kotu))

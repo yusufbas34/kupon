@@ -1,0 +1,1228 @@
+{
+ "haftalar": [
+  {
+   "hafta": "2026-12-28",
+   "son": "2027-01-03",
+   "hazir": "2026-12-29T12:50+03:00",
+   "bakilan": 105,
+   "kupon": [
+    {
+     "tur": "korner",
+     "ad": "Haftalık Korner",
+     "esik": 10,
+     "mac": [
+      {
+       "id": 214260,
+       "lig": 12,
+       "l": "İngiltere Championship",
+       "ev": "West Bromwich Albion",
+       "dep": "Preston North End",
+       "bas": "2026-12-29T22:45+03:00",
+       "p": "Korner 7,5 Üst",
+       "pr": 83,
+       "s": [
+        11.0,
+        11.5
+       ],
+       "sira": 12,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 214250,
+       "lig": 12,
+       "l": "İngiltere Championship",
+       "ev": "Birmingham City",
+       "dep": "Cardiff City",
+       "bas": "2026-12-29T23:00+03:00",
+       "p": "Korner 7,5 Üst",
+       "pr": 83,
+       "s": [
+        9.9,
+        12.4
+       ],
+       "sira": 17,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 214257,
+       "lig": 12,
+       "l": "İngiltere Championship",
+       "ev": "Southampton",
+       "dep": "West Ham United",
+       "bas": "2026-12-29T23:15+03:00",
+       "p": "Korner 7,5 Üst",
+       "pr": 83,
+       "s": [
+        11.2,
+        11.3
+       ],
+       "sira": 13,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 211225,
+       "lig": 13,
+       "l": "İskoçya Premiership",
+       "ev": "Aberdeen",
+       "dep": "Motherwell",
+       "bas": "2026-12-30T22:45+03:00",
+       "p": "Korner 8,5 Üst",
+       "pr": 78,
+       "s": [
+        12.0,
+        10.9
+       ],
+       "sira": 5,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 211226,
+       "lig": 13,
+       "l": "İskoçya Premiership",
+       "ev": "Dundee United",
+       "dep": "Celtic",
+       "bas": "2026-12-30T22:45+03:00",
+       "p": "Korner 8,5 Üst",
+       "pr": 83,
+       "s": [
+        13.1,
+        12.2
+       ],
+       "sira": 1,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 211228,
+       "lig": 13,
+       "l": "İskoçya Premiership",
+       "ev": "Kilmarnock",
+       "dep": "Falkirk FC",
+       "bas": "2026-12-30T22:45+03:00",
+       "p": "Korner 8,5 Üst",
+       "pr": 77,
+       "s": [
+        11.2,
+        11.3
+       ],
+       "sira": 6,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 211229,
+       "lig": 13,
+       "l": "İskoçya Premiership",
+       "ev": "Rangers",
+       "dep": "Dundee FC",
+       "bas": "2026-12-30T22:45+03:00",
+       "p": "Korner 7,5 Üst",
+       "pr": 83,
+       "s": [
+        11.6,
+        10.1
+       ],
+       "sira": 16,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 211230,
+       "lig": 13,
+       "l": "İskoçya Premiership",
+       "ev": "St. Johnstone",
+       "dep": "Heart of Midlothian",
+       "bas": "2026-12-30T22:45+03:00",
+       "p": "Korner 7,5 Üst",
+       "pr": 82,
+       "s": [
+        11.2,
+        10.3
+       ],
+       "sira": 19,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 214267,
+       "lig": 12,
+       "l": "İngiltere Championship",
+       "ev": "Millwall",
+       "dep": "Wolverhampton",
+       "bas": "2027-01-01T15:30+03:00",
+       "p": "Korner 7,5 Üst",
+       "pr": 83,
+       "s": [
+        11.7,
+        10.7
+       ],
+       "sira": 15,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 214263,
+       "lig": 12,
+       "l": "İngiltere Championship",
+       "ev": "Bristol City",
+       "dep": "West Ham United",
+       "bas": "2027-01-01T18:00+03:00",
+       "p": "Korner 8,5 Üst",
+       "pr": 75,
+       "s": [
+        11.4,
+        11.3
+       ],
+       "sira": 11,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 214269,
+       "lig": 12,
+       "l": "İngiltere Championship",
+       "ev": "Southampton",
+       "dep": "Cardiff City",
+       "bas": "2027-01-01T18:00+03:00",
+       "p": "Korner 8,5 Üst",
+       "pr": 78,
+       "s": [
+        11.2,
+        12.4
+       ],
+       "sira": 4,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 654350,
+       "lig": 17,
+       "l": "Suudi Arabistan Pro Lig",
+       "ev": "Al-Nassr",
+       "dep": "Al-Hilal",
+       "bas": "2027-01-01T19:30+03:00",
+       "p": "Korner 7,5 Üst",
+       "pr": 82,
+       "s": [
+        12.3,
+        10.1
+       ],
+       "sira": 20,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 211231,
+       "lig": 13,
+       "l": "İskoçya Premiership",
+       "ev": "Dundee FC",
+       "dep": "Dundee United",
+       "bas": "2027-01-02T15:30+03:00",
+       "p": "Korner 8,5 Üst",
+       "pr": 78,
+       "s": [
+        10.1,
+        13.1
+       ],
+       "sira": 3,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 211232,
+       "lig": 13,
+       "l": "İskoçya Premiership",
+       "ev": "Falkirk FC",
+       "dep": "Hibernian",
+       "bas": "2027-01-02T18:00+03:00",
+       "p": "Korner 8,5 Üst",
+       "pr": 75,
+       "s": [
+        11.3,
+        10.7
+       ],
+       "sira": 10,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 211233,
+       "lig": 13,
+       "l": "İskoçya Premiership",
+       "ev": "Heart of Midlothian",
+       "dep": "Kilmarnock",
+       "bas": "2027-01-02T18:00+03:00",
+       "p": "Korner 7,5 Üst",
+       "pr": 83,
+       "s": [
+        10.3,
+        11.2
+       ],
+       "sira": 18,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 211234,
+       "lig": 13,
+       "l": "İskoçya Premiership",
+       "ev": "Motherwell",
+       "dep": "St. Johnstone",
+       "bas": "2027-01-02T18:00+03:00",
+       "p": "Korner 8,5 Üst",
+       "pr": 75,
+       "s": [
+        10.9,
+        11.2
+       ],
+       "sira": 9,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 210217,
+       "lig": 4,
+       "l": "İtalya Serie A",
+       "ev": "AS Roma",
+       "dep": "Frosinone",
+       "bas": "2027-01-02T20:00+03:00",
+       "p": "Korner 7,5 Üst",
+       "pr": 83,
+       "s": [
+        10.2,
+        12.8
+       ],
+       "sira": 14,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 211235,
+       "lig": 13,
+       "l": "İskoçya Premiership",
+       "ev": "Rangers",
+       "dep": "Celtic",
+       "bas": "2027-01-03T15:00+03:00",
+       "p": "Korner 8,5 Üst",
+       "pr": 80,
+       "s": [
+        11.6,
+        12.2
+       ],
+       "sira": 2,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 211236,
+       "lig": 13,
+       "l": "İskoçya Premiership",
+       "ev": "St. Mirren",
+       "dep": "Aberdeen",
+       "bas": "2027-01-03T17:30+03:00",
+       "p": "Korner 8,5 Üst",
+       "pr": 76,
+       "s": [
+        10.2,
+        12.0
+       ],
+       "sira": 8,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 215697,
+       "lig": 3,
+       "l": "İspanya La Liga",
+       "ev": "Real Racing Club",
+       "dep": "Athletic Club",
+       "bas": "2027-01-03T20:30+03:00",
+       "p": "Korner 8,5 Üst",
+       "pr": 76,
+       "s": [
+        12.8,
+        10.6
+       ],
+       "sira": 7,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      }
+     ],
+     "hepsi": {
+      "n": 20,
+      "pr": 1.1,
+      "acik": 0,
+      "oran": null,
+      "tutan": 0,
+      "yatan": 0,
+      "res": "pending"
+     },
+     "guclu": {
+      "n": 8,
+      "pr": 14.0,
+      "acik": 0,
+      "oran": null,
+      "tutan": 0,
+      "yatan": 0,
+      "res": "pending"
+     }
+    },
+    {
+     "tur": "ust",
+     "ad": "Haftalık 1,5 Üst",
+     "esik": 85,
+     "mac": [
+      {
+       "id": 213437,
+       "lig": 2,
+       "l": "Portekiz Premier Lig",
+       "ev": "Benfica",
+       "dep": "Sporting CP",
+       "bas": "2026-12-29T23:45+03:00",
+       "p": "1,5 Üst",
+       "pr": 83,
+       "s": [
+        93,
+        93
+       ],
+       "sira": 10,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 211229,
+       "lig": 13,
+       "l": "İskoçya Premiership",
+       "ev": "Rangers",
+       "dep": "Dundee FC",
+       "bas": "2026-12-30T22:45+03:00",
+       "p": "1,5 Üst",
+       "pr": 81,
+       "s": [
+        79,
+        90
+       ],
+       "sira": 18,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 211230,
+       "lig": 13,
+       "l": "İskoçya Premiership",
+       "ev": "St. Johnstone",
+       "dep": "Heart of Midlothian",
+       "bas": "2026-12-30T22:45+03:00",
+       "p": "1,5 Üst",
+       "pr": 86,
+       "s": [
+        84,
+        95
+       ],
+       "sira": 3,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 209711,
+       "lig": 1,
+       "l": "İngiltere Premier Lig",
+       "ev": "Ipswich Town",
+       "dep": "Chelsea",
+       "bas": "2026-12-30T23:15+03:00",
+       "p": "1,5 Üst",
+       "pr": 82,
+       "s": [
+        88,
+        94
+       ],
+       "sira": 16,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 654349,
+       "lig": 17,
+       "l": "Suudi Arabistan Pro Lig",
+       "ev": "Al-Ettifaq",
+       "dep": "Al-Fayha",
+       "bas": "2026-12-31T16:10+03:00",
+       "p": "1,5 Üst",
+       "pr": 81,
+       "s": [
+        69,
+        88
+       ],
+       "sira": 19,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 654234,
+       "lig": 17,
+       "l": "Suudi Arabistan Pro Lig",
+       "ev": "Al-Kholood",
+       "dep": "Al-Hazem",
+       "bas": "2026-12-31T18:10+03:00",
+       "p": "1,5 Üst",
+       "pr": 84,
+       "s": [
+        100,
+        69
+       ],
+       "sira": 6,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 654237,
+       "lig": 17,
+       "l": "Suudi Arabistan Pro Lig",
+       "ev": "Neom SC",
+       "dep": "Al-Ahli",
+       "bas": "2027-01-01T17:00+03:00",
+       "p": "1,5 Üst",
+       "pr": 82,
+       "s": [
+        69,
+        94
+       ],
+       "sira": 15,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 654350,
+       "lig": 17,
+       "l": "Suudi Arabistan Pro Lig",
+       "ev": "Al-Nassr",
+       "dep": "Al-Hilal",
+       "bas": "2027-01-01T19:30+03:00",
+       "p": "1,5 Üst",
+       "pr": 84,
+       "s": [
+        81,
+        88
+       ],
+       "sira": 9,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 211231,
+       "lig": 13,
+       "l": "İskoçya Premiership",
+       "ev": "Dundee FC",
+       "dep": "Dundee United",
+       "bas": "2027-01-02T15:30+03:00",
+       "p": "1,5 Üst",
+       "pr": 81,
+       "s": [
+        90,
+        84
+       ],
+       "sira": 17,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 215694,
+       "lig": 3,
+       "l": "İspanya La Liga",
+       "ev": "Rayo Vallecano",
+       "dep": "Atlético Madrid",
+       "bas": "2027-01-02T16:00+03:00",
+       "p": "1,5 Üst",
+       "pr": 82,
+       "s": [
+        82,
+        89
+       ],
+       "sira": 14,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 210221,
+       "lig": 4,
+       "l": "İtalya Serie A",
+       "ev": "Fiorentina",
+       "dep": "Lazio",
+       "bas": "2027-01-02T17:00+03:00",
+       "p": "1,5 Üst",
+       "pr": 84,
+       "s": [
+        88,
+        88
+       ],
+       "sira": 8,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 211233,
+       "lig": 13,
+       "l": "İskoçya Premiership",
+       "ev": "Heart of Midlothian",
+       "dep": "Kilmarnock",
+       "bas": "2027-01-02T18:00+03:00",
+       "p": "1,5 Üst",
+       "pr": 86,
+       "s": [
+        95,
+        70
+       ],
+       "sira": 4,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 210217,
+       "lig": 4,
+       "l": "İtalya Serie A",
+       "ev": "AS Roma",
+       "dep": "Frosinone",
+       "bas": "2027-01-02T20:00+03:00",
+       "p": "1,5 Üst",
+       "pr": 87,
+       "s": [
+        88,
+        88
+       ],
+       "sira": 2,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 210223,
+       "lig": 4,
+       "l": "İtalya Serie A",
+       "ev": "Monza",
+       "dep": "AC Milan",
+       "bas": "2027-01-02T22:45+03:00",
+       "p": "1,5 Üst",
+       "pr": 83,
+       "s": [
+        94,
+        88
+       ],
+       "sira": 12,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 210571,
+       "lig": 6,
+       "l": "Fransa Ligue 1",
+       "ev": "Troyes",
+       "dep": "Stade Rennais",
+       "bas": "2027-01-02T23:00+03:00",
+       "p": "1,5 Üst",
+       "pr": 83,
+       "s": [
+        71,
+        93
+       ],
+       "sira": 11,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 215691,
+       "lig": 3,
+       "l": "İspanya La Liga",
+       "ev": "Espanyol",
+       "dep": "FC Barcelona",
+       "bas": "2027-01-02T23:00+03:00",
+       "p": "1,5 Üst",
+       "pr": 84,
+       "s": [
+        71,
+        100
+       ],
+       "sira": 5,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 210222,
+       "lig": 4,
+       "l": "İtalya Serie A",
+       "ev": "Inter",
+       "dep": "Sassuolo",
+       "bas": "2027-01-03T14:30+03:00",
+       "p": "1,5 Üst",
+       "pr": 87,
+       "s": [
+        94,
+        88
+       ],
+       "sira": 1,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 209719,
+       "lig": 1,
+       "l": "İngiltere Premier Lig",
+       "ev": "Chelsea",
+       "dep": "Newcastle United",
+       "bas": "2027-01-03T17:00+03:00",
+       "p": "1,5 Üst",
+       "pr": 81,
+       "s": [
+        94,
+        76
+       ],
+       "sira": 20,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 210226,
+       "lig": 4,
+       "l": "İtalya Serie A",
+       "ev": "Udinese",
+       "dep": "Atalanta",
+       "bas": "2027-01-03T17:00+03:00",
+       "p": "1,5 Üst",
+       "pr": 84,
+       "s": [
+        81,
+        88
+       ],
+       "sira": 7,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 215697,
+       "lig": 3,
+       "l": "İspanya La Liga",
+       "ev": "Real Racing Club",
+       "dep": "Athletic Club",
+       "bas": "2027-01-03T20:30+03:00",
+       "p": "1,5 Üst",
+       "pr": 82,
+       "s": [
+        94,
+        82
+       ],
+       "sira": 13,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      }
+     ],
+     "hepsi": {
+      "n": 20,
+      "pr": 2.6,
+      "acik": 0,
+      "oran": null,
+      "tutan": 0,
+      "yatan": 0,
+      "res": "pending"
+     },
+     "guclu": {
+      "n": 8,
+      "pr": 27.9,
+      "acik": 0,
+      "oran": null,
+      "tutan": 0,
+      "yatan": 0,
+      "res": "pending"
+     }
+    },
+    {
+     "tur": "iy",
+     "ad": "Haftalık İlk Yarı Gol",
+     "esik": 85,
+     "mac": [
+      {
+       "id": 214258,
+       "lig": 12,
+       "l": "İngiltere Championship",
+       "ev": "Swansea City",
+       "dep": "Queens Park Rangers",
+       "bas": "2026-12-29T22:45+03:00",
+       "p": "İY 0,5 Üst",
+       "pr": 75,
+       "s": [
+        87,
+        74
+       ],
+       "sira": 19,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 214250,
+       "lig": 12,
+       "l": "İngiltere Championship",
+       "ev": "Birmingham City",
+       "dep": "Cardiff City",
+       "bas": "2026-12-29T23:00+03:00",
+       "p": "İY 0,5 Üst",
+       "pr": 76,
+       "s": [
+        87,
+        87
+       ],
+       "sira": 15,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 211226,
+       "lig": 13,
+       "l": "İskoçya Premiership",
+       "ev": "Dundee United",
+       "dep": "Celtic",
+       "bas": "2026-12-30T22:45+03:00",
+       "p": "İY 0,5 Üst",
+       "pr": 80,
+       "s": [
+        95,
+        74
+       ],
+       "sira": 5,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 211228,
+       "lig": 13,
+       "l": "İskoçya Premiership",
+       "ev": "Kilmarnock",
+       "dep": "Falkirk FC",
+       "bas": "2026-12-30T22:45+03:00",
+       "p": "İY 0,5 Üst",
+       "pr": 77,
+       "s": [
+        85,
+        70
+       ],
+       "sira": 12,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 211229,
+       "lig": 13,
+       "l": "İskoçya Premiership",
+       "ev": "Rangers",
+       "dep": "Dundee FC",
+       "bas": "2026-12-30T22:45+03:00",
+       "p": "İY 0,5 Üst",
+       "pr": 75,
+       "s": [
+        89,
+        85
+       ],
+       "sira": 17,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 211230,
+       "lig": 13,
+       "l": "İskoçya Premiership",
+       "ev": "St. Johnstone",
+       "dep": "Heart of Midlothian",
+       "bas": "2026-12-30T22:45+03:00",
+       "p": "İY 0,5 Üst",
+       "pr": 81,
+       "s": [
+        74,
+        89
+       ],
+       "sira": 4,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 654237,
+       "lig": 17,
+       "l": "Suudi Arabistan Pro Lig",
+       "ev": "Neom SC",
+       "dep": "Al-Ahli",
+       "bas": "2027-01-01T17:00+03:00",
+       "p": "İY 0,5 Üst",
+       "pr": 78,
+       "s": [
+        62,
+        100
+       ],
+       "sira": 7,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 214270,
+       "lig": 12,
+       "l": "İngiltere Championship",
+       "ev": "Swansea City",
+       "dep": "Charlton Athletic",
+       "bas": "2027-01-01T18:00+03:00",
+       "p": "İY 0,5 Üst",
+       "pr": 75,
+       "s": [
+        87,
+        65
+       ],
+       "sira": 18,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 654350,
+       "lig": 17,
+       "l": "Suudi Arabistan Pro Lig",
+       "ev": "Al-Nassr",
+       "dep": "Al-Hilal",
+       "bas": "2027-01-01T19:30+03:00",
+       "p": "İY 0,5 Üst",
+       "pr": 81,
+       "s": [
+        88,
+        81
+       ],
+       "sira": 3,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 211231,
+       "lig": 13,
+       "l": "İskoçya Premiership",
+       "ev": "Dundee FC",
+       "dep": "Dundee United",
+       "bas": "2027-01-02T15:30+03:00",
+       "p": "İY 0,5 Üst",
+       "pr": 78,
+       "s": [
+        85,
+        95
+       ],
+       "sira": 8,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 210221,
+       "lig": 4,
+       "l": "İtalya Serie A",
+       "ev": "Fiorentina",
+       "dep": "Lazio",
+       "bas": "2027-01-02T17:00+03:00",
+       "p": "İY 0,5 Üst",
+       "pr": 77,
+       "s": [
+        88,
+        75
+       ],
+       "sira": 14,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 211233,
+       "lig": 13,
+       "l": "İskoçya Premiership",
+       "ev": "Heart of Midlothian",
+       "dep": "Kilmarnock",
+       "bas": "2027-01-02T18:00+03:00",
+       "p": "İY 0,5 Üst",
+       "pr": 81,
+       "s": [
+        89,
+        85
+       ],
+       "sira": 2,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 210217,
+       "lig": 4,
+       "l": "İtalya Serie A",
+       "ev": "AS Roma",
+       "dep": "Frosinone",
+       "bas": "2027-01-02T20:00+03:00",
+       "p": "İY 0,5 Üst",
+       "pr": 81,
+       "s": [
+        81,
+        88
+       ],
+       "sira": 1,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 209716,
+       "lig": 1,
+       "l": "İngiltere Premier Lig",
+       "ev": "Bournemouth",
+       "dep": "Aston Villa",
+       "bas": "2027-01-02T20:30+03:00",
+       "p": "İY 0,5 Üst",
+       "pr": 74,
+       "s": [
+        88,
+        76
+       ],
+       "sira": 20,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 210223,
+       "lig": 4,
+       "l": "İtalya Serie A",
+       "ev": "Monza",
+       "dep": "AC Milan",
+       "bas": "2027-01-02T22:45+03:00",
+       "p": "İY 0,5 Üst",
+       "pr": 76,
+       "s": [
+        88,
+        62
+       ],
+       "sira": 16,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 210571,
+       "lig": 6,
+       "l": "Fransa Ligue 1",
+       "ev": "Troyes",
+       "dep": "Stade Rennais",
+       "bas": "2027-01-02T23:00+03:00",
+       "p": "İY 0,5 Üst",
+       "pr": 79,
+       "s": [
+        71,
+        93
+       ],
+       "sira": 6,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 215691,
+       "lig": 3,
+       "l": "İspanya La Liga",
+       "ev": "Espanyol",
+       "dep": "FC Barcelona",
+       "bas": "2027-01-02T23:00+03:00",
+       "p": "İY 0,5 Üst",
+       "pr": 77,
+       "s": [
+        59,
+        100
+       ],
+       "sira": 11,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 211235,
+       "lig": 13,
+       "l": "İskoçya Premiership",
+       "ev": "Rangers",
+       "dep": "Celtic",
+       "bas": "2027-01-03T15:00+03:00",
+       "p": "İY 0,5 Üst",
+       "pr": 78,
+       "s": [
+        89,
+        74
+       ],
+       "sira": 9,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 210220,
+       "lig": 4,
+       "l": "İtalya Serie A",
+       "ev": "Como",
+       "dep": "Lecce",
+       "bas": "2027-01-03T17:00+03:00",
+       "p": "İY 0,5 Üst",
+       "pr": 78,
+       "s": [
+        88,
+        88
+       ],
+       "sira": 10,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      },
+      {
+       "id": 215697,
+       "lig": 3,
+       "l": "İspanya La Liga",
+       "ev": "Real Racing Club",
+       "dep": "Athletic Club",
+       "bas": "2027-01-03T20:30+03:00",
+       "p": "İY 0,5 Üst",
+       "pr": 77,
+       "s": [
+        88,
+        59
+       ],
+       "sira": 13,
+       "o": null,
+       "kod": null,
+       "res": "pending",
+       "skor": null
+      }
+     ],
+     "hepsi": {
+      "n": 20,
+      "pr": 0.6,
+      "acik": 0,
+      "oran": null,
+      "tutan": 0,
+      "yatan": 0,
+      "res": "pending"
+     },
+     "guclu": {
+      "n": 8,
+      "pr": 16.6,
+      "acik": 0,
+      "oran": null,
+      "tutan": 0,
+      "yatan": 0,
+      "res": "pending"
+     }
+    }
+   ]
+  }
+ ],
+ "zaman": "2026-12-29T12:52+03:00"
+}

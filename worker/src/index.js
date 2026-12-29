@@ -1,7 +1,7 @@
 // Danışman aracısı: sitedeki düğme buraya yalnızca maç kodu yollar, Claude API anahtarı burada gizli kalır.
 import { DurableObject } from "cloudflare:workers";
 import Anthropic from "@anthropic-ai/sdk";
-import { canliDenetle, macIst, macBul, kuponBul, soru, denetle, bugun, SEMA, SISTEM, editorMetni, editorSoru } from "./hesap.js";
+import { anahtarUret, anahtarGecerli, ayni, ozetle, isaretDenetle, isaretBirlestir, canliDenetle, macIst, macBul, kuponBul, soru, denetle, bugun, SEMA, SISTEM, editorMetni, editorSoru } from "./hesap.js";
 
 let IST = {};
 const TAKILDI = 8 * 6e4, DENEME = 2;
@@ -11,8 +11,27 @@ export default {
     const kok = req.headers.get("Origin"), izin = kok === env.IZINLI;
     const bas = { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store", Vary: "Origin", ...(izin ? { "Access-Control-Allow-Origin": kok } : {}) };
     const ver = (d, s = 200) => new Response(JSON.stringify(d), { status: s, headers: bas });
-    if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: { ...bas, "Access-Control-Allow-Methods": "GET, POST" } });
+    if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: { ...bas, "Access-Control-Allow-Methods": "GET, POST", "Access-Control-Allow-Headers": "Authorization, Content-Type", "Access-Control-Max-Age": "86400" } });
     if (!izin) return ver({ durum: "hata", neden: "izin" }, 403);
+    const yer = new URL(req.url).pathname, SIFRE = String(env.SIFRE || "").trim();
+    if (yer === "/giris" || yer === "/merdiven") {      // site girişi ve merdiven işaretleri: şifre yalnızca Cloudflare'de gizli değişken olarak durur
+      const d = env.DEFTER.get(env.DEFTER.idFromName("ana")), a = (req.headers.get("Authorization") || "").replace(/^Bearer /, ""), var_ = SIFRE && (await anahtarGecerli(a, SIFRE));
+      const govde = async n => { try { const t = await req.text(); return t.length > n ? null : JSON.parse(t); } catch { return null; } };
+      if (yer === "/giris" && req.method === "GET") return a && SIFRE && !var_ ? ver({ durum: "hata", neden: "anahtar" }, 401) : ver({ sifre: !!SIFRE });
+      if (yer === "/giris" && req.method === "POST") {
+        if (!SIFRE) return ver({ sifre: false });
+        const kim = (await ozetle("ip:" + (req.headers.get("CF-Connecting-IP") || "?") + SIFRE)).slice(0, 16), b = await govde(1000);
+        if (!(await d.denemeHakki(kim))) return ver({ durum: "hata", neden: "bekle" }, 429);
+        if (!(await ayni(String(b?.sifre ?? "").trim(), SIFRE))) return ver({ durum: "hata", neden: "yanlis" }, 401);
+        await d.denemeSil(kim); return ver({ anahtar: await anahtarUret(SIFRE) });
+      }
+      if (yer === "/merdiven" && req.method === "POST") {
+        if (!var_) return ver({ durum: "hata", neden: "anahtar" }, 401);
+        const g = isaretDenetle(await govde(300000));
+        return g ? ver({ gun: await d.isaretler(g) }) : ver({ durum: "hata", neden: "veri" }, 400);
+      }
+      return ver({ durum: "hata", neden: "adres" }, 404);
+    }
     if (new URL(req.url).pathname === "/canli-ist") {      // canlı maçların şut, isabet, xG, korner sayıları: Nesine'nin açık maç kaydı, tarayıcı doğrudan okuyamıyor
       const L = [...new Set((new URL(req.url).searchParams.get("k") || "").split(",").filter(x => /^\d{5,9}$/.test(x)))].slice(0, 12).map(Number), k = L.join();
       if (req.method !== "GET" || !L.length) return ver({ durum: "hata", neden: "adres" }, 404);
@@ -39,6 +58,24 @@ export default {
 
 /** Tek defter: aynı maç iki kez sorulmaz, günlük sınır aşılmaz */
 export class Defter extends DurableObject {
+  /** Yanlış şifre freni: 15 dakikada kişi başına 8, saatte toplam 100 deneme. Hak, şifre denenmeden düşülür */
+  async denemeHakki(kim) {
+    return this.ctx.blockConcurrencyWhile(async () => {
+      const t = Date.now(), L = ((await this.ctx.storage.get("giris")) || []).filter(([, z]) => t - z < 36e5);
+      if (L.length >= 100 || L.filter(([k, z]) => k === kim && t - z < 9e5).length >= 8) return false;
+      await this.ctx.storage.put("giris", [...L, [kim, t]]); return true;
+    });
+  }
+  async denemeSil(kim) { await this.ctx.storage.put("giris", ((await this.ctx.storage.get("giris")) || []).filter(([k]) => k !== kim)); }
+
+  /** Merdiven işaretleri: gün başına en son değişiklik geçerli; silinen gün de (null) saklanır ki öteki cihazda geri gelmesin */
+  async isaretler(gelen) {
+    return this.ctx.blockConcurrencyWhile(async () => {
+      const R = isaretBirlestir((await this.ctx.storage.get("merdiven")) || {}, gelen);
+      await this.ctx.storage.put("merdiven", R); return R;
+    });
+  }
+
   async canliListe() { return [...(await this.ctx.storage.list({ prefix: "c:", reverse: true, limit: 300 })).values()]; }
 
   /** Aynı maçta aynı seçim günde bir kez yazılır, ilk oranı kalır; günde en çok 60 öneri, 30 gün saklanır */
