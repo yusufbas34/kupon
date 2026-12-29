@@ -7,10 +7,10 @@
    "donus": 8.38
   },
   "Basket": {
-   "n": 2,
-   "tutan": 1,
-   "beklenen": 1.4,
-   "donus": 1.08
+   "n": 3,
+   "tutan": 2,
+   "beklenen": 2.0,
+   "donus": 2.13
   },
   "Genel": {
    "n": 3,
@@ -33,10 +33,10 @@
    "donus": 8.38
   },
   "Basket": {
-   "n": 2,
-   "tutan": 1,
-   "beklenen": 1.4,
-   "donus": 1.08
+   "n": 3,
+   "tutan": 2,
+   "beklenen": 2.0,
+   "donus": 2.13
   },
   "Genel": {
    "n": 3,
@@ -59,10 +59,10 @@
    "donus": 24.75
   },
   "Basket": {
-   "n": 2,
-   "tutan": 1,
-   "beklenen": 1.4,
-   "donus": 1.08
+   "n": 3,
+   "tutan": 2,
+   "beklenen": 2.0,
+   "donus": 2.13
   }
  },
  "lig": {
@@ -221,8 +221,8 @@
  },
  "ajan": {
   "sef": {
-   "n": 12,
-   "tutan": 4.8,
+   "n": 13,
+   "tutan": 4.6,
    "yatan": 5.0,
    "cift": 14,
    "dogru": 8.0,
@@ -257,7 +257,7 @@
    "ilk_tutan": 2
   },
   "danisman": {
-   "n": 12,
+   "n": 13,
    "tutan": 3.6,
    "yatan": 3.2,
    "cift": 14,
@@ -266,7 +266,7 @@
    "ilk_tutan": 2
   },
   "veri": {
-   "n": 12,
+   "n": 13,
    "tutan": 3.4,
    "yatan": 1.6,
    "cift": 14,
@@ -275,7 +275,7 @@
    "ilk_tutan": 2
   },
   "skor": {
-   "n": 12,
+   "n": 13,
    "tutan": 4.9,
    "yatan": 5.2,
    "cift": 14,
@@ -305,10 +305,10 @@
     "bekleyen": 0
    },
    "giren": {
-    "n": 1,
-    "tutan": 1,
-    "beklenen": 0.8,
-    "bekleyen": 1
+    "n": 2,
+    "tutan": 2,
+    "beklenen": 1.5,
+    "bekleyen": 0
    }
   },
   "kupon": {
@@ -319,10 +319,10 @@
     "bekleyen": 7
    },
    "yayin": {
-    "n": 5,
-    "tutan": 4,
-    "beklenen": 3.2,
-    "bekleyen": 8
+    "n": 6,
+    "tutan": 5,
+    "beklenen": 3.8,
+    "bekleyen": 7
    }
   },
   "gun": [
@@ -350,10 +350,10 @@
      "bekleyen": 0
     },
     "yayin": {
-     "n": 2,
-     "tutan": 2,
-     "beklenen": 1.4,
-     "bekleyen": 1
+     "n": 3,
+     "tutan": 3,
+     "beklenen": 2.0,
+     "bekleyen": 0
     }
    },
    {
