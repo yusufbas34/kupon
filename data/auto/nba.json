@@ -797,46 +797,5 @@
   ]
  },
  "ok": true,
- "gece": [
-  {
-   "c": 3416614,
-   "t": "2026-12-30T06:00+03:00",
-   "h": "Sacramento",
-   "a": "Philadelphia",
-   "eh": [
-    "Leaky Black",
-    "Keegan Murray",
-    "Ben Simmons"
-   ],
-   "ea": [
-    "Jaylen Brown",
-    "Ariel Hukporti"
-   ]
-  },
-  {
-   "c": 3416615,
-   "t": "2026-12-30T06:00+03:00",
-   "h": "Portland",
-   "a": "Brooklyn",
-   "eh": [
-    "Vit Krejci",
-    "Shaedon Sharpe"
-   ],
-   "ea": [
-    "Nolan Traore"
-   ]
-  },
-  {
-   "c": 3416616,
-   "t": "2026-12-30T06:30+03:00",
-   "h": "LA Lakers",
-   "a": "Houston",
-   "eh": [
-    "Cameron Carr"
-   ],
-   "ea": [
-    "Tari Eason"
-   ]
-  }
- ]
+ "gece": []
 }

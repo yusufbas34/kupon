@@ -296,7 +296,7 @@
     "n": 21,
     "tutan": 16,
     "beklenen": 16.2,
-    "bekleyen": 0
+    "bekleyen": 14
    },
    "cikan": {
     "n": 3,
@@ -316,13 +316,13 @@
     "n": 13,
     "tutan": 8,
     "beklenen": 8.0,
-    "bekleyen": 0
+    "bekleyen": 8
    },
    "yayin": {
     "n": 13,
     "tutan": 8,
     "beklenen": 8.2,
-    "bekleyen": 0
+    "bekleyen": 8
    }
   },
   "gun": [
@@ -369,6 +369,21 @@
      "tutan": 3,
      "beklenen": 4.3,
      "bekleyen": 0
+    }
+   },
+   {
+    "gun": "2026-12-30",
+    "taslak": {
+     "n": 0,
+     "tutan": 0,
+     "beklenen": 0,
+     "bekleyen": 8
+    },
+    "yayin": {
+     "n": 0,
+     "tutan": 0,
+     "beklenen": 0,
+     "bekleyen": 8
     }
    }
   ],

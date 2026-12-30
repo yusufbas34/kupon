@@ -1,5 +1,5 @@
 {
- "zaman": "2026-12-30T05:37+03:00",
+ "zaman": "2026-12-30T09:37+03:00",
  "esik": {
   "n": 20,
   "z": -2,
@@ -241,12 +241,59 @@
    ]
   }
  },
- "uyari": {},
+ "uyari": {
+  "3416314|1,5 Üst": [
+   "dn"
+  ],
+  "3416410|1,5 Üst": [
+   "dn"
+  ],
+  "3416315|1,5 Üst": [
+   "dn"
+  ],
+  "3416316|1,5 Üst": [
+   "oran"
+  ],
+  "3416407|Korner 13,5 Alt": [
+   "dn"
+  ],
+  "3416412|Korner 6,5 Üst": [
+   "dn"
+  ],
+  "3416408|Korner 14,5 Alt": [
+   "dn"
+  ],
+  "3416406|Korner 13,5 Alt": [
+   "dn"
+  ],
+  "3416409|ÇŞ X-2": [
+   "dn"
+  ],
+  "3416317|ÇŞ X-2": [
+   "dn"
+  ],
+  "3416411|ÇŞ 1-X": [
+   "dn"
+  ],
+  "3416313|MS 1": [
+   "ayrisma",
+   "dn"
+  ],
+  "3416312|Korner 7,5 Üst": [
+   "ayrisma",
+   "dn"
+  ],
+  "g3416408|İY 1,5 Üst": [],
+  "g3416410|3,5 Üst": [],
+  "g3416412|Korner 10,5 Üst": [
+   "korner"
+  ]
+ },
  "sayim": {
-  "sans": 7,
-  "okuma": 13,
-  "arada": 6,
-  "belirsiz": 24
+  "sans": 8,
+  "okuma": 14,
+  "arada": 8,
+  "belirsiz": 20
  },
  "yatan": [
   {
@@ -261,7 +308,7 @@
    "pr": 39,
    "skor": "İY 0-0, MS 0-1, İY korner 4-0",
    "karar": "arada",
-   "neden": "Maçta 9 korner oldu, çizgi 10,5. Korner beklentimiz tutmadı.",
+   "neden": "Maçta 9 korner oldu, çizgi 10,5. Korner beklentimiz tutmadı. Kırmızı kart: Wrexham 1.",
    "isaret": [
     "korner"
    ],
@@ -278,8 +325,8 @@
    "o": "2,02",
    "pr": 38,
    "skor": "İY 0-0",
-   "karar": "belirsiz",
-   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "karar": "okuma",
+   "neden": "Maçın tamamında az pozisyon üretildi (xG 0,80–0,52 · isabetli şut 3–1).",
    "isaret": [],
    "kapanis": 1.99
   },
@@ -330,7 +377,7 @@
    "pr": 74,
    "skor": "İY 0-0, MS 1-0",
    "karar": "arada",
-   "neden": "Ne kapalı ne açık bir maçtı (xG 0,86–0,77 · isabetli şut 3–4).",
+   "neden": "Ne kapalı ne açık bir maçtı (xG 0,86–0,77 · isabetli şut 3–4). Kırmızı kart: Burnley 1.",
    "isaret": [],
    "kapanis": 1.15
   },
@@ -414,8 +461,8 @@
    "o": "2,62",
    "pr": 33,
    "skor": "İY 0-1, MS 1-3",
-   "karar": "belirsiz",
-   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "karar": "arada",
+   "neden": "Çizgiye yakın bir maçtı (xG 1,36–1,94 · isabetli şut 4–4).",
    "isaret": [],
    "kapanis": 2.92
   },
@@ -643,7 +690,7 @@
    "pr": 73,
    "skor": "İY 0-0, MS 1-0",
    "karar": "arada",
-   "neden": "Ne kapalı ne açık bir maçtı (isabetli şut 6–1).",
+   "neden": "Ne kapalı ne açık bir maçtı (isabetli şut 6–1). Kırmızı kart: Morton 1.",
    "isaret": [],
    "kapanis": null
   },
@@ -825,7 +872,7 @@
    "pr": 72,
    "skor": "İY 1-0, MS 1-2",
    "karar": "belirsiz",
-   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz. Kırmızı kart: Ajax 1.",
    "isaret": [],
    "kapanis": null
   },
@@ -889,7 +936,7 @@
    "pr": 75,
    "skor": "İY 1-0, MS 1-2",
    "karar": "belirsiz",
-   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz. Kırmızı kart: AL Fateh SC 1.",
    "isaret": [],
    "kapanis": null
   },
@@ -1034,8 +1081,8 @@
    "o": "1,10",
    "pr": 79,
    "skor": "İY 0-3, MS 0-4",
-   "karar": "belirsiz",
-   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "karar": "sans",
+   "neden": "Az pozisyondan çok gol çıktı (xG 0,04–1,86 · isabetli şut 0–11).",
    "isaret": [
     "ayrisma"
    ],
@@ -1068,8 +1115,8 @@
    "o": "1,17",
    "pr": 73,
    "skor": "İY 0-0, MS 0-1",
-   "karar": "belirsiz",
-   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "karar": "arada",
+   "neden": "Çizgiye yakın bir maçtı (xG 0,41–0,89 · isabetli şut 3–3).",
    "isaret": [],
    "kapanis": null
   }

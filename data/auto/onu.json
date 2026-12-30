@@ -620,5 +620,398 @@
     "Oran 1,98 → 2,16 yükseldi: piyasa bu seçime 4 puan daha az güveniyor"
    ]
   }
+ },
+ "2026-12-30": {
+  "3416314|1,5 Üst": {
+   "zaman": "2026-12-30T09:37+03:00",
+   "eksik0": {
+    "h": [
+     "Lyall Cameron (sakat)",
+     "Neil Farrugia (sakat)"
+    ],
+    "a": [
+     "Alistair Johnston (sakat)",
+     "Callum Osmand (sakat)",
+     "Mika Baur (sakat)",
+     "Sebastian Tounekti (sakat)"
+    ]
+   },
+   "durum": "bekliyor",
+   "son": false,
+   "hazir": false,
+   "not_": []
+  },
+  "3416410|1,5 Üst": {
+   "zaman": "2026-12-30T09:37+03:00",
+   "eksik0": {
+    "h": [
+     "Darnell Furlong (sakat)",
+     "Emersonn (sakat)",
+     "Exequiel Palacios (sakat)"
+    ],
+    "a": [
+     "Aarón Anselmino (sakat)",
+     "Emmanuel Emegha (sakat)",
+     "Jamie Gittens (sakat)",
+     "Jorrel Hato (sakat)",
+     "Marco Palestra (sakat)",
+     "Reece James (sakat)"
+    ]
+   },
+   "durum": "bekliyor",
+   "son": false,
+   "hazir": false,
+   "not_": []
+  },
+  "3416315|1,5 Üst": {
+   "zaman": "2026-12-30T09:37+03:00",
+   "eksik0": {
+    "h": [
+     "Max Stryjek (sakat)"
+    ],
+    "a": [
+     "Brad Spencer (sakat)",
+     "Connor McLeod (sakat)",
+     "Finley Barbrook (sakat)",
+     "Keelan Adams (sakat)",
+     "Liam Henderson (sakat)",
+     "Ryan Strain (sakat)"
+    ]
+   },
+   "durum": "bekliyor",
+   "son": false,
+   "hazir": false,
+   "not_": []
+  },
+  "3416316|1,5 Üst": {
+   "zaman": "2026-12-30T09:37+03:00",
+   "eksik0": {
+    "h": [
+     "Connor Ronan (sakat)",
+     "Emmanuel Gyamfi (sakat)",
+     "Lewis Mayo (sakat)"
+    ],
+    "a": [
+     "Dylan Williams (sakat)",
+     "Ibrahim Said (sakat)",
+     "Stephen O'Donnell (sakat)"
+    ]
+   },
+   "oran": [
+    1.06,
+    1.07
+   ],
+   "durum": "bekliyor",
+   "son": false,
+   "hazir": false,
+   "not_": [
+    "Oran 1,06 → 1,07, belirgin değişiklik yok"
+   ]
+  },
+  "3416407|Korner 13,5 Alt": {
+   "zaman": "2026-12-30T09:37+03:00",
+   "eksik0": {
+    "h": [
+     "Ewen Jaouen (sakat)",
+     "Tino Livramento (sakat)"
+    ],
+    "a": [
+     "Chris Wood (sakat)",
+     "James McAtee (sakat)",
+     "Nicolás Domínguez (sakat)",
+     "Nicolò Savona (sakat)"
+    ]
+   },
+   "durum": "bekliyor",
+   "son": false,
+   "hazir": false,
+   "not_": []
+  },
+  "3416412|Korner 6,5 Üst": {
+   "zaman": "2026-12-30T09:37+03:00",
+   "eksik0": {
+    "h": [
+     "Ben Chilwell (sakat)",
+     "Chadi Riad (sakat)",
+     "Cheick Doucouré (sakat)",
+     "Honest Ahanor (sakat)",
+     "Ismaïla Sarr (sakat)",
+     "Jean-Philippe Mateta (sakat)",
+     "Quinten Timber (sakat)"
+    ],
+    "a": [
+     "Adrien Truffert (cezalı)",
+     "Alex Tóth (sakat)",
+     "Juanlu Sánchez (sakat)",
+     "Julián Araujo (sakat)"
+    ]
+   },
+   "durum": "bekliyor",
+   "son": false,
+   "hazir": false,
+   "not_": []
+  },
+  "3416408|Korner 14,5 Alt": {
+   "zaman": "2026-12-30T09:37+03:00",
+   "eksik0": {
+    "h": [
+     "Amadou Onana (sakat)",
+     "João Gomes (cezalı)",
+     "Leon Goretzka (sakat)",
+     "Victor Lindelöf (sakat)"
+    ],
+    "a": [
+     "Conor Bradley (sakat)",
+     "Hugo Ekitiké (sakat)",
+     "Miloš Kerkez (cezalı)",
+     "Ryan Gravenberch (sakat)",
+     "Virgil van Dijk (sakat)",
+     "Wataru Endo (sakat)"
+    ]
+   },
+   "durum": "bekliyor",
+   "son": false,
+   "hazir": false,
+   "not_": []
+  },
+  "3416406|Korner 13,5 Alt": {
+   "zaman": "2026-12-30T09:37+03:00",
+   "eksik0": {
+    "h": [
+     "Caleb Yirenkyi (cezalı)",
+     "Haji Wright (sakat)",
+     "Josh Eccles (sakat)",
+     "Taiwo Awoniyi (sakat)"
+    ],
+    "a": [
+     "Aaron Hickey (sakat)",
+     "Antoni Milambo (sakat)",
+     "Callum Wilson (sakat)",
+     "Jannik Schuster (sakat)",
+     "Kaye Furo (sakat)",
+     "Nathan Collins (sakat)",
+     "Rico Henry (sakat)"
+    ]
+   },
+   "durum": "bekliyor",
+   "son": false,
+   "hazir": false,
+   "not_": []
+  },
+  "3416409|ÇŞ X-2": {
+   "zaman": "2026-12-30T09:37+03:00",
+   "eksik0": {
+    "h": [
+     "Benjamin Lecomte (sakat)",
+     "Josh King (sakat)",
+     "Oscar Bobb (sakat)",
+     "Ryan Sessegnon (sakat)"
+    ],
+    "a": [
+     "Bukayo Saka (sakat)",
+     "Kepa Arrizabalaga (sakat)"
+    ]
+   },
+   "durum": "bekliyor",
+   "son": false,
+   "hazir": false,
+   "not_": []
+  },
+  "3416317|ÇŞ X-2": {
+   "zaman": "2026-12-30T09:37+03:00",
+   "eksik0": {
+    "h": [
+     "Morgan Boyes (sakat)",
+     "Unax Álvarez (sakat)"
+    ],
+    "a": [
+     "Calvin Miller (sakat)",
+     "Craig Halkett (sakat)",
+     "Harry Milne (sakat)",
+     "Stephen Kingsley (sakat)"
+    ]
+   },
+   "durum": "bekliyor",
+   "son": false,
+   "hazir": false,
+   "not_": []
+  },
+  "3416411|ÇŞ 1-X": {
+   "zaman": "2026-12-30T09:37+03:00",
+   "eksik0": {
+    "h": [
+     "Benjamin Šeško (sakat)",
+     "Carlos Baleba (sakat)",
+     "Leny Yoro (sakat)",
+     "Lisandro Martínez (sakat)",
+     "Manuel Ugarte (sakat)",
+     "Matheus Cunha (sakat)",
+     "Matthijs de Ligt (sakat)"
+    ],
+    "a": [
+     "Alan Browne (sakat)",
+     "Brian Brobbey (sakat)",
+     "Chemsdine Talbi (sakat)",
+     "Granit Xhaka (sakat)",
+     "Nilson Angulo (cezalı)",
+     "Romaine Mundle (sakat)",
+     "Thomas Meunier (sakat)"
+    ]
+   },
+   "durum": "bekliyor",
+   "son": false,
+   "hazir": false,
+   "not_": []
+  },
+  "3416313|MS 1": {
+   "zaman": "2026-12-30T09:37+03:00",
+   "eksik0": {
+    "h": [
+     "Daisuke Yokota (sakat)",
+     "Dan Neil (sakat)",
+     "Youssef Chermiti (sakat)"
+    ],
+    "a": [
+     "Bobby Wales (sakat)",
+     "Brad Halliday (sakat)",
+     "Finlay Robertson (sakat)",
+     "Owen Bevan (sakat)",
+     "Simon Murray (sakat)"
+    ]
+   },
+   "durum": "bekliyor",
+   "son": false,
+   "hazir": false,
+   "not_": []
+  },
+  "3416312|Korner 7,5 Üst": {
+   "zaman": "2026-12-30T09:37+03:00",
+   "eksik0": {
+    "h": [
+     "Ante Šuto (sakat)",
+     "Felix Passlack (sakat)",
+     "Kanayochukwu Megwa (sakat)",
+     "Rocky Bushiri (sakat)"
+    ],
+    "a": [
+     "Chris Mochrie (sakat)",
+     "Keanu Baccus (sakat)",
+     "Malik Dijksteel (sakat)"
+    ]
+   },
+   "durum": "bekliyor",
+   "son": false,
+   "hazir": false,
+   "not_": []
+  },
+  "3418914|MS 1 (Detroit kazanır)": {
+   "zaman": "2026-12-30T09:37+03:00",
+   "nba0": {
+    "h": [
+     "Jalen Duren",
+     "John Collins",
+     "Taurean Prince",
+     "Cade Cunningham"
+    ],
+    "a": []
+   },
+   "oran": [
+    1.06,
+    1.06
+   ],
+   "durum": "bekliyor",
+   "son": false,
+   "hazir": false,
+   "not_": [
+    "Oran 1,06 → 1,06, belirgin değişiklik yok"
+   ]
+  },
+  "3416408|İY 1,5 Üst": {
+   "zaman": "2026-12-30T09:37+03:00",
+   "eksik0": {
+    "h": [
+     "Amadou Onana (sakat)",
+     "João Gomes (cezalı)",
+     "Leon Goretzka (sakat)",
+     "Victor Lindelöf (sakat)"
+    ],
+    "a": [
+     "Conor Bradley (sakat)",
+     "Hugo Ekitiké (sakat)",
+     "Miloš Kerkez (cezalı)",
+     "Ryan Gravenberch (sakat)",
+     "Virgil van Dijk (sakat)",
+     "Wataru Endo (sakat)"
+    ]
+   },
+   "oran": [
+    1.84,
+    1.86
+   ],
+   "durum": "bekliyor",
+   "son": false,
+   "hazir": false,
+   "not_": [
+    "Oran 1,84 → 1,86, belirgin değişiklik yok"
+   ]
+  },
+  "3416410|3,5 Üst": {
+   "zaman": "2026-12-30T09:37+03:00",
+   "eksik0": {
+    "h": [
+     "Darnell Furlong (sakat)",
+     "Emersonn (sakat)",
+     "Exequiel Palacios (sakat)"
+    ],
+    "a": [
+     "Aarón Anselmino (sakat)",
+     "Emmanuel Emegha (sakat)",
+     "Jamie Gittens (sakat)",
+     "Jorrel Hato (sakat)",
+     "Marco Palestra (sakat)",
+     "Reece James (sakat)"
+    ]
+   },
+   "oran": [
+    2.21,
+    2.61
+   ],
+   "durum": "dikkat",
+   "son": false,
+   "hazir": false,
+   "not_": [
+    "Oran 2,21 → 2,61 yükseldi: piyasa bu seçime 7 puan daha az güveniyor"
+   ]
+  },
+  "3416412|Korner 10,5 Üst": {
+   "zaman": "2026-12-30T09:37+03:00",
+   "eksik0": {
+    "h": [
+     "Ben Chilwell (sakat)",
+     "Chadi Riad (sakat)",
+     "Cheick Doucouré (sakat)",
+     "Honest Ahanor (sakat)",
+     "Ismaïla Sarr (sakat)",
+     "Jean-Philippe Mateta (sakat)",
+     "Quinten Timber (sakat)"
+    ],
+    "a": [
+     "Adrien Truffert (cezalı)",
+     "Alex Tóth (sakat)",
+     "Juanlu Sánchez (sakat)",
+     "Julián Araujo (sakat)"
+    ]
+   },
+   "oran": [
+    1.99,
+    1.99
+   ],
+   "durum": "bekliyor",
+   "son": false,
+   "hazir": false,
+   "not_": [
+    "Oran 1,99 → 1,99, belirgin değişiklik yok"
+   ]
+  }
  }
 }

@@ -7,7 +7,7 @@
    "tutan": 13,
    "beklenen": 13.6,
    "donus": 15.09,
-   "bekleyen": 0
+   "bekleyen": 8
   },
   "tur": {
    "Sürpriz": {
@@ -15,42 +15,42 @@
     "tutan": 0,
     "beklenen": 0.2,
     "donus": 0.0,
-    "bekleyen": 0
+    "bekleyen": 1
    },
    "Günün Tek Maçı": {
     "n": 2,
     "tutan": 2,
     "beklenen": 1.6,
     "donus": 2.18,
-    "bekleyen": 0
+    "bekleyen": 1
    },
    "Basket": {
     "n": 3,
     "tutan": 2,
     "beklenen": 2.0,
     "donus": 2.13,
-    "bekleyen": 0
+    "bekleyen": 1
    },
    "1,5 Üst": {
     "n": 5,
     "tutan": 1,
     "beklenen": 2.9,
     "donus": 1.16,
-    "bekleyen": 0
+    "bekleyen": 2
    },
    "Korner": {
     "n": 6,
     "tutan": 5,
     "beklenen": 3.6,
     "donus": 6.09,
-    "bekleyen": 0
+    "bekleyen": 2
    },
    "Maç Sonucu": {
     "n": 5,
     "tutan": 2,
     "beklenen": 3.0,
     "donus": 2.37,
-    "bekleyen": 0
+    "bekleyen": 2
    },
    "Karışık": {
     "n": 1,
@@ -79,6 +79,21 @@
   ],
   "yorum": null,
   "duzeltme": [
+   {
+    "gun": "2026-12-30",
+    "sorun": "Hata analisti kırmızı kartı görmüyor, ilk yarı ve takım golü seçimlerinde neden bulamıyordu.",
+    "yapilan": "Kırmızı kart nedene yazılıyor. İlk yarı ve takım golünde pozisyon sayısına bakılıyor."
+   },
+   {
+    "gun": "2026-12-30",
+    "sorun": "Analizci iki takımın kendi korner ortalamasını toplayıp maç korneri sanıyordu (Southampton – West Ham'da 14 yazdı, doğrusu 11).",
+    "yapilan": "Ajanlara artık her takımın maçlarındaki toplam korner veriliyor, toplama hatasına yer kalmadı."
+   },
+   {
+    "gun": "2026-12-30",
+    "sorun": "Nesine'nin 1,5 Üst oynatmadığı maçın dış oranı da gelmiyordu, maç aday olamıyordu. 29 Aralık'ta hesabımızın %83 verdiği Benfica – Sporting (3-1) bu yüzden kupona giremedi.",
+    "yapilan": "Bütün liglerimizde 1,5, 2,5 ve 3,5 gol ile karşılıklı gol dış oranları artık BSD'den de alınıyor. 600 bitmiş maçta denendi."
+   },
    {
     "gun": "2026-12-29",
     "sorun": "Araştırmacı ortak kararda oy vermemişti, sitede yalnızca 3 oy görünüyordu.",
@@ -150,7 +165,7 @@
     "tutan": 6,
     "beklenen": 6.4,
     "donus": 6.81,
-    "bekleyen": 0
+    "bekleyen": 8
    },
    "tur": {
     "Sürpriz": {
@@ -158,42 +173,42 @@
      "tutan": 0,
      "beklenen": 0.1,
      "donus": 0.0,
-     "bekleyen": 0
+     "bekleyen": 1
     },
     "Günün Tek Maçı": {
      "n": 2,
      "tutan": 2,
      "beklenen": 1.6,
      "donus": 2.18,
-     "bekleyen": 0
+     "bekleyen": 1
     },
     "Basket": {
      "n": 1,
      "tutan": 1,
      "beklenen": 0.7,
      "donus": 1.05,
-     "bekleyen": 0
+     "bekleyen": 1
     },
     "1,5 Üst": {
      "n": 2,
      "tutan": 0,
      "beklenen": 1.1,
      "donus": 0.0,
-     "bekleyen": 0
+     "bekleyen": 2
     },
     "Korner": {
      "n": 3,
      "tutan": 2,
      "beklenen": 1.7,
      "donus": 2.34,
-     "bekleyen": 0
+     "bekleyen": 2
     },
     "Maç Sonucu": {
      "n": 2,
      "tutan": 1,
      "beklenen": 1.3,
      "donus": 1.24,
-     "bekleyen": 0
+     "bekleyen": 2
     }
    },
    "secim": {
@@ -213,6 +228,21 @@
    ],
    "yorum": null,
    "duzeltme": [
+    {
+     "gun": "2026-12-30",
+     "sorun": "Hata analisti kırmızı kartı görmüyor, ilk yarı ve takım golü seçimlerinde neden bulamıyordu.",
+     "yapilan": "Kırmızı kart nedene yazılıyor. İlk yarı ve takım golünde pozisyon sayısına bakılıyor."
+    },
+    {
+     "gun": "2026-12-30",
+     "sorun": "Analizci iki takımın kendi korner ortalamasını toplayıp maç korneri sanıyordu (Southampton – West Ham'da 14 yazdı, doğrusu 11).",
+     "yapilan": "Ajanlara artık her takımın maçlarındaki toplam korner veriliyor, toplama hatasına yer kalmadı."
+    },
+    {
+     "gun": "2026-12-30",
+     "sorun": "Nesine'nin 1,5 Üst oynatmadığı maçın dış oranı da gelmiyordu, maç aday olamıyordu. 29 Aralık'ta hesabımızın %83 verdiği Benfica – Sporting (3-1) bu yüzden kupona giremedi.",
+     "yapilan": "Bütün liglerimizde 1,5, 2,5 ve 3,5 gol ile karşılıklı gol dış oranları artık BSD'den de alınıyor. 600 bitmiş maçta denendi."
+    },
     {
      "gun": "2026-12-29",
      "sorun": "Araştırmacı ortak kararda oy vermemişti, sitede yalnızca 3 oy görünüyordu.",
