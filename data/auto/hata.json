@@ -1,5 +1,5 @@
 {
- "zaman": "2026-12-31T00:26+03:00",
+ "zaman": "2026-12-31T00:31+03:00",
  "esik": {
   "n": 20,
   "z": -2,
@@ -35,27 +35,28 @@
    "ad": "1,5 Üst"
   },
   "korner": {
-   "n": 13,
-   "tutan": 12,
-   "beklenen": 10.1,
+   "n": 15,
+   "tutan": 13,
+   "beklenen": 11.7,
    "cesit": {
     "Korner Üst": {
-     "n": 8,
-     "tutan": 7,
-     "beklenen": 6.0,
+     "n": 9,
+     "tutan": 8,
+     "beklenen": 6.8,
      "okuma": 1,
      "ders": null
     },
     "Korner Alt": {
-     "n": 5,
+     "n": 6,
      "tutan": 5,
-     "beklenen": 4.0,
+     "beklenen": 4.9,
      "okuma": 0,
      "ders": null
     }
    },
    "neden": {
-    "okuma": 1
+    "okuma": 1,
+    "belirsiz": 1
    },
    "ad": "Korner"
   },
@@ -177,11 +178,11 @@
    "ad": "Oran 1,07 ve altı"
   },
   "dn": {
-   "n": 17,
-   "tutan": 15,
-   "beklenen": 13.7,
-   "son_n": 17,
-   "z": 0.82,
+   "n": 19,
+   "tutan": 16,
+   "beklenen": 15.3,
+   "son_n": 19,
+   "z": 0.41,
    "dinlenme": null,
    "suphe": false,
    "ad": "Nesine'nin oran vermediği seçim"
@@ -208,9 +209,9 @@
   ]
  ],
  "kapanis": {
-  "n": 32,
+  "n": 33,
   "dustu": {
-   "n": 10,
+   "n": 11,
    "tutan": 5
   },
   "ayni": {
@@ -221,7 +222,7 @@
    "n": 13,
    "tutan": 6
   },
-  "ort": -0.43,
+  "ort": -0.36,
   "tur": {
    "gol": [
     9,
@@ -236,8 +237,8 @@
     0.33
    ],
    "genel": [
-    13,
-    -1.17
+    14,
+    -0.94
    ]
   }
  },
@@ -246,9 +247,45 @@
   "sans": 8,
   "okuma": 14,
   "arada": 8,
-  "belirsiz": 20
+  "belirsiz": 22
  },
  "yatan": [
+  {
+   "tur": "genel",
+   "gun": "2026-12-30",
+   "kupon": "Genel Kupon",
+   "kod": "g3416412",
+   "m": "Crystal Palace – Bournemouth",
+   "l": "İngiltere Premier Lig",
+   "p": "Korner 10,5 Üst",
+   "o": "1,99",
+   "pr": 39,
+   "skor": "İY 0-0, MS 0-2, İY korner 1-3",
+   "karar": "belirsiz",
+   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "isaret": [
+    "korner"
+   ],
+   "kapanis": 1.95
+  },
+  {
+   "tur": "korner",
+   "gun": "2026-12-30",
+   "kupon": "Korner Kuponu 1",
+   "kod": "3416407",
+   "m": "Newcastle Utd – Nottingham F.",
+   "l": "İngiltere Premier Lig",
+   "p": "Korner 13,5 Alt",
+   "o": "1,08",
+   "pr": 82,
+   "skor": "İY 2-0, MS 2-2, İY korner 6-4",
+   "karar": "belirsiz",
+   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "isaret": [
+    "dn"
+   ],
+   "kapanis": null
+  },
   {
    "tur": "genel",
    "gun": "2026-12-29",

@@ -906,6 +906,27 @@
    "pr": 79,
    "res": "won",
    "score": "İY 1-0, MS 2-0"
+  },
+  "3416407|Korner 13,5 Alt": {
+   "m": "Newcastle Utd – Nottingham F.",
+   "p": "Korner 13,5 Alt",
+   "pr": 82,
+   "res": "lost",
+   "score": "İY 2-0, MS 2-2, İY korner 6-4"
+  },
+  "3416412|Korner 6,5 Üst": {
+   "m": "Crystal Palace – Bournemouth",
+   "p": "Korner 6,5 Üst",
+   "pr": 81,
+   "res": "won",
+   "score": "İY 0-0, MS 0-2, İY korner 1-3"
+  },
+  "3416412|Korner 10,5 Üst": {
+   "m": "Crystal Palace – Bournemouth",
+   "p": "Korner 10,5 Üst",
+   "pr": 39,
+   "res": "lost",
+   "score": "İY 0-0, MS 0-2, İY korner 1-3"
   }
  }
 }
