@@ -30,7 +30,7 @@ En güvenilir kupon %78,0; art arda 5 basamak ≈ %28,9. Ek hata kontrolü: Maç
 3416412 | 22:30 Crystal Palace – Bournemouth | İngiltere Premier Lig | Korner 6,5 Üst 1,09 | piyasa 82.8 model - geçmiş 83.7 bizim veri 86.5 · Avrupa piyasası 82.8 → %81 (başa baş %91,7) | alt: Korner 13,5 Alt 1,09 (Nesine yok) (%81); Korner 12,5 Alt 1,19 (Nesine yok) (%74); Korner 7,5 Üst 1,11 (%71) | ⚠ Nesine'de yok, dış oran
   birleşik: gol 3,0 (1,5Ü %80, 2,5Ü %57, 3,5Ü %35) | korner 9,9 (7,5Ü %74, 8,5Ü %63, 9,5Ü %52, 10,5Ü %40) | sari 4,2 (3,5Ü %60, 4,5Ü %41)
   eksik (BSD): Crystal Palace: Ben Chilwell (sakat), Chadi Riad (sakat), Cheick Doucouré (sakat), Honest Ahanor (sakat), Ismaïla Sarr (sakat), Jean-Philippe Mateta (sakat), Quinten Timber (sakat); Bournemouth: Adrien Truffert (cezalı), Alex Tóth (sakat), Juanlu Sánchez (sakat), Julián Araujo (sakat)
-  oran hareketi: Ev 0,5 Alt 3,02→2,67, 1,5 Alt 4,00→3,63, 2,5 Alt 1,97→1,81, KG Yok 2,10→1,93
+  oran hareketi: Ev 0,5 Alt 3,02→2,64, 1,5 Alt 4,00→3,63, KG Yok 2,10→1,92, Ev 1,5 Alt 1,35→1,24
 
 ## Korner Kuponu 2 · oran 1,19 · güven %65.6 · risk: pas (başa baş için güven %84,0 gerekir)
 3416408 | 23:15 Aston Villa – Liverpool | İngiltere Premier Lig | Korner 14,5 Alt 1,09 | piyasa 82.9 model - geçmiş 89.8 bizim veri 90.2 · Avrupa piyasası 82.9 → %81 (başa baş %91,7) | alt: Korner 7,5 Üst 1,12 (Nesine yok) (%79); Korner 13,5 Alt 1,19 (Nesine yok) (%74); Korner 8,5 Üst 1,11 (%70) | ⚠ Nesine'de yok, dış oran
@@ -40,7 +40,7 @@ En güvenilir kupon %78,0; art arda 5 basamak ≈ %28,9. Ek hata kontrolü: Maç
 3416406 | 22:30 Coventry – Brentford | İngiltere Premier Lig | Korner 13,5 Alt 1,09 | piyasa 82.8 model - geçmiş 89.1 bizim veri 89.9 · Avrupa piyasası 82.8 → %81 (başa baş %91,7) | alt: Korner 6,5 Üst 1,09 (Nesine yok) (%81); Korner 12,5 Alt 1,18 (Nesine yok) (%75); Korner 7,5 Üst 1,11 (%71) | ⚠ Nesine'de yok, dış oran
   birleşik: gol 3,0 (1,5Ü %80, 2,5Ü %58, 3,5Ü %36) | korner 9,3 (7,5Ü %69, 8,5Ü %57, 9,5Ü %45, 10,5Ü %34) | sari 3,1 (3,5Ü %39, 4,5Ü %21)
   eksik (BSD): Coventry: Caleb Yirenkyi (cezalı), Haji Wright (sakat), Josh Eccles (sakat), Taiwo Awoniyi (sakat); Brentford: Aaron Hickey (sakat), Antoni Milambo (sakat), Callum Wilson (sakat), Jannik Schuster (sakat), Kaye Furo (sakat), Nathan Collins (sakat), Rico Henry (sakat)
-  oran hareketi: Ev 0,5 Alt 2,74→2,61, MS 2 1,59→1,52, Ev 1,5 Üst 2,42→2,54, ÇŞ 1-X 1,72→1,81
+  oran hareketi: Ev 0,5 Alt 2,74→2,62, ÇŞ 1-X 1,72→1,79, Ev 1,5 Üst 2,42→2,54, MS 1 3,52→3,79
 
 ## Maç Sonucu Kuponu 1 · oran 1,28 · güven %65.6 · risk: pas (başa baş için güven %78,1 gerekir)
 3416409 | 22:30 Fulham – Arsenal | İngiltere Premier Lig | ÇŞ X-2 1,11 | piyasa 85.7 model 80.0 geçmiş 82.4 · Football Analytics 83.2 · Avrupa piyasası 85.7 → %82 (başa baş %90,1) | alt: ÇŞ 1-2 1,06 (%76) | ⚠ Nesine'de yok, dış oran
@@ -82,7 +82,7 @@ g3416410 | 23:15 Ipswich Town – Chelsea | İngiltere Premier Lig | 3,5 Üst 2,
 g3416412 | 22:30 Crystal Palace – Bournemouth | İngiltere Premier Lig | Korner 10,5 Üst 1,99 | piyasa 40.6 model - geçmiş 40.2 bizim veri 36.6 · Avrupa piyasası 42.6 → %39 (başa baş %50,3) | alt: 3,5 Üst 2,33 (%35); İY 1,5 Üst 2,15 (%38); İY Korner 4,5 Üst 1,65 (%47); Korner 9,5 Üst 1,58 (%50)
   birleşik: gol 3,0 (1,5Ü %80, 2,5Ü %57, 3,5Ü %35) | korner 9,9 (7,5Ü %74, 8,5Ü %63, 9,5Ü %52, 10,5Ü %40) | sari 4,2 (3,5Ü %60, 4,5Ü %41)
   eksik (BSD): Crystal Palace: Ben Chilwell (sakat), Chadi Riad (sakat), Cheick Doucouré (sakat), Honest Ahanor (sakat), Ismaïla Sarr (sakat), Jean-Philippe Mateta (sakat), Quinten Timber (sakat); Bournemouth: Adrien Truffert (cezalı), Alex Tóth (sakat), Juanlu Sánchez (sakat), Julián Araujo (sakat)
-  oran hareketi: Ev 0,5 Alt 3,02→2,67, 1,5 Alt 4,00→3,63, 2,5 Alt 1,97→1,81, KG Yok 2,10→1,93
+  oran hareketi: Ev 0,5 Alt 3,02→2,64, 1,5 Alt 4,00→3,63, KG Yok 2,10→1,92, Ev 1,5 Alt 1,35→1,24
 
 ## Yedek: 1,5 Üst (yalnızca bu türün kuponuna ve Günün Tek Maçı kuponuna girer)
 3409912 | 23:15 Estoril Praia – Alverca | Portekiz Premier Lig | 1,5 Üst 1,11 | piyasa 75.2 model 78.1 geçmiş 73.6 · Football Analytics 77.0 · Avrupa piyasası 75.4 → %76 (başa baş %90,1) | alt: - | ⚠ hata analisti: ek kontrolü geçmedi (beklenen toplam gol hem modelde hem bizim veride en az 2,9 olmalı)
@@ -111,14 +111,14 @@ g3416317 | 22:45 St. Johnstone – Hearts | İskoçya Premiership | İY 1,5 Üst
 g3416406 | 22:30 Coventry – Brentford | İngiltere Premier Lig | 3,5 Üst 2,16 | piyasa 38.5 model 34.2 geçmiş 35.5 · Avrupa piyasası 38.4 → %36 (başa baş %46,3) | alt: İY 1,5 Üst 2,03 (%39); Korner 10,5 Üst 1,96 (%38); İY Korner 4,5 Üst 1,63 (%46); Korner 9,5 Üst 1,56 (%50)
   birleşik: gol 3,0 (1,5Ü %80, 2,5Ü %58, 3,5Ü %36) | korner 9,3 (7,5Ü %69, 8,5Ü %57, 9,5Ü %45, 10,5Ü %34) | sari 3,1 (3,5Ü %39, 4,5Ü %21)
   eksik (BSD): Coventry: Caleb Yirenkyi (cezalı), Haji Wright (sakat), Josh Eccles (sakat), Taiwo Awoniyi (sakat); Brentford: Aaron Hickey (sakat), Antoni Milambo (sakat), Callum Wilson (sakat), Jannik Schuster (sakat), Kaye Furo (sakat), Nathan Collins (sakat), Rico Henry (sakat)
-  oran hareketi: Ev 0,5 Alt 2,74→2,61, MS 2 1,59→1,52, Ev 1,5 Üst 2,42→2,54, ÇŞ 1-X 1,72→1,81
+  oran hareketi: Ev 0,5 Alt 2,74→2,62, ÇŞ 1-X 1,72→1,79, Ev 1,5 Üst 2,42→2,54, MS 1 3,52→3,79
 g3416312 | 22:45 Hibernian – St. Mirren | İskoçya Premiership | İY 1,5 Üst 2,18 | piyasa 38.2 model 31.5 geçmiş 38.9 · Avrupa piyasası 38.8 → %34 (başa baş %45,9) | alt: -
   birleşik: gol 3,0 (1,5Ü %80, 2,5Ü %58, 3,5Ü %35) | korner 10,7 (7,5Ü %81, 8,5Ü %72, 9,5Ü %61, 10,5Ü %50) | sari 4,6 (3,5Ü %67, 4,5Ü %49)
   eksik (BSD): Hibernian: Ante Šuto (sakat), Felix Passlack (sakat), Kanayochukwu Megwa (sakat), Rocky Bushiri (sakat); St. Mirren: Chris Mochrie (sakat), Keanu Baccus (sakat), Malik Dijksteel (sakat)
   oran hareketi: MS 2 4,13→3,77, ÇŞ X-2 1,88→1,77, Dep 1,5 Üst 2,86→2,71, Ev 1,5 Alt 1,94→1,84
 
 ## Bu sabahki kaynaklar
-Geldi: nesine_skor (0), nesine_bulten (239), iddaa_lab (143), arsiv (1434), iddaa_gecmis (14), football_analytics (7), odds_api (24), sportmonks (514), openligadb (144), sportmonks_oran (13), canli_oneri (27), bsd (14), nba (29), bsd_oran (14)
+Geldi: nesine_skor (0), nesine_bulten (240), iddaa_lab (143), arsiv (1434), iddaa_gecmis (14), football_analytics (7), odds_api (24), sportmonks (514), openligadb (144), sportmonks_oran (13), canli_oneri (27), bsd (14), nba (29), bsd_oran (14)
 Gelmedi: clubelo (URLError)
 Yoklanan açık kaynaklar: OpenLigaDB yanıt verdi, TheSportsDB yanıt verdi. Tüm liste ve nedenleri: data/kaynak_listesi.json
 

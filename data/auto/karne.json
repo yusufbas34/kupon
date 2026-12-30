@@ -290,6 +290,12 @@
   "beklenen": 1.3,
   "donus": 1.1
  },
+ "ikili": {
+  "n": 0,
+  "tutan": 0,
+  "beklenen": 0,
+  "donus": 0
+ },
  "taslak": {
   "secim": {
    "ortak": {
