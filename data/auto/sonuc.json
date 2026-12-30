@@ -934,6 +934,48 @@
    "pr": 78,
    "res": "won",
    "score": "İY 1-0, MS 1-0, İY korner 3-4"
+  },
+  "3416314|1,5 Üst": {
+   "m": "Dundee Utd – Celtic",
+   "p": "1,5 Üst",
+   "pr": 84,
+   "res": "won",
+   "score": "İY 1-1, MS 1-2"
+  },
+  "3416317|1,5 Üst": {
+   "m": "St. Johnstone – Hearts",
+   "p": "1,5 Üst",
+   "pr": 80,
+   "res": "lost",
+   "score": "İY 0-0, MS 0-0"
+  },
+  "3416317|ÇŞ X-2": {
+   "m": "St. Johnstone – Hearts",
+   "p": "ÇŞ X-2",
+   "pr": 80,
+   "res": "won",
+   "score": "İY 0-0, MS 0-0"
+  },
+  "3416313|MS 1": {
+   "m": "Rangers – Dundee",
+   "p": "MS 1",
+   "pr": 79,
+   "res": "won",
+   "score": "İY 2-0, MS 3-0"
+  },
+  "3416315|1,5 Üst": {
+   "m": "Kilmarnock – Falkirk",
+   "p": "1,5 Üst",
+   "pr": 78,
+   "res": "won",
+   "score": "İY 2-0, MS 2-1"
+  },
+  "3416316|1,5 Üst": {
+   "m": "Aberdeen – Motherwell",
+   "p": "1,5 Üst",
+   "pr": 77,
+   "res": "won",
+   "score": "İY 1-1, MS 1-1"
   }
  }
 }
