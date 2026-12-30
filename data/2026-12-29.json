@@ -4,7 +4,7 @@
  "attempt": 2,
  "oddsAt": "29 Ara 00.40 (Nesine)",
  "note": "Merdivenin 1. basamağı (2. deneme). Basket maçı kupon yayınlanmadan başladığı için basket kuponu yok. Bugünün önerisi: bu hafta ara ver (son 7 gün net yaklaşık -6,4 birim, -5 eşiği aşıldı); ille oynanacaksa Günün Tek Maçı 3414405 (Birmingham-Cardiff ÇŞ 1-2), en çok kasanın %0,5'i, kayıptan sonra miktar artırma. En güvenilir kupon %76,0; art arda 5 basamak ≈ %25,4. Ek hata kontrolü: Maçta 1,5 Üst; 0 aday geçti. Kaybetmeyi göze alabileceğin kadarıyla oyna kral.",
- "status": "pending",
+ "status": "skipped",
  "coupons": [
   {
    "conf": 58.5,
@@ -166,8 +166,8 @@
      "pm": 80,
      "pr": 78,
      "px": 80.4,
-     "res": "pending",
-     "score": "",
+     "res": "lost",
+     "score": "İY 0-0, MS 0-0",
      "src": [
       "Nesine bülteni (29 Ara 00.40)",
       "iddaa·lab modeli (29 Ara 00.40)",
@@ -362,8 +362,8 @@
      "pm": 76.3,
      "pr": 75,
      "px": 75.7,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 1-1, MS 1-1",
      "src": [
       "Nesine bülteni (29 Ara 00.40)",
       "iddaa·lab modeli (29 Ara 00.40)",
@@ -440,7 +440,7 @@
      "hesap"
     ]
    },
-   "status": "pending",
+   "status": "lost",
    "tur": "gol"
   },
   {
@@ -600,8 +600,8 @@
      "pm": 74,
      "pr": 74,
      "px": 73.6,
-     "res": "pending",
-     "score": "",
+     "res": "lost",
+     "score": "İY 0-0, MS 1-0",
      "src": [
       "Nesine bülteni (29 Ara 00.40)",
       "iddaa·lab modeli (29 Ara 00.40)",
@@ -795,8 +795,8 @@
      "pm": 72.6,
      "pr": 72,
      "px": 72.3,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 2-0, MS 2-2",
      "src": [
       "Nesine bülteni (29 Ara 00.40)",
       "iddaa·lab modeli (29 Ara 00.40)",
@@ -871,7 +871,7 @@
      "hesap"
     ]
    },
-   "status": "pending",
+   "status": "lost",
    "tur": "gol"
   },
   {
@@ -1035,8 +1035,8 @@
      "pm": 83.5,
      "pr": 82,
      "px": null,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 0-3, MS 0-5, İY korner 0-7",
      "src": [
       "Nesine bülteni (29 Ara 00.40)",
       "iddaa·lab modeli (29 Ara 00.40)",
@@ -1231,8 +1231,8 @@
      "pm": 75.5,
      "pr": 74,
      "px": null,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 1-1, MS 2-2, İY korner 2-2",
      "src": [
       "Nesine bülteni (29 Ara 00.40)",
       "iddaa·lab modeli (29 Ara 00.40)",
@@ -1301,7 +1301,7 @@
      "hesap"
     ]
    },
-   "status": "pending",
+   "status": "won",
    "tur": "korner"
   },
   {
@@ -1466,8 +1466,8 @@
      "pm": 75.5,
      "pr": 74,
      "px": null,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 0-0, MS 0-3, İY korner 2-2",
      "src": [
       "Nesine bülteni (29 Ara 00.40)",
       "iddaa·lab modeli (29 Ara 00.40)",
@@ -1657,8 +1657,8 @@
      "pm": 73.1,
      "pr": 72,
      "px": null,
-     "res": "pending",
-     "score": "",
+     "res": "lost",
+     "score": "İY 0-0, MS 0-3, İY korner 1-0",
      "src": [
       "Nesine bülteni (29 Ara 00.40)",
       "iddaa·lab modeli (29 Ara 00.40)",
@@ -1727,7 +1727,7 @@
      "hesap"
     ]
    },
-   "status": "pending",
+   "status": "lost",
    "tur": "korner"
   },
   {
@@ -1894,8 +1894,8 @@
      "pm": 87.2,
      "pr": 85,
      "px": 86.5,
-     "res": "pending",
-     "score": "",
+     "res": "lost",
+     "score": "İY 0-4, MS 0-6",
      "src": [
       "Nesine bülteni (29 Ara 00.40)",
       "iddaa·lab modeli (29 Ara 00.40)",
@@ -2087,9 +2087,9 @@
      "pl": 81.3,
      "pm": 86.8,
      "pr": 84,
-     "px": 87.0,
-     "res": "pending",
-     "score": "",
+     "px": 87,
+     "res": "won",
+     "score": "İY 1-1, MS 3-2",
      "src": [
       "Nesine bülteni (29 Ara 00.40)",
       "iddaa·lab modeli (29 Ara 00.40)",
@@ -2162,7 +2162,7 @@
      "hesap"
     ]
    },
-   "status": "pending",
+   "status": "lost",
    "tur": "sonuc"
   },
   {
@@ -2323,8 +2323,8 @@
      "pm": 83.8,
      "pr": 81,
      "px": 83.7,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 1-0, MS 1-0",
      "src": [
       "Nesine bülteni (29 Ara 00.40)",
       "iddaa·lab modeli (29 Ara 00.40)",
@@ -2517,8 +2517,8 @@
      "pm": 82.5,
      "pr": 76,
      "px": 82.5,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 0-0, MS 0-0",
      "src": [
       "Nesine bülteni (29 Ara 00.40)",
       "iddaa·lab modeli (29 Ara 00.40)",
@@ -2592,7 +2592,7 @@
      "hesap"
     ]
    },
-   "status": "pending",
+   "status": "won",
    "tur": "sonuc"
   },
   {
@@ -2754,8 +2754,8 @@
      "pm": 76.5,
      "pr": 76,
      "px": 77.4,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 1-2, MS 3-4",
      "src": [
       "Nesine bülteni (29 Ara 00.40)",
       "iddaa·lab modeli (29 Ara 00.40)",
@@ -2829,7 +2829,7 @@
      "hesap"
     ]
    },
-   "status": "pending",
+   "status": "won",
    "tur": "tek"
   },
   {
@@ -3001,8 +3001,8 @@
      "pm": 41.4,
      "pr": 38,
      "px": null,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 2-1, MS 3-1",
      "src": [
       "Nesine bülteni (29 Ara 00.40)",
       "iddaa·lab modeli (29 Ara 00.40)",
@@ -3199,8 +3199,8 @@
      "pm": 41.1,
      "pr": 38,
      "px": null,
-     "res": "pending",
-     "score": "",
+     "res": "lost",
+     "score": "İY 0-0",
      "src": [
       "Nesine bülteni (29 Ara 00.40)",
       "iddaa·lab modeli (29 Ara 00.40)",
@@ -3400,8 +3400,8 @@
      "pm": 40.7,
      "pr": 39,
      "px": null,
-     "res": "pending",
-     "score": "",
+     "res": "lost",
+     "score": "İY 0-0, MS 0-1, İY korner 4-0",
      "src": [
       "Nesine bülteni (29 Ara 00.40)",
       "iddaa·lab modeli (29 Ara 00.40)",
@@ -3470,7 +3470,7 @@
      "hesap"
     ]
    },
-   "status": "pending",
+   "status": "lost",
    "tur": "genel"
   }
  ]

@@ -520,5 +520,278 @@
     ]
    }
   ]
+ },
+ "2026-12-30": {
+  "oddsAt": "30 Ara 05.34 (Nesine)",
+  "coupons": [
+   {
+    "name": "1,5 Üst Kuponu 1",
+    "tur": "gol",
+    "odd": "1,27",
+    "conf": 68.0,
+    "status": "pending",
+    "items": [
+     {
+      "code": 3416314,
+      "m": "Dundee Utd – Celtic",
+      "l": "İskoçya Premiership",
+      "t": "22:45",
+      "p": "1,5 Üst",
+      "o": "1,08",
+      "pr": 84,
+      "res": "pending",
+      "score": ""
+     },
+     {
+      "code": 3416410,
+      "m": "Ipswich Town – Chelsea",
+      "l": "İngiltere Premier Lig",
+      "t": "23:15",
+      "p": "1,5 Üst",
+      "o": "1,18",
+      "pr": 81,
+      "res": "pending",
+      "score": ""
+     }
+    ]
+   },
+   {
+    "name": "1,5 Üst Kuponu 2",
+    "tur": "gol",
+    "odd": "1,25",
+    "conf": 60.1,
+    "status": "pending",
+    "items": [
+     {
+      "code": 3416315,
+      "m": "Kilmarnock – Falkirk",
+      "l": "İskoçya Premiership",
+      "t": "22:45",
+      "p": "1,5 Üst",
+      "o": "1,18",
+      "pr": 78,
+      "res": "pending",
+      "score": ""
+     },
+     {
+      "code": 3416316,
+      "m": "Aberdeen – Motherwell",
+      "l": "İskoçya Premiership",
+      "t": "22:45",
+      "p": "1,5 Üst",
+      "o": "1,06",
+      "pr": 77,
+      "res": "pending",
+      "score": ""
+     }
+    ]
+   },
+   {
+    "name": "Korner Kuponu 1",
+    "tur": "korner",
+    "odd": "1,18",
+    "conf": 66.4,
+    "status": "pending",
+    "items": [
+     {
+      "code": 3416407,
+      "m": "Newcastle Utd – Nottingham F.",
+      "l": "İngiltere Premier Lig",
+      "t": "22:30",
+      "p": "Korner 13,5 Alt",
+      "o": "1,08",
+      "pr": 82,
+      "res": "pending",
+      "score": ""
+     },
+     {
+      "code": 3416412,
+      "m": "Crystal Palace – Bournemouth",
+      "l": "İngiltere Premier Lig",
+      "t": "22:30",
+      "p": "Korner 6,5 Üst",
+      "o": "1,09",
+      "pr": 81,
+      "res": "pending",
+      "score": ""
+     }
+    ]
+   },
+   {
+    "name": "Korner Kuponu 2",
+    "tur": "korner",
+    "odd": "1,19",
+    "conf": 65.6,
+    "status": "pending",
+    "items": [
+     {
+      "code": 3416408,
+      "m": "Aston Villa – Liverpool",
+      "l": "İngiltere Premier Lig",
+      "t": "23:15",
+      "p": "Korner 14,5 Alt",
+      "o": "1,09",
+      "pr": 81,
+      "res": "pending",
+      "score": ""
+     },
+     {
+      "code": 3416406,
+      "m": "Coventry – Brentford",
+      "l": "İngiltere Premier Lig",
+      "t": "22:30",
+      "p": "Korner 13,5 Alt",
+      "o": "1,09",
+      "pr": 81,
+      "res": "pending",
+      "score": ""
+     }
+    ]
+   },
+   {
+    "name": "Maç Sonucu Kuponu 1",
+    "tur": "sonuc",
+    "odd": "1,28",
+    "conf": 65.6,
+    "status": "pending",
+    "items": [
+     {
+      "code": 3416409,
+      "m": "Fulham – Arsenal",
+      "l": "İngiltere Premier Lig",
+      "t": "22:30",
+      "p": "ÇŞ X-2",
+      "o": "1,11",
+      "pr": 82,
+      "res": "pending",
+      "score": ""
+     },
+     {
+      "code": 3416317,
+      "m": "St. Johnstone – Hearts",
+      "l": "İskoçya Premiership",
+      "t": "22:45",
+      "p": "ÇŞ X-2",
+      "o": "1,15",
+      "pr": 80,
+      "res": "pending",
+      "score": ""
+     }
+    ]
+   },
+   {
+    "name": "Maç Sonucu Kuponu 2",
+    "tur": "sonuc",
+    "odd": "1,29",
+    "conf": 62.4,
+    "status": "pending",
+    "items": [
+     {
+      "code": 3416411,
+      "m": "Man. Utd – Sunderland",
+      "l": "İngiltere Premier Lig",
+      "t": "22:30",
+      "p": "ÇŞ 1-X",
+      "o": "1,15",
+      "pr": 79,
+      "res": "pending",
+      "score": ""
+     },
+     {
+      "code": 3416313,
+      "m": "Rangers – Dundee",
+      "l": "İskoçya Premiership",
+      "t": "22:45",
+      "p": "MS 1",
+      "o": "1,12",
+      "pr": 79,
+      "res": "pending",
+      "score": ""
+     }
+    ]
+   },
+   {
+    "name": "Günün Tek Maçı",
+    "tur": "tek",
+    "odd": "1,12",
+    "conf": 78,
+    "status": "pending",
+    "items": [
+     {
+      "code": 3416312,
+      "m": "Hibernian – St. Mirren",
+      "l": "İskoçya Premiership",
+      "t": "22:45",
+      "p": "Korner 7,5 Üst",
+      "o": "1,12",
+      "pr": 78,
+      "res": "pending",
+      "score": ""
+     }
+    ]
+   },
+   {
+    "name": "Basket Kuponu",
+    "tur": "basket",
+    "odd": "1,06",
+    "conf": 71,
+    "status": "pending",
+    "items": [
+     {
+      "code": 3418914,
+      "m": "Detroit – New Orleans",
+      "l": "NBA",
+      "t": "03:00",
+      "p": "MS 1 (Detroit kazanır)",
+      "o": "1,06",
+      "pr": 71,
+      "res": "pending",
+      "score": ""
+     }
+    ]
+   },
+   {
+    "name": "Genel Kupon",
+    "tur": "genel",
+    "odd": "8,09",
+    "conf": 6.4,
+    "status": "pending",
+    "items": [
+     {
+      "code": 3416408,
+      "m": "Aston Villa – Liverpool",
+      "l": "İngiltere Premier Lig",
+      "t": "23:15",
+      "p": "İY 1,5 Üst",
+      "o": "1,84",
+      "pr": 42,
+      "res": "pending",
+      "score": ""
+     },
+     {
+      "code": 3416410,
+      "m": "Ipswich Town – Chelsea",
+      "l": "İngiltere Premier Lig",
+      "t": "23:15",
+      "p": "3,5 Üst",
+      "o": "2,21",
+      "pr": 39,
+      "res": "pending",
+      "score": ""
+     },
+     {
+      "code": 3416412,
+      "m": "Crystal Palace – Bournemouth",
+      "l": "İngiltere Premier Lig",
+      "t": "22:30",
+      "p": "Korner 10,5 Üst",
+      "o": "1,99",
+      "pr": 39,
+      "res": "pending",
+      "score": ""
+     }
+    ]
+   }
+  ]
  }
 }

@@ -15,7 +15,6 @@
      "code": 3409916,
      "dn": false,
      "id": "3409916",
-     "kisa": true,
      "l": "Portekiz Premier Lig",
      "m": "Gil Vicente – Arouca",
      "mbs": 1,
@@ -68,7 +67,6 @@
      "code": 3409911,
      "dn": false,
      "id": "3409911",
-     "kisa": true,
      "l": "Portekiz Premier Lig",
      "m": "Maritimo – Braga",
      "mbs": 1,
@@ -184,7 +182,6 @@
      "dn": false,
      "id": "g3409916",
      "k": "g3409916",
-     "kisa": true,
      "l": "Portekiz Premier Lig",
      "m": "Gil Vicente – Arouca",
      "mbs": 1,
@@ -248,7 +245,6 @@
      "dn": false,
      "id": "g3409911",
      "k": "g3409911",
-     "kisa": true,
      "l": "Portekiz Premier Lig",
      "m": "Maritimo – Braga",
      "mbs": 1,
@@ -300,7 +296,6 @@
      "dn": false,
      "id": "g3409910",
      "k": "g3409910",
-     "kisa": true,
      "l": "Portekiz Premier Lig",
      "m": "Porto – N. Madeira",
      "mbs": 1,
@@ -388,7 +383,6 @@
      "code": 3409910,
      "dn": true,
      "id": "3409910",
-     "kisa": true,
      "l": "Portekiz Premier Lig",
      "m": "Porto – N. Madeira",
      "mbs": 1,
@@ -487,8 +481,8 @@
      "pa": 57.4,
      "pm": 76.4,
      "pr": 66,
-     "res": "pending",
-     "score": "",
+     "res": "won",
+     "score": "İY 60-47, MS 110-107",
      "src": [
       "Nesine basket bülteni (28 Ara 14.29)",
       "iddaa.com takım geçmişi (son 20 maç)",
@@ -540,7 +534,7 @@
     ]
    },
    "sport": "basketbol",
-   "status": "pending",
+   "status": "won",
    "tur": "basket"
   }
  ]
