@@ -101,6 +101,11 @@ export function macIst(d) {
   for (const m of (Array.isArray(d?.d) ? d.d : [])) {
     const x = {};
     for (const s of m.SE || []) { const h = Number(s.H), a = Number(s.A); if (AD[s.ET] && Number.isFinite(h) && Number.isFinite(a)) x[AD[s.ET]] = [h, a]; }
+    const E = Object.fromEntries((m.ES || []).map(s => [s.T, [Number(s.H), Number(s.A)]])), bitti = m.S === 5 && ["MS", "UZ", "UZS", "PEN", "AET"].includes(String(m.ST).toUpperCase());
+    if (m.BTIP === 1) {                      // futbol: 90 dakika skoru; bitmiş maçta 3, sürende 1
+      const sk = bitti ? E[3] : E[1];
+      if (sk && sk.every(Number.isFinite) && (bitti || m.S === 4)) { x.skor = sk; if (bitti) x.bitti = true; if (E[2] && E[2].every(Number.isFinite)) x.iy = E[2]; }
+    }
     if (Object.keys(x).length) R[Number(m.C)] = x;
   }
   return R;

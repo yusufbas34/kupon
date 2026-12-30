@@ -33,7 +33,7 @@ export default {
       return ver({ durum: "hata", neden: "adres" }, 404);
     }
     if (new URL(req.url).pathname === "/canli-ist") {      // canlı maçların şut, isabet, xG, korner sayıları: Nesine'nin açık maç kaydı, tarayıcı doğrudan okuyamıyor
-      const L = [...new Set((new URL(req.url).searchParams.get("k") || "").split(",").filter(x => /^\d{5,9}$/.test(x)))].slice(0, 12).map(Number), k = L.join();
+      const L = [...new Set((new URL(req.url).searchParams.get("k") || "").split(",").filter(x => /^\d{5,9}$/.test(x)))].slice(0, 20).map(Number), k = L.join();
       if (req.method !== "GET" || !L.length) return ver({ durum: "hata", neden: "adres" }, 404);
       if (IST.k !== k || Date.now() - IST.t > 2e4) {
         const d = await fetch("https://ls.nesine.com/api/v2/LiveScore/GetMatchDetailByCodeList", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(L), signal: AbortSignal.timeout(6000) }).then(r => (r.ok ? r.json() : null)).catch(() => null);

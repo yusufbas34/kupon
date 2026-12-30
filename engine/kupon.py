@@ -1206,8 +1206,8 @@ def sonuc():
     if not bek: print("bekleyen maç yok"); return
     R = skor_al(sorted({int(i["code"]) for _, _, i in bek})); n = 0; DV = oku(os.path.join(AUTO, "devre.json"), {})
     for g, k, i in bek:
-        z = DV.get(str(i["code"])) or {}; ik = z.get("korner"); kn = f", İY korner {ik[0]}-{ik[1]}" if ik and "Korner" in i["p"] else ""
-        if int(i["code"]) in R: ft, iy, ek = R[int(i["code"])]; kt = ist({"ist": ek[2]}, "korner"); kn = kn or (f", korner {kt[0]:.0f}-{kt[1]:.0f}" if kt and "Korner" in i["p"] else ""); sk = (f"İY {iy[0]}-{iy[1]}, " if iy else "") + f"MS {ft[0]}-{ft[1]}{kn}"; v = sonucla(i["p"], i["m"], ft, iy, ik, kt)
+        z = DV.get(str(i["code"])) or {}; ik = z.get("korner"); kn = f", İY korner {ik[0]}-{ik[1]}" if ik and i["p"].startswith("İY Korner") else ""
+        if int(i["code"]) in R: ft, iy, ek = R[int(i["code"])]; kt = ist({"ist": ek[2]}, "korner"); kn = kn or (f", korner {kt[0]:.0f}-{kt[1]:.0f}" if kt and "Korner" in i["p"] and not i["p"].startswith("İY") else ""); sk = (f"İY {iy[0]}-{iy[1]}, " if iy else "") + f"MS {ft[0]}-{ft[1]}{kn}"; v = sonucla(i["p"], i["m"], ft, iy, ik, kt)
         elif z and i["p"].startswith("İY "):      # ilk yarı seçimi devre arasında belli olur
             iy = z["iy"]; sk = f"İY {iy[0]}-{iy[1]}{kn}"; v = sonucla(i["p"], i["m"], iy, iy, ik)
             if v is None: continue
