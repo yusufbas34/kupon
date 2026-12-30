@@ -797,5 +797,47 @@
   ]
  },
  "ok": true,
- "gece": []
+ "gece": [
+  {
+   "c": 3418914,
+   "t": "2026-12-31T03:00+03:00",
+   "h": "Detroit",
+   "a": "New Orleans",
+   "eh": [
+    "Jalen Duren",
+    "John Collins",
+    "Taurean Prince",
+    "Cade Cunningham"
+   ],
+   "ea": []
+  },
+  {
+   "c": 3418912,
+   "t": "2026-12-31T03:30+03:00",
+   "h": "Toronto",
+   "a": "Washington",
+   "eh": [
+    "Scottie Barnes",
+    "Trayce Jackson-Davis",
+    "Kawhi Leonard"
+   ],
+   "ea": [
+    "Kristaps Porzingis",
+    "Moses Moody",
+    "Tristan Vukcevic",
+    "Justin Champagnie",
+    "Jamir Watkins"
+   ]
+  },
+  {
+   "c": 3418911,
+   "t": "2026-12-31T04:00+03:00",
+   "h": "Chicago",
+   "a": "Boston",
+   "eh": [
+    "Jalen Smith"
+   ],
+   "ea": []
+  }
+ ]
 }
