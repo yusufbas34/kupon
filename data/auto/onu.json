@@ -623,7 +623,7 @@
  },
  "2026-12-30": {
   "3416314|1,5 Üst": {
-   "zaman": "2026-12-30T21:40+03:00",
+   "zaman": "2026-12-30T21:55+03:00",
    "eksik0": {
     "h": [
      "Lyall Cameron (sakat)",
@@ -637,16 +637,16 @@
     ]
    },
    "kadro": true,
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
+   "durum": "tamam",
+   "son": true,
+   "hazir": true,
    "not_": [
     "Dundee Utd: beklenen 11'den 1 değişiklik, olağan",
     "Celtic: beklenen 11'den 2 değişiklik, olağan"
    ]
   },
   "3416410|1,5 Üst": {
-   "zaman": "2026-12-30T21:40+03:00",
+   "zaman": "2026-12-30T21:55+03:00",
    "eksik0": {
     "h": [
      "Darnell Furlong (sakat)",
@@ -713,7 +713,7 @@
    ]
   },
   "3416407|Korner 13,5 Alt": {
-   "zaman": "2026-12-30T21:40+03:00",
+   "zaman": "2026-12-30T21:55+03:00",
    "eksik0": {
     "h": [
      "Ewen Jaouen (sakat)",
@@ -736,7 +736,7 @@
    ]
   },
   "3416412|Korner 6,5 Üst": {
-   "zaman": "2026-12-30T21:40+03:00",
+   "zaman": "2026-12-30T21:55+03:00",
    "eksik0": {
     "h": [
      "Ben Chilwell (sakat)",
@@ -764,7 +764,7 @@
    ]
   },
   "3416408|Korner 14,5 Alt": {
-   "zaman": "2026-12-30T21:40+03:00",
+   "zaman": "2026-12-30T21:55+03:00",
    "eksik0": {
     "h": [
      "Amadou Onana (sakat)",
@@ -787,7 +787,7 @@
    "not_": []
   },
   "3416406|Korner 13,5 Alt": {
-   "zaman": "2026-12-30T21:40+03:00",
+   "zaman": "2026-12-30T21:55+03:00",
    "eksik0": {
     "h": [
      "Caleb Yirenkyi (cezalı)",
@@ -815,7 +815,7 @@
    ]
   },
   "3416409|ÇŞ X-2": {
-   "zaman": "2026-12-30T21:40+03:00",
+   "zaman": "2026-12-30T21:55+03:00",
    "eksik0": {
     "h": [
      "Benjamin Lecomte (sakat)",
@@ -838,7 +838,7 @@
    ]
   },
   "3416317|ÇŞ X-2": {
-   "zaman": "2026-12-30T21:40+03:00",
+   "zaman": "2026-12-30T21:55+03:00",
    "eksik0": {
     "h": [
      "Morgan Boyes (sakat)",
@@ -852,16 +852,16 @@
     ]
    },
    "kadro": true,
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
+   "durum": "tamam",
+   "son": true,
+   "hazir": true,
    "not_": [
     "St. Johnstone: beklenen 11'den 2 değişiklik, olağan",
     "Hearts: beklenen 11'den 3 değişiklik, olağan"
    ]
   },
   "3416411|ÇŞ 1-X": {
-   "zaman": "2026-12-30T21:40+03:00",
+   "zaman": "2026-12-30T21:55+03:00",
    "eksik0": {
     "h": [
      "Benjamin Šeško (sakat)",
@@ -891,7 +891,7 @@
    ]
   },
   "3416313|MS 1": {
-   "zaman": "2026-12-30T21:40+03:00",
+   "zaman": "2026-12-30T21:55+03:00",
    "eksik0": {
     "h": [
      "Daisuke Yokota (sakat)",
@@ -907,15 +907,15 @@
     ]
    },
    "kadro": true,
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
+   "durum": "tamam",
+   "son": true,
+   "hazir": true,
    "not_": [
     "Dundee: beklenen 11'den 1 değişiklik, olağan"
    ]
   },
   "3416312|Korner 7,5 Üst": {
-   "zaman": "2026-12-30T21:40+03:00",
+   "zaman": "2026-12-30T21:55+03:00",
    "eksik0": {
     "h": [
      "Ante Šuto (sakat)",
@@ -930,16 +930,16 @@
     ]
    },
    "kadro": true,
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
+   "durum": "tamam",
+   "son": true,
+   "hazir": true,
    "not_": [
     "Hibernian: beklenen 11'den 2 değişiklik, olağan",
     "St. Mirren: beklenen 11'den 2 değişiklik, olağan"
    ]
   },
   "3418914|MS 1 (Detroit kazanır)": {
-   "zaman": "2026-12-30T21:40+03:00",
+   "zaman": "2026-12-30T21:55+03:00",
    "nba0": {
     "h": [
      "Jalen Duren",
@@ -961,7 +961,7 @@
    ]
   },
   "3416408|İY 1,5 Üst": {
-   "zaman": "2026-12-30T21:40+03:00",
+   "zaman": "2026-12-30T21:55+03:00",
    "eksik0": {
     "h": [
      "Amadou Onana (sakat)",
@@ -980,17 +980,17 @@
    },
    "oran": [
     1.84,
-    1.78
+    1.8
    ],
    "durum": "bekliyor",
    "son": false,
    "hazir": false,
    "not_": [
-    "Oran 1,84 → 1,78, belirgin değişiklik yok"
+    "Oran 1,84 → 1,80, belirgin değişiklik yok"
    ]
   },
   "3416410|3,5 Üst": {
-   "zaman": "2026-12-30T21:40+03:00",
+   "zaman": "2026-12-30T21:55+03:00",
    "eksik0": {
     "h": [
      "Darnell Furlong (sakat)",
@@ -1018,7 +1018,7 @@
    ]
   },
   "3416412|Korner 10,5 Üst": {
-   "zaman": "2026-12-30T21:40+03:00",
+   "zaman": "2026-12-30T21:55+03:00",
    "eksik0": {
     "h": [
      "Ben Chilwell (sakat)",
@@ -1039,7 +1039,7 @@
    "kadro": true,
    "oran": [
     1.99,
-    1.96
+    1.95
    ],
    "durum": "tamam",
    "son": true,
@@ -1047,11 +1047,11 @@
    "not_": [
     "Crystal Palace: beklenen 11'den 3 değişiklik, olağan",
     "Bournemouth: beklenen 11'den 3 değişiklik, olağan",
-    "Oran 1,99 → 1,96, belirgin değişiklik yok"
+    "Oran 1,99 → 1,95, belirgin değişiklik yok"
    ]
   },
   "3416317|1,5 Üst": {
-   "zaman": "2026-12-30T21:40+03:00",
+   "zaman": "2026-12-30T21:55+03:00",
    "eksik0": {
     "h": [
      "Morgan Boyes (sakat)",
@@ -1065,16 +1065,16 @@
     ]
    },
    "kadro": true,
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
+   "durum": "tamam",
+   "son": true,
+   "hazir": true,
    "not_": [
     "St. Johnstone: beklenen 11'den 2 değişiklik, olağan",
     "Hearts: beklenen 11'den 3 değişiklik, olağan"
    ]
   },
   "3416406|1,5 Üst": {
-   "zaman": "2026-12-30T21:40+03:00",
+   "zaman": "2026-12-30T21:55+03:00",
    "eksik0": {
     "h": [
      "Caleb Yirenkyi (cezalı)",
