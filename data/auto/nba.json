@@ -1,6 +1,6 @@
 {
- "deneme": "2026-12-30T14:50+03:00",
- "zaman": "2026-12-30T14:50+03:00",
+ "deneme": "2026-12-31T00:42+03:00",
+ "zaman": "2026-12-31T00:42+03:00",
  "takim": {
   "Atlanta Hawks": [
    [
@@ -43,9 +43,9 @@
    [
     "Devin Carter",
     "G",
-    "şüpheli",
+    "yok",
     "Wrist Sprain",
-    "2026-12-30"
+    "2027-01-01"
    ]
   ],
   "Brooklyn Nets": [
@@ -75,6 +75,20 @@
   ],
   "Chicago Bulls": [
    [
+    "Zach Collins",
+    "F",
+    "şüpheli",
+    "Illness",
+    "2026-12-30"
+   ],
+   [
+    "Nic Claxton",
+    "C",
+    "şüpheli",
+    "Foot",
+    "2026-12-30"
+   ],
+   [
     "Jalen Smith",
     "F",
     "yok",
@@ -100,6 +114,20 @@
   ],
   "Dallas Mavericks": [
    [
+    "Dereck Lively II",
+    "C",
+    "yok",
+    "Foot Surgery",
+    "2027-01-01"
+   ],
+   [
+    "Cooper Flagg",
+    "F",
+    "şüpheli",
+    "Arm Not Specified",
+    "2027-01-01"
+   ],
+   [
     "Tobi Lawal",
     "F",
     "yok",
@@ -121,34 +149,27 @@
     "2027-01-01"
    ],
    [
-    "Dereck Lively II",
-    "C",
-    "yok",
-    "Foot Surgery",
-    "2027-01-01"
-   ],
-   [
     "Jett Howard",
     "G",
     "yok",
     "Knee Sprain",
-    "2027-01-01"
+    "2027-01-04"
    ]
   ],
   "Denver Nuggets": [
-   [
-    "Derrick Jones Jr.",
-    "F",
-    "şüpheli",
-    "Groin Strain",
-    "2026-12-31"
-   ],
    [
     "Rui Hachimura",
     "F",
     "yok",
     "Illness",
-    "2026-12-31"
+    "2027-01-02"
+   ],
+   [
+    "Derrick Jones Jr.",
+    "F",
+    "yok",
+    "Groin Strain",
+    "2027-01-02"
    ],
    [
     "Trevon Brazile",
@@ -166,6 +187,13 @@
    ]
   ],
   "Detroit Pistons": [
+   [
+    "Ugonna Onyenso",
+    "C",
+    "şüpheli",
+    "Knee",
+    "2026-12-31"
+   ],
    [
     "Tolu Smith",
     "F",
@@ -203,6 +231,13 @@
    ]
   ],
   "Golden State Warriors": [
+   [
+    "Gary Payton II",
+    "G",
+    "şüpheli",
+    "Knee",
+    "2026-12-30"
+   ],
    [
     "Will Richard",
     "G",
@@ -246,6 +281,34 @@
     "şüpheli",
     "Thigh",
     "2026-12-30"
+   ],
+   [
+    "Fred VanVleet",
+    "G",
+    "yok",
+    "Knee",
+    "2027-01-01"
+   ],
+   [
+    "Alperen Sengun",
+    "C",
+    "şüpheli",
+    "Hand",
+    "2026-12-30"
+   ],
+   [
+    "Kevin Durant",
+    "F",
+    "yok",
+    "Rest",
+    "2027-01-01"
+   ],
+   [
+    "Julian Phillips",
+    "F",
+    "şüpheli",
+    "Hamstring Strain",
+    "2027-01-02"
    ]
   ],
   "Indiana Pacers": [
@@ -284,7 +347,7 @@
     "G",
     "yok",
     "Knee Inflammation",
-    "2026-12-31"
+    "2027-01-05"
    ],
    [
     "Jordan Miller",
@@ -307,7 +370,7 @@
    [
     "Kris Murray",
     "F",
-    "yok",
+    "şüpheli",
     "Back Soreness",
     "2027-01-03"
    ],
@@ -432,19 +495,19 @@
    [
     "Saddiq Bey",
     "F",
+    "yok",
+    "Illness",
+    "2026-12-31"
+   ],
+   [
+    "Michael Porter Jr.",
+    "F",
     "şüpheli",
     "Illness",
     "2026-12-30"
    ]
   ],
   "New York Knicks": [
-   [
-    "Landry Shamet",
-    "G",
-    "şüpheli",
-    "Calf Strain",
-    "2026-12-30"
-   ],
    [
     "Miles McBride",
     "G",
@@ -457,7 +520,7 @@
     "F",
     "şüpheli",
     "Hamstring",
-    "2026-12-29"
+    "2027-01-01"
    ],
    [
     "Mohamed Diawara",
@@ -513,6 +576,13 @@
   ],
   "Orlando Magic": [
    [
+    "Noah Penda",
+    "F",
+    "yok",
+    "Hamstring Strain",
+    "2027-01-12"
+   ],
+   [
     "Jonathan Isaac",
     "F",
     "yok",
@@ -531,7 +601,7 @@
     "F",
     "yok",
     "Ankle Sprain",
-    "2026-12-31"
+    "2027-01-01"
    ],
    [
     "Goga Bitadze",
@@ -541,27 +611,27 @@
     "2027-10-01"
    ],
    [
-    "Noah Penda",
-    "F",
-    "yok",
-    "Hamstring Strain",
-    "2027-01-12"
-   ],
-   [
     "Izaiyah Nelson",
     "F",
     "yok",
     "Ankle Surgery",
-    "2027-01-01"
+    "2027-01-05"
    ]
   ],
   "Philadelphia 76ers": [
    [
-    "Jaylen Brown",
-    "G",
-    "şüpheli",
-    "Hamstring",
-    "2026-12-30"
+    "Joel Embiid",
+    "C",
+    "yok",
+    "Ankle",
+    "2027-01-01"
+   ],
+   [
+    "LeBron James",
+    "F",
+    "yok",
+    "Back",
+    "2027-01-01"
    ],
    [
     "Ariel Hukporti",
@@ -595,6 +665,13 @@
    ]
   ],
   "Portland Trail Blazers": [
+   [
+    "Chris Youngblood",
+    "G",
+    "şüpheli",
+    "Ankle",
+    "2026-12-31"
+   ],
    [
     "Vit Krejci",
     "G",
@@ -646,14 +723,14 @@
     "F",
     "şüpheli",
     "Lower Leg",
-    "2026-12-29"
+    "2026-12-31"
    ],
    [
     "Jayden Quaintance",
     "F",
     "yok",
     "Knee Surgery",
-    "2027-01-01"
+    "2027-01-03"
    ],
    [
     "De'Aaron Fox",
@@ -667,7 +744,7 @@
     "F",
     "yok",
     "Hamstring Strain",
-    "2027-01-01"
+    "2027-01-03"
    ]
   ],
   "Toronto Raptors": [
@@ -709,6 +786,13 @@
   ],
   "Utah Jazz": [
    [
+    "Jaxson Hayes",
+    "C",
+    "şüpheli",
+    "Knee",
+    "2026-12-30"
+   ],
+   [
     "Jusuf Nurkic",
     "C",
     "yok",
@@ -720,7 +804,7 @@
     "G",
     "yok",
     "Ankle Sprain",
-    "2027-01-01"
+    "2027-01-04"
    ],
    [
     "Darryn Peterson",
@@ -732,17 +816,31 @@
   ],
   "Washington Wizards": [
    [
-    "Kyshawn George",
-    "F",
-    "şüpheli",
-    "Groin Soreness",
-    "2026-12-30"
+    "Draymond Green",
+    "PF",
+    "yok",
+    "Not Injury Related",
+    "2027-01-05"
    ],
    [
     "Will Riley",
     "G",
-    "şüpheli",
+    "yok",
     "Head",
+    "2027-01-01"
+   ],
+   [
+    "Kyshawn George",
+    "F",
+    "yok",
+    "Groin Soreness",
+    "2027-01-01"
+   ],
+   [
+    "Felix Okpara",
+    "F",
+    "şüpheli",
+    "Foot",
     "2026-12-30"
    ],
    [
@@ -758,13 +856,6 @@
     "yok",
     "Knee Surgery",
     "2027-01-15"
-   ],
-   [
-    "Draymond Green",
-    "PF",
-    "şüpheli",
-    "Not Injury Related",
-    "2026-12-30"
    ],
    [
     "Tristan Vukcevic",
@@ -802,7 +893,9 @@
     "Taurean Prince",
     "Cade Cunningham"
    ],
-   "ea": []
+   "ea": [
+    "Saddiq Bey"
+   ]
   },
   {
    "c": 3418912,
@@ -815,6 +908,9 @@
     "Kawhi Leonard"
    ],
    "ea": [
+    "Draymond Green",
+    "Will Riley",
+    "Kyshawn George",
     "Kristaps Porzingis",
     "Moses Moody",
     "Tristan Vukcevic",
@@ -830,7 +926,9 @@
    "eh": [
     "Jalen Smith"
    ],
-   "ea": []
+   "ea": [
+    "Devin Carter"
+   ]
   },
   {
    "c": 3418908,
@@ -843,6 +941,8 @@
     "Mark Williams"
    ],
    "ea": [
+    "Joel Embiid",
+    "LeBron James",
     "Ariel Hukporti"
    ]
   },
@@ -872,7 +972,10 @@
     "Anthony Davis",
     "Jimmy Butler III"
    ],
-   "ea": []
+   "ea": [
+    "Fred VanVleet",
+    "Kevin Durant"
+   ]
   }
  ]
 }

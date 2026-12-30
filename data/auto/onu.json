@@ -947,7 +947,7 @@
    ]
   },
   "3418914|MS 1 (Detroit kazanır)": {
-   "zaman": "2026-12-30T22:28+03:00",
+   "zaman": "2026-12-31T00:42+03:00",
    "nba0": {
     "h": [
      "Jalen Duren",
@@ -961,10 +961,11 @@
     1.06,
     1.06
    ],
-   "durum": "bekliyor",
+   "durum": "dikkat",
    "son": false,
    "hazir": false,
    "not_": [
+    "New Orleans: kupondan sonra eksik listesine giren Saddiq Bey",
     "Oran 1,06 → 1,06, belirgin değişiklik yok"
    ]
   },

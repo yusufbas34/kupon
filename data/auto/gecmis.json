@@ -1,1467 +1,71 @@
 {
- "gun": "2026-12-30",
+ "gun": "2026-12-31",
  "mac": {
-  "3416316": [
+  "3418708": [
    [
-    "2025-09-20",
-    "Aberdeen",
-    "Motherwell",
-    0,
-    0,
-    0,
-    1,
-    ""
-   ],
-   [
-    "2025-09-27",
-    "Motherwell",
-    "Aberdeen",
-    0,
-    0,
-    2,
-    0,
-    ""
-   ],
-   [
-    "2025-11-09",
-    "Aberdeen",
-    "Motherwell",
-    0,
-    0,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-02-15",
-    "Motherwell",
-    "Aberdeen",
-    1,
-    0,
-    2,
-    0,
-    ""
-   ],
-   [
-    "2026-02-18",
-    "Aberdeen",
-    "Motherwell",
-    1,
-    0,
-    2,
-    0,
-    ""
-   ],
-   [
-    "2026-08-20",
-    "Motherwell",
-    "Freiburg",
-    1,
-    1,
-    1,
-    3,
-    ""
-   ],
-   [
-    "2026-08-27",
-    "Freiburg",
-    "Motherwell",
-    1,
-    1,
-    4,
-    1,
-    ""
-   ],
-   [
-    "2026-08-30",
-    "St Mirren",
-    "Motherwell",
-    3,
-    2,
-    3,
-    3,
-    ""
-   ],
-   [
-    "2026-09-02",
-    "Celtic",
-    "Aberdeen",
-    3,
-    0,
-    3,
-    0,
-    ""
-   ],
-   [
-    "2026-09-02",
-    "Motherwell",
-    "Dundee Utd",
-    1,
-    0,
-    3,
-    0,
-    ""
-   ],
-   [
-    "2026-09-05",
-    "Aberdeen",
-    "Kilmarnock",
-    0,
-    0,
-    0,
-    0,
-    ""
-   ],
-   [
-    "2026-09-05",
-    "Rangers",
-    "Motherwell",
-    1,
-    0,
-    1,
-    0,
-    ""
-   ],
-   [
-    "2026-09-12",
-    "Kilmarnock",
-    "Aberdeen",
-    0,
-    0,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-09-15",
-    "Motherwell",
-    "Aberdeen",
-    0,
-    1,
-    0,
-    4,
-    ""
-   ],
-   [
-    "2026-09-19",
-    "Dundee",
-    "Motherwell",
-    2,
-    1,
-    2,
-    1,
-    ""
-   ],
-   [
-    "2026-09-19",
-    "Hibernian",
-    "Aberdeen",
-    0,
-    1,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-10-03",
-    "Dunfermline Athletic",
-    "Aberdeen",
-    1,
-    1,
-    1,
-    4,
-    ""
-   ],
-   [
-    "2026-10-11",
-    "Aberdeen",
-    "St Johnstone",
-    0,
-    1,
-    0,
-    1,
-    ""
-   ],
-   [
-    "2026-10-11",
-    "Motherwell",
-    "Celtic",
-    0,
-    1,
-    0,
-    2,
-    ""
-   ],
-   [
-    "2026-10-17",
-    "Aberdeen",
-    "St Mirren",
-    1,
-    1,
-    3,
-    1,
-    ""
-   ],
-   [
-    "2026-10-17",
-    "Kilmarnock",
-    "Motherwell",
-    1,
-    1,
-    3,
-    2,
-    ""
-   ],
-   [
-    "2026-10-24",
-    "Dundee Utd",
-    "Aberdeen",
-    2,
-    1,
-    3,
-    2,
-    ""
-   ],
-   [
-    "2026-10-25",
-    "Motherwell",
-    "Hearts",
-    0,
-    1,
-    0,
-    2,
-    ""
-   ],
-   [
-    "2026-10-28",
-    "Aberdeen",
-    "Falkirk",
-    0,
-    0,
-    0,
-    1,
-    ""
-   ],
-   [
-    "2026-10-28",
-    "St Johnstone",
-    "Motherwell",
-    1,
-    1,
-    2,
-    2,
-    ""
-   ],
-   [
-    "2026-10-31",
-    "Motherwell",
-    "St Mirren",
-    0,
-    0,
-    1,
-    0,
-    ""
-   ],
-   [
-    "2026-10-31",
-    "Rangers",
-    "Aberdeen",
-    0,
-    0,
-    1,
-    0,
-    ""
-   ],
-   [
-    "2026-11-07",
-    "Aberdeen",
-    "Hibernian",
-    0,
-    0,
-    0,
-    4,
-    ""
-   ],
-   [
-    "2026-11-07",
-    "Dundee Utd",
-    "Motherwell",
-    1,
-    1,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-11-21",
-    "Kilmarnock",
-    "Aberdeen",
-    1,
-    3,
-    2,
-    4,
-    ""
-   ],
-   [
-    "2026-11-21",
-    "Motherwell",
-    "Rangers",
-    1,
-    1,
-    1,
-    2,
-    ""
-   ],
-   [
-    "2026-11-24",
-    "Rangers",
-    "Aberdeen",
-    0,
-    1,
-    3,
-    2,
-    ""
-   ],
-   [
-    "2026-11-28",
-    "Aberdeen",
-    "Dundee",
-    1,
-    0,
-    2,
-    0,
-    ""
-   ],
-   [
-    "2026-11-28",
-    "Motherwell",
-    "Hibernian",
-    2,
-    0,
-    3,
-    0,
-    ""
-   ],
-   [
-    "2026-12-02",
-    "Falkirk",
-    "Motherwell",
-    0,
-    0,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-12-02",
-    "Hearts",
-    "Aberdeen",
-    3,
-    1,
-    4,
-    1,
-    ""
-   ],
-   [
-    "2026-12-05",
-    "Aberdeen",
-    "Dundee Utd",
-    1,
-    0,
-    1,
-    2,
-    ""
-   ],
-   [
-    "2026-12-05",
-    "Motherwell",
-    "Kilmarnock",
-    0,
-    1,
-    0,
-    1,
-    ""
-   ],
-   [
-    "2026-12-12",
-    "Falkirk",
-    "Aberdeen",
-    0,
-    0,
-    0,
-    0,
-    ""
-   ],
-   [
-    "2026-12-13",
-    "Hearts",
-    "Motherwell",
-    2,
-    0,
-    3,
-    0,
-    ""
-   ],
-   [
-    "2026-12-19",
-    "Motherwell",
-    "Dundee",
-    1,
-    0,
-    2,
-    0,
-    ""
-   ],
-   [
-    "2026-12-20",
-    "Aberdeen",
-    "Celtic",
-    0,
-    2,
-    0,
-    3,
-    ""
-   ],
-   [
-    "2026-12-26",
-    "Celtic",
-    "Motherwell",
-    0,
-    0,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-12-26",
-    "St Johnstone",
-    "Aberdeen",
-    2,
-    1,
-    2,
-    3,
-    ""
-   ]
-  ],
-  "3416406": [
-   [
-    "2026-08-14",
-    "Coventry",
-    "Monaco",
-    2,
-    0,
-    2,
-    0,
-    ""
-   ],
-   [
-    "2026-08-21",
-    "Arsenal",
-    "Coventry",
-    2,
-    0,
-    3,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-08-22",
-    "Brentford",
-    "Tottenham ",
-    2,
-    0,
-    3,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-08-25",
-    "Birmingham",
-    "Brentford",
-    1,
-    3,
-    1,
-    6,
-    ""
-   ],
-   [
-    "2026-08-25",
-    "Plymouth ",
-    "Coventry",
-    1,
-    2,
-    2,
-    4,
-    ""
-   ],
-   [
-    "2026-08-29",
-    "Coventry",
-    "Hull City",
-    0,
-    0,
-    0,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-08-30",
-    "Leeds United",
-    "Brentford",
-    0,
-    1,
-    1,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-09-05",
-    "Brentford",
-    "Sunderland",
-    0,
-    0,
-    1,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-09-05",
-    "Manchester City",
-    "Coventry",
-    1,
-    0,
-    1,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-09-12",
-    "Bournemouth",
-    "Brentford",
-    1,
-    1,
-    2,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-09-13",
-    "Coventry",
-    "Brighton & Hove Albion",
-    0,
-    1,
-    0,
-    5,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-09-15",
-    "Reading",
-    "Brentford",
-    0,
-    2,
-    1,
-    2,
-    ""
-   ],
-   [
-    "2026-09-16",
-    "Coventry",
-    "Aston Villa",
-    1,
-    2,
-    1,
-    3,
-    ""
-   ],
-   [
-    "2026-09-18",
-    "Brentford",
-    "Chelsea",
-    0,
-    0,
-    3,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-09-19",
-    "Nottingham Forest",
-    "Coventry",
-    0,
-    0,
-    0,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-10",
-    "Aston Villa",
-    "Brentford",
-    1,
-    1,
-    2,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-12",
-    "Coventry",
-    "Newcastle United",
-    1,
-    0,
-    4,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-17",
-    "Brentford",
-    "Liverpool",
-    1,
-    0,
-    1,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-19",
-    "Tottenham ",
-    "Coventry",
-    1,
-    0,
-    3,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-24",
-    "Coventry",
-    "Fulham",
-    0,
-    0,
-    0,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-25",
-    "Hull City",
-    "Brentford",
-    1,
-    0,
-    1,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-28",
-    "Sunderland",
-    "Brentford",
-    3,
-    1,
-    3,
-    2,
-    ""
-   ],
-   [
-    "2026-10-31",
-    "Brentford",
-    "Nottingham Forest",
-    1,
-    0,
-    2,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-31",
-    "Coventry",
-    "Sunderland",
-    2,
-    0,
-    3,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-06",
-    "Everton",
-    "Coventry",
-    0,
-    0,
-    3,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-08",
-    "Brighton & Hove Albion",
-    "Brentford",
-    2,
-    0,
-    2,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-21",
-    "Coventry",
-    "Crystal Palace",
-    2,
-    2,
-    3,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-23",
-    "Brentford",
-    "Everton",
-    2,
-    0,
-    4,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-28",
-    "Leeds United",
-    "Coventry",
-    2,
-    0,
-    3,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-28",
-    "Manchester United",
-    "Brentford",
-    0,
-    2,
-    0,
-    4,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-01",
-    "Coventry",
-    "Ipswich Town",
-    1,
-    0,
-    2,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-02",
-    "Brentford",
-    "Arsenal",
-    0,
-    1,
-    1,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-05",
-    "Brentford",
-    "Manchester City",
-    0,
-    1,
-    1,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-05",
-    "Manchester United",
-    "Coventry",
-    3,
-    0,
-    3,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-12",
-    "Fulham",
-    "Brentford",
-    0,
-    2,
-    0,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-13",
-    "Coventry",
-    "Aston Villa",
-    0,
-    2,
-    0,
-    6,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-19",
-    "Bournemouth",
-    "Coventry",
-    1,
-    0,
-    1,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-19",
-    "Brentford",
-    "Newcastle United",
-    1,
-    1,
-    1,
-    4,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-26",
-    "Ipswich Town",
-    "Brentford",
-    0,
-    0,
-    0,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-27",
-    "Coventry",
-    "Chelsea",
-    0,
-    1,
-    1,
-    3,
-    "İngiltere Premier Lig"
-   ]
-  ],
-  "3416314": [
-   [
-    "2025-04-26",
-    "Dundee Utd",
-    "Celtic",
-    0,
-    3,
-    0,
-    5,
-    ""
-   ],
-   [
-    "2025-12-17",
-    "Dundee Utd",
-    "Celtic",
-    0,
-    1,
-    2,
-    1,
-    ""
-   ],
-   [
-    "2026-01-10",
-    "Celtic",
-    "Dundee Utd",
-    2,
-    0,
-    4,
-    0,
-    ""
-   ],
-   [
-    "2026-03-22",
-    "Dundee Utd",
-    "Celtic",
-    0,
-    0,
-    2,
-    0,
-    ""
-   ],
-   [
-    "2026-07-31",
-    "Dundee Utd",
-    "Rangers",
-    1,
-    0,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-08-09",
-    "Hearts",
-    "Dundee Utd",
-    2,
-    0,
-    4,
-    0,
-    ""
-   ],
-   [
-    "2026-08-15",
-    "Dundee Utd",
-    "Celtic",
-    0,
-    2,
-    0,
-    4,
-    ""
-   ],
-   [
-    "2026-08-22",
-    "Dundee Utd",
-    "Dundee",
-    0,
-    1,
-    0,
-    2,
-    ""
-   ],
-   [
-    "2026-08-29",
-    "Kilmarnock",
-    "Dundee Utd",
-    0,
-    3,
-    0,
-    4,
-    ""
-   ],
-   [
-    "2026-09-02",
-    "Motherwell",
-    "Dundee Utd",
-    1,
-    0,
-    3,
-    0,
-    ""
-   ],
-   [
-    "2026-09-05",
-    "Dundee Utd",
-    "Falkirk",
-    0,
-    1,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-09-13",
-    "Rangers",
-    "Celtic",
-    1,
-    0,
-    3,
-    0,
-    ""
-   ],
-   [
-    "2026-09-17",
-    "Celtic",
-    "Ferencvaros",
-    1,
-    2,
-    1,
-    3,
-    ""
-   ],
-   [
-    "2026-09-19",
-    "St Mirren",
-    "Dundee Utd",
-    0,
-    3,
-    0,
-    3,
-    ""
-   ],
-   [
-    "2026-09-20",
-    "Celtic",
-    "Rangers",
-    0,
-    1,
-    0,
-    1,
-    ""
-   ],
-   [
-    "2026-10-10",
-    "Dundee Utd",
-    "Hibernian",
-    1,
-    0,
-    1,
-    0,
-    ""
-   ],
-   [
-    "2026-10-11",
-    "Motherwell",
-    "Celtic",
-    0,
-    1,
-    0,
-    2,
-    ""
-   ],
-   [
-    "2026-10-15",
-    "Benfica",
-    "Celtic",
-    3,
-    0,
-    4,
-    1,
-    ""
-   ],
-   [
-    "2026-10-17",
-    "St Johnstone",
-    "Dundee Utd",
-    1,
-    0,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-10-18",
-    "Celtic",
-    "Hearts",
-    5,
-    1,
-    7,
-    1,
-    ""
-   ],
-   [
-    "2026-10-22",
-    "Celtic",
-    "Celta Vigo",
-    0,
-    0,
-    1,
-    2,
-    ""
-   ],
-   [
-    "2026-10-24",
-    "Dundee Utd",
-    "Aberdeen",
-    2,
-    1,
-    3,
-    2,
-    ""
-   ],
-   [
-    "2026-10-25",
-    "Hibernian",
-    "Celtic",
-    1,
-    2,
-    1,
-    2,
-    ""
-   ],
-   [
-    "2026-10-28",
-    "Celtic",
-    "Dundee Utd",
+    "2025-11-21",
+    "Al-Kholood Club",
+    "Al Hazm",
     1,
     2,
-    2,
-    2,
-    ""
-   ],
-   [
-    "2026-11-01",
-    "Falkirk",
-    "Celtic",
-    2,
-    0,
-    2,
-    0,
-    ""
-   ],
-   [
-    "2026-11-05",
-    "Celtic",
-    "Beşiktaş",
-    0,
-    0,
-    3,
-    2,
-    ""
-   ],
-   [
-    "2026-11-07",
-    "Dundee Utd",
-    "Motherwell",
-    1,
-    1,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-11-08",
-    "Celtic",
-    "Kilmarnock",
-    1,
-    0,
-    1,
-    0,
-    ""
-   ],
-   [
-    "2026-11-21",
-    "Celtic",
-    "St Mirren",
-    3,
-    0,
-    4,
     1,
-    ""
-   ],
-   [
-    "2026-11-21",
-    "Hibernian",
-    "Dundee Utd",
-    0,
     2,
-    0,
-    4,
     ""
    ],
    [
-    "2026-11-26",
-    "SC Uniao Torreense",
-    "Celtic",
-    1,
-    1,
+    "2026-03-12",
+    "Al Hazm",
+    "Al-Kholood Club",
     1,
-    2,
-    ""
-   ],
-   [
-    "2026-11-28",
-    "Dundee Utd",
-    "St Johnstone",
     1,
-    4,
     2,
-    7,
-    ""
-   ],
-   [
-    "2026-11-29",
-    "Hearts",
-    "Celtic",
-    0,
-    0,
-    3,
-    1,
-    ""
-   ],
-   [
-    "2026-12-02",
-    "Dundee",
-    "Celtic",
-    1,
-    1,
-    1,
-    3,
-    ""
-   ],
-   [
-    "2026-12-02",
-    "Rangers",
-    "Dundee Utd",
     1,
-    0,
-    3,
-    0,
     ""
    ],
    [
-    "2026-12-05",
-    "Aberdeen",
-    "Dundee Utd",
-    1,
-    0,
-    1,
+    "2026-05-09",
+    "AL Najma",
+    "AL Hazem",
     2,
-    ""
-   ],
-   [
-    "2026-12-05",
-    "Celtic",
-    "St Johnstone",
-    0,
-    0,
-    5,
-    1,
-    ""
-   ],
-   [
-    "2026-12-10",
-    "AC Omonia Nicosia",
-    "Celtic",
     2,
-    1,
     2,
-    3,
-    ""
-   ],
-   [
-    "2026-12-12",
-    "Dundee Utd",
-    "St Mirren",
-    0,
-    1,
-    0,
     2,
     ""
    ],
    [
-    "2026-12-19",
-    "Dundee Utd",
-    "Kilmarnock",
-    0,
-    0,
+    "2026-05-14",
+    "Al-Qadisiyah",
+    "AL Hazem",
     1,
-    0,
-    ""
-   ],
-   [
-    "2026-12-20",
-    "Aberdeen",
-    "Celtic",
     0,
     2,
-    0,
-    3,
-    ""
-   ],
-   [
-    "2026-12-26",
-    "Celtic",
-    "Motherwell",
     0,
-    0,
-    1,
-    1,
     ""
    ],
    [
-    "2026-12-26",
-    "Falkirk",
-    "Dundee Utd",
-    0,
-    1,
+    "2026-05-21",
+    "AL Hazem",
+    "AL Taawoun FC",
     0,
-    1,
-    ""
-   ]
-  ],
-  "3416317": [
-   [
-    "2024-11-02",
-    "St. Johnstone",
-    "Hearts",
     0,
-    1,
-    1,
     2,
-    ""
-   ],
-   [
-    "2024-12-22",
-    "Hearts",
-    "St. Johnstone",
-    1,
     0,
-    2,
-    1,
     ""
    ],
    [
-    "2025-02-23",
-    "St. Johnstone",
-    "Hearts",
+    "2026-07-21",
+    "Albacete",
+    "AL Khlood",
     0,
     1,
-    1,
-    2,
-    ""
-   ],
-   [
-    "2025-05-14",
-    "Hearts",
-    "St. Johnstone",
-    2,
-    0,
     2,
     1,
     ""
    ],
    [
     "2026-07-25",
-    "St. Johnstone",
-    "East Fife",
-    0,
-    0,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-08-02",
-    "St. Johnstone",
-    "Kilmarnock",
-    1,
-    1,
-    4,
-    3,
-    ""
-   ],
-   [
-    "2026-08-08",
-    "St Mirren",
-    "St. Johnstone",
-    0,
-    0,
-    1,
-    0,
-    ""
-   ],
-   [
-    "2026-08-29",
-    "Hearts",
-    "St. Johnstone",
-    2,
-    0,
-    2,
-    1,
-    ""
-   ],
-   [
-    "2026-09-02",
-    "Dundee",
-    "St. Johnstone",
-    0,
-    0,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-09-06",
-    "St. Johnstone",
-    "Hibernian",
-    2,
-    1,
-    2,
-    1,
-    ""
-   ],
-   [
-    "2026-09-09",
-    "St. Johnstone",
-    "Celtic",
-    0,
-    0,
-    0,
-    1,
-    ""
-   ],
-   [
-    "2026-09-19",
-    "Kilmarnock",
-    "Hearts",
-    1,
-    0,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-09-19",
-    "St. Johnstone",
-    "Falkirk",
-    0,
-    0,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-10-10",
-    "Hearts",
-    "St Mirren",
-    2,
-    0,
-    5,
-    0,
-    ""
-   ],
-   [
-    "2026-10-11",
-    "Aberdeen",
-    "St. Johnstone",
-    0,
-    1,
-    0,
-    1,
-    ""
-   ],
-   [
-    "2026-10-15",
-    "Hearts",
-    "Nordsjælland",
-    1,
-    0,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-10-17",
-    "St. Johnstone",
-    "Dundee Utd",
-    1,
-    0,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-10-18",
-    "Celtic",
-    "Hearts",
-    5,
-    1,
-    7,
-    1,
-    ""
-   ],
-   [
-    "2026-10-22",
-    "Trabzonspor",
-    "Hearts",
+    "Luton Town",
+    "AL Khlood",
     1,
     0,
     2,
@@ -1469,1597 +73,79 @@
     ""
    ],
    [
-    "2026-10-24",
-    "Rangers",
-    "St. Johnstone",
-    1,
+    "2026-08-13",
+    "Abha",
+    "AL Hazem",
     0,
-    4,
-    0,
-    ""
-   ],
-   [
-    "2026-10-25",
-    "Motherwell",
-    "Hearts",
-    0,
-    1,
-    0,
-    2,
-    ""
-   ],
-   [
-    "2026-10-28",
-    "Hearts",
-    "Rangers",
-    0,
-    1,
-    2,
-    2,
-    ""
-   ],
-   [
-    "2026-10-28",
-    "St. Johnstone",
-    "Motherwell",
-    1,
-    1,
-    2,
-    2,
-    ""
-   ],
-   [
-    "2026-10-31",
-    "Kilmarnock",
-    "St. Johnstone",
-    2,
-    1,
-    2,
-    2,
-    ""
-   ],
-   [
-    "2026-11-01",
-    "Hearts",
-    "Hibernian",
-    1,
     2,
     1,
     2,
     ""
    ],
    [
-    "2026-11-05",
-    "FC Thun",
-    "Hearts",
-    2,
-    0,
-    3,
-    1,
-    ""
-   ],
-   [
-    "2026-11-07",
-    "St. Johnstone",
-    "Dundee",
-    1,
-    0,
-    2,
-    1,
-    ""
-   ],
-   [
-    "2026-11-08",
-    "Hearts",
-    "Falkirk",
-    0,
-    4,
-    2,
-    5,
-    ""
-   ],
-   [
-    "2026-11-21",
-    "Dundee",
-    "Hearts",
-    0,
-    4,
-    0,
-    8,
-    ""
-   ],
-   [
-    "2026-11-21",
-    "Falkirk",
-    "St. Johnstone",
-    1,
-    0,
-    2,
-    1,
-    ""
-   ],
-   [
-    "2026-11-26",
-    "Hearts",
-    "Monaco",
-    2,
-    2,
-    2,
-    3,
-    ""
-   ],
-   [
-    "2026-11-28",
-    "Dundee Utd",
-    "St. Johnstone",
-    1,
-    4,
-    2,
-    7,
-    ""
-   ],
-   [
-    "2026-11-29",
-    "Hearts",
-    "Celtic",
-    0,
-    0,
-    3,
-    1,
-    ""
-   ],
-   [
-    "2026-12-02",
-    "Hearts",
-    "Aberdeen",
-    3,
-    1,
-    4,
-    1,
-    ""
-   ],
-   [
-    "2026-12-02",
-    "St. Johnstone",
-    "St Mirren",
-    0,
-    2,
-    1,
-    4,
-    ""
-   ],
-   [
-    "2026-12-05",
-    "Celtic",
-    "St. Johnstone",
-    0,
-    0,
-    5,
-    1,
-    ""
-   ],
-   [
-    "2026-12-05",
-    "St Mirren",
-    "Hearts",
-    0,
-    1,
-    0,
-    5,
-    ""
-   ],
-   [
-    "2026-12-10",
-    "Hearts",
-    "Banja Luka",
-    0,
-    0,
-    1,
-    0,
-    ""
-   ],
-   [
-    "2026-12-13",
-    "Hearts",
-    "Motherwell",
-    2,
-    0,
-    3,
-    0,
-    ""
-   ],
-   [
-    "2026-12-17",
-    "Pafos FC",
-    "Hearts",
-    0,
-    1,
-    0,
-    2,
-    ""
-   ],
-   [
-    "2026-12-19",
-    "Hibernian",
-    "St. Johnstone",
-    2,
-    0,
-    2,
-    2,
-    ""
-   ],
-   [
-    "2026-12-20",
-    "Rangers",
-    "Hearts",
-    2,
-    0,
-    4,
-    1,
-    ""
-   ],
-   [
-    "2026-12-26",
-    "St. Johnstone",
-    "Aberdeen",
-    2,
-    1,
-    2,
-    3,
-    ""
-   ],
-   [
-    "2026-12-27",
-    "Hearts",
-    "Hibernian",
-    0,
-    0,
-    1,
-    0,
-    ""
-   ]
-  ],
-  "3416407": [
-   [
-    "2024-08-28",
-    "Nottingham F.",
-    "Newcastle Utd",
-    0,
-    1,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2024-11-10",
-    "Nottingham F.",
-    "Newcastle Utd",
+    "2026-08-15",
+    "AL Ittihad",
+    "AL Khlood",
     1,
     0,
     1,
-    3,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2025-02-23",
-    "Newcastle Utd",
-    "Nottingham F.",
-    4,
-    1,
-    4,
-    3,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2025-10-05",
-    "Newcastle Utd",
-    "Nottingham F.",
-    0,
-    0,
-    2,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-05-10",
-    "Nottingham F.",
-    "Newcastle Utd",
-    0,
-    0,
-    1,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-08-12",
-    "Nottingham F.",
-    "B. Leverkusen",
-    1,
-    1,
-    2,
     1,
     ""
    ],
    [
     "2026-08-16",
-    "Nottingham F.",
-    "Brest",
+    "AL Bukayriyah FC",
+    "AL Hazem",
+    1,
     2,
-    0,
     2,
+    3,
+    ""
+   ],
+   [
+    "2026-08-19",
+    "Jeddah Club",
+    "AL Khlood",
     0,
+    4,
+    0,
+    5,
+    ""
+   ],
+   [
+    "2026-08-21",
+    "AL Hazem",
+    "Al Diraiyah",
+    0,
+    1,
+    0,
+    1,
     ""
    ],
    [
     "2026-08-22",
-    "Nottingham F.",
-    "Leeds United",
+    "AL Khlood",
+    "AL Taawoun FC",
+    3,
     0,
-    0,
-    0,
-    1,
-    "İngiltere Premier Lig"
+    3,
+    2,
+    ""
    ],
    [
-    "2026-08-23",
-    "Newcastle Utd",
-    "Liverpool",
+    "2026-08-24",
+    "AL Ittihad",
+    "AL Hazem",
+    2,
     1,
-    0,
-    2,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-08-25",
-    "Nottingham F.",
-    "Leeds United",
-    0,
-    0,
-    0,
+    3,
     2,
     ""
    ],
    [
     "2026-08-26",
-    "Newcastle Utd",
-    "West Bromwich",
-    1,
-    1,
-    3,
-    2,
-    ""
-   ],
-   [
-    "2026-08-29",
-    "Liverpool",
-    "Nottingham F.",
-    0,
-    1,
-    2,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-08-29",
-    "Tottenham ",
-    "Newcastle Utd",
-    0,
-    0,
-    0,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-09-05",
-    "Newcastle Utd",
-    "Bournemouth",
-    1,
-    2,
-    2,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-09-05",
-    "Nottingham F.",
-    "Tottenham ",
-    0,
-    0,
-    0,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-09-08",
-    "Millwall",
-    "Newcastle Utd",
-    0,
-    0,
-    0,
-    1,
-    ""
-   ],
-   [
-    "2026-09-12",
-    "Aston Villa",
-    "Nottingham F.",
-    0,
-    0,
-    1,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-09-14",
-    "Leeds United",
-    "Newcastle Utd",
-    3,
-    0,
-    4,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-09-19",
-    "Newcastle Utd",
-    "Hull City",
-    2,
-    0,
-    2,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-09-19",
-    "Nottingham F.",
-    "Coventry",
-    0,
-    0,
-    0,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-11",
-    "Crystal Palace",
-    "Nottingham F.",
-    2,
-    1,
-    3,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-12",
-    "Coventry",
-    "Newcastle Utd",
-    1,
-    0,
-    4,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-17",
-    "Newcastle Utd",
-    "Aston Villa",
-    0,
-    1,
-    0,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-18",
-    "Nottingham F.",
-    "Arsenal",
-    0,
-    0,
-    0,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-23",
-    "Ipswich Town",
-    "Nottingham F.",
-    1,
-    1,
-    1,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-25",
-    "Crystal Palace",
-    "Newcastle Utd",
-    0,
-    0,
-    0,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-29",
-    "Everton",
-    "Newcastle Utd",
-    2,
-    0,
-    3,
-    1,
-    ""
-   ],
-   [
-    "2026-10-31",
-    "Brentford",
-    "Nottingham F.",
-    1,
-    0,
-    2,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-02",
-    "Newcastle Utd",
-    "Everton",
-    0,
-    0,
-    0,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-07",
-    "Fulham",
-    "Newcastle Utd",
-    0,
-    0,
-    1,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-07",
-    "Nottingham F.",
-    "Manchester City",
-    2,
-    0,
-    3,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-21",
-    "Bournemouth",
-    "Nottingham F.",
-    2,
-    0,
-    2,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-21",
-    "Newcastle Utd",
-    "Arsenal",
-    0,
-    1,
-    2,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-27",
-    "Nottingham F.",
-    "Chelsea",
-    1,
-    0,
-    3,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-29",
-    "Brighton & Hove Albion",
-    "Newcastle Utd",
-    0,
-    1,
-    0,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-02",
-    "Hull City",
-    "Nottingham F.",
-    1,
-    1,
-    1,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-02",
-    "Newcastle Utd",
-    "Manchester United",
-    1,
-    0,
-    2,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-05",
-    "Nottingham F.",
-    "Brighton & Hove Albion",
-    0,
-    0,
-    0,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-06",
-    "Newcastle Utd",
-    "Sunderland",
-    0,
-    1,
-    0,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-12",
-    "Ipswich Town",
-    "Newcastle Utd",
-    0,
-    3,
-    0,
-    3,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-13",
-    "Sunderland",
-    "Nottingham F.",
-    1,
-    1,
-    2,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-19",
-    "Brentford",
-    "Newcastle Utd",
-    1,
-    1,
-    1,
-    4,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-20",
-    "Nottingham F.",
-    "Everton",
-    1,
-    0,
-    2,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-26",
-    "Newcastle Utd",
-    "Manchester City",
-    1,
-    2,
-    1,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-27",
-    "Manchester United",
-    "Nottingham F.",
-    0,
-    0,
-    2,
-    0,
-    "İngiltere Premier Lig"
-   ]
-  ],
-  "3416408": [
-   [
-    "2024-11-09",
-    "Liverpool",
-    "Aston Villa",
-    1,
-    0,
-    2,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2025-02-19",
-    "Aston Villa",
-    "Liverpool",
-    2,
-    1,
-    2,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2025-11-01",
-    "Liverpool",
-    "Aston Villa",
-    1,
-    0,
-    2,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-05-15",
-    "Aston Villa",
-    "Liverpool",
-    1,
-    0,
-    4,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-09-19",
-    "Tottenham ",
-    "Aston Villa",
-    0,
-    1,
-    2,
-    3,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-09-20",
-    "Bournemouth",
-    "Liverpool",
-    0,
-    0,
-    0,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-02",
-    "Sevilla",
-    "Aston Villa",
-    0,
-    0,
-    1,
-    3,
-    ""
-   ],
-   [
-    "2026-10-10",
-    "Aston Villa",
-    "Brentford",
-    1,
-    1,
-    2,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-11",
-    "Liverpool",
-    "Manchester City",
-    0,
-    0,
-    0,
-    3,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-14",
-    "Aston Villa",
-    "Fenerbahçe",
-    3,
-    0,
-    6,
-    0,
-    ""
-   ],
-   [
-    "2026-10-14",
-    "LASK",
-    "Liverpool",
-    0,
-    3,
-    3,
-    6,
-    ""
-   ],
-   [
-    "2026-10-17",
-    "Brentford",
-    "Liverpool",
-    1,
-    0,
-    1,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-17",
-    "Newcastle United",
-    "Aston Villa",
-    0,
-    1,
-    0,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-20",
-    "Liverpool",
-    "Villarreal",
-    2,
-    2,
-    4,
-    3,
-    ""
-   ],
-   [
-    "2026-10-21",
-    "Aston Villa",
-    "Viking",
-    2,
-    0,
-    3,
-    1,
-    ""
-   ],
-   [
-    "2026-10-24",
-    "Aston Villa",
-    "Manchester City",
-    1,
-    0,
-    2,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-25",
-    "Liverpool",
-    "Brighton & Hove Albion",
-    2,
-    0,
-    2,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-28",
-    "Bournemouth",
-    "Aston Villa",
-    1,
-    0,
-    3,
-    0,
-    ""
-   ],
-   [
-    "2026-10-28",
-    "Liverpool",
-    "Chelsea",
-    1,
-    1,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-10-31",
-    "Aston Villa",
-    "Fulham",
-    1,
-    0,
-    1,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-01",
-    "Liverpool",
-    "Arsenal",
-    0,
-    1,
-    0,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-03",
-    "Barcelona",
-    "Aston Villa",
-    1,
-    0,
-    3,
-    0,
-    ""
-   ],
-   [
-    "2026-11-04",
-    "Fenerbahçe",
-    "Liverpool",
-    1,
-    1,
-    3,
-    2,
-    ""
-   ],
-   [
-    "2026-11-08",
-    "Crystal Palace",
-    "Liverpool",
-    0,
-    1,
-    1,
-    3,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-08",
-    "Manchester United",
-    "Aston Villa",
-    2,
-    2,
-    4,
-    4,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-21",
-    "Aston Villa",
-    "Sunderland",
-    0,
-    0,
-    0,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-22",
-    "Liverpool",
-    "Manchester United",
-    2,
-    0,
-    4,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-24",
-    "Galatasaray",
-    "Aston Villa",
-    0,
-    0,
-    1,
-    0,
-    ""
-   ],
-   [
-    "2026-11-25",
-    "Club Brugge",
-    "Liverpool",
-    0,
-    1,
-    0,
-    3,
-    ""
-   ],
-   [
-    "2026-11-28",
-    "Ipswich Town",
-    "Aston Villa",
-    1,
-    2,
-    2,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-29",
-    "Everton",
-    "Liverpool",
-    1,
-    1,
-    1,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-02",
-    "Aston Villa",
-    "Everton",
-    0,
-    1,
-    2,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-02",
-    "Liverpool",
-    "Sunderland",
-    1,
-    1,
-    2,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-05",
-    "Aston Villa",
-    "Crystal Palace",
-    0,
-    3,
-    3,
-    3,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-05",
-    "Chelsea",
-    "Liverpool",
-    1,
-    0,
-    3,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-08",
-    "Aston Villa",
-    "Paris Saint-Germain",
-    1,
-    0,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-12-09",
-    "Liverpool",
-    "FC Porto",
-    0,
-    0,
-    1,
-    2,
-    ""
-   ],
-   [
-    "2026-12-12",
-    "Liverpool",
-    "Leeds United",
-    0,
-    0,
-    0,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-13",
-    "Coventry",
-    "Aston Villa",
-    0,
-    2,
-    0,
-    6,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-16",
-    "Liverpool",
-    "Bournemouth",
-    2,
-    0,
-    4,
-    2,
-    ""
-   ],
-   [
-    "2026-12-19",
-    "Liverpool",
-    "Tottenham ",
-    1,
-    0,
-    2,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-21",
-    "Chelsea",
-    "Aston Villa",
-    0,
-    2,
-    0,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-26",
-    "Aston Villa",
-    "Leeds United",
-    2,
-    0,
-    2,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-26",
-    "Hull City",
-    "Liverpool",
-    0,
-    1,
-    1,
-    1,
-    "İngiltere Premier Lig"
-   ]
-  ],
-  "3416410": [
-   [
-    "2024-12-30",
-    "Ipswich Town",
-    "Chelsea",
-    1,
-    0,
-    2,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2025-04-13",
-    "Chelsea",
-    "Ipswich Town",
-    0,
-    2,
-    2,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-08-15",
-    "Union Berlin",
-    "Ipswich Town",
-    1,
-    3,
-    2,
-    4,
-    ""
-   ],
-   [
-    "2026-08-22",
-    "Ipswich Town",
-    "Sunderland",
-    1,
-    1,
-    2,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-08-24",
-    "Fulham",
-    "Chelsea",
-    1,
-    2,
-    2,
-    3,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-08-25",
-    "Ipswich Town",
-    "Leicester City",
-    0,
-    0,
-    3,
-    1,
-    ""
-   ],
-   [
-    "2026-08-27",
-    "Chelsea",
-    "Luton Town",
-    0,
-    0,
-    2,
-    0,
-    ""
-   ],
-   [
-    "2026-08-30",
-    "Chelsea",
-    "Brighton & Hove Albion",
-    3,
-    1,
-    4,
-    3,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-08-30",
-    "Manchester United",
-    "Ipswich Town",
-    1,
-    1,
-    5,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-09-04",
-    "Ipswich Town",
-    "Liverpool",
-    0,
-    2,
-    0,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-09-06",
-    "Arsenal",
-    "Chelsea",
-    1,
-    1,
-    2,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-09-09",
-    "Chelsea",
-    "Leeds United",
-    0,
-    1,
-    6,
-    3,
-    ""
-   ],
-   [
-    "2026-09-12",
-    "Chelsea",
-    "Hull City",
-    1,
-    2,
-    2,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-09-12",
-    "Crystal Palace",
-    "Ipswich Town",
-    1,
-    2,
-    2,
-    3,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-09-15",
-    "Ipswich Town",
-    "Arsenal",
-    0,
-    2,
-    2,
-    4,
-    ""
-   ],
-   [
-    "2026-09-18",
-    "Brentford",
-    "Chelsea",
-    0,
-    0,
-    3,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-09-19",
-    "Everton",
-    "Ipswich Town",
-    1,
-    0,
-    1,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-10",
-    "Chelsea",
-    "Bournemouth",
-    2,
-    0,
-    5,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-10",
-    "Ipswich Town",
-    "Fulham",
-    0,
-    0,
-    2,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-17",
-    "Everton",
-    "Chelsea",
-    0,
-    0,
-    0,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-17",
-    "Manchester City",
-    "Ipswich Town",
-    2,
-    1,
-    3,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-23",
-    "Ipswich Town",
-    "Nottingham Forest",
-    1,
-    1,
-    1,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-24",
-    "Chelsea",
-    "Tottenham ",
-    0,
-    0,
-    0,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-28",
-    "Liverpool",
-    "Chelsea",
-    1,
-    1,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-10-31",
-    "Chelsea",
-    "Manchester United",
-    0,
-    0,
-    2,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-31",
-    "Hull City",
-    "Ipswich Town",
-    0,
-    1,
-    2,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-08",
-    "Ipswich Town",
-    "Bournemouth",
-    0,
-    1,
-    1,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-08",
-    "Sunderland",
-    "Chelsea",
-    1,
-    0,
-    1,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-21",
-    "Chelsea",
-    "Leeds United",
-    1,
-    1,
-    1,
-    4,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-21",
-    "Tottenham ",
-    "Ipswich Town",
-    1,
-    0,
-    2,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-27",
-    "Nottingham Forest",
-    "Chelsea",
-    1,
-    0,
-    3,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-28",
-    "Ipswich Town",
-    "Aston Villa",
-    1,
-    2,
-    2,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-01",
-    "Coventry",
-    "Ipswich Town",
-    1,
-    0,
-    2,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-02",
-    "Chelsea",
-    "Crystal Palace",
-    0,
-    0,
-    2,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-05",
-    "Chelsea",
-    "Liverpool",
-    1,
-    0,
-    3,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-05",
-    "Leeds United",
-    "Ipswich Town",
-    1,
-    0,
-    2,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-12",
-    "Ipswich Town",
-    "Newcastle United",
-    0,
-    3,
-    0,
-    3,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-12",
-    "Manchester City",
-    "Chelsea",
-    0,
-    1,
-    3,
-    3,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-20",
-    "Brighton & Hove Albion",
-    "Ipswich Town",
-    1,
-    0,
-    4,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-21",
-    "Chelsea",
-    "Aston Villa",
-    0,
-    2,
-    0,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-26",
-    "Ipswich Town",
-    "Brentford",
-    0,
-    0,
-    0,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-27",
-    "Coventry",
-    "Chelsea",
-    0,
-    1,
-    1,
-    3,
-    "İngiltere Premier Lig"
-   ]
-  ],
-  "3416313": [
-   [
-    "2025-01-09",
-    "Dundee",
-    "Rangers",
-    1,
-    1,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2025-03-29",
-    "Dundee",
-    "Rangers",
-    2,
-    1,
-    3,
-    4,
-    ""
-   ],
-   [
-    "2025-08-09",
-    "Rangers",
-    "Dundee",
+    "Al Diraiyah",
+    "AL Khlood",
     0,
     0,
     1,
@@ -3067,2941 +153,1093 @@
     ""
    ],
    [
-    "2025-11-09",
-    "Dundee",
-    "Rangers",
-    0,
-    2,
-    0,
-    3,
-    ""
-   ],
-   [
-    "2026-01-25",
-    "Rangers",
-    "Dundee",
-    0,
-    0,
-    3,
-    0,
-    ""
-   ],
-   [
-    "2026-08-08",
-    "Dundee",
-    "Aberdeen",
+    "2026-08-29",
+    "AL Khlood",
+    "Al Ahli Jeddah",
     1,
     0,
-    2,
-    0,
-    ""
-   ],
-   [
-    "2026-08-15",
-    "Aberdeen",
-    "Dundee",
-    0,
-    0,
     3,
-    0,
-    ""
-   ],
-   [
-    "2026-08-22",
-    "Dundee United",
-    "Dundee",
-    0,
-    1,
-    0,
-    2,
-    ""
-   ],
-   [
-    "2026-08-30",
-    "Aberdeen",
-    "Rangers",
-    0,
-    0,
-    0,
     1,
     ""
    ],
    [
     "2026-08-30",
-    "Dundee",
-    "Hibernian",
+    "AL Hazem",
+    "Al-Shabab Riyadh",
     0,
-    1,
-    1,
-    2,
-    ""
-   ],
-   [
-    "2026-09-02",
-    "Dundee",
-    "St Johnstone",
-    0,
-    0,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-09-02",
-    "Falkirk",
-    "Rangers",
-    1,
-    1,
-    1,
-    2,
-    ""
-   ],
-   [
-    "2026-09-05",
-    "Rangers",
-    "Motherwell",
-    1,
-    0,
-    1,
-    0,
-    ""
-   ],
-   [
-    "2026-09-06",
-    "Hearts",
-    "Dundee",
-    0,
-    1,
-    2,
-    1,
-    ""
-   ],
-   [
-    "2026-09-09",
-    "Rangers",
-    "St Mirren",
-    0,
-    0,
-    1,
-    0,
-    ""
-   ],
-   [
-    "2026-09-13",
-    "Rangers",
-    "Celtic",
-    1,
-    0,
-    3,
-    0,
-    ""
-   ],
-   [
-    "2026-09-19",
-    "Dundee",
-    "Motherwell",
-    2,
-    1,
-    2,
-    1,
-    ""
-   ],
-   [
-    "2026-09-20",
-    "Celtic",
-    "Rangers",
-    0,
-    1,
-    0,
-    1,
-    ""
-   ],
-   [
-    "2026-10-10",
-    "Falkirk",
-    "Dundee",
-    1,
-    0,
-    1,
-    2,
-    ""
-   ],
-   [
-    "2026-10-10",
-    "Rangers",
-    "Kilmarnock",
-    3,
-    0,
-    3,
-    1,
-    ""
-   ],
-   [
-    "2026-10-17",
-    "Dundee",
-    "Rangers",
-    1,
-    1,
-    2,
-    2,
-    ""
-   ],
-   [
-    "2026-10-24",
-    "Rangers",
-    "St Johnstone",
-    1,
-    0,
-    4,
-    0,
-    ""
-   ],
-   [
-    "2026-10-24",
-    "St Mirren",
-    "Dundee",
-    1,
-    0,
-    2,
-    1,
-    ""
-   ],
-   [
-    "2026-10-28",
-    "Dundee",
-    "Kilmarnock",
-    1,
-    0,
-    3,
-    1,
-    ""
-   ],
-   [
-    "2026-10-28",
-    "Hearts",
-    "Rangers",
-    0,
-    1,
-    2,
-    2,
-    ""
-   ],
-   [
-    "2026-10-31",
-    "Rangers",
-    "Aberdeen",
-    0,
-    0,
-    1,
-    0,
-    ""
-   ],
-   [
-    "2026-11-07",
-    "St Johnstone",
-    "Dundee",
-    1,
-    0,
-    2,
-    1,
-    ""
-   ],
-   [
-    "2026-11-07",
-    "St Mirren",
-    "Rangers",
-    0,
-    1,
-    0,
-    2,
-    ""
-   ],
-   [
-    "2026-11-21",
-    "Dundee",
-    "Hearts",
-    0,
-    4,
-    0,
-    8,
-    ""
-   ],
-   [
-    "2026-11-21",
-    "Motherwell",
-    "Rangers",
-    1,
-    1,
-    1,
-    2,
-    ""
-   ],
-   [
-    "2026-11-24",
-    "Hibernian",
-    "Dundee",
-    2,
-    0,
-    2,
-    1,
-    ""
-   ],
-   [
-    "2026-11-24",
-    "Rangers",
-    "Aberdeen",
-    0,
-    1,
-    3,
-    2,
-    ""
-   ],
-   [
-    "2026-11-28",
-    "Aberdeen",
-    "Dundee",
-    1,
-    0,
-    2,
-    0,
-    ""
-   ],
-   [
-    "2026-11-28",
-    "Rangers",
-    "Falkirk",
-    0,
-    1,
-    2,
-    1,
-    ""
-   ],
-   [
-    "2026-12-02",
-    "Dundee",
-    "Celtic",
-    1,
-    1,
-    1,
-    3,
-    ""
-   ],
-   [
-    "2026-12-02",
-    "Rangers",
-    "Dundee United",
-    1,
-    0,
-    3,
-    0,
-    ""
-   ],
-   [
-    "2026-12-05",
-    "Dundee",
-    "Falkirk",
-    0,
-    0,
-    1,
-    0,
-    ""
-   ],
-   [
-    "2026-12-07",
-    "Hibernian",
-    "Rangers",
-    0,
-    1,
-    1,
-    2,
-    ""
-   ],
-   [
-    "2026-12-12",
-    "Kilmarnock",
-    "Dundee",
-    0,
-    1,
-    3,
-    1,
-    ""
-   ],
-   [
-    "2026-12-13",
-    "Hibernian",
-    "Rangers",
-    1,
-    1,
-    1,
-    3,
-    ""
-   ],
-   [
-    "2026-12-19",
-    "Motherwell",
-    "Dundee",
-    1,
-    0,
-    2,
-    0,
-    ""
-   ],
-   [
-    "2026-12-20",
-    "Rangers",
-    "Hearts",
-    2,
-    0,
-    4,
-    1,
-    ""
-   ],
-   [
-    "2026-12-26",
-    "Dundee",
-    "St Mirren",
-    1,
-    1,
-    3,
-    2,
-    ""
-   ],
-   [
-    "2026-12-26",
-    "Kilmarnock",
-    "Rangers",
-    0,
-    2,
-    1,
-    4,
-    ""
-   ]
-  ],
-  "3416315": [
-   [
-    "2025-11-01",
-    "Falkirk",
-    "Kilmarnock",
-    3,
-    0,
-    3,
-    1,
-    ""
-   ],
-   [
-    "2025-12-20",
-    "Kilmarnock",
-    "Falkirk",
-    0,
-    0,
-    0,
-    1,
-    ""
-   ],
-   [
-    "2026-02-28",
-    "Falkirk",
-    "Kilmarnock",
-    3,
-    1,
-    5,
-    1,
-    ""
-   ],
-   [
-    "2026-08-01",
-    "Falkirk",
-    "St Mirren",
-    0,
-    1,
-    0,
-    2,
-    ""
-   ],
-   [
-    "2026-08-09",
-    "Motherwell",
-    "Falkirk",
-    0,
-    0,
-    0,
-    0,
-    ""
-   ],
-   [
-    "2026-08-14",
-    "Kilmarnock",
-    "Ayr United",
-    1,
-    1,
-    3,
-    2,
-    ""
-   ],
-   [
-    "2026-08-29",
-    "Celtic",
-    "Falkirk",
-    2,
-    0,
-    2,
-    1,
-    ""
-   ],
-   [
-    "2026-08-29",
-    "Kilmarnock",
-    "Dundee Utd",
-    0,
-    3,
-    0,
-    4,
-    ""
-   ],
-   [
-    "2026-09-02",
-    "Falkirk",
-    "Rangers",
-    1,
-    1,
-    1,
-    2,
-    ""
-   ],
-   [
-    "2026-09-02",
-    "Kilmarnock",
-    "St Mirren",
-    0,
-    1,
-    0,
-    1,
-    ""
-   ],
-   [
-    "2026-09-05",
-    "Aberdeen",
-    "Kilmarnock",
-    0,
-    0,
-    0,
-    0,
-    ""
-   ],
-   [
-    "2026-09-05",
-    "Dundee Utd",
-    "Falkirk",
-    0,
-    1,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-09-12",
-    "Kilmarnock",
-    "Aberdeen",
-    0,
-    0,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-09-15",
-    "Falkirk",
-    "Hearts",
-    1,
-    1,
-    2,
-    1,
-    ""
-   ],
-   [
-    "2026-09-15",
-    "Hibernian",
-    "Kilmarnock",
-    0,
-    1,
-    0,
-    1,
-    ""
-   ],
-   [
-    "2026-09-19",
-    "Kilmarnock",
-    "Hearts",
-    1,
-    0,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-09-19",
-    "St Johnstone",
-    "Falkirk",
-    0,
-    0,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-10-10",
-    "Falkirk",
-    "Dundee",
-    1,
-    0,
-    1,
-    2,
-    ""
-   ],
-   [
-    "2026-10-10",
-    "Rangers",
-    "Kilmarnock",
-    3,
-    0,
-    3,
-    1,
-    ""
-   ],
-   [
-    "2026-10-17",
-    "Hibernian",
-    "Falkirk",
-    1,
-    2,
-    1,
-    2,
-    ""
-   ],
-   [
-    "2026-10-17",
-    "Kilmarnock",
-    "Motherwell",
-    1,
-    1,
-    3,
-    2,
-    ""
-   ],
-   [
-    "2026-10-24",
-    "Falkirk",
-    "Kilmarnock",
-    2,
-    0,
-    3,
-    0,
-    ""
-   ],
-   [
-    "2026-10-28",
-    "Aberdeen",
-    "Falkirk",
-    0,
-    0,
-    0,
-    1,
-    ""
-   ],
-   [
-    "2026-10-28",
-    "Dundee",
-    "Kilmarnock",
-    1,
-    0,
-    3,
-    1,
-    ""
-   ],
-   [
-    "2026-10-31",
-    "Kilmarnock",
-    "St Johnstone",
-    2,
-    1,
-    2,
-    2,
-    ""
-   ],
-   [
-    "2026-11-01",
-    "Falkirk",
-    "Celtic",
-    2,
-    0,
-    2,
-    0,
-    ""
-   ],
-   [
-    "2026-11-08",
-    "Celtic",
-    "Kilmarnock",
-    1,
-    0,
-    1,
-    0,
-    ""
-   ],
-   [
-    "2026-11-08",
-    "Hearts",
-    "Falkirk",
-    0,
-    4,
-    2,
-    5,
-    ""
-   ],
-   [
-    "2026-11-21",
-    "Falkirk",
-    "St Johnstone",
-    1,
-    0,
-    2,
-    1,
-    ""
-   ],
-   [
-    "2026-11-21",
-    "Kilmarnock",
-    "Aberdeen",
-    1,
-    3,
-    2,
-    4,
-    ""
-   ],
-   [
-    "2026-11-28",
-    "Rangers",
-    "Falkirk",
-    0,
-    1,
-    2,
-    1,
-    ""
-   ],
-   [
-    "2026-11-28",
-    "St Mirren",
-    "Kilmarnock",
-    1,
-    1,
-    1,
-    4,
-    ""
-   ],
-   [
-    "2026-12-02",
-    "Falkirk",
-    "Motherwell",
-    0,
-    0,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-12-02",
-    "Kilmarnock",
-    "Hibernian",
-    0,
-    0,
-    1,
-    2,
-    ""
-   ],
-   [
-    "2026-12-05",
-    "Dundee",
-    "Falkirk",
-    0,
-    0,
-    1,
-    0,
-    ""
-   ],
-   [
-    "2026-12-05",
-    "Motherwell",
-    "Kilmarnock",
-    0,
-    1,
-    0,
-    1,
-    ""
-   ],
-   [
-    "2026-12-12",
-    "Falkirk",
-    "Aberdeen",
-    0,
-    0,
-    0,
-    0,
-    ""
-   ],
-   [
-    "2026-12-12",
-    "Kilmarnock",
-    "Dundee",
-    0,
-    1,
-    3,
-    1,
-    ""
-   ],
-   [
-    "2026-12-19",
-    "Dundee Utd",
-    "Kilmarnock",
-    0,
-    0,
-    1,
-    0,
-    ""
-   ],
-   [
-    "2026-12-19",
-    "St Mirren",
-    "Falkirk",
-    2,
-    0,
-    2,
-    2,
-    ""
-   ],
-   [
-    "2026-12-26",
-    "Falkirk",
-    "Dundee Utd",
-    0,
-    1,
-    0,
-    1,
-    ""
-   ],
-   [
-    "2026-12-26",
-    "Kilmarnock",
-    "Rangers",
-    0,
-    2,
-    1,
-    4,
-    ""
-   ]
-  ],
-  "3416411": [
-   [
-    "2025-10-04",
-    "Man. Utd",
-    "Sunderland",
-    2,
-    0,
-    2,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-05-09",
-    "Sunderland",
-    "Man. Utd",
-    0,
-    0,
-    0,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-09-13",
-    "Man. Utd",
-    "Manchester City",
-    0,
-    0,
-    0,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-09-16",
-    "Man. Utd",
-    "Brighton & Hove Albion",
-    2,
-    1,
-    2,
-    3,
-    ""
-   ],
-   [
-    "2026-09-20",
-    "Fulham",
-    "Man. Utd",
-    0,
-    0,
-    1,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-09-20",
-    "Manchester City",
-    "Sunderland",
-    3,
-    2,
-    5,
-    3,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-10",
-    "Man. Utd",
-    "Tottenham ",
-    0,
-    0,
-    1,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-10",
-    "Sunderland",
-    "Brighton & Hove Albion",
-    0,
-    0,
-    0,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-13",
-    "Atletico Madrid",
-    "Man. Utd",
-    1,
-    0,
-    2,
-    0,
-    ""
-   ],
-   [
-    "2026-10-15",
-    "SC Uniao Torreense",
-    "Sunderland",
-    1,
-    0,
-    1,
-    2,
-    ""
-   ],
-   [
-    "2026-10-18",
-    "Bournemouth",
-    "Sunderland",
-    1,
-    0,
-    2,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-18",
-    "Leeds United",
-    "Man. Utd",
-    0,
-    1,
-    1,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-21",
-    "Como",
-    "Man. Utd",
-    1,
-    0,
-    4,
-    1,
-    ""
-   ],
-   [
-    "2026-10-22",
-    "Lech Poznan",
-    "Sunderland",
-    0,
-    1,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-10-25",
-    "Man. Utd",
-    "Bournemouth",
-    0,
-    2,
-    0,
-    3,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-25",
-    "Sunderland",
-    "Leeds United",
-    0,
-    0,
-    0,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-28",
-    "Sunderland",
-    "Brentford",
-    3,
-    1,
-    3,
-    2,
-    ""
-   ],
-   [
-    "2026-10-31",
-    "Chelsea",
-    "Man. Utd",
-    0,
-    0,
-    2,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-31",
-    "Coventry",
-    "Sunderland",
-    2,
-    0,
-    3,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-03",
-    "Man. Utd",
-    "AS Roma",
-    0,
-    2,
-    3,
-    2,
-    ""
-   ],
-   [
-    "2026-11-05",
-    "Sunderland",
-    "Dinamo Zagreb",
-    0,
-    2,
-    0,
-    2,
-    ""
-   ],
-   [
-    "2026-11-08",
-    "Man. Utd",
-    "Aston Villa",
-    2,
-    2,
-    4,
-    4,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-08",
-    "Sunderland",
-    "Chelsea",
-    1,
-    0,
-    1,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-21",
-    "Aston Villa",
-    "Sunderland",
-    0,
-    0,
-    0,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-22",
-    "Liverpool",
-    "Man. Utd",
-    2,
-    0,
-    4,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-25",
-    "Sporting Lizbon",
-    "Man. Utd",
-    1,
-    0,
-    2,
-    2,
-    ""
-   ],
-   [
-    "2026-11-26",
-    "Sunderland",
-    "Jagiellonia Bialystok",
-    0,
-    0,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-11-28",
-    "Man. Utd",
-    "Brentford",
-    0,
-    2,
-    0,
-    4,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-29",
-    "Sunderland",
-    "Tottenham ",
-    0,
-    1,
-    0,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-02",
-    "Liverpool",
-    "Sunderland",
-    1,
-    1,
-    2,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-02",
-    "Newcastle United",
-    "Man. Utd",
-    1,
-    0,
-    2,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-05",
-    "Man. Utd",
-    "Coventry",
-    3,
-    0,
-    3,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-06",
-    "Newcastle United",
-    "Sunderland",
-    0,
-    1,
-    0,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-08",
-    "Man. Utd",
-    "Leipzig",
-    1,
-    0,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-12-10",
-    "AC Milan",
-    "Sunderland",
-    3,
-    0,
-    3,
-    0,
-    ""
-   ],
-   [
-    "2026-12-13",
-    "Crystal Palace",
-    "Man. Utd",
-    1,
-    0,
-    2,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-13",
-    "Sunderland",
-    "Nottingham Forest",
-    1,
-    1,
-    2,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-16",
-    "Crystal Palace",
-    "Sunderland",
-    1,
-    0,
-    1,
-    0,
-    ""
-   ],
-   [
-    "2026-12-20",
-    "Arsenal",
-    "Man. Utd",
-    2,
-    1,
-    3,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-20",
-    "Sunderland",
-    "Crystal Palace",
-    0,
-    2,
-    2,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-26",
-    "Everton",
-    "Sunderland",
-    0,
-    1,
-    0,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-27",
-    "Man. Utd",
-    "Nottingham Forest",
-    0,
-    0,
-    2,
-    0,
-    "İngiltere Premier Lig"
-   ]
-  ],
-  "3409912": [
-   [
-    "2025-12-27",
-    "Estoril Praia",
-    "Alverca",
-    2,
-    0,
-    4,
-    1,
-    ""
-   ],
-   [
-    "2026-04-24",
-    "Alverca",
-    "FC Arouca",
-    1,
-    0,
-    2,
-    1,
-    ""
-   ],
-   [
-    "2026-05-02",
-    "FC Porto",
-    "Alverca",
-    1,
-    0,
-    1,
-    0,
-    ""
-   ],
-   [
-    "2026-05-10",
-    "Alverca",
-    "Estoril Praia",
-    1,
-    0,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-05-16",
-    "Estoril Praia",
-    "Benfica",
-    0,
-    3,
-    1,
-    3,
-    ""
-   ],
-   [
-    "2026-05-16",
-    "Famalicao",
-    "Alverca",
-    0,
-    0,
-    1,
-    0,
-    ""
-   ],
-   [
-    "2026-07-25",
-    "Estoril Praia",
-    "SC Uniao Torreense",
-    0,
-    0,
-    0,
-    0,
-    ""
-   ],
-   [
-    "2026-07-31",
-    "CF Os Belenenses",
-    "Estoril Praia",
-    1,
-    0,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-08-07",
-    "Estoril Praia",
-    "Famalicao",
-    0,
-    1,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-08-09",
-    "FC Porto",
-    "Alverca",
-    2,
-    0,
-    2,
-    0,
-    ""
-   ],
-   [
-    "2026-08-15",
-    "Alverca",
-    "CF Estrela",
-    0,
-    0,
-    2,
-    2,
-    ""
-   ],
-   [
-    "2026-08-16",
-    "Nacional da Madeira",
-    "Estoril Praia",
-    0,
-    0,
-    2,
-    0,
-    ""
-   ],
-   [
-    "2026-08-22",
-    "Estoril Praia",
-    "Rio Ave",
-    0,
-    1,
-    0,
-    2,
-    ""
-   ],
-   [
-    "2026-08-22",
-    "Sporting Lizbon",
-    "Alverca",
-    1,
-    0,
-    3,
-    1,
-    ""
-   ],
-   [
-    "2026-08-29",
-    "Alverca",
-    "Santa Clara",
-    0,
-    0,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-08-31",
-    "Benfica",
-    "Estoril Praia",
-    1,
-    0,
-    2,
-    1,
-    ""
-   ],
-   [
-    "2026-09-05",
-    "Alverca",
-    "Sporting de Braga",
-    1,
-    0,
-    1,
-    2,
-    ""
-   ],
-   [
-    "2026-09-07",
-    "Estoril Praia",
-    "FC Arouca",
-    0,
-    0,
-    0,
-    0,
-    ""
-   ],
-   [
-    "2026-09-12",
-    "Nacional da Madeira",
-    "Alverca",
-    0,
-    3,
-    1,
-    3,
-    ""
-   ],
-   [
-    "2026-09-14",
-    "Sporting de Braga",
-    "Estoril Praia",
-    0,
-    0,
-    1,
-    0,
-    ""
-   ],
-   [
-    "2026-09-19",
-    "Alverca",
-    "Rio Ave",
-    1,
-    0,
-    1,
-    0,
-    ""
-   ],
-   [
-    "2026-09-20",
-    "Estoril Praia",
-    "Casa Pia AC",
-    0,
-    0,
-    1,
-    2,
-    ""
-   ],
-   [
-    "2026-10-10",
-    "Académico de Viseu",
-    "Estoril Praia",
-    1,
-    0,
-    2,
-    1,
-    ""
-   ],
-   [
-    "2026-10-12",
-    "Famalicao",
-    "Alverca",
-    1,
-    1,
-    1,
-    4,
-    ""
-   ],
-   [
-    "2026-10-18",
-    "SC Salgueiros",
-    "Estoril Praia",
-    0,
-    0,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-10-18",
-    "Tondela",
-    "Alverca",
-    0,
-    0,
-    2,
-    0,
-    ""
-   ],
-   [
-    "2026-10-24",
-    "Alverca",
-    "FC Arouca",
-    0,
-    1,
-    0,
-    1,
-    ""
-   ],
-   [
-    "2026-10-25",
-    "Estoril Praia",
-    "Moreirense FC",
-    0,
-    3,
-    1,
-    3,
-    ""
-   ],
-   [
-    "2026-10-31",
-    "FC Porto",
-    "Estoril Praia",
-    1,
-    0,
-    4,
-    0,
-    ""
-   ],
-   [
-    "2026-11-02",
-    "Benfica",
-    "Alverca",
-    0,
-    0,
-    1,
-    0,
-    ""
-   ],
-   [
-    "2026-11-07",
-    "Alverca",
-    "Casa Pia",
-    0,
-    1,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-11-21",
-    "Estoril Praia",
-    "Felgueiras 1932",
-    0,
-    1,
-    2,
-    3,
-    ""
-   ],
-   [
-    "2026-11-28",
-    "Académico de Viseu",
-    "Alverca",
-    0,
-    1,
-    1,
-    2,
-    ""
-   ],
-   [
-    "2026-11-29",
-    "Gil Vicente",
-    "Estoril Praia",
-    1,
-    0,
-    4,
-    1,
-    ""
-   ],
-   [
-    "2026-12-06",
-    "Estoril Praia",
-    "Vitoria de Guimaraes",
-    0,
-    0,
-    0,
-    0,
-    ""
-   ],
-   [
-    "2026-12-07",
-    "Alverca",
-    "Moreirense FC",
-    2,
-    0,
-    4,
-    2,
-    ""
-   ],
-   [
-    "2026-12-12",
-    "Estoril Praia",
-    "Santa Clara",
-    1,
-    0,
-    2,
-    0,
-    ""
-   ],
-   [
-    "2026-12-13",
-    "Vitoria de Guimaraes",
-    "Alverca",
-    2,
-    0,
-    2,
-    1,
-    ""
-   ],
-   [
-    "2026-12-19",
-    "Alverca",
-    "Gil Vicente",
-    0,
-    0,
-    0,
-    1,
-    ""
-   ],
-   [
-    "2026-12-22",
-    "Sporting Lizbon",
-    "Estoril Praia",
-    0,
-    1,
-    3,
-    1,
-    ""
-   ]
-  ],
-  "3416409": [
-   [
-    "2024-12-08",
-    "Fulham",
-    "Arsenal",
-    1,
-    0,
-    1,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2025-04-01",
-    "Arsenal",
-    "Fulham",
-    1,
-    0,
-    2,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2025-10-18",
-    "Fulham",
-    "Arsenal",
-    0,
-    0,
-    0,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-05-02",
-    "Arsenal",
-    "Fulham",
-    3,
-    0,
-    3,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-08-24",
-    "Fulham",
-    "Chelsea",
-    1,
-    2,
-    2,
-    3,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-08-27",
-    "Fulham",
-    "Wimbledon",
-    2,
-    0,
-    3,
-    0,
-    ""
-   ],
-   [
-    "2026-08-30",
-    "Sunderland",
-    "Fulham",
-    0,
-    0,
-    1,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-09-05",
-    "Fulham",
-    "Crystal Palace",
-    2,
-    1,
-    2,
-    3,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-09-12",
-    "Liverpool",
-    "Fulham",
-    0,
-    0,
-    0,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-09-15",
-    "Ipswich Town",
-    "Arsenal",
     0,
-    2,
-    2,
-    4,
-    ""
-   ],
-   [
-    "2026-09-15",
-    "West Ham",
-    "Fulham",
-    2,
-    2,
-    2,
-    3,
-    ""
-   ],
-   [
-    "2026-09-19",
-    "Brighton & Hove Albion",
-    "Arsenal",
-    2,
-    0,
-    3,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-09-20",
-    "Fulham",
-    "Manchester United",
-    0,
-    0,
-    1,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-10",
-    "Arsenal",
-    "Leeds United",
-    0,
-    0,
-    2,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-10",
-    "Ipswich Town",
-    "Fulham",
-    0,
-    0,
-    2,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-13",
-    "Arsenal",
-    "Lille",
-    0,
-    0,
-    3,
-    0,
-    ""
-   ],
-   [
-    "2026-10-17",
-    "Fulham",
-    "Hull City",
-    1,
-    0,
-    1,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-18",
-    "Nottingham Forest",
-    "Arsenal",
-    0,
-    0,
-    0,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-21",
-    "Bayern Münih",
-    "Arsenal",
-    1,
-    1,
-    2,
-    2,
-    ""
-   ],
-   [
-    "2026-10-24",
-    "Arsenal",
-    "Everton",
-    1,
-    0,
-    2,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-24",
-    "Coventry",
-    "Fulham",
-    0,
-    0,
-    0,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-27",
-    "Fleetwood",
-    "Arsenal",
-    1,
-    0,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-10-28",
-    "Fulham",
-    "Crystal Palace",
-    0,
-    1,
-    0,
-    1,
-    ""
-   ],
-   [
-    "2026-10-31",
-    "Aston Villa",
-    "Fulham",
-    1,
-    0,
-    1,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-01",
-    "Liverpool",
-    "Arsenal",
-    0,
-    1,
-    0,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-04",
-    "Slavia Prag",
-    "Arsenal",
-    0,
-    2,
-    1,
-    2,
-    ""
-   ],
-   [
-    "2026-11-07",
-    "Arsenal",
-    "Hull City",
-    0,
-    0,
-    1,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-07",
-    "Fulham",
-    "Newcastle United",
-    0,
-    0,
-    1,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-21",
-    "Manchester City",
-    "Fulham",
-    0,
-    1,
-    1,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-21",
-    "Newcastle United",
-    "Arsenal",
-    0,
-    1,
-    2,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-24",
-    "Arsenal",
-    "B. Dortmund",
     1,
-    0,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-11-29",
-    "Arsenal",
-    "Manchester City",
-    1,
-    1,
-    2,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-29",
-    "Fulham",
-    "Bournemouth",
-    1,
-    1,
-    1,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-02",
-    "Brentford",
-    "Arsenal",
-    0,
-    1,
-    1,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-03",
-    "Tottenham ",
-    "Fulham",
-    0,
-    1,
-    1,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-06",
-    "Everton",
-    "Fulham",
-    1,
-    1,
-    2,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-06",
-    "Tottenham ",
-    "Arsenal",
-    1,
-    0,
-    1,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-09",
-    "Arsenal",
-    "Real Madrid",
-    2,
-    4,
-    2,
-    4,
-    ""
-   ],
-   [
-    "2026-12-12",
-    "Fulham",
-    "Brentford",
-    0,
-    2,
-    0,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-13",
-    "Arsenal",
-    "Bournemouth",
-    1,
-    1,
-    4,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-19",
-    "Leeds United",
-    "Fulham",
-    0,
-    0,
-    3,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-20",
-    "Arsenal",
-    "Manchester United",
-    2,
-    1,
-    3,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-26",
-    "Fulham",
-    "Brighton & Hove Albion",
-    0,
-    1,
-    0,
-    4,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-27",
-    "Crystal Palace",
-    "Arsenal",
-    0,
-    0,
-    1,
-    1,
-    "İngiltere Premier Lig"
-   ]
-  ],
-  "3416312": [
-   [
-    "2025-02-16",
-    "St. Mirren",
-    "Hibernian",
-    0,
-    0,
-    0,
-    0,
-    ""
-   ],
-   [
-    "2025-05-14",
-    "St. Mirren",
-    "Hibernian",
-    1,
-    2,
-    2,
-    2,
-    ""
-   ],
-   [
-    "2025-08-31",
-    "Hibernian",
-    "St. Mirren",
-    0,
-    0,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2025-11-08",
-    "St. Mirren",
-    "Hibernian",
-    0,
-    1,
-    0,
-    3,
-    ""
-   ],
-   [
-    "2026-02-14",
-    "Hibernian",
-    "St. Mirren",
-    1,
-    0,
-    2,
-    0,
-    ""
-   ],
-   [
-    "2026-08-08",
-    "St. Mirren",
-    "St Johnstone",
-    0,
-    0,
-    1,
-    0,
-    ""
-   ],
-   [
-    "2026-08-16",
-    "Rangers",
-    "St. Mirren",
-    2,
-    1,
-    5,
-    1,
-    ""
-   ],
-   [
-    "2026-08-30",
-    "Dundee",
-    "Hibernian",
-    0,
-    1,
-    1,
-    2,
-    ""
-   ],
-   [
-    "2026-08-30",
-    "St. Mirren",
-    "Motherwell",
-    3,
-    2,
-    3,
-    3,
-    ""
-   ],
-   [
-    "2026-09-02",
-    "Kilmarnock",
-    "St. Mirren",
-    0,
-    1,
-    0,
     1,
     ""
    ],
    [
     "2026-09-03",
-    "Hibernian",
-    "Hearts",
-    0,
-    2,
+    "AL Fayha FC",
+    "AL Khlood",
     1,
-    3,
+    1,
+    2,
+    2,
     ""
    ],
    [
     "2026-09-05",
-    "St. Mirren",
-    "Celtic",
-    1,
+    "Al-Faisaly Harmah",
+    "AL Hazem",
     0,
-    1,
-    2,
+    0,
+    0,
+    0,
     ""
    ],
    [
-    "2026-09-06",
-    "St Johnstone",
-    "Hibernian",
-    2,
+    "2026-09-08",
+    "AL Hazem",
+    "AL Taawoun FC",
     1,
-    2,
+    0,
     1,
+    0,
     ""
    ],
    [
     "2026-09-09",
-    "Rangers",
-    "St. Mirren",
-    0,
-    0,
-    1,
-    0,
-    ""
-   ],
-   [
-    "2026-09-12",
-    "Ross County",
-    "Hibernian",
-    0,
-    3,
-    0,
-    3,
-    ""
-   ],
-   [
-    "2026-09-15",
-    "Hibernian",
-    "Kilmarnock",
-    0,
-    1,
-    0,
-    1,
-    ""
-   ],
-   [
-    "2026-09-19",
-    "Hibernian",
-    "Aberdeen",
-    0,
+    "AL Khlood",
+    "Al-Shabab Riyadh",
     1,
     1,
-    1,
-    ""
-   ],
-   [
-    "2026-09-19",
-    "St. Mirren",
-    "Dundee Utd",
-    0,
-    3,
-    0,
-    3,
-    ""
-   ],
-   [
-    "2026-10-10",
-    "Dundee Utd",
-    "Hibernian",
-    1,
-    0,
-    1,
-    0,
-    ""
-   ],
-   [
-    "2026-10-10",
-    "Hearts",
-    "St. Mirren",
     2,
+    1,
+    ""
+   ],
+   [
+    "2026-09-11",
+    "Al Ahli Jeddah",
+    "AL Hazem",
+    3,
+    1,
+    3,
+    1,
+    ""
+   ],
+   [
+    "2026-09-13",
+    "Al-Riyadh",
+    "AL Khlood",
+    0,
+    0,
+    2,
+    0,
+    ""
+   ],
+   [
+    "2026-10-09",
+    "AL Khlood",
+    "Al-Qadisiyah",
+    0,
+    3,
     0,
     5,
+    ""
+   ],
+   [
+    "2026-10-10",
+    "AL Hazem",
+    "Neom SC",
+    1,
+    0,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-10-15",
+    "AL Hazem",
+    "Al-Fateh Al-Hasa",
+    1,
+    1,
+    2,
+    3,
+    ""
+   ],
+   [
+    "2026-10-15",
+    "Al-Faisaly Harmah",
+    "AL Khlood",
+    2,
+    2,
+    3,
+    2,
+    ""
+   ],
+   [
+    "2026-10-19",
+    "Al-Hilal Riyadh",
+    "AL Hazem",
+    0,
+    0,
+    1,
     0,
     ""
    ],
    [
-    "2026-10-17",
-    "Aberdeen",
-    "St. Mirren",
+    "2026-10-22",
+    "AL Hazem",
+    "AL Fayha FC",
     1,
-    1,
-    3,
-    1,
-    ""
-   ],
-   [
-    "2026-10-17",
-    "Hibernian",
-    "Falkirk",
     1,
     2,
-    1,
     2,
     ""
    ],
    [
     "2026-10-24",
-    "St. Mirren",
-    "Dundee",
-    1,
-    0,
-    2,
-    1,
-    ""
-   ],
-   [
-    "2026-10-25",
-    "Hibernian",
-    "Celtic",
-    1,
-    2,
-    1,
-    2,
-    ""
-   ],
-   [
-    "2026-10-28",
-    "St. Mirren",
-    "Hibernian",
-    0,
-    0,
-    1,
-    1,
-    ""
-   ],
-   [
-    "2026-10-31",
-    "Motherwell",
-    "St. Mirren",
-    0,
+    "AL Khlood",
+    "AL Ettifaq FC",
     0,
     1,
     0,
-    ""
-   ],
-   [
-    "2026-11-01",
-    "Hearts",
-    "Hibernian",
-    1,
-    2,
-    1,
-    2,
-    ""
-   ],
-   [
-    "2026-11-07",
-    "Aberdeen",
-    "Hibernian",
-    0,
-    0,
-    0,
-    4,
-    ""
-   ],
-   [
-    "2026-11-07",
-    "St. Mirren",
-    "Rangers",
-    0,
-    1,
-    0,
-    2,
-    ""
-   ],
-   [
-    "2026-11-21",
-    "Celtic",
-    "St. Mirren",
     3,
-    0,
-    4,
+    ""
+   ],
+   [
+    "2026-10-29",
+    "Al-Khaleej Saihat",
+    "AL Hazem",
     1,
-    ""
-   ],
-   [
-    "2026-11-21",
-    "Hibernian",
-    "Dundee Utd",
-    0,
     2,
-    0,
     4,
+    2,
     ""
    ],
    [
-    "2026-11-24",
-    "Hibernian",
-    "Dundee",
+    "2026-10-29",
+    "Al-Nassr Riyadh",
+    "AL Khlood",
     2,
-    0,
+    2,
+    5,
+    3,
+    ""
+   ],
+   [
+    "2026-11-27",
+    "AL Khlood",
+    "Al-Khaleej Saihat",
+    1,
+    1,
     2,
     1,
     ""
    ],
    [
     "2026-11-28",
-    "Motherwell",
-    "Hibernian",
-    2,
+    "AL Hazem",
+    "Al-Nassr Riyadh",
     0,
+    1,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-12-04",
+    "Neom SC",
+    "AL Khlood",
+    0,
+    1,
+    1,
     3,
-    0,
-    ""
-   ],
-   [
-    "2026-11-28",
-    "St. Mirren",
-    "Kilmarnock",
-    1,
-    1,
-    1,
-    4,
-    ""
-   ],
-   [
-    "2026-12-02",
-    "Kilmarnock",
-    "Hibernian",
-    0,
-    0,
-    1,
-    2,
-    ""
-   ],
-   [
-    "2026-12-02",
-    "St Johnstone",
-    "St. Mirren",
-    0,
-    2,
-    1,
-    4,
     ""
    ],
    [
     "2026-12-05",
-    "St. Mirren",
-    "Hearts",
-    0,
-    1,
-    0,
-    5,
+    "Al-Riyadh",
+    "AL Hazem",
+    2,
+    3,
+    2,
+    6,
     ""
    ],
    [
     "2026-12-07",
-    "Hibernian",
-    "Rangers",
+    "Abha",
+    "AL Khlood",
+    0,
     0,
     1,
     1,
+    ""
+   ],
+   [
+    "2026-12-11",
+    "AL Khlood",
+    "Al-Hilal Riyadh",
+    1,
+    0,
+    2,
     2,
     ""
    ],
    [
     "2026-12-12",
-    "Dundee Utd",
-    "St. Mirren",
+    "AL Ettifaq FC",
+    "AL Hazem",
     0,
-    1,
     0,
     2,
+    1,
     ""
    ],
    [
-    "2026-12-13",
-    "Hibernian",
-    "Rangers",
-    1,
-    1,
+    "2026-12-15",
+    "AL Hazem",
+    "Al-Qadisiyah",
     1,
     3,
-    ""
-   ],
-   [
-    "2026-12-19",
-    "Hibernian",
-    "St Johnstone",
-    2,
-    0,
-    2,
-    2,
-    ""
-   ],
-   [
-    "2026-12-19",
-    "St. Mirren",
-    "Falkirk",
-    2,
-    0,
-    2,
-    2,
-    ""
-   ],
-   [
-    "2026-12-26",
-    "Dundee",
-    "St. Mirren",
     1,
-    1,
-    3,
-    2,
+    6,
     ""
    ],
    [
-    "2026-12-27",
-    "Hearts",
-    "Hibernian",
-    0,
+    "2026-12-16",
+    "Al-Fateh Al-Hasa",
+    "AL Khlood",
+    1,
     0,
     1,
+    2,
+    ""
+   ],
+   [
+    "2026-12-20",
+    "Al-Nassr Riyadh",
+    "AL Khlood",
+    2,
+    0,
+    2,
     0,
     ""
    ]
   ],
-  "3416412": [
+  "3418709": [
    [
-    "2024-12-26",
-    "Bournemouth",
-    "Crystal Palace",
-    0,
-    0,
-    0,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2025-04-19",
-    "Crystal Palace",
-    "Bournemouth",
-    0,
-    0,
-    0,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2025-10-18",
-    "Crystal Palace",
-    "Bournemouth",
-    0,
-    2,
-    3,
-    3,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-05-03",
-    "Bournemouth",
-    "Crystal Palace",
-    2,
-    0,
-    3,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-09-20",
-    "Bournemouth",
-    "Liverpool",
-    0,
-    0,
+    "2024-10-26",
+    "AL Fayha",
+    "AL Ettifaq",
+    1,
     0,
     1,
-    "İngiltere Premier Lig"
+    1,
+    ""
    ],
    [
-    "2026-10-03",
-    "Crystal Palace",
-    "Bristol City",
+    "2025-03-15",
+    "AL Ettifaq",
+    "AL Fayha",
     0,
     1,
     0,
     2,
+    ""
+   ],
+   [
+    "2025-11-22",
+    "AL Ettifaq",
+    "AL Fayha",
+    2,
+    0,
+    3,
+    2,
+    ""
+   ],
+   [
+    "2026-03-13",
+    "AL Fayha",
+    "AL Ettifaq",
+    1,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-05-15",
+    "Damac FC",
+    "AL Fayha",
+    1,
+    0,
+    3,
+    0,
+    ""
+   ],
+   [
+    "2026-05-21",
+    "AL Fayha",
+    "Al-Hilal Riyadh",
+    0,
+    1,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-05-21",
+    "Neom SC",
+    "AL Ettifaq",
+    0,
+    1,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-07-18",
+    "NEC Nijmegen",
+    "AL Fayha",
+    3,
+    0,
+    7,
+    0,
+    ""
+   ],
+   [
+    "2026-07-24",
+    "AL Ettifaq",
+    "York City",
+    1,
+    1,
+    2,
+    2,
+    ""
+   ],
+   [
+    "2026-07-25",
+    "Club Deportivo Eldense",
+    "AL Ettifaq",
+    3,
+    1,
+    3,
+    1,
+    ""
+   ],
+   [
+    "2026-08-14",
+    "AL Ettifaq",
+    "Al-Riyadh",
+    1,
+    1,
+    4,
+    2,
+    ""
+   ],
+   [
+    "2026-08-14",
+    "Neom SC",
+    "AL Fayha",
+    2,
+    0,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-08-17",
+    "AL Adalh FC",
+    "AL Fayha",
+    0,
+    2,
+    0,
+    2,
+    ""
+   ],
+   [
+    "2026-08-18",
+    "AL Jabalain FC",
+    "AL Ettifaq",
+    1,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-08-20",
+    "AL Fayha",
+    "Al-Hilal Riyadh",
+    0,
+    1,
+    0,
+    3,
+    ""
+   ],
+   [
+    "2026-08-22",
+    "Al-Fateh Al-Hasa",
+    "AL Ettifaq",
+    0,
+    0,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-08-25",
+    "AL Ettifaq",
+    "Al-Nassr Riyadh",
+    2,
+    0,
+    2,
+    3,
+    ""
+   ],
+   [
+    "2026-08-25",
+    "AL Taawoun FC",
+    "AL Fayha",
+    0,
+    0,
+    0,
+    0,
+    ""
+   ],
+   [
+    "2026-08-28",
+    "AL Fayha",
+    "Abha",
+    1,
+    0,
+    3,
+    2,
+    ""
+   ],
+   [
+    "2026-08-29",
+    "AL Ettifaq",
+    "Al Diraiyah",
+    0,
+    1,
+    0,
+    3,
+    ""
+   ],
+   [
+    "2026-09-03",
+    "AL Fayha",
+    "AL Khlood",
+    1,
+    1,
+    2,
+    2,
+    ""
+   ],
+   [
+    "2026-09-04",
+    "Abha",
+    "AL Ettifaq",
+    0,
+    0,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-09-08",
+    "AL Ettifaq",
+    "Al-Faisaly Harmah",
+    0,
+    0,
+    0,
+    0,
+    ""
+   ],
+   [
+    "2026-09-08",
+    "AL Ittihad",
+    "AL Fayha",
+    1,
+    1,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-09-11",
+    "Al-Qadisiyah",
+    "AL Ettifaq",
+    2,
+    1,
+    3,
+    3,
+    ""
+   ],
+   [
+    "2026-09-12",
+    "Al-Shabab Riyadh",
+    "AL Fayha",
+    0,
+    0,
+    0,
+    0,
     ""
    ],
    [
     "2026-10-10",
-    "Chelsea",
-    "Bournemouth",
-    2,
+    "AL Ettifaq",
+    "Al-Khaleej Saihat",
     0,
-    5,
+    0,
     1,
-    "İngiltere Premier Lig"
+    1,
+    ""
    ],
    [
     "2026-10-11",
-    "Crystal Palace",
-    "Nottingham Forest",
-    2,
-    1,
-    3,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-15",
-    "Bournemouth",
-    "Sturm Graz",
+    "AL Fayha",
+    "Al-Riyadh",
     1,
     0,
-    3,
-    0,
+    1,
+    1,
     ""
    ],
    [
     "2026-10-15",
-    "Olympique Lyonnais",
-    "Crystal Palace",
+    "Al-Khaleej Saihat",
+    "AL Fayha",
+    0,
+    0,
     2,
     0,
-    3,
-    2,
     ""
    ],
    [
-    "2026-10-18",
-    "Bournemouth",
-    "Sunderland",
+    "2026-10-17",
+    "Neom SC",
+    "AL Ettifaq",
+    0,
+    0,
+    0,
     1,
-    0,
-    2,
-    0,
-    "İngiltere Premier Lig"
+    ""
    ],
    [
-    "2026-10-18",
-    "Brighton & Hove Albion",
-    "Crystal Palace",
+    "2026-10-19",
+    "AL Fayha",
+    "Al Ahli Jeddah",
+    1,
+    1,
+    2,
     3,
-    0,
-    5,
-    0,
-    "İngiltere Premier Lig"
+    ""
+   ],
+   [
+    "2026-10-20",
+    "AL Ettifaq",
+    "AL Ittihad",
+    1,
+    1,
+    1,
+    4,
+    ""
    ],
    [
     "2026-10-22",
-    "Beşiktaş",
-    "Crystal Palace",
+    "AL Hazem FC",
+    "AL Fayha",
     1,
-    0,
+    1,
     2,
     2,
     ""
    ],
    [
-    "2026-10-22",
-    "Bournemouth",
-    "AC Milan",
-    2,
-    0,
-    3,
-    0,
-    ""
-   ],
-   [
-    "2026-10-25",
-    "Crystal Palace",
-    "Newcastle United",
-    0,
-    0,
-    0,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-25",
-    "Manchester United",
-    "Bournemouth",
-    0,
-    2,
-    0,
-    3,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-10-28",
-    "Bournemouth",
-    "Aston Villa",
-    1,
-    0,
-    3,
-    0,
-    ""
-   ],
-   [
-    "2026-10-28",
-    "Fulham",
-    "Crystal Palace",
+    "2026-10-24",
+    "AL Khlood",
+    "AL Ettifaq",
     0,
     1,
     0,
+    3,
+    ""
+   ],
+   [
+    "2026-10-31",
+    "AL Fayha",
+    "Al-Faisaly Harmah",
+    1,
+    1,
+    4,
     1,
     ""
    ],
    [
     "2026-10-31",
-    "Bournemouth",
-    "Leeds United",
+    "AL Taawoun FC",
+    "AL Ettifaq",
+    1,
+    0,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-11-27",
+    "Al-Qadisiyah",
+    "AL Fayha",
+    0,
+    0,
+    2,
+    0,
+    ""
+   ],
+   [
+    "2026-11-28",
+    "AL Ettifaq",
+    "Al-Hilal Riyadh",
+    1,
+    1,
+    1,
+    3,
+    ""
+   ],
+   [
+    "2026-12-03",
+    "Al-Shabab Riyadh",
+    "AL Ettifaq",
+    0,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-12-05",
+    "AL Fayha",
+    "Al-Fateh Al-Hasa",
+    0,
+    1,
+    3,
+    1,
+    ""
+   ],
+   [
+    "2026-12-10",
+    "Al Diraiyah",
+    "AL Fayha",
+    1,
+    1,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-12-12",
+    "AL Ettifaq",
+    "AL Hazem FC",
+    0,
+    0,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-12-15",
+    "Al Ahli Jeddah",
+    "AL Ettifaq",
+    2,
+    1,
+    3,
+    1,
+    ""
+   ],
+   [
+    "2026-12-16",
+    "AL Fayha",
+    "Al-Nassr Riyadh",
+    1,
+    2,
+    2,
+    4,
+    ""
+   ]
+  ],
+  "3418707": [
+   [
+    "2024-08-29",
+    "AL Ittihad",
+    "AL Taawoun",
+    0,
+    0,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2025-02-06",
+    "AL Taawoun",
+    "AL Ittihad",
+    1,
+    1,
+    1,
+    2,
+    ""
+   ],
+   [
+    "2026-01-03",
+    "AL Ittihad",
+    "AL Taawoun",
+    0,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-04-29",
+    "AL Taawoun",
+    "AL Ittihad",
+    0,
+    1,
+    0,
+    2,
+    ""
+   ],
+   [
+    "2026-08-24",
+    "AL Ittihad",
+    "AL Hazem FC",
+    2,
+    1,
+    3,
+    2,
+    ""
+   ],
+   [
+    "2026-08-25",
+    "AL Taawoun",
+    "AL Fayha FC",
+    0,
+    0,
+    0,
+    0,
+    ""
+   ],
+   [
+    "2026-08-28",
+    "Al-Nassr Riyadh",
+    "AL Taawoun",
+    1,
+    1,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-08-29",
+    "Al-Fateh Al-Hasa",
+    "AL Ittihad",
+    0,
+    0,
+    0,
+    0,
+    ""
+   ],
+   [
+    "2026-09-05",
+    "AL Ittihad",
+    "Al-Nassr Riyadh",
+    2,
+    1,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-09-05",
+    "AL Taawoun",
+    "Al-Fateh Al-Hasa",
+    0,
+    0,
+    0,
+    0,
+    ""
+   ],
+   [
+    "2026-09-08",
+    "AL Hazem FC",
+    "AL Taawoun",
+    1,
+    0,
+    1,
+    0,
+    ""
+   ],
+   [
+    "2026-09-08",
+    "AL Ittihad",
+    "AL Fayha FC",
+    1,
+    1,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-09-11",
+    "Al-Faisaly Harmah",
+    "AL Ittihad",
+    0,
+    2,
+    1,
+    3,
+    ""
+   ],
+   [
+    "2026-09-12",
+    "AL Taawoun",
+    "Al-Hilal Riyadh",
+    0,
+    3,
+    0,
+    6,
+    ""
+   ],
+   [
+    "2026-09-14",
+    "Al-Shamal",
+    "AL Ittihad",
+    0,
+    0,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-09-16",
+    "Al Nahda",
+    "AL Taawoun",
+    0,
+    0,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-10-10",
+    "Al-Hilal Riyadh",
+    "AL Ittihad",
+    2,
+    1,
+    3,
+    2,
+    ""
+   ],
+   [
+    "2026-10-11",
+    "Al-Shabab Riyadh",
+    "AL Taawoun",
+    2,
+    0,
+    3,
+    0,
+    ""
+   ],
+   [
+    "2026-10-13",
+    "AL Ittihad",
+    "Shabab AL Ahli Dubai Club",
+    0,
+    2,
+    1,
+    2,
+    ""
+   ],
+   [
+    "2026-10-14",
+    "AL Taawoun",
+    "Al-Rayyan",
+    2,
+    1,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-10-17",
+    "Al Diraiyah",
+    "AL Taawoun",
+    0,
+    0,
+    1,
+    1,
+    ""
+   ],
+   [
+    "2026-10-20",
+    "AL Ettifaq FC",
+    "AL Ittihad",
+    1,
+    1,
+    1,
+    4,
+    ""
+   ],
+   [
+    "2026-10-20",
+    "AL Taawoun",
+    "Al-Qadisiyah",
+    0,
+    0,
+    0,
+    1,
+    ""
+   ],
+   [
+    "2026-10-23",
+    "AL Ittihad",
+    "Al Diraiyah",
     1,
     0,
     2,
     0,
-    "İngiltere Premier Lig"
+    ""
+   ],
+   [
+    "2026-10-24",
+    "Al-Riyadh",
+    "AL Taawoun",
+    1,
+    0,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-10-26",
+    "FK Neftchi Fargona",
+    "AL Ittihad",
+    1,
+    1,
+    1,
+    2,
+    ""
+   ],
+   [
+    "2026-10-28",
+    "AL Faisaly",
+    "AL Taawoun",
+    0,
+    0,
+    0,
+    2,
+    ""
+   ],
+   [
+    "2026-10-30",
+    "Abha",
+    "AL Ittihad",
+    0,
+    0,
+    1,
+    1,
+    ""
    ],
    [
     "2026-10-31",
-    "Tottenham ",
-    "Crystal Palace",
+    "AL Taawoun",
+    "AL Ettifaq FC",
     1,
     0,
-    2,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-05",
-    " Sparta Prag",
-    "Bournemouth",
-    1,
-    0,
-    1,
-    3,
-    ""
-   ],
-   [
-    "2026-11-05",
-    "Crystal Palace",
-    "Hoffenheim",
-    0,
-    1,
     1,
     1,
     ""
    ],
    [
-    "2026-11-08",
-    "Crystal Palace",
-    "Liverpool",
-    0,
-    1,
-    1,
-    3,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-08",
-    "Ipswich Town",
-    "Bournemouth",
-    0,
-    1,
-    1,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-21",
-    "Bournemouth",
-    "Nottingham Forest",
-    2,
+    "2026-11-02",
+    "AL Ittihad",
+    "AL Ain FC",
     0,
     2,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-21",
-    "Coventry",
-    "Crystal Palace",
-    2,
-    2,
-    3,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-26",
-    "Celta Vigo",
-    "Bournemouth",
-    1,
-    0,
-    1,
-    2,
-    ""
-   ],
-   [
-    "2026-11-26",
-    "Crystal Palace",
-    "Real Sociedad",
-    0,
-    0,
-    2,
-    1,
-    ""
-   ],
-   [
-    "2026-11-29",
-    "Crystal Palace",
-    "Hull City",
-    0,
-    1,
-    2,
-    3,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-11-29",
-    "Fulham",
-    "Bournemouth",
-    1,
-    1,
-    1,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-02",
-    "Bournemouth",
-    "Brighton & Hove Albion",
-    0,
-    0,
-    0,
-    0,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-02",
-    "Chelsea",
-    "Crystal Palace",
-    0,
-    0,
-    2,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-05",
-    "Aston Villa",
-    "Crystal Palace",
-    0,
-    3,
-    3,
-    3,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-05",
-    "Bournemouth",
-    "Hull City",
-    0,
-    1,
-    0,
-    2,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-10",
-    "Bournemouth",
-    "FC Viktoria Plzen",
-    2,
-    1,
-    2,
-    3,
-    ""
-   ],
-   [
-    "2026-12-10",
-    "Jagiellonia Bialystok",
-    "Crystal Palace",
-    2,
-    1,
-    2,
-    2,
-    ""
-   ],
-   [
-    "2026-12-13",
-    "Arsenal",
-    "Bournemouth",
-    1,
     1,
     4,
-    1,
-    "İngiltere Premier Lig"
+    ""
    ],
    [
-    "2026-12-13",
-    "Crystal Palace",
-    "Manchester United",
+    "2026-11-04",
+    "AL Taawoun",
+    "AL Faisaly",
+    1,
+    0,
+    3,
+    1,
+    ""
+   ],
+   [
+    "2026-11-23",
+    "AL Ittihad",
+    "FC Pakhtakor Tashkent",
     1,
     0,
     2,
-    1,
-    "İngiltere Premier Lig"
+    0,
+    ""
    ],
    [
-    "2026-12-16",
-    "Crystal Palace",
-    "Sunderland",
-    1,
+    "2026-11-25",
+    "AL Taawoun",
+    "Al Nahda",
+    0,
+    0,
+    0,
+    0,
+    ""
+   ],
+   [
+    "2026-11-27",
+    "AL Ittihad",
+    "Neom SC",
+    0,
     0,
     1,
     0,
     ""
    ],
    [
-    "2026-12-16",
-    "Liverpool",
-    "Bournemouth",
+    "2026-11-28",
+    "Al Ahli Jeddah",
+    "AL Taawoun",
+    1,
+    1,
+    3,
+    1,
+    ""
+   ],
+   [
+    "2026-12-03",
+    "AL Taawoun",
+    "Abha",
+    1,
+    0,
+    2,
+    1,
+    ""
+   ],
+   [
+    "2026-12-04",
+    "Al-Khaleej Saihat",
+    "AL Ittihad",
+    1,
+    1,
+    2,
+    2,
+    ""
+   ],
+   [
+    "2026-12-07",
+    "Al-Wasl FC",
+    "AL Ittihad",
     2,
     0,
     4,
@@ -6009,44 +1247,64 @@
     ""
    ],
    [
-    "2026-12-19",
-    "Bournemouth",
-    "Coventry",
-    1,
-    0,
-    1,
-    1,
-    "İngiltere Premier Lig"
-   ],
-   [
-    "2026-12-20",
-    "Sunderland",
-    "Crystal Palace",
+    "2026-12-09",
+    "Al-Rayyan",
+    "AL Taawoun",
     0,
     2,
-    2,
-    2,
-    "İngiltere Premier Lig"
+    1,
+    3,
+    ""
    ],
    [
-    "2026-12-26",
-    "Tottenham ",
-    "Bournemouth",
-    1,
+    "2026-12-11",
+    "AL Ittihad",
+    "Al Ahli Jeddah",
     0,
     1,
-    0,
-    "İngiltere Premier Lig"
+    1,
+    1,
+    ""
    ],
    [
-    "2026-12-27",
-    "Crystal Palace",
-    "Arsenal",
+    "2026-12-12",
+    "Neom SC",
+    "AL Taawoun",
     0,
     0,
+    0,
+    0,
+    ""
+   ],
+   [
+    "2026-12-17",
+    "Al-Riyadh",
+    "AL Ittihad",
+    0,
+    2,
+    0,
+    2,
+    ""
+   ],
+   [
+    "2026-12-18",
+    "AL Taawoun",
+    "Al-Faisaly Harmah",
     1,
-    1,
-    "İngiltere Premier Lig"
+    0,
+    2,
+    0,
+    ""
+   ],
+   [
+    "2026-12-21",
+    "AL Ittihad",
+    "Al-Shabab Riyadh",
+    2,
+    3,
+    4,
+    4,
+    ""
    ]
   ]
  }
