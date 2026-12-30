@@ -878,6 +878,34 @@
    "pr": 42,
    "res": "won",
    "score": "İY 2-1"
+  },
+  "3416406|1,5 Üst": {
+   "m": "Coventry – Brentford",
+   "p": "1,5 Üst",
+   "pr": 79,
+   "res": "won",
+   "score": "İY 1-2, MS 1-3"
+  },
+  "3416406|Korner 13,5 Alt": {
+   "m": "Coventry – Brentford",
+   "p": "Korner 13,5 Alt",
+   "pr": 81,
+   "res": "won",
+   "score": "İY 1-2, MS 1-3, İY korner 0-7"
+  },
+  "3416409|ÇŞ X-2": {
+   "m": "Fulham – Arsenal",
+   "p": "ÇŞ X-2",
+   "pr": 82,
+   "res": "won",
+   "score": "İY 1-2, MS 1-2"
+  },
+  "3416411|ÇŞ 1-X": {
+   "m": "Man. Utd – Sunderland",
+   "p": "ÇŞ 1-X",
+   "pr": 79,
+   "res": "won",
+   "score": "İY 1-0, MS 2-0"
   }
  }
 }

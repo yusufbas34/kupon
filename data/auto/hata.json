@@ -1,5 +1,5 @@
 {
- "zaman": "2026-12-31T00:15+03:00",
+ "zaman": "2026-12-31T00:26+03:00",
  "esik": {
   "n": 20,
   "z": -2,
@@ -9,15 +9,15 @@
  },
  "tur": {
   "gol": {
-   "n": 10,
-   "tutan": 6,
-   "beklenen": 7.6,
+   "n": 11,
+   "tutan": 7,
+   "beklenen": 8.4,
    "cesit": {
     "Maçta 1,5 Üst": {
-     "n": 10,
-     "tutan": 6,
-     "beklenen": 7.6,
-     "okuma": 3,
+     "n": 11,
+     "tutan": 7,
+     "beklenen": 8.4,
+     "okuma": 2,
      "ders": "beklenen toplam gol hem modelde hem bizim veride en az 2,9 olmalı"
     },
     "Takım ya da ilk yarı 1,5 Üst": {
@@ -35,9 +35,9 @@
    "ad": "1,5 Üst"
   },
   "korner": {
-   "n": 12,
-   "tutan": 11,
-   "beklenen": 9.2,
+   "n": 13,
+   "tutan": 12,
+   "beklenen": 10.1,
    "cesit": {
     "Korner Üst": {
      "n": 8,
@@ -47,9 +47,9 @@
      "ders": null
     },
     "Korner Alt": {
-     "n": 4,
-     "tutan": 4,
-     "beklenen": 3.2,
+     "n": 5,
+     "tutan": 5,
+     "beklenen": 4.0,
      "okuma": 0,
      "ders": null
     }
@@ -60,9 +60,9 @@
    "ad": "Korner"
   },
   "sonuc": {
-   "n": 12,
-   "tutan": 9,
-   "beklenen": 9.4,
+   "n": 14,
+   "tutan": 11,
+   "beklenen": 11.0,
    "cesit": {
     "ÇŞ 1-2": {
      "n": 4,
@@ -72,9 +72,9 @@
      "ders": null
     },
     "ÇŞ 1-X ve X-2": {
-     "n": 7,
-     "tutan": 5,
-     "beklenen": 5.5,
+     "n": 9,
+     "tutan": 7,
+     "beklenen": 7.1,
      "okuma": 1,
      "ders": null
     },
@@ -177,11 +177,11 @@
    "ad": "Oran 1,07 ve altı"
   },
   "dn": {
-   "n": 13,
-   "tutan": 11,
-   "beklenen": 10.4,
-   "son_n": 13,
-   "z": 0.39,
+   "n": 17,
+   "tutan": 15,
+   "beklenen": 13.7,
+   "son_n": 17,
+   "z": 0.82,
    "dinlenme": null,
    "suphe": false,
    "ad": "Nesine'nin oran vermediği seçim"
