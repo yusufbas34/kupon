@@ -1,9 +1,9 @@
 {
  "ozet": {
-  "n": 27,
-  "tutan": 22,
-  "beklenen": 17.8,
-  "donus": 27.51
+  "n": 29,
+  "tutan": 24,
+  "beklenen": 19.0,
+  "donus": 29.98
  },
  "liste": [
   {
@@ -410,6 +410,36 @@
    "sk": "0-1",
    "res": "won",
    "score": "MS 0-3"
+  },
+  {
+   "g": "2026-12-31",
+   "z": 1798666961208,
+   "kod": 3507448,
+   "br": 72531092,
+   "m": "Estoril-Praia – Alverca",
+   "l": "Portekiz Premier Lig",
+   "p": "Dep 1,5 Alt",
+   "o": 1.26,
+   "pr": 62,
+   "dk": 67,
+   "sk": "1-1",
+   "res": "won",
+   "score": "MS 1-1"
+  },
+  {
+   "g": "2026-12-31",
+   "z": 1798666972391,
+   "kod": 3507448,
+   "br": 72531092,
+   "m": "Estoril-Praia – Alverca",
+   "l": "Portekiz Premier Lig",
+   "p": "Ev 1,5 Alt",
+   "o": 1.21,
+   "pr": 65,
+   "dk": 67,
+   "sk": "1-1",
+   "res": "won",
+   "score": "MS 1-1"
   }
  ]
 }
