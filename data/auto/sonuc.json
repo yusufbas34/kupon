@@ -372,7 +372,7 @@
    "p": "Korner 13,5 Alt",
    "pr": 82,
    "res": "won",
-   "score": "İY 2-0, MS 2-0, İY korner 2-1"
+   "score": "İY 2-0, MS 2-0, korner 5-5"
   },
   "3407168|1,5 Üst": {
    "m": "Dundee – St. Mirren",
@@ -407,7 +407,7 @@
    "p": "Korner 13,5 Alt",
    "pr": 78,
    "res": "won",
-   "score": "İY 1-0, MS 1-0, İY korner 2-1"
+   "score": "İY 1-0, MS 1-0, korner 5-4"
   },
   "3407302|ÇŞ 1-X": {
    "m": "Everton – Sunderland",
@@ -442,14 +442,14 @@
    "p": "Korner 13,5 Alt",
    "pr": 83,
    "res": "lost",
-   "score": "İY 0-1, MS 0-2, İY korner 4-1"
+   "score": "İY 0-1, MS 0-2, korner 11-4"
   },
   "3407301|Korner 12,5 Alt": {
    "m": "Ipswich Town – Brentford",
    "p": "Korner 12,5 Alt",
    "pr": 75,
    "res": "won",
-   "score": "İY 0-0, MS 0-0, İY korner 2-1"
+   "score": "İY 0-0, MS 0-0, korner 2-3"
   },
   "3407273|ÇŞ 1-2": {
    "m": "West Ham – Norwich City",
@@ -484,14 +484,14 @@
    "p": "Korner 7,5 Üst",
    "pr": 80,
    "res": "won",
-   "score": "İY 0-1, MS 1-1, İY korner 1-7"
+   "score": "İY 0-1, MS 1-1, korner 2-8"
   },
   "3407307|Korner 10,5 Üst": {
    "m": "Hull City – Liverpool",
    "p": "Korner 10,5 Üst",
    "pr": 49,
    "res": "lost",
-   "score": "İY 0-1, MS 1-1, İY korner 1-7"
+   "score": "İY 0-1, MS 1-1, korner 2-8"
   },
   "3407307|Kaleci kurtarışı: Konstantinos Tzolakis 5+": {
    "m": "Hull City – Liverpool",
@@ -526,7 +526,7 @@
    "p": "Korner 7,5 Üst",
    "pr": 77,
    "res": "won",
-   "score": "İY 1-2, MS 1-2, İY korner 3-1"
+   "score": "İY 1-2, MS 1-2, korner 6-4"
   },
   "3407304|Ev 1,5 Üst": {
    "m": "Newcastle Utd – Man. City",
@@ -547,7 +547,7 @@
    "p": "Korner 7,5 Üst",
    "pr": 79,
    "res": "won",
-   "score": "İY 0-2, MS 1-4, İY korner 3-8"
+   "score": "İY 0-2, MS 1-4, korner 7-13"
   },
   "3407045|ÇŞ 1-2": {
    "m": "O. H. Leuven – Westerlo",
@@ -575,7 +575,7 @@
    "p": "Dep Korner 5,5 Üst",
    "pr": 51,
    "res": "won",
-   "score": "İY 0-0, MS 0-3, İY korner 0-6"
+   "score": "İY 0-0, MS 0-3, korner 2-13"
   },
   "3410164|MS 2 (Memphis kazanır)": {
    "m": "LA Clippers – Memphis",
@@ -591,7 +591,7 @@
    "p": "Korner 7,5 Üst",
    "pr": 78,
    "res": "won",
-   "score": "İY 0-0, MS 1-0, İY korner 2-3"
+   "score": "İY 0-0, MS 1-0, korner 5-6"
   },
   "3409860|ÇŞ 1-2": {
    "m": "Anderlecht – St. Truidense",
@@ -640,7 +640,7 @@
    "p": "Korner 13,5 Alt",
    "pr": 82,
    "res": "won",
-   "score": "İY 0-0, MS 2-0, İY korner 5-0"
+   "score": "İY 0-0, MS 2-0, korner 7-2"
   },
   "3409858|1,5 Üst": {
    "m": "KAA Gent – Antwerp",
@@ -661,14 +661,14 @@
    "p": "Korner 13,5 Alt",
    "pr": 81,
    "res": "won",
-   "score": "İY 0-0, MS 1-1, İY korner 0-4"
+   "score": "İY 0-0, MS 1-1, korner 1-9"
   },
   "3409994|Korner 10,5 Üst": {
    "m": "Crystal Palace – Arsenal",
    "p": "Korner 10,5 Üst",
    "pr": 41,
    "res": "lost",
-   "score": "İY 0-0, MS 1-1, İY korner 0-4"
+   "score": "İY 0-0, MS 1-1, korner 1-9"
   },
   "3409994|Kaleci kurtarışı: Dean Henderson 5+": {
    "m": "Crystal Palace – Arsenal",
@@ -684,14 +684,14 @@
    "p": "Korner 6,5 Üst",
    "pr": 72,
    "res": "won",
-   "score": "İY 0-0, MS 0-2, İY korner 2-2"
+   "score": "İY 0-0, MS 0-2, korner 4-3"
   },
   "3409911|Korner 9,5 Üst": {
    "m": "Maritimo – Braga",
    "p": "Korner 9,5 Üst",
    "pr": 38,
    "res": "lost",
-   "score": "İY 0-0, MS 0-2, İY korner 2-2"
+   "score": "İY 0-0, MS 0-2, korner 4-3"
   },
   "3409911|MS 1": {
    "m": "Maritimo – Braga",
@@ -705,7 +705,7 @@
    "p": "Korner 6,5 Üst",
    "pr": 75,
    "res": "won",
-   "score": "İY 1-1, MS 1-1, İY korner 3-2"
+   "score": "İY 1-1, MS 1-1, korner 8-4"
   },
   "3409916|MS 1": {
    "m": "Gil Vicente – Arouca",
@@ -763,7 +763,7 @@
    "p": "Korner 10,5 Üst",
    "pr": 39,
    "res": "lost",
-   "score": "İY 0-0, MS 0-1, İY korner 4-0"
+   "score": "İY 0-0, MS 0-1, korner 7-2"
   },
   "3414425|İY 1,5 Üst": {
    "m": "Everton – Man. City",
@@ -784,7 +784,7 @@
    "p": "Korner 13,5 Alt",
    "pr": 82,
    "res": "won",
-   "score": "İY 0-3, MS 0-5, İY korner 0-7"
+   "score": "İY 0-3, MS 0-5, korner 2-7"
   },
   "3414406|ÇŞ 1-X": {
    "m": "Middlesbrough – Bolton",
@@ -826,14 +826,14 @@
    "p": "Korner 7,5 Üst",
    "pr": 74,
    "res": "won",
-   "score": "İY 1-1, MS 2-2, İY korner 2-2"
+   "score": "İY 1-1, MS 2-2, korner 8-3"
   },
   "3414401|Korner 7,5 Üst": {
    "m": "Bristol City – Stoke City",
    "p": "Korner 7,5 Üst",
    "pr": 74,
    "res": "won",
-   "score": "İY 0-0, MS 0-3, İY korner 2-2"
+   "score": "İY 0-0, MS 0-3, korner 6-4"
   },
   "3414408|ÇŞ 1-X": {
    "m": "W. Bromwich – Preston",
@@ -861,7 +861,7 @@
    "p": "Korner 8,5 Üst",
    "pr": 72,
    "res": "lost",
-   "score": "İY 0-0, MS 0-3, İY korner 1-0"
+   "score": "İY 0-0, MS 0-3, korner 3-1"
   },
   "3409915|3,5 Üst": {
    "m": "Benfica – Sporting CP",
@@ -891,7 +891,7 @@
    "p": "Korner 13,5 Alt",
    "pr": 81,
    "res": "won",
-   "score": "İY 1-2, MS 1-3, İY korner 0-7"
+   "score": "İY 1-2, MS 1-3, korner 2-9"
   },
   "3416409|ÇŞ X-2": {
    "m": "Fulham – Arsenal",
@@ -912,28 +912,28 @@
    "p": "Korner 13,5 Alt",
    "pr": 82,
    "res": "lost",
-   "score": "İY 2-0, MS 2-2, İY korner 6-4"
+   "score": "İY 2-0, MS 2-2, korner 10-9"
   },
   "3416412|Korner 6,5 Üst": {
    "m": "Crystal Palace – Bournemouth",
    "p": "Korner 6,5 Üst",
    "pr": 81,
    "res": "won",
-   "score": "İY 0-0, MS 0-2, İY korner 1-3"
+   "score": "İY 0-0, MS 0-2, korner 3-7"
   },
   "3416412|Korner 10,5 Üst": {
    "m": "Crystal Palace – Bournemouth",
    "p": "Korner 10,5 Üst",
    "pr": 39,
    "res": "lost",
-   "score": "İY 0-0, MS 0-2, İY korner 1-3"
+   "score": "İY 0-0, MS 0-2, korner 3-7"
   },
   "3416312|Korner 7,5 Üst": {
    "m": "Hibernian – St. Mirren",
    "p": "Korner 7,5 Üst",
    "pr": 78,
    "res": "won",
-   "score": "İY 1-0, MS 1-0, İY korner 3-4"
+   "score": "İY 1-0, MS 1-0, korner 3-9"
   },
   "3416314|1,5 Üst": {
    "m": "Dundee Utd – Celtic",
