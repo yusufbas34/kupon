@@ -9,7 +9,7 @@ export function baslama(date, t, bas) {
   return Date.parse(date + "T00:00:00+03:00") + ((s < 7 ? 24 : 0) + s) * 36e5 + (d || 0) * 6e4;
 }
 
-/** Sürpriz kuponun maçı başka kuponda da olabilir; o yüzden kendi anahtarı ("g" + kod) vardır */
+/** Aynı maç farklı bahisle başka kuponda da olabilir; o zaman kendi anahtarı vardır: harf + kod (g genel, u 1,5 üst, r korner, s sonuç, t tek) */
 const anahtar = i => String(i?.k || i?.code);
 
 const SECIM = /^(MS [1X2]|KG (Var|Yok)|((Ev|Dep) )?\d,5 (Alt|Üst))$/, metin = (s, n) => typeof s === "string" && s.trim().length > 0 && s.length <= n && !/[<>]/.test(s);

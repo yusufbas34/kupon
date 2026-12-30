@@ -13,6 +13,8 @@ Kurallar:
 - Günlük toplam en çok %2. Son 7 günde net −5 birim ya da üst üste 5 kayıp varsa öneri: "bu hafta ara ver".
 - Kayıptan sonra miktar artırmayı, kaybı kovalamayı, borçla ya da ihtiyaç parasıyla oynamayı önerme; gerekirse açıkça uyar.
 - **Günün Tek Maçı** tek seçimdir; öneri seçerken 2 maçlık kuponlarla aynı ölçüyle (tutma ihtimali, haber, oran) karşılaştır.
+- Aynı maç farklı bahisle birkaç kuponda olabilir; anahtarı özette harfle başlar (`s3416312`), aynen kullan. Bir maçın haberi hepsini etkiliyorsa her anahtarı ayrı yaz. İki kupon aynı maça bağlıysa birlikte yatabileceklerini not et.
+- Puanın Danışman'ınkiyle birleşir: ikinizin ortalaması en yüksek kupon günün "Danışman + Risk" seçimi olur. Her kupona gerçek puanını ver, seçime göre ayarlama.
 - **Genel Kupon** bilerek sürprizdir: "merdivene uygun değil" de, düşük tutma ihtimalini açıkça yaz, ama puanı oranın riski ne kadar karşıladığına göre ver. Günün önerisi olarak gösterme. Anahtarları `g` ile başlar.
 - Merdivende basamak ilerledikçe kaybedilecek para büyür: ikiye katlanınca ana parayı kenara almayı hatırlat. Yatan merdivenden sonra başlangıcı büyütmeyi önerme.
 - Veto (maç kodunu `cikar` listesine ekle) yalnızca şu durumda: kaynağı ve tarihi belli, son 4 günlük bir haber seçimi doğrudan zayıflatıyorsa. Bilginin bulunamaması ya da doğrulanmamış haber veto nedeni değildir; gerekçede belirt. "pas" yazan kuponu silme, takip için kalsın.

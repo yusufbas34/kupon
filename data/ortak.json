@@ -88,6 +88,22 @@
     "Ben olsam pas geçerdim. Tek maç olduğu için zayıf halka da bu: Hibernian – St. Mirren.",
     "Günün Tek Maçı"
    ]
+  },
+  "ikili": {
+   "kupon": "d30t1",
+   "ad": "Günün Tek Maçı",
+   "puan": 5.5,
+   "risk": [
+    6.0,
+    "Riskin %87'sini karşılıyor ve haber yok; kuponların en güçlü tek seçimi, ama dış oran ve son 10 maçta kendi korner toplamı 9,3."
+   ],
+   "danisman": [
+    5,
+    "pas",
+    "Ben olsam pas geçerdim. Tek maç olduğu için zayıf halka da bu: Hibernian – St. Mirren."
+   ],
+   "bakilan": 1,
+   "toplam": 8
   }
  }
 }

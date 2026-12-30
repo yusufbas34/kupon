@@ -49,7 +49,7 @@ export default {
       const g = (await req.text()).slice(0, 4000); let L; try { L = JSON.parse(g); } catch { L = null; }
       return ver({ eklenen: await d.canliEkle(canliDenetle(L)) });
     }
-    const [, tip, no] = /^\/(mac|kupon)\/(g?\d{1,12})$/.exec(new URL(req.url).pathname) || [], kod = no && (tip === "kupon" ? "k" : "") + no;
+    const [, tip, no] = /^\/(mac|kupon)\/([grstu]?\d{1,12})$/.exec(new URL(req.url).pathname) || [], kod = no && (tip === "kupon" ? "k" : "") + no;
     if (!kod || !["GET", "POST"].includes(req.method)) return ver({ durum: "hata", neden: "adres" }, 404);
     const defter = env.DEFTER.get(env.DEFTER.idFromName("ana"));
     return ver(req.method === "GET" ? await defter.bak(kod) : await defter.sor(kod));

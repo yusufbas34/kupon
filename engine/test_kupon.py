@@ -53,11 +53,17 @@ esit(K.genel_kur([_g(1, "KG Var", "1,80", 50, 58)], K.dt.date(2026, 12, 26))[0],
 esit(K.ank({"code": 5, "k": "g5"}) + K.ank({"code": 5}), "g55", "anahtar")
 C, Yd = K.kupon_kur({"gol": [pk(1, "1,5 Üst", 1.1, 78), pk(2, "1,5 Üst", 1.12, 76), pk(3, "1,5 Üst", 1.15, 72)], "korner": [pk(1, "Korner 8,5 Üst", 1.2, 75), pk(4, "İY Korner 3,5 Üst", 1.2, 75)], "sonuc": [pk(2, "ÇŞ 1-X", 1.1, 80)]}, dt.date(2026, 12, 27))
 kd = [i["code"] for c in C for i in c["items"]]
-esit([sorted(c["name"] for c in C), len(kd) == len(set(kd)), {i["tur"] for i in Yd}], [["1,5 Üst Kuponu 1", "Korner Kuponu 1"], True, set()], "kupon_kur")
+esit([sorted(c["name"] for c in C), len({(i["code"], i["p"]) for c in C for i in c["items"]}) == len(kd), sorted(K.ank(i) for c in C for i in c["items"])], [["1,5 Üst Kuponu 1", K.TEK, "Korner Kuponu 1"], True, ["1", "2", "4", "r1", "t2"]], "kupon_kur: aynı maç farklı bahisle iki kuponda, anahtarı ayrı")
+esit([[i["code"] for i in c["items"]] for c in C if c["tur"] == "gol"], [[1, 2]], "her tür en güçlü maçını alır")
 _tk = lambda c, p, o, pr, mbs=1: pk(c, p, o, pr) | {"mbs": mbs}
 _T, _Y = K.kupon_kur({"gol": [_tk(1, "1,5 Üst", 1.1, 78), _tk(2, "1,5 Üst", 1.12, 76), _tk(3, "1,5 Üst", 1.15, 75, 2), _tk(5, "1,5 Üst", 1.07, 75), _tk(7, "1,5 Üst", 1.14, 71), _tk(8, "1,5 Üst", 1.2, 74, 2)], "korner": [], "sonuc": [_tk(6, "MS 1", 1.2, 72), _tk(3, "ÇŞ 1-X", 1.12, 71)]}, dt.date(2026, 12, 27))
 _t = [c for c in _T if c["name"] == K.TEK]
-esit([len(_t), len(_t[0]["items"]), _t[0]["items"][0]["mbs"], _t[0]["conf"] == _t[0]["items"][0]["pr"], _t[0]["items"][0]["code"] in {i["code"] for c in _T if c["name"] != K.TEK for i in c["items"]} | {i["code"] for i in _Y}], [1, 1, 1, True, False], "günün tek maçı: boşta kalan maç, MBS 1, yedekte tekrar yok")
+esit([len(_t), len(_t[0]["items"]), _t[0]["items"][0]["mbs"], _t[0]["conf"] == _t[0]["items"][0]["pr"], (_t[0]["items"][0]["code"], _t[0]["items"][0]["p"]) in {(i["code"], i["p"]) for c in _T if c["name"] != K.TEK for i in c["items"]} | {(i["code"], i["p"]) for i in _Y}], [1, 1, 1, True, False], "günün tek maçı: boşta kalan maç, MBS 1, yedekte tekrar yok")
+esit(len({K.ank(i) for i in [i for c in _T for i in c["items"]] + _Y}), len([i for c in _T for i in c["items"]] + _Y), "kupon ve yedek anahtarları benzersiz")
+_dp = K.dan_puan; K.dan_puan = lambda g: {"1": [4, "pas", "x"], "2": [6, "kucuk", "y"], "3": [9, "oyna", "z"], "g4": [9, "oyna", "z"]}
+_ik = lambda k, ad, r, kim="ajan": dict(id="d" + k, name=ad, conf=70, items=[{"k": k}], puan={"risk": [r, "n", kim]})
+_iq = K.ikili("2026-12-30", [_ik("1", "A", 7), _ik("2", "B", 5.5), _ik("3", "C", 9, "hesap"), _ik("g4", K.GENEL, 9), _ik("5", "D", 9)])
+esit([_iq["ad"], _iq["puan"], _iq["bakilan"], _iq["toplam"], K.ikili("2026-12-30", [_ik("5", "D", 9)])], ["B", 5.75, 2, 4, None], "Danışman ve risk uzmanının ortak seçimi"); K.dan_puan = _dp
 esit([K.tek_olur({"mbs": 2, "pr": 80, "o": "1,20"}), K.tek_olur({"mbs": 1, "pr": 69, "o": "1,20"}), K.tek_olur({"mbs": 1, "pr": 80, "o": 1.05}), K.tek_olur({"mbs": 1, "pr": 80, "o": 1.08}), K.tek_olur({"mbs": 1, "pr": 70, "o": "1,10"}), K.secim_tur("Korner 7,5 Üst"), K.secim_tur("ÇŞ 1-2")], [False, False, False, True, True, "korner", "sonuc"], "tek maç şartları")
 P = K.puanla(C[0], {"puan": {str(C[0]["items"][1]["code"]): {"risk": [12, "x"], "analizci": ["bozuk"], "veri": [9, "ajan yazamaz"]}}}, {})
 esit([P["risk"], P["analizci"][2], P["veri"][0], P["skor"][0], "sef" in P], [[10, "x", "ajan"], "hesap", 4, 5, False], "puanla")

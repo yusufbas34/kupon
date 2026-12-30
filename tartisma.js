@@ -148,7 +148,7 @@ const yayinda=()=>{const y=S.yayin,a=S.ajan;return y&&(!a||a.prova||y.date>=a.gu
  ajanMac=()=>{const y=yayinda(),a=S.ajan;return a&&(!y||a.gun===y.date)?(a.yorum||{}).mac||{}:{}};
 // Analizcinin yazdıkları: önce o günkü kayıt, yoksa kupona işlenen notlar
 function yazdigi(i){const x=ajanMac()[i.k||i.code];return(x&&x.why&&x.why.length?x.why:(i.why||[]).filter(w=>/^(Yorum|Kadro: |Eksik veri)/.test(w)))}
-function analizOzet(){const I=yayinMac(),K=new Set(I.map(i=>String(i.code))),A=Object.entries(ajanMac()).filter(([c])=>!K.has(c));
+function analizOzet(){const I=yayinMac(),K=new Set(I.map(i=>String(i.k||i.code))),A=Object.entries(ajanMac()).filter(([c])=>!K.has(c));
  return{n:I.length,yazili:I.filter(i=>yazdigi(i).length).length,aday:A,deg:Object.values(ajanMac()).filter(x=>x.alt||x.yedek).length}}
 function olcuTablo(i){const F=kornerli(i,((S.dosya||{}).mac||{})[i.code]||formdan(i)),t=tutKural(i.p.replace("Korner ","")),R=[],ek=(a,b)=>R.push(`<tr><td>${e(a)}</td><td>${e(b)}</td></tr>`),O=sy(i.o),mg=((i.why||[]).find(w=>/^Geçmiş maç istatistiği/.test(w))||"").match(/%([\d,]+)\.?$/);
  ek("Güven",yz(i.pr));if(i.pm!=null)ek("Piyasa (site payı çıkınca)",yz(sy(i.pm)));if(i.pl!=null)ek("iddaa·lab modeli",yz(sy(i.pl)));if(mg)ek("Gol hesabı",yz(sy(mg[1])));
@@ -167,7 +167,7 @@ function riskKupon(){const y=yayinda();return y?y.coupons.map(c=>`<div class="k"
 // Danışman: tartışma bitince aynı pencerede, API üzerinden (worker/) son görüş. Sayfada anahtar yoktur; aracıya yalnızca maç kodu gider.
 const NEDEN={anahtar:"API anahtarı eksik ya da geçersiz.",bakiye:"API hesabında bakiye kalmamış.",yogun:"API şu an yoğun, birkaç dakika sonra yeniden dene.",gunluk:"Bugünkü soru hakkı doldu, yarın yenilenir.",basladi:"Maç başladı, danışman yalnızca maçtan önce konuşur.",mac:"Bu maç yayındaki kuponda görünmüyor.",deneme:"Bu maç için deneme hakkı bitti.",sure:"Cevap yarıda kaldı.",ag:"Danışmana ulaşamadım. İnternetini kontrol edip yeniden dene."},
  KARAR={oyna:"Oynanabilir",kucuk:"İlle oynayacaksan küçük",pas:"Pas geç",bekle:"İlk 11'i bekle"};
-async function danisman(i,gec,canli){const s=document.getElementById("sonk");if(!s||!/^g?\d+$/.test(String(i.k||i.code)))return;
+async function danisman(i,gec,canli){const s=document.getElementById("sonk");if(!s||!/^[a-z]?\d+$/.test(String(i.k||i.code)))return;
  const u=((await j("ayar.json"))||{}).danisman;if(!canli())return;
  if(!/^https?:\/\//.test(u||"")){if(!gec)s.innerHTML='<p class="soft">Danışman henüz bağlanmadı. Bağlanınca son sözü burada söyleyecek.</p>';return}
  const cagir=m=>fetch(`${u.replace(/\/$/,"")}/mac/${i.k||i.code}`,{method:m,cache:"no-store"}).then(r=>r.json()).catch(()=>({durum:"hata",neden:"ag"})),
