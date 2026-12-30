@@ -1,5 +1,5 @@
 {
- "zaman": "2026-12-31T00:31+03:00",
+ "zaman": "2026-12-31T00:36+03:00",
  "esik": {
   "n": 20,
   "z": -2,
@@ -35,14 +35,14 @@
    "ad": "1,5 Üst"
   },
   "korner": {
-   "n": 15,
-   "tutan": 13,
-   "beklenen": 11.7,
+   "n": 16,
+   "tutan": 14,
+   "beklenen": 12.5,
    "cesit": {
     "Korner Üst": {
-     "n": 9,
-     "tutan": 8,
-     "beklenen": 6.8,
+     "n": 10,
+     "tutan": 9,
+     "beklenen": 7.6,
      "okuma": 1,
      "ders": null
     },
@@ -128,11 +128,11 @@
  },
  "isaret": {
   "ayrisma": {
-   "n": 10,
-   "tutan": 7,
-   "beklenen": 7.8,
-   "son_n": 10,
-   "z": -0.59,
+   "n": 11,
+   "tutan": 8,
+   "beklenen": 8.6,
+   "son_n": 11,
+   "z": -0.4,
    "dinlenme": null,
    "suphe": false,
    "ad": "Kaynaklar anlaşamıyor (piyasa ile model, kornerde kendi verimiz de, arasında 8 puan ve üstü fark)"
@@ -178,11 +178,11 @@
    "ad": "Oran 1,07 ve altı"
   },
   "dn": {
-   "n": 19,
-   "tutan": 16,
-   "beklenen": 15.3,
-   "son_n": 19,
-   "z": 0.41,
+   "n": 20,
+   "tutan": 17,
+   "beklenen": 16.1,
+   "son_n": 20,
+   "z": 0.52,
    "dinlenme": null,
    "suphe": false,
    "ad": "Nesine'nin oran vermediği seçim"
