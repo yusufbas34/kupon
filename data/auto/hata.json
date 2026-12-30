@@ -1,5 +1,5 @@
 {
- "zaman": "2026-12-31T01:11+03:00",
+ "zaman": "2026-12-31T01:21+03:00",
  "esik": {
   "n": 20,
   "z": -2,
@@ -36,9 +36,9 @@
    "ad": "1,5 Üst"
   },
   "korner": {
-   "n": 16,
-   "tutan": 14,
-   "beklenen": 12.5,
+   "n": 17,
+   "tutan": 15,
+   "beklenen": 13.3,
    "cesit": {
     "Korner Üst": {
      "n": 10,
@@ -48,9 +48,9 @@
      "ders": null
     },
     "Korner Alt": {
-     "n": 6,
-     "tutan": 5,
-     "beklenen": 4.9,
+     "n": 7,
+     "tutan": 6,
+     "beklenen": 5.7,
      "okuma": 1,
      "ders": null
     }
@@ -178,11 +178,11 @@
    "ad": "Oran 1,07 ve altı"
   },
   "dn": {
-   "n": 25,
-   "tutan": 21,
-   "beklenen": 20.1,
-   "son_n": 25,
-   "z": 0.45,
+   "n": 26,
+   "tutan": 22,
+   "beklenen": 20.9,
+   "son_n": 26,
+   "z": 0.54,
    "dinlenme": null,
    "suphe": false,
    "ad": "Nesine'nin oran vermediği seçim"
