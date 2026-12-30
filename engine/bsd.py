@@ -45,7 +45,9 @@ def ortalama(d):
 
 def guncelle(cek, m, e, t):
     """Maç dosyasındaki bsd bölümü; m: dosya.json maçı, e: BSD maçı."""
-    B = m.setdefault("bsd", {}); kalan = (dt.datetime.fromisoformat(m["bas"]) - t).total_seconds() / 60
+    import korner
+    B = m.setdefault("bsd", {}); T = korner.oku().get("takim", {}); B["kt"] = {k: [round(g[1] + g[2], 1), g[0]] for k, z in (("h", "home_team_id"), ("a", "away_team_id")) if (g := (T.get(str(e.get(z))) or {}).get("g")) and g[0]}
+    kalan = (dt.datetime.fromisoformat(m["bas"]) - t).total_seconds() / 60
     if B.get("gun") != str(t.date()):
         if (r := e.get("referee_id")) and (d := al(cek, f"/referees/{r}/")) and d.get("matches"):
             B["hakem"] = dict(ad=d["name"], mac=d["matches"], sari=d["avg_yellow_per_match"], kirmizi=d["avg_red_per_match"], gol=d["avg_goals_per_match"], faul=d["avg_fouls_per_match"])
@@ -68,7 +70,8 @@ def satir(m):
     if B.get("zaman"): P += [f"{m[k]} eksik: {', '.join(B['eksik'][k][:8]) or 'bildirilen yok'}" for k in "ha"] + [f"ilk 11 {B['durum'] or 'yok'}"]
     if (h := B.get("hakem")): P.append(f"hakem {h['ad']} ({h['mac']} maç: {h['sari']} sarı, {h['faul']} faul, {h['gol']} gol)")
     for k in "ha":
-        if (o := (B.get("ort") or {}).get(k)): P.append(f"{m[k]} son 10: " + ", ".join(f"{ad} {o[z][0]}" for z, ad in (("korner", "kendi kullandığı korner (rakibinki hariç)"), ("sari", "gördüğü sarı"), ("xg", "ürettiği xG")) if z in o))
+        if (o := (B.get("ort") or {}).get(k)): P.append(f"{m[k]} son 10: " + ", ".join(f"{ad} {o[z][0]}" for z, ad in (("sari", "gördüğü sarı"), ("xg", "ürettiği xG")) if z in o))
+    if (q := B.get("kt")): P.append("maç başına TOPLAM korner (iki takım birlikte; bunları birbiriyle toplama, beklenti ikisinin ortalamasına yakındır): " + ", ".join(f"{m[k]} maçlarında {q[k][0]} ({q[k][1]} maç)" for k in "ha" if k in q))
     return " | ".join(P)
 
 def eksikler(cek, fut, gun):

@@ -1132,7 +1132,7 @@ def sonucla(p, m, ft, iy, ik=None, kt=None):
 
 # Kodlar bilinen maçların yayımlanmış istatistikleriyle eşleştirildi (Chelsea–Villa, Bilbao–Betis, 21 Ara 2026).
 # Emin olunmayan kodlar arşivde ham durur, burada kullanılmaz.
-IST = {"korner": "1", "iykorner": "201", "sari": "3", "isabet": "6", "faul": "13", "top": "11", "sut": "119", "xg": "121"}
+IST = {"korner": "1", "iykorner": "201", "sari": "3", "isabet": "6", "faul": "13", "top": "11", "sut": "119", "xg": "121", "kirmizi": "18"}
 
 def ist(r, ad):
     m = re.search(rf"(?:^| ){IST[ad]}:([\d.]+)/([\d.]+)", r["ist"] or ""); return (float(m[1]), float(m[2])) if m else None

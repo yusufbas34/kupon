@@ -11,7 +11,10 @@
   {"gun": "2026-12-28", "sorun": "N. Madeira gibi bazı takımların adı kaynaklarla eşleşmiyor, verisi boş kalıyordu.", "yapilan": "Adlar eşleştirildi. Ayrıca maçtan önce kadro ve oran bir kez daha kontrol ediliyor."},
   {"gun": "2026-12-28", "sorun": "Gün içinde eklenen kuponlarda bazı çalışanların puanı eksikti.", "yapilan": "Dört ajanın puanı olmadan kupon eklenemiyor, Danışman da her kuponu puanlıyor."},
   {"gun": "2026-12-29", "sorun": "Sürpriz kuponda taraf ve oyuncu seçimleri tutmuyordu, 8–30 oran hedefi de çok yüksekti.", "yapilan": "Oran 8–15'e indi. Taraf ve oyuncu seçimi kalktı; gol ve korner performansına göre seçiliyor."},
-  {"gun": "2026-12-29", "sorun": "Araştırmacı ortak kararda oy vermemişti, sitede yalnızca 3 oy görünüyordu.", "yapilan": "Araştırmacının görevine oy vermek eklendi. Sitede 5 oy hakkının her birinin ne dediği yazıyor."}
+  {"gun": "2026-12-29", "sorun": "Araştırmacı ortak kararda oy vermemişti, sitede yalnızca 3 oy görünüyordu.", "yapilan": "Araştırmacının görevine oy vermek eklendi. Sitede 5 oy hakkının her birinin ne dediği yazıyor."},
+  {"gun": "2026-12-30", "sorun": "Nesine'nin 1,5 Üst oynatmadığı maçın dış oranı da gelmiyordu, maç aday olamıyordu. 29 Aralık'ta hesabımızın %83 verdiği Benfica – Sporting (3-1) bu yüzden kupona giremedi.", "yapilan": "Bütün liglerimizde 1,5, 2,5 ve 3,5 gol ile karşılıklı gol dış oranları artık BSD'den de alınıyor. 600 bitmiş maçta denendi."},
+  {"gun": "2026-12-30", "sorun": "Analizci iki takımın kendi korner ortalamasını toplayıp maç korneri sanıyordu (Southampton – West Ham'da 14 yazdı, doğrusu 11).", "yapilan": "Ajanlara artık her takımın maçlarındaki toplam korner veriliyor, toplama hatasına yer kalmadı."},
+  {"gun": "2026-12-30", "sorun": "Hata analisti kırmızı kartı görmüyor, ilk yarı ve takım golü seçimlerinde neden bulamıyordu.", "yapilan": "Kırmızı kart nedene yazılıyor. İlk yarı ve takım golünde pozisyon sayısına bakılıyor."}
  ],
  "yorum": {
   "2026-12-21": "Ajanların ilk üç günü. Korner üç kuponun üçünü de tutturdu. 1,5 Üst'te iki maçta gol beklentimiz yüksek kaldı, çifte şansta bir maçı yanlış okuduk, bir maçta da şanssızdık. Sürpriz kupon iki kez yattı. Bu hatalardan gol, maç sonucu ve 1,5 Üst hesaplarına düzeltme çıktı."

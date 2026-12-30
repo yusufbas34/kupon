@@ -35,6 +35,14 @@ def isaretler(i):
     return R
 
 def otopsi(i, r):
+    """otopsi_ + kırmızı kart: 10 kişi kalan takım notta yazılır; seçtiğimiz taraf eksik kaldıysa yanlış okuma sayılmaz."""
+    kr, n = otopsi_(i, r); q = K.ist(r, "kirmizi") if r else None
+    if not q or not any(q): return kr, n
+    n += " Kırmızı kart: " + ", ".join(f"{r[k]} {c:.0f}" for k, c in zip(("ev", "dep"), q) if c) + "."
+    y = re.match(r"(?:MS|ÇŞ) (1|2)(?:-X)?(?: |$)|ÇŞ X-(2)", i["p"]); t = (y[1] or y[2]) if y else None
+    return ("sans" if kr == "okuma" and t and q[t == "2"] > q[t != "2"] else kr), n
+
+def otopsi_(i, r):
     """Yatan futbol seçimi -> (karar, neden). r: arşivdeki maç (istatistik) ya da None."""
     p = i["p"]; bos = ("belirsiz", "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.")
     if not r: return bos
@@ -43,6 +51,10 @@ def otopsi(i, r):
     if (m := re.match(r"Korner (\d+,5) (Üst|Alt)", p)) and (k := K.ist(r, "korner")):
         t, c = sum(k), K.sayi(m[1]); f = abs(t - c)
         return ("sans", f"Kıl payı: maçta {t:.0f} korner oldu, çizgi {m[1]}.") if f < 1 else ("okuma" if f > 2 else "arada", f"Maçta {t:.0f} korner oldu, çizgi {m[1]}. Korner beklentimiz tutmadı.")
+    if (m := re.match(r"(İY|Ev|Dep) (\d),5 (Üst|Alt)", p)) and xg:      # ilk yarıda ve takım golünde: o payın gol beklentisi
+        c = int(m[2]) + .5; x = {"İY": sum(xg) * .45, "Ev": xg[0], "Dep": xg[1]}[m[1]]; ad = {"İY": "Maçın tamamında", "Ev": "Ev sahibi", "Dep": "Deplasman"}[m[1]]; az, cok = x <= c - .5, x >= c + .5
+        if m[3] == "Üst": return ("okuma", f"{ad} az pozisyon üretildi ({ek}).") if az else ("sans", f"{ad} pozisyon çoktu, gol olmadı ({ek}).") if cok else ("arada", f"Çizgiye yakın bir maçtı ({ek}).")
+        return ("okuma", f"{ad} beklenenden çok pozisyon üretildi ({ek}).") if cok else ("sans", f"Az pozisyondan çok gol çıktı ({ek}).") if az else ("arada", f"Çizgiye yakın bir maçtı ({ek}).")
     if (m := re.match(r"(\d),5 (Üst|Alt)", p)):
         c = int(m[1]) + .5; ust = m[2] == "Üst"
         if not xg and not sut: return bos

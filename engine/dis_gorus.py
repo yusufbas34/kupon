@@ -242,7 +242,25 @@ def yazilan_oran(x, p):
 def bsd_eksik(cek, fut, gun):
     import bsd; return bsd.eksikler(cek, fut, gun)
 
-KAYNAK = {"bsd": ("BSD", bsd_eksik), "football_analytics": ("Football Analytics", fa), "odds_api": ("Avrupa piyasası", odds), "sportmonks_oran": ("Sportmonks", sportmonks)}
+def bsd_piyasa(cek, fut, gun):
+    """BSD'nin şirket ortalaması: maç sonucu, 1,5 / 2,5 / 3,5 gol ve KG; sportmonks() ile aynı biçim. The Odds API gol için tek ana çizgi veriyor, 1,5 Üst'ü Nesine de oynatmayınca maç aday olamıyordu
+    (29.12.2026, Benfica – Sporting). 600 bitmiş maçta 1,5 Üst beklenen %78,1, gerçek %82,4; 3,5 Alt %62,7, %61,2."""
+    import bsd
+    Y = bsd.bul(cek, {e["C"]: (e["HN"], e["AN"], e["_t"]) for e in fut})
+    if Y is None: return None
+    O = {}
+    for c, m in Y.items():
+        d = bsd.al(cek, f"/events/{m['id']}/odds/")
+        if d is None: return None
+        o = d.get("odds") or {}; F, Q = {}, {}
+        for G in ({"ms 0 1": "home_win", "ms 0 X": "draw", "ms 0 2": "away_win"}, {"kg 0 Var": "btts_yes", "kg 0 Yok": "btts_no"}, *({f"ust {k} Üst": f"over_{k.replace('.', '')}_goals", f"ust {k} Alt": f"under_{k.replace('.', '')}_goals"} for k in ("1.5", "2.5", "3.5"))):
+            v = {k: o.get(a) or 0 for k, a in G.items()}
+            if min(v.values()) <= 1 or not 1 < (t := sum(1 / x for x in v.values())) < 1.25: continue
+            F.update(v); Q.update({k: round(1 / x / t, 4) for k, x in v.items()})
+        if F: O[c] = {"o": F, "pd": Q, "n": 1}
+    return O
+
+KAYNAK = {"bsd": ("BSD", bsd_eksik), "football_analytics": ("Football Analytics", fa), "odds_api": ("Avrupa piyasası", odds), "sportmonks_oran": ("Sportmonks", sportmonks), "bsd_oran": ("BSD oranları", bsd_piyasa)}
 
 def topla(ev, gun, cek, kaynak, oku, yaz, yol):
     """{maç kodu: {kaynak adı: görüş}}. Başarılı kaynak aynı gün yeniden okunmaz; dis.json "yenile" listesindeki kaynak bir kez daha okunur, okunamazsa eldeki veri kalır."""
@@ -259,7 +277,9 @@ def topla(ev, gun, cek, kaynak, oku, yaz, yol):
     for k, O in D["kaynak"].items():
         for c, x in O.items(): R[c][KAYNAK[k][0]] = x
     for G in R.values():
-        if (s := G.pop("Sportmonks", None)): G["Avrupa piyasası"] = kat(G.get("Avrupa piyasası"), s)
+        s, b = G.pop("Sportmonks", None), G.pop("BSD oranları", None)
+        if b: s = {"o": b["o"] | s["o"], "pd": b["pd"] | s["pd"], "n": s["n"]} if s else b      # iki kaynakta da olanı Sportmonks'tan al
+        if s: G["Avrupa piyasası"] = kat(G.get("Avrupa piyasası"), s)
         if (x := G.get("Avrupa piyasası")) and (g := gol_coz(x)): G["Avrupa piyasası"] = x | {"plam": g}
     return R
 

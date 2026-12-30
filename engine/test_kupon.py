@@ -202,6 +202,13 @@ _bs = lambda c, kalan=300, bol="uk": lambda s, y="", e="": (_bm if not y else _b
 _b1, _b2, _b3, _b4 = _bi(), _bi(), _bi(), _bi(x=1.5); esit([HF.bos_doldur(_b1, _bt, _bs(8.5)), HF.bos_doldur(_b2, _bt, _bs(9.5)), HF.bos_doldur(_b3, _bt, _bs(8.5, 5)), HF.bos_doldur(_b4, _bt, _bs(8.5))], [1, 0, 0, 0], "haftalık boş oran: bulur; başka çizgiyi yazmaz; hak azsa sormaz; oranı olana dokunmaz")
 esit([_b1["kupon"][0]["mac"][0]["x"], _b2["kupon"][0]["mac"][0].get("x"), _b2["kupon"][0]["mac"][0]["xs"], _b4["kupon"][0]["mac"][0]["x"]], [1.25, None, 1, 1.5], "haftalık boş oran değerleri")
 import bosluk as BO
+import bsd as _BS, hata as _HA
+_b0, _a0 = _BS.bul, _BS.al; _BS.bul = lambda c, m: {"7": {"id": 1}}; _BS.al = lambda c, y: {"odds": {"over_15_goals": 1.15, "under_15_goals": 4.85, "over_35_goals": 1, "under_35_goals": 1.5}}
+_bp = D.bsd_piyasa(None, [dict(C=7, HN="A", AN="B", _t=None)], None); _BS.bul, _BS.al = _b0, _a0
+esit(sorted(_bp["7"]["o"]), ["ust 1.5 Alt", "ust 1.5 Üst"], "BSD piyasası: iki yönü olmayan çizgi alınmaz")
+esit([(s["p"], s["o"], s["dn"]) for s in K.secenekler(dict(HN="A", AN="B", MA=[]), None, None, {"Avrupa piyasası": D.kat({}, _bp["7"])}) if s["p"] == "1,5 Üst"], [("1,5 Üst", 1.15, True)], "Nesine oynatmasa da BSD oranıyla aday olur")
+_hr = lambda ist: dict(ev="A", dep="B", ms_ev=0, ms_dep=2, iy_ev=0, iy_dep=0, ist=ist)
+esit([_HA.otopsi(dict(p="ÇŞ 1-X"), _hr("6:1/9 18:1/0"))[0], _HA.otopsi(dict(p="ÇŞ 1-X"), _hr("6:1/9 18:0/1"))[0], _HA.otopsi(dict(p="ÇŞ 1-X"), _hr("6:1/9"))[0], _HA.otopsi(dict(p="İY 1,5 Üst"), _hr("121:0.80/0.52"))[0], _HA.otopsi(dict(p="Ev 1,5 Üst"), _hr("121:2.30/0.52"))[0]], ["sans", "okuma", "okuma", "okuma", "sans"], "otopsi: kırmızı kart, ilk yarı ve takım golü")
 _bo = lambda n, p, c=None, **k: dict(name=n, price=p, point=c) | k
 esit([BO.oku([_bo("H", 2), _bo("Draw", 4), _bo("A", 4)], ("cs", 0, "1-X"), "H", "A"), BO.oku([_bo("H", 1.9, -1.5), _bo("A", 1.8, 1.5)], ("hnd", -1.5, "2"), "H", "A"), BO.oku([_bo("Over", 1.4, 1.5, description="H"), _bo("Over", 2, 1.5, description="A")], ("dep", 1.5, "Üst"), "H", "A"), BO.oku([_bo("Yes", 1.7), _bo("No", 2)], ("kg", 0, "Var"), "H", "A")], [1.333, 1.8, 2, 1.7], "boş oran pazarları")
 esit([BO.bsd_oran({"over_35_goals": 2.1, "home_win": 2, "draw": 4, "btts_no": 1.9}, p) for p in ("3,5 Üst", "ÇŞ 1-X", "KG Yok", "Korner 7,5 Üst", "MS 2")], [2.1, 1.333, 1.9, None, None], "boş oran BSD")
