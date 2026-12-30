@@ -1,6 +1,6 @@
 {
- "deneme": "2026-12-30T05:37+03:00",
- "zaman": "2026-12-30T05:37+03:00",
+ "deneme": "2026-12-30T14:50+03:00",
+ "zaman": "2026-12-30T14:50+03:00",
  "takim": {
   "Atlanta Hawks": [
    [
@@ -243,7 +243,7 @@
    [
     "Tari Eason",
     "F",
-    "yok",
+    "şüpheli",
     "Thigh",
     "2026-12-30"
    ]
@@ -296,16 +296,9 @@
   ],
   "Los Angeles Lakers": [
    [
-    "Luka Doncic",
-    "G",
-    "şüpheli",
-    "Quadriceps Bruise",
-    "2026-12-29"
-   ],
-   [
     "Cameron Carr",
     "G",
-    "yok",
+    "şüpheli",
     "Hip Bruise",
     "2026-12-31"
    ]
@@ -365,8 +358,15 @@
    [
     "Ryan Rollins",
     "G",
-    "yok",
+    "şüpheli",
     "Back",
+    "2026-12-31"
+   ],
+   [
+    "Kyle Kuzma",
+    "F",
+    "şüpheli",
+    "Abdomen Soreness",
     "2026-12-31"
    ],
    [
@@ -375,13 +375,6 @@
     "yok",
     "Ankle Inflammation",
     "2027-01-05"
-   ],
-   [
-    "Kyle Kuzma",
-    "F",
-    "yok",
-    "Abdomen Soreness",
-    "2026-12-31"
    ],
    [
     "Myles Turner",
@@ -566,16 +559,9 @@
    [
     "Jaylen Brown",
     "G",
-    "yok",
+    "şüpheli",
     "Hamstring",
     "2026-12-30"
-   ],
-   [
-    "Joel Embiid",
-    "C",
-    "şüpheli",
-    "",
-    ""
    ],
    [
     "Ariel Hukporti",
@@ -625,6 +611,13 @@
    ]
   ],
   "Sacramento Kings": [
+   [
+    "Gabe Vincent",
+    "G",
+    "şüpheli",
+    "Knee",
+    "2026-12-31"
+   ],
    [
     "Leaky Black",
     "F",
@@ -850,7 +843,6 @@
     "Mark Williams"
    ],
    "ea": [
-    "Jaylen Brown",
     "Ariel Hukporti"
    ]
   },
@@ -868,6 +860,19 @@
     "Miles McBride",
     "Mohamed Diawara"
    ]
+  },
+  {
+   "c": 3418910,
+   "t": "2026-12-31T06:00+03:00",
+   "h": "Golden State",
+   "a": "Houston",
+   "eh": [
+    "De'Anthony Melton",
+    "Stephen Curry",
+    "Anthony Davis",
+    "Jimmy Butler III"
+   ],
+   "ea": []
   }
  ]
 }
