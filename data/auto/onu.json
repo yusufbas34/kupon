@@ -623,7 +623,7 @@
  },
  "2026-12-30": {
   "3416314|1,5 Üst": {
-   "zaman": "2026-12-30T21:55+03:00",
+   "zaman": "2026-12-30T22:25+03:00",
    "eksik0": {
     "h": [
      "Lyall Cameron (sakat)",
@@ -646,7 +646,7 @@
    ]
   },
   "3416410|1,5 Üst": {
-   "zaman": "2026-12-30T21:55+03:00",
+   "zaman": "2026-12-30T22:25+03:00",
    "eksik0": {
     "h": [
      "Darnell Furlong (sakat)",
@@ -662,10 +662,14 @@
      "Reece James (sakat)"
     ]
    },
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
-   "not_": []
+   "kadro": true,
+   "durum": "dikkat",
+   "son": true,
+   "hazir": true,
+   "not_": [
+    "Ipswich Town: beklenen 11'den 4 oyuncu yok (J. Greaves, F. Luís, A. F. Issahaku, Z. Flemming)",
+    "Chelsea: beklenen 11'den 2 değişiklik, olağan"
+   ]
   },
   "3416315|1,5 Üst": {
    "zaman": "2026-12-30T14:50+03:00",
@@ -713,7 +717,7 @@
    ]
   },
   "3416407|Korner 13,5 Alt": {
-   "zaman": "2026-12-30T21:55+03:00",
+   "zaman": "2026-12-30T22:25+03:00",
    "eksik0": {
     "h": [
      "Ewen Jaouen (sakat)",
@@ -736,7 +740,7 @@
    ]
   },
   "3416412|Korner 6,5 Üst": {
-   "zaman": "2026-12-30T21:55+03:00",
+   "zaman": "2026-12-30T22:25+03:00",
    "eksik0": {
     "h": [
      "Ben Chilwell (sakat)",
@@ -764,7 +768,7 @@
    ]
   },
   "3416408|Korner 14,5 Alt": {
-   "zaman": "2026-12-30T21:55+03:00",
+   "zaman": "2026-12-30T22:25+03:00",
    "eksik0": {
     "h": [
      "Amadou Onana (sakat)",
@@ -781,13 +785,17 @@
      "Wataru Endo (sakat)"
     ]
    },
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
-   "not_": []
+   "kadro": true,
+   "durum": "tamam",
+   "son": true,
+   "hazir": true,
+   "not_": [
+    "Aston Villa: beklenen 11'den 2 değişiklik, olağan",
+    "Liverpool: beklenen 11'den 3 değişiklik, olağan"
+   ]
   },
   "3416406|Korner 13,5 Alt": {
-   "zaman": "2026-12-30T21:55+03:00",
+   "zaman": "2026-12-30T22:25+03:00",
    "eksik0": {
     "h": [
      "Caleb Yirenkyi (cezalı)",
@@ -815,7 +823,7 @@
    ]
   },
   "3416409|ÇŞ X-2": {
-   "zaman": "2026-12-30T21:55+03:00",
+   "zaman": "2026-12-30T22:25+03:00",
    "eksik0": {
     "h": [
      "Benjamin Lecomte (sakat)",
@@ -838,7 +846,7 @@
    ]
   },
   "3416317|ÇŞ X-2": {
-   "zaman": "2026-12-30T21:55+03:00",
+   "zaman": "2026-12-30T22:25+03:00",
    "eksik0": {
     "h": [
      "Morgan Boyes (sakat)",
@@ -861,7 +869,7 @@
    ]
   },
   "3416411|ÇŞ 1-X": {
-   "zaman": "2026-12-30T21:55+03:00",
+   "zaman": "2026-12-30T22:25+03:00",
    "eksik0": {
     "h": [
      "Benjamin Šeško (sakat)",
@@ -891,7 +899,7 @@
    ]
   },
   "3416313|MS 1": {
-   "zaman": "2026-12-30T21:55+03:00",
+   "zaman": "2026-12-30T22:25+03:00",
    "eksik0": {
     "h": [
      "Daisuke Yokota (sakat)",
@@ -915,7 +923,7 @@
    ]
   },
   "3416312|Korner 7,5 Üst": {
-   "zaman": "2026-12-30T21:55+03:00",
+   "zaman": "2026-12-30T22:25+03:00",
    "eksik0": {
     "h": [
      "Ante Šuto (sakat)",
@@ -939,7 +947,7 @@
    ]
   },
   "3418914|MS 1 (Detroit kazanır)": {
-   "zaman": "2026-12-30T21:55+03:00",
+   "zaman": "2026-12-30T22:25+03:00",
    "nba0": {
     "h": [
      "Jalen Duren",
@@ -961,7 +969,7 @@
    ]
   },
   "3416408|İY 1,5 Üst": {
-   "zaman": "2026-12-30T21:55+03:00",
+   "zaman": "2026-12-30T22:25+03:00",
    "eksik0": {
     "h": [
      "Amadou Onana (sakat)",
@@ -978,19 +986,22 @@
      "Wataru Endo (sakat)"
     ]
    },
+   "kadro": true,
    "oran": [
     1.84,
-    1.8
+    1.83
    ],
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
+   "durum": "tamam",
+   "son": true,
+   "hazir": true,
    "not_": [
-    "Oran 1,84 → 1,80, belirgin değişiklik yok"
+    "Aston Villa: beklenen 11'den 2 değişiklik, olağan",
+    "Liverpool: beklenen 11'den 3 değişiklik, olağan",
+    "Oran 1,84 → 1,83, belirgin değişiklik yok"
    ]
   },
   "3416410|3,5 Üst": {
-   "zaman": "2026-12-30T21:55+03:00",
+   "zaman": "2026-12-30T22:25+03:00",
    "eksik0": {
     "h": [
      "Darnell Furlong (sakat)",
@@ -1006,19 +1017,22 @@
      "Reece James (sakat)"
     ]
    },
+   "kadro": true,
    "oran": [
     2.21,
-    2.62
+    2.63
    ],
    "durum": "dikkat",
-   "son": false,
-   "hazir": false,
+   "son": true,
+   "hazir": true,
    "not_": [
-    "Oran 2,21 → 2,62 yükseldi: piyasa bu seçime 7 puan daha az güveniyor"
+    "Ipswich Town: beklenen 11'den 4 oyuncu yok (J. Greaves, F. Luís, A. F. Issahaku, Z. Flemming)",
+    "Chelsea: beklenen 11'den 2 değişiklik, olağan",
+    "Oran 2,21 → 2,63 yükseldi: piyasa bu seçime 7 puan daha az güveniyor"
    ]
   },
   "3416412|Korner 10,5 Üst": {
-   "zaman": "2026-12-30T21:55+03:00",
+   "zaman": "2026-12-30T22:25+03:00",
    "eksik0": {
     "h": [
      "Ben Chilwell (sakat)",
@@ -1051,7 +1065,7 @@
    ]
   },
   "3416317|1,5 Üst": {
-   "zaman": "2026-12-30T21:55+03:00",
+   "zaman": "2026-12-30T22:25+03:00",
    "eksik0": {
     "h": [
      "Morgan Boyes (sakat)",
@@ -1074,7 +1088,7 @@
    ]
   },
   "3416406|1,5 Üst": {
-   "zaman": "2026-12-30T21:55+03:00",
+   "zaman": "2026-12-30T22:25+03:00",
    "eksik0": {
     "h": [
      "Caleb Yirenkyi (cezalı)",
