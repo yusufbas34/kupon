@@ -838,6 +838,36 @@
     "Jalen Smith"
    ],
    "ea": []
+  },
+  {
+   "c": 3418908,
+   "t": "2026-12-31T05:00+03:00",
+   "h": "Phoenix",
+   "a": "Philadelphia",
+   "eh": [
+    "Dillon Brooks",
+    "Koa Peat",
+    "Mark Williams"
+   ],
+   "ea": [
+    "Jaylen Brown",
+    "Ariel Hukporti"
+   ]
+  },
+  {
+   "c": 3418916,
+   "t": "2026-12-31T05:00+03:00",
+   "h": "Utah",
+   "a": "New York",
+   "eh": [
+    "Jusuf Nurkic",
+    "Josh Green",
+    "Darryn Peterson"
+   ],
+   "ea": [
+    "Miles McBride",
+    "Mohamed Diawara"
+   ]
   }
  ]
 }
