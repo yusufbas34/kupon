@@ -27,8 +27,8 @@
        "sira": 12,
        "o": 1.12,
        "kod": 3414408,
-       "res": "pending",
-       "skor": null,
+       "res": "won",
+       "skor": "15 korner",
        "m": "W. Bromwich – Preston",
        "x": 1.26
       },
@@ -48,8 +48,8 @@
        "sira": 17,
        "o": 1.15,
        "kod": 3414405,
-       "res": "pending",
-       "skor": null,
+       "res": "lost",
+       "skor": "8 korner",
        "m": "Birmingham – Cardiff City",
        "x": 1.29
       },
@@ -69,8 +69,8 @@
        "sira": 13,
        "o": 1.13,
        "kod": 3414400,
-       "res": "pending",
-       "skor": null,
+       "res": "lost",
+       "skor": "4 korner",
        "m": "Southampton – West Ham",
        "x": 1.27
       },
@@ -93,7 +93,7 @@
        "res": "pending",
        "skor": null,
        "m": "Aberdeen – Motherwell",
-       "x": 1.21
+       "x": 1.2
       },
       {
        "id": 211226,
@@ -114,7 +114,7 @@
        "res": "pending",
        "skor": null,
        "m": "Dundee Utd – Celtic",
-       "x": 1.18
+       "x": 1.17
       },
       {
        "id": 211228,
@@ -135,7 +135,7 @@
        "res": "pending",
        "skor": null,
        "m": "Kilmarnock – Falkirk",
-       "x": 1.28
+       "x": 1.25
       },
       {
        "id": 211229,
@@ -156,7 +156,7 @@
        "res": "pending",
        "skor": null,
        "m": "Rangers – Dundee",
-       "x": 1.2
+       "x": 1.19
       },
       {
        "id": 211230,
@@ -177,7 +177,7 @@
        "res": "pending",
        "skor": null,
        "m": "St. Johnstone – Hearts",
-       "x": 1.21
+       "x": 1.22
       },
       {
        "id": 214267,
@@ -417,12 +417,12 @@
        3
       ],
       "dis": [
-       5.48,
+       5.26,
        8
       ],
-      "tutan": 0,
-      "yatan": 0,
-      "res": "pending"
+      "tutan": 1,
+      "yatan": 2,
+      "res": "lost"
      },
      "guclu": {
       "n": 8,
@@ -433,7 +433,7 @@
        0
       ],
       "dis": [
-       1.83,
+       1.75,
        3
       ],
       "tutan": 0,
@@ -462,8 +462,8 @@
        "sira": 10,
        "o": 1,
        "kod": 3409915,
-       "res": "pending",
-       "skor": null,
+       "res": "won",
+       "skor": "3-1",
        "m": "Benfica – Sporting CP",
        "x": 1.16
       },
@@ -528,7 +528,7 @@
        "res": "pending",
        "skor": null,
        "m": "Ipswich Town – Chelsea",
-       "x": 1.16
+       "x": 1.17
       },
       {
        "id": 654349,
@@ -690,7 +690,7 @@
        "kod": null,
        "res": "pending",
        "skor": null,
-       "x": 1.09
+       "x": 1.1
       },
       {
        "id": 210217,
@@ -862,10 +862,10 @@
        1
       ],
       "dis": [
-       14.09,
+       14.34,
        20
       ],
-      "tutan": 0,
+      "tutan": 1,
       "yatan": 0,
       "res": "pending"
      },
@@ -878,7 +878,7 @@
        0
       ],
       "dis": [
-       2.39,
+       2.41,
        8
       ],
       "tutan": 0,
@@ -907,8 +907,8 @@
        "sira": 19,
        "o": 1.14,
        "kod": 3414398,
-       "res": "pending",
-       "skor": null,
+       "res": "won",
+       "skor": "İY 1-1",
        "m": "Swansea City – QPR",
        "x": 1.25
       },
@@ -928,8 +928,8 @@
        "sira": 15,
        "o": 1,
        "kod": 3414405,
-       "res": "pending",
-       "skor": null,
+       "res": "won",
+       "skor": "İY 1-2",
        "m": "Birmingham – Cardiff City",
        "x": 1.16
       },
@@ -1308,7 +1308,7 @@
        33.43,
        18
       ],
-      "tutan": 0,
+      "tutan": 2,
       "yatan": 0,
       "res": "pending"
      },
@@ -1332,5 +1332,5 @@
    ]
   }
  ],
- "zaman": "2026-12-29T23:14+03:00"
+ "zaman": "2026-12-30T04:25+03:00"
 }

@@ -1,5 +1,5 @@
 {
- "zaman": "2026-12-30T01:46+03:00",
+ "zaman": "2026-12-30T04:25+03:00",
  "esik": {
   "n": 20,
   "z": -2,
@@ -17,7 +17,7 @@
      "n": 10,
      "tutan": 6,
      "beklenen": 7.6,
-     "okuma": 2,
+     "okuma": 3,
      "ders": "beklenen toplam gol hem modelde hem bizim veride en az 2,9 olmalı"
     },
     "Takım ya da ilk yarı 1,5 Üst": {
@@ -29,8 +29,8 @@
     }
    },
    "neden": {
-    "okuma": 2,
-    "belirsiz": 2
+    "okuma": 3,
+    "arada": 1
    },
    "ad": "1,5 Üst"
   },
@@ -43,7 +43,7 @@
      "n": 8,
      "tutan": 7,
      "beklenen": 6.0,
-     "okuma": 0,
+     "okuma": 1,
      "ders": null
     },
     "Korner Alt": {
@@ -55,7 +55,7 @@
     }
    },
    "neden": {
-    "belirsiz": 1
+    "okuma": 1
    },
    "ad": "Korner"
   },
@@ -75,7 +75,7 @@
      "n": 7,
      "tutan": 5,
      "beklenen": 5.5,
-     "okuma": 0,
+     "okuma": 1,
      "ders": null
     },
     "Maç sonucu": {
@@ -88,8 +88,7 @@
    },
    "neden": {
     "sans": 1,
-    "okuma": 1,
-    "belirsiz": 1
+    "okuma": 2
    },
    "ad": "Maç Sonucu"
   },
@@ -245,9 +244,9 @@
  "uyari": {},
  "sayim": {
   "sans": 7,
-  "okuma": 10,
-  "arada": 5,
-  "belirsiz": 28
+  "okuma": 13,
+  "arada": 6,
+  "belirsiz": 24
  },
  "yatan": [
   {
@@ -295,8 +294,8 @@
    "o": "1,07",
    "pr": 85,
    "skor": "İY 0-4, MS 0-6",
-   "karar": "belirsiz",
-   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "karar": "okuma",
+   "neden": "Rakip daha üstündü (isabetli şut 2–9).",
    "isaret": [
     "oran",
     "dn"
@@ -314,8 +313,8 @@
    "o": "1,11",
    "pr": 72,
    "skor": "İY 0-0, MS 0-3, İY korner 1-0",
-   "karar": "belirsiz",
-   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "karar": "okuma",
+   "neden": "Maçta 4 korner oldu, çizgi 8,5. Korner beklentimiz tutmadı.",
    "isaret": [],
    "kapanis": 1.13
   },
@@ -330,8 +329,8 @@
    "o": "1,12",
    "pr": 74,
    "skor": "İY 0-0, MS 1-0",
-   "karar": "belirsiz",
-   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "karar": "arada",
+   "neden": "Ne kapalı ne açık bir maçtı (xG 0,86–0,77 · isabetli şut 3–4).",
    "isaret": [],
    "kapanis": 1.15
   },
@@ -346,8 +345,8 @@
    "o": "1,16",
    "pr": 78,
    "skor": "İY 0-0, MS 0-0",
-   "karar": "belirsiz",
-   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "karar": "okuma",
+   "neden": "Maç kapalı geçti (xG 0,80–0,52 · isabetli şut 3–1). Gol beklentisi yüksek kalmış.",
    "isaret": [
     "dn"
    ],

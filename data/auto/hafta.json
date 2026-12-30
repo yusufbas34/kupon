@@ -67,8 +67,9 @@
   },
   "neden": {
    "sans": 1,
-   "okuma": 3,
-   "belirsiz": 5
+   "okuma": 6,
+   "arada": 1,
+   "belirsiz": 1
   },
   "satir": [
    "22 kuponun 13 tanesi tuttu, beklenen 13,6: beklendiği kadar. Sayı az, hüküm vermek için erken.",
@@ -201,7 +202,8 @@
     "beklenen": 13.0
    },
    "neden": {
-    "belirsiz": 4
+    "okuma": 3,
+    "arada": 1
    },
    "satir": [
     "10 kuponun 6 tanesi tuttu, beklenen 6,4: beklendiği kadar. Sayı az, hüküm vermek için erken.",
