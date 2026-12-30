@@ -1,12 +1,13 @@
 {
- "kapanis": "Son oranı maça en çok 45 dakika kala görülen maç: 3.",
- "zaman": "2026-12-29T15:08+03:00",
- "korner": "20 ligin 19 tanesi hazır. Beklenen: İsveç.",
- "guc": "20 ligin 20 tanesi hazır, son hesap 2026-12-29.",
+ "kapanis": "Son oranı maça en çok 45 dakika kala görülen maç: 20.",
+ "zaman": "2026-12-30T05:34+03:00",
+ "korner": "20 ligin 20 tanesi hazır.",
+ "guc": "20 ligin 20 tanesi hazır, son hesap 2026-12-30.",
  "oran": "Dış oranı ve sonucu karşılaştırılan geçmiş maç: 3734.",
- "nesine": "Sonucu belli 429 maçın Nesine oranı birikti, hedef 1.000.",
- "kadro": "Bugünün 15 futbol maçının 15 tanesinde kadro bilgisi var.",
+ "nesine": "Sonucu belli 518 maçın Nesine oranı birikti, hedef 1.000.",
+ "kadro": "Bugün için kadro bekleyen maç yok.",
  "tamam": [
+  "korner",
   "guc",
   "oran"
  ]
