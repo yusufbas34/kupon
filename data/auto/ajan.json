@@ -14,7 +14,8 @@
    "3416411": "Güven %62,4 riskin %81'ini karşılıyor; iki takımda 13 eksik var, haberler tarihsiz ve geçmiş yüzdesi piyasanın altında, pas.",
    "3416312": "Güven %78 riskin %87'sini karşılıyor; kuponların en güçlü tek seçimi ve haber yok, ama oran başa baş %89,3'ün altında ve dış oran, yine de pas; ille oynanacaksa bu.",
    "3418914": "Güven %71 riskin %75'ini karşılıyor ama oran 1,06 ile kazanç payı çok küçük; Realtime'da Cunningham yok, NBA resmi raporunda Duren şüpheli, pas.",
-   "g3416408": "Üç ayağın toplam oranı 8,09 ama güven %6,4: başa baş %12,4'ün yalnız yarısını (%52) karşılıyor, sürpriz kupon olarak merdivene uygun değil, tutma ihtimali çok düşük."
+   "g3416408": "Üç ayağın toplam oranı 8,09 ama güven %6,4: başa baş %12,4'ün yalnız yarısını (%52) karşılıyor, sürpriz kupon olarak merdivene uygun değil, tutma ihtimali çok düşük.",
+   "u3416317": "Hearts maçı Maç Sonucu 1'de, Coventry maçı Korner 2'de de var; ters giderlerse kuponlar birlikte yatabilir."
   },
   "mac": {
    "3416314": {
@@ -148,6 +149,16 @@
      "Yorum: Korner 10,5 Üst 1,99; piyasa %40,6, geçmiş %40,2, bizim veri %36,6, güven %39. Beklenti 9,9 çizginin altında, bu zayıf halka.",
      "Kadro: Palace'ta Mateta ve Sarr dahil yedi sakat; Bournemouth'ta Truffert cezalı, üç sakat.",
      "Palace'ın son 10 maçında 5, Bournemouth'unkinde 3 kez geçti. 9,5 ya da İY Korner alternatifleri toplam oranı 8'in altına indirdiği için seçim kaldı."
+    ]
+   },
+   "u3416317": {
+    "why": [
+     "Yorum: Beklenen toplam gol 3,2, birleşik 1,5 Üst %83, model %78,5. Son 20 maçta St. Johnstone'da 17, Hearts'ta 18 kez tuttu. Zayıf yanı: Hearts son 5 maçta 0,8 gol yedi."
+    ]
+   },
+   "u3416406": {
+    "why": [
+     "Yorum: Beklenen toplam gol 3,0, model %79,5. Son 20 maçta Coventry'de 16, Brentford'da 19 kez tuttu. Zayıf yanı hücum: iki takım da son 5 maçta maç başı 1,0 attı, Coventry'de Wright ile Awoniyi sakat."
     ]
    }
   },
@@ -884,6 +895,46 @@
      }
     ],
     "z": "2026-12-30T06:24+03:00"
+   },
+   "u3416317": {
+    "z": "2026-12-30T15:33+03:00",
+    "s": [
+     {
+      "k": "arastirmaci",
+      "t": "Hearts'ta Miller, Halkett, Milne ve Kingsley sakat. St. Johnstone için güncel haber bulamadım.",
+      "oy": "+"
+     },
+     {
+      "k": "analizci",
+      "t": "Beklenen toplam gol 3,2, birleşik 1,5 Üst %83, model %78,5. Son 20 maçta St. Johnstone'da 17, Hearts'ta 18 kez tuttu. Zayıf yanı: Hearts son 5 maçta 0,8 gol yedi.",
+      "oy": "+"
+     },
+     {
+      "k": "risk",
+      "t": "Hearts'ın son 5 maçında 2,5 üst yalnızca 2 kez tuttu. Dış sahadaki 3,4 gol ortalaması 5 maçlık küçük bir örnek.",
+      "oy": "0"
+     }
+    ]
+   },
+   "u3416406": {
+    "z": "2026-12-30T15:33+03:00",
+    "s": [
+     {
+      "k": "arastirmaci",
+      "t": "Coventry'de Awoniyi, Eccles ve Wright, Brentford'da Hickey, Wilson ve Henry sakat. Hücum eksikleri risk.",
+      "oy": "0"
+     },
+     {
+      "k": "analizci",
+      "t": "Beklenen toplam gol 3,0, model %79,5. Son 20 maçta Coventry'de 16, Brentford'da 19 kez tuttu. Zayıf yanı hücum: iki takım da son 5 maçta maç başı 1,0 attı, Coventry'de Wright ile Awoniyi sakat.",
+      "oy": "+"
+     },
+     {
+      "k": "risk",
+      "t": "Brentford'un son 5 maçında 2,5 üst yalnızca 1 kez tuttu, maç başı 1,0 gol attı. 3,0 gollük beklenti iyimser kalabilir.",
+      "oy": "0"
+     }
+    ]
    }
   },
   "puan": {
@@ -1047,6 +1098,24 @@
     "sef": [
      3,
      "Üç ayağın üçü de yarı ihtimalin altında; yalnızca sürpriz diye duruyor."
+    ]
+   },
+   "u3416317": {
+    "sef": [
+     6,
+     "Tutma ihtimali eskisinden 3 puan yüksek, iki maç da hata kontrolünü geçiyor; fark küçük."
+    ],
+    "arastirmaci": [
+     5,
+     "Hearts'ın savunma eksikleri gole yarar; Coventry ve Brentford'da ise hücum eksikleri var, haber sınırlı."
+    ],
+    "analizci": [
+     6,
+     "Tutma ve oran eskisinden iyi, ama iki oran da dış piyasadan ve maçlar başka kuponlara da bağlı."
+    ],
+    "risk": [
+     6.5,
+     "Tutma ihtimali ve kontrol sonucu iyi, ama iki oran dış piyasadan ve Nesine'de bu bahis yok."
     ]
    }
   }
@@ -1235,6 +1304,22 @@
    "p": "İY 1,5 Üst",
    "o": "2,18",
    "pr": 34
+  },
+  "u3416317": {
+   "m": "St. Johnstone – Hearts",
+   "l": "İskoçya Premiership",
+   "t": "22:45",
+   "p": "1,5 Üst",
+   "o": "1,13",
+   "pr": 80
+  },
+  "u3416406": {
+   "m": "Coventry – Brentford",
+   "l": "İngiltere Premier Lig",
+   "t": "22:30",
+   "p": "1,5 Üst",
+   "o": "1,18",
+   "pr": 79
   }
  }
 }
