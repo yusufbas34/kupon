@@ -57,5 +57,37 @@
     "Maç Sonucu Kuponu 1"
    ]
   }
+ },
+ "2026-12-30": {
+  "kupon": "d30t1",
+  "ad": "Günün Tek Maçı",
+  "zaman": "2026-12-30T06:29+03:00",
+  "oy": {
+   "sef": [
+    "0",
+    "Tutma ihtimali üç adayın en yükseği (%78) ve tek maça bakıyor. Danışman haklı, 8 kornerde kalan çok maç var ve oran riski karşılamıyor; oynarsan çok küçük kal.",
+    "Günün Tek Maçı"
+   ],
+   "arastirmaci": [
+    "-",
+    "Üç adayın en yüksek puan ortalaması (6,1) bunda; korner çizgilerini tek bir sakatlık kolay bozmaz. Oran 1,18 ince ve iki ayak da tutmalı, çekincem bu.",
+    "Korner Kuponu 1"
+   ],
+   "analizci": [
+    "+",
+    "%78 tutma üç adayın en yükseği. 1,12'nin başa başı yaklaşık %89 ve geçmişte 8 kornerde kalan maçlar payın dar olduğunu gösteriyor, bu yüzden güveni yükseltmem.",
+    "Günün Tek Maçı"
+   ],
+   "risk": [
+    "-",
+    "Oran/tutma dengesi 0,84: 3416312'nin 0,87'sinin altında, 3416407'nin 0,78'inin üstünde, ikinci sırada. Ortalama puan en düşük (5,7), ikna olmadım, oyum 0.",
+    "Maç Sonucu Kuponu 1"
+   ],
+   "danisman": [
+    "p",
+    "Ben olsam pas geçerdim. Tek maç olduğu için zayıf halka da bu: Hibernian – St. Mirren.",
+    "Günün Tek Maçı"
+   ]
+  }
  }
 }
