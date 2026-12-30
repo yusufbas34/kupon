@@ -1,5 +1,5 @@
 {
- "zaman": "2026-12-30T14:50+03:00",
+ "zaman": "2026-12-30T21:40+03:00",
  "mac": {
   "3414425": {
    "h": "Everton",
@@ -18029,116 +18029,112 @@
    "sp": 1,
    "bas": "2026-12-30T22:45+03:00",
    "oran": {
-    "Dep 3,5 Alt": [
-     1.08,
-     77.1
-    ],
     "İY 2,5 Alt": [
-     1.08,
-     76.9
+     1.09,
+     76.4
+    ],
+    "Dep 3,5 Alt": [
+     1.11,
+     75.4
     ],
     "2,5 Üst": [
-     1.2,
-     69.2
-    ],
-    "Ev 0,5 Üst": [
      1.19,
-     69.8
-    ],
-    "4,5 Alt": [
-     1.19,
-     69.8
+     70.0
     ],
     "Dep 1,5 Üst": [
-     1.22,
-     68.3
+     1.19,
+     69.9
+    ],
+    "Ev 0,5 Üst": [
+     1.21,
+     68.9
+    ],
+    "4,5 Alt": [
+     1.21,
+     68.8
     ],
     "Ev 1,5 Alt": [
-     1.28,
-     65.1
-    ],
-    "KG Var": [
-     1.3,
-     63.9
+     1.26,
+     66.0
     ],
     "MS 2": [
-     1.33,
-     62.5
+     1.29,
+     64.5
+    ],
+    "KG Var": [
+     1.31,
+     63.4
     ],
     "Dep 2,5 Alt": [
-     1.47,
-     56.8
+     1.52,
+     54.9
     ],
     "3,5 Alt": [
-     1.63,
-     51.2
-    ],
-    "İY 1,5 Alt": [
-     1.61,
-     51.7
-    ],
-    "İY 1,5 Üst": [
-     1.72,
-     48.3
+     1.66,
+     50.0
     ],
     "3,5 Üst": [
-     1.71,
-     48.8
+     1.66,
+     50.0
+    ],
+    "İY 1,5 Alt": [
+     1.64,
+     50.9
+    ],
+    "İY 1,5 Üst": [
+     1.7,
+     49.1
     ],
     "Dep 2,5 Üst": [
-     1.93,
-     43.2
-    ],
-    "ÇŞ 1-X": [
-     2.15,
-     37.5
+     1.85,
+     45.1
     ],
     "KG Yok": [
-     2.3,
-     36.1
+     2.27,
+     36.6
+    ],
+    "ÇŞ 1-X": [
+     2.26,
+     35.5
     ],
     "Ev 1,5 Üst": [
-     2.39,
-     34.9
-    ],
-    "Dep 1,5 Alt": [
-     2.63,
-     31.7
+     2.45,
+     34.0
     ],
     "Ev 0,5 Alt": [
-     2.75,
-     30.2
+     2.68,
+     31.1
     ],
     "4,5 Üst": [
-     2.75,
-     30.2
+     2.67,
+     31.2
+    ],
+    "Dep 1,5 Alt": [
+     2.77,
+     30.1
     ],
     "2,5 Alt": [
-     2.7,
-     30.8
-    ],
-    "İY 2,5 Üst": [
-     3.6,
-     23.1
+     2.78,
+     30.0
     ],
     "Dep 3,5 Üst": [
-     3.64,
-     22.9
+     3.4,
+     24.6
     ],
-    "İY 0,5 Alt": [
-     4.01,
-     20.8
+    "İY 2,5 Üst": [
+     3.52,
+     23.6
     ],
     "MS X": [
-     4.26,
-     19.5
+     4.45,
+     18.7
     ],
     "MS 1": [
-     4.63,
-     18.0
+     4.95,
+     16.8
     ]
    },
-   "zaman": "2026-12-30T14:50+03:00",
+   "zaman": "2026-12-30T21:40+03:00",
    "iz": {
     "1,5 Üst": []
    },
@@ -18681,40 +18677,40 @@
       "Sebastian Tounekti (sakat)"
      ]
     },
-    "durum": "tahmini",
+    "durum": "açıklandı",
     "dizilis": {
-     "h": "4-3-3",
+     "h": "4-2-3-1",
      "a": "4-2-3-1"
     },
     "on1": {
      "h": [
       "J. Walton",
-      "K. Ciubotaru",
+      "J. Rawlins",
       "B. Esselink",
       "M. Forbes",
-      "J. Rawlins",
-      "A. Yoro",
-      "Z. Iqbal",
+      "K. Ciubotaru",
       "D. Tait",
-      "Z. Sapsford",
+      "Z. Iqbal",
       "J. Randall",
-      "M. Merghem"
+      "A. Yoro",
+      "D. Bennie",
+      "Z. Sapsford"
      ],
      "a": [
       "S. Johnstone",
-      "K. Tierney",
-      "L. Scales",
+      "T. Ralston",
       "C. Carter-Vickers",
-      "C. Donovan",
+      "L. Scales",
+      "K. Tierney",
       "A. Oxlade-Chamberlain",
       "J. v. d. Berg",
-      "Jota",
-      "B. Nygren",
       "Y. Hyun-Jun",
+      "L. McCowan",
+      "Jota",
       "C. Durán"
      ]
     },
-    "zaman": "2026-12-30T13:31+03:00",
+    "zaman": "2026-12-30T21:40+03:00",
     "kt": {
      "h": [
       13.1,
@@ -18724,7 +18720,355 @@
       12.2,
       19
      ]
+    },
+    "surpriz": {
+     "h": [
+      "M. Merghem"
+     ],
+     "a": [
+      "C. Donovan",
+      "B. Nygren"
+     ]
     }
+   },
+   "kadro": {
+    "h": {
+     "n": "Dundee Utd",
+     "lu": "https://smart-images.iddaa.com/soccer-team-logo/630f069e-d35a-4914-8a65-9a6be320e849.png",
+     "m": "J.Goodwin",
+     "jc": "ff4c1c",
+     "jnc": "000000",
+     "p": [
+      {
+       "spi": "2404943",
+       "n": "J.Amissah",
+       "p": "Kaleci",
+       "j": 30,
+       "r": true
+      },
+      {
+       "spi": "821232",
+       "n": "J.Walton",
+       "p": "Kaleci",
+       "j": 1,
+       "r": false
+      },
+      {
+       "spi": "2378789",
+       "n": "D.Naamo",
+       "p": "Savunma",
+       "j": 22,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "2439759",
+       "n": "M.Forbes",
+       "p": "Savunma",
+       "j": 18,
+       "r": false
+      },
+      {
+       "spi": "2482423",
+       "n": "K.Ciubotaru",
+       "p": "Savunma",
+       "j": 19,
+       "r": false
+      },
+      {
+       "spi": "1554539",
+       "n": "R.Graham",
+       "p": "Savunma",
+       "j": 6,
+       "r": true
+      },
+      {
+       "spi": "1645100",
+       "n": "I.Iovu",
+       "p": "Savunma",
+       "j": 4,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "1883664",
+       "n": "J.J.Rawlins",
+       "p": "Savunma",
+       "j": 23,
+       "r": false
+      },
+      {
+       "spi": "2080895",
+       "n": "B.Esselink",
+       "p": "Savunma",
+       "j": 3,
+       "r": false
+      },
+      {
+       "spi": "2625085",
+       "n": "D.Bennie",
+       "p": "Orta Saha",
+       "j": 77,
+       "r": false
+      },
+      {
+       "spi": "2240473",
+       "n": "Z.Iqbal",
+       "p": "Orta Saha",
+       "j": 14,
+       "r": false
+      },
+      {
+       "spi": "2338139",
+       "n": "E.Agyei",
+       "p": "Orta Saha",
+       "j": 12,
+       "r": true,
+       "mp": 0,
+       "gs": 1
+      },
+      {
+       "spi": "2113988",
+       "n": "L.Rose",
+       "p": "Orta Saha",
+       "j": 15,
+       "r": true,
+       "mp": 0,
+       "gs": 1
+      },
+      {
+       "spi": "2941951",
+       "n": "A.Yoro",
+       "p": "Orta Saha",
+       "j": 26,
+       "r": false
+      },
+      {
+       "spi": "1017081",
+       "n": "M.Merghem",
+       "p": "Orta Saha",
+       "j": 7,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "1140998",
+       "n": "P.Camara",
+       "p": "Orta Saha",
+       "j": 8,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "2041853",
+       "n": "D.Tait",
+       "p": "Orta Saha",
+       "j": 10,
+       "r": false
+      },
+      {
+       "spi": "2332909",
+       "n": "Z.Sapsford",
+       "p": "Hücum",
+       "j": 9,
+       "r": false
+      },
+      {
+       "spi": "2410187",
+       "n": "I.Metsoko",
+       "p": "Hücum",
+       "j": 93,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "1957331",
+       "n": "J.Randall",
+       "p": "Hücum",
+       "j": 21,
+       "r": false
+      }
+     ]
+    },
+    "a": {
+     "n": "Celtic",
+     "lu": "https://smart-images.iddaa.com/soccer-team-logo/fb09d7b0-1525-445f-90c5-041c069ed971.png",
+     "m": "M.H.O'Neill",
+     "jc": "ffffff",
+     "jnc": "d1c19e",
+     "p": [
+      {
+       "spi": "98427",
+       "n": "S.Johnstone",
+       "p": "Kaleci",
+       "j": 26,
+       "r": false
+      },
+      {
+       "spi": "1346454",
+       "n": "V.Sinisalo",
+       "p": "Kaleci",
+       "j": 1,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "1987267",
+       "n": "D.Murray",
+       "p": "Savunma",
+       "j": 47,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "2735979",
+       "n": "C.Donovan",
+       "p": "Savunma",
+       "j": 51,
+       "r": true,
+       "mp": 0,
+       "gs": 1
+      },
+      {
+       "spi": "992091",
+       "n": "T.Ralston",
+       "p": "Savunma",
+       "j": 56,
+       "r": false
+      },
+      {
+       "spi": "366592",
+       "n": "T.Kieran",
+       "p": "Savunma",
+       "j": 63,
+       "r": false
+      },
+      {
+       "spi": "791973",
+       "n": "C.Carter-Vickers",
+       "p": "Savunma",
+       "j": 20,
+       "r": false
+      },
+      {
+       "spi": "918650",
+       "n": "A.Trusty",
+       "p": "Savunma",
+       "j": 6,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "1013325",
+       "n": "L.Scales",
+       "p": "Savunma",
+       "j": 5,
+       "r": false
+      },
+      {
+       "spi": "2691848",
+       "n": "J.Van Den Berg",
+       "p": "Orta Saha",
+       "j": 35,
+       "r": false
+      },
+      {
+       "spi": "2161200",
+       "n": "Y.Hyun-jun",
+       "p": "Orta Saha",
+       "j": 13,
+       "r": false
+      },
+      {
+       "spi": "2698842",
+       "n": "S.McArdle",
+       "p": "Orta Saha",
+       "j": 33,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "2973027",
+       "n": "L.Emenalo",
+       "p": "Orta Saha",
+       "j": 12,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "91744",
+       "n": "J.Forrest",
+       "p": "Orta Saha",
+       "j": 49,
+       "r": true,
+       "mp": 0,
+       "gs": 1
+      },
+      {
+       "spi": "10577",
+       "n": "A.Oxlade-Chamberlain",
+       "p": "Orta Saha",
+       "j": 21,
+       "r": false
+      },
+      {
+       "spi": "1259280",
+       "n": "L.McCowan",
+       "p": "Orta Saha",
+       "j": 14,
+       "r": false
+      },
+      {
+       "spi": "1612212",
+       "n": "O.Sorensen",
+       "p": "Orta Saha",
+       "j": 18,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "2714264",
+       "n": "S.Mheuka",
+       "p": "Hücum",
+       "j": 29,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "2868329",
+       "n": "C.Duran",
+       "p": "Hücum",
+       "j": 11,
+       "r": false
+      },
+      {
+       "spi": "904320",
+       "n": "J.Filipe",
+       "p": "Hücum",
+       "j": 7,
+       "r": false
+      }
+     ]
+    },
+    "pm": true,
+    "pl": false,
+    "seid": "72201804",
+    "src": "Mixed",
+    "ei": 3416314,
+    "sp": 1,
+    "bp": 0
    }
   },
   "3416410": {
@@ -18738,183 +19082,183 @@
      76.1
     ],
     "1,5 Üst": [
-     1.1,
-     75.9
+     1.09,
+     76.4
     ],
     "Ev 1,5 Alt": [
      1.12,
-     74.3
-    ],
-    "Korner 7,5 Üst": [
-     1.11,
-     73.0
+     74.2
     ],
     "Dep 2,5 Alt": [
      1.17,
-     71.4
+     71.1
+    ],
+    "Korner 7,5 Üst": [
+     1.12,
+     72.0
     ],
     "İY 0,5 Üst": [
-     1.18,
-     70.6
-    ],
-    "3,5 Alt": [
-     1.22,
-     68.4
+     1.17,
+     71.0
     ],
     "Korner 11,5 Alt": [
-     1.18,
-     68.3
+     1.17,
+     69.4
+    ],
+    "3,5 Alt": [
+     1.23,
+     68.1
     ],
     "İY Korner 5,5 Alt": [
-     1.24,
-     65.2
+     1.23,
+     66.0
     ],
     "İY Korner 3,5 Üst": [
-     1.23,
-     65.7
+     1.25,
+     64.8
     ],
     "İY 1,5 Alt": [
-     1.3,
-     64.0
-    ],
-    "Korner 8,5 Üst": [
-     1.29,
-     62.8
+     1.31,
+     63.6
     ],
     "Ev 0,5 Üst": [
      1.35,
      61.5
     ],
+    "Korner 8,5 Üst": [
+     1.31,
+     61.6
+    ],
     "Korner 10,5 Alt": [
-     1.38,
-     58.7
+     1.35,
+     59.9
     ],
     "MS 2": [
-     1.47,
-     56.8
+     1.46,
+     57.1
     ],
     "Ev Korner 3,5 Üst": [
-     1.42,
-     56.8
+     1.46,
+     55.5
     ],
     "Dep 1,5 Üst": [
-     1.53,
-     54.5
+     1.52,
+     54.8
+    ],
+    "2,5 Üst": [
+     1.57,
+     53.1
     ],
     "KG Var": [
      1.59,
-     52.3
-    ],
-    "2,5 Üst": [
-     1.58,
-     52.7
-    ],
-    "Korner 9,5 Üst": [
-     1.56,
-     51.9
+     52.4
     ],
     "Dep Korner 5,5 Alt": [
-     1.6,
-     50.6
+     1.58,
+     51.2
     ],
     "İY Korner 4,5 Alt": [
+     1.57,
+     51.4
+    ],
+    "Korner 9,5 Üst": [
      1.6,
      50.6
     ],
     "İY Korner 4,5 Üst": [
-     1.64,
-     49.4
+     1.66,
+     48.6
     ],
     "Korner 9,5 Alt": [
-     1.68,
-     48.1
-    ],
-    "2,5 Alt": [
-     1.76,
-     47.3
-    ],
-    "KG Yok": [
-     1.74,
-     47.7
-    ],
-    "Dep 1,5 Alt": [
-     1.83,
-     45.5
-    ],
-    "ÇŞ 1-X": [
-     1.89,
-     43.2
-    ],
-    "Korner 10,5 Üst": [
-     1.96,
-     41.3
-    ],
-    "Dep Korner 5,5 Üst": [
      1.64,
      49.4
+    ],
+    "KG Yok": [
+     1.75,
+     47.6
+    ],
+    "2,5 Alt": [
+     1.78,
+     46.9
+    ],
+    "Dep 1,5 Alt": [
+     1.84,
+     45.2
+    ],
+    "ÇŞ 1-X": [
+     1.9,
+     42.9
+    ],
+    "Korner 10,5 Üst": [
+     2.02,
+     40.1
+    ],
+    "Dep Korner 5,5 Üst": [
+     1.66,
+     48.8
     ],
     "Ev 0,5 Alt": [
      2.16,
      38.5
     ],
-    "İY 1,5 Üst": [
-     2.31,
-     36.0
-    ],
     "Korner 8,5 Alt": [
-     2.18,
-     37.2
+     2.1,
+     38.4
     ],
-    "İY Korner 3,5 Alt": [
-     2.36,
-     34.3
-    ],
-    "İY Korner 5,5 Üst": [
-     2.32,
-     34.8
+    "İY 1,5 Üst": [
+     2.29,
+     36.4
     ],
     "Ev Korner 3,5 Alt": [
-     1.87,
-     43.2
+     1.82,
+     44.5
+    ],
+    "İY Korner 3,5 Alt": [
+     2.3,
+     35.2
+    ],
+    "İY Korner 5,5 Üst": [
+     2.39,
+     34.0
     ],
     "3,5 Üst": [
-     2.64,
-     31.6
+     2.62,
+     31.9
     ],
     "Korner 11,5 Üst": [
-     2.54,
-     31.7
+     2.65,
+     30.6
     ],
     "İY 0,5 Alt": [
-     2.83,
-     29.4
+     2.86,
+     29.0
     ],
     "Dep 2,5 Üst": [
-     2.92,
-     28.6
+     2.88,
+     28.9
     ],
     "Korner 7,5 Alt": [
-     3,
-     27.0
+     2.88,
+     28.0
     ],
     "Ev 1,5 Üst": [
-     3.23,
-     25.7
+     3.22,
+     25.8
     ],
     "1,5 Alt": [
-     3.47,
-     24.1
+     3.52,
+     23.6
     ],
     "MS X": [
      3.49,
      23.9
     ],
     "MS 1": [
-     4.33,
-     19.3
+     4.37,
+     19.1
     ]
    },
-   "zaman": "2026-12-30T14:50+03:00",
+   "zaman": "2026-12-30T21:40+03:00",
    "iz": {
     "3,5 Üst": [
      [
@@ -18931,6 +19275,11 @@
       "2026-12-30T12:14+03:00",
       2.64,
       31.6
+     ],
+     [
+      "2026-12-30T21:40+03:00",
+      2.62,
+      31.9
      ]
     ],
     "1,5 Üst": [
@@ -18943,6 +19292,11 @@
       "2026-12-30T12:14+03:00",
       1.1,
       75.9
+     ],
+     [
+      "2026-12-30T21:40+03:00",
+      1.09,
+      76.4
      ]
     ]
    },
@@ -19488,7 +19842,7 @@
       "R. Lavia"
      ]
     },
-    "zaman": "2026-12-30T13:31+03:00",
+    "zaman": "2026-12-30T21:40+03:00",
     "kt": {
      "h": [
       8.6,
@@ -19507,104 +19861,108 @@
    "sp": 1,
    "bas": "2026-12-30T22:45+03:00",
    "oran": {
-    "Ev 2,5 Alt": [
-     1.11,
-     75.1
-    ],
     "ÇŞ 1-2": [
      1.12,
-     74.6
+     74.5
     ],
     "Dep 0,5 Üst": [
-     1.15,
-     72.5
+     1.12,
+     74.1
+    ],
+    "Ev 2,5 Alt": [
+     1.11,
+     74.9
     ],
     "İY 0,5 Üst": [
-     1.15,
-     72.4
+     1.14,
+     73.1
     ],
     "ÇŞ 1-X": [
-     1.17,
-     70.7
+     1.19,
+     69.8
     ],
     "3,5 Alt": [
-     1.3,
-     64.0
-    ],
-    "İY 1,5 Alt": [
-     1.36,
-     61.1
-    ],
-    "Dep 1,5 Alt": [
-     1.35,
-     61.8
+     1.34,
+     62.1
     ],
     "KG Var": [
+     1.35,
+     61.5
+    ],
+    "İY 1,5 Alt": [
+     1.39,
+     59.9
+    ],
+    "Dep 1,5 Alt": [
      1.39,
      59.9
     ],
     "2,5 Üst": [
-     1.45,
-     57.5
+     1.41,
+     58.9
     ],
     "ÇŞ X-2": [
-     1.51,
-     54.7
+     1.48,
+     55.7
     ],
     "Ev 1,5 Üst": [
-     1.65,
-     50.5
+     1.64,
+     50.8
     ],
     "Ev 1,5 Alt": [
-     1.68,
-     49.5
+     1.69,
+     49.2
     ],
     "MS 1": [
-     1.84,
-     45.3
+     1.88,
+     44.3
     ],
     "2,5 Alt": [
-     1.96,
-     42.5
+     2.02,
+     41.1
     ],
-    "KG Yok": [
+    "İY 1,5 Üst": [
      2.08,
      40.1
     ],
     "Dep 1,5 Üst": [
-     2.18,
-     38.2
+     2.08,
+     40.1
     ],
-    "İY 1,5 Üst": [
-     2.14,
-     38.9
+    "KG Yok": [
+     2.16,
+     38.5
     ],
     "3,5 Üst": [
-     2.31,
-     36.0
+     2.2,
+     37.9
     ],
     "MS 2": [
-     2.85,
-     29.3
-    ],
-    "Dep 0,5 Alt": [
-     3.03,
-     27.5
+     2.76,
+     30.2
     ],
     "İY 0,5 Alt": [
-     3.02,
-     27.6
-    ],
-    "MS X": [
-     3.28,
-     25.4
+     3.1,
+     26.9
     ],
     "Ev 2,5 Üst": [
-     3.35,
-     24.9
+     3.31,
+     25.1
+    ],
+    "MS X": [
+     3.26,
+     25.5
+    ],
+    "Dep 0,5 Alt": [
+     3.21,
+     25.9
+    ],
+    "4,5 Üst": [
+     4,
+     20.8
     ]
    },
-   "zaman": "2026-12-30T14:50+03:00",
+   "zaman": "2026-12-30T21:40+03:00",
    "iz": {
     "1,5 Üst": []
    },
@@ -20128,40 +20486,40 @@
       "Ryan Strain (sakat)"
      ]
     },
-    "durum": "tahmini",
+    "durum": "açıklandı",
     "dizilis": {
-     "h": "4-4-2",
+     "h": "3-4-3",
      "a": "4-2-3-1"
     },
     "on1": {
      "h": [
       "N. Mantl",
-      "M. Schjonning-Larsen",
       "C. McCarthy",
+      "M. Kamara",
       "R. Deas",
       "J. Brandon",
-      "G. Kiltie",
       "T. Lowery",
       "A. Tshibola",
+      "M. Schjonning-Larsen",
       "E. Ring",
       "J. Hugill",
-      "T. John-Jules"
+      "G. Kiltie"
      ],
      "a": [
       "S. Bain",
-      "L. McCann",
-      "L. Neilson",
-      "D. Melniks",
       "J. McMillan",
-      "B. Krauhaus",
+      "L. Neilson",
+      "S. Tanser",
+      "L. McCann",
+      "D. Melniks",
       "C. Sibbald",
       "E. Ross",
+      "F. Yeats",
       "O. Eames",
-      "B. Parkinson",
       "J. Murrell"
      ]
     },
-    "zaman": "2026-12-30T13:31+03:00",
+    "zaman": "2026-12-30T21:40+03:00",
     "kt": {
      "h": [
       11.2,
@@ -20171,7 +20529,357 @@
       11.3,
       20
      ]
+    },
+    "surpriz": {
+     "h": [
+      "T. John-Jules"
+     ],
+     "a": [
+      "B. Krauhaus",
+      "B. Parkinson"
+     ]
     }
+   },
+   "kadro": {
+    "h": {
+     "n": "Kilmarnock",
+     "lu": "https://smart-images.iddaa.com/soccer-team-logo/42ecf080-5ef5-4727-ae51-a9de8a43ee81.png",
+     "m": "D.Gray",
+     "jc": "ffffff",
+     "jnc": "143c66",
+     "p": [
+      {
+       "spi": "912312",
+       "n": "C.Ferrie",
+       "p": "Kaleci",
+       "j": 12,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "1239244",
+       "n": "N.Mantl",
+       "p": "Kaleci",
+       "j": 1,
+       "r": false
+      },
+      {
+       "spi": "2862517",
+       "n": "C.McCarthy",
+       "p": "Savunma",
+       "j": 4,
+       "r": false
+      },
+      {
+       "spi": "3182522",
+       "n": "M.Kamson-Kamara",
+       "p": "Savunma",
+       "j": 3,
+       "r": false
+      },
+      {
+       "spi": "3323056",
+       "n": "M.Spence",
+       "p": "Savunma",
+       "j": 34,
+       "r": true
+      },
+      {
+       "spi": "1012317",
+       "n": "J.Brandon",
+       "p": "Savunma",
+       "j": 2,
+       "r": false
+      },
+      {
+       "spi": "1050167",
+       "n": "R.Deas",
+       "p": "Savunma",
+       "j": 6,
+       "r": false
+      },
+      {
+       "spi": "1058133",
+       "n": "J.Meier",
+       "p": "Savunma",
+       "j": 19,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "1381991",
+       "n": "M.Schjonning-Larsen",
+       "p": "Savunma",
+       "j": 21,
+       "r": false
+      },
+      {
+       "spi": "2914003",
+       "n": "C.Burke",
+       "p": "Orta Saha",
+       "j": 37,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "1012671",
+       "n": "T.Lowery",
+       "p": "Orta Saha",
+       "j": 18,
+       "r": false
+      },
+      {
+       "spi": "259659",
+       "n": "M.O'Hara",
+       "p": "Orta Saha",
+       "j": 5,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "328073",
+       "n": "G.Kiltie",
+       "p": "Orta Saha",
+       "j": 11,
+       "r": false
+      },
+      {
+       "spi": "353602",
+       "n": "A.Tshibola",
+       "p": "Orta Saha",
+       "j": 36,
+       "r": false
+      },
+      {
+       "spi": "147209",
+       "n": "R.McKenzie",
+       "p": "Orta Saha",
+       "j": 7,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "1952046",
+       "n": "N.S.Clescenco",
+       "p": "Hücum",
+       "j": 20,
+       "r": true,
+       "mp": 0,
+       "gs": 1
+      },
+      {
+       "spi": "2068345",
+       "n": "E.Ring",
+       "p": "Hücum",
+       "j": 8,
+       "r": false
+      },
+      {
+       "spi": "2240475",
+       "n": "J.Hugill",
+       "p": "Hücum",
+       "j": 9,
+       "r": false
+      },
+      {
+       "spi": "2892447",
+       "n": "I.Owen",
+       "p": "Hücum",
+       "j": 27,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "1644856",
+       "n": "D.Daniels",
+       "p": "Hücum",
+       "j": 29,
+       "r": true,
+       "mp": 0,
+       "gs": 1
+      }
+     ]
+    },
+    "a": {
+     "n": "Falkirk",
+     "lu": "https://smart-images.iddaa.com/soccer-team-logo/4184267c-b185-4411-b6dc-99ebab0acf2b.png",
+     "m": "J.McGlynn",
+     "jc": "0a0a0a",
+     "jnc": "ffffff",
+     "p": [
+      {
+       "spi": "96493",
+       "n": "S.Bain",
+       "p": "Kaleci",
+       "j": 19,
+       "r": false
+      },
+      {
+       "spi": "2113482",
+       "n": "N.Hogarth",
+       "p": "Kaleci",
+       "j": 1,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "2647003",
+       "n": "B.Parkinson",
+       "p": "Savunma",
+       "j": 7,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "302778",
+       "n": "C.Donaldson",
+       "p": "Savunma",
+       "j": 6,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "325601",
+       "n": "S.Tanser",
+       "p": "Savunma",
+       "j": 17,
+       "r": false
+      },
+      {
+       "spi": "790669",
+       "n": "J.McMillan",
+       "p": "Savunma",
+       "j": 4,
+       "r": false
+      },
+      {
+       "spi": "1613858",
+       "n": "L.Mccann",
+       "p": "Savunma",
+       "j": 3,
+       "r": false
+      },
+      {
+       "spi": "2576861",
+       "n": "F.Yeats",
+       "p": "Orta Saha",
+       "j": 14,
+       "r": false
+      },
+      {
+       "spi": "2953583",
+       "n": "O.Eames",
+       "p": "Orta Saha",
+       "j": 42,
+       "r": false
+      },
+      {
+       "spi": "164297",
+       "n": "C.Sibbald",
+       "p": "Orta Saha",
+       "j": 10,
+       "r": false
+      },
+      {
+       "spi": "1381915",
+       "n": "E.Ross",
+       "p": "Orta Saha",
+       "j": 23,
+       "r": false
+      },
+      {
+       "spi": "1644632",
+       "n": "D.Melniks",
+       "p": "Orta Saha",
+       "j": 21,
+       "r": false
+      },
+      {
+       "spi": "2004713",
+       "n": "L.Neilson",
+       "p": "Orta Saha",
+       "j": 15,
+       "r": false
+      },
+      {
+       "spi": "2144946",
+       "n": "E.Laidlaw",
+       "p": "Hücum",
+       "j": 12,
+       "r": true,
+       "mp": 0,
+       "gs": 2
+      },
+      {
+       "spi": "2644765",
+       "n": "A.Doherty",
+       "p": "Hücum",
+       "j": 47,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "2720442",
+       "n": "B.Krauhaus",
+       "p": "Hücum",
+       "j": 28,
+       "r": true,
+       "mp": 0,
+       "gs": 2
+      },
+      {
+       "spi": "2748501",
+       "n": "J.Murrell",
+       "p": "Hücum",
+       "j": 24,
+       "r": false
+      },
+      {
+       "spi": "2755189",
+       "n": "J.C.Gardner",
+       "p": "Hücum",
+       "j": 18,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "352602",
+       "n": "A.Nesbitt",
+       "p": "Hücum",
+       "j": 26,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "1079616",
+       "n": "R.MacIver",
+       "p": "Hücum",
+       "j": 9,
+       "r": true,
+       "mp": 0,
+       "gs": 1
+      }
+     ]
+    },
+    "pm": true,
+    "pl": false,
+    "seid": "72201808",
+    "src": "Mixed",
+    "ei": 3416315,
+    "sp": 1,
+    "bp": 0
    }
   },
   "3416316": {
@@ -20181,119 +20889,115 @@
    "bas": "2026-12-30T22:45+03:00",
    "oran": {
     "Ev 0,5 Üst": [
-     1.06,
-     78.5
-    ],
-    "Ev 2,5 Alt": [
-     1.06,
-     78.1
+     1.07,
+     77.6
     ],
     "1,5 Üst": [
-     1.07,
-     77.7
+     1.09,
+     76.3
     ],
     "ÇŞ 1-2": [
      1.13,
      74.0
     ],
     "Dep 0,5 Üst": [
-     1.15,
-     72.6
+     1.17,
+     71.3
     ],
     "İY 0,5 Üst": [
-     1.17,
-     71.0
+     1.19,
+     69.9
+    ],
+    "3,5 Alt": [
+     1.22,
+     68.2
     ],
     "ÇŞ 1-X": [
      1.21,
      68.7
     ],
-    "3,5 Alt": [
-     1.26,
-     66.2
-    ],
     "İY 1,5 Alt": [
-     1.33,
-     62.7
+     1.29,
+     64.4
     ],
     "Dep 1,5 Alt": [
-     1.35,
-     61.8
-    ],
-    "KG Var": [
-     1.42,
-     58.5
+     1.32,
+     63.1
     ],
     "ÇŞ X-2": [
      1.44,
      57.3
     ],
-    "2,5 Üst": [
-     1.52,
-     54.9
+    "KG Var": [
+     1.47,
+     56.6
     ],
     "Ev 1,5 Alt": [
+     1.53,
+     54.6
+    ],
+    "2,5 Üst": [
      1.57,
      53.1
     ],
-    "Ev 1,5 Üst": [
+    "2,5 Alt": [
      1.78,
      46.9
     ],
-    "2,5 Alt": [
-     1.85,
-     45.1
+    "Ev 1,5 Üst": [
+     1.84,
+     45.4
+    ],
+    "KG Yok": [
+     1.92,
+     43.4
     ],
     "MS 1": [
      1.95,
      42.7
     ],
-    "KG Yok": [
-     2,
-     41.5
-    ],
     "Dep 1,5 Üst": [
-     2.18,
-     38.2
+     2.26,
+     36.9
     ],
     "İY 1,5 Üst": [
-     2.24,
-     37.3
-    ],
-    "3,5 Üst": [
-     2.47,
-     33.8
+     2.33,
+     35.6
     ],
     "MS 2": [
      2.66,
      31.3
     ],
+    "3,5 Üst": [
+     2.62,
+     31.8
+    ],
     "İY 0,5 Alt": [
-     2.87,
-     29.0
+     2.76,
+     30.1
     ],
     "Dep 0,5 Alt": [
-     3.04,
-     27.4
+     2.91,
+     28.7
     ],
     "MS X": [
      3.21,
      26.0
     ],
     "1,5 Alt": [
-     3.73,
-     22.3
+     3.5,
+     23.7
     ],
     "Ev 0,5 Alt": [
-     3.88,
-     21.5
+     3.7,
+     22.4
     ],
     "Ev 2,5 Üst": [
-     3.78,
-     21.9
+     3.99,
+     20.8
     ]
    },
-   "zaman": "2026-12-30T14:50+03:00",
+   "zaman": "2026-12-30T21:40+03:00",
    "iz": {
     "1,5 Üst": [
      [
@@ -20305,6 +21009,11 @@
       "2026-12-30T09:37+03:00",
       1.07,
       77.7
+     ],
+     [
+      "2026-12-30T21:40+03:00",
+      1.09,
+      76.3
      ]
     ]
    },
@@ -20847,7 +21556,7 @@
       "Stephen O'Donnell (sakat)"
      ]
     },
-    "durum": "tahmini",
+    "durum": "açıklandı",
     "dizilis": {
      "h": "4-3-1-2",
      "a": "4-2-3-1"
@@ -20855,32 +21564,32 @@
     "on1": {
      "h": [
       "M. Müller",
+      "C. Cadden",
+      "K. Tobers",
+      "M. Knoester",
       "N. Guinness-Walker",
-      "J. Milne",
-      "G. Molloy",
-      "N. Devlin",
+      "S. Armstrong",
       "A. Palaversa",
       "A. Briedl",
-      "B. Lyons",
       "H. Mahou",
-      "K. Nisbet",
-      "L. Smith"
+      "A. Mouloua",
+      "K. Nisbet"
      ],
      "a": [
       "A. Paulsen",
-      "E. Longelo",
       "J. Girdwood-Reich",
+      "P. McGinn",
       "M. Moormann",
-      "T. Sparrow",
-      "L. Fadinger",
+      "E. Longelo",
       "O. Priestman",
+      "L. Fadinger",
+      "T. Sparrow",
+      "A. Lowry",
       "R. Charles-Cook",
-      "J. Kanga",
-      "T. Maswanhise",
-      "S. Palmer-Houlden"
+      "C. Hendry"
      ]
     },
-    "zaman": "2026-12-30T13:31+03:00",
+    "zaman": "2026-12-30T21:40+03:00",
     "kt": {
      "h": [
       12.0,
@@ -20890,7 +21599,355 @@
       10.9,
       20
      ]
+    },
+    "surpriz": {
+     "h": [
+      "J. Milne",
+      "G. Molloy",
+      "N. Devlin",
+      "B. Lyons",
+      "L. Smith"
+     ],
+     "a": [
+      "J. Kanga",
+      "T. Maswanhise",
+      "S. Palmer-Houlden"
+     ]
     }
+   },
+   "kadro": {
+    "h": {
+     "n": "Aberdeen",
+     "lu": "https://smart-images.iddaa.com/soccer-team-logo/cc0e0dcd-c2cc-4b1e-99ea-fef7a3463077.png",
+     "m": "B.Kerr",
+     "jc": "cc0000",
+     "jnc": "ffffff",
+     "p": [
+      {
+       "spi": "136933",
+       "n": "M.Muller",
+       "p": "Kaleci",
+       "j": 27,
+       "r": false
+      },
+      {
+       "spi": "1428387",
+       "n": "D.Klein",
+       "p": "Kaleci",
+       "j": 30,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "1953462",
+       "n": "G.Molloy",
+       "p": "Savunma",
+       "j": 21,
+       "r": true,
+       "mp": 0,
+       "gs": 1
+      },
+      {
+       "spi": "2610815",
+       "n": "M.Frame",
+       "p": "Savunma",
+       "j": 3,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "156935",
+       "n": "N.Devlin",
+       "p": "Savunma",
+       "j": 2,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "538126",
+       "n": "C.Cadden",
+       "p": "Savunma",
+       "j": 28,
+       "r": false
+      },
+      {
+       "spi": "758592",
+       "n": "M.Knoester",
+       "p": "Savunma",
+       "j": 5,
+       "r": false
+      },
+      {
+       "spi": "1641186",
+       "n": "N.Guinness-Walker",
+       "p": "Savunma",
+       "j": 24,
+       "r": false
+      },
+      {
+       "spi": "1940040",
+       "n": "A.Briedl",
+       "p": "Orta Saha",
+       "j": 10,
+       "r": false
+      },
+      {
+       "spi": "2290481",
+       "n": "J.Milne",
+       "p": "Orta Saha",
+       "j": 22,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "2525983",
+       "n": "F.Marshall",
+       "p": "Orta Saha",
+       "j": 40,
+       "r": true,
+       "mp": 0,
+       "gs": 2
+      },
+      {
+       "spi": "1014839",
+       "n": "K.Tobers",
+       "p": "Orta Saha",
+       "j": 4,
+       "r": false
+      },
+      {
+       "spi": "117083",
+       "n": "S.Armstrong",
+       "p": "Orta Saha",
+       "j": 17,
+       "r": false
+      },
+      {
+       "spi": "1264960",
+       "n": "A.Palaversa",
+       "p": "Orta Saha",
+       "j": 18,
+       "r": false
+      },
+      {
+       "spi": "1400141",
+       "n": "A.Afeez",
+       "p": "Orta Saha",
+       "j": 32,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "2836739",
+       "n": "T.Yogane",
+       "p": "Hücum",
+       "j": 7,
+       "r": true,
+       "mp": 0,
+       "gs": 1
+      },
+      {
+       "spi": "3040837",
+       "n": "A.Mouloua",
+       "p": "Hücum",
+       "j": 9,
+       "r": false
+      },
+      {
+       "spi": "3234038",
+       "n": "A.Fasanya",
+       "p": "Hücum",
+       "j": 53,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "1085078",
+       "n": "H.Mahou",
+       "p": "Hücum",
+       "j": 14,
+       "r": false
+      },
+      {
+       "spi": "865566",
+       "n": "K.Nisbet",
+       "p": "Hücum",
+       "j": 15,
+       "r": false
+      }
+     ]
+    },
+    "a": {
+     "n": "Motherwell",
+     "lu": "https://smart-images.iddaa.com/soccer-team-logo/0faf66b2-5823-4415-84cd-7e86bf043876.png",
+     "m": "A.Johansson",
+     "jc": "ffbb00",
+     "jnc": "ffffff",
+     "p": [
+      {
+       "spi": "1957315",
+       "n": "A.Paulsen",
+       "p": "Kaleci",
+       "j": 1,
+       "r": false
+      },
+      {
+       "spi": "2275121",
+       "n": "E.Longelo",
+       "p": "Savunma",
+       "j": 45,
+       "r": false
+      },
+      {
+       "spi": "2657789",
+       "n": "J.Knight Lebel",
+       "p": "Savunma",
+       "j": 4,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "214506",
+       "n": "P.McGinn",
+       "p": "Savunma",
+       "j": 16,
+       "r": false
+      },
+      {
+       "spi": "326379",
+       "n": "J.McGhee",
+       "p": "Savunma",
+       "j": 6,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "1382313",
+       "n": "M.Moormann",
+       "p": "Savunma",
+       "j": 5,
+       "r": false
+      },
+      {
+       "spi": "1883686",
+       "n": "J.M.Gordwood-Reich",
+       "p": "Savunma",
+       "j": 3,
+       "r": false
+      },
+      {
+       "spi": "1987273",
+       "n": "A.Lowry",
+       "p": "Orta Saha",
+       "j": 11,
+       "r": false
+      },
+      {
+       "spi": "2155528",
+       "n": "T.Sparrow",
+       "p": "Orta Saha",
+       "j": 7,
+       "r": false
+      },
+      {
+       "spi": "2332895",
+       "n": "O.Priestman",
+       "p": "Orta Saha",
+       "j": 12,
+       "r": false
+      },
+      {
+       "spi": "2753009",
+       "n": "M.Booth",
+       "p": "Orta Saha",
+       "j": 27,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "866960",
+       "n": "R.Charles-Cook",
+       "p": "Orta Saha",
+       "j": 17,
+       "r": false
+      },
+      {
+       "spi": "1050231",
+       "n": "D.Levitt",
+       "p": "Orta Saha",
+       "j": 63,
+       "r": true,
+       "mp": 0,
+       "gs": 2
+      },
+      {
+       "spi": "1488646",
+       "n": "L.Fadinger",
+       "p": "Orta Saha",
+       "j": 8,
+       "r": false
+      },
+      {
+       "spi": "2157358",
+       "n": "T.Maswanhise",
+       "p": "Hücum",
+       "j": 18,
+       "r": true,
+       "mp": 0,
+       "gs": 2
+      },
+      {
+       "spi": "2258063",
+       "n": "J.Kanga",
+       "p": "Hücum",
+       "j": 13,
+       "r": true,
+       "mp": 0,
+       "gs": 1
+      },
+      {
+       "spi": "2648219",
+       "n": "S.Palmer Houlden",
+       "p": "Hücum",
+       "j": 47,
+       "r": true,
+       "mp": 0,
+       "gs": 2
+      },
+      {
+       "spi": "2777133",
+       "n": "E.M.Bjrgolfsson",
+       "p": "Hücum",
+       "j": 15,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "1238938",
+       "n": "C.Hendry",
+       "p": "Hücum",
+       "j": 14,
+       "r": false
+      }
+     ]
+    },
+    "pm": true,
+    "pl": false,
+    "seid": "72201802",
+    "src": "Mixed",
+    "ei": 3416316,
+    "sp": 1,
+    "bp": 0
    }
   },
   "3416407": {
@@ -20899,192 +21956,192 @@
    "sp": 1,
    "bas": "2026-12-30T22:30+03:00",
    "oran": {
-    "Ev 2,5 Alt": [
-     1.09,
-     76.4
-    ],
     "1,5 Üst": [
-     1.09,
-     76.3
+     1.06,
+     78.1
+    ],
+    "ÇŞ 1-2": [
+     1.13,
+     74.2
+    ],
+    "Ev 2,5 Alt": [
+     1.12,
+     74.2
+    ],
+    "ÇŞ 1-X": [
+     1.11,
+     74.8
     ],
     "Korner 7,5 Üst": [
      1.08,
-     74.7
-    ],
-    "ÇŞ 1-2": [
-     1.14,
-     73.6
-    ],
-    "ÇŞ 1-X": [
-     1.13,
-     74.0
+     74.9
     ],
     "İY 0,5 Üst": [
-     1.19,
-     70.0
-    ],
-    "3,5 Alt": [
-     1.22,
-     68.2
-    ],
-    "Dep 1,5 Alt": [
-     1.23,
-     67.5
+     1.17,
+     71.4
     ],
     "Dep 0,5 Üst": [
-     1.23,
-     68.0
-    ],
-    "Korner 11,5 Alt": [
-     1.22,
-     66.3
+     1.21,
+     68.9
     ],
     "İY Korner 3,5 Üst": [
-     1.21,
-     66.8
+     1.2,
+     67.2
     ],
-    "İY 1,5 Alt": [
-     1.29,
-     64.3
+    "Dep 1,5 Alt": [
+     1.25,
+     66.5
+    ],
+    "3,5 Alt": [
+     1.27,
+     65.8
     ],
     "Korner 8,5 Üst": [
-     1.25,
-     64.8
+     1.24,
+     65.2
+    ],
+    "Korner 11,5 Alt": [
+     1.23,
+     65.9
     ],
     "İY Korner 5,5 Alt": [
      1.27,
-     63.8
+     63.6
     ],
-    "Korner 10,5 Alt": [
-     1.43,
-     56.5
-    ],
-    "Dep Korner 4,5 Alt": [
-     1.41,
-     57.5
+    "İY 1,5 Alt": [
+     1.34,
+     62.3
     ],
     "KG Var": [
-     1.49,
-     55.9
+     1.45,
+     57.5
     ],
-    "Korner 9,5 Üst": [
-     1.5,
-     54.0
+    "Dep Korner 3,5 Üst": [
+     1.4,
+     57.8
+    ],
+    "Korner 10,5 Alt": [
+     1.44,
+     56.1
     ],
     "2,5 Üst": [
-     1.58,
-     52.7
+     1.51,
+     55.2
+    ],
+    "Korner 9,5 Üst": [
+     1.48,
+     54.6
     ],
     "ÇŞ X-2": [
-     1.57,
-     52.4
+     1.61,
+     51.1
     ],
-    "Ev 1,5 Alt": [
-     1.63,
-     51.2
+    "Ev 1,5 Üst": [
+     1.61,
+     51.7
     ],
     "İY Korner 4,5 Üst": [
-     1.59,
-     50.9
+     1.58,
+     51.1
+    ],
+    "Ev Korner 5,5 Üst": [
+     1.57,
+     51.5
+    ],
+    "Ev 1,5 Alt": [
+     1.72,
+     48.3
+    ],
+    "MS 1": [
+     1.7,
+     48.9
     ],
     "Ev Korner 5,5 Alt": [
-     1.65,
-     49.1
+     1.67,
+     48.5
     ],
     "İY Korner 4,5 Alt": [
      1.65,
-     49.1
-    ],
-    "Ev 1,5 Üst": [
-     1.71,
-     48.8
-    ],
-    "Ev Korner 5,5 Üst": [
-     1.59,
-     50.9
-    ],
-    "2,5 Alt": [
-     1.76,
-     47.3
-    ],
-    "MS 1": [
-     1.75,
-     47.6
+     48.9
     ],
     "Korner 9,5 Alt": [
-     1.76,
-     46.0
+     1.78,
+     45.4
     ],
-    "KG Yok": [
-     1.89,
-     44.1
+    "2,5 Alt": [
+     1.86,
+     44.8
     ],
     "Korner 10,5 Üst": [
-     1.86,
-     43.5
+     1.84,
+     43.9
     ],
-    "Dep Korner 4,5 Üst": [
-     1.91,
+    "KG Yok": [
+     1.96,
      42.5
     ],
-    "İY 1,5 Üst": [
-     2.32,
-     35.7
+    "Dep Korner 3,5 Alt": [
+     1.92,
+     42.2
     ],
-    "Korner 8,5 Alt": [
-     2.3,
-     35.2
+    "İY 1,5 Üst": [
+     2.21,
+     37.7
     ],
     "İY Korner 5,5 Üst": [
-     2.24,
-     36.2
-    ],
-    "İY Korner 3,5 Alt": [
-     2.44,
-     33.2
-    ],
-    "Dep 0,5 Alt": [
-     2.61,
-     32.0
-    ],
-    "Dep 1,5 Üst": [
-     2.56,
-     32.5
-    ],
-    "Korner 11,5 Üst": [
-     2.4,
-     33.7
+     2.22,
+     36.4
     ],
     "3,5 Üst": [
-     2.62,
-     31.8
+     2.44,
+     34.2
+    ],
+    "Korner 8,5 Alt": [
+     2.32,
+     34.8
+    ],
+    "Dep 1,5 Üst": [
+     2.48,
+     33.5
+    ],
+    "Korner 11,5 Üst": [
+     2.38,
+     34.1
+    ],
+    "İY Korner 3,5 Alt": [
+     2.46,
+     32.8
+    ],
+    "Dep 0,5 Alt": [
+     2.68,
+     31.1
     ],
     "İY 0,5 Alt": [
-     2.78,
-     30.0
+     2.92,
+     28.6
     ],
     "MS 2": [
-     3.2,
-     26.0
-    ],
-    "MS X": [
-     3.16,
-     26.4
+     3.3,
+     25.2
     ],
     "Korner 7,5 Alt": [
-     3.19,
-     25.3
+     3.23,
+     25.1
+    ],
+    "MS X": [
+     3.22,
+     25.8
     ],
     "Ev 2,5 Üst": [
-     3.52,
-     23.6
+     3.22,
+     25.8
     ],
     "1,5 Alt": [
-     3.5,
-     23.7
+     3.79,
+     21.9
     ]
    },
-   "zaman": "2026-12-30T14:50+03:00",
+   "zaman": "2026-12-30T21:40+03:00",
    "iz": {
     "Korner 13,5 Alt": []
    },
@@ -21623,7 +22680,7 @@
       "Nicolò Savona (sakat)"
      ]
     },
-    "durum": "tahmini",
+    "durum": "açıklandı",
     "dizilis": {
      "h": "4-2-3-1",
      "a": "3-4-2-1"
@@ -21631,32 +22688,32 @@
     "on1": {
      "h": [
       "L. Horníček",
-      "L. Hall",
-      "D. Burn",
-      "M. Thiaw",
-      "A. Dedić",
       "L. Miley",
+      "M. Thiaw",
+      "D. Burn",
+      "L. Hall",
       "N. González",
-      "H. Barnes",
       "J. Ramsey",
       "J. Murphy",
-      "W. Osula"
+      "J. Willock",
+      "H. Barnes",
+      "M. Fernández-Pardo"
      ],
      "a": [
       "M. Sels",
-      "N. Williams",
-      "Murillo",
       "N. Milenković",
-      "O. Aina",
-      "M. Gibbs-White",
-      "R. Yates",
+      "Jair",
+      "Murillo",
+      "N. Williams",
+      "J. McAtee",
       "I. Sangaré",
+      "L. Netz",
       "D. Ndoye",
-      "L. Delap",
-      "I. Jesus"
+      "M. Gibbs-White",
+      "L. Delap"
      ]
     },
-    "zaman": "2026-12-30T13:31+03:00",
+    "zaman": "2026-12-30T21:40+03:00",
     "kt": {
      "h": [
       9.7,
@@ -21665,6 +22722,17 @@
      "a": [
       8.4,
       17
+     ]
+    },
+    "surpriz": {
+     "h": [
+      "A. Dedić",
+      "W. Osula"
+     ],
+     "a": [
+      "O. Aina",
+      "R. Yates",
+      "I. Jesus"
      ]
     }
    },
@@ -21988,6 +23056,431 @@
       1
      ]
     ]
+   },
+   "kadro": {
+    "h": {
+     "n": "Newcastle United",
+     "lu": "https://smart-images.iddaa.com/soccer-team-logo/f9512023-8a12-4dee-b0b2-52157a5b62a7.png",
+     "m": "M.Jaissle",
+     "f": "4-2-3-1",
+     "jc": "ffffff",
+     "jnc": "ffffff",
+     "p": [
+      {
+       "spi": "1503743",
+       "n": "L.Horníček",
+       "p": "Kaleci",
+       "lp": "Kaleci",
+       "j": 21,
+       "r": false,
+       "o": 1
+      },
+      {
+       "spi": "162653",
+       "n": "N.Pope",
+       "p": "Kaleci",
+       "j": 1,
+       "r": true
+      },
+      {
+       "spi": "2599607",
+       "n": "E.Jaouen",
+       "p": "Kaleci",
+       "j": 24,
+       "i": true,
+       "s": false,
+       "m": true
+      },
+      {
+       "spi": "1576076",
+       "n": "M.Thiaw",
+       "p": "Savunma",
+       "lp": "Stoper",
+       "j": 12,
+       "r": false,
+       "o": 3
+      },
+      {
+       "spi": "99090",
+       "n": "D.Burn",
+       "p": "Savunma",
+       "lp": "Stoper",
+       "j": 33,
+       "r": false,
+       "o": 4
+      },
+      {
+       "spi": "2249331",
+       "n": "L.Hall",
+       "p": "Savunma",
+       "lp": "Sol Bek",
+       "j": 3,
+       "r": false,
+       "o": 5
+      },
+      {
+       "spi": "1572688",
+       "n": "A.Dedić",
+       "p": "Savunma",
+       "j": 37,
+       "r": true,
+       "mp": 13,
+       "gs": 0
+      },
+      {
+       "spi": "1059315",
+       "n": "S.Botman",
+       "p": "Savunma",
+       "j": 4,
+       "r": true,
+       "mp": 10,
+       "gs": 1
+      },
+      {
+       "spi": "101882",
+       "n": "F.Schär",
+       "p": "Savunma",
+       "j": 5,
+       "r": true,
+       "mp": 6,
+       "gs": 0
+      },
+      {
+       "spi": "1643746",
+       "n": "V.Livramento",
+       "p": "Savunma",
+       "j": 2,
+       "i": true,
+       "s": false,
+       "m": true,
+       "mp": 6,
+       "gs": 0
+      },
+      {
+       "spi": "2558327",
+       "n": "L.Miley",
+       "p": "Orta Saha",
+       "lp": "Sağ Bek",
+       "j": 67,
+       "r": false,
+       "o": 2
+      },
+      {
+       "spi": "1600852",
+       "n": "N.González",
+       "p": "Orta Saha",
+       "lp": "Merkez Orta Saha",
+       "j": 6,
+       "r": false,
+       "o": 6
+      },
+      {
+       "spi": "1705555",
+       "n": "J.Ramsey",
+       "p": "Orta Saha",
+       "lp": "Merkez Orta Saha",
+       "j": 41,
+       "r": false,
+       "o": 7
+      },
+      {
+       "spi": "372336",
+       "n": "J.Murphy",
+       "p": "Orta Saha",
+       "lp": "Sağ Kanat",
+       "j": 23,
+       "r": false,
+       "o": 8
+      },
+      {
+       "spi": "2901125",
+       "n": "A.Bamba",
+       "p": "Orta Saha",
+       "j": 8,
+       "r": true,
+       "mp": 7,
+       "gs": 0
+      },
+      {
+       "spi": "937002",
+       "n": "J.Willock",
+       "p": "Orta Saha",
+       "j": 28,
+       "r": true,
+       "mp": 16,
+       "gs": 2
+      },
+      {
+       "spi": "560128",
+       "n": "Joelinton",
+       "p": "Hücum",
+       "lp": "Merkez Orta Saha",
+       "j": 7,
+       "r": false,
+       "o": 9
+      },
+      {
+       "spi": "1055187",
+       "n": "H.Barnes",
+       "p": "Hücum",
+       "lp": "Sol Kanat",
+       "j": 11,
+       "r": false,
+       "o": 10
+      },
+      {
+       "spi": "2565249",
+       "n": "M.Fernandez",
+       "p": "Hücum",
+       "lp": "Santrafor",
+       "j": 20,
+       "r": false,
+       "o": 11
+      },
+      {
+       "spi": "2749789",
+       "n": "B.Touré",
+       "p": "Hücum",
+       "j": 17,
+       "r": true,
+       "mp": 7,
+       "gs": 1
+      },
+      {
+       "spi": "2161264",
+       "n": "W.Osula",
+       "p": "Hücum",
+       "j": 10,
+       "r": true,
+       "mp": 12,
+       "gs": 1
+      },
+      {
+       "spi": "1718666",
+       "n": "A.Elanga",
+       "p": "Hücum",
+       "j": 19,
+       "r": true,
+       "mp": 12,
+       "gs": 2
+      }
+     ]
+    },
+    "a": {
+     "n": "Nottingham Forest",
+     "lu": "https://smart-images.iddaa.com/soccer-team-logo/b9a3570f-8c8d-4566-b54e-9cbab25319e9.png",
+     "m": "O.Glasner",
+     "f": "3-4-2-1",
+     "jc": "41c5ff",
+     "jnc": "473f3f",
+     "p": [
+      {
+       "spi": "78152",
+       "n": "M.Sels",
+       "p": "Kaleci",
+       "lp": "Kaleci",
+       "j": 26,
+       "r": false,
+       "o": 1
+      },
+      {
+       "spi": "992007",
+       "n": "J.Victor",
+       "p": "Kaleci",
+       "j": 12,
+       "r": true
+      },
+      {
+       "spi": "2407025",
+       "n": "J.Paula",
+       "p": "Savunma",
+       "lp": "Stoper",
+       "j": 23,
+       "r": false,
+       "o": 2
+      },
+      {
+       "spi": "2361593",
+       "n": "Murillo",
+       "p": "Savunma",
+       "lp": "Stoper",
+       "j": 5,
+       "r": false,
+       "o": 3
+      },
+      {
+       "spi": "2298655",
+       "n": "O.Diomande",
+       "p": "Savunma",
+       "lp": "Stoper",
+       "j": 2,
+       "r": false,
+       "o": 4
+      },
+      {
+       "spi": "1108227",
+       "n": "D.Muñoz",
+       "p": "Savunma",
+       "lp": "Sağ Kanat",
+       "j": 27,
+       "r": false,
+       "o": 5
+      },
+      {
+       "spi": "1718626",
+       "n": "L.Netz",
+       "p": "Savunma",
+       "lp": "Sol Kanat",
+       "j": 25,
+       "r": false,
+       "o": 8
+      },
+      {
+       "spi": "1298482",
+       "n": "N.Williams",
+       "p": "Savunma",
+       "j": 3,
+       "r": true,
+       "mp": 17,
+       "gs": 1
+      },
+      {
+       "spi": "976055",
+       "n": "N.Milenković",
+       "p": "Savunma",
+       "j": 31,
+       "r": true,
+       "mp": 10,
+       "gs": 0
+      },
+      {
+       "spi": "284421",
+       "n": "O.Aina",
+       "p": "Savunma",
+       "j": 34,
+       "r": true,
+       "mp": 7,
+       "gs": 0
+      },
+      {
+       "spi": "1984655",
+       "n": "N.Savona",
+       "p": "Savunma",
+       "j": 37,
+       "i": true,
+       "s": false,
+       "m": true
+      },
+      {
+       "spi": "1017603",
+       "n": "I.Sangaré",
+       "p": "Orta Saha",
+       "lp": "Merkez Orta Saha",
+       "j": 6,
+       "r": false,
+       "o": 6
+      },
+      {
+       "spi": "355504",
+       "n": "X.Schlager",
+       "p": "Orta Saha",
+       "lp": "Merkez Orta Saha",
+       "j": 21,
+       "r": false,
+       "o": 7
+      },
+      {
+       "spi": "1089760",
+       "n": "M.Gibbs-White",
+       "p": "Orta Saha",
+       "lp": "Santrafor",
+       "j": 10,
+       "r": false,
+       "o": 10
+      },
+      {
+       "spi": "2221700",
+       "n": "J.McAtee",
+       "p": "Orta Saha",
+       "j": 24,
+       "r": true,
+       "mp": 13,
+       "gs": 0
+      },
+      {
+       "spi": "1014789",
+       "n": "R.Yates",
+       "p": "Orta Saha",
+       "j": 22,
+       "r": true,
+       "mp": 8,
+       "gs": 1
+      },
+      {
+       "spi": "1556269",
+       "n": "D.Ndoye",
+       "p": "Hücum",
+       "lp": "Santrafor",
+       "j": 14,
+       "r": false,
+       "o": 9
+      },
+      {
+       "spi": "1886706",
+       "n": "L.Delap",
+       "p": "Hücum",
+       "lp": "Santrafor",
+       "j": 19,
+       "r": false,
+       "o": 11
+      },
+      {
+       "spi": "1744189",
+       "n": "I.Jesus",
+       "p": "Hücum",
+       "j": 11,
+       "r": true,
+       "mp": 12,
+       "gs": 2
+      },
+      {
+       "spi": "1600884",
+       "n": "A.Kalimuendo",
+       "p": "Hücum",
+       "j": 15,
+       "r": true,
+       "mp": 5,
+       "gs": 0
+      },
+      {
+       "spi": "1089772",
+       "n": "C.Hudson Odoi",
+       "p": "Hücum",
+       "j": 7,
+       "r": true,
+       "mp": 7,
+       "gs": 0
+      },
+      {
+       "spi": "50480",
+       "n": "C.Wood",
+       "p": "Hücum",
+       "j": 9,
+       "i": true,
+       "s": false,
+       "m": true,
+       "mp": 13,
+       "gs": 0
+      }
+     ]
+    },
+    "pm": true,
+    "pl": false,
+    "seid": "72221552",
+    "src": "Mixed",
+    "ei": 3416407,
+    "sp": 1,
+    "bp": 0
    }
   },
   "3416412": {
@@ -21997,197 +23490,202 @@
    "bas": "2026-12-30T22:30+03:00",
    "oran": {
     "1,5 Üst": [
-     1.09,
-     76.5
+     1.07,
+     77.6
     ],
     "Dep 2,5 Alt": [
-     1.08,
-     76.8
+     1.1,
+     75.9
     ],
     "ÇŞ 1-2": [
      1.14,
-     73.6
+     73.3
     ],
     "ÇŞ X-2": [
-     1.15,
-     72.9
+     1.14,
+     73.2
     ],
     "Korner 7,5 Üst": [
      1.11,
-     72.5
+     72.9
     ],
     "İY 0,5 Üst": [
-     1.18,
-     70.4
+     1.17,
+     71.0
     ],
     "Ev 0,5 Üst": [
-     1.21,
-     69.0
+     1.19,
+     69.9
     ],
     "Korner 11,5 Alt": [
-     1.17,
-     68.9
+     1.18,
+     68.4
     ],
     "3,5 Alt": [
-     1.23,
-     67.8
+     1.25,
+     66.6
     ],
     "Ev 1,5 Alt": [
-     1.26,
-     66.1
+     1.28,
+     65.2
     ],
     "İY Korner 3,5 Üst": [
-     1.24,
-     65.2
+     1.23,
+     65.6
     ],
     "İY Korner 5,5 Alt": [
      1.23,
-     65.7
+     65.4
     ],
     "İY 1,5 Alt": [
-     1.3,
-     64.0
+     1.32,
+     63.0
     ],
     "Korner 8,5 Üst": [
-     1.3,
-     62.2
+     1.29,
+     62.8
     ],
     "Korner 10,5 Alt": [
-     1.36,
-     59.4
-    ],
-    "Ev Korner 3,5 Üst": [
-     1.41,
-     57.4
+     1.38,
+     58.7
     ],
     "KG Var": [
-     1.47,
-     56.5
+     1.44,
+     57.8
+    ],
+    "Ev Korner 3,5 Üst": [
+     1.42,
+     56.8
     ],
     "2,5 Üst": [
-     1.57,
-     53.1
+     1.53,
+     54.5
     ],
     "ÇŞ 1-X": [
      1.53,
-     53.5
-    ],
-    "Dep Korner 5,5 Alt": [
-     1.55,
-     52.2
-    ],
-    "Dep 1,5 Alt": [
-     1.61,
-     51.7
+     53.6
     ],
     "Korner 9,5 Üst": [
-     1.58,
-     51.1
+     1.56,
+     51.9
+    ],
+    "Dep 1,5 Alt": [
+     1.65,
+     50.5
     ],
     "İY Korner 4,5 Alt": [
-     1.59,
-     50.9
+     1.6,
+     50.6
     ],
-    "İY Korner 4,5 Üst": [
-     1.65,
-     49.1
+    "Dep Korner 5,5 Alt": [
+     1.59,
+     50.8
     ],
     "Dep 1,5 Üst": [
-     1.72,
-     48.3
+     1.68,
+     49.5
+    ],
+    "İY Korner 4,5 Üst": [
+     1.64,
+     49.4
     ],
     "Korner 9,5 Alt": [
-     1.65,
-     48.9
+     1.68,
+     48.1
     ],
     "MS 2": [
      1.79,
-     46.5
+     46.4
     ],
     "2,5 Alt": [
-     1.78,
-     46.9
+     1.83,
+     45.5
     ],
     "KG Yok": [
-     1.91,
-     43.5
+     1.97,
+     42.2
     ],
     "Korner 10,5 Üst": [
-     1.99,
-     40.6
+     1.96,
+     41.3
     ],
     "Dep Korner 5,5 Üst": [
-     1.69,
-     47.8
-    ],
-    "Korner 8,5 Alt": [
-     2.14,
-     37.8
+     1.64,
+     49.2
     ],
     "İY 1,5 Üst": [
-     2.31,
-     36.0
+     2.25,
+     37.0
     ],
-    "İY Korner 5,5 Üst": [
-     2.36,
-     34.3
-    ],
-    "İY Korner 3,5 Alt": [
-     2.32,
-     34.8
-    ],
-    "Ev Korner 3,5 Alt": [
-     1.9,
-     42.6
+    "Korner 8,5 Alt": [
+     2.18,
+     37.2
     ],
     "Ev 1,5 Üst": [
-     2.46,
-     33.9
+     2.4,
+     34.8
+    ],
+    "İY Korner 3,5 Alt": [
+     2.35,
+     34.4
+    ],
+    "İY Korner 5,5 Üst": [
+     2.33,
+     34.6
+    ],
+    "Ev Korner 3,5 Alt": [
+     1.87,
+     43.2
     ],
     "3,5 Üst": [
-     2.59,
-     32.2
-    ],
-    "Ev 0,5 Alt": [
-     2.69,
-     31.0
+     2.49,
+     33.4
     ],
     "Korner 11,5 Üst": [
-     2.59,
-     31.1
+     2.55,
+     31.6
+    ],
+    "Ev 0,5 Alt": [
+     2.76,
+     30.1
     ],
     "İY 0,5 Alt": [
-     2.8,
-     29.6
-    ],
-    "MS 1": [
-     3.07,
-     27.1
+     2.87,
+     29.0
     ],
     "MS X": [
-     3.16,
-     26.4
+     3.11,
+     26.7
+    ],
+    "MS 1": [
+     3.1,
+     26.8
     ],
     "Korner 7,5 Alt": [
-     2.93,
-     27.5
+     2.99,
+     27.1
     ],
     "Dep 2,5 Üst": [
-     3.58,
-     23.2
+     3.46,
+     24.1
     ],
     "1,5 Alt": [
-     3.54,
-     23.5
+     3.7,
+     22.4
     ]
    },
-   "zaman": "2026-12-30T14:50+03:00",
+   "zaman": "2026-12-30T21:40+03:00",
    "iz": {
     "Korner 10,5 Üst": [
      [
       "2026-12-30T05:37+03:00",
       1.99,
       40.6
+     ],
+     [
+      "2026-12-30T21:40+03:00",
+      1.96,
+      41.3
      ]
     ],
     "Korner 6,5 Üst": []
@@ -22728,7 +24226,7 @@
       "Julián Araujo (sakat)"
      ]
     },
-    "durum": "tahmini",
+    "durum": "açıklandı",
     "dizilis": {
      "h": "3-4-2-1",
      "a": "4-2-3-1"
@@ -22736,32 +24234,32 @@
     "on1": {
      "h": [
       "D. Henderson",
-      "J. Canvot",
-      "A. Disasi",
       "C. Richards",
-      "Y. Pino",
-      "J. Lerma",
-      "D. Kamada",
+      "A. Disasi",
+      "J. Canvot",
+      "A. Khalaili",
       "A. Wharton",
-      "D. McNeil",
-      "E. Nketiah",
-      "A. Khalaili"
+      "D. Kamada",
+      "T. Mitchell",
+      "D. Osorio",
+      "Y. Pino",
+      "J. Larsen"
      ],
      "a": [
       "Đ. Petrović",
-      "J. Soler",
-      "A. Silva",
+      "L. Cook",
       "J. Hill",
-      "A. Smith",
+      "A. Silva",
+      "J. Soler",
       "T. Adams",
-      "A. Scott",
-      "M. Tavernier",
-      "J. Kluivert",
+      "R. Christie",
       "Rayan",
+      "J. Kroupi",
+      "J. Kluivert",
       "Evanilson"
      ]
     },
-    "zaman": "2026-12-30T13:31+03:00",
+    "zaman": "2026-12-30T21:40+03:00",
     "kt": {
      "h": [
       10.4,
@@ -22770,6 +24268,18 @@
      "a": [
       9.5,
       17
+     ]
+    },
+    "surpriz": {
+     "h": [
+      "J. Lerma",
+      "D. McNeil",
+      "E. Nketiah"
+     ],
+     "a": [
+      "A. Smith",
+      "A. Scott",
+      "M. Tavernier"
      ]
     }
    },
@@ -23093,6 +24603,508 @@
       4
      ]
     ]
+   },
+   "kadro": {
+    "h": {
+     "n": "Crystal Palace",
+     "lu": "https://smart-images.iddaa.com/soccer-team-logo/c2b97819-f136-47ca-932f-f5901ea4f71c.png",
+     "m": "T.Frank",
+     "f": "3-4-2-1",
+     "jc": "e0dede",
+     "jnc": "fcfcfc",
+     "p": [
+      {
+       "spi": "353202",
+       "n": "D.Henderson",
+       "p": "Kaleci",
+       "lp": "Kaleci",
+       "j": 1,
+       "r": false,
+       "o": 1
+      },
+      {
+       "spi": "249859",
+       "n": "W.Benítez",
+       "p": "Kaleci",
+       "j": 44,
+       "r": true,
+       "mp": 5,
+       "gs": 0
+      },
+      {
+       "spi": "1512315",
+       "n": "C.Richards",
+       "p": "Savunma",
+       "lp": "Stoper",
+       "j": 26,
+       "r": false,
+       "o": 2
+      },
+      {
+       "spi": "940716",
+       "n": "A.Disasi",
+       "p": "Savunma",
+       "lp": "Stoper",
+       "j": 5,
+       "r": false,
+       "o": 3
+      },
+      {
+       "spi": "2839263",
+       "n": "J.Canvot",
+       "p": "Savunma",
+       "lp": "Stoper",
+       "j": 6,
+       "r": false,
+       "o": 4
+      },
+      {
+       "spi": "2993441",
+       "n": "D.Benamar",
+       "p": "Savunma",
+       "j": 54,
+       "r": true
+      },
+      {
+       "spi": "1984029",
+       "n": "T.Mitchell",
+       "p": "Savunma",
+       "j": 3,
+       "r": true,
+       "mp": 14,
+       "gs": 2
+      },
+      {
+       "spi": "1057441",
+       "n": "Ó.Mingueza",
+       "p": "Savunma",
+       "j": 30,
+       "r": true,
+       "mp": 8,
+       "gs": 0
+      },
+      {
+       "spi": "754594",
+       "n": "B.Chilwell",
+       "p": "Savunma",
+       "j": 33,
+       "i": true,
+       "s": false,
+       "m": true,
+       "mp": 6,
+       "gs": 1
+      },
+      {
+       "spi": "772819",
+       "n": "T.Tomiyasu",
+       "p": "Savunma",
+       "j": 17,
+       "i": true,
+       "s": false,
+       "m": true,
+       "mp": 4,
+       "gs": 0
+      },
+      {
+       "spi": "2070773",
+       "n": "C.Riad",
+       "p": "Savunma",
+       "j": 4,
+       "i": true,
+       "s": false,
+       "m": true,
+       "mp": 1,
+       "gs": 0
+      },
+      {
+       "spi": "2836935",
+       "n": "H.Ahanor",
+       "p": "Savunma",
+       "j": 21,
+       "i": true,
+       "s": false,
+       "m": true,
+       "mp": 3,
+       "gs": 0
+      },
+      {
+       "spi": "2284355",
+       "n": "A.Wharton",
+       "p": "Orta Saha",
+       "lp": "Merkez Orta Saha",
+       "j": 20,
+       "r": false,
+       "o": 6
+      },
+      {
+       "spi": "827253",
+       "n": "D.Kamada",
+       "p": "Orta Saha",
+       "lp": "Merkez Orta Saha",
+       "j": 18,
+       "r": false,
+       "o": 7
+      },
+      {
+       "spi": "355796",
+       "n": "J.Lerma",
+       "p": "Orta Saha",
+       "j": 8,
+       "r": true,
+       "mp": 13,
+       "gs": 1
+      },
+      {
+       "spi": "193554",
+       "n": "W.Hughes",
+       "p": "Orta Saha",
+       "j": 19,
+       "r": true,
+       "mp": 5,
+       "gs": 0
+      },
+      {
+       "spi": "1059323",
+       "n": "Q.Timber",
+       "p": "Orta Saha",
+       "j": 23,
+       "i": true,
+       "s": false,
+       "m": true,
+       "mp": 10,
+       "gs": 0
+      },
+      {
+       "spi": "1322160",
+       "n": "C.Doucouré",
+       "p": "Orta Saha",
+       "j": 28,
+       "i": true,
+       "s": false,
+       "m": true
+      },
+      {
+       "spi": "2275035",
+       "n": "A.Khalaili",
+       "p": "Hücum",
+       "lp": "Sağ Kanat",
+       "j": 25,
+       "r": false,
+       "o": 5
+      },
+      {
+       "spi": "1484502",
+       "n": "D.McNeil",
+       "p": "Hücum",
+       "lp": "Sol Kanat",
+       "j": 11,
+       "r": false,
+       "o": 8
+      },
+      {
+       "spi": "2305431",
+       "n": "D.Osorio",
+       "p": "Hücum",
+       "lp": "Santrafor",
+       "j": 24,
+       "r": false,
+       "o": 9
+      },
+      {
+       "spi": "1634220",
+       "n": "Y.Pino",
+       "p": "Hücum",
+       "lp": "Santrafor",
+       "j": 10,
+       "r": false,
+       "o": 10
+      },
+      {
+       "spi": "1065792",
+       "n": "J.Larsen",
+       "p": "Hücum",
+       "lp": "Santrafor",
+       "j": 22,
+       "r": false,
+       "o": 11
+      },
+      {
+       "spi": "2704398",
+       "n": "Z.Gozo",
+       "p": "Hücum",
+       "j": 12,
+       "r": true,
+       "mp": 4,
+       "gs": 0
+      },
+      {
+       "spi": "1428491",
+       "n": "E.Guessand",
+       "p": "Hücum",
+       "j": 29,
+       "r": true,
+       "mp": 6,
+       "gs": 0
+      },
+      {
+       "spi": "937000",
+       "n": "E.Nketiah",
+       "p": "Hücum",
+       "j": 9,
+       "r": true,
+       "mp": 13,
+       "gs": 1
+      },
+      {
+       "spi": "1011939",
+       "n": "I.Sarr",
+       "p": "Hücum",
+       "j": 7,
+       "i": true,
+       "s": false,
+       "m": true,
+       "mp": 2,
+       "gs": 0
+      },
+      {
+       "spi": "1027583",
+       "n": "J.P.Mateta",
+       "p": "Hücum",
+       "j": 14,
+       "i": true,
+       "s": false,
+       "m": true,
+       "mp": 8,
+       "gs": 5
+      }
+     ]
+    },
+    "a": {
+     "n": "Bournemouth",
+     "lu": "https://smart-images.iddaa.com/soccer-team-logo/86530569-7423-41fd-a470-6557fb86fbd9.png",
+     "m": "M.Rose",
+     "f": "4-2-3-1",
+     "jc": "ff0000",
+     "jnc": "fcfcfc",
+     "p": [
+      {
+       "spi": "1060571",
+       "n": "P.Djordje",
+       "p": "Kaleci",
+       "lp": "Kaleci",
+       "j": 1,
+       "r": false,
+       "o": 1
+      },
+      {
+       "spi": "1010329",
+       "n": "M.Di Gregorio",
+       "p": "Kaleci",
+       "j": 20,
+       "r": true
+      },
+      {
+       "spi": "1653565",
+       "n": "J.Hill",
+       "p": "Savunma",
+       "lp": "Stoper",
+       "j": 5,
+       "r": false,
+       "o": 3
+      },
+      {
+       "spi": "1987393",
+       "n": "A.Silva",
+       "p": "Savunma",
+       "lp": "Stoper",
+       "j": 14,
+       "r": false,
+       "o": 4
+      },
+      {
+       "spi": "2336441",
+       "n": "J.Soler",
+       "p": "Savunma",
+       "lp": "Sol Bek",
+       "j": 6,
+       "r": false,
+       "o": 5
+      },
+      {
+       "spi": "44566",
+       "n": "A.Smith",
+       "p": "Savunma",
+       "j": 15,
+       "r": true,
+       "mp": 17,
+       "gs": 0
+      },
+      {
+       "spi": "2611279",
+       "n": "V.Milosavljević",
+       "p": "Savunma",
+       "j": 44,
+       "r": true
+      },
+      {
+       "spi": "1632510",
+       "n": "B.Diakité",
+       "p": "Savunma",
+       "j": 18,
+       "r": true,
+       "mp": 7,
+       "gs": 0
+      },
+      {
+       "spi": "1951496",
+       "n": "A.Truffert",
+       "p": "Savunma",
+       "j": 3,
+       "i": false,
+       "s": true,
+       "m": true,
+       "mp": 17,
+       "gs": 0
+      },
+      {
+       "spi": "2044819",
+       "n": "J.Sánchez",
+       "p": "Savunma",
+       "j": 24,
+       "i": true,
+       "s": false,
+       "m": true,
+       "mp": 1,
+       "gs": 0
+      },
+      {
+       "spi": "548188",
+       "n": "L.Cook",
+       "p": "Orta Saha",
+       "lp": "Sağ Bek",
+       "j": 4,
+       "r": false,
+       "o": 2
+      },
+      {
+       "spi": "809778",
+       "n": "T.Adams",
+       "p": "Orta Saha",
+       "lp": "Merkez Orta Saha",
+       "j": 12,
+       "r": false,
+       "o": 6
+      },
+      {
+       "spi": "322391",
+       "n": "R.Christie",
+       "p": "Orta Saha",
+       "lp": "Merkez Orta Saha",
+       "j": 10,
+       "r": false,
+       "o": 7
+      },
+      {
+       "spi": "934234",
+       "n": "J.Kluivert",
+       "p": "Orta Saha",
+       "lp": "Sol Kanat",
+       "j": 19,
+       "r": false,
+       "o": 10
+      },
+      {
+       "spi": "2131960",
+       "n": "A.Scott",
+       "p": "Orta Saha",
+       "j": 8,
+       "r": true,
+       "mp": 12,
+       "gs": 1
+      },
+      {
+       "spi": "2574035",
+       "n": "A.Tóth",
+       "p": "Orta Saha",
+       "j": 27,
+       "i": true,
+       "s": false,
+       "m": true,
+       "mp": 2,
+       "gs": 0
+      },
+      {
+       "spi": "2284493",
+       "n": "R.V.Simplício Rocha",
+       "p": "Hücum",
+       "lp": "Sağ Kanat",
+       "j": 37,
+       "r": false,
+       "o": 8
+      },
+      {
+       "spi": "2592883",
+       "n": "E.Kroupi Jr",
+       "p": "Hücum",
+       "lp": "Merkez Orta Saha",
+       "j": 22,
+       "r": false,
+       "o": 9
+      },
+      {
+       "spi": "1436414",
+       "n": "Evanilson",
+       "p": "Hücum",
+       "lp": "Santrafor",
+       "j": 9,
+       "r": false,
+       "o": 11
+      },
+      {
+       "spi": "2266525",
+       "n": "Á.Rodríguez",
+       "p": "Hücum",
+       "j": 30,
+       "r": true,
+       "mp": 9,
+       "gs": 0
+      },
+      {
+       "spi": "2155654",
+       "n": "D.Jebbison",
+       "p": "Hücum",
+       "j": 29,
+       "r": true,
+       "mp": 3,
+       "gs": 0
+      },
+      {
+       "spi": "1056631",
+       "n": "D.Brooks",
+       "p": "Hücum",
+       "j": 7,
+       "r": true,
+       "mp": 10,
+       "gs": 0
+      },
+      {
+       "spi": "944820",
+       "n": "M.Tavernier",
+       "p": "Hücum",
+       "j": 16,
+       "r": true,
+       "mp": 17,
+       "gs": 6
+      }
+     ]
+    },
+    "pm": false,
+    "pl": false,
+    "seid": "72221540",
+    "src": "Mixed",
+    "ei": 3416412,
+    "sp": 1,
+    "bp": 0
    }
   },
   "3416408": {
@@ -23103,198 +25115,198 @@
    "oran": {
     "İY 2,5 Alt": [
      1.06,
-     78.3
+     78.1
     ],
     "İY 0,5 Üst": [
      1.07,
-     77.7
+     77.8
     ],
     "ÇŞ 1-2": [
      1.11,
-     75.6
+     75.1
+    ],
+    "Ev 2,5 Alt": [
+     1.14,
+     73.0
     ],
     "Dep 2,5 Alt": [
      1.13,
-     73.5
-    ],
-    "Ev 2,5 Alt": [
-     1.13,
-     73.7
+     73.8
     ],
     "4,5 Alt": [
      1.17,
+     71.3
+    ],
+    "İY Korner 3,5 Üst": [
+     1.13,
      71.5
     ],
-    "İY Korner 6,5 Alt": [
-     1.15,
-     70.2
+    "KG Var": [
+     1.21,
+     68.9
+    ],
+    "Korner 12,5 Alt": [
+     1.19,
+     68.0
     ],
     "Korner 8,5 Üst": [
-     1.11,
-     72.9
-    ],
-    "KG Var": [
-     1.22,
-     68.5
+     1.13,
+     71.5
     ],
     "2,5 Üst": [
      1.23,
      67.5
     ],
-    "Korner 12,5 Alt": [
-     1.22,
-     66.2
-    ],
     "ÇŞ 1-X": [
-     1.34,
-     62.1
+     1.31,
+     63.1
     ],
     "ÇŞ X-2": [
-     1.33,
-     62.3
-    ],
-    "Korner 9,5 Üst": [
-     1.28,
-     63.3
+     1.34,
+     61.8
     ],
     "İY Korner 5,5 Alt": [
-     1.41,
-     57.4
+     1.38,
+     58.7
     ],
     "Korner 11,5 Alt": [
-     1.42,
-     57.0
+     1.37,
+     59.0
     ],
-    "İY Korner 4,5 Üst": [
-     1.41,
-     57.5
-    ],
-    "İY 1,5 Alt": [
-     1.55,
-     53.6
+    "Korner 9,5 Üst": [
+     1.31,
+     61.6
     ],
     "Dep Korner 5,5 Alt": [
-     1.5,
-     54.0
+     1.47,
+     55.2
+    ],
+    "Ev Korner 5,5 Alt": [
+     1.48,
+     54.6
     ],
     "Ev 1,5 Üst": [
-     1.59,
-     52.4
+     1.57,
+     53.1
+    ],
+    "İY 1,5 Alt": [
+     1.56,
+     53.3
+    ],
+    "İY Korner 4,5 Üst": [
+     1.44,
+     56.2
     ],
     "Dep 1,5 Üst": [
      1.59,
-     52.4
+     52.3
     ],
     "3,5 Alt": [
-     1.58,
-     52.8
-    ],
-    "Ev Korner 5,5 Alt": [
-     1.53,
-     52.9
-    ],
-    "3,5 Üst": [
-     1.77,
-     47.2
-    ],
-    "Ev 1,5 Alt": [
-     1.75,
-     47.6
-    ],
-    "Dep 1,5 Alt": [
-     1.75,
-     47.6
+     1.59,
+     52.5
     ],
     "Korner 10,5 Alt": [
-     1.72,
-     47.1
+     1.65,
+     49.1
     ],
-    "Korner 10,5 Üst": [
-     1.53,
-     52.9
+    "3,5 Üst": [
+     1.76,
+     47.5
+    ],
+    "Dep 1,5 Alt": [
+     1.74,
+     47.7
+    ],
+    "Ev 1,5 Alt": [
+     1.78,
+     46.9
     ],
     "İY 1,5 Üst": [
-     1.79,
-     46.4
+     1.78,
+     46.7
+    ],
+    "Korner 10,5 Üst": [
+     1.59,
+     50.9
     ],
     "Ev Korner 5,5 Üst": [
-     1.72,
-     47.1
+     1.78,
+     45.4
     ],
     "İY Korner 4,5 Alt": [
-     1.91,
-     42.5
-    ],
-    "İY Korner 5,5 Üst": [
-     1.9,
-     42.6
-    ],
-    "Dep Korner 5,5 Üst": [
-     1.76,
-     46.0
+     1.85,
+     43.8
     ],
     "MS 1": [
-     2.21,
-     37.7
-    ],
-    "MS 2": [
-     2.2,
-     37.9
-    ],
-    "Korner 11,5 Üst": [
-     1.88,
-     43.0
+     2.18,
+     38.2
     ],
     "Korner 9,5 Alt": [
-     2.21,
-     36.7
+     2.1,
+     38.4
+    ],
+    "İY Korner 5,5 Üst": [
+     1.96,
+     41.3
+    ],
+    "Dep Korner 5,5 Üst": [
+     1.81,
+     44.8
+    ],
+    "MS 2": [
+     2.26,
+     36.9
+    ],
+    "Korner 11,5 Üst": [
+     1.97,
+     41.0
     ],
     "2,5 Alt": [
-     2.55,
+     2.56,
      32.5
     ],
     "KG Yok": [
-     2.65,
-     31.5
+     2.68,
+     31.1
     ],
     "4,5 Üst": [
-     2.93,
+     2.91,
+     28.7
+    ],
+    "İY Korner 3,5 Alt": [
+     2.83,
+     28.5
+    ],
+    "Korner 8,5 Alt": [
+     2.83,
      28.5
     ],
     "Korner 12,5 Üst": [
-     2.39,
-     33.8
-    ],
-    "Korner 8,5 Alt": [
-     2.99,
-     27.1
-    ],
-    "Ev 2,5 Üst": [
-     3.16,
-     26.3
+     2.53,
+     32.0
     ],
     "Dep 2,5 Üst": [
-     3.14,
-     26.5
+     3.18,
+     26.2
     ],
-    "İY Korner 6,5 Üst": [
-     2.71,
-     29.8
+    "Ev 2,5 Üst": [
+     3.09,
+     27.0
     ],
     "MS X": [
-     3.41,
-     24.4
+     3.34,
+     24.9
     ],
     "İY 0,5 Alt": [
-     3.72,
-     22.3
+     3.75,
+     22.2
     ],
     "İY 2,5 Üst": [
-     3.82,
-     21.7
+     3.79,
+     21.9
     ]
    },
-   "zaman": "2026-12-30T14:50+03:00",
+   "zaman": "2026-12-30T21:40+03:00",
    "iz": {
     "Korner 14,5 Alt": [],
     "İY 1,5 Üst": [
@@ -23322,6 +25334,11 @@
       "2026-12-30T14:50+03:00",
       1.79,
       46.4
+     ],
+     [
+      "2026-12-30T21:40+03:00",
+      1.78,
+      46.7
      ]
     ]
    },
@@ -23893,7 +25910,7 @@
       "A. Isak"
      ]
     },
-    "zaman": "2026-12-30T13:31+03:00",
+    "zaman": "2026-12-30T21:40+03:00",
     "kt": {
      "h": [
       9.5,
@@ -24235,31 +26252,31 @@
    "oran": {
     "ÇŞ X-2": [
      1.07,
-     78.2
+     77.9
     ],
     "ÇŞ 1-2": [
      1.1,
-     76.6
+     76.4
     ],
     "İY 0,5 Üst": [
-     1.12,
-     74.0
+     1.13,
+     73.5
     ],
     "Korner 12,5 Alt": [
      1.11,
      73.3
     ],
     "Dep 2,5 Alt": [
-     1.22,
-     68.4
+     1.2,
+     69.3
     ],
     "Ev 0,5 Üst": [
      1.23,
-     67.9
+     67.7
     ],
     "Ev 1,5 Alt": [
      1.23,
-     67.5
+     67.6
     ],
     "İY Korner 3,5 Üst": [
      1.19,
@@ -24273,45 +26290,45 @@
      1.23,
      65.9
     ],
+    "3,5 Alt": [
+     1.33,
+     62.5
+    ],
     "İY Korner 5,5 Alt": [
      1.29,
      62.9
     ],
-    "3,5 Alt": [
-     1.35,
-     61.8
-    ],
     "İY 1,5 Alt": [
-     1.41,
-     59.2
-    ],
-    "2,5 Üst": [
-     1.4,
-     59.5
+     1.39,
+     59.9
     ],
     "KG Var": [
+     1.42,
+     58.6
+    ],
+    "2,5 Üst": [
      1.41,
      58.9
     ],
     "Dep 1,5 Üst": [
-     1.44,
-     57.6
+     1.47,
+     56.8
     ],
     "Korner 10,5 Alt": [
      1.47,
-     55.2
+     55.0
     ],
     "MS 2": [
-     1.52,
-     54.8
+     1.53,
+     54.3
     ],
     "Korner 9,5 Üst": [
      1.46,
      55.5
     ],
     "Dep Korner 5,5 Alt": [
-     1.57,
-     51.4
+     1.56,
+     51.7
     ],
     "İY Korner 4,5 Üst": [
      1.56,
@@ -24322,48 +26339,48 @@
      48.1
     ],
     "Ev Korner 4,5 Üst": [
-     1.72,
-     47.1
+     1.71,
+     47.2
     ],
     "Ev Korner 4,5 Alt": [
      1.53,
-     52.9
+     52.8
     ],
     "ÇŞ 1-X": [
-     1.81,
-     45.2
+     1.78,
+     45.7
     ],
     "Korner 9,5 Alt": [
      1.82,
      44.5
     ],
-    "Korner 10,5 Üst": [
-     1.81,
-     44.8
-    ],
     "Dep 1,5 Alt": [
-     1.96,
-     42.4
+     1.93,
+     43.2
     ],
-    "KG Yok": [
+    "Korner 10,5 Üst": [
+     1.8,
+     45.0
+    ],
+    "2,5 Alt": [
      2.02,
      41.1
     ],
-    "2,5 Alt": [
-     2.06,
-     40.5
+    "KG Yok": [
+     2.01,
+     41.4
     ],
     "İY 1,5 Üst": [
-     2.05,
-     40.8
+     2.08,
+     40.1
     ],
     "Dep Korner 5,5 Üst": [
-     1.66,
-     48.6
+     1.67,
+     48.3
     ],
     "3,5 Üst": [
-     2.18,
-     38.2
+     2.22,
+     37.5
     ],
     "İY Korner 5,5 Üst": [
      2.19,
@@ -24378,45 +26395,42 @@
      34.9
     ],
     "Ev 0,5 Alt": [
-     2.6,
-     32.1
+     2.58,
+     32.3
     ],
     "Ev 1,5 Üst": [
-     2.55,
-     32.5
+     2.57,
+     32.4
     ],
     "İY Korner 3,5 Alt": [
      2.51,
      32.2
     ],
     "Dep 2,5 Üst": [
-     2.64,
-     31.6
+     2.71,
+     30.7
     ],
     "İY 0,5 Alt": [
-     3.19,
-     26.0
+     3.14,
+     26.5
     ],
     "Korner 12,5 Üst": [
      3.04,
      26.7
     ],
     "MS X": [
-     3.56,
-     23.4
-    ],
-    "4,5 Üst": [
-     3.92,
-     21.1
+     3.52,
+     23.6
     ],
     "MS 1": [
-     3.82,
-     21.8
+     3.77,
+     22.1
     ]
    },
-   "zaman": "2026-12-30T14:50+03:00",
+   "zaman": "2026-12-30T21:40+03:00",
    "iz": {
-    "Korner 13,5 Alt": []
+    "Korner 13,5 Alt": [],
+    "1,5 Üst": []
    },
    "gec": {
     "h": [
@@ -24912,40 +26926,40 @@
       "Rico Henry (sakat)"
      ]
     },
-    "durum": "tahmini",
+    "durum": "açıklandı",
     "dizilis": {
-     "h": "4-2-3-1",
+     "h": "4-3-3",
      "a": "4-2-3-1"
     },
     "on1": {
      "h": [
       "C. Rushworth",
-      "J. DaSilva",
+      "M. v. Ewijk",
+      "B. Thomas",
       "E. Pinnock",
       "S. Mfuni",
-      "M. v. Ewijk",
-      "V. Torp",
-      "B. Thomas",
-      "G. Hamer",
-      "Y. Gboho",
+      "J. Rudoni",
+      "M. Grimes",
+      "F. Onyeka",
       "T. Sakamoto",
-      "B. Thomas-Asante"
+      "B. Thomas-Asante",
+      "Y. Gboho"
      ],
      "a": [
       "C. Kelleher",
-      "K. Lewis-Potter",
+      "M. Kayode",
       "S. van den Berg",
       "K. Ajer",
-      "M. Kayode",
+      "K. Lewis-Potter",
+      "Y. Yarmoliuk",
       "V. Janelt",
-      "M. Sangare",
       "J. Anthony",
       "M. Damsgaard",
-      "D. Ouattara",
+      "K. Schade",
       "I. Thiago"
      ]
     },
-    "zaman": "2026-12-30T13:31+03:00",
+    "zaman": "2026-12-30T21:40+03:00",
     "kt": {
      "h": [
       9.2,
@@ -24954,6 +26968,17 @@
      "a": [
       9.0,
       17
+     ]
+    },
+    "surpriz": {
+     "h": [
+      "J. DaSilva",
+      "V. Torp",
+      "G. Hamer"
+     ],
+     "a": [
+      "M. Sangare",
+      "D. Ouattara"
      ]
     }
    },
@@ -25268,6 +27293,482 @@
       0
      ]
     ]
+   },
+   "kadro": {
+    "h": {
+     "n": "Coventry",
+     "lu": "https://smart-images.iddaa.com/soccer-team-logo/c7df1da2-68a2-465c-a4d3-5427af96a944.png",
+     "m": "Frank Lampard",
+     "f": "4-3-3",
+     "jc": "99ccff",
+     "jnc": "f67659",
+     "p": [
+      {
+       "spi": "2186020",
+       "n": "C.Rushworth",
+       "p": "Kaleci",
+       "lp": "Kaleci",
+       "j": 19,
+       "r": false,
+       "o": 1
+      },
+      {
+       "spi": "101367",
+       "n": "D.Bentley",
+       "p": "Kaleci",
+       "j": 25,
+       "r": true
+      },
+      {
+       "spi": "1606440",
+       "n": "M.van Ewijk",
+       "p": "Savunma",
+       "lp": "Sağ Bek",
+       "j": 27,
+       "r": false,
+       "o": 2
+      },
+      {
+       "spi": "2047569",
+       "n": "B.Thomas",
+       "p": "Savunma",
+       "lp": "Stoper",
+       "j": 4,
+       "r": false,
+       "o": 3
+      },
+      {
+       "spi": "1056935",
+       "n": "E.Pinnock",
+       "p": "Savunma",
+       "lp": "Stoper",
+       "j": 2,
+       "r": false,
+       "o": 4
+      },
+      {
+       "spi": "2714276",
+       "n": "S.Mfuni",
+       "p": "Savunma",
+       "lp": "Sol Bek",
+       "j": 12,
+       "r": false,
+       "o": 5
+      },
+      {
+       "spi": "1953496",
+       "n": "A.Amenda",
+       "p": "Savunma",
+       "j": 24,
+       "r": true,
+       "mp": 6,
+       "gs": 0
+      },
+      {
+       "spi": "1047095",
+       "n": "J.Latibeaudiere",
+       "p": "Savunma",
+       "j": 22,
+       "r": true,
+       "mp": 1,
+       "gs": 0
+      },
+      {
+       "spi": "769093",
+       "n": "J.DaSilva",
+       "p": "Savunma",
+       "j": 3,
+       "r": true,
+       "mp": 14,
+       "gs": 1
+      },
+      {
+       "spi": "1720482",
+       "n": "J.Rudoni",
+       "p": "Orta Saha",
+       "lp": "Merkez Orta Saha",
+       "j": 5,
+       "r": false,
+       "o": 6
+      },
+      {
+       "spi": "340713",
+       "n": "M.Grimes",
+       "p": "Orta Saha",
+       "lp": "Merkez Orta Saha",
+       "j": 6,
+       "r": false,
+       "o": 7
+      },
+      {
+       "spi": "959744",
+       "n": "F.Onyeka",
+       "p": "Orta Saha",
+       "lp": "Merkez Orta Saha",
+       "j": 16,
+       "r": false,
+       "o": 8
+      },
+      {
+       "spi": "1708063",
+       "n": "T.Sakamoto",
+       "p": "Orta Saha",
+       "lp": "Santrafor",
+       "j": 7,
+       "r": false,
+       "o": 9
+      },
+      {
+       "spi": "1340338",
+       "n": "Y.Gboho",
+       "p": "Orta Saha",
+       "lp": "Santrafor",
+       "j": 34,
+       "r": false,
+       "o": 11
+      },
+      {
+       "spi": "1011811",
+       "n": "G.Hamer",
+       "p": "Orta Saha",
+       "j": 38,
+       "r": true,
+       "mp": 13,
+       "gs": 0
+      },
+      {
+       "spi": "944542",
+       "n": "V.Torp",
+       "p": "Orta Saha",
+       "j": 29,
+       "r": true,
+       "mp": 13,
+       "gs": 0
+      },
+      {
+       "spi": "1836834",
+       "n": "J.Eccles",
+       "p": "Orta Saha",
+       "j": 28,
+       "i": true,
+       "s": false,
+       "m": true
+      },
+      {
+       "spi": "2828671",
+       "n": "C.M.Yirenkyi",
+       "p": "Orta Saha",
+       "j": 8,
+       "i": false,
+       "s": true,
+       "m": true,
+       "mp": 13,
+       "gs": 0
+      },
+      {
+       "spi": "1015215",
+       "n": "B.Thomas-Asante",
+       "p": "Hücum",
+       "lp": "Santrafor",
+       "j": 23,
+       "r": false,
+       "o": 10
+      },
+      {
+       "spi": "2653811",
+       "n": "S.Chérif",
+       "p": "Hücum",
+       "j": 49,
+       "r": true,
+       "mp": 13,
+       "gs": 1
+      },
+      {
+       "spi": "2052913",
+       "n": "E.R.Simms",
+       "p": "Hücum",
+       "j": 9,
+       "r": true,
+       "mp": 5,
+       "gs": 1
+      },
+      {
+       "spi": "1079834",
+       "n": "E.Mason-Clark",
+       "p": "Hücum",
+       "j": 10,
+       "r": true,
+       "mp": 11,
+       "gs": 1
+      },
+      {
+       "spi": "359664",
+       "n": "T.Awoniyi",
+       "p": "Hücum",
+       "j": 14,
+       "i": true,
+       "s": false,
+       "m": true,
+       "mp": 9,
+       "gs": 2
+      },
+      {
+       "spi": "809762",
+       "n": "H.Wright",
+       "p": "Hücum",
+       "j": 11,
+       "i": true,
+       "s": false,
+       "m": true
+      }
+     ]
+    },
+    "a": {
+     "n": "Brentford",
+     "lu": "https://smart-images.iddaa.com/soccer-team-logo/fb5b3022-692a-473d-9a77-9237f3a65ba3.png",
+     "m": "K.Andrews",
+     "f": "4-2-3-1",
+     "jc": "ff0000",
+     "jnc": "000000",
+     "p": [
+      {
+       "spi": "755360",
+       "n": "C.Kelleher",
+       "p": "Kaleci",
+       "lp": "Kaleci",
+       "j": 1,
+       "r": false,
+       "o": 1
+      },
+      {
+       "spi": "1076218",
+       "n": "E.Balcombe",
+       "p": "Kaleci",
+       "j": 31,
+       "r": true,
+       "mp": 1,
+       "gs": 0
+      },
+      {
+       "spi": "2164250",
+       "n": "M.Kayode",
+       "p": "Savunma",
+       "lp": "Sağ Bek",
+       "j": 33,
+       "r": false,
+       "o": 2
+      },
+      {
+       "spi": "576384",
+       "n": "K.Ajer",
+       "p": "Savunma",
+       "lp": "Stoper",
+       "j": 20,
+       "r": false,
+       "o": 3
+      },
+      {
+       "spi": "1404425",
+       "n": "S.Van den Berg",
+       "p": "Savunma",
+       "lp": "Stoper",
+       "j": 4,
+       "r": false,
+       "o": 4
+      },
+      {
+       "spi": "1662121",
+       "n": "K.L.Potter",
+       "p": "Savunma",
+       "lp": "Sol Bek",
+       "j": 23,
+       "r": false,
+       "o": 5
+      },
+      {
+       "spi": "2580219",
+       "n": "E.H.Diouf",
+       "p": "Savunma",
+       "j": 25,
+       "r": true,
+       "mp": 13,
+       "gs": 0
+      },
+      {
+       "spi": "2296809",
+       "n": "J.Kim",
+       "p": "Savunma",
+       "j": 36,
+       "r": true
+      },
+      {
+       "spi": "599128",
+       "n": "H.Rico",
+       "p": "Savunma",
+       "j": 3,
+       "i": true,
+       "s": false,
+       "m": true,
+       "mp": 1,
+       "gs": 0
+      },
+      {
+       "spi": "1069190",
+       "n": "N.Collins",
+       "p": "Savunma",
+       "j": 22,
+       "i": true,
+       "s": false,
+       "m": true,
+       "mp": 4,
+       "gs": 0
+      },
+      {
+       "spi": "1652589",
+       "n": "A.Hickey",
+       "p": "Savunma",
+       "j": 2,
+       "i": true,
+       "s": false,
+       "m": true,
+       "mp": 10,
+       "gs": 0
+      },
+      {
+       "spi": "2692174",
+       "n": "J.Schuster",
+       "p": "Savunma",
+       "j": 44,
+       "i": true,
+       "s": false,
+       "m": true,
+       "mp": 4,
+       "gs": 0
+      },
+      {
+       "spi": "1858626",
+       "n": "Y.Yarmoliuk",
+       "p": "Orta Saha",
+       "lp": "Merkez Orta Saha",
+       "j": 6,
+       "r": false,
+       "o": 6
+      },
+      {
+       "spi": "822586",
+       "n": "V.Janelt",
+       "p": "Orta Saha",
+       "lp": "Merkez Orta Saha",
+       "j": 27,
+       "r": false,
+       "o": 7
+      },
+      {
+       "spi": "1336192",
+       "n": "M.Damsgaard",
+       "p": "Orta Saha",
+       "lp": "Merkez Orta Saha",
+       "j": 24,
+       "r": false,
+       "o": 9
+      },
+      {
+       "spi": "2074545",
+       "n": "F.Carvalho",
+       "p": "Orta Saha",
+       "j": 14,
+       "r": true,
+       "mp": 6,
+       "gs": 2
+      },
+      {
+       "spi": "2063697",
+       "n": "M.Sangaré",
+       "p": "Orta Saha",
+       "j": 18,
+       "r": true,
+       "mp": 17,
+       "gs": 0
+      },
+      {
+       "spi": "796084",
+       "n": "P.Da Silva",
+       "p": "Orta Saha",
+       "j": 10,
+       "r": true
+      },
+      {
+       "spi": "2070595",
+       "n": "J.Anthony",
+       "p": "Hücum",
+       "lp": "Sağ Kanat",
+       "j": 19,
+       "r": false,
+       "o": 8
+      },
+      {
+       "spi": "1575774",
+       "n": "K.Schade",
+       "p": "Hücum",
+       "lp": "Sol Kanat",
+       "j": 7,
+       "r": false,
+       "o": 10
+      },
+      {
+       "spi": "2232678",
+       "n": "I.Thiago",
+       "p": "Hücum",
+       "lp": "Santrafor",
+       "j": 9,
+       "r": false,
+       "o": 11
+      },
+      {
+       "spi": "2469153",
+       "n": "K.I.Furo",
+       "p": "Hücum",
+       "j": 47,
+       "r": true
+      },
+      {
+       "spi": "2375191",
+       "n": "G.Nunes",
+       "p": "Hücum",
+       "j": 39,
+       "r": true,
+       "mp": 1,
+       "gs": 0
+      },
+      {
+       "spi": "2200344",
+       "n": "D.Ouattara",
+       "p": "Hücum",
+       "j": 11,
+       "r": true,
+       "mp": 17,
+       "gs": 3
+      },
+      {
+       "spi": "113956",
+       "n": "C.Wilson",
+       "p": "Hücum",
+       "j": 13,
+       "i": true,
+       "s": false,
+       "m": true,
+       "mp": 9,
+       "gs": 2
+      }
+     ]
+    },
+    "pm": false,
+    "pl": false,
+    "seid": "72221538",
+    "src": "Mixed",
+    "ei": 3416406,
+    "sp": 1,
+    "bp": 0
    }
   },
   "3416409": {
@@ -25278,178 +27779,178 @@
    "oran": {
     "ÇŞ 1-2": [
      1.08,
-     77.5
+     77.3
     ],
     "1,5 Üst": [
      1.13,
-     73.6
-    ],
-    "3,5 Alt": [
-     1.17,
-     71.5
-    ],
-    "Korner 7,5 Üst": [
-     1.12,
-     71.9
+     73.4
     ],
     "Dep 2,5 Alt": [
      1.17,
-     71.0
+     71.2
     ],
-    "İY 0,5 Üst": [
-     1.2,
-     69.2
+    "3,5 Alt": [
+     1.16,
+     71.9
+    ],
+    "Korner 7,5 Üst": [
+     1.15,
+     70.4
     ],
     "Korner 11,5 Alt": [
-     1.17,
-     69.4
+     1.14,
+     71.1
+    ],
+    "İY 0,5 Üst": [
+     1.21,
+     68.9
     ],
     "İY Korner 5,5 Alt": [
-     1.22,
-     66.3
+     1.2,
+     67.5
     ],
     "İY 1,5 Alt": [
      1.26,
-     65.9
+     66.1
     ],
     "İY Korner 3,5 Üst": [
-     1.25,
-     64.7
+     1.28,
+     63.4
     ],
     "MS 2": [
      1.35,
-     61.8
-    ],
-    "Korner 8,5 Üst": [
-     1.32,
-     61.4
+     61.5
     ],
     "Korner 10,5 Alt": [
-     1.35,
-     60.1
+     1.3,
+     62.1
     ],
-    "Dep 1,5 Üst": [
-     1.51,
-     55.2
+    "Korner 8,5 Üst": [
+     1.35,
+     59.8
     ],
     "Ev 0,5 Üst": [
      1.52,
      54.8
     ],
-    "Ev Korner 3,5 Üst": [
-     1.49,
-     54.3
+    "Dep 1,5 Üst": [
+     1.52,
+     54.8
     ],
     "KG Yok": [
-     1.56,
-     53.4
+     1.55,
+     53.6
+    ],
+    "Ev Korner 3,5 Üst": [
+     1.53,
+     52.9
     ],
     "İY Korner 4,5 Alt": [
+     1.53,
+     52.9
+    ],
+    "Dep Korner 5,5 Alt": [
      1.57,
      51.5
     ],
     "2,5 Alt": [
-     1.65,
-     50.5
-    ],
-    "Dep Korner 5,5 Alt": [
-     1.61,
-     50.3
-    ],
-    "Korner 9,5 Üst": [
-     1.6,
-     50.5
+     1.64,
+     50.8
     ],
     "2,5 Üst": [
-     1.68,
-     49.5
-    ],
-    "İY Korner 4,5 Üst": [
-     1.67,
-     48.5
+     1.69,
+     49.2
     ],
     "Korner 9,5 Alt": [
-     1.63,
-     49.5
+     1.57,
+     51.4
+    ],
+    "Korner 9,5 Üst": [
+     1.66,
+     48.6
+    ],
+    "İY Korner 4,5 Üst": [
+     1.72,
+     47.1
     ],
     "KG Var": [
      1.79,
-     46.6
+     46.4
     ],
     "Ev 0,5 Alt": [
      1.84,
      45.2
     ],
     "Dep 1,5 Alt": [
-     1.86,
-     44.8
+     1.84,
+     45.2
     ],
     "Dep Korner 5,5 Üst": [
-     1.63,
-     49.7
-    ],
-    "Korner 10,5 Üst": [
-     2.03,
-     39.9
+     1.67,
+     48.5
     ],
     "ÇŞ 1-X": [
-     2.12,
-     38.2
+     2.1,
+     38.5
     ],
     "Korner 8,5 Alt": [
-     2.1,
-     38.6
+     2.01,
+     40.2
+    ],
+    "Korner 10,5 Üst": [
+     2.13,
+     37.9
     ],
     "Ev Korner 3,5 Alt": [
-     1.77,
-     45.7
-    ],
-    "İY 1,5 Üst": [
-     2.44,
-     34.1
+     1.72,
+     47.1
     ],
     "İY Korner 3,5 Alt": [
-     2.29,
-     35.3
+     2.22,
+     36.6
+    ],
+    "İY 1,5 Üst": [
+     2.46,
+     33.9
     ],
     "İY Korner 5,5 Üst": [
-     2.4,
-     33.7
+     2.49,
+     32.5
     ],
     "İY 0,5 Alt": [
-     2.7,
-     30.8
-    ],
-    "Korner 11,5 Üst": [
-     2.65,
-     30.6
-    ],
-    "Dep 2,5 Üst": [
-     2.86,
-     29.0
+     2.68,
+     31.1
     ],
     "3,5 Üst": [
-     2.93,
-     28.5
-    ],
-    "1,5 Alt": [
-     3.15,
-     26.4
-    ],
-    "Korner 7,5 Alt": [
-     2.87,
+     2.97,
      28.1
     ],
+    "Dep 2,5 Üst": [
+     2.89,
+     28.8
+    ],
+    "Korner 11,5 Üst": [
+     2.8,
+     28.9
+    ],
+    "Korner 7,5 Alt": [
+     2.73,
+     29.6
+    ],
+    "1,5 Alt": [
+     3.12,
+     26.6
+    ],
     "MS X": [
-     3.7,
-     22.5
+     3.66,
+     22.7
     ],
     "MS 1": [
-     5.33,
-     15.7
+     5.27,
+     15.8
     ]
    },
-   "zaman": "2026-12-30T14:50+03:00",
+   "zaman": "2026-12-30T21:40+03:00",
    "iz": {
     "ÇŞ X-2": []
    },
@@ -25980,40 +28481,40 @@
       "Kepa Arrizabalaga (sakat)"
      ]
     },
-    "durum": "tahmini",
+    "durum": "açıklandı",
     "dizilis": {
-     "h": "4-2-3-1",
+     "h": "4-4-2",
      "a": "4-2-3-1"
     },
     "on1": {
      "h": [
       "B. Leno",
-      "A. Robinson",
+      "K. Tete",
       "D. Affengruber",
       "C. Bassey",
-      "K. Tete",
-      "S. Berge",
-      "A. Iwobi",
-      "Kevin",
+      "A. Robinson",
+      "T. Cairney",
       "S. Charles",
-      "M. Zepa",
-      "R. Muniz"
+      "S. Berge",
+      "T. Castagne",
+      "R. Muniz",
+      "A. Iwobi"
      ],
      "a": [
       "D. Raya",
+      "J. Timber",
+      "W. Saliba",
       "G. Magalhães",
-      "E. Konsa",
-      "B. White",
       "P. Hincapié",
-      "M. Ødegaard",
       "D. Rice",
-      "N. Madueke",
       "B. Guimarães",
-      "K. Havertz",
-      "V. Gyökeres"
+      "N. Madueke",
+      "M. Ødegaard",
+      "C. Tzolis",
+      "K. Havertz"
      ]
     },
-    "zaman": "2026-12-30T13:31+03:00",
+    "zaman": "2026-12-30T21:40+03:00",
     "kt": {
      "h": [
       10.3,
@@ -26023,7 +28524,456 @@
       9.4,
       17
      ]
+    },
+    "surpriz": {
+     "h": [
+      "Kevin",
+      "M. Zepa"
+     ],
+     "a": [
+      "E. Konsa",
+      "B. White",
+      "V. Gyökeres"
+     ]
     }
+   },
+   "kadro": {
+    "h": {
+     "n": "Fulham",
+     "lu": "https://smart-images.iddaa.com/soccer-team-logo/2203af8a-da04-41ad-a18d-fce8ee51f5ab.png",
+     "m": "A.Arbeloa",
+     "f": "4-2-3-1",
+     "jc": "ffffff",
+     "jnc": "000000",
+     "p": [
+      {
+       "spi": "103335",
+       "n": "B.Leno",
+       "p": "Kaleci",
+       "lp": "Kaleci",
+       "j": 1,
+       "r": false,
+       "o": 1
+      },
+      {
+       "spi": "3054679",
+       "n": "D.Kaiser",
+       "p": "Kaleci",
+       "j": 37,
+       "r": true
+      },
+      {
+       "spi": "123207",
+       "n": "B.Lecomte",
+       "p": "Kaleci",
+       "j": 23,
+       "i": true,
+       "s": false,
+       "m": true
+      },
+      {
+       "spi": "190877",
+       "n": "K.Tete",
+       "p": "Savunma",
+       "lp": "Sağ Bek",
+       "j": 2,
+       "r": false,
+       "o": 2
+      },
+      {
+       "spi": "1829298",
+       "n": "D.Affengruber",
+       "p": "Savunma",
+       "lp": "Stoper",
+       "j": 22,
+       "r": false,
+       "o": 3
+      },
+      {
+       "spi": "1055149",
+       "n": "C.Bassey",
+       "p": "Savunma",
+       "lp": "Stoper",
+       "j": 3,
+       "r": false,
+       "o": 4
+      },
+      {
+       "spi": "867054",
+       "n": "A.Robinson",
+       "p": "Savunma",
+       "lp": "Sol Bek",
+       "j": 33,
+       "r": false,
+       "o": 5
+      },
+      {
+       "spi": "329417",
+       "n": "T.Castagne",
+       "p": "Savunma",
+       "lp": "Sağ Kanat",
+       "j": 21,
+       "r": false,
+       "o": 8
+      },
+      {
+       "spi": "362682",
+       "n": "J.Andersen",
+       "p": "Savunma",
+       "j": 5,
+       "r": true,
+       "mp": 5,
+       "gs": 0
+      },
+      {
+       "spi": "566232",
+       "n": "S.Berge",
+       "p": "Orta Saha",
+       "lp": "Merkez Orta Saha",
+       "j": 16,
+       "r": false,
+       "o": 6
+      },
+      {
+       "spi": "2229702",
+       "n": "S.Charles",
+       "p": "Orta Saha",
+       "lp": "Merkez Orta Saha",
+       "j": 19,
+       "r": false,
+       "o": 7
+      },
+      {
+       "spi": "82566",
+       "n": "T.Cairney",
+       "p": "Orta Saha",
+       "lp": "Merkez Orta Saha",
+       "j": 10,
+       "r": false,
+       "o": 9
+      },
+      {
+       "spi": "352770",
+       "n": "A.Iwobi",
+       "p": "Orta Saha",
+       "lp": "Sol Kanat",
+       "j": 17,
+       "r": false,
+       "o": 10
+      },
+      {
+       "spi": "2436971",
+       "n": "C.Palacios",
+       "p": "Orta Saha",
+       "j": 8,
+       "r": true,
+       "mp": 14,
+       "gs": 1
+      },
+      {
+       "spi": "2264665",
+       "n": "H.Larsson",
+       "p": "Orta Saha",
+       "j": 15,
+       "r": true,
+       "mp": 11,
+       "gs": 1
+      },
+      {
+       "spi": "365802",
+       "n": "H.Reed",
+       "p": "Orta Saha",
+       "j": 6,
+       "r": true,
+       "mp": 1,
+       "gs": 0
+      },
+      {
+       "spi": "937004",
+       "n": "E.Smith-Rowe",
+       "p": "Orta Saha",
+       "j": 32,
+       "r": true,
+       "mp": 4,
+       "gs": 0
+      },
+      {
+       "spi": "978193",
+       "n": "R.Sessegnon",
+       "p": "Orta Saha",
+       "j": 30,
+       "i": true,
+       "s": false,
+       "m": true,
+       "mp": 10,
+       "gs": 1
+      },
+      {
+       "spi": "1956474",
+       "n": "O.Bobb",
+       "p": "Orta Saha",
+       "j": 14,
+       "i": true,
+       "s": false,
+       "m": true,
+       "mp": 11,
+       "gs": 1
+      },
+      {
+       "spi": "1973247",
+       "n": "J.King",
+       "p": "Orta Saha",
+       "j": 24,
+       "i": true,
+       "s": false,
+       "m": true,
+       "mp": 14,
+       "gs": 2
+      },
+      {
+       "spi": "1557191",
+       "n": "R.Muniz",
+       "p": "Hücum",
+       "lp": "Santrafor",
+       "j": 9,
+       "r": false,
+       "o": 11
+      },
+      {
+       "spi": "3245394",
+       "n": "M.Zepa",
+       "p": "Hücum",
+       "j": 35,
+       "r": true,
+       "mp": 3,
+       "gs": 0
+      },
+      {
+       "spi": "2148734",
+       "n": "K.S.Lopes de Macedo",
+       "p": "Hücum",
+       "j": 11,
+       "r": true,
+       "mp": 8,
+       "gs": 0
+      },
+      {
+       "spi": "2269329",
+       "n": "G.García",
+       "p": "Hücum",
+       "j": 7,
+       "r": true,
+       "mp": 16,
+       "gs": 1
+      }
+     ]
+    },
+    "a": {
+     "n": "Arsenal",
+     "lu": "https://smart-images.iddaa.com/soccer-team-logo/cff23093-8e17-4086-954e-3aae8e4ff1ac.png",
+     "m": "M.Arteta",
+     "f": "4-2-3-1",
+     "jc": "e10000",
+     "jnc": "ffffff",
+     "p": [
+      {
+       "spi": "581310",
+       "n": "D.Raya",
+       "p": "Kaleci",
+       "lp": "Kaleci",
+       "j": 1,
+       "r": false,
+       "o": 1
+      },
+      {
+       "spi": "1322902",
+       "n": "I.Meslier",
+       "p": "Kaleci",
+       "j": 30,
+       "r": true
+      },
+      {
+       "spi": "1059325",
+       "n": "J.Timber",
+       "p": "Savunma",
+       "lp": "Sağ Bek",
+       "j": 12,
+       "r": false,
+       "o": 2
+      },
+      {
+       "spi": "1513599",
+       "n": "W.Saliba",
+       "p": "Savunma",
+       "lp": "Stoper",
+       "j": 2,
+       "r": false,
+       "o": 3
+      },
+      {
+       "spi": "1099395",
+       "n": "G.Magalhães",
+       "p": "Savunma",
+       "lp": "Stoper",
+       "j": 6,
+       "r": false,
+       "o": 4
+      },
+      {
+       "spi": "1852832",
+       "n": "P.Hincapié",
+       "p": "Savunma",
+       "lp": "Sol Bek",
+       "j": 5,
+       "r": false,
+       "o": 5
+      },
+      {
+       "spi": "1297524",
+       "n": "R.Calafiori",
+       "p": "Savunma",
+       "j": 33,
+       "r": true,
+       "mp": 15,
+       "gs": 1
+      },
+      {
+       "spi": "1015179",
+       "n": "B.White",
+       "p": "Savunma",
+       "j": 4,
+       "r": true,
+       "mp": 11,
+       "gs": 0
+      },
+      {
+       "spi": "942488",
+       "n": "E.Konsa",
+       "p": "Savunma",
+       "j": 15,
+       "r": true,
+       "mp": 13,
+       "gs": 1
+      },
+      {
+       "spi": "934552",
+       "n": "D.Rice",
+       "p": "Orta Saha",
+       "lp": "Merkez Orta Saha",
+       "j": 41,
+       "r": false,
+       "o": 6
+      },
+      {
+       "spi": "1141016",
+       "n": "B.Guimarães",
+       "p": "Orta Saha",
+       "lp": "Merkez Orta Saha",
+       "j": 39,
+       "r": false,
+       "o": 7
+      },
+      {
+       "spi": "547410",
+       "n": "M.Ødegaard",
+       "p": "Orta Saha",
+       "lp": "Merkez Orta Saha",
+       "j": 8,
+       "r": false,
+       "o": 9
+      },
+      {
+       "spi": "1725982",
+       "n": "M.Zubimendi",
+       "p": "Orta Saha",
+       "j": 36,
+       "r": true,
+       "mp": 8,
+       "gs": 0
+      },
+      {
+       "spi": "592010",
+       "n": "M.Merino",
+       "p": "Orta Saha",
+       "j": 23,
+       "r": true,
+       "mp": 16,
+       "gs": 0
+      },
+      {
+       "spi": "1088470",
+       "n": "E.Eze",
+       "p": "Orta Saha",
+       "j": 10,
+       "r": true,
+       "mp": 14,
+       "gs": 2
+      },
+      {
+       "spi": "1300742",
+       "n": "N.Madueke",
+       "p": "Hücum",
+       "lp": "Sağ Kanat",
+       "j": 20,
+       "r": false,
+       "o": 8
+      },
+      {
+       "spi": "1645070",
+       "n": "C.Tzolis",
+       "p": "Hücum",
+       "lp": "Sol Kanat",
+       "j": 17,
+       "r": false,
+       "o": 10
+      },
+      {
+       "spi": "937210",
+       "n": "K.Havertz",
+       "p": "Hücum",
+       "lp": "Santrafor",
+       "j": 29,
+       "r": false,
+       "o": 11
+      },
+      {
+       "spi": "2862771",
+       "n": "M.Dowman",
+       "p": "Hücum",
+       "j": 56,
+       "r": true,
+       "mp": 6,
+       "gs": 0
+      },
+      {
+       "spi": "869030",
+       "n": "V.Gyökeres",
+       "p": "Hücum",
+       "j": 14,
+       "r": true,
+       "mp": 13,
+       "gs": 0
+      },
+      {
+       "spi": "1479630",
+       "n": "B.Saka",
+       "p": "Hücum",
+       "j": 7,
+       "i": true,
+       "s": false,
+       "m": true,
+       "mp": 7,
+       "gs": 3
+      }
+     ]
+    },
+    "pm": false,
+    "pl": false,
+    "seid": "72221544",
+    "src": "Mixed",
+    "ei": 3416409,
+    "sp": 1,
+    "bp": 0
    }
   },
   "3416317": {
@@ -26033,109 +28983,110 @@
    "bas": "2026-12-30T22:45+03:00",
    "oran": {
     "ÇŞ 1-2": [
-     1.06,
-     78.9
-    ],
-    "4,5 Alt": [
-     1.09,
-     76.4
+     1.07,
+     78.4
     ],
     "İY 0,5 Üst": [
-     1.1,
-     75.7
+     1.09,
+     76.3
     ],
-    "Ev 1,5 Alt": [
-     1.21,
-     68.9
+    "4,5 Alt": [
+     1.11,
+     75.1
     ],
     "Ev 0,5 Üst": [
+     1.21,
+     68.8
+    ],
+    "Ev 1,5 Alt": [
      1.25,
-     66.6
+     66.4
+    ],
+    "2,5 Üst": [
+     1.3,
+     63.9
     ],
     "Dep 2,5 Alt": [
      1.3,
      63.9
-    ],
-    "2,5 Üst": [
-     1.34,
-     62.3
     ],
     "Dep 1,5 Üst": [
      1.34,
      62.3
     ],
     "KG Var": [
-     1.41,
-     59.0
+     1.36,
+     61.1
     ],
     "MS 2": [
-     1.39,
-     59.8
+     1.43,
+     58.1
     ],
     "3,5 Alt": [
-     1.41,
-     58.9
+     1.45,
+     57.4
     ],
     "İY 1,5 Alt": [
-     1.46,
-     57.2
+     1.48,
+     56.2
     ],
     "İY 1,5 Üst": [
-     1.95,
-     42.8
+     1.9,
+     43.8
     ],
     "3,5 Üst": [
-     2.02,
-     41.1
-    ],
-    "KG Yok": [
-     2.03,
-     41.0
+     1.95,
+     42.6
     ],
     "ÇŞ 1-X": [
-     2.02,
-     40.2
+     1.94,
+     41.9
     ],
-    "2,5 Alt": [
-     2.21,
-     37.7
+    "KG Yok": [
+     2.14,
+     38.9
     ],
     "Dep 1,5 Alt": [
      2.21,
      37.7
     ],
+    "2,5 Alt": [
+     2.3,
+     36.1
+    ],
     "Dep 2,5 Üst": [
      2.3,
      36.1
     ],
-    "Ev 0,5 Alt": [
-     2.49,
-     33.4
-    ],
     "Ev 1,5 Üst": [
-     2.68,
-     31.1
+     2.47,
+     33.6
     ],
-    "İY 0,5 Alt": [
-     3.42,
-     24.3
+    "Ev 0,5 Alt": [
+     2.67,
+     31.2
     ],
     "4,5 Üst": [
-     3.53,
-     23.6
+     3.35,
+     24.9
+    ],
+    "İY 0,5 Alt": [
+     3.51,
+     23.7
     ],
     "MS X": [
-     3.94,
-     21.1
+     3.85,
+     21.6
     ],
     "MS 1": [
-     4.37,
-     19.0
+     4.1,
+     20.3
     ]
    },
-   "zaman": "2026-12-30T14:50+03:00",
+   "zaman": "2026-12-30T21:40+03:00",
    "iz": {
-    "ÇŞ X-2": []
+    "ÇŞ X-2": [],
+    "1,5 Üst": []
    },
    "gec": {
     "h": [
@@ -26666,40 +29617,40 @@
       "Stephen Kingsley (sakat)"
      ]
     },
-    "durum": "tahmini",
+    "durum": "açıklandı",
     "dizilis": {
      "h": "4-2-3-1",
-     "a": "4-4-2"
+     "a": "4-2-3-1"
     },
     "on1": {
      "h": [
       "T. Steward",
-      "E. Alić",
+      "L. Smith",
       "C. Diabate",
       "B. Mikulić",
-      "L. Smith",
+      "E. Alić",
       "J. Cotterill",
       "J. Holt",
-      "D. Schmidt",
+      "T. Steven",
       "J. Campbell",
       "K. Fotheringham",
-      "J. Gullan"
+      "J. Fowler"
      ],
      "a": [
       "B. Reus",
-      "J. McPake",
-      "J. McCart",
-      "S. Findlay",
       "J. Altena",
-      "R. Mato",
+      "M. Fagan-Walcott",
+      "J. McCart",
+      "C. Borchgrevink",
       "L. Mendy",
-      "L. Kabashi",
+      "T. Magnusson",
       "S. Kerjota",
       "C. Braga",
+      "J. McPake",
       "P. L. Kabore"
      ]
     },
-    "zaman": "2026-12-30T13:31+03:00",
+    "zaman": "2026-12-30T21:40+03:00",
     "kt": {
      "h": [
       11.2,
@@ -26709,7 +29660,359 @@
       10.3,
       19
      ]
+    },
+    "surpriz": {
+     "h": [
+      "D. Schmidt",
+      "J. Gullan"
+     ],
+     "a": [
+      "S. Findlay",
+      "R. Mato",
+      "L. Kabashi"
+     ]
     }
+   },
+   "kadro": {
+    "h": {
+     "n": "St Johnstone",
+     "lu": "https://smart-images.iddaa.com/soccer-team-logo/6c791dde-7b50-460e-bd7c-885405cb30a3.png",
+     "m": "S.J.Valakari",
+     "jc": "3223fc",
+     "jnc": "ffffff",
+     "p": [
+      {
+       "spi": "1717783",
+       "n": "R.Sinclair",
+       "p": "Kaleci",
+       "j": 20,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "2257259",
+       "n": "T.Steward",
+       "p": "Kaleci",
+       "j": 1,
+       "r": false
+      },
+      {
+       "spi": "2067539",
+       "n": "C.Diabate",
+       "p": "Savunma",
+       "j": 3,
+       "r": false
+      },
+      {
+       "spi": "536518",
+       "n": "L.Smith",
+       "p": "Savunma",
+       "j": 33,
+       "r": false
+      },
+      {
+       "spi": "784607",
+       "n": "B.Mikulic",
+       "p": "Savunma",
+       "j": 6,
+       "r": false
+      },
+      {
+       "spi": "883780",
+       "n": "M.Foulds",
+       "p": "Savunma",
+       "j": 14,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "1146404",
+       "n": "D.Finlayson",
+       "p": "Savunma",
+       "j": 19,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "1412083",
+       "n": "E.Alic",
+       "p": "Savunma",
+       "j": 2,
+       "r": false
+      },
+      {
+       "spi": "2340689",
+       "n": "J.Cotterill",
+       "p": "Orta Saha",
+       "j": 30,
+       "r": false
+      },
+      {
+       "spi": "2316915",
+       "n": "Tait",
+       "p": "Orta Saha",
+       "j": 25,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "1654847",
+       "n": "J.Campbell",
+       "p": "Orta Saha",
+       "j": 32,
+       "r": false
+      },
+      {
+       "spi": "136656",
+       "n": "J.Holt",
+       "p": "Orta Saha",
+       "j": 8,
+       "r": false
+      },
+      {
+       "spi": "1555641",
+       "n": "R.McAlear",
+       "p": "Orta Saha",
+       "j": 42,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "1834308",
+       "n": "R.Paton",
+       "p": "Hücum",
+       "j": 99,
+       "r": true,
+       "mp": 0,
+       "gs": 1
+      },
+      {
+       "spi": "1987601",
+       "n": "D.Schmidt",
+       "p": "Hücum",
+       "j": 22,
+       "r": true,
+       "mp": 0,
+       "gs": 1
+      },
+      {
+       "spi": "2083965",
+       "n": "K.Fotheringham",
+       "p": "Hücum",
+       "j": 18,
+       "r": false
+      },
+      {
+       "spi": "2645387",
+       "n": "T.Steven",
+       "p": "Hücum",
+       "j": 7,
+       "r": false
+      },
+      {
+       "spi": "2911761",
+       "n": "J.Fowler",
+       "p": "Hücum",
+       "j": 9,
+       "r": false
+      },
+      {
+       "spi": "1247674",
+       "n": "L.Chalmers",
+       "p": "Hücum",
+       "j": 23,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "1535401",
+       "n": "J.Gullan",
+       "p": "Hücum",
+       "j": 10,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      }
+     ]
+    },
+    "a": {
+     "n": "Hearts",
+     "lu": "https://smart-images.iddaa.com/soccer-team-logo/9b5b27ad-667c-4a21-9bc0-e57b2b21921c.png",
+     "m": "W.Vrancken",
+     "jc": "54243a",
+     "jnc": "ffffff",
+     "p": [
+      {
+       "spi": "754678",
+       "n": "R.Fulton",
+       "p": "Kaleci",
+       "j": 30,
+       "r": true
+      },
+      {
+       "spi": "1568408",
+       "n": "B.Reus",
+       "p": "Kaleci",
+       "j": 1,
+       "r": false
+      },
+      {
+       "spi": "151118",
+       "n": "S.Kingsley",
+       "p": "Savunma",
+       "j": 3,
+       "r": true,
+       "mp": 0,
+       "gs": 1
+      },
+      {
+       "spi": "190261",
+       "n": "F.Stuart",
+       "p": "Savunma",
+       "j": 17,
+       "r": true,
+       "mp": 0,
+       "gs": 1
+      },
+      {
+       "spi": "356034",
+       "n": "J.McCart",
+       "p": "Savunma",
+       "j": 5,
+       "r": false
+      },
+      {
+       "spi": "1336424",
+       "n": "O.McEntee",
+       "p": "Savunma",
+       "j": 6,
+       "r": true,
+       "mp": 0,
+       "gs": 1
+      },
+      {
+       "spi": "1624396",
+       "n": "M.Fagan-Walcott",
+       "p": "Savunma",
+       "j": 64,
+       "r": false
+      },
+      {
+       "spi": "1836308",
+       "n": "T.Renaud",
+       "p": "Orta Saha",
+       "j": 12,
+       "r": true,
+       "mp": 0,
+       "gs": 2
+      },
+      {
+       "spi": "2661171",
+       "n": "J.Altena",
+       "p": "Orta Saha",
+       "j": 23,
+       "r": false
+      },
+      {
+       "spi": "3038375",
+       "n": "L.Mendy",
+       "p": "Orta Saha",
+       "j": 78,
+       "r": false
+      },
+      {
+       "spi": "936632",
+       "n": "C.D.Borchgrevink",
+       "p": "Orta Saha",
+       "j": 2,
+       "r": false
+      },
+      {
+       "spi": "1381917",
+       "n": "J.McPake",
+       "p": "Orta Saha",
+       "j": 15,
+       "r": false
+      },
+      {
+       "spi": "1498069",
+       "n": "T.Magnusson",
+       "p": "Orta Saha",
+       "j": 22,
+       "r": false
+      },
+      {
+       "spi": "2608383",
+       "n": "J.Wilson",
+       "p": "Hücum",
+       "j": 21,
+       "r": true,
+       "mp": 0,
+       "gs": 3
+      },
+      {
+       "spi": "1869036",
+       "n": "C.Braga",
+       "p": "Hücum",
+       "j": 10,
+       "r": false
+      },
+      {
+       "spi": "2023685",
+       "n": "R.Mato",
+       "p": "Hücum",
+       "j": 74,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "2358923",
+       "n": "P.L.Kabore",
+       "p": "Hücum",
+       "j": 11,
+       "r": false
+      },
+      {
+       "spi": "2647475",
+       "n": "S.Guendouz",
+       "p": "Hücum",
+       "j": 19,
+       "r": true,
+       "mp": 0,
+       "gs": 2
+      },
+      {
+       "spi": "3027362",
+       "n": "S.Kerjota",
+       "p": "Hücum",
+       "j": 29,
+       "r": false
+      },
+      {
+       "spi": "1709625",
+       "n": "J.Williams Jr",
+       "p": "Hücum",
+       "j": 9,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      }
+     ]
+    },
+    "pm": true,
+    "pl": false,
+    "seid": "72201812",
+    "src": "Mixed",
+    "ei": 3416317,
+    "sp": 1,
+    "bp": 0
    }
   },
   "3416411": {
@@ -26719,36 +30022,36 @@
    "bas": "2026-12-30T22:30+03:00",
    "oran": {
     "ÇŞ 1-2": [
-     1.08,
-     77.8
-    ],
-    "1,5 Üst": [
-     1.08,
-     77.3
+     1.06,
+     78.6
     ],
     "Dep 1,5 Alt": [
-     1.1,
-     75.7
+     1.06,
+     78.1
+    ],
+    "1,5 Üst": [
+     1.09,
+     76.6
     ],
     "Korner 7,5 Üst": [
      1.11,
-     72.5
+     72.7
     ],
     "İY 0,5 Üst": [
-     1.16,
-     71.8
+     1.17,
+     71.4
     ],
     "Korner 11,5 Alt": [
      1.17,
-     69.0
+     68.8
     ],
     "Ev 2,5 Alt": [
-     1.22,
-     68.2
+     1.23,
+     67.6
     ],
     "3,5 Alt": [
-     1.25,
-     66.7
+     1.23,
+     67.7
     ],
     "İY Korner 3,5 Üst": [
      1.24,
@@ -26756,150 +30059,150 @@
     ],
     "İY Korner 5,5 Alt": [
      1.23,
-     65.8
-    ],
-    "İY 1,5 Alt": [
-     1.33,
-     62.4
-    ],
-    "Korner 8,5 Üst": [
-     1.3,
-     62.2
+     65.7
     ],
     "MS 1": [
-     1.37,
-     60.8
+     1.32,
+     63.0
     ],
-    "Dep 0,5 Üst": [
-     1.39,
-     59.9
+    "İY 1,5 Alt": [
+     1.32,
+     63.1
+    ],
+    "Korner 8,5 Üst": [
+     1.29,
+     62.5
     ],
     "Korner 10,5 Alt": [
      1.36,
-     59.5
+     59.3
     ],
     "Ev 1,5 Üst": [
+     1.42,
+     58.6
+    ],
+    "Dep 0,5 Üst": [
+     1.46,
+     57.2
+    ],
+    "Ev Korner 6,5 Alt": [
      1.43,
-     58.1
+     56.5
     ],
     "2,5 Üst": [
-     1.52,
-     54.8
-    ],
-    "KG Var": [
-     1.6,
-     52.0
-    ],
-    "Ev Korner 5,5 Üst": [
-     1.44,
-     56.1
+     1.55,
+     53.7
     ],
     "Korner 9,5 Üst": [
-     1.59,
-     50.9
+     1.58,
+     51.2
+    ],
+    "KG Yok": [
+     1.65,
+     50.5
     ],
     "İY Korner 4,5 Alt": [
      1.59,
      50.9
     ],
+    "KG Var": [
+     1.68,
+     49.5
+    ],
     "İY Korner 4,5 Üst": [
      1.65,
      49.1
     ],
-    "KG Yok": [
-     1.73,
-     48.0
-    ],
     "Korner 9,5 Alt": [
-     1.65,
-     49.1
+     1.66,
+     48.8
     ],
     "Dep Korner 3,5 Üst": [
      1.72,
      47.1
     ],
+    "2,5 Alt": [
+     1.8,
+     46.3
+    ],
     "Dep Korner 3,5 Alt": [
      1.53,
      52.9
     ],
-    "2,5 Alt": [
-     1.84,
-     45.2
-    ],
-    "Ev Korner 5,5 Alt": [
-     1.84,
-     43.9
+    "Dep 0,5 Alt": [
+     1.95,
+     42.8
     ],
     "Ev 1,5 Alt": [
-     1.98,
-     41.9
-    ],
-    "Dep 0,5 Alt": [
-     2.08,
-     40.1
+     2.01,
+     41.4
     ],
     "Korner 10,5 Üst": [
-     2,
-     40.5
+     1.98,
+     40.7
     ],
-    "ÇŞ X-2": [
-     2.07,
-     39.2
+    "Ev Korner 6,5 Üst": [
+     1.86,
+     43.5
     ],
     "İY 1,5 Üst": [
-     2.21,
-     37.6
+     2.26,
+     36.9
+    ],
+    "ÇŞ X-2": [
+     2.18,
+     37.0
     ],
     "Korner 8,5 Alt": [
-     2.14,
-     37.8
+     2.15,
+     37.5
     ],
     "İY Korner 5,5 Üst": [
-     2.37,
-     34.2
+     2.36,
+     34.3
     ],
     "İY Korner 3,5 Alt": [
      2.32,
      34.8
     ],
     "3,5 Üst": [
-     2.5,
-     33.3
+     2.58,
+     32.3
     ],
     "Ev 2,5 Üst": [
-     2.62,
-     31.8
+     2.57,
+     32.4
     ],
     "Korner 11,5 Üst": [
-     2.61,
-     31.0
+     2.58,
+     31.2
     ],
     "İY 0,5 Alt": [
-     2.96,
-     28.2
+     2.92,
+     28.6
     ],
     "Korner 7,5 Alt": [
-     2.93,
-     27.5
-    ],
-    "Dep 1,5 Üst": [
-     3.43,
-     24.3
-    ],
-    "MS X": [
-     3.75,
-     22.2
+     2.96,
+     27.3
     ],
     "1,5 Alt": [
-     3.67,
-     22.7
+     3.56,
+     23.4
+    ],
+    "MS X": [
+     3.89,
+     21.4
+    ],
+    "Dep 1,5 Üst": [
+     3.78,
+     21.9
     ],
     "MS 2": [
-     4.9,
-     17.0
+     5.33,
+     15.6
     ]
    },
-   "zaman": "2026-12-30T14:50+03:00",
+   "zaman": "2026-12-30T21:40+03:00",
    "iz": {
     "ÇŞ 1-X": []
    },
@@ -27421,40 +30724,40 @@
       "Thomas Meunier (sakat)"
      ]
     },
-    "durum": "tahmini",
+    "durum": "açıklandı",
     "dizilis": {
      "h": "4-2-3-1",
-     "a": "4-2-3-1"
+     "a": "3-4-2-1"
     },
     "on1": {
      "h": [
       "S. Lammens",
-      "H. Maguire",
-      "D. Dalot",
       "N. Mazraoui",
+      "H. Maguire",
       "L. Shaw",
-      "B. Fernandes",
+      "P. Dorgu",
       "Y. Tielemans",
-      "B. Mbeumo",
       "K. Mainoo",
-      "M. Rashford",
-      "J. Zirkzee"
+      "B. Mbeumo",
+      "B. Fernandes",
+      "A. Santos",
+      "M. Rashford"
      ],
      "a": [
       "R. Roefs",
-      "R. Mandava",
-      "L. O'Nien",
-      "K. Danso",
       "N. Mukiele",
-      "J. Ahoka",
-      "N. Sadiki",
-      "T. Tuterov",
+      "K. Danso",
+      "L. O'Nien",
       "T. Hume",
+      "N. Sadiki",
+      "J. Ahoka",
+      "R. Mandava",
       "J. T. Bi",
+      "T. Tuterov",
       "W. Isidor"
      ]
     },
-    "zaman": "2026-12-30T13:31+03:00",
+    "zaman": "2026-12-30T21:40+03:00",
     "kt": {
      "h": [
       10.4,
@@ -27464,7 +30767,489 @@
       8.9,
       17
      ]
+    },
+    "surpriz": {
+     "h": [
+      "D. Dalot",
+      "J. Zirkzee"
+     ],
+     "a": []
     }
+   },
+   "kadro": {
+    "h": {
+     "n": "Manchester United",
+     "lu": "https://smart-images.iddaa.com/soccer-team-logo/a9c41dea-6d86-4c93-8673-8a16ace8de3b.png",
+     "m": "M.Pochettino",
+     "f": "4-2-3-1",
+     "jc": "ea0000",
+     "jnc": "ffffff",
+     "p": [
+      {
+       "spi": "1624320",
+       "n": "S.Lammens",
+       "p": "Kaleci",
+       "lp": "Kaleci",
+       "j": 1,
+       "r": false,
+       "o": 1
+      },
+      {
+       "spi": "123689",
+       "n": "K.Darlow",
+       "p": "Kaleci",
+       "j": 12,
+       "r": true
+      },
+      {
+       "spi": "943506",
+       "n": "N.Mazraoui",
+       "p": "Savunma",
+       "lp": "Sağ Bek",
+       "j": 3,
+       "r": false,
+       "o": 2
+      },
+      {
+       "spi": "149380",
+       "n": "H.Maguire",
+       "p": "Savunma",
+       "lp": "Stoper",
+       "j": 5,
+       "r": false,
+       "o": 3
+      },
+      {
+       "spi": "190839",
+       "n": "L.Shaw",
+       "p": "Savunma",
+       "lp": "Stoper",
+       "j": 23,
+       "r": false,
+       "o": 4
+      },
+      {
+       "spi": "2631331",
+       "n": "P.Dorgu",
+       "p": "Savunma",
+       "lp": "Sol Bek",
+       "j": 13,
+       "r": false,
+       "o": 5
+      },
+      {
+       "spi": "2883991",
+       "n": "D.Armer",
+       "p": "Savunma",
+       "j": 57,
+       "r": true
+      },
+      {
+       "spi": "2691816",
+       "n": "A.Heaven",
+       "p": "Savunma",
+       "j": 26,
+       "r": true,
+       "mp": 9,
+       "gs": 0
+      },
+      {
+       "spi": "2534697",
+       "n": "H.Amass",
+       "p": "Savunma",
+       "j": 41,
+       "r": true
+      },
+      {
+       "spi": "817522",
+       "n": "D.Dalot",
+       "p": "Savunma",
+       "j": 2,
+       "r": true,
+       "mp": 17,
+       "gs": 0
+      },
+      {
+       "spi": "815732",
+       "n": "M.De Ligt",
+       "p": "Savunma",
+       "j": 4,
+       "i": false,
+       "s": false,
+       "m": true,
+       "mp": 3,
+       "gs": 0
+      },
+      {
+       "spi": "2264779",
+       "n": "L.Yoro",
+       "p": "Savunma",
+       "j": 15,
+       "i": true,
+       "s": false,
+       "m": true,
+       "mp": 11,
+       "gs": 0
+      },
+      {
+       "spi": "2284455",
+       "n": "A.Santos",
+       "p": "Orta Saha",
+       "lp": "Merkez Orta Saha",
+       "j": 17,
+       "r": false,
+       "o": 6
+      },
+      {
+       "spi": "2264945",
+       "n": "K.Mainoo",
+       "p": "Orta Saha",
+       "lp": "Merkez Orta Saha",
+       "j": 37,
+       "r": false,
+       "o": 7
+      },
+      {
+       "spi": "331737",
+       "n": "Y.Tielemans",
+       "p": "Orta Saha",
+       "lp": "Merkez Orta Saha",
+       "j": 18,
+       "r": false,
+       "o": 9
+      },
+      {
+       "spi": "288205",
+       "n": "B.Fernandes",
+       "p": "Orta Saha",
+       "lp": "Sol Kanat",
+       "j": 8,
+       "r": false,
+       "o": 10
+      },
+      {
+       "spi": "2724190",
+       "n": "T.Fletcher",
+       "p": "Orta Saha",
+       "j": 39,
+       "r": true
+      },
+      {
+       "spi": "2691744",
+       "n": "S.Lacey",
+       "p": "Orta Saha",
+       "j": 31,
+       "r": true,
+       "mp": 7,
+       "gs": 0
+      },
+      {
+       "spi": "1016803",
+       "n": "M.Ugarte",
+       "p": "Orta Saha",
+       "j": 25,
+       "i": true,
+       "s": false,
+       "m": true
+      },
+      {
+       "spi": "1413499",
+       "n": "B.Mbeumo",
+       "p": "Hücum",
+       "lp": "Sağ Kanat",
+       "j": 19,
+       "r": false,
+       "o": 8
+      },
+      {
+       "spi": "903830",
+       "n": "M.Rashford",
+       "p": "Hücum",
+       "lp": "Santrafor",
+       "j": 9,
+       "r": false,
+       "o": 11
+      },
+      {
+       "spi": "1886726",
+       "n": "A.Diallo",
+       "p": "Hücum",
+       "j": 16,
+       "r": true,
+       "mp": 8,
+       "gs": 0
+      },
+      {
+       "spi": "1382367",
+       "n": "J.Zirkzee",
+       "p": "Hücum",
+       "j": 11,
+       "r": true,
+       "mp": 13,
+       "gs": 1
+      },
+      {
+       "spi": "1632970",
+       "n": "B.Šeško",
+       "p": "Hücum",
+       "j": 30,
+       "i": true,
+       "s": false,
+       "m": true,
+       "mp": 4,
+       "gs": 1
+      }
+     ]
+    },
+    "a": {
+     "n": "Sunderland",
+     "lu": "https://smart-images.iddaa.com/soccer-team-logo/65b628e3-5398-491b-bc5b-915dd1229f88.png",
+     "m": "R.Le Bris",
+     "f": "3-4-2-1",
+     "jc": "344587",
+     "jnc": "cd9e85",
+     "p": [
+      {
+       "spi": "1988303",
+       "n": "R.Roefs",
+       "p": "Kaleci",
+       "lp": "Kaleci",
+       "j": 22,
+       "r": false,
+       "o": 1
+      },
+      {
+       "spi": "1986673",
+       "n": "M.Ellborg",
+       "p": "Kaleci",
+       "j": 31,
+       "r": true
+      },
+      {
+       "spi": "780014",
+       "n": "N.Mukiele",
+       "p": "Savunma",
+       "lp": "Stoper",
+       "j": 20,
+       "r": false,
+       "o": 2
+      },
+      {
+       "spi": "803610",
+       "n": "K.Danso",
+       "p": "Savunma",
+       "lp": "Stoper",
+       "j": 4,
+       "r": false,
+       "o": 3
+      },
+      {
+       "spi": "1642848",
+       "n": "T.Hume",
+       "p": "Savunma",
+       "lp": "Sağ Kanat",
+       "j": 32,
+       "r": false,
+       "o": 5
+      },
+      {
+       "spi": "929870",
+       "n": "R.Mandava",
+       "p": "Savunma",
+       "lp": "Sol Kanat",
+       "j": 17,
+       "r": false,
+       "o": 8
+      },
+      {
+       "spi": "3229112",
+       "n": "B.Kindon",
+       "p": "Savunma",
+       "j": 58,
+       "r": true
+      },
+      {
+       "spi": "1057153",
+       "n": "D.Ballard",
+       "p": "Savunma",
+       "j": 5,
+       "r": true,
+       "mp": 6,
+       "gs": 0
+      },
+      {
+       "spi": "3026632",
+       "n": "J.Jones",
+       "p": "Savunma",
+       "j": 48,
+       "r": true
+      },
+      {
+       "spi": "128587",
+       "n": "T.Meunier",
+       "p": "Savunma",
+       "j": 12,
+       "i": true,
+       "s": false,
+       "m": true,
+       "mp": 11,
+       "gs": 0
+      },
+      {
+       "spi": "365812",
+       "n": "L.O'Nien",
+       "p": "Orta Saha",
+       "lp": "Stoper",
+       "j": 13,
+       "r": false,
+       "o": 4
+      },
+      {
+       "spi": "2337853",
+       "n": "N.Sadiki",
+       "p": "Orta Saha",
+       "lp": "Merkez Orta Saha",
+       "j": 27,
+       "r": false,
+       "o": 6
+      },
+      {
+       "spi": "3054867",
+       "n": "Jules Ahoka",
+       "p": "Orta Saha",
+       "lp": "Merkez Orta Saha",
+       "j": 29,
+       "r": false,
+       "o": 7
+      },
+      {
+       "spi": "3056833",
+       "n": "J.Ta Bi",
+       "p": "Orta Saha",
+       "lp": "Santrafor",
+       "j": 37,
+       "r": false,
+       "o": 9
+      },
+      {
+       "spi": "2498299",
+       "n": "T.Tutierov",
+       "p": "Orta Saha",
+       "lp": "Santrafor",
+       "j": 57,
+       "r": false,
+       "o": 10
+      },
+      {
+       "spi": "3229108",
+       "n": "T.Proctor",
+       "p": "Orta Saha",
+       "j": 77,
+       "r": true
+      },
+      {
+       "spi": "3049259",
+       "n": "J.Whittaker",
+       "p": "Orta Saha",
+       "j": 40,
+       "r": true
+      },
+      {
+       "spi": "1742651",
+       "n": "E.Le Fée",
+       "p": "Orta Saha",
+       "j": 28,
+       "r": true,
+       "mp": 12,
+       "gs": 3
+      },
+      {
+       "spi": "117777",
+       "n": "G.Xhaka",
+       "p": "Orta Saha",
+       "j": 34,
+       "i": true,
+       "s": false,
+       "m": true,
+       "mp": 10,
+       "gs": 0
+      },
+      {
+       "spi": "247459",
+       "n": "A.Browne",
+       "p": "Orta Saha",
+       "j": 8,
+       "i": true,
+       "s": false,
+       "m": true
+      },
+      {
+       "spi": "2229694",
+       "n": "C.Talbi",
+       "p": "Orta Saha",
+       "j": 7,
+       "i": true,
+       "s": false,
+       "m": true,
+       "mp": 9,
+       "gs": 0
+      },
+      {
+       "spi": "1118043",
+       "n": "W.Isidor",
+       "p": "Hücum",
+       "lp": "Santrafor",
+       "j": 18,
+       "r": false,
+       "o": 11
+      },
+      {
+       "spi": "3229110",
+       "n": "F.Scott",
+       "p": "Hücum",
+       "j": 49,
+       "r": true
+      },
+      {
+       "spi": "2346779",
+       "n": "M.Fofana",
+       "p": "Hücum",
+       "j": 39,
+       "r": true,
+       "mp": 7,
+       "gs": 0
+      },
+      {
+       "spi": "1345190",
+       "n": "B.Brobbey",
+       "p": "Hücum",
+       "j": 9,
+       "i": true,
+       "s": false,
+       "m": true,
+       "mp": 9,
+       "gs": 3
+      },
+      {
+       "spi": "2125372",
+       "n": "N.D.Angulo Ramirez",
+       "p": "Hücum",
+       "j": 10,
+       "i": false,
+       "s": true,
+       "m": true,
+       "mp": 16,
+       "gs": 2
+      }
+     ]
+    },
+    "pm": false,
+    "pl": false,
+    "seid": "72221550",
+    "src": "Mixed",
+    "ei": 3416411,
+    "sp": 1,
+    "bp": 0
    }
   },
   "3416313": {
@@ -27493,17 +31278,17 @@
      1.36,
      61.1
     ],
-    "KG Yok": [
-     1.36,
-     61.0
-    ],
     "Ev 3,5 Alt": [
+     1.37,
+     60.7
+    ],
+    "KG Yok": [
      1.37,
      60.7
     ],
     "Dep 0,5 Alt": [
      1.41,
-     59.1
+     59.0
     ],
     "İY 1,5 Üst": [
      1.65,
@@ -27522,20 +31307,20 @@
      49.7
     ],
     "Dep 0,5 Üst": [
-     2.04,
-     40.9
+     2.03,
+     41.0
     ],
     "Ev 3,5 Üst": [
+     2.12,
+     39.3
+    ],
+    "KG Var": [
      2.12,
      39.3
     ],
     "Ev 2,5 Alt": [
      2.14,
      38.9
-    ],
-    "KG Var": [
-     2.13,
-     39.0
     ],
     "4,5 Üst": [
      2.63,
@@ -27554,7 +31339,7 @@
      22.2
     ]
    },
-   "zaman": "2026-12-30T14:50+03:00",
+   "zaman": "2026-12-30T21:40+03:00",
    "iz": {
     "MS 1": []
    },
@@ -28099,40 +31884,40 @@
       "Simon Murray (sakat)"
      ]
     },
-    "durum": "tahmini",
+    "durum": "açıklandı",
     "dizilis": {
      "h": "4-2-3-1",
-     "a": "4-4-2"
+     "a": "3-5-2"
     },
     "on1": {
      "h": [
       "I. Pandur",
-      "T. Rommens",
-      "O. Makhanya",
-      "E. Fernandez",
       "D. Sterling",
+      "E. Fernandez",
+      "O. Makhanya",
+      "T. Rommens",
       "N. Raskin",
       "T. P. Chukwuani",
-      "M. Kim",
       "B. Bouanani",
+      "M. Kim",
       "D. Gassama",
       "R. D. Naderi"
      ],
      "a": [
       "O. Goodman",
-      "I. Samuels",
-      "R. Astley",
       "J. Wright",
+      "R. Astley",
+      "I. Odutayo",
       "D. Wright",
-      "C. Reilly",
-      "E. Hamilton",
-      "R. Finnigan",
       "C. Jones",
-      "A. Hay",
-      "J. Westley"
+      "R. Finnigan",
+      "E. Hamilton",
+      "I. Samuels",
+      "J. Westley",
+      "A. Hay"
      ]
     },
-    "zaman": "2026-12-30T13:31+03:00",
+    "zaman": "2026-12-30T21:40+03:00",
     "kt": {
      "h": [
       11.6,
@@ -28142,7 +31927,357 @@
       10.1,
       20
      ]
+    },
+    "surpriz": {
+     "h": [],
+     "a": [
+      "C. Reilly"
+     ]
     }
+   },
+   "kadro": {
+    "h": {
+     "n": "Rangers",
+     "lu": "https://smart-images.iddaa.com/soccer-team-logo/c3eb2b25-fa29-4034-a31c-b5333e280c5d.png",
+     "m": "D.McInnes",
+     "jc": "076fdf",
+     "jnc": "ffffff",
+     "p": [
+      {
+       "spi": "287555",
+       "n": "L.Kelly",
+       "p": "Kaleci",
+       "j": 31,
+       "r": true
+      },
+      {
+       "spi": "1548155",
+       "n": "I.Pandur",
+       "p": "Kaleci",
+       "j": 1,
+       "r": false
+      },
+      {
+       "spi": "1969757",
+       "n": "T.Rommens",
+       "p": "Savunma",
+       "j": 25,
+       "r": false
+      },
+      {
+       "spi": "2183824",
+       "n": "E.Fernandez",
+       "p": "Savunma",
+       "j": 37,
+       "r": false
+      },
+      {
+       "spi": "2463273",
+       "n": "O.Makhanya",
+       "p": "Savunma",
+       "j": 24,
+       "r": false
+      },
+      {
+       "spi": "754698",
+       "n": "B.Godfrey",
+       "p": "Savunma",
+       "j": 4,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "796780",
+       "n": "D.Sterling",
+       "p": "Savunma",
+       "j": 21,
+       "r": false
+      },
+      {
+       "spi": "950468",
+       "n": "J.Penrice",
+       "p": "Savunma",
+       "j": 29,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "2702222",
+       "n": "V.Dragojevic",
+       "p": "Orta Saha",
+       "j": 22,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "1977325",
+       "n": "D.Gassama",
+       "p": "Orta Saha",
+       "j": 23,
+       "r": false
+      },
+      {
+       "spi": "2276815",
+       "n": "B.Bouanani",
+       "p": "Orta Saha",
+       "j": 26,
+       "r": false
+      },
+      {
+       "spi": "1724628",
+       "n": "T.P.Chukwuani",
+       "p": "Orta Saha",
+       "j": 42,
+       "r": false
+      },
+      {
+       "spi": "1241930",
+       "n": "N.Raskin",
+       "p": "Orta Saha",
+       "j": 43,
+       "r": false
+      },
+      {
+       "spi": "1626738",
+       "n": "C.Devlin",
+       "p": "Orta Saha",
+       "j": 14,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "1017879",
+       "n": "J.Cifuentes",
+       "p": "Orta Saha",
+       "j": 15,
+       "i": true,
+       "s": false,
+       "m": true
+      },
+      {
+       "spi": "2155520",
+       "n": "K.Kelsy",
+       "p": "Hücum",
+       "j": 19,
+       "r": true,
+       "mp": 0,
+       "gs": 5
+      },
+      {
+       "spi": "2289357",
+       "n": "R.D.Naderi",
+       "p": "Hücum",
+       "j": 20,
+       "r": false
+      },
+      {
+       "spi": "2836929",
+       "n": "K.Min-su",
+       "p": "Hücum",
+       "j": 10,
+       "r": false
+      },
+      {
+       "spi": "2867503",
+       "n": "F.Curtis",
+       "p": "Hücum",
+       "j": 52,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "237098",
+       "n": "L.Shankland",
+       "p": "Hücum",
+       "j": 7,
+       "r": true,
+       "mp": 0,
+       "gs": 3
+      },
+      {
+       "spi": "1083714",
+       "n": "B.Miovski",
+       "p": "Hücum",
+       "j": 28,
+       "r": true,
+       "mp": 0,
+       "gs": 1
+      }
+     ]
+    },
+    "a": {
+     "n": "Dundee",
+     "lu": "https://smart-images.iddaa.com/soccer-team-logo/bbdb7efb-a59c-43cf-a103-f85212d9dc8b.png",
+     "m": "D.Longwell",
+     "jc": "00274f",
+     "jnc": "ffffff",
+     "p": [
+      {
+       "spi": "2406999",
+       "n": "O.Goodman",
+       "p": "Kaleci",
+       "j": 1,
+       "r": false
+      },
+      {
+       "spi": "366374",
+       "n": "K.O'Hara",
+       "p": "Kaleci",
+       "j": 13,
+       "r": true
+      },
+      {
+       "spi": "2407005",
+       "n": "I.Odutayo",
+       "p": "Savunma",
+       "j": 3,
+       "r": false
+      },
+      {
+       "spi": "2431805",
+       "n": "M.Akinmboni",
+       "p": "Savunma",
+       "j": 6,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "3195406",
+       "n": "C.Oosenbrugh",
+       "p": "Savunma",
+       "j": 52,
+       "r": true
+      },
+      {
+       "spi": "800278",
+       "n": "J.Wright",
+       "p": "Savunma",
+       "j": 26,
+       "r": false
+      },
+      {
+       "spi": "1382193",
+       "n": "R.Astley",
+       "p": "Savunma",
+       "j": 4,
+       "r": false
+      },
+      {
+       "spi": "2065207",
+       "n": "I.Samuels",
+       "p": "Savunma",
+       "j": 12,
+       "r": false
+      },
+      {
+       "spi": "3040585",
+       "n": "E.Crombie",
+       "p": "Orta Saha",
+       "j": 99,
+       "r": true
+      },
+      {
+       "spi": "254829",
+       "n": "D.Wright",
+       "p": "Orta Saha",
+       "j": 7,
+       "r": false
+      },
+      {
+       "spi": "908362",
+       "n": "E.Hamilton",
+       "p": "Orta Saha",
+       "j": 48,
+       "r": false
+      },
+      {
+       "spi": "1340636",
+       "n": "C.Jones",
+       "p": "Orta Saha",
+       "j": 28,
+       "r": false
+      },
+      {
+       "spi": "1857914",
+       "n": "Z.Besir",
+       "p": "Orta Saha",
+       "j": 17,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "1948524",
+       "n": "B.Fink",
+       "p": "Orta Saha",
+       "j": 21,
+       "r": true,
+       "mp": 0,
+       "gs": 4
+      },
+      {
+       "spi": "2118606",
+       "n": "R.Finnigan",
+       "p": "Orta Saha",
+       "j": 8,
+       "r": false
+      },
+      {
+       "spi": "2793037",
+       "n": "J.Westley",
+       "p": "Hücum",
+       "j": 19,
+       "r": false
+      },
+      {
+       "spi": "2355135",
+       "n": "B.Wales",
+       "p": "Hücum",
+       "j": 9,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "2764511",
+       "n": "J.Bevan",
+       "p": "Hücum",
+       "j": 27,
+       "r": true,
+       "mp": 0,
+       "gs": 2
+      },
+      {
+       "spi": "2924827",
+       "n": "A.Hay",
+       "p": "Hücum",
+       "j": 11,
+       "r": false
+      },
+      {
+       "spi": "338631",
+       "n": "A.Forrest",
+       "p": "Hücum",
+       "j": 14,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      }
+     ]
+    },
+    "pm": true,
+    "pl": false,
+    "seid": "72201810",
+    "src": "Mixed",
+    "ei": 3416313,
+    "sp": 1,
+    "bp": 0
    }
   },
   "3416312": {
@@ -28151,53 +32286,49 @@
    "sp": 1,
    "bas": "2026-12-30T22:45+03:00",
    "oran": {
-    "1,5 Üst": [
-     1.06,
-     78.5
-    ],
     "ÇŞ 1-X": [
      1.07,
-     77.9
+     78.1
     ],
     "ÇŞ 1-2": [
      1.11,
-     75.7
+     75.6
+    ],
+    "İY 0,5 Üst": [
+     1.15,
+     72.5
     ],
     "Ev 2,5 Alt": [
      1.17,
-     71.2
-    ],
-    "İY 0,5 Üst": [
-     1.16,
-     72.0
+     70.8
     ],
     "Dep 1,5 Alt": [
-     1.2,
-     69.3
+     1.21,
+     68.8
     ],
     "Dep 0,5 Üst": [
-     1.25,
-     66.4
+     1.24,
+     66.8
     ],
     "3,5 Alt": [
-     1.28,
-     65.1
+     1.29,
+     64.5
     ],
     "İY 1,5 Alt": [
-     1.35,
-     61.8
-    ],
-    "2,5 Üst": [
-     1.48,
-     56.2
+     1.36,
+     61.1
     ],
     "KG Var": [
+     1.46,
+     57.2
+    ],
+    "2,5 Üst": [
      1.47,
-     56.5
+     56.8
     ],
     "Ev 1,5 Üst": [
-     1.52,
-     54.8
+     1.5,
+     55.4
     ],
     "MS 1": [
      1.55,
@@ -28208,55 +32339,55 @@
      46.3
     ],
     "Ev 1,5 Alt": [
-     1.84,
-     45.2
-    ],
-    "KG Yok": [
-     1.91,
-     43.5
+     1.86,
+     44.6
     ],
     "2,5 Alt": [
-     1.9,
-     43.8
+     1.93,
+     43.2
+    ],
+    "KG Yok": [
+     1.95,
+     42.8
     ],
     "İY 1,5 Üst": [
-     2.18,
-     38.2
+     2.14,
+     38.9
     ],
     "3,5 Üst": [
-     2.39,
-     34.9
+     2.34,
+     35.5
     ],
     "Dep 0,5 Alt": [
-     2.47,
-     33.6
+     2.5,
+     33.2
     ],
     "Dep 1,5 Üst": [
-     2.71,
-     30.7
-    ],
-    "İY 0,5 Alt": [
-     2.98,
-     28.0
+     2.67,
+     31.2
     ],
     "Ev 2,5 Üst": [
-     2.89,
-     28.8
+     2.84,
+     29.2
+    ],
+    "İY 0,5 Alt": [
+     3.03,
+     27.5
     ],
     "MS X": [
-     3.43,
-     24.3
-    ],
-    "MS 2": [
-     3.77,
-     22.1
+     3.41,
+     24.4
     ],
     "1,5 Alt": [
-     3.86,
-     21.5
+     3.95,
+     21.0
+    ],
+    "MS 2": [
+     3.8,
+     21.9
     ]
    },
-   "zaman": "2026-12-30T14:50+03:00",
+   "zaman": "2026-12-30T21:40+03:00",
    "iz": {
     "Korner 7,5 Üst": []
    },
@@ -28800,40 +32931,40 @@
       "Malik Dijksteel (sakat)"
      ]
     },
-    "durum": "tahmini",
+    "durum": "açıklandı",
     "dizilis": {
      "h": "4-2-3-1",
-     "a": "5-3-2"
+     "a": "3-5-2"
     },
     "on1": {
      "h": [
       "R. Sallinger",
-      "J. Obita",
-      "M. Ivezić",
-      "J. Kerr",
-      "A. Williams",
-      "M. C. Chaiwa",
       "J. Mulligan",
+      "M. Ivezić",
+      "J. Obita",
       "A. Mayor",
+      "M. C. Chaiwa",
+      "J. Newell",
+      "C. Wright",
       "J. McGrath",
       "M. Boyle",
       "O. Elding"
      ],
      "a": [
       "J. Chapman",
-      "A. Gogić",
-      "M. Fraser",
       "R. King",
-      "D. John",
+      "M. Fraser",
+      "H. Fieldson",
       "C. Ramsay",
-      "K. Phillips",
-      "F. Taylor",
       "P. Nsio",
+      "F. Taylor",
+      "A. Gogić",
+      "D. John",
       "I. Kabia",
-      "E. Sule"
+      "J. Young"
      ]
     },
-    "zaman": "2026-12-30T13:31+03:00",
+    "zaman": "2026-12-30T21:40+03:00",
     "kt": {
      "h": [
       10.7,
@@ -28842,6 +32973,16 @@
      "a": [
       10.2,
       20
+     ]
+    },
+    "surpriz": {
+     "h": [
+      "J. Kerr",
+      "A. Williams"
+     ],
+     "a": [
+      "K. Phillips",
+      "E. Sule"
      ]
     }
    },
@@ -29192,6 +33333,345 @@
       2
      ]
     ]
+   },
+   "kadro": {
+    "h": {
+     "n": "Hibernian",
+     "lu": "https://smart-images.iddaa.com/soccer-team-logo/f538e54e-a587-4c03-b2e8-5bf3fc3ca035.png",
+     "m": "M.Reedijk",
+     "jc": "057430",
+     "jnc": "ffffff",
+     "p": [
+      {
+       "spi": "275801",
+       "n": "R.Sallinger",
+       "p": "Kaleci",
+       "j": 1,
+       "r": false
+      },
+      {
+       "spi": "1014787",
+       "n": "J.Smith",
+       "p": "Kaleci",
+       "j": 13,
+       "r": true
+      },
+      {
+       "spi": "2256189",
+       "n": "A.D.Williams",
+       "p": "Savunma",
+       "j": 12,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "149391",
+       "n": "J.Obita",
+       "p": "Savunma",
+       "j": 21,
+       "r": false
+      },
+      {
+       "spi": "371318",
+       "n": "N.Cadden",
+       "p": "Savunma",
+       "j": 19,
+       "r": true,
+       "mp": 0,
+       "gs": 2
+      },
+      {
+       "spi": "606222",
+       "n": "J.Kerr",
+       "p": "Savunma",
+       "j": 6,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "95791",
+       "n": "G.Hanley",
+       "p": "Savunma",
+       "j": 4,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "1248046",
+       "n": "J.Iredale",
+       "p": "Savunma",
+       "j": 15,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "1836318",
+       "n": "C.Wright",
+       "p": "Orta Saha",
+       "j": 23,
+       "r": false
+      },
+      {
+       "spi": "2133528",
+       "n": "M.Ivezic",
+       "p": "Orta Saha",
+       "j": 5,
+       "r": false
+      },
+      {
+       "spi": "2395225",
+       "n": "M.Chaiwa",
+       "p": "Orta Saha",
+       "j": 14,
+       "r": false
+      },
+      {
+       "spi": "1745391",
+       "n": "J.Mulligan",
+       "p": "Orta Saha",
+       "j": 8,
+       "r": false
+      },
+      {
+       "spi": "2883981",
+       "n": "J.Devaney",
+       "p": "Orta Saha",
+       "j": 24,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "3049195",
+       "n": "Z.Bruce",
+       "p": "Orta Saha",
+       "j": 34,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "151059",
+       "n": "N.Joe",
+       "p": "Orta Saha",
+       "j": 11,
+       "r": false
+      },
+      {
+       "spi": "2259775",
+       "n": "T.Klidje",
+       "p": "Hücum",
+       "j": 18,
+       "r": true,
+       "mp": 0,
+       "gs": 1
+      },
+      {
+       "spi": "2426375",
+       "n": "A.Major",
+       "p": "Hücum",
+       "j": 3,
+       "r": false
+      },
+      {
+       "spi": "2770731",
+       "n": "O.Elding",
+       "p": "Hücum",
+       "j": 7,
+       "r": false
+      },
+      {
+       "spi": "758660",
+       "n": "J.McGrath",
+       "p": "Hücum",
+       "j": 17,
+       "r": false
+      },
+      {
+       "spi": "214308",
+       "n": "M.Boyle",
+       "p": "Hücum",
+       "j": 10,
+       "r": false
+      }
+     ]
+    },
+    "a": {
+     "n": "St Mirren",
+     "lu": "https://smart-images.iddaa.com/soccer-team-logo/13f110a6-91d0-4a6a-8fcc-a97655ef63ff.png",
+     "m": "C.McLeish",
+     "jc": "ffffff",
+     "jnc": "fefbfb",
+     "p": [
+      {
+       "spi": "3102344",
+       "n": "Grant Tamosevicius",
+       "p": "Kaleci",
+       "j": 35,
+       "r": true
+      },
+      {
+       "spi": "2009067",
+       "n": "J.Chapman",
+       "p": "Kaleci",
+       "j": 1,
+       "r": false
+      },
+      {
+       "spi": "2292679",
+       "n": "R.King",
+       "p": "Savunma",
+       "j": 5,
+       "r": false
+      },
+      {
+       "spi": "2836945",
+       "n": "H.Fieldson",
+       "p": "Savunma",
+       "j": 53,
+       "r": false
+      },
+      {
+       "spi": "1839462",
+       "n": "J.Richardson",
+       "p": "Savunma",
+       "j": 2,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "188087",
+       "n": "D.John",
+       "p": "Savunma",
+       "j": 3,
+       "r": false
+      },
+      {
+       "spi": "134220",
+       "n": "M.Fraser",
+       "p": "Savunma",
+       "j": 22,
+       "r": false
+      },
+      {
+       "spi": "1840078",
+       "n": "C.Ramsey",
+       "p": "Savunma",
+       "j": 47,
+       "r": false
+      },
+      {
+       "spi": "2271081",
+       "n": "L.Jackson",
+       "p": "Savunma",
+       "j": 6,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "2346639",
+       "n": "R.Carr",
+       "p": "Orta Saha",
+       "j": 8,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "2411233",
+       "n": "F.Taylor",
+       "p": "Orta Saha",
+       "j": 30,
+       "r": false
+      },
+      {
+       "spi": "2439265",
+       "n": "P.Nsio",
+       "p": "Orta Saha",
+       "j": 48,
+       "r": false
+      },
+      {
+       "spi": "2728986",
+       "n": "S.Ramos",
+       "p": "Orta Saha",
+       "j": 10,
+       "r": true,
+       "mp": 0,
+       "gs": 1
+      },
+      {
+       "spi": "191252",
+       "n": "L.Donnelly",
+       "p": "Orta Saha",
+       "j": 4,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "234496",
+       "n": "A.Gogic",
+       "p": "Orta Saha",
+       "j": 13,
+       "r": false
+      },
+      {
+       "spi": "2758543",
+       "n": "I.Kabia",
+       "p": "Hücum",
+       "j": 19,
+       "r": false
+      },
+      {
+       "spi": "2840817",
+       "n": "E.Sule",
+       "p": "Hücum",
+       "j": 9,
+       "r": true,
+       "mp": 0,
+       "gs": 4
+      },
+      {
+       "spi": "3074859",
+       "n": "L.Douglas",
+       "p": "Hücum",
+       "j": 32,
+       "r": true,
+       "mp": 0,
+       "gs": 0
+      },
+      {
+       "spi": "2052413",
+       "n": "J.Young",
+       "p": "Hücum",
+       "j": 20,
+       "r": false
+      },
+      {
+       "spi": "2062355",
+       "n": "N.Agrafiotis",
+       "p": "Hücum",
+       "j": 25,
+       "r": true,
+       "mp": 0,
+       "gs": 1
+      }
+     ]
+    },
+    "pm": true,
+    "pl": false,
+    "seid": "72201806",
+    "src": "Mixed",
+    "ei": 3416312,
+    "sp": 1,
+    "bp": 0
    }
   },
   "3418914": {
@@ -29201,175 +33681,175 @@
    "bas": "2026-12-31T03:00+03:00",
    "oran": {
     "Hnd (-7,5) 1: Detroit -7,5": [
-     1.44,
-     55.7
+     1.4,
+     57.1
     ],
     "Hnd (-7,5) 2: New Orleans +7,5": [
-     1.81,
-     44.3
+     1.86,
+     42.9
     ],
     "Hnd (-6,5) 1: Detroit -6,5": [
-     1.36,
-     58.8
+     1.33,
+     60.2
     ],
     "Hnd (-6,5) 2: New Orleans +6,5": [
-     1.94,
-     41.2
-    ],
-    "Ev 116,5 Alt": [
-     1.44,
-     55.7
-    ],
-    "Ev 116,5 Üst": [
-     1.81,
-     44.3
+     2.01,
+     39.8
     ],
     "Toplam 220,5 Alt": [
-     1.58,
-     50.6
+     1.44,
+     55.6
     ],
     "Toplam 220,5 Üst": [
-     1.62,
-     49.4
+     1.8,
+     44.4
     ],
     "Hnd (-11,5) 1: Detroit -11,5": [
-     1.87,
-     42.6
-    ],
-    "Hnd (-11,5) 2: New Orleans +11,5": [
-     1.39,
-     57.4
-    ],
-    "Hnd (-9,5) 1: Detroit -9,5": [
-     1.63,
-     49.1
-    ],
-    "Hnd (-9,5) 2: New Orleans +9,5": [
-     1.57,
-     50.9
-    ],
-    "MS 1 (Detroit kazanır)": [
-     1.06,
-     75.4
-    ],
-    "MS 2 (New Orleans kazanır)": [
-     3.25,
-     24.6
-    ],
-    "Dep 107,5 Alt": [
-     1.42,
-     56.4
-    ],
-    "Dep 107,5 Üst": [
-     1.84,
-     43.6
-    ],
-    "Toplam 217,5 Alt": [
-     1.81,
-     44.3
-    ],
-    "Toplam 217,5 Üst": [
-     1.44,
-     55.7
-    ],
-    "Toplam 219,5 Alt": [
-     1.65,
-     48.4
-    ],
-    "Toplam 219,5 Üst": [
-     1.55,
-     51.6
-    ],
-    "Toplam 223,5 Alt": [
-     1.39,
-     57.4
-    ],
-    "Toplam 223,5 Üst": [
-     1.87,
-     42.6
-    ],
-    "Hnd (-8,5) 1: Detroit -8,5": [
-     1.53,
-     52.3
-    ],
-    "Hnd (-8,5) 2: New Orleans +8,5": [
-     1.68,
-     47.7
-    ],
-    "Hnd (-10,5) 1: Detroit -10,5": [
-     1.75,
-     45.8
-    ],
-    "Hnd (-10,5) 2: New Orleans +10,5": [
-     1.48,
-     54.2
-    ],
-    "Dep 105,5 Alt": [
-     1.59,
-     50.3
-    ],
-    "Dep 105,5 Üst": [
-     1.61,
-     49.7
-    ],
-    "Toplam 221,5 Alt": [
-     1.51,
-     53.0
-    ],
-    "Toplam 221,5 Üst": [
-     1.7,
-     47.0
-    ],
-    "Dep 103,5 Alt": [
-     1.81,
-     44.1
-    ],
-    "Dep 103,5 Üst": [
-     1.43,
-     55.9
-    ],
-    "Ev 114,5 Alt": [
-     1.6,
-     50.0
-    ],
-    "Ev 114,5 Üst": [
-     1.6,
-     50.0
-    ],
-    "Hnd (-12,5) 1: Detroit -12,5": [
-     2.02,
-     39.7
-    ],
-    "Hnd (-12,5) 2: New Orleans +12,5": [
-     1.33,
-     60.3
-    ],
-    "Toplam 222,5 Alt": [
-     1.45,
-     55.1
-    ],
-    "Toplam 222,5 Üst": [
      1.78,
      44.9
     ],
+    "Hnd (-11,5) 2: New Orleans +11,5": [
+     1.45,
+     55.1
+    ],
+    "Hnd (-9,5) 1: Detroit -9,5": [
+     1.57,
+     50.9
+    ],
+    "Hnd (-9,5) 2: New Orleans +9,5": [
+     1.63,
+     49.1
+    ],
+    "MS 1 (Detroit kazanır)": [
+     1.06,
+     75.6
+    ],
+    "MS 2 (New Orleans kazanır)": [
+     3.28,
+     24.4
+    ],
+    "Toplam 217,5 Alt": [
+     1.63,
+     49.1
+    ],
+    "Toplam 217,5 Üst": [
+     1.57,
+     50.9
+    ],
+    "Toplam 219,5 Alt": [
+     1.5,
+     53.3
+    ],
+    "Toplam 219,5 Üst": [
+     1.71,
+     46.7
+    ],
+    "Hnd (-8,5) 1: Detroit -8,5": [
+     1.48,
+     54.0
+    ],
+    "Hnd (-8,5) 2: New Orleans +8,5": [
+     1.74,
+     46.0
+    ],
+    "Hnd (-10,5) 1: Detroit -10,5": [
+     1.67,
+     48.0
+    ],
+    "Hnd (-10,5) 2: New Orleans +10,5": [
+     1.54,
+     52.0
+    ],
+    "Dep 105,5 Alt": [
+     1.46,
+     54.8
+    ],
+    "Dep 105,5 Üst": [
+     1.77,
+     45.2
+    ],
+    "Dep 103,5 Alt": [
+     1.65,
+     48.4
+    ],
+    "Dep 103,5 Üst": [
+     1.55,
+     51.6
+    ],
+    "Hnd (-12,5) 1: Detroit -12,5": [
+     1.91,
+     41.9
+    ],
+    "Hnd (-12,5) 2: New Orleans +12,5": [
+     1.38,
+     58.1
+    ],
     "Toplam 218,5 Alt": [
-     1.72,
-     46.6
+     1.56,
+     51.2
     ],
     "Toplam 218,5 Üst": [
+     1.64,
+     48.8
+    ],
+    "Toplam 215,5 Alt": [
+     1.8,
+     44.4
+    ],
+    "Toplam 215,5 Üst": [
+     1.44,
+     55.6
+    ],
+    "Ev 111,5 Alt": [
+     1.86,
+     43.1
+    ],
+    "Ev 111,5 Üst": [
+     1.41,
+     56.9
+    ],
+    "Ev 113,5 Alt": [
+     1.63,
+     49.1
+    ],
+    "Ev 113,5 Üst": [
+     1.57,
+     50.9
+    ],
+    "Ev 115,5 Alt": [
+     1.45,
+     55.1
+    ],
+    "Ev 115,5 Üst": [
+     1.78,
+     44.9
+    ],
+    "Toplam 216,5 Alt": [
+     1.71,
+     46.7
+    ],
+    "Toplam 216,5 Üst": [
      1.5,
-     53.4
+     53.3
     ],
-    "Ev 112,5 Alt": [
-     1.82,
-     44.0
+    "Toplam 214,5 Alt": [
+     1.88,
+     42.5
     ],
-    "Ev 112,5 Üst": [
-     1.43,
-     56.0
+    "Toplam 214,5 Üst": [
+     1.39,
+     57.5
+    ],
+    "Dep 101,5 Alt": [
+     1.89,
+     42.4
+    ],
+    "Dep 101,5 Üst": [
+     1.39,
+     57.6
     ]
    },
-   "zaman": "2026-12-30T14:50+03:00",
+   "zaman": "2026-12-30T21:40+03:00",
    "iz": {
     "MS 1 (Detroit kazanır)": [
      [

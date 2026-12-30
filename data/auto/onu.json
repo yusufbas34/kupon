@@ -623,7 +623,7 @@
  },
  "2026-12-30": {
   "3416314|1,5 Üst": {
-   "zaman": "2026-12-30T14:50+03:00",
+   "zaman": "2026-12-30T21:40+03:00",
    "eksik0": {
     "h": [
      "Lyall Cameron (sakat)",
@@ -636,13 +636,17 @@
      "Sebastian Tounekti (sakat)"
     ]
    },
+   "kadro": true,
    "durum": "bekliyor",
    "son": false,
    "hazir": false,
-   "not_": []
+   "not_": [
+    "Dundee Utd: beklenen 11'den 1 değişiklik, olağan",
+    "Celtic: beklenen 11'den 2 değişiklik, olağan"
+   ]
   },
   "3416410|1,5 Üst": {
-   "zaman": "2026-12-30T14:50+03:00",
+   "zaman": "2026-12-30T21:40+03:00",
    "eksik0": {
     "h": [
      "Darnell Furlong (sakat)",
@@ -709,7 +713,7 @@
    ]
   },
   "3416407|Korner 13,5 Alt": {
-   "zaman": "2026-12-30T14:50+03:00",
+   "zaman": "2026-12-30T21:40+03:00",
    "eksik0": {
     "h": [
      "Ewen Jaouen (sakat)",
@@ -722,13 +726,17 @@
      "Nicolò Savona (sakat)"
     ]
    },
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
-   "not_": []
+   "kadro": true,
+   "durum": "tamam",
+   "son": true,
+   "hazir": true,
+   "not_": [
+    "Newcastle Utd: beklenen 11'den 2 değişiklik, olağan",
+    "Nottingham F.: beklenen 11'den 3 değişiklik, olağan"
+   ]
   },
   "3416412|Korner 6,5 Üst": {
-   "zaman": "2026-12-30T14:50+03:00",
+   "zaman": "2026-12-30T21:40+03:00",
    "eksik0": {
     "h": [
      "Ben Chilwell (sakat)",
@@ -746,13 +754,17 @@
      "Julián Araujo (sakat)"
     ]
    },
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
-   "not_": []
+   "kadro": true,
+   "durum": "tamam",
+   "son": true,
+   "hazir": true,
+   "not_": [
+    "Crystal Palace: beklenen 11'den 3 değişiklik, olağan",
+    "Bournemouth: beklenen 11'den 3 değişiklik, olağan"
+   ]
   },
   "3416408|Korner 14,5 Alt": {
-   "zaman": "2026-12-30T14:50+03:00",
+   "zaman": "2026-12-30T21:40+03:00",
    "eksik0": {
     "h": [
      "Amadou Onana (sakat)",
@@ -775,7 +787,7 @@
    "not_": []
   },
   "3416406|Korner 13,5 Alt": {
-   "zaman": "2026-12-30T14:50+03:00",
+   "zaman": "2026-12-30T21:40+03:00",
    "eksik0": {
     "h": [
      "Caleb Yirenkyi (cezalı)",
@@ -793,13 +805,17 @@
      "Rico Henry (sakat)"
     ]
    },
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
-   "not_": []
+   "kadro": true,
+   "durum": "tamam",
+   "son": true,
+   "hazir": true,
+   "not_": [
+    "Coventry: beklenen 11'den 3 değişiklik, olağan",
+    "Brentford: beklenen 11'den 2 değişiklik, olağan"
+   ]
   },
   "3416409|ÇŞ X-2": {
-   "zaman": "2026-12-30T14:50+03:00",
+   "zaman": "2026-12-30T21:40+03:00",
    "eksik0": {
     "h": [
      "Benjamin Lecomte (sakat)",
@@ -812,13 +828,17 @@
      "Kepa Arrizabalaga (sakat)"
     ]
    },
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
-   "not_": []
+   "kadro": true,
+   "durum": "tamam",
+   "son": true,
+   "hazir": true,
+   "not_": [
+    "Fulham: beklenen 11'den 2 değişiklik, olağan",
+    "Arsenal: beklenen 11'den 3 değişiklik, olağan"
+   ]
   },
   "3416317|ÇŞ X-2": {
-   "zaman": "2026-12-30T14:50+03:00",
+   "zaman": "2026-12-30T21:40+03:00",
    "eksik0": {
     "h": [
      "Morgan Boyes (sakat)",
@@ -831,13 +851,17 @@
      "Stephen Kingsley (sakat)"
     ]
    },
+   "kadro": true,
    "durum": "bekliyor",
    "son": false,
    "hazir": false,
-   "not_": []
+   "not_": [
+    "St. Johnstone: beklenen 11'den 2 değişiklik, olağan",
+    "Hearts: beklenen 11'den 3 değişiklik, olağan"
+   ]
   },
   "3416411|ÇŞ 1-X": {
-   "zaman": "2026-12-30T14:50+03:00",
+   "zaman": "2026-12-30T21:40+03:00",
    "eksik0": {
     "h": [
      "Benjamin Šeško (sakat)",
@@ -858,13 +882,16 @@
      "Thomas Meunier (sakat)"
     ]
    },
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
-   "not_": []
+   "kadro": true,
+   "durum": "tamam",
+   "son": true,
+   "hazir": true,
+   "not_": [
+    "Man. Utd: beklenen 11'den 2 değişiklik, olağan"
+   ]
   },
   "3416313|MS 1": {
-   "zaman": "2026-12-30T14:50+03:00",
+   "zaman": "2026-12-30T21:40+03:00",
    "eksik0": {
     "h": [
      "Daisuke Yokota (sakat)",
@@ -879,13 +906,16 @@
      "Simon Murray (sakat)"
     ]
    },
+   "kadro": true,
    "durum": "bekliyor",
    "son": false,
    "hazir": false,
-   "not_": []
+   "not_": [
+    "Dundee: beklenen 11'den 1 değişiklik, olağan"
+   ]
   },
   "3416312|Korner 7,5 Üst": {
-   "zaman": "2026-12-30T14:50+03:00",
+   "zaman": "2026-12-30T21:40+03:00",
    "eksik0": {
     "h": [
      "Ante Šuto (sakat)",
@@ -899,13 +929,17 @@
      "Malik Dijksteel (sakat)"
     ]
    },
+   "kadro": true,
    "durum": "bekliyor",
    "son": false,
    "hazir": false,
-   "not_": []
+   "not_": [
+    "Hibernian: beklenen 11'den 2 değişiklik, olağan",
+    "St. Mirren: beklenen 11'den 2 değişiklik, olağan"
+   ]
   },
   "3418914|MS 1 (Detroit kazanır)": {
-   "zaman": "2026-12-30T14:50+03:00",
+   "zaman": "2026-12-30T21:40+03:00",
    "nba0": {
     "h": [
      "Jalen Duren",
@@ -927,7 +961,7 @@
    ]
   },
   "3416408|İY 1,5 Üst": {
-   "zaman": "2026-12-30T14:50+03:00",
+   "zaman": "2026-12-30T21:40+03:00",
    "eksik0": {
     "h": [
      "Amadou Onana (sakat)",
@@ -946,17 +980,17 @@
    },
    "oran": [
     1.84,
-    1.79
+    1.78
    ],
    "durum": "bekliyor",
    "son": false,
    "hazir": false,
    "not_": [
-    "Oran 1,84 → 1,79, belirgin değişiklik yok"
+    "Oran 1,84 → 1,78, belirgin değişiklik yok"
    ]
   },
   "3416410|3,5 Üst": {
-   "zaman": "2026-12-30T14:50+03:00",
+   "zaman": "2026-12-30T21:40+03:00",
    "eksik0": {
     "h": [
      "Darnell Furlong (sakat)",
@@ -974,17 +1008,17 @@
    },
    "oran": [
     2.21,
-    2.64
+    2.62
    ],
    "durum": "dikkat",
    "son": false,
    "hazir": false,
    "not_": [
-    "Oran 2,21 → 2,64 yükseldi: piyasa bu seçime 7 puan daha az güveniyor"
+    "Oran 2,21 → 2,62 yükseldi: piyasa bu seçime 7 puan daha az güveniyor"
    ]
   },
   "3416412|Korner 10,5 Üst": {
-   "zaman": "2026-12-30T14:50+03:00",
+   "zaman": "2026-12-30T21:40+03:00",
    "eksik0": {
     "h": [
      "Ben Chilwell (sakat)",
@@ -1002,15 +1036,69 @@
      "Julián Araujo (sakat)"
     ]
    },
+   "kadro": true,
    "oran": [
     1.99,
-    1.99
+    1.96
    ],
+   "durum": "tamam",
+   "son": true,
+   "hazir": true,
+   "not_": [
+    "Crystal Palace: beklenen 11'den 3 değişiklik, olağan",
+    "Bournemouth: beklenen 11'den 3 değişiklik, olağan",
+    "Oran 1,99 → 1,96, belirgin değişiklik yok"
+   ]
+  },
+  "3416317|1,5 Üst": {
+   "zaman": "2026-12-30T21:40+03:00",
+   "eksik0": {
+    "h": [
+     "Morgan Boyes (sakat)",
+     "Unax Álvarez (sakat)"
+    ],
+    "a": [
+     "Calvin Miller (sakat)",
+     "Craig Halkett (sakat)",
+     "Harry Milne (sakat)",
+     "Stephen Kingsley (sakat)"
+    ]
+   },
+   "kadro": true,
    "durum": "bekliyor",
    "son": false,
    "hazir": false,
    "not_": [
-    "Oran 1,99 → 1,99, belirgin değişiklik yok"
+    "St. Johnstone: beklenen 11'den 2 değişiklik, olağan",
+    "Hearts: beklenen 11'den 3 değişiklik, olağan"
+   ]
+  },
+  "3416406|1,5 Üst": {
+   "zaman": "2026-12-30T21:40+03:00",
+   "eksik0": {
+    "h": [
+     "Caleb Yirenkyi (cezalı)",
+     "Haji Wright (sakat)",
+     "Josh Eccles (sakat)",
+     "Taiwo Awoniyi (sakat)"
+    ],
+    "a": [
+     "Aaron Hickey (sakat)",
+     "Antoni Milambo (sakat)",
+     "Callum Wilson (sakat)",
+     "Jannik Schuster (sakat)",
+     "Kaye Furo (sakat)",
+     "Nathan Collins (sakat)",
+     "Rico Henry (sakat)"
+    ]
+   },
+   "kadro": true,
+   "durum": "tamam",
+   "son": true,
+   "hazir": true,
+   "not_": [
+    "Coventry: beklenen 11'den 3 değişiklik, olağan",
+    "Brentford: beklenen 11'den 2 değişiklik, olağan"
    ]
   }
  }
