@@ -196,7 +196,8 @@
        "o": null,
        "kod": null,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "x": 1.31
       },
       {
        "id": 214263,
@@ -215,7 +216,8 @@
        "o": null,
        "kod": null,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "x": 1.31
       },
       {
        "id": 214269,
@@ -234,7 +236,8 @@
        "o": null,
        "kod": null,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "x": 1.26
       },
       {
        "id": 654350,
@@ -253,7 +256,9 @@
        "o": null,
        "kod": null,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "xs": 1,
+       "xg": "2026-12-30"
       },
       {
        "id": 211231,
@@ -417,8 +422,8 @@
        3
       ],
       "dis": [
-       5.21,
-       8
+       11.27,
+       11
       ],
       "tutan": 1,
       "yatan": 2,
@@ -433,8 +438,8 @@
        0
       ],
       "dis": [
-       1.75,
-       3
+       2.21,
+       4
       ],
       "tutan": 0,
       "yatan": 0,
@@ -528,7 +533,7 @@
        "res": "pending",
        "skor": null,
        "m": "Ipswich Town – Chelsea",
-       "x": 1.21
+       "x": 1.24
       },
       {
        "id": 654349,
@@ -544,7 +549,7 @@
         88
        ],
        "sira": 19,
-       "o": 1.05,
+       "o": 1,
        "kod": 3418709,
        "res": "pending",
        "skor": null,
@@ -810,7 +815,7 @@
        "kod": null,
        "res": "pending",
        "skor": null,
-       "x": 1.15
+       "x": 1.16
       },
       {
        "id": 210226,
@@ -858,11 +863,11 @@
       "pr": 2.6,
       "ort": 83.3,
       "ic": [
-       1.16,
-       2
+       1.1,
+       1
       ],
       "dis": [
-       14.97,
+       15.48,
        20
       ],
       "tutan": 1,
@@ -1332,5 +1337,5 @@
    ]
   }
  ],
- "zaman": "2026-12-30T13:32+03:00"
+ "zaman": "2026-12-30T22:46+03:00"
 }

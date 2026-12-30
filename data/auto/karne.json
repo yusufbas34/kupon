@@ -202,20 +202,20 @@
   "pay": 0.0297
  },
  "pay": {
-  "n": 519,
+  "n": 556,
   "kayip": {
-   "oransal": 0.7851,
-   "üs": 0.7876,
-   "shin": 0.7847
+   "oransal": 0.7882,
+   "üs": 0.7919,
+   "shin": 0.7884
   },
   "fark": {
    "üs": [
-    0.0025,
-    0.0063
+    0.0037,
+    0.0061
    ],
    "shin": [
-    -0.0003,
-    0.0033
+    0.0003,
+    0.0032
    ]
   }
  },
@@ -302,19 +302,19 @@
     "n": 21,
     "tutan": 16,
     "beklenen": 16.2,
-    "bekleyen": 14
+    "bekleyen": 12
    },
    "cikan": {
     "n": 3,
     "tutan": 3,
     "beklenen": 2.3,
-    "bekleyen": 0
+    "bekleyen": 2
    },
    "giren": {
     "n": 2,
     "tutan": 2,
     "beklenen": 1.5,
-    "bekleyen": 0
+    "bekleyen": 2
    }
   },
   "kupon": {
