@@ -1,5 +1,5 @@
 {
- "zaman": "2026-12-31T17:00+03:00",
+ "zaman": "2026-12-31T18:11+03:00",
  "esik": {
   "n": 20,
   "z": -2,
@@ -9,14 +9,14 @@
  },
  "tur": {
   "gol": {
-   "n": 14,
-   "tutan": 9,
-   "beklenen": 10.8,
+   "n": 15,
+   "tutan": 10,
+   "beklenen": 11.6,
    "cesit": {
     "Maçta 1,5 Üst": {
-     "n": 14,
-     "tutan": 9,
-     "beklenen": 10.8,
+     "n": 15,
+     "tutan": 10,
+     "beklenen": 11.6,
      "okuma": 1,
      "ders": null
     },
@@ -61,9 +61,9 @@
    "ad": "Korner"
   },
   "sonuc": {
-   "n": 16,
-   "tutan": 13,
-   "beklenen": 12.6,
+   "n": 17,
+   "tutan": 14,
+   "beklenen": 13.3,
    "cesit": {
     "ÇŞ 1-2": {
      "n": 4,
@@ -73,9 +73,9 @@
      "ders": null
     },
     "ÇŞ 1-X ve X-2": {
-     "n": 10,
-     "tutan": 8,
-     "beklenen": 7.9,
+     "n": 11,
+     "tutan": 9,
+     "beklenen": 8.6,
      "okuma": 1,
      "ders": null
     },
@@ -178,11 +178,11 @@
    "ad": "Oran 1,07 ve altı"
   },
   "dn": {
-   "n": 26,
-   "tutan": 22,
-   "beklenen": 20.9,
-   "son_n": 26,
-   "z": 0.54,
+   "n": 27,
+   "tutan": 23,
+   "beklenen": 21.7,
+   "son_n": 27,
+   "z": 0.64,
    "dinlenme": null,
    "suphe": false,
    "ad": "Nesine'nin oran vermediği seçim"
@@ -209,10 +209,10 @@
   ]
  ],
  "kapanis": {
-  "n": 34,
+  "n": 36,
   "dustu": {
-   "n": 11,
-   "tutan": 5
+   "n": 13,
+   "tutan": 6
   },
   "ayni": {
    "n": 9,
@@ -222,7 +222,7 @@
    "n": 14,
    "tutan": 7
   },
-  "ort": -0.82,
+  "ort": -0.68,
   "tur": {
    "gol": [
     9,
@@ -233,12 +233,12 @@
     0.5
    ],
    "sonuc": [
-    6,
-    0.33
+    7,
+    0.69
    ],
    "genel": [
-    15,
-    -1.94
+    16,
+    -1.79
    ]
   }
  },
@@ -252,23 +252,34 @@
   "s3418707|ÇŞ 1-X": [
    "dn"
   ],
-  "3418709|ÇŞ 1-X": [],
-  "t3418709|1,5 Üst": [
-   "dn"
-  ],
   "g3418708|3,5 Üst": [],
-  "g3418707|İY 1,5 Üst": [],
-  "g3418709|Korner 10,5 Üst": [
-   "korner"
-  ]
+  "g3418707|İY 1,5 Üst": []
  },
  "sayim": {
   "sans": 10,
   "okuma": 15,
   "arada": 8,
-  "belirsiz": 20
+  "belirsiz": 21
  },
  "yatan": [
+  {
+   "tur": "genel",
+   "gun": "2026-12-31",
+   "kupon": "Genel Kupon",
+   "kod": "g3418709",
+   "m": "AL Ettifaq – AL Fayha",
+   "l": "Suudi Arabistan Pro Lig",
+   "p": "Korner 10,5 Üst",
+   "o": "1,91",
+   "pr": 39,
+   "skor": "İY 1-0, MS 2-1, korner 2-8",
+   "karar": "belirsiz",
+   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "isaret": [
+    "korner"
+   ],
+   "kapanis": 1.9
+  },
   {
    "tur": "genel",
    "gun": "2026-12-30",

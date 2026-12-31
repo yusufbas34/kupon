@@ -1005,5 +1005,28 @@
    "res": "won",
    "score": "İY 54-57, MS 115-97"
   }
+ },
+ "2026-12-31": {
+  "3418709|ÇŞ 1-X": {
+   "m": "AL Ettifaq – AL Fayha",
+   "p": "ÇŞ 1-X",
+   "pr": 72,
+   "res": "won",
+   "score": "İY 1-0, MS 2-1"
+  },
+  "3418709|1,5 Üst": {
+   "m": "AL Ettifaq – AL Fayha",
+   "p": "1,5 Üst",
+   "pr": 77,
+   "res": "won",
+   "score": "İY 1-0, MS 2-1"
+  },
+  "3418709|Korner 10,5 Üst": {
+   "m": "AL Ettifaq – AL Fayha",
+   "p": "Korner 10,5 Üst",
+   "pr": 39,
+   "res": "lost",
+   "score": "İY 1-0, MS 2-1, korner 2-8"
+  }
  }
 }

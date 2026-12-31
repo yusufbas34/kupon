@@ -3,26 +3,26 @@
   "bas": "2026-12-25",
   "son": "2026-12-31",
   "kupon": {
-   "n": 30,
-   "tutan": 19,
-   "beklenen": 19.0,
-   "donus": 22.3,
-   "bekleyen": 3
+   "n": 31,
+   "tutan": 20,
+   "beklenen": 19.8,
+   "donus": 23.5,
+   "bekleyen": 2
   },
   "tur": {
    "Sürpriz": {
-    "n": 5,
+    "n": 6,
     "tutan": 0,
     "beklenen": 0.3,
     "donus": 0.0,
-    "bekleyen": 1
+    "bekleyen": 0
    },
    "Günün Tek Maçı": {
-    "n": 3,
-    "tutan": 3,
-    "beklenen": 2.4,
-    "donus": 3.3,
-    "bekleyen": 1
+    "n": 4,
+    "tutan": 4,
+    "beklenen": 3.1,
+    "donus": 4.5,
+    "bekleyen": 0
    },
    "Basket": {
     "n": 4,
@@ -61,9 +61,9 @@
    }
   },
   "secim": {
-   "n": 53,
-   "tutan": 42,
-   "beklenen": 40.8
+   "n": 55,
+   "tutan": 44,
+   "beklenen": 42.3
   },
   "neden": {
    "sans": 2,
@@ -72,9 +72,9 @@
    "belirsiz": 1
   },
   "satir": [
-   "30 kuponun 19 tanesi tuttu, beklenen 19,0: beklendiği kadar.",
-   "Hepsi eşit oynansaydı 100 birimin 74 birimi dönerdi.",
-   "En iyi giden: Günün Tek Maçı (3/3).",
+   "31 kuponun 20 tanesi tuttu, beklenen 19,8: beklendiği kadar.",
+   "Hepsi eşit oynansaydı 100 birimin 76 birimi dönerdi.",
+   "En iyi giden: Günün Tek Maçı (4/4).",
    "En çok zorlanan: 1,5 Üst (2/7)."
   ],
   "yorum": null,
@@ -161,26 +161,26 @@
    "bas": "2026-12-28",
    "son": "2027-01-03",
    "kupon": {
-    "n": 18,
-    "tutan": 12,
-    "beklenen": 11.8,
-    "donus": 14.02,
-    "bekleyen": 3
+    "n": 19,
+    "tutan": 13,
+    "beklenen": 12.6,
+    "donus": 15.22,
+    "bekleyen": 2
    },
    "tur": {
     "Sürpriz": {
-     "n": 3,
+     "n": 4,
      "tutan": 0,
      "beklenen": 0.2,
      "donus": 0.0,
-     "bekleyen": 1
+     "bekleyen": 0
     },
     "Günün Tek Maçı": {
-     "n": 3,
-     "tutan": 3,
-     "beklenen": 2.4,
-     "donus": 3.3,
-     "bekleyen": 1
+     "n": 4,
+     "tutan": 4,
+     "beklenen": 3.1,
+     "donus": 4.5,
+     "bekleyen": 0
     },
     "Basket": {
      "n": 2,
@@ -212,9 +212,9 @@
     }
    },
    "secim": {
-    "n": 31,
-    "tutan": 25,
-    "beklenen": 24.2
+    "n": 33,
+    "tutan": 27,
+    "beklenen": 25.7
    },
    "neden": {
     "sans": 1,
@@ -222,8 +222,8 @@
     "arada": 1
    },
    "satir": [
-    "18 kuponun 12 tanesi tuttu, beklenen 11,8: beklendiği kadar. Sayı az, hüküm vermek için erken.",
-    "Hepsi eşit oynansaydı 100 birimin 78 birimi dönerdi.",
+    "19 kuponun 13 tanesi tuttu, beklenen 12,6: beklendiği kadar. Sayı az, hüküm vermek için erken.",
+    "Hepsi eşit oynansaydı 100 birimin 80 birimi dönerdi.",
     "En iyi giden: Basket (2/2).",
     "En çok zorlanan: 1,5 Üst (1/4)."
    ],
