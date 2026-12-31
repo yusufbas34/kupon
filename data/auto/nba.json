@@ -955,6 +955,31 @@
    "ea": [
     "Nolan Traore"
    ]
+  },
+  {
+   "c": 3420786,
+   "t": "2027-01-01T04:00+03:00",
+   "h": "New Orleans",
+   "a": "LA Lakers",
+   "eh": [
+    "Michael Porter Jr.",
+    "Saddiq Bey"
+   ],
+   "ea": []
+  },
+  {
+   "c": 3420787,
+   "t": "2027-01-01T04:00+03:00",
+   "h": "Oklahoma",
+   "a": "Miami",
+   "eh": [
+    "Chet Holmgren",
+    "Ajay Mitchell",
+    "Jalen Williams",
+    "Thomas Sorber",
+    "Cason Wallace"
+   ],
+   "ea": []
   }
  ]
 }

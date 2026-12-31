@@ -8,50 +8,50 @@ En güvenilir kupon %77,0; art arda 5 basamak ≈ %27,1. Şu türlerde 2 kupon �
 3418708 | 18:10 AL Khlood – AL Hazem | Suudi Arabistan Pro Lig | 1,5 Üst 1,19 | piyasa 77.5 model 79.2 geçmiş 81.5 · Avrupa piyasası 77.5 → %78 (başa baş %84,0) | alt: - | ⚠ Nesine'de yok, dış oran
   birleşik: gol 3,1 (1,5Ü %82, 2,5Ü %60, 3,5Ü %38) | korner 10,1 (7,5Ü %76, 8,5Ü %65, 9,5Ü %54, 10,5Ü %42)
   eksik (BSD): AL Khlood: bildirilen eksik yok; AL Hazem: bildirilen eksik yok
-  oran hareketi: 3,5 Üst 2,32→2,14, Dep 1,5 Üst 2,19→2,07, 2,5 Üst 1,46→1,39, 3,5 Alt 1,23→1,28
+  oran hareketi: Dep 1,5 Üst 2,19→2,02, 3,5 Üst 2,32→2,14, MS 2 2,83→2,69, 2,5 Üst 1,46→1,39
 3418707 | 20:00 AL Ittihad – AL Taawoun | Suudi Arabistan Pro Lig | 1,5 Üst 1,15 | piyasa 79.7 model 79.4 geçmiş 76.4 · Avrupa piyasası 79.7 → %78 (başa baş %87,0) | alt: - | ⚠ Nesine'de yok, dış oran
   birleşik: gol 2,8 (1,5Ü %76, 2,5Ü %52, 3,5Ü %30) | korner 10,5 (7,5Ü %80, 8,5Ü %70, 9,5Ü %59, 10,5Ü %47)
   eksik (BSD): AL Ittihad: Hamed Al-Ghamdi (sakat); AL Taawoun: Bassam Al-Hurayji (cezalı)
-  oran hareketi: MS 1 1,37→1,31, Dep 1,5 Üst 2,65→2,78, ÇŞ X-2 1,83→1,94, Ev 1,5 Alt 1,97→2,09
+  oran hareketi: Dep 0,5 Alt 2,25→2,08, MS 1 1,37→1,28, Ev 1,5 Üst 1,35→1,28, Dep 0,5 Üst 1,24→1,30
 
 ## Maç Sonucu Kuponu 1 · oran 1,20 · güven %56.9 · risk: pas (başa baş için güven %83,3 gerekir)
 s3418707 | 20:00 AL Ittihad – AL Taawoun | Suudi Arabistan Pro Lig | ÇŞ 1-X 1,10 | piyasa 82.5 model 76.2 geçmiş 81.4 · Avrupa piyasası 82.5 → %79 (başa baş %90,9) | alt: - | ⚠ Nesine'de yok, dış oran
   birleşik: gol 2,8 (1,5Ü %76, 2,5Ü %52, 3,5Ü %30) | korner 10,5 (7,5Ü %80, 8,5Ü %70, 9,5Ü %59, 10,5Ü %47)
   eksik (BSD): AL Ittihad: Hamed Al-Ghamdi (sakat); AL Taawoun: Bassam Al-Hurayji (cezalı)
-  oran hareketi: MS 1 1,37→1,31, Dep 1,5 Üst 2,65→2,78, ÇŞ X-2 1,83→1,94, Ev 1,5 Alt 1,97→2,09
+  oran hareketi: Dep 0,5 Alt 2,25→2,08, MS 1 1,37→1,28, Ev 1,5 Üst 1,35→1,28, Dep 0,5 Üst 1,24→1,30
 3418709 | 16:10 AL Ettifaq – AL Fayha | Suudi Arabistan Pro Lig | ÇŞ 1-X 1,09 | piyasa 74.2 model 73.9 geçmiş 69.3 · Avrupa piyasası 74.2 → %72 (başa baş %91,7) | alt: - | ⚠ güven %75 altında
   birleşik: gol 2,9 (1,5Ü %78, 2,5Ü %55, 3,5Ü %33) | korner 9,9 (7,5Ü %74, 8,5Ü %63, 9,5Ü %52, 10,5Ü %40)
   eksik (BSD): AL Ettifaq: bildirilen eksik yok; AL Fayha: bildirilen eksik yok
-  oran hareketi: 3,5 Üst 2,41→2,10, Dep 1,5 Üst 2,40→2,18, 2,5 Üst 1,49→1,37, Ev 1,5 Üst 1,59→1,48
+  oran hareketi: 3,5 Üst 2,41→2,14, Dep 1,5 Üst 2,40→2,21, 2,5 Üst 1,49→1,39, Ev 1,5 Üst 1,59→1,50
 
 ## Günün Tek Maçı · oran 1,20 · güven %77 · risk: pas (başa baş için güven %83,3 gerekir)
 t3418709 | 16:10 AL Ettifaq – AL Fayha | Suudi Arabistan Pro Lig | 1,5 Üst 1,20 | piyasa 76.7 model 79.8 geçmiş 78.2 · Avrupa piyasası 76.7 → %77 (başa baş %83,3) | alt: - | ⚠ Nesine'de yok, dış oran
   birleşik: gol 2,9 (1,5Ü %78, 2,5Ü %55, 3,5Ü %33) | korner 9,9 (7,5Ü %74, 8,5Ü %63, 9,5Ü %52, 10,5Ü %40)
   eksik (BSD): AL Ettifaq: bildirilen eksik yok; AL Fayha: bildirilen eksik yok
-  oran hareketi: 3,5 Üst 2,41→2,10, Dep 1,5 Üst 2,40→2,18, 2,5 Üst 1,49→1,37, Ev 1,5 Üst 1,59→1,48
+  oran hareketi: 3,5 Üst 2,41→2,14, Dep 1,5 Üst 2,40→2,21, 2,5 Üst 1,49→1,39, Ev 1,5 Üst 1,59→1,50
 
 ## Genel Kupon · oran 8,19 · güven %5.3 · risk: pas (başa baş için güven %12,2 gerekir)
 g3418708 | 18:10 AL Khlood – AL Hazem | Suudi Arabistan Pro Lig | 3,5 Üst 2,20 | piyasa 36.4 model 33.9 geçmiş 37.5 · Avrupa piyasası 35.8 → %35 (başa baş %45,5) | alt: İY 1,5 Üst 2,04 (%38); Korner 10,5 Üst 1,67 (%44)
   birleşik: gol 3,1 (1,5Ü %82, 2,5Ü %60, 3,5Ü %38) | korner 10,1 (7,5Ü %76, 8,5Ü %65, 9,5Ü %54, 10,5Ü %42)
   eksik (BSD): AL Khlood: bildirilen eksik yok; AL Hazem: bildirilen eksik yok
-  oran hareketi: 3,5 Üst 2,32→2,14, Dep 1,5 Üst 2,19→2,07, 2,5 Üst 1,46→1,39, 3,5 Alt 1,23→1,28
+  oran hareketi: Dep 1,5 Üst 2,19→2,02, 3,5 Üst 2,32→2,14, MS 2 2,83→2,69, 2,5 Üst 1,46→1,39
 g3418707 | 20:00 AL Ittihad – AL Taawoun | Suudi Arabistan Pro Lig | İY 1,5 Üst 1,95 | piyasa 41.1 model 38.3 geçmiş 35.4 · Avrupa piyasası 42.8 → %39 (başa baş %51,3) | alt: Korner 10,5 Üst 1,69 (%45); 3,5 Üst 2,09 (%35)
   birleşik: gol 2,8 (1,5Ü %76, 2,5Ü %52, 3,5Ü %30) | korner 10,5 (7,5Ü %80, 8,5Ü %70, 9,5Ü %59, 10,5Ü %47)
   eksik (BSD): AL Ittihad: Hamed Al-Ghamdi (sakat); AL Taawoun: Bassam Al-Hurayji (cezalı)
-  oran hareketi: MS 1 1,37→1,31, Dep 1,5 Üst 2,65→2,78, ÇŞ X-2 1,83→1,94, Ev 1,5 Alt 1,97→2,09
+  oran hareketi: Dep 0,5 Alt 2,25→2,08, MS 1 1,37→1,28, Ev 1,5 Üst 1,35→1,28, Dep 0,5 Üst 1,24→1,30
 g3418709 | 16:10 AL Ettifaq – AL Fayha | Suudi Arabistan Pro Lig | Korner 10,5 Üst 1,91 | piyasa 40.9 model - geçmiş 40.2 → %39 (başa baş %52,4) | alt: 3,5 Üst 2,18 (%34); İY 1,5 Üst 2,03 (%38); İY Korner 4,5 Üst 1,59 (%48)
   birleşik: gol 2,9 (1,5Ü %78, 2,5Ü %55, 3,5Ü %33) | korner 9,9 (7,5Ü %74, 8,5Ü %63, 9,5Ü %52, 10,5Ü %40)
   eksik (BSD): AL Ettifaq: bildirilen eksik yok; AL Fayha: bildirilen eksik yok
-  oran hareketi: 3,5 Üst 2,41→2,10, Dep 1,5 Üst 2,40→2,18, 2,5 Üst 1,49→1,37, Ev 1,5 Üst 1,59→1,48
+  oran hareketi: 3,5 Üst 2,41→2,14, Dep 1,5 Üst 2,40→2,21, 2,5 Üst 1,49→1,39, Ev 1,5 Üst 1,59→1,50
 
 ## Yedek: Maç Sonucu (yalnızca bu türün kuponuna ve Günün Tek Maçı kuponuna girer)
 s3418708 | 18:10 AL Khlood – AL Hazem | Suudi Arabistan Pro Lig | ÇŞ 1-X 1,11 | piyasa 72.3 model 71.4 geçmiş 66.7 · Avrupa piyasası 71.7 → %70 (başa baş %90,1) | alt: - | ⚠ güven %75 altında
   birleşik: gol 3,1 (1,5Ü %82, 2,5Ü %60, 3,5Ü %38) | korner 10,1 (7,5Ü %76, 8,5Ü %65, 9,5Ü %54, 10,5Ü %42)
   eksik (BSD): AL Khlood: bildirilen eksik yok; AL Hazem: bildirilen eksik yok
-  oran hareketi: 3,5 Üst 2,32→2,14, Dep 1,5 Üst 2,19→2,07, 2,5 Üst 1,46→1,39, 3,5 Alt 1,23→1,28
+  oran hareketi: Dep 1,5 Üst 2,19→2,02, 3,5 Üst 2,32→2,14, MS 2 2,83→2,69, 2,5 Üst 1,46→1,39
 
 ## Bu sabahki kaynaklar
-Geldi: nesine_skor (2), nesine_bulten (481), iddaa_lab (141), arsiv (1500), iddaa_gecmis (3), football_analytics (0), odds_api (11), sportmonks (527), openligadb (144), sportmonks_oran (0), canli_oneri (29), bsd (3), nba (29), bsd_oran (3)
+Geldi: nesine_skor (0), nesine_bulten (483), iddaa_lab (141), arsiv (1500), iddaa_gecmis (3), football_analytics (0), odds_api (11), sportmonks (527), openligadb (144), sportmonks_oran (0), canli_oneri (29), bsd (3), nba (29), bsd_oran (3)
 Gelmedi: clubelo (URLError)
 Yoklanan açık kaynaklar: OpenLigaDB yanıt verdi, TheSportsDB yanıt verdi. Tüm liste ve nedenleri: data/kaynak_listesi.json
 
