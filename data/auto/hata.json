@@ -1,5 +1,5 @@
 {
- "zaman": "2026-12-31T01:21+03:00",
+ "zaman": "2026-12-31T04:10+03:00",
  "esik": {
   "n": 20,
   "z": -2,
@@ -29,9 +29,9 @@
     }
    },
    "neden": {
+    "sans": 1,
     "okuma": 3,
-    "arada": 1,
-    "belirsiz": 1
+    "arada": 1
    },
    "ad": "1,5 Üst"
   },
@@ -244,10 +244,10 @@
  },
  "uyari": {},
  "sayim": {
-  "sans": 9,
+  "sans": 10,
   "okuma": 15,
   "arada": 8,
-  "belirsiz": 21
+  "belirsiz": 20
  },
  "yatan": [
   {
@@ -297,8 +297,8 @@
    "o": "1,13",
    "pr": 80,
    "skor": "İY 0-0, MS 0-0",
-   "karar": "belirsiz",
-   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "karar": "sans",
+   "neden": "Pozisyon vardı, gol olmadı (isabetli şut 5–5).",
    "isaret": [
     "dn"
    ],
