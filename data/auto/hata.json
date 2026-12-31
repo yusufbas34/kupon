@@ -1,5 +1,5 @@
 {
- "zaman": "2026-12-31T05:24+03:00",
+ "zaman": "2026-12-31T05:40+03:00",
  "esik": {
   "n": 20,
   "z": -2,
@@ -94,14 +94,14 @@
    "ad": "Maç Sonucu"
   },
   "basket": {
-   "n": 3,
-   "tutan": 2,
-   "beklenen": 2.0,
+   "n": 4,
+   "tutan": 3,
+   "beklenen": 2.7,
    "cesit": {
     "Basket maç sonucu": {
-     "n": 3,
-     "tutan": 2,
-     "beklenen": 2.0,
+     "n": 4,
+     "tutan": 3,
+     "beklenen": 2.7,
      "okuma": 0,
      "ders": null
     },

@@ -3,8 +3,8 @@
   "ok": true,
   "durum": "HTTP 200",
   "adet": 1,
-  "denendi": "2026-12-31T05:23+03:00",
-  "basarili": "2026-12-31T05:23+03:00"
+  "denendi": "2026-12-31T05:40+03:00",
+  "basarili": "2026-12-31T05:40+03:00"
  },
  "nesine_bulten": {
   "ok": true,
@@ -79,8 +79,8 @@
   "ok": true,
   "durum": "HTTP 200",
   "adet": 29,
-  "denendi": "2026-12-31T05:23+03:00",
-  "basarili": "2026-12-31T05:23+03:00"
+  "denendi": "2026-12-31T05:40+03:00",
+  "basarili": "2026-12-31T05:40+03:00"
  },
  "bsd": {
   "ok": true,
