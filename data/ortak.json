@@ -105,5 +105,32 @@
    "bakilan": 1,
    "toplam": 8
   }
+ },
+ "2026-12-31": {
+  "kupon": "d31t1",
+  "ad": "Günün Tek Maçı",
+  "zaman": "2026-12-31T06:25+03:00",
+  "oy": {
+   "sef": [
+    "0",
+    "Tek maç ve %77 ile adayların en yüksek tutma ihtimali. 1,20 oran riski karşılamıyor ve Ettifaq'ın hücum eksikleri doğrulanmadı, bu yüzden çekincem var.",
+    "Günün Tek Maçı"
+   ],
+   "arastirmaci": [
+    "-",
+    "İki maçta da ev sahibinin 1,5 Üst geçmişi güçlü (Khlood evinde 7/7, Ittihad evinde 9/10) ve ortalama puan en yüksek (5,6). Çekincem, Utkus haberinin tek kaynaklı olması ve Taawoun kadrosundaki çelişki.",
+    "1,5 Üst Kuponu 1"
+   ],
+   "analizci": [
+    "0",
+    "Tutma %77,0 ile %60,8'lik ikiliden belirgin yüksek, merdivende bu daha değerli. Çekincem, 1,20 oranın başa başı %83,3, xG toplamı 2,2 ve eksik haberleri BSD ile çelişiyor.",
+    "Günün Tek Maçı"
+   ],
+   "risk": [
+    "0",
+    "Oran riski karşılamıyor (başa baş %83,3, güven %77) ve Ettifaq'ın eksik haberi BSD ile çelişiyor. Bugünkü en yüksek tutma ihtimali bu, yalnızca ille oynanacaksa.",
+    "Günün Tek Maçı"
+   ]
+  }
  }
 }
