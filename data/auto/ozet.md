@@ -1,3 +1,5 @@
+**BUGÜNÜN KUPONLARI YAYINDA: üç ajanı çalıştırma, kupon yazma; yalnızca biten maçların sonuçlarını işle.**
+
 # 2026-12-31 taslak · oranlar 31 Ara 05.23 (Nesine)
 Seçili liglerde 3 futbol maçı var (bültende 28); 3 aday; güven yüzünden 0, MBS yüzünden 0 maç elendi.
 En güvenilir kupon %77,0; art arda 5 basamak ≈ %27,1. Şu türlerde 2 kupon çıkmadı, uyan maç az: 1,5 Üst, Korner, Maç Sonucu.
@@ -6,61 +8,61 @@ En güvenilir kupon %77,0; art arda 5 basamak ≈ %27,1. Şu türlerde 2 kupon �
 3418708 | 18:10 AL Khlood – AL Hazem | Suudi Arabistan Pro Lig | 1,5 Üst 1,19 | piyasa 77.5 model 79.2 geçmiş 81.5 · Avrupa piyasası 77.5 → %78 (başa baş %84,0) | alt: - | ⚠ Nesine'de yok, dış oran
   birleşik: gol 3,1 (1,5Ü %82, 2,5Ü %60, 3,5Ü %38) | korner 10,1 (7,5Ü %76, 8,5Ü %65, 9,5Ü %54, 10,5Ü %42)
   eksik (BSD): AL Khlood: bildirilen eksik yok; AL Hazem: bildirilen eksik yok
-  oran hareketi: 3,5 Üst 2,32→2,20
+  oran hareketi: 3,5 Üst 2,32→2,14, Dep 1,5 Üst 2,19→2,07, 2,5 Üst 1,46→1,39, 3,5 Alt 1,23→1,28
 3418707 | 20:00 AL Ittihad – AL Taawoun | Suudi Arabistan Pro Lig | 1,5 Üst 1,15 | piyasa 79.7 model 79.4 geçmiş 76.4 · Avrupa piyasası 79.7 → %78 (başa baş %87,0) | alt: - | ⚠ Nesine'de yok, dış oran
   birleşik: gol 2,8 (1,5Ü %76, 2,5Ü %52, 3,5Ü %30) | korner 10,5 (7,5Ü %80, 8,5Ü %70, 9,5Ü %59, 10,5Ü %47)
   eksik (BSD): AL Ittihad: Hamed Al-Ghamdi (sakat); AL Taawoun: Bassam Al-Hurayji (cezalı)
-  oran hareketi: Dep 0,5 Alt 2,25→2,08, MS 1 1,37→1,29, MS X 3,63→3,79, Dep 0,5 Üst 1,24→1,30
+  oran hareketi: MS 1 1,37→1,31, Dep 1,5 Üst 2,65→2,78, ÇŞ X-2 1,83→1,94, Ev 1,5 Alt 1,97→2,09
 
 ## Maç Sonucu Kuponu 1 · oran 1,20 · güven %56.9 · risk: pas (başa baş için güven %83,3 gerekir)
 s3418707 | 20:00 AL Ittihad – AL Taawoun | Suudi Arabistan Pro Lig | ÇŞ 1-X 1,10 | piyasa 82.5 model 76.2 geçmiş 81.4 · Avrupa piyasası 82.5 → %79 (başa baş %90,9) | alt: - | ⚠ Nesine'de yok, dış oran
   birleşik: gol 2,8 (1,5Ü %76, 2,5Ü %52, 3,5Ü %30) | korner 10,5 (7,5Ü %80, 8,5Ü %70, 9,5Ü %59, 10,5Ü %47)
   eksik (BSD): AL Ittihad: Hamed Al-Ghamdi (sakat); AL Taawoun: Bassam Al-Hurayji (cezalı)
-  oran hareketi: Dep 0,5 Alt 2,25→2,08, MS 1 1,37→1,29, MS X 3,63→3,79, Dep 0,5 Üst 1,24→1,30
+  oran hareketi: MS 1 1,37→1,31, Dep 1,5 Üst 2,65→2,78, ÇŞ X-2 1,83→1,94, Ev 1,5 Alt 1,97→2,09
 3418709 | 16:10 AL Ettifaq – AL Fayha | Suudi Arabistan Pro Lig | ÇŞ 1-X 1,09 | piyasa 74.2 model 73.9 geçmiş 69.3 · Avrupa piyasası 74.2 → %72 (başa baş %91,7) | alt: - | ⚠ güven %75 altında
   birleşik: gol 2,9 (1,5Ü %78, 2,5Ü %55, 3,5Ü %33) | korner 9,9 (7,5Ü %74, 8,5Ü %63, 9,5Ü %52, 10,5Ü %40)
   eksik (BSD): AL Ettifaq: bildirilen eksik yok; AL Fayha: bildirilen eksik yok
-  oran hareketi: 3,5 Üst 2,41→2,18, Dep 1,5 Üst 2,40→2,24, 2,5 Üst 1,49→1,41, KG Var 1,43→1,36
+  oran hareketi: 3,5 Üst 2,41→2,10, Dep 1,5 Üst 2,40→2,18, 2,5 Üst 1,49→1,37, Ev 1,5 Üst 1,59→1,48
 
 ## Günün Tek Maçı · oran 1,20 · güven %77 · risk: pas (başa baş için güven %83,3 gerekir)
 t3418709 | 16:10 AL Ettifaq – AL Fayha | Suudi Arabistan Pro Lig | 1,5 Üst 1,20 | piyasa 76.7 model 79.8 geçmiş 78.2 · Avrupa piyasası 76.7 → %77 (başa baş %83,3) | alt: - | ⚠ Nesine'de yok, dış oran
   birleşik: gol 2,9 (1,5Ü %78, 2,5Ü %55, 3,5Ü %33) | korner 9,9 (7,5Ü %74, 8,5Ü %63, 9,5Ü %52, 10,5Ü %40)
   eksik (BSD): AL Ettifaq: bildirilen eksik yok; AL Fayha: bildirilen eksik yok
-  oran hareketi: 3,5 Üst 2,41→2,18, Dep 1,5 Üst 2,40→2,24, 2,5 Üst 1,49→1,41, KG Var 1,43→1,36
+  oran hareketi: 3,5 Üst 2,41→2,10, Dep 1,5 Üst 2,40→2,18, 2,5 Üst 1,49→1,37, Ev 1,5 Üst 1,59→1,48
 
 ## Genel Kupon · oran 8,19 · güven %5.3 · risk: pas (başa baş için güven %12,2 gerekir)
 g3418708 | 18:10 AL Khlood – AL Hazem | Suudi Arabistan Pro Lig | 3,5 Üst 2,20 | piyasa 36.4 model 33.9 geçmiş 37.5 · Avrupa piyasası 35.8 → %35 (başa baş %45,5) | alt: İY 1,5 Üst 2,04 (%38); Korner 10,5 Üst 1,67 (%44)
   birleşik: gol 3,1 (1,5Ü %82, 2,5Ü %60, 3,5Ü %38) | korner 10,1 (7,5Ü %76, 8,5Ü %65, 9,5Ü %54, 10,5Ü %42)
   eksik (BSD): AL Khlood: bildirilen eksik yok; AL Hazem: bildirilen eksik yok
-  oran hareketi: 3,5 Üst 2,32→2,20
+  oran hareketi: 3,5 Üst 2,32→2,14, Dep 1,5 Üst 2,19→2,07, 2,5 Üst 1,46→1,39, 3,5 Alt 1,23→1,28
 g3418707 | 20:00 AL Ittihad – AL Taawoun | Suudi Arabistan Pro Lig | İY 1,5 Üst 1,95 | piyasa 41.1 model 38.3 geçmiş 35.4 · Avrupa piyasası 42.8 → %39 (başa baş %51,3) | alt: Korner 10,5 Üst 1,69 (%45); 3,5 Üst 2,09 (%35)
   birleşik: gol 2,8 (1,5Ü %76, 2,5Ü %52, 3,5Ü %30) | korner 10,5 (7,5Ü %80, 8,5Ü %70, 9,5Ü %59, 10,5Ü %47)
   eksik (BSD): AL Ittihad: Hamed Al-Ghamdi (sakat); AL Taawoun: Bassam Al-Hurayji (cezalı)
-  oran hareketi: Dep 0,5 Alt 2,25→2,08, MS 1 1,37→1,29, MS X 3,63→3,79, Dep 0,5 Üst 1,24→1,30
+  oran hareketi: MS 1 1,37→1,31, Dep 1,5 Üst 2,65→2,78, ÇŞ X-2 1,83→1,94, Ev 1,5 Alt 1,97→2,09
 g3418709 | 16:10 AL Ettifaq – AL Fayha | Suudi Arabistan Pro Lig | Korner 10,5 Üst 1,91 | piyasa 40.9 model - geçmiş 40.2 → %39 (başa baş %52,4) | alt: 3,5 Üst 2,18 (%34); İY 1,5 Üst 2,03 (%38); İY Korner 4,5 Üst 1,59 (%48)
   birleşik: gol 2,9 (1,5Ü %78, 2,5Ü %55, 3,5Ü %33) | korner 9,9 (7,5Ü %74, 8,5Ü %63, 9,5Ü %52, 10,5Ü %40)
   eksik (BSD): AL Ettifaq: bildirilen eksik yok; AL Fayha: bildirilen eksik yok
-  oran hareketi: 3,5 Üst 2,41→2,18, Dep 1,5 Üst 2,40→2,24, 2,5 Üst 1,49→1,41, KG Var 1,43→1,36
+  oran hareketi: 3,5 Üst 2,41→2,10, Dep 1,5 Üst 2,40→2,18, 2,5 Üst 1,49→1,37, Ev 1,5 Üst 1,59→1,48
 
 ## Yedek: Maç Sonucu (yalnızca bu türün kuponuna ve Günün Tek Maçı kuponuna girer)
 s3418708 | 18:10 AL Khlood – AL Hazem | Suudi Arabistan Pro Lig | ÇŞ 1-X 1,11 | piyasa 72.3 model 71.4 geçmiş 66.7 · Avrupa piyasası 71.7 → %70 (başa baş %90,1) | alt: - | ⚠ güven %75 altında
   birleşik: gol 3,1 (1,5Ü %82, 2,5Ü %60, 3,5Ü %38) | korner 10,1 (7,5Ü %76, 8,5Ü %65, 9,5Ü %54, 10,5Ü %42)
   eksik (BSD): AL Khlood: bildirilen eksik yok; AL Hazem: bildirilen eksik yok
-  oran hareketi: 3,5 Üst 2,32→2,20
+  oran hareketi: 3,5 Üst 2,32→2,14, Dep 1,5 Üst 2,19→2,07, 2,5 Üst 1,46→1,39, 3,5 Alt 1,23→1,28
 
 ## Bu sabahki kaynaklar
-Geldi: nesine_skor (1), nesine_bulten (81), iddaa_lab (141), arsiv (1498), iddaa_gecmis (3), football_analytics (0), odds_api (11), sportmonks (527), openligadb (144), sportmonks_oran (0), canli_oneri (29), bsd (3), nba (29), bsd_oran (3)
+Geldi: nesine_skor (2), nesine_bulten (481), iddaa_lab (141), arsiv (1500), iddaa_gecmis (3), football_analytics (0), odds_api (11), sportmonks (527), openligadb (144), sportmonks_oran (0), canli_oneri (29), bsd (3), nba (29), bsd_oran (3)
 Gelmedi: clubelo (URLError)
 Yoklanan açık kaynaklar: OpenLigaDB yanıt verdi, TheSportsDB yanıt verdi. Tüm liste ve nedenleri: data/kaynak_listesi.json
 
 ## Karne
 Ölçüm: Brier 0,176 (hep ortalama yazsak 0,215; düşük iyi) · kapanışta oranı düşen 11/34, ortalama fark %-0,8
 Seçimler: beklenen %68,6, gerçekte %95 aralık %57–%79
-Taslak karnesi: ajanların çıkardığı seçimler 5/5 (beklenen 3,8), koydukları 3/4 (beklenen 3,1), ortak olanlar 26/32 (beklenen 25,0) → karar erken, 20 çıkarılmış seçim gerekir
+Taslak karnesi: ajanların çıkardığı seçimler 5/5 (beklenen 3,8), koydukları 3/4 (beklenen 3,1), ortak olanlar 27/33 (beklenen 25,7) → karar erken, 20 çıkarılmış seçim gerekir
 Piyasa mı model mi (38 seçim, log kaybı düşük iyi): piyasa 0,602, model 0,616 → fark henüz şanstan ayırt edilemiyor
-Pay ayıklama (581 maç): oransal 0,7867, üs 0,7900, shin 0,7867 · üs daha iyi değil · shin daha iyi değil
-Kuponlar: Futbol 13/23 (beklenen 13,9, 1 birimlik oyunda 23 → 15,8) · Basket 2/3 (beklenen 2,0, 1 birimlik oyunda 3 → 2,1) · Genel 0/5 (beklenen 0,3, 1 birimlik oyunda 5 → 0,0) · Günün Tek Maçı 3/3 (beklenen 2,4, 1 birimlik oyunda 3 → 3,3)
-Son 7 gün: Futbol 13/23 (beklenen 13,9, 1 birimlik oyunda 23 → 15,8) · Basket 2/3 (beklenen 2,0, 1 birimlik oyunda 3 → 2,1) · Genel 0/5 (beklenen 0,3, 1 birimlik oyunda 5 → 0,0) · Günün Tek Maçı 3/3 (beklenen 2,4, 1 birimlik oyunda 3 → 3,3)
+Pay ayıklama (583 maç): oransal 0,7866, üs 0,7899, shin 0,7866 · üs daha iyi değil · shin daha iyi değil
+Kuponlar: Futbol 13/23 (beklenen 13,9, 1 birimlik oyunda 23 → 15,8) · Basket 3/4 (beklenen 2,7, 1 birimlik oyunda 4 → 3,2) · Genel 0/5 (beklenen 0,3, 1 birimlik oyunda 5 → 0,0) · Günün Tek Maçı 3/3 (beklenen 2,4, 1 birimlik oyunda 3 → 3,3)
+Son 7 gün: Futbol 13/23 (beklenen 13,9, 1 birimlik oyunda 23 → 15,8) · Basket 3/4 (beklenen 2,7, 1 birimlik oyunda 4 → 3,2) · Genel 0/5 (beklenen 0,3, 1 birimlik oyunda 5 → 0,0) · Günün Tek Maçı 3/3 (beklenen 2,4, 1 birimlik oyunda 3 → 3,3)
 Seçim türü: Alt 1/1 (beklenen 0,7, 1 birimlik oyunda 1 → 1,1) · Çifte şans 12/15 (beklenen 11,7, 1 birimlik oyunda 15 → 13,2) · Üst 13/20 (beklenen 13,1, 1 birimlik oyunda 20 → 18,0) · Korner 15/22 (beklenen 15,3, 1 birimlik oyunda 22 → 16,5) · Maç sonucu 2/5 (beklenen 2,6, 1 birimlik oyunda 5 → 2,2) · Diğer 1/1 (beklenen 0,4, 1 birimlik oyunda 1 → 2,1)
 Oran: 1,10 altı 21/25 (beklenen 19,5, 1 birimlik oyunda 25 → 22,6) · 1,10–1,19 18/24 (beklenen 18,6, 1 birimlik oyunda 24 → 20,3) · 1,30 ve üstü 5/15 (beklenen 5,8, 1 birimlik oyunda 15 → 10,1)
 Model: Model yok 19/26 (beklenen 18,0, 1 birimlik oyunda 26 → 21,9) · Model görüşü var 25/38 (beklenen 25,9, 1 birimlik oyunda 38 → 31,2)

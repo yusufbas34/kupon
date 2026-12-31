@@ -193,11 +193,12 @@
         10.7
        ],
        "sira": 15,
-       "o": null,
-       "kod": null,
+       "o": 1.17,
+       "kod": 3420664,
        "res": "pending",
        "skor": null,
-       "x": 1.31
+       "x": 1.31,
+       "m": "Millwall – Wolverhampton"
       },
       {
        "id": 214263,
@@ -213,11 +214,12 @@
         11.3
        ],
        "sira": 11,
-       "o": null,
-       "kod": null,
+       "o": 1.17,
+       "kod": 3420657,
        "res": "pending",
        "skor": null,
-       "x": 1.31
+       "x": 1.31,
+       "m": "Bristol City – West Ham"
       },
       {
        "id": 214269,
@@ -233,11 +235,12 @@
         12.4
        ],
        "sira": 4,
-       "o": null,
-       "kod": null,
+       "o": 1.12,
+       "kod": 3420658,
        "res": "pending",
        "skor": null,
-       "x": 1.26
+       "x": 1.26,
+       "m": "Southampton – Cardiff City"
       },
       {
        "id": 654350,
@@ -254,11 +257,12 @@
        ],
        "sira": 20,
        "o": null,
-       "kod": null,
+       "kod": 3420645,
        "res": "pending",
        "skor": null,
        "xs": 2,
-       "xg": "2026-12-31"
+       "xg": "2026-12-31",
+       "m": "AL Nassr – Al Hilal"
       },
       {
        "id": 211231,
@@ -275,9 +279,10 @@
        ],
        "sira": 3,
        "o": null,
-       "kod": null,
+       "kod": 3423152,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "m": "Dundee – Dundee Utd"
       },
       {
        "id": 211232,
@@ -294,9 +299,10 @@
        ],
        "sira": 10,
        "o": null,
-       "kod": null,
+       "kod": 3423151,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "m": "Falkirk – Hibernian"
       },
       {
        "id": 211233,
@@ -313,9 +319,10 @@
        ],
        "sira": 18,
        "o": null,
-       "kod": null,
+       "kod": 3423153,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "m": "Hearts – Kilmarnock"
       },
       {
        "id": 211234,
@@ -332,9 +339,10 @@
        ],
        "sira": 9,
        "o": null,
-       "kod": null,
+       "kod": 3423154,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "m": "Motherwell – St. Johnstone"
       },
       {
        "id": 210217,
@@ -351,9 +359,10 @@
        ],
        "sira": 14,
        "o": null,
-       "kod": null,
+       "kod": 3423121,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "m": "AS Roma – Frosinone"
       },
       {
        "id": 211235,
@@ -370,9 +379,10 @@
        ],
        "sira": 2,
        "o": null,
-       "kod": null,
+       "kod": 3425731,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "m": "Rangers – Celtic"
       },
       {
        "id": 211236,
@@ -389,9 +399,10 @@
        ],
        "sira": 8,
        "o": null,
-       "kod": null,
+       "kod": 3425732,
        "res": "pending",
-       "skor": null
+       "skor": null,
+       "m": "St. Mirren – Aberdeen"
       },
       {
        "id": 215697,
@@ -418,8 +429,8 @@
       "pr": 0.4,
       "ort": 75.8,
       "ic": [
-       1.46,
-       3
+       2.23,
+       6
       ],
       "dis": [
        11.27,
@@ -434,8 +445,8 @@
       "pr": 14.0,
       "ort": 78.2,
       "ic": [
-       1,
-       0
+       1.12,
+       1
       ],
       "dis": [
        2.21,
@@ -554,7 +565,7 @@
        "res": "pending",
        "skor": null,
        "m": "AL Ettifaq – AL Fayha",
-       "x": 1.19
+       "x": 1.18
       },
       {
        "id": 654234,
@@ -575,7 +586,7 @@
        "res": "pending",
        "skor": null,
        "m": "AL Khlood – AL Hazem",
-       "x": 1.19
+       "x": 1.18
       },
       {
        "id": 654237,
@@ -591,11 +602,12 @@
         94
        ],
        "sira": 15,
-       "o": null,
-       "kod": null,
+       "o": 1,
+       "kod": 3420644,
        "res": "pending",
        "skor": null,
-       "x": 1.14
+       "x": 1.15,
+       "m": "Neom SC – Ahli Saudi"
       },
       {
        "id": 654350,
@@ -612,10 +624,11 @@
        ],
        "sira": 9,
        "o": null,
-       "kod": null,
+       "kod": 3420645,
        "res": "pending",
        "skor": null,
-       "x": 1.14
+       "x": 1.14,
+       "m": "AL Nassr – Al Hilal"
       },
       {
        "id": 211231,
@@ -631,11 +644,12 @@
         84
        ],
        "sira": 17,
-       "o": null,
-       "kod": null,
+       "o": 1,
+       "kod": 3423152,
        "res": "pending",
        "skor": null,
-       "x": 1.17
+       "x": 1.17,
+       "m": "Dundee – Dundee Utd"
       },
       {
        "id": 215694,
@@ -651,11 +665,12 @@
         89
        ],
        "sira": 14,
-       "o": null,
-       "kod": null,
+       "o": 1.06,
+       "kod": 3425768,
        "res": "pending",
        "skor": null,
-       "x": 1.21
+       "x": 1.21,
+       "m": "Vallecano – Atl Madrid"
       },
       {
        "id": 210221,
@@ -671,11 +686,12 @@
         88
        ],
        "sira": 8,
-       "o": null,
-       "kod": null,
+       "o": 1,
+       "kod": 3423119,
        "res": "pending",
        "skor": null,
-       "x": 1.17
+       "x": 1.17,
+       "m": "Fiorentina – Lazio"
       },
       {
        "id": 211233,
@@ -691,11 +707,12 @@
         70
        ],
        "sira": 4,
-       "o": null,
-       "kod": null,
+       "o": 1,
+       "kod": 3423153,
        "res": "pending",
        "skor": null,
-       "x": 1.09
+       "x": 1.09,
+       "m": "Hearts – Kilmarnock"
       },
       {
        "id": 210217,
@@ -712,10 +729,11 @@
        ],
        "sira": 2,
        "o": null,
-       "kod": null,
+       "kod": 3423121,
        "res": "pending",
        "skor": null,
-       "x": 1.04
+       "x": 1.04,
+       "m": "AS Roma – Frosinone"
       },
       {
        "id": 210223,
@@ -731,11 +749,12 @@
         88
        ],
        "sira": 12,
-       "o": null,
-       "kod": null,
+       "o": 1.07,
+       "kod": 3423122,
        "res": "pending",
        "skor": null,
-       "x": 1.22
+       "x": 1.22,
+       "m": "AC Monza – AC Milan"
       },
       {
        "id": 210571,
@@ -771,11 +790,12 @@
         100
        ],
        "sira": 5,
-       "o": null,
-       "kod": null,
+       "o": 1,
+       "kod": 3425766,
        "res": "pending",
        "skor": null,
-       "x": 1.07
+       "x": 1.07,
+       "m": "Espanyol – Barcelona"
       },
       {
        "id": 210222,
@@ -791,11 +811,12 @@
         88
        ],
        "sira": 1,
-       "o": null,
-       "kod": null,
+       "o": 1,
+       "kod": 3425688,
        "res": "pending",
        "skor": null,
-       "x": 1.07
+       "x": 1.07,
+       "m": "Inter – Sassuolo"
       },
       {
        "id": 209719,
@@ -811,11 +832,12 @@
         76
        ],
        "sira": 20,
-       "o": null,
-       "kod": null,
+       "o": 1,
+       "kod": 3425882,
        "res": "pending",
        "skor": null,
-       "x": 1.15
+       "x": 1.15,
+       "m": "Chelsea – Newcastle Utd"
       },
       {
        "id": 210226,
@@ -831,11 +853,12 @@
         88
        ],
        "sira": 7,
-       "o": null,
-       "kod": null,
+       "o": 1,
+       "kod": 3425687,
        "res": "pending",
        "skor": null,
-       "x": 1.18
+       "x": 1.18,
+       "m": "Udinese – Atalanta"
       },
       {
        "id": 215697,
@@ -863,11 +886,11 @@
       "pr": 2.6,
       "ort": 83.3,
       "ic": [
-       1.1,
-       1
+       1.25,
+       3
       ],
       "dis": [
-       15.2,
+       15.08,
        20
       ],
       "tutan": 3,
@@ -883,7 +906,7 @@
        0
       ],
       "dis": [
-       2.43,
+       2.41,
        8
       ],
       "tutan": 0,
@@ -1036,11 +1059,12 @@
         100
        ],
        "sira": 7,
-       "o": null,
-       "kod": null,
+       "o": 1.11,
+       "kod": 3420644,
        "res": "pending",
        "skor": null,
-       "x": 1.24
+       "x": 1.24,
+       "m": "Neom SC – Ahli Saudi"
       },
       {
        "id": 214270,
@@ -1056,11 +1080,12 @@
         65
        ],
        "sira": 18,
-       "o": null,
-       "kod": null,
+       "o": 1.14,
+       "kod": 3420667,
        "res": "pending",
        "skor": null,
-       "x": 1.29
+       "x": 1.29,
+       "m": "Swansea City – Charlton"
       },
       {
        "id": 654350,
@@ -1076,11 +1101,12 @@
         81
        ],
        "sira": 3,
-       "o": null,
-       "kod": null,
+       "o": 1.09,
+       "kod": 3420645,
        "res": "pending",
        "skor": null,
-       "x": 1.24
+       "x": 1.24,
+       "m": "AL Nassr – Al Hilal"
       },
       {
        "id": 211231,
@@ -1096,11 +1122,12 @@
         95
        ],
        "sira": 8,
-       "o": null,
-       "kod": null,
+       "o": 1.15,
+       "kod": 3423152,
        "res": "pending",
        "skor": null,
-       "x": 1.27
+       "x": 1.27,
+       "m": "Dundee – Dundee Utd"
       },
       {
        "id": 210221,
@@ -1116,11 +1143,12 @@
         75
        ],
        "sira": 14,
-       "o": null,
-       "kod": null,
+       "o": 1.12,
+       "kod": 3423119,
        "res": "pending",
        "skor": null,
-       "x": 1.27
+       "x": 1.27,
+       "m": "Fiorentina – Lazio"
       },
       {
        "id": 211233,
@@ -1136,11 +1164,12 @@
         85
        ],
        "sira": 2,
-       "o": null,
-       "kod": null,
+       "o": 1,
+       "kod": 3423153,
        "res": "pending",
        "skor": null,
-       "x": 1.16
+       "x": 1.16,
+       "m": "Hearts – Kilmarnock"
       },
       {
        "id": 210217,
@@ -1156,11 +1185,12 @@
         88
        ],
        "sira": 1,
-       "o": null,
-       "kod": null,
+       "o": 1,
+       "kod": 3423121,
        "res": "pending",
        "skor": null,
-       "x": 1.1
+       "x": 1.1,
+       "m": "AS Roma – Frosinone"
       },
       {
        "id": 209716,
@@ -1176,11 +1206,12 @@
         76
        ],
        "sira": 20,
-       "o": null,
-       "kod": null,
+       "o": 1.13,
+       "kod": 3423254,
        "res": "pending",
        "skor": null,
-       "x": 1.27
+       "x": 1.27,
+       "m": "Bournemouth – Aston Villa"
       },
       {
        "id": 210223,
@@ -1196,11 +1227,12 @@
         62
        ],
        "sira": 16,
-       "o": null,
-       "kod": null,
+       "o": 1.17,
+       "kod": 3423122,
        "res": "pending",
        "skor": null,
-       "x": 1.29
+       "x": 1.29,
+       "m": "AC Monza – AC Milan"
       },
       {
        "id": 210571,
@@ -1235,11 +1267,12 @@
         100
        ],
        "sira": 11,
-       "o": null,
-       "kod": null,
+       "o": 1,
+       "kod": 3425766,
        "res": "pending",
        "skor": null,
-       "x": 1.13
+       "x": 1.13,
+       "m": "Espanyol – Barcelona"
       },
       {
        "id": 211235,
@@ -1255,11 +1288,12 @@
         74
        ],
        "sira": 9,
-       "o": null,
-       "kod": null,
+       "o": 1.12,
+       "kod": 3425731,
        "res": "pending",
        "skor": null,
-       "x": 1.23
+       "x": 1.24,
+       "m": "Rangers – Celtic"
       },
       {
        "id": 210220,
@@ -1275,11 +1309,12 @@
         88
        ],
        "sira": 10,
-       "o": null,
-       "kod": null,
+       "o": 1.07,
+       "kod": 3425685,
        "res": "pending",
        "skor": null,
-       "x": 1.2
+       "x": 1.2,
+       "m": "Como 1907 – Lecce"
       },
       {
        "id": 215697,
@@ -1306,11 +1341,11 @@
       "pr": 0.6,
       "ort": 77.7,
       "ic": [
-       1.51,
-       4
+       4.26,
+       13
       ],
       "dis": [
-       33.72,
+       33.99,
        18
       ],
       "tutan": 5,
@@ -1322,8 +1357,8 @@
       "pr": 16.6,
       "ort": 79.9,
       "ic": [
-       1.16,
-       2
+       1.61,
+       5
       ],
       "dis": [
        3.56,
@@ -1337,5 +1372,5 @@
    ]
   }
  ],
- "zaman": "2026-12-31T05:24+03:00"
+ "zaman": "2026-12-31T10:16+03:00"
 }

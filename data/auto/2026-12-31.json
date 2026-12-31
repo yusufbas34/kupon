@@ -1,7 +1,40 @@
 {
  "date": "2026-12-31",
  "puan": {},
- "disOran": {},
+ "disOran": {
+  "3418708|1,5 Üst": [
+   "1,19",
+   null
+  ],
+  "3418707|1,5 Üst": [
+   "1,15",
+   null
+  ],
+  "3418707|ÇŞ 1-X": [
+   "1,10",
+   null
+  ],
+  "3418709|ÇŞ 1-X": [
+   "1,22",
+   null
+  ],
+  "3418709|1,5 Üst": [
+   "1,20",
+   null
+  ],
+  "3418708|3,5 Üst": [
+   "2,57",
+   null
+  ],
+  "3418707|İY 1,5 Üst": [
+   "2,18",
+   "2,34"
+  ],
+  "3418709|Korner 10,5 Üst": [
+   "2,18",
+   null
+  ]
+ },
  "oddsAt": "31 Ara 05.23 (Nesine)",
  "note": "En güvenilir kupon %77,0; art arda 5 basamak ≈ %27,1. Şu türlerde 2 kupon çıkmadı, uyan maç az: 1,5 Üst, Korner, Maç Sonucu.",
  "coupons": [

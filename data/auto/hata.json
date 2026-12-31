@@ -1,5 +1,5 @@
 {
- "zaman": "2026-12-31T05:40+03:00",
+ "zaman": "2026-12-31T10:16+03:00",
  "esik": {
   "n": 20,
   "z": -2,
@@ -242,7 +242,26 @@
    ]
   }
  },
- "uyari": {},
+ "uyari": {
+  "3418708|1,5 Üst": [
+   "dn"
+  ],
+  "3418707|1,5 Üst": [
+   "dn"
+  ],
+  "s3418707|ÇŞ 1-X": [
+   "dn"
+  ],
+  "3418709|ÇŞ 1-X": [],
+  "t3418709|1,5 Üst": [
+   "dn"
+  ],
+  "g3418708|3,5 Üst": [],
+  "g3418707|İY 1,5 Üst": [],
+  "g3418709|Korner 10,5 Üst": [
+   "korner"
+  ]
+ },
  "sayim": {
   "sans": 10,
   "okuma": 15,
@@ -314,7 +333,7 @@
    "p": "Korner 10,5 Üst",
    "o": "1,98",
    "pr": 39,
-   "skor": "İY 0-0, MS 0-1, korner 7-2",
+   "skor": "İY 0-0, MS 0-1, İY korner 4-0",
    "karar": "arada",
    "neden": "Maçta 9 korner oldu, çizgi 10,5. Korner beklentimiz tutmadı. Kırmızı kart: Wrexham 1.",
    "isaret": [
@@ -367,7 +386,7 @@
    "p": "Korner 8,5 Üst",
    "o": "1,11",
    "pr": 72,
-   "skor": "İY 0-0, MS 0-3, korner 3-1",
+   "skor": "İY 0-0, MS 0-3, İY korner 1-0",
    "karar": "okuma",
    "neden": "Maçta 4 korner oldu, çizgi 8,5. Korner beklentimiz tutmadı.",
    "isaret": [],
@@ -417,7 +436,7 @@
    "p": "Korner 9,5 Üst",
    "o": "2,06",
    "pr": 38,
-   "skor": "İY 0-0, MS 0-2, korner 4-3",
+   "skor": "İY 0-0, MS 0-2, İY korner 2-2",
    "karar": "okuma",
    "neden": "Maçta 7 korner oldu, çizgi 9,5. Korner beklentimiz tutmadı.",
    "isaret": [
@@ -452,7 +471,7 @@
    "p": "Korner 10,5 Üst",
    "o": "1,90",
    "pr": 41,
-   "skor": "İY 0-0, MS 1-1, korner 1-9",
+   "skor": "İY 0-0, MS 1-1, İY korner 0-4",
    "karar": "sans",
    "neden": "Kıl payı: maçta 10 korner oldu, çizgi 10,5.",
    "isaret": [],
@@ -516,7 +535,7 @@
    "p": "Korner 10,5 Üst",
    "o": "1,56",
    "pr": 49,
-   "skor": "İY 0-1, MS 1-1, korner 2-8",
+   "skor": "İY 0-1, MS 1-1, İY korner 1-7",
    "karar": "sans",
    "neden": "Kıl payı: maçta 10 korner oldu, çizgi 10,5.",
    "isaret": [],

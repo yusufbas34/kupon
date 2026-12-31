@@ -1111,5 +1111,131 @@
     "Brentford: beklenen 11'den 2 değişiklik, olağan"
    ]
   }
+ },
+ "2026-12-31": {
+  "3418708|1,5 Üst": {
+   "zaman": "2026-12-31T10:16+03:00",
+   "eksik0": {
+    "h": [],
+    "a": []
+   },
+   "durum": "bekliyor",
+   "son": false,
+   "hazir": false,
+   "not_": []
+  },
+  "3418707|1,5 Üst": {
+   "zaman": "2026-12-31T10:16+03:00",
+   "eksik0": {
+    "h": [
+     "Hamed Al-Ghamdi (sakat)"
+    ],
+    "a": [
+     "Bassam Al-Hurayji (cezalı)"
+    ]
+   },
+   "durum": "bekliyor",
+   "son": false,
+   "hazir": false,
+   "not_": []
+  },
+  "3418707|ÇŞ 1-X": {
+   "zaman": "2026-12-31T10:16+03:00",
+   "eksik0": {
+    "h": [
+     "Hamed Al-Ghamdi (sakat)"
+    ],
+    "a": [
+     "Bassam Al-Hurayji (cezalı)"
+    ]
+   },
+   "durum": "bekliyor",
+   "son": false,
+   "hazir": false,
+   "not_": []
+  },
+  "3418709|ÇŞ 1-X": {
+   "zaman": "2026-12-31T10:16+03:00",
+   "eksik0": {
+    "h": [],
+    "a": []
+   },
+   "oran": [
+    1.09,
+    1.09
+   ],
+   "durum": "bekliyor",
+   "son": false,
+   "hazir": false,
+   "not_": [
+    "Oran 1,09 → 1,09, belirgin değişiklik yok"
+   ]
+  },
+  "3418709|1,5 Üst": {
+   "zaman": "2026-12-31T10:16+03:00",
+   "eksik0": {
+    "h": [],
+    "a": []
+   },
+   "durum": "bekliyor",
+   "son": false,
+   "hazir": false,
+   "not_": []
+  },
+  "3418708|3,5 Üst": {
+   "zaman": "2026-12-31T10:16+03:00",
+   "eksik0": {
+    "h": [],
+    "a": []
+   },
+   "oran": [
+    2.2,
+    2.14
+   ],
+   "durum": "bekliyor",
+   "son": false,
+   "hazir": false,
+   "not_": [
+    "Oran 2,20 → 2,14, belirgin değişiklik yok"
+   ]
+  },
+  "3418707|İY 1,5 Üst": {
+   "zaman": "2026-12-31T10:16+03:00",
+   "eksik0": {
+    "h": [
+     "Hamed Al-Ghamdi (sakat)"
+    ],
+    "a": [
+     "Bassam Al-Hurayji (cezalı)"
+    ]
+   },
+   "oran": [
+    1.95,
+    1.91
+   ],
+   "durum": "bekliyor",
+   "son": false,
+   "hazir": false,
+   "not_": [
+    "Oran 1,95 → 1,91, belirgin değişiklik yok"
+   ]
+  },
+  "3418709|Korner 10,5 Üst": {
+   "zaman": "2026-12-31T10:16+03:00",
+   "eksik0": {
+    "h": [],
+    "a": []
+   },
+   "oran": [
+    1.91,
+    1.91
+   ],
+   "durum": "bekliyor",
+   "son": false,
+   "hazir": false,
+   "not_": [
+    "Oran 1,91 → 1,91, belirgin değişiklik yok"
+   ]
+  }
  }
 }

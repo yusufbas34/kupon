@@ -7,7 +7,7 @@
    "tutan": 19,
    "beklenen": 19.0,
    "donus": 22.3,
-   "bekleyen": 0
+   "bekleyen": 3
   },
   "tur": {
    "Sürpriz": {
@@ -15,14 +15,14 @@
     "tutan": 0,
     "beklenen": 0.3,
     "donus": 0.0,
-    "bekleyen": 0
+    "bekleyen": 1
    },
    "Günün Tek Maçı": {
     "n": 3,
     "tutan": 3,
     "beklenen": 2.4,
     "donus": 3.3,
-    "bekleyen": 0
+    "bekleyen": 1
    },
    "Basket": {
     "n": 4,
@@ -36,7 +36,7 @@
     "tutan": 2,
     "beklenen": 4.2,
     "donus": 2.43,
-    "bekleyen": 0
+    "bekleyen": 1
    },
    "Korner": {
     "n": 8,
@@ -50,7 +50,7 @@
     "tutan": 4,
     "beklenen": 4.3,
     "donus": 4.94,
-    "bekleyen": 0
+    "bekleyen": 1
    },
    "Karışık": {
     "n": 1,
@@ -165,7 +165,7 @@
     "tutan": 12,
     "beklenen": 11.8,
     "donus": 14.02,
-    "bekleyen": 0
+    "bekleyen": 3
    },
    "tur": {
     "Sürpriz": {
@@ -173,14 +173,14 @@
      "tutan": 0,
      "beklenen": 0.2,
      "donus": 0.0,
-     "bekleyen": 0
+     "bekleyen": 1
     },
     "Günün Tek Maçı": {
      "n": 3,
      "tutan": 3,
      "beklenen": 2.4,
      "donus": 3.3,
-     "bekleyen": 0
+     "bekleyen": 1
     },
     "Basket": {
      "n": 2,
@@ -194,7 +194,7 @@
      "tutan": 1,
      "beklenen": 2.4,
      "donus": 1.27,
-     "bekleyen": 0
+     "bekleyen": 1
     },
     "Korner": {
      "n": 5,
@@ -208,7 +208,7 @@
      "tutan": 3,
      "beklenen": 2.6,
      "donus": 3.81,
-     "bekleyen": 0
+     "bekleyen": 1
     }
    },
    "secim": {
