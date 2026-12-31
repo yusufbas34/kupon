@@ -2,37 +2,37 @@
  "nesine_skor": {
   "ok": true,
   "durum": "HTTP 200",
-  "adet": 0,
-  "denendi": "2026-12-31T04:16+03:00",
-  "basarili": "2026-12-31T04:16+03:00"
+  "adet": 1,
+  "denendi": "2026-12-31T05:23+03:00",
+  "basarili": "2026-12-31T05:23+03:00"
  },
  "nesine_bulten": {
   "ok": true,
   "durum": "HTTP 200",
-  "adet": 83,
-  "denendi": "2026-12-31T04:10+03:00",
-  "basarili": "2026-12-31T04:10+03:00"
+  "adet": 81,
+  "denendi": "2026-12-31T05:24+03:00",
+  "basarili": "2026-12-31T05:24+03:00"
  },
  "iddaa_lab": {
   "ok": true,
   "durum": "HTTP 200",
-  "adet": 150,
-  "denendi": "2026-12-31T00:41+03:00",
-  "basarili": "2026-12-31T00:41+03:00"
+  "adet": 141,
+  "denendi": "2026-12-31T05:23+03:00",
+  "basarili": "2026-12-31T05:23+03:00"
  },
  "arsiv": {
   "ok": true,
   "durum": "",
-  "adet": 1497,
-  "denendi": "2026-12-31T04:10+03:00",
-  "basarili": "2026-12-31T04:10+03:00"
+  "adet": 1498,
+  "denendi": "2026-12-31T05:23+03:00",
+  "basarili": "2026-12-31T05:23+03:00"
  },
  "iddaa_gecmis": {
   "ok": true,
   "durum": "HTTP 200",
   "adet": 3,
-  "denendi": "2026-12-31T00:41+03:00",
-  "basarili": "2026-12-31T00:41+03:00"
+  "denendi": "2026-12-31T05:23+03:00",
+  "basarili": "2026-12-31T05:23+03:00"
  },
  "football_analytics": {
   "ok": true,
@@ -65,8 +65,8 @@
   "ok": true,
   "durum": "HTTP 200",
   "adet": 144,
-  "denendi": "2026-12-31T00:41+03:00",
-  "basarili": "2026-12-31T00:41+03:00"
+  "denendi": "2026-12-31T05:23+03:00",
+  "basarili": "2026-12-31T05:23+03:00"
  },
  "sportmonks_oran": {
   "ok": true,
@@ -79,8 +79,8 @@
   "ok": true,
   "durum": "HTTP 200",
   "adet": 29,
-  "denendi": "2026-12-31T04:16+03:00",
-  "basarili": "2026-12-31T04:16+03:00"
+  "denendi": "2026-12-31T05:23+03:00",
+  "basarili": "2026-12-31T05:23+03:00"
  },
  "bsd": {
   "ok": true,
@@ -93,8 +93,8 @@
   "ok": true,
   "durum": "",
   "adet": 29,
-  "denendi": "2026-12-31T00:42+03:00",
-  "basarili": "2026-12-31T00:42+03:00"
+  "denendi": "2026-12-31T05:24+03:00",
+  "basarili": "2026-12-31T05:24+03:00"
  },
  "bsd_oran": {
   "ok": true,

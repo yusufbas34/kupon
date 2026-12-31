@@ -855,49 +855,6 @@
  "ok": true,
  "gece": [
   {
-   "c": 3418911,
-   "t": "2026-12-31T04:00+03:00",
-   "h": "Chicago",
-   "a": "Boston",
-   "eh": [
-    "Jalen Smith"
-   ],
-   "ea": [
-    "Devin Carter"
-   ]
-  },
-  {
-   "c": 3418908,
-   "t": "2026-12-31T05:00+03:00",
-   "h": "Phoenix",
-   "a": "Philadelphia",
-   "eh": [
-    "Koa Peat",
-    "Dillon Brooks",
-    "Mark Williams"
-   ],
-   "ea": [
-    "Joel Embiid",
-    "LeBron James",
-    "Ariel Hukporti"
-   ]
-  },
-  {
-   "c": 3418916,
-   "t": "2026-12-31T05:00+03:00",
-   "h": "Utah",
-   "a": "New York",
-   "eh": [
-    "Jusuf Nurkic",
-    "Josh Green",
-    "Darryn Peterson"
-   ],
-   "ea": [
-    "Mohamed Diawara",
-    "Miles McBride"
-   ]
-  },
-  {
    "c": 3418910,
    "t": "2026-12-31T06:00+03:00",
    "h": "Golden State",
@@ -912,6 +869,21 @@
    "ea": [
     "Fred VanVleet",
     "Kevin Durant"
+   ]
+  },
+  {
+   "c": 3418913,
+   "t": "2026-12-31T21:00+03:00",
+   "h": "Charlotte",
+   "a": "San Antonio",
+   "eh": [
+    "Kon Knueppel",
+    "Coby White"
+   ],
+   "ea": [
+    "Jayden Quaintance",
+    "Keldon Johnson",
+    "De'Aaron Fox"
    ]
   }
  ]
