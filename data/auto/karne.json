@@ -1,10 +1,10 @@
 {
  "kupon": {
   "Futbol": {
-   "n": 23,
-   "tutan": 13,
-   "beklenen": 13.9,
-   "donus": 15.81
+   "n": 25,
+   "tutan": 15,
+   "beklenen": 15.1,
+   "donus": 18.38
   },
   "Basket": {
    "n": 4,
@@ -27,10 +27,10 @@
  },
  "kupon_7gun": {
   "Futbol": {
-   "n": 23,
-   "tutan": 13,
-   "beklenen": 13.9,
-   "donus": 15.81
+   "n": 25,
+   "tutan": 15,
+   "beklenen": 15.1,
+   "donus": 18.38
   },
   "Basket": {
    "n": 4,
@@ -53,10 +53,10 @@
  },
  "secim": {
   "Futbol": {
-   "n": 70,
-   "tutan": 48,
-   "beklenen": 47.3,
-   "donus": 58.71
+   "n": 72,
+   "tutan": 50,
+   "beklenen": 48.9,
+   "donus": 60.96
   },
   "Basket": {
    "n": 4,
@@ -109,10 +109,10 @@
    "donus": 7.41
   },
   "Suudi Arabistan Pro Lig": {
-   "n": 6,
-   "tutan": 4,
-   "beklenen": 3.4,
-   "donus": 5.68
+   "n": 8,
+   "tutan": 6,
+   "beklenen": 5.0,
+   "donus": 7.93
   }
  },
  "tur": {
@@ -123,16 +123,16 @@
    "donus": 1.08
   },
   "Çifte şans": {
-   "n": 16,
-   "tutan": 13,
-   "beklenen": 12.4,
-   "donus": 14.24
+   "n": 17,
+   "tutan": 14,
+   "beklenen": 13.2,
+   "donus": 15.34
   },
   "Üst": {
-   "n": 24,
-   "tutan": 16,
-   "beklenen": 15.4,
-   "donus": 22.55
+   "n": 25,
+   "tutan": 17,
+   "beklenen": 16.2,
+   "donus": 23.7
   },
   "Korner": {
    "n": 23,
@@ -161,10 +161,10 @@
    "donus": 23.68
   },
   "1,10–1,19": {
-   "n": 25,
-   "tutan": 19,
-   "beklenen": 19.4,
-   "donus": 21.53
+   "n": 27,
+   "tutan": 21,
+   "beklenen": 20.9,
+   "donus": 23.78
   },
   "1,30 ve üstü": {
    "n": 18,
@@ -187,31 +187,31 @@
    "donus": 21.87
   },
   "Model görüşü var": {
-   "n": 43,
-   "tutan": 29,
-   "beklenen": 28.9,
-   "donus": 36.84
+   "n": 45,
+   "tutan": 31,
+   "beklenen": 30.5,
+   "donus": 39.09
   }
  },
  "olcum": {
-  "n": 70,
-  "brier": 0.1735,
-  "temel": 0.2155,
+  "n": 72,
+  "brier": 0.17,
+  "temel": 0.2122,
   "kapanis_n": 38,
   "dusen": 15,
   "kapanis_ort": -0.43,
   "aralik": [
-   57.0,
-   78.2
+   58.0,
+   78.9
   ],
-  "beklenen": 67.5
+  "beklenen": 67.8
  },
  "yaris": {
-  "n": 43,
-  "piyasa": 0.587,
-  "model": 0.598,
-  "fark": 0.011,
-  "pay": 0.0235
+  "n": 45,
+  "piyasa": 0.5702,
+  "model": 0.5826,
+  "fark": 0.0124,
+  "pay": 0.0227
  },
  "pay": {
   "n": 584,
@@ -233,35 +233,35 @@
  },
  "ajan": {
   "sef": {
-   "n": 29,
-   "tutan": 5.1,
+   "n": 31,
+   "tutan": 5.0,
    "yatan": 5.1,
    "cift": 38,
    "dogru": 21.5,
-   "ilk_n": 4,
-   "ilk_tutan": 3
+   "ilk_n": 5,
+   "ilk_tutan": 4
   },
   "arastirmaci": {
-   "n": 27,
-   "tutan": 4.0,
+   "n": 29,
+   "tutan": 4.1,
    "yatan": 3.9,
    "cift": 38,
    "dogru": 18.5,
-   "ilk_n": 5,
-   "ilk_tutan": 3
+   "ilk_n": 6,
+   "ilk_tutan": 4
   },
   "analizci": {
-   "n": 27,
+   "n": 29,
    "tutan": 5.5,
    "yatan": 5.2,
    "cift": 38,
    "dogru": 23.5,
-   "ilk_n": 5,
-   "ilk_tutan": 4
+   "ilk_n": 6,
+   "ilk_tutan": 5
   },
   "risk": {
-   "n": 27,
-   "tutan": 3.8,
+   "n": 29,
+   "tutan": 3.7,
    "yatan": 3.7,
    "cift": 38,
    "dogru": 15,
@@ -278,7 +278,7 @@
    "ilk_tutan": 3
   },
   "veri": {
-   "n": 29,
+   "n": 31,
    "tutan": 4.4,
    "yatan": 3.2,
    "cift": 38,
@@ -287,13 +287,13 @@
    "ilk_tutan": 2
   },
   "skor": {
-   "n": 29,
-   "tutan": 5.1,
+   "n": 31,
+   "tutan": 5.2,
    "yatan": 5.3,
    "cift": 38,
    "dogru": 17.5,
-   "ilk_n": 0,
-   "ilk_tutan": 0
+   "ilk_n": 1,
+   "ilk_tutan": 1
   }
  },
  "oneri": {
@@ -311,10 +311,10 @@
  "taslak": {
   "secim": {
    "ortak": {
-    "n": 36,
-    "tutan": 30,
-    "beklenen": 28.0,
-    "bekleyen": 2
+    "n": 38,
+    "tutan": 32,
+    "beklenen": 29.6,
+    "bekleyen": 0
    },
    "cikan": {
     "n": 5,
@@ -331,16 +331,16 @@
   },
   "kupon": {
    "taslak": {
-    "n": 22,
-    "tutan": 16,
-    "beklenen": 14.2,
-    "bekleyen": 2
+    "n": 24,
+    "tutan": 18,
+    "beklenen": 15.3,
+    "bekleyen": 0
    },
    "yayin": {
-    "n": 22,
-    "tutan": 15,
-    "beklenen": 14.4,
-    "bekleyen": 2
+    "n": 24,
+    "tutan": 17,
+    "beklenen": 15.5,
+    "bekleyen": 0
    }
   },
   "gun": [
@@ -407,16 +407,16 @@
    {
     "gun": "2026-12-31",
     "taslak": {
-     "n": 1,
-     "tutan": 1,
-     "beklenen": 0.8,
-     "bekleyen": 2
+     "n": 3,
+     "tutan": 3,
+     "beklenen": 1.9,
+     "bekleyen": 0
     },
     "yayin": {
-     "n": 1,
-     "tutan": 1,
-     "beklenen": 0.8,
-     "bekleyen": 2
+     "n": 3,
+     "tutan": 3,
+     "beklenen": 1.9,
+     "bekleyen": 0
     }
    }
   ],

@@ -1048,6 +1048,20 @@
    "pr": 39,
    "res": "lost",
    "score": "İY 1-0"
+  },
+  "3418707|1,5 Üst": {
+   "m": "AL Ittihad – AL Taawoun",
+   "p": "1,5 Üst",
+   "pr": 78,
+   "res": "won",
+   "score": "İY 1-0, MS 2-2"
+  },
+  "3418707|ÇŞ 1-X": {
+   "m": "AL Ittihad – AL Taawoun",
+   "p": "ÇŞ 1-X",
+   "pr": 79,
+   "res": "won",
+   "score": "İY 1-0, MS 2-2"
   }
  }
 }

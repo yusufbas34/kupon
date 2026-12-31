@@ -1,5 +1,5 @@
 {
- "zaman": "2026-12-31T20:50+03:00",
+ "zaman": "2026-12-31T22:06+03:00",
  "esik": {
   "n": 20,
   "z": -2,
@@ -9,15 +9,15 @@
  },
  "tur": {
   "gol": {
-   "n": 16,
-   "tutan": 11,
-   "beklenen": 12.4,
+   "n": 17,
+   "tutan": 12,
+   "beklenen": 13.1,
    "cesit": {
     "Maçta 1,5 Üst": {
-     "n": 16,
-     "tutan": 11,
-     "beklenen": 12.4,
-     "okuma": 1,
+     "n": 17,
+     "tutan": 12,
+     "beklenen": 13.1,
+     "okuma": 0,
      "ders": null
     },
     "Takım ya da ilk yarı 1,5 Üst": {
@@ -61,9 +61,9 @@
    "ad": "Korner"
   },
   "sonuc": {
-   "n": 17,
-   "tutan": 14,
-   "beklenen": 13.3,
+   "n": 18,
+   "tutan": 15,
+   "beklenen": 14.1,
    "cesit": {
     "ÇŞ 1-2": {
      "n": 4,
@@ -73,9 +73,9 @@
      "ders": null
     },
     "ÇŞ 1-X ve X-2": {
-     "n": 11,
-     "tutan": 9,
-     "beklenen": 8.6,
+     "n": 12,
+     "tutan": 10,
+     "beklenen": 9.4,
      "okuma": 1,
      "ders": null
     },
@@ -178,11 +178,11 @@
    "ad": "Oran 1,07 ve altı"
   },
   "dn": {
-   "n": 28,
-   "tutan": 24,
-   "beklenen": 22.5,
-   "son_n": 28,
-   "z": 0.73,
+   "n": 30,
+   "tutan": 26,
+   "beklenen": 24.0,
+   "son_n": 30,
+   "z": 0.9,
    "dinlenme": null,
    "suphe": false,
    "ad": "Nesine'nin oran vermediği seçim"
@@ -242,14 +242,7 @@
    ]
   }
  },
- "uyari": {
-  "3418707|1,5 Üst": [
-   "dn"
-  ],
-  "s3418707|ÇŞ 1-X": [
-   "dn"
-  ]
- },
+ "uyari": {},
  "sayim": {
   "sans": 10,
   "okuma": 15,
