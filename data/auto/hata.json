@@ -1,5 +1,5 @@
 {
- "zaman": "2026-12-31T20:16+03:00",
+ "zaman": "2026-12-31T20:50+03:00",
  "esik": {
   "n": 20,
   "z": -2,
@@ -209,9 +209,9 @@
   ]
  ],
  "kapanis": {
-  "n": 37,
+  "n": 38,
   "dustu": {
-   "n": 14,
+   "n": 15,
    "tutan": 7
   },
   "ayni": {
@@ -222,7 +222,7 @@
    "n": 14,
    "tutan": 7
   },
-  "ort": -0.56,
+  "ort": -0.43,
   "tur": {
    "gol": [
     9,
@@ -237,8 +237,8 @@
     0.69
    ],
    "genel": [
-    17,
-    -1.46
+    18,
+    -1.14
    ]
   }
  },
@@ -248,14 +248,13 @@
   ],
   "s3418707|ÇŞ 1-X": [
    "dn"
-  ],
-  "g3418707|İY 1,5 Üst": []
+  ]
  },
  "sayim": {
   "sans": 10,
   "okuma": 15,
   "arada": 8,
-  "belirsiz": 21
+  "belirsiz": 22
  },
  "yatan": [
   {
@@ -275,6 +274,22 @@
     "korner"
    ],
    "kapanis": 1.9
+  },
+  {
+   "tur": "genel",
+   "gun": "2026-12-31",
+   "kupon": "Genel Kupon",
+   "kod": "g3418707",
+   "m": "AL Ittihad – AL Taawoun",
+   "l": "Suudi Arabistan Pro Lig",
+   "p": "İY 1,5 Üst",
+   "o": "1,95",
+   "pr": 39,
+   "skor": "İY 1-0",
+   "karar": "belirsiz",
+   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "isaret": [],
+   "kapanis": 1.87
   },
   {
    "tur": "genel",
