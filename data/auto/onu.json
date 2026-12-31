@@ -1114,7 +1114,7 @@
  },
  "2026-12-31": {
   "3418708|1,5 Üst": {
-   "zaman": "2026-12-31T13:30+03:00",
+   "zaman": "2026-12-31T15:16+03:00",
    "eksik0": {
     "h": [],
     "a": []
@@ -1125,7 +1125,7 @@
    "not_": []
   },
   "3418707|1,5 Üst": {
-   "zaman": "2026-12-31T13:30+03:00",
+   "zaman": "2026-12-31T15:16+03:00",
    "eksik0": {
     "h": [
      "Hamed Al-Ghamdi (sakat)"
@@ -1140,7 +1140,7 @@
    "not_": []
   },
   "3418707|ÇŞ 1-X": {
-   "zaman": "2026-12-31T13:30+03:00",
+   "zaman": "2026-12-31T15:16+03:00",
    "eksik0": {
     "h": [
      "Hamed Al-Ghamdi (sakat)"
@@ -1155,52 +1155,59 @@
    "not_": []
   },
   "3418709|ÇŞ 1-X": {
-   "zaman": "2026-12-31T13:30+03:00",
+   "zaman": "2026-12-31T15:16+03:00",
    "eksik0": {
     "h": [],
     "a": []
    },
+   "kadro": true,
    "oran": [
     1.09,
-    1.08
+    1.11
    ],
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
+   "durum": "dikkat",
+   "son": true,
+   "hazir": true,
    "not_": [
-    "Oran 1,09 → 1,08, belirgin değişiklik yok"
+    "AL Ettifaq: beklenen 11'den 4 oyuncu yok (M. Alaeli, M. Al-Olayan, J. Larsson, S. Harun)",
+    "AL Fayha: beklenen 11'den 3 değişiklik, olağan",
+    "Oran 1,09 → 1,11, belirgin değişiklik yok"
    ]
   },
   "3418709|1,5 Üst": {
-   "zaman": "2026-12-31T13:30+03:00",
+   "zaman": "2026-12-31T15:16+03:00",
    "eksik0": {
     "h": [],
     "a": []
    },
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
-   "not_": []
+   "kadro": true,
+   "durum": "dikkat",
+   "son": true,
+   "hazir": true,
+   "not_": [
+    "AL Ettifaq: beklenen 11'den 4 oyuncu yok (M. Alaeli, M. Al-Olayan, J. Larsson, S. Harun)",
+    "AL Fayha: beklenen 11'den 3 değişiklik, olağan"
+   ]
   },
   "3418708|3,5 Üst": {
-   "zaman": "2026-12-31T13:30+03:00",
+   "zaman": "2026-12-31T15:16+03:00",
    "eksik0": {
     "h": [],
     "a": []
    },
    "oran": [
     2.2,
-    2.2
+    2.26
    ],
    "durum": "bekliyor",
    "son": false,
    "hazir": false,
    "not_": [
-    "Oran 2,20 → 2,20, belirgin değişiklik yok"
+    "Oran 2,20 → 2,26, belirgin değişiklik yok"
    ]
   },
   "3418707|İY 1,5 Üst": {
-   "zaman": "2026-12-31T13:30+03:00",
+   "zaman": "2026-12-31T15:16+03:00",
    "eksik0": {
     "h": [
      "Hamed Al-Ghamdi (sakat)"
@@ -1221,19 +1228,22 @@
    ]
   },
   "3418709|Korner 10,5 Üst": {
-   "zaman": "2026-12-31T13:30+03:00",
+   "zaman": "2026-12-31T15:16+03:00",
    "eksik0": {
     "h": [],
     "a": []
    },
+   "kadro": true,
    "oran": [
     1.91,
     1.9
    ],
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
+   "durum": "dikkat",
+   "son": true,
+   "hazir": true,
    "not_": [
+    "AL Ettifaq: beklenen 11'den 4 oyuncu yok (M. Alaeli, M. Al-Olayan, J. Larsson, S. Harun)",
+    "AL Fayha: beklenen 11'den 3 değişiklik, olağan",
     "Oran 1,91 → 1,90, belirgin değişiklik yok"
    ]
   }
