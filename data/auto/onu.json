@@ -1129,7 +1129,7 @@
    ]
   },
   "3418707|1,5 Üst": {
-   "zaman": "2026-12-31T17:20+03:00",
+   "zaman": "2026-12-31T19:10+03:00",
    "eksik0": {
     "h": [
      "Hamed Al-Ghamdi (sakat)"
@@ -1138,13 +1138,17 @@
      "Bassam Al-Hurayji (cezalı)"
     ]
    },
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
-   "not_": []
+   "kadro": true,
+   "durum": "dikkat",
+   "son": true,
+   "hazir": true,
+   "not_": [
+    "AL Ittihad: beklenen 11'den 4 oyuncu yok (S. Al-Mousa, M. Shanqeeti, A. Mukhtar, A. Al-Ghamdi)",
+    "AL Taawoun: beklenen 11'den 2 değişiklik, olağan"
+   ]
   },
   "3418707|ÇŞ 1-X": {
-   "zaman": "2026-12-31T17:20+03:00",
+   "zaman": "2026-12-31T19:10+03:00",
    "eksik0": {
     "h": [
      "Hamed Al-Ghamdi (sakat)"
@@ -1153,10 +1157,14 @@
      "Bassam Al-Hurayji (cezalı)"
     ]
    },
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
-   "not_": []
+   "kadro": true,
+   "durum": "dikkat",
+   "son": true,
+   "hazir": true,
+   "not_": [
+    "AL Ittihad: beklenen 11'den 4 oyuncu yok (S. Al-Mousa, M. Shanqeeti, A. Mukhtar, A. Al-Ghamdi)",
+    "AL Taawoun: beklenen 11'den 2 değişiklik, olağan"
+   ]
   },
   "3418709|ÇŞ 1-X": {
    "zaman": "2026-12-31T15:16+03:00",
@@ -1214,7 +1222,7 @@
    ]
   },
   "3418707|İY 1,5 Üst": {
-   "zaman": "2026-12-31T17:20+03:00",
+   "zaman": "2026-12-31T19:10+03:00",
    "eksik0": {
     "h": [
      "Hamed Al-Ghamdi (sakat)"
@@ -1223,15 +1231,18 @@
      "Bassam Al-Hurayji (cezalı)"
     ]
    },
+   "kadro": true,
    "oran": [
     1.95,
-    1.89
+    1.87
    ],
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
+   "durum": "dikkat",
+   "son": true,
+   "hazir": true,
    "not_": [
-    "Oran 1,95 → 1,89, belirgin değişiklik yok"
+    "AL Ittihad: beklenen 11'den 4 oyuncu yok (S. Al-Mousa, M. Shanqeeti, A. Mukhtar, A. Al-Ghamdi)",
+    "AL Taawoun: beklenen 11'den 2 değişiklik, olağan",
+    "Oran 1,95 → 1,87, belirgin değişiklik yok"
    ]
   },
   "3418709|Korner 10,5 Üst": {
