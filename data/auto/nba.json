@@ -1,6 +1,6 @@
 {
- "deneme": "2026-12-31T00:42+03:00",
- "zaman": "2026-12-31T00:42+03:00",
+ "deneme": "2026-12-31T03:40+03:00",
+ "zaman": "2026-12-31T03:40+03:00",
  "takim": {
   "Atlanta Hawks": [
    [
@@ -75,20 +75,6 @@
   ],
   "Chicago Bulls": [
    [
-    "Zach Collins",
-    "F",
-    "şüpheli",
-    "Illness",
-    "2026-12-30"
-   ],
-   [
-    "Nic Claxton",
-    "C",
-    "şüpheli",
-    "Foot",
-    "2026-12-30"
-   ],
-   [
     "Jalen Smith",
     "F",
     "yok",
@@ -102,7 +88,7 @@
     "G",
     "yok",
     "Ankle",
-    "2027-01-02"
+    "2027-01-07"
    ],
    [
     "Nae'Qwan Tomlin",
@@ -195,20 +181,6 @@
     "2026-12-31"
    ],
    [
-    "Tolu Smith",
-    "F",
-    "şüpheli",
-    "Knee Sprain",
-    "2026-12-30"
-   ],
-   [
-    "Jalen Duren",
-    "C",
-    "yok",
-    "Hamstring",
-    "2026-12-30"
-   ],
-   [
     "John Collins",
     "F",
     "yok",
@@ -234,9 +206,9 @@
    [
     "Gary Payton II",
     "G",
-    "şüpheli",
+    "yok",
     "Knee",
-    "2026-12-30"
+    "2027-01-02"
    ],
    [
     "Will Richard",
@@ -336,6 +308,20 @@
   ],
   "LA Clippers": [
    [
+    "Baba Miller",
+    "F",
+    "şüpheli",
+    "Foot",
+    "2026-12-31"
+   ],
+   [
+    "Keaton Wagler",
+    "G",
+    "şüpheli",
+    "Shoulder",
+    "2026-12-31"
+   ],
+   [
     "Darius Garland",
     "G",
     "yok",
@@ -421,16 +407,16 @@
    [
     "Ryan Rollins",
     "G",
-    "şüpheli",
+    "yok",
     "Back",
-    "2026-12-31"
+    "2027-01-01"
    ],
    [
     "Kyle Kuzma",
     "F",
-    "şüpheli",
+    "yok",
     "Abdomen Soreness",
-    "2026-12-31"
+    "2027-01-01"
    ],
    [
     "Jaime Jaquez Jr.",
@@ -451,9 +437,16 @@
    [
     "Jaylen Clark",
     "G",
-    "şüpheli",
+    "yok",
     "Hamstring Strain",
-    "2026-12-31"
+    "2027-01-05"
+   ],
+   [
+    "Bones Hyland",
+    "G",
+    "yok",
+    "Ankle Sprain",
+    "2027-01-02"
    ],
    [
     "Jonathan Kuminga",
@@ -477,13 +470,6 @@
     "2027-01-05"
    ],
    [
-    "Bones Hyland",
-    "G",
-    "yok",
-    "Ankle Sprain",
-    "2026-12-31"
-   ],
-   [
     "Anthony Edwards",
     "G",
     "yok",
@@ -493,21 +479,28 @@
   ],
   "New Orleans Pelicans": [
    [
-    "Saddiq Bey",
+    "Michael Porter Jr.",
     "F",
     "yok",
     "Illness",
     "2026-12-31"
    ],
    [
-    "Michael Porter Jr.",
+    "Saddiq Bey",
     "F",
-    "şüpheli",
+    "yok",
     "Illness",
-    "2026-12-30"
+    "2026-12-31"
    ]
   ],
   "New York Knicks": [
+   [
+    "Mohamed Diawara",
+    "F",
+    "yok",
+    "Calf Strain",
+    "2027-01-06"
+   ],
    [
     "Miles McBride",
     "G",
@@ -521,22 +514,15 @@
     "şüpheli",
     "Hamstring",
     "2027-01-01"
-   ],
-   [
-    "Mohamed Diawara",
-    "F",
-    "yok",
-    "Calf Strain",
-    "2027-01-02"
    ]
   ],
   "Oklahoma City Thunder": [
    [
-    "Jaylin Williams",
-    "F",
+    "Chet Holmgren",
+    "C",
     "yok",
-    "Illness",
-    "2027-01-06"
+    "Knee",
+    "2027-01-07"
    ],
    [
     "Ajay Mitchell",
@@ -565,16 +551,16 @@
     "yok",
     "Shoulder Surgery",
     "2027-03-02"
-   ],
-   [
-    "Chet Holmgren",
-    "C",
-    "yok",
-    "Knee",
-    "2027-01-02"
    ]
   ],
   "Orlando Magic": [
+   [
+    "Franz Wagner",
+    "F",
+    "yok",
+    "Ankle Sprain",
+    "2027-01-03"
+   ],
    [
     "Noah Penda",
     "F",
@@ -595,13 +581,6 @@
     "yok",
     "Ankle Sprain",
     "2027-01-05"
-   ],
-   [
-    "Franz Wagner",
-    "F",
-    "yok",
-    "Ankle Sprain",
-    "2027-01-01"
    ],
    [
     "Goga Bitadze",
@@ -643,18 +622,18 @@
   ],
   "Phoenix Suns": [
    [
-    "Dillon Brooks",
-    "F",
-    "yok",
-    "Knee Strain",
-    "2027-01-02"
-   ],
-   [
     "Koa Peat",
     "F",
     "yok",
     "Ankle",
-    "2027-01-02"
+    "2027-01-07"
+   ],
+   [
+    "Dillon Brooks",
+    "F",
+    "yok",
+    "Knee Strain",
+    "2027-01-08"
    ],
    [
     "Mark Williams",
@@ -719,6 +698,20 @@
   ],
   "San Antonio Spurs": [
    [
+    "Jayden Quaintance",
+    "F",
+    "yok",
+    "Knee Surgery",
+    "2027-01-07"
+   ],
+   [
+    "Keldon Johnson",
+    "F",
+    "yok",
+    "Hamstring Strain",
+    "2027-01-06"
+   ],
+   [
     "Maliq Brown",
     "F",
     "şüpheli",
@@ -726,41 +719,20 @@
     "2026-12-31"
    ],
    [
-    "Jayden Quaintance",
-    "F",
-    "yok",
-    "Knee Surgery",
-    "2027-01-03"
-   ],
-   [
     "De'Aaron Fox",
     "G",
     "yok",
     "Hamstring Strain",
     "2027-01-06"
-   ],
-   [
-    "Keldon Johnson",
-    "F",
-    "yok",
-    "Hamstring Strain",
-    "2027-01-03"
    ]
   ],
   "Toronto Raptors": [
    [
-    "Nate Bittle",
-    "C",
-    "şüpheli",
-    "Lower Leg Inflammation",
-    "2026-12-30"
-   ],
-   [
     "Immanuel Quickley",
     "G",
-    "şüpheli",
+    "yok",
     "Finger",
-    "2026-12-30"
+    "2027-01-01"
    ],
    [
     "Scottie Barnes",
@@ -883,42 +855,6 @@
  "ok": true,
  "gece": [
   {
-   "c": 3418914,
-   "t": "2026-12-31T03:00+03:00",
-   "h": "Detroit",
-   "a": "New Orleans",
-   "eh": [
-    "Jalen Duren",
-    "John Collins",
-    "Taurean Prince",
-    "Cade Cunningham"
-   ],
-   "ea": [
-    "Saddiq Bey"
-   ]
-  },
-  {
-   "c": 3418912,
-   "t": "2026-12-31T03:30+03:00",
-   "h": "Toronto",
-   "a": "Washington",
-   "eh": [
-    "Scottie Barnes",
-    "Trayce Jackson-Davis",
-    "Kawhi Leonard"
-   ],
-   "ea": [
-    "Draymond Green",
-    "Will Riley",
-    "Kyshawn George",
-    "Kristaps Porzingis",
-    "Moses Moody",
-    "Tristan Vukcevic",
-    "Justin Champagnie",
-    "Jamir Watkins"
-   ]
-  },
-  {
    "c": 3418911,
    "t": "2026-12-31T04:00+03:00",
    "h": "Chicago",
@@ -936,8 +872,8 @@
    "h": "Phoenix",
    "a": "Philadelphia",
    "eh": [
-    "Dillon Brooks",
     "Koa Peat",
+    "Dillon Brooks",
     "Mark Williams"
    ],
    "ea": [
@@ -957,8 +893,8 @@
     "Darryn Peterson"
    ],
    "ea": [
-    "Miles McBride",
-    "Mohamed Diawara"
+    "Mohamed Diawara",
+    "Miles McBride"
    ]
   },
   {
@@ -967,6 +903,7 @@
    "h": "Golden State",
    "a": "Houston",
    "eh": [
+    "Gary Payton II",
     "De'Anthony Melton",
     "Stephen Curry",
     "Anthony Davis",
