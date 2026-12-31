@@ -1027,6 +1027,20 @@
    "pr": 39,
    "res": "lost",
    "score": "İY 1-0, MS 2-1, korner 2-8"
+  },
+  "3418708|1,5 Üst": {
+   "m": "AL Khlood – AL Hazem",
+   "p": "1,5 Üst",
+   "pr": 78,
+   "res": "won",
+   "score": "İY 0-1, MS 1-3"
+  },
+  "3418708|3,5 Üst": {
+   "m": "AL Khlood – AL Hazem",
+   "p": "3,5 Üst",
+   "pr": 35,
+   "res": "won",
+   "score": "İY 0-1, MS 1-3"
   }
  }
 }

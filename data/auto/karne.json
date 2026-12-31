@@ -53,10 +53,10 @@
  },
  "secim": {
   "Futbol": {
-   "n": 67,
-   "tutan": 46,
-   "beklenen": 45.8,
-   "donus": 55.32
+   "n": 69,
+   "tutan": 48,
+   "beklenen": 46.9,
+   "donus": 58.71
   },
   "Basket": {
    "n": 4,
@@ -109,10 +109,10 @@
    "donus": 7.41
   },
   "Suudi Arabistan Pro Lig": {
-   "n": 3,
-   "tutan": 2,
-   "beklenen": 1.9,
-   "donus": 2.29
+   "n": 5,
+   "tutan": 4,
+   "beklenen": 3.0,
+   "donus": 5.68
   }
  },
  "tur": {
@@ -129,10 +129,10 @@
    "donus": 14.24
   },
   "Üst": {
-   "n": 21,
-   "tutan": 14,
-   "beklenen": 13.9,
-   "donus": 19.16
+   "n": 23,
+   "tutan": 16,
+   "beklenen": 15.0,
+   "donus": 22.55
   },
   "Korner": {
    "n": 23,
@@ -161,16 +161,16 @@
    "donus": 23.68
   },
   "1,10–1,19": {
-   "n": 24,
-   "tutan": 18,
-   "beklenen": 18.6,
-   "donus": 20.34
+   "n": 25,
+   "tutan": 19,
+   "beklenen": 19.4,
+   "donus": 21.53
   },
   "1,30 ve üstü": {
-   "n": 16,
-   "tutan": 5,
-   "beklenen": 6.1,
-   "donus": 10.1
+   "n": 17,
+   "tutan": 6,
+   "beklenen": 6.5,
+   "donus": 12.3
   },
   "1,20–1,29": {
    "n": 1,
@@ -187,31 +187,31 @@
    "donus": 21.87
   },
   "Model görüşü var": {
-   "n": 40,
-   "tutan": 27,
-   "beklenen": 27.4,
-   "donus": 33.45
+   "n": 42,
+   "tutan": 29,
+   "beklenen": 28.5,
+   "donus": 36.84
   }
  },
  "olcum": {
-  "n": 67,
-  "brier": 0.172,
-  "temel": 0.2152,
-  "kapanis_n": 36,
-  "dusen": 13,
-  "kapanis_ort": -0.68,
+  "n": 69,
+  "brier": 0.1739,
+  "temel": 0.2117,
+  "kapanis_n": 37,
+  "dusen": 14,
+  "kapanis_ort": -0.56,
   "aralik": [
-   56.8,
-   78.5
+   57.9,
+   79.2
   ],
-  "beklenen": 68.3
+  "beklenen": 68.0
  },
  "yaris": {
-  "n": 40,
-  "piyasa": 0.5862,
-  "model": 0.5979,
-  "fark": 0.0118,
-  "pay": 0.0249
+  "n": 42,
+  "piyasa": 0.5884,
+  "model": 0.6008,
+  "fark": 0.0124,
+  "pay": 0.0239
  },
  "pay": {
   "n": 584,
@@ -311,10 +311,10 @@
  "taslak": {
   "secim": {
    "ortak": {
-    "n": 35,
-    "tutan": 29,
-    "beklenen": 27.2,
-    "bekleyen": 3
+    "n": 36,
+    "tutan": 30,
+    "beklenen": 28.0,
+    "bekleyen": 2
    },
    "cikan": {
     "n": 5,

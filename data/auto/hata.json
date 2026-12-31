@@ -1,5 +1,5 @@
 {
- "zaman": "2026-12-31T19:05+03:00",
+ "zaman": "2026-12-31T20:16+03:00",
  "esik": {
   "n": 20,
   "z": -2,
@@ -9,14 +9,14 @@
  },
  "tur": {
   "gol": {
-   "n": 15,
-   "tutan": 10,
-   "beklenen": 11.6,
+   "n": 16,
+   "tutan": 11,
+   "beklenen": 12.4,
    "cesit": {
     "Maçta 1,5 Üst": {
-     "n": 15,
-     "tutan": 10,
-     "beklenen": 11.6,
+     "n": 16,
+     "tutan": 11,
+     "beklenen": 12.4,
      "okuma": 1,
      "ders": null
     },
@@ -178,11 +178,11 @@
    "ad": "Oran 1,07 ve altı"
   },
   "dn": {
-   "n": 27,
-   "tutan": 23,
-   "beklenen": 21.7,
-   "son_n": 27,
-   "z": 0.64,
+   "n": 28,
+   "tutan": 24,
+   "beklenen": 22.5,
+   "son_n": 28,
+   "z": 0.73,
    "dinlenme": null,
    "suphe": false,
    "ad": "Nesine'nin oran vermediği seçim"
@@ -209,10 +209,10 @@
   ]
  ],
  "kapanis": {
-  "n": 36,
+  "n": 37,
   "dustu": {
-   "n": 13,
-   "tutan": 6
+   "n": 14,
+   "tutan": 7
   },
   "ayni": {
    "n": 9,
@@ -222,7 +222,7 @@
    "n": 14,
    "tutan": 7
   },
-  "ort": -0.68,
+  "ort": -0.56,
   "tur": {
    "gol": [
     9,
@@ -237,22 +237,18 @@
     0.69
    ],
    "genel": [
-    16,
-    -1.79
+    17,
+    -1.46
    ]
   }
  },
  "uyari": {
-  "3418708|1,5 Üst": [
-   "dn"
-  ],
   "3418707|1,5 Üst": [
    "dn"
   ],
   "s3418707|ÇŞ 1-X": [
    "dn"
   ],
-  "g3418708|3,5 Üst": [],
   "g3418707|İY 1,5 Üst": []
  },
  "sayim": {
