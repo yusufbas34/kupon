@@ -1,5 +1,5 @@
 {
- "zaman": "2026-12-31T22:06+03:00",
+ "zaman": "2026-12-31T23:01+03:00",
  "esik": {
   "n": 20,
   "z": -2,
@@ -244,10 +244,10 @@
  },
  "uyari": {},
  "sayim": {
-  "sans": 10,
-  "okuma": 15,
+  "sans": 11,
+  "okuma": 16,
   "arada": 8,
-  "belirsiz": 22
+  "belirsiz": 20
  },
  "yatan": [
   {
@@ -261,8 +261,8 @@
    "o": "1,91",
    "pr": 39,
    "skor": "İY 1-0, MS 2-1, korner 2-8",
-   "karar": "belirsiz",
-   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "karar": "sans",
+   "neden": "Kıl payı: maçta 10 korner oldu, çizgi 10,5. Kırmızı kart: AL Fayha 1.",
    "isaret": [
     "korner"
    ],
@@ -279,8 +279,8 @@
    "o": "1,95",
    "pr": 39,
    "skor": "İY 1-0",
-   "karar": "belirsiz",
-   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "karar": "okuma",
+   "neden": "Maçın tamamında az pozisyon üretildi (xG 1,42–0,65 · isabetli şut 4–4).",
    "isaret": [],
    "kapanis": 1.87
   },
