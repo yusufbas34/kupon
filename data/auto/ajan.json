@@ -1,1325 +1,556 @@
 {
- "gun": "2026-12-30",
- "zaman": "2026-12-30T06:24+03:00",
+ "gun": "2026-12-31",
+ "zaman": "2026-12-31T06:18+03:00",
  "prova": false,
- "arastirma": "# 2026-12-30 araştırma notları\n\nKaynaklar: data/auto/ozet.md (oranlar 30 Ara 05.34), data/kaynak_listesi.json, BSD eksik listeleri (özet), Realtime Sports NBA listesi (30 Ara 05.37).\nArama: 12 (sınır). Haber tarih sınırı: 26.12.2026 ve sonrası. Arama sonuçları çoğunlukla eski sezonlara ait; sayfalar açılmadı, Kaynak satırları arama sonucu linkleridir.\nBulunan güncel haber: 14 maçın 5'inde (NBA dahil). Bulunamayan: 7. Aranmadı (sınır): 2 (Aberdeen – Motherwell, Rangers – Dundee). Estoril – Alverca yedek maçtır, yalnızca özetten.\nHava/saha: bulunamadı (Open-Meteo bu sabah yoklanmadı, özet de hava vermiyor).\n\n## 1,5 Üst Kuponu 1\n\n3416314 Dundee Utd – Celtic\nEksik: BSD: Dundee Utd Cameron, Farrugia (sakat). Celtic Johnston, Osmand, Baur, Tounekti (sakat). Güncel kadro haberi bulunamadı. Bulunan sayfalar eski (2021-22, 2025, Mayıs ve Ekim 2026 önizlemeleri). Mayıs 2026 sayfası Celtic'te Osmand ve Johnston'ı da eksik gösteriyor, tarihi belirsiz.\nMotivasyon: Dundee Utd 4. (19 maç, 8G 5B 6M). Celtic 2. (19 maç, 14G 2B 3M), lider Rangers 1. (41-16). Rotasyon ihtimali için Avrupa maç takvimi bulunamadı.\nKaynak: arama sonucu, haber tarihi yok (eski). Bulunamadı: güncel kadro.\n\n3416410 Ipswich Town – Chelsea\nEksik: BSD: Ipswich Furlong, Emersonn, Palacios (sakat). Chelsea Anselmino, Emegha, Gittens, Hato, Palestra, Reece James (sakat). Haber: Joao Pedro'nun diz sakatlığı nedeniyle 30 Aralık'ta dönebileceği yazılı; ancak tarihi net değil ve BSD listesinde yok (çelişki, doğrulanmadı). Kadro açıklanmadı.\nMotivasyon: Ipswich 20. (17 maç, 3G 4B 10M, 18-35), düşme bölgesi, puan ihtiyacı yüksek. Chelsea 8. (17 maç, 8G 2B 7M, 33-30). Chelsea 27.12'de Coventry'yi 3-1 yendi; kadro rotasyonu haberi bulunamadı.\nKaynak: Sports Mole (Chelsea – Ipswich ön izleme), tarih belirsiz. Eski olabilir.\n\n## 1,5 Üst Kuponu 2\n\n3416315 Kilmarnock – Falkirk\nEksik: BSD: Kilmarnock Stryjek (sakat). Falkirk Spencer, McLeod, Barbrook, Adams, Henderson, Strain (sakat). Güncel haber bulunamadı. Bulunan tek 2026 kaydı 24 Ekim 2026 önizlemesi (eski). Falkirk'ın Parkinson ve Oliver sakatlığı 2025-26 sezonuna ait (eski).\nMotivasyon: Kilmarnock 12. (20 maç, 5G 3B 12M, 25-42). Falkirk 5. (20 maç, 7G 6B 7M). Falkirk üst sıra tarafında, Kilmarnock alt sıra tarafında (puan durumuna göre).\nKaynak: arama sonucu, haber tarihi 24.10.2026 (eski). Bulunamadı: güncel kadro.\n\n3416316 Aberdeen – Motherwell\nEksik: BSD: Aberdeen Ronan, Gyamfi, Mayo (sakat). Motherwell Williams, Said, O'Donnell (sakat). Arama yapılmadı (kapsam sınırı: 12). Hata analisti ek kontrolünü geçemedi; bu ek kontrol bu maça ayrıca not düşüldü.\nMotivasyon: Aberdeen 9. (20 maç, 6G 3B 11M, 25-34). Motherwell 7. (20 maç, 5G 6B 9M, 23-29). İkisi de orta sıra; lig içi önem sınırlı görünüyor (puan durumuna göre, haber yok).\nKaynak: yok. Bulunamadı: güncel haber (aranmadı).\n\n## Korner Kuponu 1\n\n3416407 Newcastle Utd – Nottingham F.\nEksik: BSD: Newcastle Jaouen, Livramento (sakat). Nottingham Wood, McAtee, Domínguez, Savona (sakat). Squawka 30.12 ön izlemesi: Jaouen ve Livramento sakat, Wissa cezalı, Thiaw şüpheli (kafa). Nottingham için güncel haber bulunamadı. Livramento'nun sakatlığı kas/uyluk olarak iki kaynakta farklı yazılmış.\nMotivasyon: Newcastle 9. (17 maç, 7G 4B 6M), Man City'ye 26.12'de 1-2 kaybetti. Nottingham 14. (17 maç, 4G 6B 7M), 27.12'de Man Utd'a 0-2 kaybetti. Ev sahibi Newcastle için üst sıra yarışı; Nottingham için orta-alt sıra.\nKaynak: Squawka, \"match preview Newcastle vs Nottingham Forest 30.12.26\" (haber tarihi 30.12.2026, güncel). Kaynak adresi: https://www.squawka.com/ca/news/premier-league/match-preview-newcastle-vs-nottingham-forest-30-12-26-premier-league/\n\n3416412 Crystal Palace – Bournemouth\nEksik: BSD: Palace Chilwell, Riad, Doucouré, Ahanor, Sarr, Mateta, Timber (sakat). Bournemouth Truffert (cezalı), Tóth, Juanlu Sánchez, Araujo (sakat). Squawka 30.12 ön izlemesi: Tomiyasu ve Doucouré yok (Tomiyasu'nun kulübü ve sakatlığı belirtilmemiş). Sports Mole: Bournemouth'ta bir önemli defans oyuncusu bir maç cezalı (isim yok, BSD ile uyumlu olabilir).\nMotivasyon: Palace 19. (17 maç, 3G 4B 10M, 23-39), düşme hattına yakın. Bournemouth 12. (17 maç, 6G 5B 6M). Sports Mole başlığı \"Glasner to rest key players\" (tarih belirsiz) rotasyon işareti verdi; doğrulanmadı. Palace için puan kaygısı yüksek.\nKaynak: Squawka 30.12.2026 ön izleme (https://www.squawka.com/ca/news/premier-league/match-preview-crystal-palace-vs-bournemouth-30-12-26-premier-league/). Sports Mole rotasyon başlığı: tarih belirsiz, eski olabilir.\n\n## Korner Kuponu 2\n\n3416408 Aston Villa – Liverpool\nEksik: BSD: Villa Onana, Goretzka, Lindelöf (sakat), Gomes (cezalı). Liverpool Bradley, Ekitiké, Gravenberch, van Dijk, Endo (sakat), Kerkez (cezalı). Squawka 30.12 ön izlemesi: Gomes cezalı (beşinci sarı), Onana ve Goretzka sakat, Lindelöf ve Alysson şüpheli (Alysson BSD'de yok). Van Dijk şüpheli (diz), BSD'de sakat yazıyor.\nMotivasyon: Villa 6. (17 maç, 7G 7B 3M, 31-23). Liverpool 5. (17 maç, 8G 6B 3M, 24-17). Liverpool 26.12'de Hull'a 1-1 berabere kaldı. İki takım da üst sıra yarışında.\nKaynak: Squawka 30.12.2026 ön izleme (https://www.squawka.com/us/news/match-preview-aston-villa-vs-liverpool-30-12-26-premier-league/). Fanbanter 23.12 listesi eski. Not: bir haber metninde Liverpool için Iraola adı geçiyor (bu takımın teknik direktörü değil); bu kaynak güvenilirlik açısından zayıf.\n\n3416406 Coventry – Brentford\nEksik: BSD: Coventry Yirenkyi (cezalı), Wright, Eccles, Awoniyi (sakat). Brentford Hickey, Milambo, Wilson, Schuster, Furo, Collins, Henry (sakat). Güncel kadro haberi bulunamadı; Onside Arena 30.12 önizlemesi kadro açıklanmadığını yazıyor.\nMotivasyon: Coventry 16. (17 maç, 5G 1B 11M, 18-37), düşme bölgesi. Brentford 7. (17 maç, 6G 8B 3M, 29-17). Coventry 27.12'de Chelsea'ye 1-3 kaybetti.\nKaynak: Squawka ve Onside Arena 30.12.2026 önizlemeleri, kadro haberi yok (https://www.squawka.com/ca/news/premier-league/match-preview-coventry-city-vs-brentford-30-12-26-premier-league/). Bulunamadı: güncel eksik listesi.\n\n## Maç Sonucu Kuponu 1\n\n3416409 Fulham – Arsenal\nEksik: BSD: Fulham Lecomte, King, Bobb, Sessegnon (sakat). Arsenal Saka, Arrizabalaga (sakat). Sports Mole: Saka kas sakatlığı, Ekim 21'den beri yok, Arteta \"planın önünde\" dedi (tarih belirsiz). Fulham 26.12 Sports Mole önizlemesi: Smith Rowe ve Larsson'un kadroya girebileceği yazıyor. BSD listesinde bu iki oyuncu yok (çelişki).\nMotivasyon: Fulham 18. (17 maç, 2G 7B 8M, 15-27), düşme hattında. Arsenal 1. (17 maç, 11G 5B 1M, 29-15), lider. Arsenal için lig üstünlüğü önemli; rotasyon haberi bulunamadı.\nKaynak: Sports Mole 26.12.2026 Fulham önizlemesi (son 4 gün sınırında, güncel). Kaynak adresi: https://www.sportsmole.co.uk/football/fulham/injury-news/news/fulham-to-receive-double-injury-boost-for-brighton-clash_611765.html\n\n3416317 St. Johnstone – Hearts\nEksik: BSD: St. Johnstone Boyes, Álvarez (sakat). Hearts Miller, Halkett, Milne, Kingsley (sakat). Güncel haber bulunamadı. Hearts için Ağustos 2026 kaydı (Ageu, Halkett, Fagan-Walcott, Kingsley) eski.\nMotivasyon: St. Johnstone 8. (19 maç, 5G 6B 8M, 31-38). Hearts 3. (19 maç, 12G 2B 5M, 51-28), üst sıra yarışında. St. Johnstone son iki maçta ağır yenildi (19.12 önizleme).\nKaynak: Sports Mole fikstür sayfası (30 Ara 2026, kadro bilgisi yok). Bulunamadı: güncel kadro.\n\n## Maç Sonucu Kuponu 2\n\n3416411 Man. Utd – Sunderland\nEksik: BSD: Man Utd Šeško, Baleba, Yoro, Martínez, Ugarte, Cunha, de Ligt (sakat). Sunderland Browne, Brobbey, Talbi, Xhaka, Mundle, Meunier (sakat), Angulo (cezalı). Sports Mole: Dorgu şüpheli (hafif), Baleba hamstring, Villa maçına (16 Ocak) dönebilir (tarih belirsiz, eski olabilir). Güncel kadro haberi bulunamadı.\nMotivasyon: Man Utd 17. (17 maç, 3G 5B 9M, 23-35). Sunderland 15. (17 maç, 4G 5B 8M, 16-25). İki takım da orta-alt sırada. Man Utd 27.12'de Forest'a 2-0 kazandı.\nKaynak: arama sonucu, haber tarihi belirsiz (eski olabilir). Bulunamadı: güncel kadro.\n\nRangers – Dundee (3416313): arama yapılmadı (kapsam sınırı: 12). BSD eksikleri: Rangers Yokota, Neil, Chermiti (sakat); Dundee Wales, Halliday, Robertson, Bevan, Murray (sakat). Motivasyon: Rangers 1. (19 maç, 15G 3B 1M, 41-16), Dundee 6. (20 maç, 7G 2B 11M, 25-37). Rangers lider ve iç saha, Dundee orta sıra.\nKaynak: yok (aranmadı).\n\n## Günün Tek Maçı\n\n3416312 Hibernian – St. Mirren\nEksik: BSD: Hibernian Šuto, Passlack, Megwa, Bushiri (sakat). St. Mirren Mochrie, Baccus, Dijksteel (sakat). Güncel haber bulunamadı. Arama sonuçları eski (2022-2025).\nMotivasyon: Hibernian 11. (19 maç, 5G 3B 11M, 22-31). St. Mirren 10. (20 maç, 6G 3B 11M, 24-41). Orta sıra, belirgin bir motivasyon farkı yok (puan durumuna göre).\nKaynak: arama sonucu, haber tarihi yok (eski). Bulunamadı: güncel kadro.\n\n## Basket Kuponu\n\n3418914 Detroit – New Orleans (30 Aralık 19:00 ET, İstanbul 31 Aralık 03:00)\nEksik: Realtime Sports (30 Ara 05.37): Detroit Tolu Smith (şüpheli), Duren (yok, dönüş 30 Ara), Collins, Prince (yok, 5 Ocak), Cunningham (yok, 10 Ocak). New Orleans Saddiq Bey (şüpheli, grip). NBA resmî raporu (29 Ara 17.00): Duren, Tolu Smith ve Bey \"questionable\" (Duren sağ hamstring). Bang the Book Duren'i \"out\" gösteriyor; ESPN \"game-time decision\". Realtime ile NBA raporu arasında Duren durumunda çelişki var; resmî rapor esas alındı.\nMotivasyon: Detroit 10. (19-13), New Orleans 27. (8-26). Detroit favori; Cunningham yok, bu nedenle takım gücü düşük. New Orleans son 14 günde 7 maç oynamış, yorgunluk riski.\nKaynak: NBA resmî sakatlık raporu 29.12.2026 (https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_05_00PM.pdf). Yahoo Sports \"Duren upgraded to questionable\" (https://sports.yahoo.com/nba/articles/jalen-duren-upgraded-questionable-return-205447800.html), tarih belirsiz ama 29-30.12 haberleri. Realtime Sports listesi 30.12 05.37.\n\n## Genel Kupon\n\ng3416408 / g3416410 / g3416412: alt listesinde öne çıkan hücumcu adı yok (özette alt: \"-\" ya da isimsiz). Hücumcunun şut ve isabetli şut ortalaması, kalecinin kurtarışı ve ilk 11 ihtimali aranmadı: isim olmadığı için hedef belirlenemedi ve kapsam sınırı doldu. Bulunamadı.\n\n## Yedek (bilgi amaçlı, aranmadı)\n\n3409912 Estoril Praia – Alverca: yedek, özette yalnızca BSD cezalı listesi (Ferro, Gui). Arama yapılmadı.\n\n## Gelmeyen veri\n\n- Open-Meteo (hava): bugün yoklanmadı. Özette hava verisi yok. Etkilediği: tüm futbol maçlarında hava/saha koşulu bulunamadı.\n- ClubElo: Gelmedi (URLError). Kaynak listesinde kullanılmıyor; etkisi yok.\n- Realtime Sports ile NBA resmî raporu arasında Duren durumu çelişiyor. Etkilediği: Detroit – New Orleans.\n- Haber sitelerinden çoğu eski; tarih doğrulanamayan kaynaklar: Dundee Utd – Celtic, Ipswich – Chelsea, Kilmarnock – Falkirk, Coventry – Brentford (kadro yok), St Johnstone – Hearts, Man Utd – Sunderland, Hibernian – St Mirren.\n- Aranmayan: Aberdeen – Motherwell, Rangers – Dundee (sınır: 12).\n\n## Puan\n\n3416314 | 5 | Dundee Utd – Celtic için güncel kadro haberi yok; Celtic'te dört eksik BSD'de var ama rotasyon ihtimali bilinmiyor; ikinci maç Ipswich – Chelsea'de belirsizlik var.\n3416315 | 4 | Kilmarnock – Falkirk'ta Falkirk'ta altı eksik var ve güncel haber yok (kaynak Ekim 2026); Aberdeen – Motherwell aranmadı ve hata analisti ek kontrolünü geçemedi.\n3416407 | 6 | Newcastle eksikleri Squawka'nın 30.12 önizlemesiyle doğrulandı; Nottingham tarafında haber yok, Korner 13,5 Alt'ı destekleyen bilgi var.\n3416408 | 5 | Villa ve Liverpool'da cezalı ve sakat listeleri iki kaynakta uyumlu; ancak bir kaynağın güvenilirliği zayıf ve Korner 14,5 Alt için rotasyon bilgisi eksik.\n3416409 | 5 | Fulham – Arsenal'de Saka'nın yokluğu doğrulandı ama Arsenal'in kadrosu bilinmiyor; ikinci maç St Johnstone – Hearts haber bulamadı.\n3416411 | 4 | Man Utd ve Sunderland'de çok sayıda sakat var; güncel kadro bulunamadı, kaynak tarihleri eski; Rangers – Dundee aranmadı.\n3416312 | 4 | Hibernian – St. Mirren'de güncel haber yok; tek maç olduğu için kupon tamamen eksik bilgiye dayanıyor.\n3418914 | 4 | NBA resmî raporuna göre Duren, Tolu Smith ve Bey şüpheli, Cunningham yok; Detroit favori ama oran 1,06 olduğu için kayıp riski yüksek.\ng3416408 | 3 | Alt hücumcu verisi yok, aramalar yapılmadı; güven %6,4 ile yüksek oranın tutması şansa bağlı, haber bu seçimi desteklemiyor.\n",
+ "arastirma": "# 2026-12-31 araştırma · Suudi Arabistan Pro Lig · 3 kupon maçı\n\nNot: sportsmole.co.uk ve ratingbet.com bu oturumda çözümlenemedi (DNS hatası). Sayfaları açamadık; bilgiler yalnızca arama sonuçlarındaki özetlerden. Haber tarihleri sayfa başlıklarında \"31 Aralık 2026\" olarak geçiyor, yayın saati teyit edilemedi.\n\n3418708 AL Khlood – AL Hazem (18:10)\nEksik: BSD: iki takım için \"bildirilen eksik yok\". Arama: AL Khlood'da Edgaras Utkus eksik (tek kaynak, arama özeti). AL Hazem için sakat bildirimi bulunamadı. Beklenen ilk 11 tahmini, resmî kadro değil. Genel Kupon alt hücumcusu maç başı şut/isabetli şut ve kaleci kurtarış: bulunamadı (kaynak sayfaları açılamadı).\nMotivasyon: AL Hazem 14. sırada, 16 maçta 13 puan, düşme hattına 1 puan üstünde (Hazem son 5 ligde 4 mağlup). AL Khlood 8. sırada, 16 maçta 23 puan, 5 maçtır yenilmedi (iki kaynak arasında form ayrıntısı tutarsız). İki takım için de maç orta/alt sıra baskısı taşıyor; Hazem için kritik.\nKaynak: Sports Mole, Ratingbet, Mozzart Sport, Mightytips (arama sonuçları), 31.12.2026 önizlemeleri.\n\n3418707 AL Ittihad – AL Taawoun (20:00)\nEksik: BSD: AL Ittihad'da Hamed Al-Ghamdi (sakat); AL Taawoun'da Bassam Al-Hurayji (cezalı). Arama: AL Taawoun'da Fahad Al-Rashidi ve Saif Rajab'ın fitness sorunu nedeniyle maç dışı olduğu yazıyor (BSD listesinde yok, çelişki doğrulanamadı; \"Gameweek 17\" önizlemesi). AL Ittihad için güncel sakat listesi bulunamadı. Beklenen ilk 11 tahmini. Ittihad'ın lideri Youssef En-Nesyri (sezonda 13 gol), Taawoun'un Abderrazak Hamdallah (5 gol, 1 asist). Genel Kupon alt hücumcu şut/kurtarış ortalamaları: bulunamadı.\nMotivasyon: AL Ittihad 5. sırada, 16 maçta 33 puan, lider Al-Hilal'in 10 puan gerisinde; üst sıralara tutunma için puan önemli. AL Taawoun'un puan durumu sırası bulunamadı. Taawoun son 7 maçta 4 galibiyet (önizleme).\nKaynak: Ratingbet, Sports Mole, Yardbarker, footboom1, Mightytips (arama sonuçları), 31.12.2026 önizlemeleri. Saat kaynaklarda farklı (11:00 ve 17:00 GMT); kontrol edilmeli.\n\n3418709 AL Ettifaq – AL Fayha (16:10)\nEksik: BSD: iki takım için \"bildirilen eksik yok\" (arama ile çelişiyor). Arama: AL Ettifaq'ta Jordan Larsson (fitness), Rayane Messi (sakat) eksik; Pedro Henrique (burun sakatlığı) ciddi şüpheli; Moussa Dembele şüpheli, Ekim sonundan beri oynamadı. AL Fayha'da Paulo Oliveira, Ahmed Bamsaud ve Mukhair Al-Rashidi şüpheli. Beklenen ilk 11 tahmini, resmî kadro değil. Genel Kupon alt hücumcu/kaleci sayıları: bulunamadı.\nMotivasyon: AL Ettifaq 9. sırada, 16 maçta 22 puan (6G 4B 6M). AL Fayha 12. sırada, 15 puan; deplasmanda 8 maçtır galibiyet yok, son maç ev sahasında Al-Nassr'a 2-4 yenildi. Ettifaq için ev sahası avantajı ve üst sıra hedefi; Fayha için alt sıra baskısı.\nKaynak: Mozzart Sport, Mightytips, Ratingbet, dongqiudi (arama sonuçları), 31.12.2026 önizlemeleri.\n\nGelmeyen veri:\n- clubelo: bu sabah URLError, güç puanı yok (üç maçta da model kontrolü eksik).\n- football_analytics ve sportmonks_oran: bu sabah 0 kayıt (xG ve ek oran kontrolü eksik).\n- Open-Meteo: bu sabah listede yok; maç havası ayrı aranmadı, hava bilgisi yok (üç maç).\n- sportsmole.co.uk ve ratingbet.com: oturum ağında çözümlenemedi (Korner/şut/kaleci detayı ve tam önizleme okunamadı).\n- Genel Kupon alt hücumcu şut/isabetli şut ve kaleci kurtarış ortalamaları: üç maçta da bulunamadı.\n- Puan durumu: Khlood ve Hazem için tablo arama özetinden; Taawoun sırası bulunamadı.\n\nPuan:\n3418708 | 6 | 1,5 Üst kuponunun ilk maçı: BSD'de eksik yok, arama Utkus eksikliğini gösteriyor (tek kaynak); Hazem düşme baskısı altında, model güveni yüksek ama haber tek kaynaklı.\ns3418707 | 4 | Maç Sonucu kuponunda Ittihad–Taawoun ÇŞ 1-X: Ittihad'ın Al-Ghamdi eksiği ve Taawoun'un cezalı/sakat çelişkisi belirsiz; Ittihad'ın puan baskısı ÇŞ için olumlu ama kadro doğrulanamadı.\nt3418709 | 4 | Günün Tek Maçı Ettifaq–Fayha 1,5 Üst: Ettifaq'ın üç eksiği ve Fayha'nın üç şüpheli oyuncusu gol üretimini zayıflatabilir; BSD \"eksik yok\" ile çelişiyor, haber kısmen doğrulanmış.\ng3418708 | 2 | Genel Kupon (8,19) üç yüksek belirsizlikli seçimin birleşimi; Genel 0/5 karnesi ve Khlood–Hazem 3,5 Üst için şut/kaleci verisi yok, haber seçimi destekleyecek kadar değil.\n",
  "yorum": {
-  "not": "Taslaktaki seçimler korundu. En zayıf halkalar basket (yıldız eksiği, düşük oran) ve ikinci 1,5 Üst kuponu; Genel Kupon sürpriz niteliğinde. Günün önerisi: bu hafta ara ver; ille oynanacaksa Günün Tek Maçı (Hibernian – St. Mirren, Korner 7,5 Üst), kasanın en çok %0,5'i.",
+  "not": "Bu hafta ara ver: 'Son 7 gün' tablosu net yaklaşık −12,8 birim gösteriyor; ille oynayacaksan Günün Tek Maçı (t3418709), en çok kasanın %0,5'i, pas ama bugünkü en yüksek tutma ihtimali.",
   "risk": {
-   "3416314": "Güven %68 riskin %86'sını karşılıyor: iki maçlı kuponların en güçlüsü, ama oran başa baş %78,7 için yetmediği için pas.",
-   "3416315": "Güven %60,1 riskin %75'ini karşılıyor; Aberdeen–Motherwell ek kontrolü geçmedi (puanı bu yüzden düşürmedim), kupon pas ve ille önerilmez.",
-   "3416407": "Güven %66,4 riskin %78'ini karşılıyor; Newcastle'ın eksikleri Squawka 30.12 önizlemesiyle doğrulandı ve alt tarafı destekliyor, ama Palace–Bournemouth'taki rotasyon haberi tarihsiz, pas.",
-   "3416408": "Güven %65,6 riskin %78'ini karşılıyor; üst çizgilerin düşmesi piyasanın korneri yukarı çektiğini gösteriyor ve Liverpool'un 20 kornerlik maçı alt tarafa zarar veriyor, pas.",
-   "3416409": "Güven %65,6 riskin %84'ünü karşılıyor, ama Fulham'ın dönüş haberi (Sports Mole, 26.12) BSD ile çelişiyor ve X-2 riskini artırıyor, pas.",
-   "3416411": "Güven %62,4 riskin %81'ini karşılıyor; iki takımda 13 eksik var, haberler tarihsiz ve geçmiş yüzdesi piyasanın altında, pas.",
-   "3416312": "Güven %78 riskin %87'sini karşılıyor; kuponların en güçlü tek seçimi ve haber yok, ama oran başa baş %89,3'ün altında ve dış oran, yine de pas; ille oynanacaksa bu.",
-   "3418914": "Güven %71 riskin %75'ini karşılıyor ama oran 1,06 ile kazanç payı çok küçük; Realtime'da Cunningham yok, NBA resmi raporunda Duren şüpheli, pas.",
-   "g3416408": "Üç ayağın toplam oranı 8,09 ama güven %6,4: başa baş %12,4'ün yalnız yarısını (%52) karşılıyor, sürpriz kupon olarak merdivene uygun değil, tutma ihtimali çok düşük.",
-   "u3416317": "Hearts maçı Maç Sonucu 1'de, Coventry maçı Korner 2'de de var; ters giderlerse kuponlar birlikte yatabilir."
+   "3418708": "1,5 Üst 1 (1,37) pas: oranın başa başı %73,0, kupon güveni %60,8 ve 3 basamak tutma ihtimali %22; ilk maçın kadro haberi tek kaynaklı, merdiven için zayıf.",
+   "s3418707": "Maç Sonucu 1 (1,20) pas: başa baş %83,3, kupon güveni %56,9 ve 3 basamak tutma ihtimali %18; Ettifaq ayağı (%72) hedefin altında.",
+   "t3418709": "Günün Tek Maçı (1,20) pas: başa baş %83,3, seçim güveni %77; merdiven için bugünkü en yüksek tutma ihtimali (3 basamak %46), ama oran riski karşılanmıyor ve Ettifaq haberi doğrulanmadı.",
+   "g3418708": "Genel Kupon (8,19) pas ve bilerek sürpriz: başa baş %12,2, kupon güveni %5,3, 3 basamak tutma ihtimali %0; merdivene uygun değil."
   },
   "mac": {
-   "3416314": {
+   "3418708": {
     "why": [
-     "Yorum: 1,5 Üst için piyasa %85,9, model %85,6, geçmiş %81,0 aynı yönde. Beklenen gol 3,1 ve birleşik 1,5 Üst %81; Dundee Utd son 20'de 17, Celtic 18 kez geçti, aralarında 6/6.",
-     "Kadro: Dundee Utd'de Cameron ve Farrugia, Celtic'te Johnston, Osmand, Baur ve Tounekti sakat. Eksik veri: güncel kadro haberi bulunamadı.",
-     "Xg: Celtic son 10'da 2,3, Dundee Utd 1,3; 4,5 Üst oranı 2,61'den 2,73'e çıktı, çok gollü maç beklentisi biraz geriledi.",
-     "Oran 1,08, başa baş %92,6 ve güven %84; Nesine'de yok, dış oran."
+     "Yorum: 1,5 Üst'te piyasa %77,5, model %79,2 ve geçmiş %81,5 aynı yönde; güven %78, 1,19 oranın başa başı %84,0. Beklenen gol 3,1 (1,5 Üst %82, 2,5 Üst %60), çizginin 1,6 üstünde; son 20 maçta AL Khlood 20/20, AL Hazem 15/20 (deplasmanda 9/11).",
+     "Kadro: BSD'de iki takımda bildirilen eksik yok; arama özetinde AL Khlood'da Edgaras Utkus'un olmadığı yazıyor (tek kaynak).",
+     "Son 10 xG ortalaması AL Khlood 1,9, AL Hazem 1,1; 3,5 Üst oranı 2,32'den 2,20'ye inmiş, bu gol tarafını destekliyor. Nesine'de yok, dış oran.",
+     "Eksik veri: resmî kadro ve hava bilgisi yok, Utkus haberi doğrulanmadı."
     ]
    },
-   "3416410": {
+   "3418707": {
     "why": [
-     "Yorum: Beklenen gol 3,0, birleşik 1,5 Üst %81; piyasa %79,1, model %83,5, geçmiş %80,8. Football Analytics %88,8 ile piyasadan 8 puandan fazla yukarıda, o sayıya ağırlık vermedim.",
-     "Kadro: Ipswich'te Furlong, Emersonn, Palacios; Chelsea'de Reece James, Hato, Gittens, Emegha, Palestra, Anselmino sakat. Eksik veri: Joao Pedro'nun durumu doğrulanmadı.",
-     "Geçmiş: Ipswich 18/20, Chelsea 19/20 kez geçti; ama Ipswich son 3 lig maçında gol atamadı ve son 10'da xG 0,9.",
-     "Tablo 20. ile 8.; MS 1 oranı 4,64'ten 4,26'ya indi. Başa baş %84,7, güven %81; Nesine'de yok, dış oran."
+     "Yorum: piyasa %79,7, model %79,4 ve geçmiş %76,4 yakın; güven %78, 1,15 oranın başa başı %87,0. Beklenen gol 2,8 (1,5 Üst %76, 2,5 Üst %52); 1,5 Üst AL Ittihad'ın son 20 maçında 18, AL Taawoun'unkinde 14 kez tuttu.",
+     "Kadro: BSD'ye göre Hamed Al-Ghamdi (sakat) ve Bassam Al-Hurayji (cezalı) yok; arama özetindeki iki ek Taawoun eksiği (Fahad Al-Rashidi, Saif Rajab) doğrulanmadı.",
+     "Son 10 xG ortalaması 2,0 ve 1,0. Taawoun'un gol atmamasına verilen oran 2,25'ten 2,08'e düşmüş, gol yükü ev sahibine kalabilir. Nesine'de yok, dış oran.",
+     "Eksik veri: AL Ittihad için güncel sakat listesi, AL Taawoun'un tablo sırası ve resmî kadrolar yok."
     ]
    },
-   "3416315": {
+   "s3418707": {
     "why": [
-     "Yorum: Piyasa %78,7, model %79,7, geçmiş %78,2 uyumlu; beklenen gol 2,9 ve birleşik 1,5 Üst %78. Kilmarnock son 20'de 14, Falkirk 15 kez geçti.",
-     "Kadro: Kilmarnock'ta Stryjek, Falkirk'te Spencer, McLeod, Barbrook, Adams, Henderson, Strain sakat. Eksik veri: güncel haber bulunamadı.",
-     "Uyarı: Falkirk'ün son 5 maçının 3'ü tek golde ya da golsüz bitti. Xg ortalaması Kilmarnock 2,0, Falkirk 1,5.",
-     "Kilmarnock 12., 20 maçta 42 gol yedi. Başa baş %84,7, güven %78; Nesine'de yok, dış oran."
+     "Yorum: ÇŞ 1-X'te piyasa %82,5, model %76,2, geçmiş %81,4; güven %79, 1,10 oranın başa başı %90,9. Seçim AL Ittihad'ın son 20 maçında 16 (evinde 8/10), AL Taawoun'unkinde 14 (deplasmanda 8/10), aralarındaki son 4 maçta 4 kez tuttu; MS 1 oranı 1,37'den 1,29'a indi.",
+     "Kadro: BSD'ye göre Ittihad'da Al-Ghamdi (sakat), Taawoun'da Al-Hurayji (cezalı) yok; Taawoun için aramada çıkan iki ek eksik doğrulanmadı.",
+     "Arama özetine göre Ittihad 5. sırada, 16 maçta 33 puan ve liderin 10 puan gerisinde, yani puana ihtiyacı var. Taawoun aynı kaynağa göre son 7 maçta 4 kez kazanmış. Nesine'de yok, dış oran.",
+     "Eksik veri: Ittihad'ın güncel sakat listesi ve Taawoun'un tablo sırası bulunamadı."
     ]
    },
-   "3416316": {
+   "3418709": {
     "why": [
-     "Yorum: Piyasa %78,3, model %76,1, geçmiş %77,6; beklenen gol 2,8 ve birleşik 1,5 Üst %78. Aberdeen son 20'de 15, Motherwell 17 kez geçti, aralarında 5/6.",
-     "Kadro: Aberdeen'de Ronan, Gyamfi, Mayo; Motherwell'de Williams, Said, O'Donnell sakat. Eksik veri: güncel haber aranmadı.",
-     "Uyarı: Ek kontrolü geçmedi, beklenen gol 2,9 eşiğinin altında (2,8). Aynı türün yedeği de geçmiyor ve daha düşük güvenli, bu yüzden yerinde kaldı.",
-     "Oran 1,06 için başa baş %94,3, güven %77; xG 1,3 ve 1,2 ile iki hücum da sınırlı."
+     "Yorum: ÇŞ 1-X'te piyasa %74,2, model %73,9, geçmiş %69,3; güven %72, hedef olan %75'in altında ve 1,09 oranın başa başı %91,7. AL Fayha deplasmandaki son 11 maçın 10'unda kazanamadı, AL Ettifaq ise evinde seçimi 9 maçta yalnızca 5 kez tutturdu.",
+     "Kadro: BSD'de eksik yok; arama özetinde Ettifaq'ta Larsson ve Rayane Messi yok, Pedro Henrique ile Dembele şüpheli, Fayha'da üç oyuncu şüpheli (doğrulanmadı).",
+     "Arama özetine göre Ettifaq 9. sırada 22 puan, Fayha 12. sırada 15 puan. İki takım da son 14 günde maç oynamadı. Nesine'de yok, dış oran.",
+     "Eksik veri: iki kadro kaynağı birbiriyle çelişiyor, resmî ilk 11 yok."
     ]
    },
-   "3416407": {
+   "t3418709": {
     "why": [
-     "Yorum: Korner beklentisi 9,2, çizgi 13,5; piyasa %83,4, geçmiş %89,4, bizim veri %88,5. Birleşik 10,5 Üst yalnızca %33.",
-     "Kadro: Newcastle'da Jaouen ve Livramento sakat, haberde Wissa cezalı, Thiaw şüpheli. Forest'ta Wood, McAtee, Domínguez, Savona sakat.",
-     "Son maçlar: Newcastle'ın son 10 maçında yalnız Sunderland maçı (16) çizgiyi aştı; Forest'ınkilerin hepsi altında kaldı.",
-     "11,5 ve 10,5 Üst oranları düştü, piyasa biraz daha fazla korner bekliyor. Başa baş %92,6, güven %82; Nesine'de yok, dış oran."
+     "Yorum: 1,5 Üst'te piyasa %76,7, model %79,8, geçmiş %78,2; güven %77, 1,20 oranın başa başı %83,3. Beklenen gol 2,9 (1,5 Üst %78, 2,5 Üst %55); seçim Ettifaq'ın evinde 9 maçta 8, Fayha'nın deplasmanda 11 maçta 9, aralarında 4 maçta 3 kez tuttu.",
+     "Kadro: BSD'de eksik yok; arama özetinde Ettifaq'ta Larsson ve Rayane Messi yok, iki oyuncu daha şüpheli (doğrulanmadı).",
+     "Zayıf taraf takımların kendi üretimi: son 10 xG ortalaması 1,2 ve 1,0, toplamı 2,2. Buna karşılık 2,5 Üst oranı 1,49'dan 1,41'e, KG Var 1,43'ten 1,36'ya indi. Nesine'de yok, dış oran.",
+     "Eksik veri: resmî kadro ve hava bilgisi yok, hücum eksikleri doğrulanamadı."
     ]
    },
-   "3416412": {
+   "g3418708": {
     "why": [
-     "Yorum: Korner beklentisi 9,9, çizgi 6,5; piyasa %82,8, geçmiş %83,7, bizim veri %86,5. Birleşik 7,5 Üst %74.",
-     "Kadro: Palace'ta Mateta, Sarr, Chilwell, Doucouré dahil yedi sakat; Bournemouth'ta Truffert cezalı, üç sakat. Rotasyon haberi doğrulanmadı.",
-     "Son maçlar: Palace'ın son 10 maçının hepsinde en az 9 korner oldu; Bournemouth'ta yalnız Fulham maçı (5) altında kaldı.",
-     "Palace son 10'da 2,7, Bournemouth 6,7 korner kullandı; Palace 14 günde 3 maç oynadı. Başa baş %91,7, güven %81; Nesine'de yok, dış oran."
+     "Yorum: 3,5 Üst için seçim güveni yaklaşık %35, 2,20 oranın başa başı %45,5. Beklenen gol 3,1 (3,5 Üst %38), xG ortalamaları 1,9 ve 1,1; son 20 maçta iki takımda da 9/20 (Hazem deplasmanda 6/11), oran 2,32'den 2,20'ye indi.",
+     "Kadro: BSD'de eksik yok; Khlood'da Utkus'un olmadığı yalnızca tek kaynakta geçiyor.",
+     "Eksik veri: şut ve kaleci ortalamaları bulunamadı."
     ]
    },
-   "3416408": {
+   "g3418707": {
     "why": [
-     "Yorum: Korner beklentisi 10,0, çizgi 14,5; piyasa %82,9, geçmiş %89,8, bizim veri %90,2. Villa 16/17, Liverpool 17/18 kez bu çizginin altında kaldı.",
-     "Kadro: Villa'da Onana, Goretzka, Lindelöf sakat, Gomes cezalı; Liverpool'da van Dijk, Gravenberch, Ekitiké, Bradley, Endo sakat, Kerkez cezalı.",
-     "Uyarı: 12,5 Üst 2,68'den 2,44'e, 10,5 Üst 1,65'ten 1,54'e düştü; piyasa kornerli maça kayıyor. Liverpool son 10'da 7,6 korner kullandı.",
-     "Başa baş %91,7, güven %81; Nesine'de yok, dış oran."
+     "Yorum: İY 1,5 Üst için güven yaklaşık %39, 1,95 oranın başa başı %51,3. Beklenen gol 2,8 ve xG 2,0 ile 1,0; seçim Ittihad'ın son 20 maçında 13, Taawoun'unkinde yalnızca 6 kez tuttu, yani yükü ev sahibi taşıyor.",
+     "Kadro: Al-Ghamdi (sakat) ve Al-Hurayji (cezalı) yok; Taawoun için iki ek eksik haberi doğrulanmadı.",
+     "Eksik veri: şut ve isabetli şut ortalamaları bulunamadı."
     ]
    },
-   "3416406": {
+   "g3418709": {
     "why": [
-     "Yorum: Korner beklentisi 9,3, çizgi 13,5; piyasa %82,8, geçmiş %89,1, bizim veri %89,9. Birleşik 10,5 Üst %34.",
-     "Kadro: Coventry'de Yirenkyi cezalı, Wright, Eccles, Awoniyi sakat; Brentford'da yedi sakat. Eksik veri: açıklanan kadro yok.",
-     "Son maçlar: Coventry 3,8, Brentford 4,0 korner kullanıyor; iki takımın son 10'ar maçında yalnız Bournemouth–Coventry (17) çizgiyi aştı.",
-     "Başa baş %91,7, güven %81; Nesine'de yok, dış oran."
-    ]
-   },
-   "3416409": {
-    "why": [
-     "Yorum: ÇŞ X-2 için piyasa %85,7, model %80,0, geçmiş %82,4, Football Analytics %83,2. Arsenal lider ve 17 maçta 1 yenilgili, Fulham 18. ve 2 galibiyetli.",
-     "Kadro: Arsenal'de Saka ve Arrizabalaga, Fulham'da Lecomte, King, Bobb, Sessegnon sakat. Eksik veri: Arsenal'in güncel kadrosu bilinmiyor.",
-     "Form: Fulham son 10 maçında kazanamadı, Arsenal'in lig maçlarında yenilgi yok ama beraberlik çok. Bu yüzden 1-2 (%76) yerine X-2 kaldı.",
-     "Takım xG 1,2'ye 1,9; başa baş %90,1, güven %82; Nesine'de yok, dış oran."
-    ]
-   },
-   "3416317": {
-    "why": [
-     "Yorum: ÇŞ X-2 için piyasa %81,0, model %79,2, geçmiş %84,6. Hearts 3. (12G 2B 5M), St. Johnstone 8. (38 gol yedi), aralarında 5/5.",
-     "Kadro: St. Johnstone'da Boyes ve Álvarez, Hearts'ta Miller, Halkett, Milne, Kingsley sakat. Eksik veri: güncel kadro haberi bulunamadı.",
-     "Xg: Hearts 2,2, St. Johnstone 1,3. Hearts 14 günde 3 maç oynadı; deplasmanda seçim yalnız 5/9 tuttu.",
-     "Başa baş %87,0, güven %80; Nesine'de yok, dış oran."
-    ]
-   },
-   "3416411": {
-    "why": [
-     "Yorum: ÇŞ 1-X için piyasa %82,7, model %80,6, Football Analytics %77,5; geçmiş %74,0 piyasanın 8 puandan fazla altında, seçim şüpheli sınıfında.",
-     "Kadro: United'da de Ligt, Martínez, Cunha, Šeško dahil yedi sakat; Sunderland'de Xhaka, Brobbey dahil altı sakat, Angulo cezalı. Eksik veri: güncel haber bulunamadı.",
-     "Form: United 17., seçim son 20'de 9, evinde 6/10 tuttu; Sunderland 15. ve son iki lig deplasmanını gol yemeden kazandı.",
-     "Xg 1,9'a 1,1 United lehine; başa baş %87,0, güven %79; Nesine'de yok, dış oran."
-    ]
-   },
-   "3416313": {
-    "why": [
-     "Yorum: MS 1 için piyasa %83,2, geçmiş %86,9; model %75,2 ile 8 puan aşağıda. Rangers 1. (15G 3B 1M), evinde 10/10; Dundee 6., 20 maçta 11 yenilgi.",
-     "Kadro: Rangers'ta Yokota, Neil, Chermiti; Dundee'de Wales, Halliday, Robertson, Bevan, Murray sakat. Eksik veri: güncel haber aranmadı.",
-     "Xg: Rangers 2,9, Dundee 1,0; Dundee son 5 lig deplasmanını kaybetti. 4,5 Üst oranı 2,44'ten 2,54'e çıktı.",
-     "Başa baş %89,3, güven %79; Nesine'de yok, dış oran."
-    ]
-   },
-   "3416312": {
-    "why": [
-     "Yorum: Korner beklentisi 10,7, çizgi 7,5; piyasa %79,5, geçmiş %81,2, bizim veri %87,7. Birleşik 7,5 Üst %81; Hibernian 17/18, St. Mirren 18/20.",
-     "Kadro: Hibernian'da Šuto, Passlack, Megwa, Bushiri; St. Mirren'de Mochrie, Baccus, Dijksteel sakat. Eksik veri: güncel haber bulunamadı.",
-     "Son maçlar: Hibernian'ın son 10 maçında yalnız Motherwell maçı (7) altında kaldı, St. Mirren'in 10 maçının hepsi üstünde.",
-     "Başa baş %89,3, güven %78; Nesine'de yok, dış oran."
-    ]
-   },
-   "3418914": {
-    "why": [
-     "Yorum: Piyasa %75,7, geçmiş %60,3, güven %71; fark 15 puan ve oran 1,06 başa baş için %94,3 istiyor. Detroit 19-13, New Orleans 8-26 ve son 8 maçını kaybetti.",
-     "Kadro: Detroit'te Cunningham, Collins, Prince yok; Duren ve Tolu Smith şüpheli. New Orleans'ta Saddiq Bey şüpheli.",
-     "Eksik veri: Duren'in durumu kaynaklar arasında çelişiyor, maç saatinden önce netleşmeli.",
-     "Detroit aralarındaki son 5 maçı kazandı. Cunningham'ın yokluğu yeni bir haber gibi görünmediği için maç çıkarılmadı, ama güven düşük sayılmalı."
-    ]
-   },
-   "g3416408": {
-    "why": [
-     "Yorum: İY 1,5 Üst 1,84; piyasa %45,2, model %39,4, geçmiş %40,8, güven %42. Beklenen gol 3,1; iki takım da son 20'de 9 kez tuttu.",
-     "Kadro: Villa'da Onana, Goretzka sakat, Gomes cezalı; Liverpool'da van Dijk ve Ekitiké sakat, Kerkez cezalı.",
-     "Xg 1,9 ve 2,3 seçimi destekliyor; aralarında yalnız 1/4 tuttu, başa baş %54,3 gerekiyor."
-    ]
-   },
-   "g3416410": {
-    "why": [
-     "Yorum: 3,5 Üst 2,21; piyasa %37,7, model %40,8, geçmiş %36,4, güven %39. Football Analytics %51,6 piyasadan 14 puan yukarıda, ona yaslanmadım.",
-     "Kadro: Chelsea'de Reece James ve Hato dahil altı sakat, Ipswich'te üç sakat. Eksik veri: Joao Pedro'nun durumu doğrulanmadı.",
-     "Beklenen gol 3,0 ve birleşik 3,5 Üst %36; Chelsea deplasmanda 4/9, Ipswich evinde 3/10. Ipswich'in xG'si 0,9."
-    ]
-   },
-   "g3416412": {
-    "why": [
-     "Yorum: Korner 10,5 Üst 1,99; piyasa %40,6, geçmiş %40,2, bizim veri %36,6, güven %39. Beklenti 9,9 çizginin altında, bu zayıf halka.",
-     "Kadro: Palace'ta Mateta ve Sarr dahil yedi sakat; Bournemouth'ta Truffert cezalı, üç sakat.",
-     "Palace'ın son 10 maçında 5, Bournemouth'unkinde 3 kez geçti. 9,5 ya da İY Korner alternatifleri toplam oranı 8'in altına indirdiği için seçim kaldı."
-    ]
-   },
-   "u3416317": {
-    "why": [
-     "Yorum: Beklenen toplam gol 3,2, birleşik 1,5 Üst %83, model %78,5. Son 20 maçta St. Johnstone'da 17, Hearts'ta 18 kez tuttu. Zayıf yanı: Hearts son 5 maçta 0,8 gol yedi."
-    ]
-   },
-   "u3416406": {
-    "why": [
-     "Yorum: Beklenen toplam gol 3,0, model %79,5. Son 20 maçta Coventry'de 16, Brentford'da 19 kez tuttu. Zayıf yanı hücum: iki takım da son 5 maçta maç başı 1,0 attı, Coventry'de Wright ile Awoniyi sakat."
+     "Yorum: Korner 10,5 Üst için güven yaklaşık %39, 1,91 oranın başa başı %52,4. Beklenti 9,9 ile çizginin altında; maç başı toplam korner Ettifaq'ta 9,6, Fayha'da 9,9, bu yüzden üçlünün en zayıf halkası.",
+     "Kadro: BSD'de eksik yok; arama özetindeki eksik ve şüpheli oyuncular doğrulanmadı.",
+     "Uyarı: bu seçim için korner geçmişi yok. Seçim, üç farklı pazar ve en az 8 toplam oran şartı birlikte sağlansın diye korundu."
     ]
    }
   },
   "tartisma": {
-   "3416314": {
+   "3418708": {
     "s": [
      {
       "k": "arastirmaci",
-      "t": "İki tarafta toplam altı sakat var ama güncel kadro haberi bulamadım. Celtic'in rotasyona gidip gitmeyeceğini söyleyemem.",
+      "t": "Hazem düşme hattının hemen üstünde, Khlood ise orta sırada ve ligde 5 maçtır yenilmiyor. Utkus'un eksik olduğu haberi tek kaynaktan.",
       "oy": "0"
      },
      {
       "k": "analizci",
-      "t": "Dundee Utd'nin son üç maçının ikisi 1-0 bitti, yani ev sahibi tarafı kapalı oynayabiliyor. Ama Rangers'a 0-3, St. Johnstone'a 2-7 de kaybetti; savunma açıldığında goller geliyor.",
+      "t": "Khlood'un maçları büyük rakiplere karşı da gollü geçti: Hilal ile 2-2, Nassr ile 3-5. Kupada Nassr'a 0-2 yenildiği maç da iki golü buldu.",
+      "oy": "+"
+     },
+     {
+      "k": "analizci",
+      "t": "Hazem tarafında 6-2'lik galibiyet de 1-6'lık yenilgi de var. Savunması sık açıldığı için gol beklemek makul.",
       "oy": "+"
      },
      {
       "k": "arastirmaci",
       "kime": "analizci",
-      "t": "Celtic de son maçında Motherwell'e evinde 1-1 takıldı. Kanat ve hücum tarafında eksikleri var.",
+      "t": "Hazem için puan kritik, kapanıp beraberlik arayabilir. Bunu gösteren bir kadro haberi ise bulamadım.",
       "oy": "0"
      },
      {
       "k": "analizci",
-      "kime": "arastirmaci",
-      "t": "1-1 bile bu seçimi tutturur. Ligdeki son deplasmanlarda Celtic gol buldu ve ekimdeki karşılaşma 2-2 bitti.",
-      "oy": "+"
-     },
-     {
-      "k": "analizci",
-      "t": "Beklediğim, Celtic'in baskı kurduğu bir maç. Seçimi ancak Celtic'in zorlanıp 0-1 ya da golsüz bir maça razı olması yatırır.",
+      "t": "Seçimi yatıracak senaryo, Hazem'in geride beklediği ve tek golün yettiği bir maç. Hazem'in Nassr ve Hilal'e 0-1 yenilmesi bunun örneği, ama o rakipler çok daha güçlüydü.",
       "oy": "+"
      },
      {
       "k": "risk",
       "kime": "analizci",
-      "t": "Analizci 'zorlanıp 0-1' senaryosunu seçimi yatıran sayıyor, ama 0-1 bir gollü maçtır ve 1,5 Üst'ü bozar. Dundee Utd'nin son üç maçının ikisi 1-0 bitti; bu kanıt seçimin lehine değil.",
+      "t": "'Büyük rakiplere karşı da gollü' örneği seçici: Nassr 0-2 maçı iki gol diye sayılıyor ama Abha 1-1 gibi çizgi altı maçlar hiç anılmıyor. Hazem'in son 5 ligde 4 mağlubiyeti, 1,5 Üst için iki golün yeterli olduğunu tek başına garanti etmez.",
       "oy": "0"
      },
      {
       "k": "sef",
-      "t": "Celtic'in gol yükünü çekmesini bekliyorum, seçim de buna dayanıyor. Yatıracak senaryo tek gollü, kilitli bir maç. Kadro açıklanınca Celtic'in hücum hattına bakın."
+      "t": "Gol tarafı ağır basıyor, tek soru Hazem'in kapanıp kapanmayacağı. İlk 11'de iki takımın da forvetle çıkıp çıkmadığına bakılmalı."
      }
     ],
-    "z": "2026-12-30T06:24+03:00"
+    "z": "2026-12-31T06:18+03:00"
    },
-   "3416410": {
+   "3418707": {
     "s": [
      {
       "k": "arastirmaci",
-      "t": "Chelsea'de altı sakat var, Joao Pedro için dönüş haberi ise doğrulanmadı. Ipswich düşme bölgesinde ve puana ihtiyacı yüksek.",
+      "t": "Ittihad zirveden kopmamak için oynuyor. Taawoun tarafında iki ek eksik haberi var ama BSD listesiyle uyuşmuyor.",
       "oy": "0"
      },
      {
       "k": "analizci",
-      "t": "Ipswich son üç lig maçında gol atamadı: Brentford, Brighton ve Newcastle'a karşı. Golün yükü büyük ölçüde Chelsea'de.",
+      "t": "Ittihad'ın maçları iki yönlü açık: Shabab ile 4-4, Khaleej ile 2-2, Wasl'a 2-4. Gol yemeye de yatkın görünüyor.",
       "oy": "+"
+     },
+     {
+      "k": "analizci",
+      "t": "Taawoun ise Neom ve Nahda ile golsüz bitirdi. Son galibiyetlerinden Faisaly ve Abha maçlarında rakipler Ittihad düzeyinde sayılmaz.",
+      "oy": "0"
      },
      {
       "k": "arastirmaci",
       "kime": "analizci",
-      "t": "Chelsea dalgalı: Aston Villa'ya evinde 0-2 kaybetti, hemen ardından Coventry deplasmanında üç gol attı.",
+      "t": "En-Nesyri'nin oynayacağına dair resmî kadro yok, yalnızca tahmini 11 var. Ittihad'ın güncel sakat listesi de bulunamadı.",
       "oy": "0"
      },
      {
       "k": "analizci",
-      "kime": "arastirmaci",
-      "t": "Deplasmanda City ile 3-3, Forest ile 2-3 oynadılar; savunmaları da gol veriyor. Chelsea tek başına iki gol atabilecek seviyede.",
-      "oy": "+"
-     },
-     {
-      "k": "analizci",
-      "t": "Senaryo Chelsea'nin topa sahip olduğu ve Ipswich'in geriye yaslandığı bir maç. Ipswich yine gol atamaz ve Chelsea tek golle yetinirse seçim yatar.",
+      "t": "Seçim, Taawoun'un derinde beklediği ve Ittihad'ın tek golle yetindiği bir maçta yatar. Ittihad'ın ikinci golü bulma ihtimali yine de yüksek görünüyor.",
       "oy": "+"
      },
      {
       "k": "risk",
       "kime": "analizci",
-      "t": "Chelsea'nin son 10 maçtaki xG'si 1,6; ortalama 1,6 gol bekleyen bir takımın iki gol atması kabaca yarı yarıya. 'Tek başına iki gol atabilecek seviyede' bu veriyle desteklenmiyor, 1,5 Üst Chelsea'ye bağlı kalıyor.",
-      "oy": "0"
-     },
-     {
-      "k": "sef",
-      "t": "Gol beklentisi 3,0 ve Ipswich puana muhtaç, bu maçı açabilir. Ev sahibinin oranı düşüyor, yani Chelsea'ye güven biraz azalmış. İlk 11'de Chelsea'nin rotasyon yapıp yapmadığına bakın."
-     }
-    ],
-    "z": "2026-12-30T06:24+03:00"
-   },
-   "3416315": {
-    "s": [
-     {
-      "k": "arastirmaci",
-      "t": "Falkirk'te altı sakat görünüyor ama bulabildiğim son haber ekim ayından. Kadroyu doğrulayamadım.",
-      "oy": "0"
-     },
-     {
-      "k": "analizci",
-      "t": "Falkirk'in son haftaları kısır: Dundee Utd ve Dundee'ye 0-1, Aberdeen ile 0-0. Seçimin asıl riski burada.",
-      "oy": "0"
-     },
-     {
-      "k": "arastirmaci",
-      "kime": "analizci",
-      "t": "Kilmarnock ise son sırada ve çok gol yiyor. Rangers'tan 4, Aberdeen'den 4 gol gördüler.",
-      "oy": "+"
-     },
-     {
-      "k": "analizci",
-      "kime": "arastirmaci",
-      "t": "St. Mirren'e de dört gol attılar, yani maçlarında iki yön de açık olabiliyor. Ekimdeki karşılaşma üç gollü geçti.",
-      "oy": "+"
-     },
-     {
-      "k": "analizci",
-      "t": "Orta tempolu, iki tarafın da fırsat bulduğu bir maç bekliyorum. Falkirk son haftalardaki kapalı oyununu sürdürürse tek gollü bir sonuç çıkabilir.",
-      "oy": "0"
-     },
-     {
-      "k": "risk",
-      "kime": "analizci",
-      "t": "Analizci Falkirk'in son haftalarını 'kısır' yazıp yine de 1,5 Üst'ü taşıyor; 'tek gollü sonuç' senaryosu bu kuponu bozar, yatırmaz. Falkirk son beş maçının üçü tek golde ya da golsüz bitti, asıl risk burada.",
+      "t": "'İki yönlü açık' okuması Asya kupası maçına (Wasl 2-4) dayanıyor; lig dışı skor lig formunu tek başına göstermez. Ligdeki Abha 1-1, Neom 1-0 ve Ahli 1-1 Ittihad'ın daha düşük skorlu tarafını da gösteriyor.",
       "oy": "-"
      },
      {
       "k": "sef",
-      "t": "Beklenti 2,9 ile sınırda, rahat bir seçim değil. Falkirk'te altı eksik var ve güncel haber bulamadık. Kadro çıkmadan bu maça fazla güvenmeyin."
+      "t": "Golü daha çok Ittihad'dan bekliyoruz, Taawoun'un katkısı belirsiz. En-Nesyri'nin ilk 11'de olup olmadığı bu seçim için önemli."
      }
     ],
-    "z": "2026-12-30T06:24+03:00"
+    "z": "2026-12-31T06:18+03:00"
    },
-   "3416316": {
+   "s3418707": {
     "s": [
      {
       "k": "arastirmaci",
-      "t": "Bu maç için haber araması yapamadım. Elimde yalnız üçer sakatlık bilgisi var.",
+      "t": "Puan ihtiyacı ev sahibinde belirgin. Deplasman ekibinin form haberi ise olumlu, son dönemde toparlanmış.",
       "oy": "0"
      },
      {
       "k": "analizci",
-      "t": "Aberdeen'in gol yediği maçlar öne çıkıyor: Celtic'ten üç, Hearts'tan dört. St. Johnstone deplasmanı da beş gollü bitti.",
+      "t": "Ittihad'ın listedeki büyük yenilgileri Al Ain ve Wasl karşısında, yani Asya kupasında. Ligde Ahli ile 1-1, Shabab ile 4-4 kaldı ama kaybetmedi.",
+      "oy": "+"
+     },
+     {
+      "k": "analizci",
+      "t": "Taawoun'un deplasmanda güçlü rakip sınavı Ahli maçıydı ve 1-3 bitti. Aralarındaki son dört maçta da Ittihad yenilmedi.",
       "oy": "+"
      },
      {
       "k": "arastirmaci",
       "kime": "analizci",
-      "t": "Bunların bir kısmı güçlü rakiplere karşı. Motherwell o seviyede bir hücum değil.",
+      "t": "Ittihad'ın sık beraberlikleri savunmada sorun olduğunu düşündürüyor. Sakat listesi eksik olduğu için bunu açıklayamıyorum.",
       "oy": "0"
      },
      {
       "k": "analizci",
-      "kime": "arastirmaci",
-      "t": "Doğru, Motherwell'in xG ortalaması 1,2 ve ek kontrol de geçmiyor. Güveni yukarı çekmiyorum, maç yalnızca daha iyi bir yedek olmadığı için kaldı.",
-      "oy": "0"
-     },
-     {
-      "k": "analizci",
-      "t": "Orta sıradaki iki takımdan temkinli bir maç çıkabilir. Falkirk karşısındaki gibi golsüz bir Aberdeen akşamı seçimi yatırır.",
+      "t": "Seçimi Ittihad'ın açık oynarken geride yakalanması yatırır. Güven iyi ama oran çok kısa, getirisi riskine göre zayıf.",
       "oy": "0"
      },
      {
       "k": "risk",
       "kime": "analizci",
-      "t": "'Daha iyi yedek olmadığı için kaldı' gerekçe değil; ek kontrolü geçemeyen maç yerinde kalınca kupon eksik kanıtla kuruluyor. 'Golsüz bir Aberdeen akşamı seçimi yatırır' cümlesi de 1,5 Üst'ün aleyhine çalışıyor.",
+      "t": "'Aralarındaki son dört maçta Ittihad yenilmedi' iddiası doğrulanamıyor: dört satırda da rakip adı AL Taawoun yazıyor ve skor yönü belirsiz. Ahli'deki 1-3 de tek bir deplasman örneği.",
       "oy": "-"
      },
      {
       "k": "sef",
-      "t": "Gol beklentisi 2,8 olduğu için ek kontrolü geçemedi, itirazı haklı buluyorum. Yedek de daha iyi olmadığından seçim kaldı. İkinci 1,5 Üst kuponunun zayıf ayağı bu."
+      "t": "Ittihad'ın yenilmemesi makul bir beklenti ama oran çok kısa. Ev sahibinin sakat listesi bulunamadı, resmî kadroya bakılmalı."
      }
     ],
-    "z": "2026-12-30T06:24+03:00"
+    "z": "2026-12-31T06:18+03:00"
    },
-   "3416407": {
+   "3418709": {
     "s": [
      {
       "k": "arastirmaci",
-      "t": "Newcastle'ın eksikleri bugünkü ön izlemeyle uyumlu. Forest tarafında güncel haber bulamadım.",
-      "oy": "+"
-     },
-     {
-      "k": "analizci",
-      "t": "Newcastle'ın 16 kornerlik Sunderland maçı istisna gibi duruyor; aynı maçta gol de atamayıp baskı kurdular. Öteki maçları 6 ile 11 arasında.",
-      "oy": "+"
-     },
-     {
-      "k": "arastirmaci",
-      "kime": "analizci",
-      "t": "O tür bir tek yönlü baskı burada da olabilir: Forest United deplasmanında çok korner verdi.",
+      "t": "Fayha deplasmanda uzun süredir kazanamıyor. Öte yandan Ettifaq'ın hücumunda eksik ve şüpheli isimler geçiyor, bunu doğrulayamadım.",
       "oy": "0"
      },
      {
       "k": "analizci",
-      "kime": "arastirmaci",
-      "t": "Forest az korner kullandığı için toplam yine sınırlı kalıyor; United maçı 9 kornerle bitti. 14 için iki tarafın birden bastırması gerekir.",
+      "t": "Ettifaq'ın evindeki yenilgileri Hilal ve Ittihad gibi üst sıra takımlarına karşı. Fayha o düzeyde bir rakip değil.",
       "oy": "+"
      },
      {
       "k": "analizci",
-      "t": "Ev sahibinin daha çok korner aldığı ama toplamın orta seviyede kaldığı bir maç bekliyorum. Forest öne geçip Newcastle uzun süre kuşatırsa risk büyür.",
-      "oy": "+"
-     },
-     {
-      "k": "risk",
-      "kime": "analizci",
-      "t": "Analizci 'Forest öne geçip Newcastle kuşatırsa risk büyür' diyor, ama bu senaryo 13,5 Alt'ı bozar; Newcastle'ın 16 kornerlik maçı tam böyle bir kuşatmaydı. 'Orta seviyede kalır' demek bu riski kapatmıyor.",
-      "oy": "0"
-     },
-     {
-      "k": "sef",
-      "t": "Beklenti 9,2 korner, çizgi 13,5; aradaki pay geniş. Yine de korner üst oranları düşüyor, piyasa biraz daha hareketli bir maç bekliyor. Erken gol olursa geride kalan tarafın baskısı kornerleri artırır."
-     }
-    ],
-    "src": [
-     "https://www.squawka.com/ca/news/premier-league/match-preview-newcastle-vs-nottingham-forest-30-12-26-premier-league/"
-    ],
-    "z": "2026-12-30T06:24+03:00"
-   },
-   "3416412": {
-    "s": [
-     {
-      "k": "arastirmaci",
-      "t": "Palace'ta Mateta ve Sarr gibi hücumcular yok. Dinlendirme söylentisi var ama doğrulayamadım.",
-      "oy": "0"
-     },
-     {
-      "k": "analizci",
-      "t": "Palace maçlarında kornerin çoğunu rakip kullanıyor: Tottenham, Villa, Chelsea ve United maçları tek taraflı geçti. Kendileri az korner alsa da toplam dolmuş.",
+      "t": "Fayha deplasmanda beraberlik çıkarabiliyor: Diraiyah, Hazem ve Shabab maçları böyle bitti. Seçim beraberliği de kapsadığı için bu sorun değil.",
       "oy": "+"
      },
      {
       "k": "arastirmaci",
       "kime": "analizci",
-      "t": "Hücum eksikleri Palace'ın payını daha da düşürebilir.",
+      "t": "İki takım iki haftadan uzun süredir maç oynamadı, ritim belirsiz. Eksik haberleri doğruysa ev sahibinin üstünlüğü daralır.",
       "oy": "0"
      },
      {
       "k": "analizci",
-      "kime": "arastirmaci",
-      "t": "Çizgi 6,5 olduğu için Bournemouth'un payı büyük ölçüde yeter. Onlar Coventry ve Hull karşısında tek başlarına çift haneye çıktı.",
-      "oy": "+"
-     },
-     {
-      "k": "analizci",
-      "t": "Bournemouth'un topu aldığı, Palace'ın geçişle oynadığı bir maç bekliyorum. Erken skor gelip tempo düşerse, Fulham maçındaki gibi az kornerli bir akşam olabilir.",
-      "oy": "+"
-     },
-     {
-      "k": "risk",
-      "kime": "analizci",
-      "t": "'Bournemouth'un payı büyük ölçüde yeter' sözü Palace'ın 2,7 korner ortalamasını ve eksik hücumcularını hesaba katmıyor. Bournemouth'un 6,7'si çizgiyi tek başına yeterince geçmiyor; Palace'ın katkısı düşükse seçim tek takıma bağlı kalır.",
-      "oy": "0"
-     },
-     {
-      "k": "sef",
-      "t": "Yedi korner yetiyor, beklenti 9,9. Palace'ın hücum eksikleri baskıyı azaltabilir, asıl risk bu. İlk 11'de kanat oyuncularına bakın."
-     }
-    ],
-    "src": [
-     "https://www.squawka.com/ca/news/premier-league/match-preview-crystal-palace-vs-bournemouth-30-12-26-premier-league/"
-    ],
-    "z": "2026-12-30T06:24+03:00"
-   },
-   "3416408": {
-    "s": [
-     {
-      "k": "arastirmaci",
-      "t": "İki takımın eksik listesi büyük ölçüde uyuşuyor, van Dijk bir kaynakta şüpheli görünüyor. Ancak kaynaklardan birinin güvenilirliği zayıf.",
-      "oy": "0"
-     },
-     {
-      "k": "analizci",
-      "t": "Villa'nın kornerleri rakibe göre çok değişiyor: Palace'a karşı 12-0, Chelsea deplasmanında 0-8. Toplam ise son 10 maçta yalnız bir kez 15'e çıktı.",
-      "oy": "+"
-     },
-     {
-      "k": "arastirmaci",
-      "kime": "analizci",
-      "t": "Liverpool son haftalarda çok korner alıyor, United maçında toplam 20 oldu.",
-      "oy": "0"
-     },
-     {
-      "k": "analizci",
-      "kime": "arastirmaci",
-      "t": "O maç dışında Liverpool'un maçları 14'ü geçmedi. Yine de oranlar kornerli maça kayıyor, bunu küçümsemiyorum.",
-      "oy": "+"
-     },
-     {
-      "k": "analizci",
-      "t": "İki taraflı, hızlı bir maç bekliyorum. Geride kalan tarafın son bölümde kanatlardan yüklenmesi seçimi zora sokar.",
-      "oy": "+"
-     },
-     {
-      "k": "risk",
-      "kime": "analizci",
-      "t": "Analizci Villa'nın toplamına bakıyor ama Liverpool'un 20 kornerlik maçını görmezden geliyor. 'Hızlı, iki taraflı maç' senaryosu 14,5 Alt'ı yatırmaz, bozar.",
-      "oy": "0"
-     },
-     {
-      "k": "sef",
-      "t": "Çizgi 14,5 ile geniş, geçmiş de destekliyor. Ama piyasa gün içinde korner sayısını yukarı çekti, bunu ciddiye alıyorum. Oran biraz daha kayarsa bu ayak zayıflar."
-     }
-    ],
-    "src": [
-     "https://www.squawka.com/us/news/match-preview-aston-villa-vs-liverpool-30-12-26-premier-league/"
-    ],
-    "z": "2026-12-30T06:24+03:00"
-   },
-   "3416406": {
-    "s": [
-     {
-      "k": "arastirmaci",
-      "t": "Güncel eksik haberi yok, kadrolar açıklanmamış. Brentford'un sakat listesi uzun.",
-      "oy": "0"
-     },
-     {
-      "k": "analizci",
-      "t": "Coventry'nin yüksek toplamlı maçı Bournemouth'un baskısından geliyor. Brentford ise maçlarında daha az korner üretiyor, son 10'da ortalaması 4.",
-      "oy": "+"
-     },
-     {
-      "k": "arastirmaci",
-      "kime": "analizci",
-      "t": "Coventry düşme bölgesinde, geride kalırsa yüklenmek zorunda.",
-      "oy": "0"
-     },
-     {
-      "k": "analizci",
-      "kime": "arastirmaci",
-      "t": "Aston Villa'dan altı yedikleri maçta bile toplam 10'da kaldı. 14 korner için belirgin bir sapma gerekiyor.",
-      "oy": "+"
-     },
-     {
-      "k": "analizci",
-      "t": "Brentford'un kontrollü oynadığı bir maç bekliyorum. Uzun süre tek kaleye dönen bir bölüm seçimi yatıran senaryo olur.",
-      "oy": "+"
-     },
-     {
-      "k": "risk",
-      "kime": "analizci",
-      "t": "'Tek kaleye dönen bir bölüm' senaryosu 13,5 Alt'ı yatırmaz, bozar; aynı cümlede 'kontrollü maç' yazmak tutarsız. Coventry'nin 17 kornerlik Bournemouth maçı da çizgiyi tek bir uç maçla aşmanın mümkün olduğunu gösteriyor.",
-      "oy": "0"
-     },
-     {
-      "k": "sef",
-      "t": "Beklenti 9,3, çizgi 13,5; sayı tarafı rahat. Risk, Coventry'nin geriye düşüp uzun süre bastırması. İki takımın eksik listesi uzun, kadroya bakın."
-     }
-    ],
-    "src": [
-     "https://www.squawka.com/ca/news/premier-league/match-preview-coventry-city-vs-brentford-30-12-26-premier-league/"
-    ],
-    "z": "2026-12-30T06:24+03:00"
-   },
-   "3416409": {
-    "s": [
-     {
-      "k": "arastirmaci",
-      "t": "Saka yok, Fulham'da dönebilecek isimler için bilgiler çelişkili. Arsenal'de rotasyon haberi bulamadım.",
-      "oy": "0"
-     },
-     {
-      "k": "analizci",
-      "t": "Fulham'ın beraberlikleri daha çok deplasmanda geldi; evinde Brighton, Brentford ve Bournemouth'a kaybetti. Arsenal ise ligde yenilmiyor ama sık berabere kalıyor.",
-      "oy": "+"
-     },
-     {
-      "k": "arastirmaci",
-      "kime": "analizci",
-      "t": "Arsenal son maçında Palace ile 1-1 kaldı, derbide Fulham kapanırsa aynısı olabilir.",
-      "oy": "0"
-     },
-     {
-      "k": "analizci",
-      "kime": "arastirmaci",
-      "t": "Beraberlik bu seçimi yatırmaz, X-2 bu yüzden galibiyetten güvenli. Risk yalnız Fulham galibiyeti.",
-      "oy": "+"
-     },
-     {
-      "k": "analizci",
-      "t": "Arsenal'in topa sahip olduğu, az pozisyonlu bir maç bekliyorum. Fulham'ın bir duran topla öne geçip savunmaya çekilmesi seçimi yatırır.",
-      "oy": "+"
-     },
-     {
-      "k": "risk",
-      "kime": "analizci",
-      "t": "'Beraberlik bu seçimi yatırmaz' yanlış: ÇŞ X-2 beraberlikte de kazandırır. Gerçek risk yalnız Fulham'ın galibiyeti; gerekçe bu hatayla kurulduğu için yeniden yazılmalı.",
-      "oy": "0"
-     },
-     {
-      "k": "sef",
-      "t": "Arsenal lider, Fulham 17 maçta yalnızca 2 kez kazandı; beraberlik de bize yetiyor. Arsenal'in son deplasmanlarında çok beraberlik var, düz galibiyet yerine çifte şans bu yüzden doğru. Yatıracak tek sonuç Fulham galibiyeti."
-     }
-    ],
-    "src": [
-     "https://www.sportsmole.co.uk/football/fulham/injury-news/news/fulham-to-receive-double-injury-boost-for-brighton-clash_611765.html"
-    ],
-    "z": "2026-12-30T06:24+03:00"
-   },
-   "3416317": {
-    "s": [
-     {
-      "k": "arastirmaci",
-      "t": "Güncel kadro haberi bulamadım. Hearts'ta savunma hattından sakatlar var.",
-      "oy": "0"
-     },
-     {
-      "k": "analizci",
-      "t": "Hearts'ın farklı galibiyetleri zayıf rakiplere karşı, ama Celtic'i de 3-1 yendi. Ağır yenilgisi Rangers deplasmanında.",
-      "oy": "+"
-     },
-     {
-      "k": "arastirmaci",
-      "kime": "analizci",
-      "t": "St. Johnstone bazen patlıyor: Dundee Utd deplasmanında yedi gol attı.",
-      "oy": "0"
-     },
-     {
-      "k": "analizci",
-      "kime": "arastirmaci",
-      "t": "Aynı takım Celtic'ten beş, St. Mirren'den dört yedi. Savunması bu kadar açıkken Hearts'ın puansız dönmesi düşük ihtimal.",
-      "oy": "+"
-     },
-     {
-      "k": "analizci",
-      "t": "Gollü ve iki taraflı bir maç bekliyorum. Hearts'ın sık maç yorgunluğuyla savunmada açık vermesi seçimi yatırabilir.",
-      "oy": "+"
-     },
-     {
-      "k": "risk",
-      "kime": "analizci",
-      "t": "St. Johnstone'ın çok gol yemesi X-2'yi yatırmaz; ev sahibi gol atıp Hearts'ı yenebilir ve seçim bozulur. Analizci bu ihtimali yazmadan 'açık savunma' diyerek geçiyor.",
-      "oy": "0"
-     },
-     {
-      "k": "sef",
-      "t": "Hearts tabloda çok önde ve aralarındaki son beş maçı kazandı. Hearts'ta savunma eksikleri var, güncel haber yok. St. Johnstone golü erken bulursa iş zorlaşır."
-     }
-    ],
-    "z": "2026-12-30T06:24+03:00"
-   },
-   "3416411": {
-    "s": [
-     {
-      "k": "arastirmaci",
-      "t": "İki takımda da uzun sakat listesi var ve güncel kadro haberi bulamadım. Bilgi zayıf.",
-      "oy": "0"
-     },
-     {
-      "k": "analizci",
-      "t": "United'ın lig yenilgileri daha çok deplasmanda; evinde bu dönemde ağır darbeyi Brentford'dan aldı. Buna karşılık Sunderland Everton ve Newcastle deplasmanlarını kazandı.",
-      "oy": "0"
-     },
-     {
-      "k": "arastirmaci",
-      "kime": "analizci",
-      "t": "Sunderland'in Xhaka ve Brobbey'siz hücumda ne üreteceği belli değil.",
-      "oy": "+"
-     },
-     {
-      "k": "analizci",
-      "kime": "arastirmaci",
-      "t": "United da savunmanın çekirdeğinden yoksun. İki eksik listesi birbirini götürüyor, bu yüzden güveni yukarı çekmiyorum.",
-      "oy": "0"
-     },
-     {
-      "k": "analizci",
-      "t": "United'ın topu tuttuğu, Sunderland'in geçiş kovaladığı bir maç bekliyorum. Konuk ekip ilk golü bulursa seçim ciddi biçimde tehlikeye girer.",
+      "t": "Seçimi Fayha'nın kontra ile öne geçip skoru koruduğu bir maç yatırır. Güven hedefin altında, bu yüzden kuponun zayıf ayağı bu.",
       "oy": "0"
      },
      {
       "k": "risk",
       "kime": "analizci",
-      "t": "United'ın evinde 0-4 yenilmesini yazıp 'güveni yukarı çekmiyorum' diyor; ÇŞ 1-X'te United'ın evinde en az beraberlik şart, bu da ana riski büyütüyor. Bu tabloyu çekince olarak geçmek yerine seçimi sorgulamak gerekir.",
+      "t": "'Fayha o düzeyde bir rakip değil' sıralama farkıyla desteklenmiyor (Ettifaq 9., Fayha 12.). Fayha'nın deplasman kazanamama serisi de iki kaynakta 8 ve 11 maç olarak farklı geçiyor.",
       "oy": "-"
      },
      {
       "k": "sef",
-      "t": "United evinde ama 17 maçta 3 galibiyeti var ve yedi eksiği bulunuyor. Sunderland'de de yedi eksik olması dengeyi biraz kuruyor. Bu kuponda beni en çok düşündüren ayak bu."
+      "t": "Fayha deplasmanda zor kazanıyor, Ettifaq'ın eksik haberleri ise doğrulanmadı. Kuponun zayıf ayağı bu, ilk 11 beklenmeli."
      }
     ],
-    "z": "2026-12-30T06:24+03:00"
+    "z": "2026-12-31T06:18+03:00"
    },
-   "3416313": {
+   "t3418709": {
     "s": [
      {
       "k": "arastirmaci",
-      "t": "Bu maçta haber araması yapmadım. Dundee'de beş sakat görünüyor.",
+      "t": "Ettifaq'ta hücum oyuncularıyla ilgili eksik haberi var, BSD ise eksik bildirmiyor. Çelişki çözülmedi.",
       "oy": "0"
      },
      {
       "k": "analizci",
-      "t": "Rangers son listedeki maçlarının hepsini kazandı, ama evinde Falkirk ve Aberdeen karşısında fark tek gol kaldı. Yani üstünlük her zaman rahat gelmiyor.",
+      "t": "Fayha'nın son maçları gollü: Nassr'a 2-4, Fateh'e karşı 3-1, Faisaly'ye karşı 4-1. Deplasmanda ise daha sakin skorlar da var.",
+      "oy": "+"
+     },
+     {
+      "k": "analizci",
+      "t": "Ettifaq'ın az gollü maçları Shabab'a 0-1 ve Neom'a karşı 1-0, ikisi de deplasmandaydı. Evindeki maçlar daha açık geçmiş.",
       "oy": "+"
      },
      {
       "k": "arastirmaci",
       "kime": "analizci",
-      "t": "Ekimdeki karşılaşma Dundee sahasında 2-2 bitti.",
+      "t": "Takımların pozisyon üretimi yüksek değil. Gol ihtimalini eksik hücumcular daha da azaltabilir.",
       "oy": "0"
      },
      {
       "k": "analizci",
-      "kime": "arastirmaci",
-      "t": "O maç deplasmandaydı. Dundee bu sefer konuk ve ligde son deplasmanlarında hep yenildi.",
-      "oy": "+"
-     },
-     {
-      "k": "analizci",
-      "t": "Rangers'ın baskılı oynadığı bir maç bekliyorum. Erken gol gelmez ve Dundee bir kontrayla öne geçerse puan kaybı ihtimali doğar.",
+      "t": "Seçim, uzun aradan sonra temposuz ve tek gollü bir maçta yatar. Yedekte daha güvenli bir aday olmadığı için seçimi tutuyorum.",
       "oy": "+"
      },
      {
       "k": "risk",
       "kime": "analizci",
-      "t": "Analizci evinde iki maçın tek gol farkla bittiğini yazıp '+' veriyor; bu MS 1'in kırılganlığını gösterir, gücünü değil. Bu tabloyla en fazla '0' verilebilir.",
-      "oy": "0"
-     },
-     {
-      "k": "sef",
-      "t": "Rangers evinde ligin en sağlam takımı, Dundee'nin eksiği de çok. Yine de bu sezonki ilk maçları 2-2 bitti, beraberlik seçimi yatırır. Bu maç için haber araması yapılmadı, kadroya bakın."
-     }
-    ],
-    "z": "2026-12-30T06:24+03:00"
-   },
-   "3416312": {
-    "s": [
-     {
-      "k": "arastirmaci",
-      "t": "İki takım için de güncel haber yok. Tek maçlık kupon bu yüzden yalnız sayılara dayanıyor.",
-      "oy": "0"
-     },
-     {
-      "k": "analizci",
-      "t": "St. Mirren kendisi az gol atsa da korner trafiği düşmüyor; Rangers, Celtic ve alt sıra rakiplerine karşı toplam hep 7,5'i geçti. Hibernian'ın evinde de tablo benzer.",
-      "oy": "+"
-     },
-     {
-      "k": "arastirmaci",
-      "kime": "analizci",
-      "t": "İki taraftan da yedi oyuncu sakat, oyun düzeni değişebilir.",
-      "oy": "0"
-     },
-     {
-      "k": "analizci",
-      "kime": "arastirmaci",
-      "t": "Bunu ölçemiyorum, ama beklenti 10,7 ile çizginin üç korner üstünde. Ekimdeki karşılaşmada da toplam 8 oldu.",
-      "oy": "+"
-     },
-     {
-      "k": "analizci",
-      "t": "Alt sıradan uzaklaşmak isteyen iki takımdan hareketli bir maç bekliyorum. Orta sahaya sıkışan, kanatların çalışmadığı bir oyun seçimi yatırır.",
-      "oy": "+"
-     },
-     {
-      "k": "risk",
-      "kime": "analizci",
-      "t": "Analizci 'beklenti 10,7' diyor, ama iki takımın son 10 maçtaki kendi korner ortalamalarının toplamı 9,3; 'üç korner üstünde' bu farkı kapatmıyor. 7,5 çizgisine karşı tek başına yetmez, ille oynanacaksa bile çekinceyle.",
-      "oy": "0"
-     },
-     {
-      "k": "sef",
-      "t": "Sekiz korner yetiyor; iki takımın son 10'ar maçının 19'unda bu sayı geçilmiş. Güncel kadro haberi yok, tek çekincem o. Bugünün en dengeli seçimi bence bu."
-     }
-    ],
-    "z": "2026-12-30T06:24+03:00"
-   },
-   "3418914": {
-    "s": [
-     {
-      "k": "arastirmaci",
-      "t": "Cunningham yok, Duren resmî raporda şüpheli görünüyor. Kaynaklar Duren konusunda birbirini tutmuyor.",
-      "oy": "0"
-     },
-     {
-      "k": "analizci",
-      "t": "Detroit evinde inişli çıkışlı: Portland ve Cleveland'ı yendi, Phoenix ve Brooklyn'e kaybetti. Oran bu dalgalanmayı karşılamıyor.",
-      "oy": "0"
-     },
-     {
-      "k": "arastirmaci",
-      "kime": "analizci",
-      "t": "New Orleans ise son sekiz maçını kaybetti ve programı çok sık.",
-      "oy": "+"
-     },
-     {
-      "k": "analizci",
-      "kime": "arastirmaci",
-      "t": "Kaybetti ama Brooklyn ve New York karşısında fark küçüktü. Favori Detroit, yine de rahat bir maç varsaymıyorum.",
-      "oy": "0"
-     },
-     {
-      "k": "analizci",
-      "t": "Son çeyreğe yakın giden bir maç şaşırtmaz. Duren de oynamazsa pota altı zayıflar ve sürpriz ihtimali artar.",
-      "oy": "0"
-     },
-     {
-      "k": "risk",
-      "kime": "analizci",
-      "t": "Analizci 'fark küçüktü' diyerek New Orleans'ın 8 kayıplık serisini azaltıyor; ama kendi verisine göre Detroit evinde 10 maçın yalnız 5'inde kazanmış. Bu tabloyla 1,06 oran karşılanmaz.",
+      "t": "Yedekte aday olmaması bu seçimin tutma ihtimalini artırmaz. Fayha'nın deplasman 0-0 (Shabab) ve 0-2 (Khaleej) maçları 'daha sakin' diye geçiliyor, oysa 1,5 Üst için bunlar çizgi altında kalan örnek.",
       "oy": "-"
      },
      {
       "k": "sef",
-      "t": "Detroit favori ama Cunningham yok, Duren şüpheli. New Orleans'ın maç yoğunluğu Detroit'in işine yarar. 1,06 oran bu belirsizliği karşılamıyor, maçtan önce eksik listesine bakın."
+      "t": "Geçmiş maçlar iki golü destekliyor, takımların pozisyon üretimi ise sınırlı. Ettifaq'ın hücum oyuncuları ilk 11'de yoksa seçim zayıflar."
      }
     ],
-    "src": [
-     "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_05_00PM.pdf",
-     "https://sports.yahoo.com/nba/articles/jalen-duren-upgraded-questionable-return-205447800.html"
-    ],
-    "z": "2026-12-30T06:24+03:00"
+    "z": "2026-12-31T06:18+03:00"
    },
-   "g3416408": {
+   "g3418708": {
     "s": [
      {
       "k": "arastirmaci",
-      "t": "Liverpool'da van Dijk'ın durumu savunmayı etkiler. Hücum tarafında Ekitiké de yok.",
+      "t": "Hazem için maçın önemi büyük, bu oyunu kapatabilir de açabilir de. Şut ve kaleci verisine ulaşamadım.",
       "oy": "0"
      },
      {
       "k": "analizci",
-      "t": "Villa'nın maçları uçlarda geziyor: United ile 4-4, Coventry'ye 6-0, ama Sunderland ile 0-0. İlk yarı golü için ortam uygun, yine de ihtimal yarının altında.",
+      "t": "Khlood'un Nassr, Hilal, Neom ve Faisaly maçları dört ve üzeri golle bitti. Hazem'de de 6-2 ve 1-6 gibi skorlar var.",
+      "oy": "+"
+     },
+     {
+      "k": "analizci",
+      "t": "Buna karşılık Khlood'un Abha ile 1-1 ve Khaleej'e karşı 2-1 biten maçları çizginin altında kaldı. Dört gol için iki takımın da katkı vermesi ya da bir tarafın dağılması gerekir.",
       "oy": "0"
      },
      {
       "k": "arastirmaci",
       "kime": "analizci",
-      "t": "Liverpool son maçlarda Hull ve Leeds karşısında zorlandı.",
+      "t": "Sürpriz seçim için haber tarafında ek dayanak yok. Utkus bilgisi de tek kaynaktan.",
       "oy": "0"
      },
      {
       "k": "analizci",
-      "kime": "arastirmaci",
-      "t": "Bu yüzden sürpriz kupona uygun, güvenli seçim değil. İki takımın xG'si sayıyı destekliyor.",
-      "oy": "+"
-     },
-     {
-      "k": "analizci",
-      "t": "İki tarafın da erken bastırdığı bir maç gerekiyor. Üst sıra mücadelesinde temkinli bir ilk yarı seçimi yatırır.",
+      "t": "Erken gol gelmezse seçim zorlaşır. Üçlünün içinde gol beklentisi en yüksek maça bu pazar uyuyor.",
       "oy": "0"
      },
      {
       "k": "risk",
       "kime": "analizci",
-      "t": "Analizci aynı senaryoda hem 'iki taraf erken bastırsın' hem 'temkinli bir ilk yarı' diyor; ikisi aynı maçta olmaz. Tutarsız senaryo İY 1,5 Üst'ü destekleyen bir kanıt değil.",
-      "oy": "-"
+      "t": "'Nassr maçları dört ve üzeri golle bitti' yanlış: Kupa'daki 0-2 yalnızca iki gol. Abha 1-1 ve Khaleej 2-1 gibi çizgi altı maçlar da sayılmadan 3,5 Üst için gol beklemek zayıf dayanak.",
+      "oy": "0"
      },
      {
       "k": "sef",
-      "t": "İlk yarıda iki gol yarı ihtimalin altında. İki takımda da savunma eksiği olması destek veriyor, ama maç dengeli başlayabilir. Sürpriz ayağı olarak bakın."
+      "t": "Dört gol için maçın erken açılması gerekiyor. Bu bir sürpriz seçimi, ihtimali düşük."
      }
     ],
-    "z": "2026-12-30T06:24+03:00"
+    "z": "2026-12-31T06:18+03:00"
    },
-   "g3416410": {
+   "g3418707": {
     "s": [
      {
       "k": "arastirmaci",
-      "t": "Haber bu seçimi açıkça desteklemiyor. Chelsea'nin hücumda kimle oynayacağı net değil.",
+      "t": "Ittihad puan baskısı altında, baştan yüklenmesi beklenebilir. Bunu doğrulayan bir taktik haberi yok.",
       "oy": "0"
      },
      {
       "k": "analizci",
-      "t": "Dört gol için Chelsea'nin City ya da Leeds maçlarındaki gibi açık bir oyuna girmesi lazım. Ipswich'in gol yollarındaki sessizliği seçimin zayıf yanı.",
+      "t": "İlk yarıda iki gol Ittihad'ın maçlarında sık görülüyor, Taawoun'unkilerde seyrek. Aralarındaki dört maçta yalnızca bir kez oldu.",
+      "oy": "0"
+     },
+     {
+      "k": "analizci",
+      "t": "Senaryo, Ittihad'ın erken öne geçip Taawoun'u oyunu açmaya zorlaması. İlk yarım saat golsüz geçerse ihtimal hızla düşer.",
       "oy": "0"
      },
      {
       "k": "arastirmaci",
       "kime": "analizci",
-      "t": "Ipswich son maçında Brentford ile golsüz kaldı.",
-      "oy": "-"
-     },
-     {
-      "k": "analizci",
-      "kime": "arastirmaci",
-      "t": "Aston Villa ve Hull ile 2-2 oynadıkları maçlar da var. Bu oranda tek taraflı bir Chelsea gösterisi de yetebilir.",
+      "t": "Taawoun'un golcüsü Hamdallah için eksik haberi görmedim. Yine de ek eksik iddiaları doğrulanmadı.",
       "oy": "0"
      },
      {
       "k": "analizci",
-      "t": "Chelsea erken öne geçer ve Ipswich açılmak zorunda kalırsa sayı gelir. Ipswich kapanıp maç 0-2'de sönerse kupon burada yatar.",
+      "t": "Bu bir sürpriz seçimi, ihtimali düşük. Oranı ancak ev sahibinin hücum üstünlüğü taşıyor.",
       "oy": "0"
      },
      {
       "k": "risk",
       "kime": "analizci",
-      "t": "Analizci Ipswich'in 0-2'de sönmesini 'kupon burada yatar' diye yazıyor; 3,5 Üst için 0-2 zaten yetmez ve bu ana ihtimal. Ipswich'in son 10 maçtaki xG'si 0,9, son üç lig maçı golsüz; tablo 3,5 Üst'ü desteklemiyor.",
-      "oy": "-"
+      "t": "İlk yarı iki gol sıklığı evinde 6/10 olan Ittihad'a dayanıyor; 'ilk yarım saat golsüz kalırsa' senaryosu için ölçü yok. Seçim doğrulanamayan bir zamanlama varsayımına bağlı.",
+      "oy": "0"
      },
      {
       "k": "sef",
-      "t": "Dört gol gerekiyor, beklenti 3,0. Ipswich'in golü bulup maçı açması lazım. Tek taraflı ve sakin bir Chelsea galibiyeti bunu yatırır."
+      "t": "İlk yarıda iki gol için yük Ittihad'da, aralarındaki dört maçta yalnızca bir kez oldu. Erken gol gelmezse şansı azalır."
      }
     ],
-    "z": "2026-12-30T06:24+03:00"
+    "z": "2026-12-31T06:18+03:00"
    },
-   "g3416412": {
+   "g3418709": {
     "s": [
      {
       "k": "arastirmaci",
-      "t": "Palace'ın hücum eksikleri rakip kaleye gidişini azaltabilir. Rotasyon bilgisi doğrulanmadı.",
+      "t": "Korner tarafında haberden gelen bir dayanak yok. Eksik bilgisi de iki kaynakta çelişiyor.",
       "oy": "0"
      },
      {
       "k": "analizci",
-      "t": "11 korner için Bournemouth'un baskısı ile Palace'ın karşılık vermesi birlikte gerekiyor. Palace'ın yüksek toplamlı maçları çoğunlukla güçlü rakibe karşı geldi.",
+      "t": "Geçmişte iki takım için görünen korner kaydı çok az, biri Nassr karşısında çok yüksek bir toplam. Tek maçtan sonuç çıkmaz.",
       "oy": "0"
+     },
+     {
+      "k": "analizci",
+      "t": "İki takımın maç ortalamaları çizginin altında. Ettifaq geride kalıp baskı kurmak zorunda kalmazsa korner sayısı büyük ihtimalle orta düzeyde biter.",
+      "oy": "-"
      },
      {
       "k": "arastirmaci",
       "kime": "analizci",
-      "t": "Bournemouth'un son lig deplasmanı Tottenham'da 9 kornerde kaldı.",
+      "t": "Fayha'nın erken gol yemesi ya da atması oyunun yönünü değiştirebilir. Bunu önceden gösteren bir bilgi yok.",
+      "oy": "0"
+     },
+     {
+      "k": "analizci",
+      "t": "Bu ayak kuponun en zayıfı. Toplam oran şartını bozmadan yerine koyacak uygun bir seçenek olmadığı için duruyor.",
       "oy": "-"
-     },
-     {
-      "k": "analizci",
-      "kime": "arastirmaci",
-      "t": "Katılıyorum, bu kuponun en zayıf ayağı. Daha güvenli alternatifler toplam oranı hedefin altına indirdiği için kaldı.",
-      "oy": "0"
-     },
-     {
-      "k": "analizci",
-      "t": "Gollü ve gidip gelen bir maç seçimi taşır. Bir tarafın topu tutup tempoyu öldürmesi yatırır.",
-      "oy": "0"
      },
      {
       "k": "risk",
       "kime": "analizci",
-      "t": "'Bir tarafın topu tutup tempoyu öldürmesi seçimi yatırır' cümlesi 10,5 Üst'ü bozar, yatırmaz. Palace'ın 2,7 ve Bournemouth'un 6,7 korner ortalamaları toplamda 9,4 eder; bu 10,5'in altında.",
-      "oy": "-"
+      "t": "'Maç ortalamaları çizginin altında, orta düzeyde biter' bir olasılık değil, tahmin: 9,9 beklenti ile 10,5 arasında yaklaşık 0,6 fark var ama bunu gösteren bir ölçü yok. Ettifaq geride kalırsa korner artar; bu senaryo veride yok.",
+      "oy": "0"
      },
      {
       "k": "sef",
-      "t": "On bir korner gerekiyor, beklenti 9,9; kuponun en zayıf ayağı bu. Palace'ın hücum eksikleri de yardımcı olmuyor. Yalnızca sürpriz diye duruyor."
+      "t": "Korner ortalamaları çizginin altında, analizci de en zayıf ayak olarak bunu gösteriyor. Sürpriz kuponun en kırılgan yeri burası."
      }
     ],
-    "z": "2026-12-30T06:24+03:00"
-   },
-   "u3416317": {
-    "z": "2026-12-30T15:33+03:00",
-    "s": [
-     {
-      "k": "arastirmaci",
-      "t": "Hearts'ta Miller, Halkett, Milne ve Kingsley sakat. St. Johnstone için güncel haber bulamadım.",
-      "oy": "+"
-     },
-     {
-      "k": "analizci",
-      "t": "Beklenen toplam gol 3,2, birleşik 1,5 Üst %83, model %78,5. Son 20 maçta St. Johnstone'da 17, Hearts'ta 18 kez tuttu. Zayıf yanı: Hearts son 5 maçta 0,8 gol yedi.",
-      "oy": "+"
-     },
-     {
-      "k": "risk",
-      "t": "Hearts'ın son 5 maçında 2,5 üst yalnızca 2 kez tuttu. Dış sahadaki 3,4 gol ortalaması 5 maçlık küçük bir örnek.",
-      "oy": "0"
-     }
-    ]
-   },
-   "u3416406": {
-    "z": "2026-12-30T15:33+03:00",
-    "s": [
-     {
-      "k": "arastirmaci",
-      "t": "Coventry'de Awoniyi, Eccles ve Wright, Brentford'da Hickey, Wilson ve Henry sakat. Hücum eksikleri risk.",
-      "oy": "0"
-     },
-     {
-      "k": "analizci",
-      "t": "Beklenen toplam gol 3,0, model %79,5. Son 20 maçta Coventry'de 16, Brentford'da 19 kez tuttu. Zayıf yanı hücum: iki takım da son 5 maçta maç başı 1,0 attı, Coventry'de Wright ile Awoniyi sakat.",
-      "oy": "+"
-     },
-     {
-      "k": "risk",
-      "t": "Brentford'un son 5 maçında 2,5 üst yalnızca 1 kez tuttu, maç başı 1,0 gol attı. 3,0 gollük beklenti iyimser kalabilir.",
-      "oy": "0"
-     }
-    ]
+    "z": "2026-12-31T06:18+03:00"
    }
   },
   "puan": {
-   "3416314": {
+   "3418708": {
     "analizci": [
-     6.5,
-     "İki seçimde de gol beklentisi 3 ve üstü, ama Ipswich'in gol sessizliği ve kadro belirsizliği var."
-    ],
-    "arastirmaci": [
-     5,
-     "Dundee Utd – Celtic için güncel kadro haberi yok; Celtic'te dört eksik BSD'de var ama rotasyon ihtimali bilinmiyor; ikinci maç Ipswich – Chelsea'de belirsizlik var."
-    ],
-    "risk": [
-     5.5,
-     "Tutma ihtimali iki maçlı kuponların en yükseği ve riskin %86'sını karşılıyor; oran yine de başa baş için az, puan bunu yansıtıyor."
-    ],
-    "sef": [
      6,
-     "İki maçta da gol beklentisi 3 ve üstü, Celtic ayağı günün en yüksek yüzdelerinden; Chelsea'nin eksikleri ve %68 güven beni tutuyor."
-    ]
-   },
-   "3416315": {
-    "analizci": [
-     4.5,
-     "Güven %60; Aberdeen maçı ek kontrolü geçmiyor ve Falkirk son haftalarda az gollü."
-    ],
-    "arastirmaci": [
-     4,
-     "Kilmarnock – Falkirk'ta Falkirk'ta altı eksik var ve güncel haber yok (kaynak Ekim 2026); Aberdeen – Motherwell aranmadı ve hata analisti ek kontrolünü geçemedi."
-    ],
-    "risk": [
-     3.0,
-     "Riskin yalnız %75'i karşılanıyor; ek kontrol eksiği puana katılmadı, yalnız oranın yetersizliği düşürdü."
-    ],
-    "sef": [
-     4,
-     "Güven %60 ve Aberdeen ayağı ek kontrolü geçmedi; aynı türde daha iyisi yayında."
-    ]
-   },
-   "3416407": {
-    "analizci": [
-     6.5,
-     "İki maçta da korner beklentisi çizgiden en az 3 korner uzakta."
+     "İki seçimde üç ölçü birbirine yakın ve beklenen gol 2,8 ile 3,1, ama 1,37 oran %60,8 kupon güvenine göre düşük."
     ],
     "arastirmaci": [
      6,
-     "Newcastle eksikleri Squawka'nın 30.12 önizlemesiyle doğrulandı; Nottingham tarafında haber yok, Korner 13,5 Alt'ı destekleyen bilgi var."
-    ],
-    "risk": [
-     5.0,
-     "Riskin %78'ini karşılıyor; Newcastle tarafındaki sakatlık haberi alt tarafı destekliyor, ama Palace rotasyon haberi doğrulanmadı."
-    ],
-    "sef": [
-     6.2,
-     "İki korner çizgisi de beklentiden uzak, ama Newcastle maçında oranlar kornerin artacağını söylüyor."
-    ]
-   },
-   "3416408": {
-    "analizci": [
-     6,
-     "Geçmiş yüzdeleri yüksek, ancak Villa – Liverpool'da korner oranları üste kayıyor."
-    ],
-    "arastirmaci": [
-     5,
-     "Villa ve Liverpool'da cezalı ve sakat listeleri iki kaynakta uyumlu; ancak bir kaynağın güvenilirliği zayıf ve Korner 14,5 Alt için rotasyon bilgisi eksik."
+     "1,5 Üst kuponunun ilk maçı: BSD'de eksik yok, arama Utkus eksikliğini gösteriyor (tek kaynak); Hazem düşme baskısı altında, model güveni yüksek ama haber tek kaynaklı."
     ],
     "risk": [
      4.0,
-     "Riskin %78'ini karşılıyor; üst çizgilerin düşmesi korner tarafını güçlendiriyor ve Liverpool'un yüksek maçları alt tarafı zorluyor."
+     "Oran 1,37 için başa baş %73,0, kupon güveni %60,8 ve 3 basamak tutma ihtimali %22; ilk maçın kadro haberi tek kaynaklı, 15 basamak için tutma ihtimali %0,1 olduğundan merdivene uygunluğu sınırlı."
     ],
     "sef": [
      5.5,
-     "Çizgiler geniş; Villa – Liverpool'da korner üst oranlarının düşmesi seçimin tersine gidiyor."
+     "Gol beklentisi iki maçta da çizginin üstünde ama iki ayak birden %60,8 ve 1,37 oran bunu karşılamıyor."
     ]
    },
-   "3416409": {
+   "s3418707": {
     "analizci": [
-     6.8,
-     "İki konuk favorinin tablo üstünlüğü belirgin ve beraberlik de kazandırıyor."
+     4.5,
+     "Ettifaq ayağı %72 güvenle hedefin altında ve 1,20 oran %56,9 kupon güvenini karşılamıyor."
     ],
     "arastirmaci": [
-     5,
-     "Fulham – Arsenal'de Saka'nın yokluğu doğrulandı ama Arsenal'in kadrosu bilinmiyor; ikinci maç St Johnstone – Hearts haber bulamadı."
+     4,
+     "Maç Sonucu kuponunda Ittihad–Taawoun ÇŞ 1-X: Ittihad'ın Al-Ghamdi eksiği ve Taawoun'un cezalı/sakat çelişkisi belirsiz; Ittihad'ın puan baskısı ÇŞ için olumlu ama kadro doğrulanamadı."
+    ],
+    "risk": [
+     3.0,
+     "Oran 1,20 için başa baş %83,3, kupon güveni %56,9 ve 3 basamak tutma ihtimali %18; Ettifaq ayağı (%72) hedefin altında, Ettifaq ayağı %72 ile zayıf."
+    ],
+    "sef": [
+     3.5,
+     "1,20 oran için iki maçın birden tutması gerekiyor (%56,9) ve Ettifaq ayağı %72 ile hedefin altında."
+    ]
+   },
+   "t3418709": {
+    "analizci": [
+     5.5,
+     "Tek seçimde güven %77 ve piyasa, model, geçmiş uyumlu; xG toplamının 2,2 olması ve doğrulanmayan hücum eksikleri puanı sınırlıyor."
+    ],
+    "arastirmaci": [
+     4,
+     "Günün Tek Maçı Ettifaq–Fayha 1,5 Üst: Ettifaq'ın üç eksiği ve Fayha'nın üç şüpheli oyuncusu gol üretimini zayıflatabilir; BSD \"eksik yok\" ile çelişiyor, haber kısmen doğrulanmış."
     ],
     "risk": [
      4.5,
-     "Riskin %84'ünü karşılıyor, ama Fulham'ın dönüş haberi BSD ile çelişiyor; X-2 riskini tam ölçemediğim için orta düzey."
+     "Oran 1,20 için başa baş %83,3, seçim güveni %77; merdiven için bugünkü en yüksek tutma ihtimali (3 basamak %46, 15 basamak %2,0), ama oran riski yine karşılamıyor ve Ettifaq haberi doğrulanmadığı için puanı sınırlı."
     ],
     "sef": [
-     6.2,
-     "Beraberlik de yetiyor ve iki konuk da tabloda çok üstte; Hearts'ın kadro haberi yok."
-    ]
-   },
-   "3416411": {
-    "analizci": [
      5,
-     "Rangers güçlü ama United ayağında geçmiş yüzdesi piyasanın gerisinde ve iki kadro da eksik."
-    ],
-    "arastirmaci": [
-     4,
-     "Man Utd ve Sunderland'de çok sayıda sakat var; güncel kadro bulunamadı, kaynak tarihleri eski; Rangers – Dundee aranmadı."
-    ],
-    "risk": [
-     3.5,
-     "Riskin %81'ini karşılıyor; iki takımın 13 eksiği ve tarihsiz haberler var, geçmiş yüzdesi piyasanın altında."
-    ],
-    "sef": [
-     4.8,
-     "Rangers sağlam, United ayağında yedi eksik ve %74'lük geçmiş yüzdesi kuponu zayıflatıyor."
+     "Tek maç ve %77 ile günün en yüksek tutma ihtimali; doğrulanmayan hücum eksikleri ve 2,2'lik xG toplamı puanı düşürüyor."
     ]
    },
-   "3416312": {
+   "g3418708": {
     "analizci": [
-     7,
-     "Beklenti 10,7, çizgi 7,5 ve son 10'ar maçın 19'unda tuttu; haber eksikliği tek çekince."
-    ],
-    "arastirmaci": [
-     4,
-     "Hibernian – St. Mirren'de güncel haber yok; tek maç olduğu için kupon tamamen eksik bilgiye dayanıyor."
-    ],
-    "risk": [
-     6.0,
-     "Riskin %87'sini karşılıyor ve haber yok; kuponların en güçlü tek seçimi, ama dış oran ve son 10 maçta kendi korner toplamı 9,3."
-    ],
-    "sef": [
-     7,
-     "Tek maç olduğu için tutma ihtimali günün en yükseği (%78); korner beklentisi 10,7, çizgi 7,5."
-    ]
-   },
-   "3418914": {
-    "analizci": [
-     3.5,
-     "Yıldız eksiği varken 1,06 oran riski karşılamıyor ve geçmiş yüzdesi düşük."
-    ],
-    "arastirmaci": [
-     4,
-     "NBA resmî raporuna göre Duren, Tolu Smith ve Bey şüpheli, Cunningham yok; Detroit favori ama oran 1,06 olduğu için kayıp riski yüksek."
-    ],
-    "risk": [
-     2.5,
-     "Riskin %75'ini karşılıyor ama oran 1,06 ile kazanç payı küçük; Cunningham yok ve Duren şüpheli, bu yüzden düşük puan."
-    ],
-    "sef": [
-     3.5,
-     "1,06 oran, Cunningham'sız bir takımın %71'lik ihtimalini karşılamıyor."
-    ]
-   },
-   "g3416408": {
-    "analizci": [
-     3.5,
-     "Üç ayak da %45'in altında ve korner çizgisi beklentinin üstünde kalıyor."
-    ],
-    "arastirmaci": [
      3,
-     "Alt hücumcu verisi yok, aramalar yapılmadı; güven %6,4 ile yüksek oranın tutması şansa bağlı, haber bu seçimi desteklemiyor."
+     "Üç seçim de başa başın belirgin altında ve korner ayağında beklenti 9,9 ile çizginin altında."
+    ],
+    "arastirmaci": [
+     2,
+     "Genel Kupon (8,19) üç yüksek belirsizlikli seçimin birleşimi; Genel 0/5 karnesi ve Khlood–Hazem 3,5 Üst için şut/kaleci verisi yok, haber seçimi destekleyecek kadar değil."
     ],
     "risk": [
      1.5,
-     "Riskin yalnız %52'sini karşılıyor; toplam oran yüksek ama tutma ihtimali çok düşük, sürpriz kupon olarak bile zayıf."
+     "Oran 8,19 için başa baş %12,2, seçim güveni %5,3 ve 3 basamak tutma ihtimali %0; oranın riski karşılamadığı açık, merdivene uygun değil, yalnızca bilinçli sürpriz."
     ],
     "sef": [
-     3,
-     "Üç ayağın üçü de yarı ihtimalin altında; yalnızca sürpriz diye duruyor."
-    ]
-   },
-   "u3416317": {
-    "sef": [
-     6,
-     "Tutma ihtimali eskisinden 3 puan yüksek, iki maç da hata kontrolünü geçiyor; fark küçük."
-    ],
-    "arastirmaci": [
-     5,
-     "Hearts'ın savunma eksikleri gole yarar; Coventry ve Brentford'da ise hücum eksikleri var, haber sınırlı."
-    ],
-    "analizci": [
-     6,
-     "Tutma ve oran eskisinden iyi, ama iki oran da dış piyasadan ve maçlar başka kuponlara da bağlı."
-    ],
-    "risk": [
-     6.5,
-     "Tutma ihtimali ve kontrol sonucu iyi, ama iki oran dış piyasadan ve Nesine'de bu bahis yok."
+     2,
+     "Üç ayak da başa başın altında, korner beklentisi 9,9 ile çizgiye yetişmiyor."
     ]
    }
   }
  },
  "maclar": {
-  "3416314": {
-   "m": "Dundee Utd – Celtic",
-   "l": "İskoçya Premiership",
-   "t": "22:45",
+  "3418708": {
+   "m": "AL Khlood – AL Hazem",
+   "l": "Suudi Arabistan Pro Lig",
+   "t": "18:10",
    "p": "1,5 Üst",
-   "o": "1,08",
-   "pr": 84
-  },
-  "3416410": {
-   "m": "Ipswich Town – Chelsea",
-   "l": "İngiltere Premier Lig",
-   "t": "23:15",
-   "p": "1,5 Üst",
-   "o": "1,18",
-   "pr": 81
-  },
-  "3416315": {
-   "m": "Kilmarnock – Falkirk",
-   "l": "İskoçya Premiership",
-   "t": "22:45",
-   "p": "1,5 Üst",
-   "o": "1,18",
+   "o": "1,19",
    "pr": 78
   },
-  "3416316": {
-   "m": "Aberdeen – Motherwell",
-   "l": "İskoçya Premiership",
-   "t": "22:45",
+  "3418707": {
+   "m": "AL Ittihad – AL Taawoun",
+   "l": "Suudi Arabistan Pro Lig",
+   "t": "20:00",
    "p": "1,5 Üst",
-   "o": "1,06",
+   "o": "1,15",
+   "pr": 78
+  },
+  "s3418707": {
+   "m": "AL Ittihad – AL Taawoun",
+   "l": "Suudi Arabistan Pro Lig",
+   "t": "20:00",
+   "p": "ÇŞ 1-X",
+   "o": "1,10",
+   "pr": 79
+  },
+  "3418709": {
+   "m": "AL Ettifaq – AL Fayha",
+   "l": "Suudi Arabistan Pro Lig",
+   "t": "16:10",
+   "p": "ÇŞ 1-X",
+   "o": "1,09",
+   "pr": 72
+  },
+  "t3418709": {
+   "m": "AL Ettifaq – AL Fayha",
+   "l": "Suudi Arabistan Pro Lig",
+   "t": "16:10",
+   "p": "1,5 Üst",
+   "o": "1,20",
    "pr": 77
   },
-  "3416407": {
-   "m": "Newcastle Utd – Nottingham F.",
-   "l": "İngiltere Premier Lig",
-   "t": "22:30",
-   "p": "Korner 13,5 Alt",
-   "o": "1,08",
-   "pr": 82
-  },
-  "3416412": {
-   "m": "Crystal Palace – Bournemouth",
-   "l": "İngiltere Premier Lig",
-   "t": "22:30",
-   "p": "Korner 6,5 Üst",
-   "o": "1,09",
-   "pr": 81
-  },
-  "3416408": {
-   "m": "Aston Villa – Liverpool",
-   "l": "İngiltere Premier Lig",
-   "t": "23:15",
-   "p": "Korner 14,5 Alt",
-   "o": "1,09",
-   "pr": 81
-  },
-  "3416406": {
-   "m": "Coventry – Brentford",
-   "l": "İngiltere Premier Lig",
-   "t": "22:30",
-   "p": "Korner 13,5 Alt",
-   "o": "1,09",
-   "pr": 81
-  },
-  "3416409": {
-   "m": "Fulham – Arsenal",
-   "l": "İngiltere Premier Lig",
-   "t": "22:30",
-   "p": "ÇŞ X-2",
-   "o": "1,11",
-   "pr": 82
-  },
-  "3416317": {
-   "m": "St. Johnstone – Hearts",
-   "l": "İskoçya Premiership",
-   "t": "22:45",
-   "p": "ÇŞ X-2",
-   "o": "1,15",
-   "pr": 80
-  },
-  "3416411": {
-   "m": "Man. Utd – Sunderland",
-   "l": "İngiltere Premier Lig",
-   "t": "22:30",
-   "p": "ÇŞ 1-X",
-   "o": "1,15",
-   "pr": 79
-  },
-  "3416313": {
-   "m": "Rangers – Dundee",
-   "l": "İskoçya Premiership",
-   "t": "22:45",
-   "p": "MS 1",
-   "o": "1,12",
-   "pr": 79
-  },
-  "3416312": {
-   "m": "Hibernian – St. Mirren",
-   "l": "İskoçya Premiership",
-   "t": "22:45",
-   "p": "Korner 7,5 Üst",
-   "o": "1,12",
-   "pr": 78
-  },
-  "3418914": {
-   "m": "Detroit – New Orleans",
-   "l": "NBA",
-   "t": "03:00",
-   "p": "MS 1 (Detroit kazanır)",
-   "o": "1,06",
-   "pr": 71
-  },
-  "g3416408": {
-   "m": "Aston Villa – Liverpool",
-   "l": "İngiltere Premier Lig",
-   "t": "23:15",
-   "p": "İY 1,5 Üst",
-   "o": "1,84",
-   "pr": 42
-  },
-  "g3416410": {
-   "m": "Ipswich Town – Chelsea",
-   "l": "İngiltere Premier Lig",
-   "t": "23:15",
+  "g3418708": {
+   "m": "AL Khlood – AL Hazem",
+   "l": "Suudi Arabistan Pro Lig",
+   "t": "18:10",
    "p": "3,5 Üst",
-   "o": "2,21",
+   "o": "2,20",
+   "pr": 35
+  },
+  "g3418707": {
+   "m": "AL Ittihad – AL Taawoun",
+   "l": "Suudi Arabistan Pro Lig",
+   "t": "20:00",
+   "p": "İY 1,5 Üst",
+   "o": "1,95",
    "pr": 39
   },
-  "g3416412": {
-   "m": "Crystal Palace – Bournemouth",
-   "l": "İngiltere Premier Lig",
-   "t": "22:30",
+  "g3418709": {
+   "m": "AL Ettifaq – AL Fayha",
+   "l": "Suudi Arabistan Pro Lig",
+   "t": "16:10",
    "p": "Korner 10,5 Üst",
-   "o": "1,99",
+   "o": "1,91",
    "pr": 39
   },
-  "3409912": {
-   "m": "Estoril Praia – Alverca",
-   "l": "Portekiz Premier Lig",
-   "t": "23:15",
-   "p": "Korner 7,5 Üst",
-   "o": "1,13",
+  "s3418708": {
+   "m": "AL Khlood – AL Hazem",
+   "l": "Suudi Arabistan Pro Lig",
+   "t": "18:10",
+   "p": "ÇŞ 1-X",
+   "o": "1,11",
    "pr": 70
-  },
-  "g3416314": {
-   "m": "Dundee Utd – Celtic",
-   "l": "İskoçya Premiership",
-   "t": "22:45",
-   "p": "İY 1,5 Üst",
-   "o": "1,72",
-   "pr": 45
-  },
-  "g3416313": {
-   "m": "Rangers – Dundee",
-   "l": "İskoçya Premiership",
-   "t": "22:45",
-   "p": "İY 1,5 Üst",
-   "o": "1,64",
-   "pr": 46
-  },
-  "g3416317": {
-   "m": "St. Johnstone – Hearts",
-   "l": "İskoçya Premiership",
-   "t": "22:45",
-   "p": "İY 1,5 Üst",
-   "o": "1,94",
-   "pr": 40
-  },
-  "g3416406": {
-   "m": "Coventry – Brentford",
-   "l": "İngiltere Premier Lig",
-   "t": "22:30",
-   "p": "3,5 Üst",
-   "o": "2,16",
-   "pr": 36
-  },
-  "g3416312": {
-   "m": "Hibernian – St. Mirren",
-   "l": "İskoçya Premiership",
-   "t": "22:45",
-   "p": "İY 1,5 Üst",
-   "o": "2,18",
-   "pr": 34
-  },
-  "u3416317": {
-   "m": "St. Johnstone – Hearts",
-   "l": "İskoçya Premiership",
-   "t": "22:45",
-   "p": "1,5 Üst",
-   "o": "1,13",
-   "pr": 80
-  },
-  "u3416406": {
-   "m": "Coventry – Brentford",
-   "l": "İngiltere Premier Lig",
-   "t": "22:30",
-   "p": "1,5 Üst",
-   "o": "1,18",
-   "pr": 79
   }
  }
 }
