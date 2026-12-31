@@ -1114,18 +1114,22 @@
  },
  "2026-12-31": {
   "3418708|1,5 Üst": {
-   "zaman": "2026-12-31T15:16+03:00",
+   "zaman": "2026-12-31T17:20+03:00",
    "eksik0": {
     "h": [],
     "a": []
    },
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
-   "not_": []
+   "kadro": true,
+   "durum": "tamam",
+   "son": true,
+   "hazir": true,
+   "not_": [
+    "AL Khlood: beklenen 11'den 1 değişiklik, olağan",
+    "AL Hazem: beklenen 11'den 3 değişiklik, olağan"
+   ]
   },
   "3418707|1,5 Üst": {
-   "zaman": "2026-12-31T15:16+03:00",
+   "zaman": "2026-12-31T17:20+03:00",
    "eksik0": {
     "h": [
      "Hamed Al-Ghamdi (sakat)"
@@ -1140,7 +1144,7 @@
    "not_": []
   },
   "3418707|ÇŞ 1-X": {
-   "zaman": "2026-12-31T15:16+03:00",
+   "zaman": "2026-12-31T17:20+03:00",
    "eksik0": {
     "h": [
      "Hamed Al-Ghamdi (sakat)"
@@ -1190,24 +1194,27 @@
    ]
   },
   "3418708|3,5 Üst": {
-   "zaman": "2026-12-31T15:16+03:00",
+   "zaman": "2026-12-31T17:20+03:00",
    "eksik0": {
     "h": [],
     "a": []
    },
+   "kadro": true,
    "oran": [
     2.2,
-    2.26
+    2.17
    ],
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
+   "durum": "tamam",
+   "son": true,
+   "hazir": true,
    "not_": [
-    "Oran 2,20 → 2,26, belirgin değişiklik yok"
+    "AL Khlood: beklenen 11'den 1 değişiklik, olağan",
+    "AL Hazem: beklenen 11'den 3 değişiklik, olağan",
+    "Oran 2,20 → 2,17, belirgin değişiklik yok"
    ]
   },
   "3418707|İY 1,5 Üst": {
-   "zaman": "2026-12-31T15:16+03:00",
+   "zaman": "2026-12-31T17:20+03:00",
    "eksik0": {
     "h": [
      "Hamed Al-Ghamdi (sakat)"
@@ -1218,13 +1225,13 @@
    },
    "oran": [
     1.95,
-    1.91
+    1.89
    ],
    "durum": "bekliyor",
    "son": false,
    "hazir": false,
    "not_": [
-    "Oran 1,95 → 1,91, belirgin değişiklik yok"
+    "Oran 1,95 → 1,89, belirgin değişiklik yok"
    ]
   },
   "3418709|Korner 10,5 Üst": {
