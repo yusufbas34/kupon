@@ -1,5 +1,5 @@
 {
- "zaman": "2027-01-01T20:06+03:00",
+ "zaman": "2027-01-01T20:20+03:00",
  "esik": {
   "n": 20,
   "z": -2,
@@ -209,9 +209,9 @@
   ]
  ],
  "kapanis": {
-  "n": 44,
+  "n": 45,
   "dustu": {
-   "n": 16,
+   "n": 17,
    "tutan": 8
   },
   "ayni": {
@@ -222,7 +222,7 @@
    "n": 18,
    "tutan": 10
   },
-  "ort": -0.49,
+  "ort": -0.45,
   "tur": {
    "gol": [
     10,
@@ -237,8 +237,8 @@
     0.69
    ],
    "genel": [
-    20,
-    -0.97
+    21,
+    -0.87
    ]
   }
  },
@@ -248,14 +248,13 @@
   ],
   "3420677|Korner 13,5 Alt": [
    "dn"
-  ],
-  "g3420645|İY 1,5 Üst": []
+  ]
  },
  "sayim": {
   "sans": 11,
   "okuma": 16,
   "arada": 8,
-  "belirsiz": 21
+  "belirsiz": 22
  },
  "yatan": [
   {
@@ -273,6 +272,22 @@
    "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
    "isaret": [],
    "kapanis": 2.82
+  },
+  {
+   "tur": "genel",
+   "gun": "2027-01-01",
+   "kupon": "Genel Kupon",
+   "kod": "g3420645",
+   "m": "AL Nassr – Al Hilal",
+   "l": "Suudi Arabistan Pro Lig",
+   "p": "İY 1,5 Üst",
+   "o": "1,76",
+   "pr": 43,
+   "skor": "İY 0-1",
+   "karar": "belirsiz",
+   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "isaret": [],
+   "kapanis": 1.74
   },
   {
    "tur": "genel",

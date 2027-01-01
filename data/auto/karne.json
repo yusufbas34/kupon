@@ -53,9 +53,9 @@
  },
  "secim": {
   "Futbol": {
-   "n": 85,
+   "n": 86,
    "tutan": 62,
-   "beklenen": 58.1,
+   "beklenen": 58.6,
    "donus": 74.83
   },
   "Basket": {
@@ -109,9 +109,9 @@
    "donus": 7.41
   },
   "Suudi Arabistan Pro Lig": {
-   "n": 9,
+   "n": 10,
    "tutan": 7,
-   "beklenen": 5.7,
+   "beklenen": 6.2,
    "donus": 9.1
   }
  },
@@ -129,9 +129,9 @@
    "donus": 19.88
   },
   "Üst": {
-   "n": 30,
+   "n": 31,
    "tutan": 21,
-   "beklenen": 19.7,
+   "beklenen": 20.1,
    "donus": 28.15
   },
   "Korner": {
@@ -167,9 +167,9 @@
    "donus": 30.62
   },
   "1,30 ve üstü": {
-   "n": 20,
+   "n": 21,
    "tutan": 7,
-   "beklenen": 7.7,
+   "beklenen": 8.1,
    "donus": 13.96
   },
   "1,20–1,29": {
@@ -187,30 +187,30 @@
    "donus": 26.75
   },
   "Model görüşü var": {
-   "n": 54,
+   "n": 55,
    "tutan": 39,
-   "beklenen": 37.1,
+   "beklenen": 37.5,
    "donus": 48.08
   }
  },
  "olcum": {
-  "n": 85,
-  "brier": 0.1551,
-  "temel": 0.1974,
-  "kapanis_n": 44,
-  "dusen": 16,
-  "kapanis_ort": -0.49,
+  "n": 86,
+  "brier": 0.1555,
+  "temel": 0.2012,
+  "kapanis_n": 45,
+  "dusen": 17,
+  "kapanis_ort": -0.45,
   "aralik": [
-   62.7,
-   81.2
+   61.8,
+   80.5
   ],
-  "beklenen": 68.4
+  "beklenen": 68.1
  },
  "yaris": {
-  "n": 54,
-  "piyasa": 0.5118,
-  "model": 0.5307,
-  "fark": 0.0189,
+  "n": 55,
+  "piyasa": 0.5135,
+  "model": 0.5305,
+  "fark": 0.017,
   "pay": 0.0197
  },
  "pay": {
