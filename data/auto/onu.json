@@ -1351,7 +1351,7 @@
    ]
   },
   "3420677|Korner 13,5 Alt": {
-   "zaman": "2027-01-01T18:40+03:00",
+   "zaman": "2027-01-01T22:10+03:00",
    "eksik0": {
     "h": [
      "Brenden Aaronson (sakat)",
@@ -1359,10 +1359,14 @@
     ],
     "a": []
    },
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
-   "not_": []
+   "kadro": true,
+   "durum": "tamam",
+   "son": true,
+   "hazir": true,
+   "not_": [
+    "Leeds Utd: beklenen 11'den 1 değişiklik, olağan",
+    "Everton: beklenen 11'den 3 değişiklik, olağan"
+   ]
   },
   "3420660|Korner 7,5 Üst": {
    "zaman": "2027-01-01T17:10+03:00",
@@ -1600,7 +1604,7 @@
    ]
   },
   "3423722|MS 1 (Houston kazanır)": {
-   "zaman": "2027-01-01T18:40+03:00",
+   "zaman": "2027-01-01T22:10+03:00",
    "nba0": {
     "h": [],
     "a": [
