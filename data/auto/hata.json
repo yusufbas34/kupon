@@ -1,5 +1,5 @@
 {
- "zaman": "2027-01-01T20:20+03:00",
+ "zaman": "2027-01-01T21:31+03:00",
  "esik": {
   "n": 20,
   "z": -2,
@@ -9,14 +9,14 @@
  },
  "tur": {
   "gol": {
-   "n": 21,
+   "n": 22,
    "tutan": 16,
-   "beklenen": 16.3,
+   "beklenen": 17.1,
    "cesit": {
     "Maçta 1,5 Üst": {
-     "n": 21,
+     "n": 22,
      "tutan": 16,
-     "beklenen": 16.3,
+     "beklenen": 17.1,
      "okuma": 0,
      "ders": null
     },
@@ -31,7 +31,8 @@
    "neden": {
     "sans": 1,
     "okuma": 3,
-    "arada": 1
+    "arada": 1,
+    "belirsiz": 1
    },
    "ad": "1,5 Üst"
   },
@@ -178,11 +179,11 @@
    "ad": "Oran 1,07 ve altı"
   },
   "dn": {
-   "n": 37,
+   "n": 38,
    "tutan": 33,
-   "beklenen": 29.6,
-   "son_n": 37,
-   "z": 1.41,
+   "beklenen": 30.4,
+   "son_n": 38,
+   "z": 1.06,
    "dinlenme": null,
    "suphe": false,
    "ad": "Nesine'nin oran vermediği seçim"
@@ -243,9 +244,6 @@
   }
  },
  "uyari": {
-  "3420645|1,5 Üst": [
-   "dn"
-  ],
   "3420677|Korner 13,5 Alt": [
    "dn"
   ]
@@ -254,7 +252,7 @@
   "sans": 11,
   "okuma": 16,
   "arada": 8,
-  "belirsiz": 22
+  "belirsiz": 23
  },
  "yatan": [
   {
@@ -288,6 +286,24 @@
    "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
    "isaret": [],
    "kapanis": 1.74
+  },
+  {
+   "tur": "gol",
+   "gun": "2027-01-01",
+   "kupon": "1,5 Üst Kuponu 1",
+   "kod": "3420645",
+   "m": "AL Nassr – Al Hilal",
+   "l": "Suudi Arabistan Pro Lig",
+   "p": "1,5 Üst",
+   "o": "1,11",
+   "pr": 82,
+   "skor": "İY 0-1, MS 0-1",
+   "karar": "belirsiz",
+   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "isaret": [
+    "dn"
+   ],
+   "kapanis": null
   },
   {
    "tur": "genel",
