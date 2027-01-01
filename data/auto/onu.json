@@ -1293,7 +1293,7 @@
    ]
   },
   "3420645|1,5 Üst": {
-   "zaman": "2027-01-01T17:10+03:00",
+   "zaman": "2027-01-01T18:40+03:00",
    "eksik0": {
     "h": [
      "Cristiano Ronaldo (sakat)",
@@ -1301,10 +1301,14 @@
     ],
     "a": []
    },
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
-   "not_": []
+   "kadro": true,
+   "durum": "tamam",
+   "son": true,
+   "hazir": true,
+   "not_": [
+    "AL Nassr: beklenen 11'den 3 değişiklik, olağan",
+    "Al Hilal: beklenen 11'den 1 değişiklik, olağan"
+   ]
   },
   "3420659|1,5 Üst": {
    "zaman": "2027-01-01T17:10+03:00",
@@ -1347,7 +1351,7 @@
    ]
   },
   "3420677|Korner 13,5 Alt": {
-   "zaman": "2027-01-01T17:10+03:00",
+   "zaman": "2027-01-01T18:40+03:00",
    "eksik0": {
     "h": [
      "Brenden Aaronson (sakat)",
@@ -1596,7 +1600,7 @@
    ]
   },
   "3423722|MS 1 (Houston kazanır)": {
-   "zaman": "2027-01-01T17:10+03:00",
+   "zaman": "2027-01-01T18:40+03:00",
    "nba0": {
     "h": [],
     "a": [
@@ -1613,7 +1617,7 @@
    "not_": []
   },
   "3420645|İY 1,5 Üst": {
-   "zaman": "2027-01-01T17:10+03:00",
+   "zaman": "2027-01-01T18:40+03:00",
    "eksik0": {
     "h": [
      "Cristiano Ronaldo (sakat)",
@@ -1621,15 +1625,18 @@
     ],
     "a": []
    },
+   "kadro": true,
    "oran": [
     1.76,
-    1.78
+    1.74
    ],
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
+   "durum": "tamam",
+   "son": true,
+   "hazir": true,
    "not_": [
-    "Oran 1,76 → 1,78, belirgin değişiklik yok"
+    "AL Nassr: beklenen 11'den 3 değişiklik, olağan",
+    "Al Hilal: beklenen 11'den 1 değişiklik, olağan",
+    "Oran 1,76 → 1,74, belirgin değişiklik yok"
    ]
   },
   "3420664|Korner 10,5 Üst": {
