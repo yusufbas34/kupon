@@ -966,6 +966,68 @@
     "Keldon Johnson",
     "De'Aaron Fox"
    ]
+  },
+  {
+   "c": 3423718,
+   "t": "2027-01-02T03:30+03:00",
+   "h": "Toronto",
+   "a": "LA Clippers",
+   "eh": [
+    "Scottie Barnes",
+    "Trayce Jackson-Davis",
+    "Kawhi Leonard"
+   ],
+   "ea": [
+    "Bradley Beal",
+    "Jordan Miller"
+   ]
+  },
+  {
+   "c": 3423723,
+   "t": "2027-01-02T03:30+03:00",
+   "h": "Detroit",
+   "a": "Orlando",
+   "eh": [
+    "John Collins",
+    "Taurean Prince",
+    "Cade Cunningham"
+   ],
+   "ea": [
+    "Franz Wagner",
+    "Noah Penda",
+    "Jonathan Isaac",
+    "Paolo Banchero",
+    "Goga Bitadze",
+    "Izaiyah Nelson"
+   ]
+  },
+  {
+   "c": 3423721,
+   "t": "2027-01-02T04:00+03:00",
+   "h": "Milwaukee",
+   "a": "Philadelphia",
+   "eh": [
+    "Kyle Kuzma",
+    "Jaime Jaquez Jr.",
+    "Myles Turner"
+   ],
+   "ea": [
+    "Ariel Hukporti"
+   ]
+  },
+  {
+   "c": 3423722,
+   "t": "2027-01-02T04:30+03:00",
+   "h": "Houston",
+   "a": "Dallas",
+   "eh": [],
+   "ea": [
+    "Tobi Lawal",
+    "Kyrie Irving",
+    "Dereck Lively II",
+    "P.J. Washington",
+    "Jett Howard"
+   ]
   }
  ]
 }
