@@ -1268,7 +1268,7 @@
  },
  "2027-01-01": {
   "3420658|1,5 Üst": {
-   "zaman": "2027-01-01T16:10+03:00",
+   "zaman": "2027-01-01T17:10+03:00",
    "eksik0": {
     "h": [
      "Flynn Downes (sakat)",
@@ -1283,13 +1283,17 @@
      "Yousef Salech (cezalı)"
     ]
    },
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
-   "not_": []
+   "kadro": true,
+   "durum": "dikkat",
+   "son": true,
+   "hazir": true,
+   "not_": [
+    "Southampton: beklenen 11'den 5 oyuncu yok (J. Stephens, M. Roerslev, J. Ward-Prowse, S. Edozie, C. Larin)",
+    "Cardiff City: beklenen 11'den 1 değişiklik, olağan"
+   ]
   },
   "3420645|1,5 Üst": {
-   "zaman": "2027-01-01T16:10+03:00",
+   "zaman": "2027-01-01T17:10+03:00",
    "eksik0": {
     "h": [
      "Cristiano Ronaldo (sakat)",
@@ -1303,7 +1307,7 @@
    "not_": []
   },
   "3420659|1,5 Üst": {
-   "zaman": "2027-01-01T16:10+03:00",
+   "zaman": "2027-01-01T17:10+03:00",
    "eksik0": {
     "h": [
      "Connor Barron (sakat)",
@@ -1318,10 +1322,14 @@
      "Pol Valentín (sakat)"
     ]
    },
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
-   "not_": []
+   "kadro": true,
+   "durum": "tamam",
+   "son": true,
+   "hazir": true,
+   "not_": [
+    "Middlesbrough: beklenen 11'den 2 değişiklik, olağan",
+    "Preston: beklenen 11'den 1 değişiklik, olağan"
+   ]
   },
   "3420644|1,5 Üst": {
    "zaman": "2027-01-01T16:10+03:00",
@@ -1339,7 +1347,7 @@
    ]
   },
   "3420677|Korner 13,5 Alt": {
-   "zaman": "2027-01-01T16:10+03:00",
+   "zaman": "2027-01-01T17:10+03:00",
    "eksik0": {
     "h": [
      "Brenden Aaronson (sakat)",
@@ -1353,7 +1361,7 @@
    "not_": []
   },
   "3420660|Korner 7,5 Üst": {
-   "zaman": "2027-01-01T16:10+03:00",
+   "zaman": "2027-01-01T17:10+03:00",
    "eksik0": {
     "h": [
      "Jeremy Ngakia (sakat)",
@@ -1372,19 +1380,22 @@
      "Kwame Poku (sakat)"
     ]
    },
+   "kadro": true,
    "oran": [
     1.07,
     1.07
    ],
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
+   "durum": "tamam",
+   "son": true,
+   "hazir": true,
    "not_": [
+    "Watford: beklenen 11'den 2 değişiklik, olağan",
+    "QPR: beklenen 11'den 3 değişiklik, olağan",
     "Oran 1,07 → 1,07, belirgin değişiklik yok"
    ]
   },
   "3420662|Korner 7,5 Üst": {
-   "zaman": "2027-01-01T16:10+03:00",
+   "zaman": "2027-01-01T17:10+03:00",
    "eksik0": {
     "h": [
      "Ethan Laird (sakat)",
@@ -1401,19 +1412,22 @@
      "Thomas Waddingham (sakat)"
     ]
    },
+   "kadro": true,
    "oran": [
     1.07,
     1.13
    ],
    "durum": "dikkat",
-   "son": false,
-   "hazir": false,
+   "son": true,
+   "hazir": true,
    "not_": [
+    "Birmingham: beklenen 11'den 1 değişiklik, olağan",
+    "Portsmouth: beklenen 11'den 5 oyuncu yok (M. Dia, O. Bailey, M. Pack, R. K.-McQueen, J. Swift)",
     "Oran 1,07 → 1,13 yükseldi: piyasa bu seçime 5 puan daha az güveniyor"
    ]
   },
   "3420665|Korner 7,5 Üst": {
-   "zaman": "2027-01-01T16:10+03:00",
+   "zaman": "2027-01-01T17:10+03:00",
    "eksik0": {
     "h": [
      "Brayann Pereira (sakat)",
@@ -1431,19 +1445,22 @@
      "Lamine Cissé (sakat)"
     ]
    },
+   "kadro": true,
    "oran": [
     1.08,
     1.08
    ],
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
+   "durum": "tamam",
+   "son": true,
+   "hazir": true,
    "not_": [
+    "W. Bromwich: beklenen 11'den 2 değişiklik, olağan",
+    "Stoke City: beklenen 11'den 2 değişiklik, olağan",
     "Oran 1,08 → 1,08, belirgin değişiklik yok"
    ]
   },
   "3420659|ÇŞ 1-2": {
-   "zaman": "2027-01-01T16:10+03:00",
+   "zaman": "2027-01-01T17:10+03:00",
    "eksik0": {
     "h": [
      "Connor Barron (sakat)",
@@ -1458,13 +1475,17 @@
      "Pol Valentín (sakat)"
     ]
    },
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
-   "not_": []
+   "kadro": true,
+   "durum": "tamam",
+   "son": true,
+   "hazir": true,
+   "not_": [
+    "Middlesbrough: beklenen 11'den 2 değişiklik, olağan",
+    "Preston: beklenen 11'den 1 değişiklik, olağan"
+   ]
   },
   "3420667|ÇŞ 1-X": {
-   "zaman": "2027-01-01T16:10+03:00",
+   "zaman": "2027-01-01T17:10+03:00",
    "eksik0": {
     "h": [
      "Adam Idah (sakat)",
@@ -1485,13 +1506,17 @@
      "William Mannion (sakat)"
     ]
    },
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
-   "not_": []
+   "kadro": true,
+   "durum": "dikkat",
+   "son": true,
+   "hazir": true,
+   "not_": [
+    "Swansea City: beklenen 11'den 2 değişiklik, olağan",
+    "Charlton: beklenen 11'den 4 oyuncu yok (A. Bell, T. Bindon, J. Rankin-Costello, M. Godden)"
+   ]
   },
   "3420657|ÇŞ X-2": {
-   "zaman": "2027-01-01T16:10+03:00",
+   "zaman": "2027-01-01T17:10+03:00",
    "eksik0": {
     "h": [
      "Cameron Pring (sakat)",
@@ -1508,13 +1533,17 @@
      "Manor Solomon (sakat)"
     ]
    },
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
-   "not_": []
+   "kadro": true,
+   "durum": "dikkat",
+   "son": true,
+   "hazir": true,
+   "not_": [
+    "Bristol City: beklenen 11'den 6 oyuncu yok (R. Dickie, R. Atkinson, G. Tanner, J. Williams, Y. Hirakawa, E. Adebayo)",
+    "West Ham: beklenen 11'den 2 değişiklik, olağan"
+   ]
   },
   "3420661|ÇŞ 1-X": {
-   "zaman": "2027-01-01T16:10+03:00",
+   "zaman": "2027-01-01T17:10+03:00",
    "eksik0": {
     "h": [
      "Ali Ahmed (sakat)",
@@ -1528,13 +1557,17 @@
      "Deji Elerewe (sakat)"
     ]
    },
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
-   "not_": []
+   "kadro": true,
+   "durum": "dikkat",
+   "son": true,
+   "hazir": true,
+   "not_": [
+    "Norwich City: beklenen 11'den 1 değişiklik, olağan",
+    "Lincoln City: beklenen 11'den 4 oyuncu yok (T. Bayliss, D. Jefferies, R. Hackett-Fairchild, F. Draper)"
+   ]
   },
   "3420661|1,5 Üst": {
-   "zaman": "2027-01-01T16:10+03:00",
+   "zaman": "2027-01-01T17:10+03:00",
    "eksik0": {
     "h": [
      "Ali Ahmed (sakat)",
@@ -1548,19 +1581,22 @@
      "Deji Elerewe (sakat)"
     ]
    },
+   "kadro": true,
    "oran": [
     1.08,
     1.09
    ],
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
+   "durum": "dikkat",
+   "son": true,
+   "hazir": true,
    "not_": [
+    "Norwich City: beklenen 11'den 1 değişiklik, olağan",
+    "Lincoln City: beklenen 11'den 4 oyuncu yok (T. Bayliss, D. Jefferies, R. Hackett-Fairchild, F. Draper)",
     "Oran 1,08 → 1,09, belirgin değişiklik yok"
    ]
   },
   "3423722|MS 1 (Houston kazanır)": {
-   "zaman": "2027-01-01T16:10+03:00",
+   "zaman": "2027-01-01T17:10+03:00",
    "nba0": {
     "h": [],
     "a": [
@@ -1577,7 +1613,7 @@
    "not_": []
   },
   "3420645|İY 1,5 Üst": {
-   "zaman": "2027-01-01T16:10+03:00",
+   "zaman": "2027-01-01T17:10+03:00",
    "eksik0": {
     "h": [
      "Cristiano Ronaldo (sakat)",
@@ -1631,7 +1667,7 @@
    ]
   },
   "3420657|3,5 Üst": {
-   "zaman": "2027-01-01T16:10+03:00",
+   "zaman": "2027-01-01T17:10+03:00",
    "eksik0": {
     "h": [
      "Cameron Pring (sakat)",
@@ -1648,15 +1684,18 @@
      "Manor Solomon (sakat)"
     ]
    },
+   "kadro": true,
    "oran": [
     2.8,
-    2.8
+    2.82
    ],
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
+   "durum": "dikkat",
+   "son": true,
+   "hazir": true,
    "not_": [
-    "Oran 2,80 → 2,80, belirgin değişiklik yok"
+    "Bristol City: beklenen 11'den 6 oyuncu yok (R. Dickie, R. Atkinson, G. Tanner, J. Williams, Y. Hirakawa, E. Adebayo)",
+    "West Ham: beklenen 11'den 2 değişiklik, olağan",
+    "Oran 2,80 → 2,82, belirgin değişiklik yok"
    ]
   }
  }
