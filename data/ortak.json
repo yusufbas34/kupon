@@ -132,5 +132,32 @@
     "Günün Tek Maçı"
    ]
   }
+ },
+ "2027-01-01": {
+  "kupon": "d1k1",
+  "ad": "1,5 Üst Kuponu 1",
+  "zaman": "2027-01-01T06:26+03:00",
+  "oy": {
+   "sef": [
+    "+",
+    "İki maçta da gol verileri aynı yönü gösteriyor ve adaylar içinde tutma ihtimali en yüksek olan bu. Oran düşük, uzun vadede kazandırmaz; küçük kalmalı.",
+    "1,5 Üst Kuponu 1"
+   ],
+   "arastirmaci": [
+    "+",
+    "Adaylar arasında eksik yükü en düşük kupon bu: Southampton'da 3, Cardiff'ta 5 eksik var, Al Hilal tam kadro; Ronaldo'nun yokluğu Al Nassr'ın hücumunu zayıflatsa da 1,5 üst için yeterli görüyorum. Güncel web haberi bulunmadığı ve oran 1,19 düşük olduğu için çekincem sürüyor.",
+    "1,5 Üst Kuponu 1"
+   ],
+   "analizci": [
+    "+",
+    "Üç aday içinde tutma ihtimali en yüksek olanı bu (%69,7) ve iki maçta da gol yüzdeleri aynı yönü gösteriyor. Nesine'de oranı yok (dış oran) ve 1,19'un başa başı %84 güven istiyor, Southampton maçında güncel kadro haberi de bulunamadı.",
+    "1,5 Üst Kuponu 1"
+   ],
+   "risk": [
+    "0",
+    "Üç adayın en yüksek tutma ihtimali (%69,7) ve en iyi beklenen dönüşü (güven x oran yaklaşık 0,83) bu kupona ait, ama iki maçın ikisi de Nesine dışı dış oranla geliyor. Oran 1,19 başa baş %84'ün altında olduğu için desteklemiyorum, yalnızca üçün en az kötüsü olarak not ediyorum.",
+    "1,5 Üst Kuponu 1"
+   ]
+  }
  }
 }
