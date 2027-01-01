@@ -922,5 +922,278 @@
     ]
    }
   ]
+ },
+ "2027-01-01": {
+  "oddsAt": "1 Oca 05.35 (Nesine)",
+  "coupons": [
+   {
+    "name": "1,5 Üst Kuponu 1",
+    "tur": "gol",
+    "odd": "1,19",
+    "conf": 69.7,
+    "status": "pending",
+    "items": [
+     {
+      "code": 3420658,
+      "m": "Southampton – Cardiff City",
+      "l": "İngiltere Championship",
+      "t": "18:00",
+      "p": "1,5 Üst",
+      "o": "1,07",
+      "pr": 85,
+      "res": "pending",
+      "score": ""
+     },
+     {
+      "code": 3420645,
+      "m": "AL Nassr – Al Hilal",
+      "l": "Suudi Arabistan Pro Lig",
+      "t": "19:30",
+      "p": "1,5 Üst",
+      "o": "1,11",
+      "pr": 82,
+      "res": "pending",
+      "score": ""
+     }
+    ]
+   },
+   {
+    "name": "1,5 Üst Kuponu 2",
+    "tur": "gol",
+    "odd": "1,32",
+    "conf": 60.1,
+    "status": "pending",
+    "items": [
+     {
+      "code": 3420659,
+      "m": "Middlesbrough – Preston",
+      "l": "İngiltere Championship",
+      "t": "18:00",
+      "p": "1,5 Üst",
+      "o": "1,13",
+      "pr": 78,
+      "res": "pending",
+      "score": ""
+     },
+     {
+      "code": 3420644,
+      "m": "Neom SC – Ahli Saudi",
+      "l": "Suudi Arabistan Pro Lig",
+      "t": "17:00",
+      "p": "1,5 Üst",
+      "o": "1,17",
+      "pr": 77,
+      "res": "pending",
+      "score": ""
+     }
+    ]
+   },
+   {
+    "name": "Korner Kuponu 1",
+    "tur": "korner",
+    "odd": "1,16",
+    "conf": 60.7,
+    "status": "pending",
+    "items": [
+     {
+      "code": 3420677,
+      "m": "Leeds Utd – Everton",
+      "l": "İngiltere Premier Lig",
+      "t": "23:00",
+      "p": "Korner 13,5 Alt",
+      "o": "1,08",
+      "pr": 82,
+      "res": "pending",
+      "score": ""
+     },
+     {
+      "code": 3420660,
+      "m": "Watford – QPR",
+      "l": "İngiltere Championship",
+      "t": "18:00",
+      "p": "Korner 7,5 Üst",
+      "o": "1,07",
+      "pr": 74,
+      "res": "pending",
+      "score": ""
+     }
+    ]
+   },
+   {
+    "name": "Korner Kuponu 2",
+    "tur": "korner",
+    "odd": "1,16",
+    "conf": 54.0,
+    "status": "pending",
+    "items": [
+     {
+      "code": 3420662,
+      "m": "Birmingham – Portsmouth",
+      "l": "İngiltere Championship",
+      "t": "18:00",
+      "p": "Korner 7,5 Üst",
+      "o": "1,07",
+      "pr": 74,
+      "res": "pending",
+      "score": ""
+     },
+     {
+      "code": 3420665,
+      "m": "W. Bromwich – Stoke City",
+      "l": "İngiltere Championship",
+      "t": "18:00",
+      "p": "Korner 7,5 Üst",
+      "o": "1,08",
+      "pr": 73,
+      "res": "pending",
+      "score": ""
+     }
+    ]
+   },
+   {
+    "name": "Maç Sonucu Kuponu 1",
+    "tur": "sonuc",
+    "odd": "1,25",
+    "conf": 63.2,
+    "status": "pending",
+    "items": [
+     {
+      "code": 3420659,
+      "m": "Middlesbrough – Preston",
+      "l": "İngiltere Championship",
+      "t": "18:00",
+      "p": "ÇŞ 1-2",
+      "o": "1,12",
+      "pr": 80,
+      "res": "pending",
+      "score": ""
+     },
+     {
+      "code": 3420667,
+      "m": "Swansea City – Charlton",
+      "l": "İngiltere Championship",
+      "t": "18:00",
+      "p": "ÇŞ 1-X",
+      "o": "1,12",
+      "pr": 79,
+      "res": "pending",
+      "score": ""
+     }
+    ]
+   },
+   {
+    "name": "Maç Sonucu Kuponu 2",
+    "tur": "sonuc",
+    "odd": "1,32",
+    "conf": 59.3,
+    "status": "pending",
+    "items": [
+     {
+      "code": 3420657,
+      "m": "Bristol City – West Ham",
+      "l": "İngiltere Championship",
+      "t": "18:00",
+      "p": "ÇŞ X-2",
+      "o": "1,15",
+      "pr": 77,
+      "res": "pending",
+      "score": ""
+     },
+     {
+      "code": 3420661,
+      "m": "Norwich City – Lincoln City",
+      "l": "İngiltere Championship",
+      "t": "18:00",
+      "p": "ÇŞ 1-X",
+      "o": "1,15",
+      "pr": 77,
+      "res": "pending",
+      "score": ""
+     }
+    ]
+   },
+   {
+    "name": "Günün Tek Maçı",
+    "tur": "tek",
+    "odd": "1,08",
+    "conf": 77,
+    "status": "pending",
+    "items": [
+     {
+      "code": 3420661,
+      "m": "Norwich City – Lincoln City",
+      "l": "İngiltere Championship",
+      "t": "18:00",
+      "p": "1,5 Üst",
+      "o": "1,08",
+      "pr": 77,
+      "res": "pending",
+      "score": ""
+     }
+    ]
+   },
+   {
+    "name": "Basket Kuponu",
+    "tur": "basket",
+    "odd": "1,08",
+    "conf": 72,
+    "status": "pending",
+    "items": [
+     {
+      "code": 3423722,
+      "m": "Houston – Dallas",
+      "l": "NBA",
+      "t": "04:30",
+      "p": "MS 1 (Houston kazanır)",
+      "o": "1,08",
+      "pr": 72,
+      "res": "pending",
+      "score": ""
+     }
+    ]
+   },
+   {
+    "name": "Genel Kupon",
+    "tur": "genel",
+    "odd": "8,18",
+    "conf": 6.1,
+    "status": "pending",
+    "items": [
+     {
+      "code": 3420645,
+      "m": "AL Nassr – Al Hilal",
+      "l": "Suudi Arabistan Pro Lig",
+      "t": "19:30",
+      "p": "İY 1,5 Üst",
+      "o": "1,76",
+      "pr": 43,
+      "res": "pending",
+      "score": ""
+     },
+     {
+      "code": 3420664,
+      "m": "Millwall – Wolverhampton",
+      "l": "İngiltere Championship",
+      "t": "15:30",
+      "p": "Korner 10,5 Üst",
+      "o": "1,66",
+      "pr": 47,
+      "res": "pending",
+      "score": ""
+     },
+     {
+      "code": 3420657,
+      "m": "Bristol City – West Ham",
+      "l": "İngiltere Championship",
+      "t": "18:00",
+      "p": "3,5 Üst",
+      "o": "2,80",
+      "pr": 30,
+      "res": "pending",
+      "score": ""
+     }
+    ]
+   }
+  ]
  }
 }
