@@ -3,26 +3,26 @@
   "bas": "2026-12-25",
   "son": "2027-01-01",
   "kupon": {
-   "n": 34,
-   "tutan": 23,
-   "beklenen": 21.6,
-   "donus": 27.39,
-   "bekleyen": 7
+   "n": 37,
+   "tutan": 26,
+   "beklenen": 23.5,
+   "donus": 31.04,
+   "bekleyen": 4
   },
   "tur": {
    "Sürpriz": {
-    "n": 6,
+    "n": 7,
     "tutan": 0,
-    "beklenen": 0.3,
+    "beklenen": 0.4,
     "donus": 0.0,
-    "bekleyen": 1
+    "bekleyen": 0
    },
    "Günün Tek Maçı": {
-    "n": 4,
-    "tutan": 4,
-    "beklenen": 3.1,
-    "donus": 4.5,
-    "bekleyen": 1
+    "n": 5,
+    "tutan": 5,
+    "beklenen": 3.9,
+    "donus": 5.58,
+    "bekleyen": 0
    },
    "Basket": {
     "n": 4,
@@ -46,11 +46,11 @@
     "bekleyen": 2
    },
    "Maç Sonucu": {
-    "n": 8,
-    "tutan": 5,
-    "beklenen": 4.9,
-    "donus": 6.14,
-    "bekleyen": 2
+    "n": 10,
+    "tutan": 7,
+    "beklenen": 6.1,
+    "donus": 8.71,
+    "bekleyen": 0
    },
    "Karışık": {
     "n": 1,
@@ -61,9 +61,9 @@
    }
   },
   "secim": {
-   "n": 61,
-   "tutan": 50,
-   "beklenen": 47.0
+   "n": 68,
+   "tutan": 57,
+   "beklenen": 52.5
   },
   "neden": {
    "sans": 2,
@@ -72,9 +72,9 @@
    "belirsiz": 1
   },
   "satir": [
-   "34 kuponun 23 tanesi tuttu, beklenen 21,6: beklendiği kadar.",
-   "Hepsi eşit oynansaydı 100 birimin 81 birimi dönerdi.",
-   "En iyi giden: Günün Tek Maçı (4/4).",
+   "37 kuponun 26 tanesi tuttu, beklenen 23,5: beklendiği kadar.",
+   "Hepsi eşit oynansaydı 100 birimin 84 birimi dönerdi.",
+   "En iyi giden: Günün Tek Maçı (5/5).",
    "En çok zorlanan: 1,5 Üst (4/9)."
   ],
   "yorum": null,
@@ -161,26 +161,26 @@
    "bas": "2026-12-28",
    "son": "2027-01-03",
    "kupon": {
-    "n": 22,
-    "tutan": 16,
-    "beklenen": 14.3,
-    "donus": 19.11,
-    "bekleyen": 7
+    "n": 25,
+    "tutan": 19,
+    "beklenen": 16.3,
+    "donus": 22.76,
+    "bekleyen": 4
    },
    "tur": {
     "Sürpriz": {
-     "n": 4,
+     "n": 5,
      "tutan": 0,
-     "beklenen": 0.2,
+     "beklenen": 0.3,
      "donus": 0.0,
-     "bekleyen": 1
+     "bekleyen": 0
     },
     "Günün Tek Maçı": {
-     "n": 4,
-     "tutan": 4,
-     "beklenen": 3.1,
-     "donus": 4.5,
-     "bekleyen": 1
+     "n": 5,
+     "tutan": 5,
+     "beklenen": 3.9,
+     "donus": 5.58,
+     "bekleyen": 0
     },
     "Basket": {
      "n": 2,
@@ -204,17 +204,17 @@
      "bekleyen": 2
     },
     "Maç Sonucu": {
-     "n": 5,
-     "tutan": 4,
-     "beklenen": 3.2,
-     "donus": 5.01,
-     "bekleyen": 2
+     "n": 7,
+     "tutan": 6,
+     "beklenen": 4.4,
+     "donus": 7.58,
+     "bekleyen": 0
     }
    },
    "secim": {
-    "n": 39,
-    "tutan": 33,
-    "beklenen": 30.4
+    "n": 46,
+    "tutan": 40,
+    "beklenen": 35.8
    },
    "neden": {
     "sans": 1,
@@ -222,8 +222,8 @@
     "arada": 1
    },
    "satir": [
-    "22 kuponun 16 tanesi tuttu, beklenen 14,3: beklendiği kadar. Sayı az, hüküm vermek için erken.",
-    "Hepsi eşit oynansaydı 100 birimin 87 birimi dönerdi.",
+    "25 kuponun 19 tanesi tuttu, beklenen 16,3: beklenenden iyi. Sayı az, hüküm vermek için erken.",
+    "Hepsi eşit oynansaydı 100 birimin 91 birimi dönerdi.",
     "En iyi giden: Basket (2/2).",
     "En çok zorlanan: 1,5 Üst (3/6)."
    ],

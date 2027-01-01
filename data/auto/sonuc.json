@@ -1092,6 +1092,62 @@
    "pr": 80,
    "res": "won",
    "score": "İY 4-0, MS 7-1"
+  },
+  "3420658|1,5 Üst": {
+   "m": "Southampton – Cardiff City",
+   "p": "1,5 Üst",
+   "pr": 85,
+   "res": "won",
+   "score": "İY 1-0, MS 2-1"
+  },
+  "3420660|Korner 7,5 Üst": {
+   "m": "Watford – QPR",
+   "p": "Korner 7,5 Üst",
+   "pr": 74,
+   "res": "won",
+   "score": "İY 0-1, MS 0-1, korner 7-4"
+  },
+  "3420665|Korner 7,5 Üst": {
+   "m": "W. Bromwich – Stoke City",
+   "p": "Korner 7,5 Üst",
+   "pr": 73,
+   "res": "won",
+   "score": "İY 0-0, MS 1-0, korner 2-6"
+  },
+  "3420667|ÇŞ 1-X": {
+   "m": "Swansea City – Charlton",
+   "p": "ÇŞ 1-X",
+   "pr": 79,
+   "res": "won",
+   "score": "İY 3-1, MS 3-1"
+  },
+  "3420657|ÇŞ X-2": {
+   "m": "Bristol City – West Ham",
+   "p": "ÇŞ X-2",
+   "pr": 77,
+   "res": "won",
+   "score": "İY 0-1, MS 1-2"
+  },
+  "3420661|ÇŞ 1-X": {
+   "m": "Norwich City – Lincoln City",
+   "p": "ÇŞ 1-X",
+   "pr": 77,
+   "res": "won",
+   "score": "İY 1-0, MS 3-0"
+  },
+  "3420661|1,5 Üst": {
+   "m": "Norwich City – Lincoln City",
+   "p": "1,5 Üst",
+   "pr": 77,
+   "res": "won",
+   "score": "İY 1-0, MS 3-0"
+  },
+  "3420657|3,5 Üst": {
+   "m": "Bristol City – West Ham",
+   "p": "3,5 Üst",
+   "pr": 30,
+   "res": "lost",
+   "score": "İY 0-1, MS 1-2"
   }
  }
 }
