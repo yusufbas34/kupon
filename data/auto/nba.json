@@ -897,21 +897,5 @@
   ]
  },
  "ok": true,
- "gece": [
-  {
-   "c": 3420785,
-   "t": "2027-01-01T05:00+03:00",
-   "h": "Phoenix",
-   "a": "New York",
-   "eh": [
-    "Koa Peat",
-    "Dillon Brooks",
-    "Mark Williams"
-   ],
-   "ea": [
-    "Miles McBride",
-    "Mohamed Diawara"
-   ]
-  }
- ]
+ "gece": []
 }
