@@ -1,12 +1,12 @@
 {
- "deneme": "2026-12-31T23:13+03:00",
- "zaman": "2026-12-31T23:13+03:00",
+ "deneme": "2027-01-01T10:36+03:00",
+ "zaman": "2027-01-01T10:36+03:00",
  "takim": {
   "Atlanta Hawks": [
    [
     "Jock Landale",
     "C",
-    "yok",
+    "şüpheli",
     "Knee Inflammation",
     "2027-01-02"
    ],
@@ -48,10 +48,24 @@
   ],
   "Boston Celtics": [
    [
+    "Mitchell Robinson",
+    "C",
+    "şüpheli",
+    "Rest",
+    "2027-01-01"
+   ],
+   [
     "Devin Carter",
     "G",
     "şüpheli",
     "Wrist Sprain",
+    "2027-01-01"
+   ],
+   [
+    "Jayson Tatum",
+    "F",
+    "şüpheli",
+    "Rest",
     "2027-01-01"
    ]
   ],
@@ -68,7 +82,7 @@
    [
     "Grant Williams",
     "F",
-    "yok",
+    "şüpheli",
     "Personal",
     "2027-01-02"
    ],
@@ -121,10 +135,10 @@
   ],
   "Dallas Mavericks": [
    [
-    "Kyrie Irving",
-    "G",
+    "Tobi Lawal",
+    "F",
     "yok",
-    "Knee Not Specified",
+    "Ankle Pinched Nerve",
     "2027-01-02"
    ],
    [
@@ -135,18 +149,32 @@
     "2027-01-01"
    ],
    [
+    "Caleb Martin",
+    "F",
+    "şüpheli",
+    "Ankle",
+    "2027-01-01"
+   ],
+   [
+    "Daniel Gafford",
+    "F",
+    "şüpheli",
+    "Knee",
+    "2027-01-01"
+   ],
+   [
+    "Kyrie Irving",
+    "G",
+    "yok",
+    "Knee Not Specified",
+    "2027-01-02"
+   ],
+   [
     "Dereck Lively II",
     "C",
     "yok",
     "Foot Surgery",
-    "2027-01-02"
-   ],
-   [
-    "Tobi Lawal",
-    "F",
-    "yok",
-    "Ankle Pinched Nerve",
-    "2027-01-01"
+    "2027-01-04"
    ],
    [
     "P.J. Washington",
@@ -165,17 +193,17 @@
   ],
   "Denver Nuggets": [
    [
+    "Derrick Jones Jr.",
+    "F",
+    "şüpheli",
+    "Groin Strain",
+    "2027-01-02"
+   ],
+   [
     "Rui Hachimura",
     "F",
     "yok",
     "Illness",
-    "2027-01-02"
-   ],
-   [
-    "Derrick Jones Jr.",
-    "F",
-    "yok",
-    "Groin Strain",
     "2027-01-02"
    ],
    [
@@ -225,6 +253,13 @@
   ],
   "Golden State Warriors": [
    [
+    "Brandin Podziemski",
+    "G",
+    "yok",
+    "Oblique Strain",
+    "2027-01-15"
+   ],
+   [
     "Gary Payton II",
     "G",
     "şüpheli",
@@ -246,13 +281,6 @@
     "2027-01-02"
    ],
    [
-    "Brandin Podziemski",
-    "G",
-    "şüpheli",
-    "Hip",
-    "2027-01-02"
-   ],
-   [
     "De'Anthony Melton",
     "G",
     "yok",
@@ -269,24 +297,10 @@
   ],
   "Houston Rockets": [
    [
-    "Fred VanVleet",
-    "G",
-    "şüpheli",
-    "Knee",
-    "2027-01-01"
-   ],
-   [
     "Tari Eason",
     "F",
     "şüpheli",
     "Thigh",
-    "2027-01-01"
-   ],
-   [
-    "Kevin Durant",
-    "F",
-    "şüpheli",
-    "Rest",
     "2027-01-01"
    ],
    [
@@ -324,7 +338,7 @@
    [
     "Baba Miller",
     "F",
-    "yok",
+    "şüpheli",
     "Foot",
     "2027-01-01"
    ],
@@ -347,9 +361,9 @@
    [
     "Walker Kessler",
     "C",
-    "şüpheli",
+    "yok",
     "Illness",
-    "2026-12-31"
+    "2027-01-02"
    ],
    [
     "Chris Manon",
@@ -416,14 +430,14 @@
     "G",
     "şüpheli",
     "Illness",
-    "2026-12-31"
+    "2027-01-02"
    ]
   ],
   "Milwaukee Bucks": [
    [
     "Ryan Rollins",
     "G",
-    "yok",
+    "şüpheli",
     "Back",
     "2027-01-01"
    ],
@@ -495,35 +509,49 @@
   ],
   "New Orleans Pelicans": [
    [
-    "Herbert Jones",
-    "F",
-    "şüpheli",
-    "Ankle Soreness",
-    "2026-12-31"
-   ],
-   [
     "Zion Williamson",
     "F",
-    "yok",
+    "şüpheli",
     "Back",
     "2027-01-02"
-   ],
-   [
-    "Saddiq Bey",
-    "F",
-    "şüpheli",
-    "Illness",
-    "2026-12-31"
    ],
    [
     "Michael Porter Jr.",
     "F",
     "şüpheli",
     "Illness",
-    "2026-12-31"
+    "2027-01-02"
+   ],
+   [
+    "Herbert Jones",
+    "F",
+    "şüpheli",
+    "Ankle Soreness",
+    "2027-01-02"
    ]
   ],
   "New York Knicks": [
+   [
+    "OG Anunoby",
+    "F",
+    "şüpheli",
+    "Toe",
+    "2027-01-02"
+   ],
+   [
+    "Landry Shamet",
+    "G",
+    "şüpheli",
+    "Calf",
+    "2027-01-02"
+   ],
+   [
+    "Jordan Clarkson",
+    "G",
+    "şüpheli",
+    "Foot",
+    "2027-01-02"
+   ],
    [
     "Miles McBride",
     "G",
@@ -629,24 +657,17 @@
   ],
   "Philadelphia 76ers": [
    [
+    "Kentavious Caldwell-Pope",
+    "G",
+    "şüpheli",
+    "Toe Sprain",
+    "2027-01-01"
+   ],
+   [
     "VJ Edgecombe",
     "G",
     "şüpheli",
     "Back",
-    "2027-01-01"
-   ],
-   [
-    "LeBron James",
-    "F",
-    "şüpheli",
-    "Back",
-    "2027-01-01"
-   ],
-   [
-    "Joel Embiid",
-    "C",
-    "şüpheli",
-    "Ankle",
     "2027-01-01"
    ],
    [
@@ -658,6 +679,13 @@
    ]
   ],
   "Phoenix Suns": [
+   [
+    "Dejounte Murray",
+    "G",
+    "şüpheli",
+    "Illness",
+    "2027-01-02"
+   ],
    [
     "Koa Peat",
     "F",
@@ -707,7 +735,7 @@
    [
     "De'Andre Hunter",
     "F",
-    "yok",
+    "şüpheli",
     "Hip Soreness",
     "2027-01-02"
    ],
@@ -765,6 +793,13 @@
   ],
   "Toronto Raptors": [
    [
+    "Jakob Poeltl",
+    "C",
+    "şüpheli",
+    "Ribs Bruise",
+    "2027-01-01"
+   ],
+   [
     "Immanuel Quickley",
     "G",
     "şüpheli",
@@ -795,6 +830,34 @@
   ],
   "Utah Jazz": [
    [
+    "Josh Green",
+    "G",
+    "yok",
+    "Ankle Sprain",
+    "2027-01-04"
+   ],
+   [
+    "Ace Bailey",
+    "G",
+    "yok",
+    "Hip Soreness",
+    "2027-01-02"
+   ],
+   [
+    "Jaxson Hayes",
+    "C",
+    "yok",
+    "Knee Tendinitis",
+    "2027-01-02"
+   ],
+   [
+    "Jusuf Nurkic",
+    "C",
+    "yok",
+    "Foot",
+    "2027-01-02"
+   ],
+   [
     "Chucky Hepburn",
     "G",
     "şüpheli",
@@ -809,27 +872,6 @@
     "2027-01-02"
    ],
    [
-    "Jaxson Hayes",
-    "C",
-    "şüpheli",
-    "Knee Tendinitis",
-    "2027-01-01"
-   ],
-   [
-    "Jusuf Nurkic",
-    "C",
-    "yok",
-    "Foot",
-    "2027-01-01"
-   ],
-   [
-    "Josh Green",
-    "G",
-    "yok",
-    "Ankle Sprain",
-    "2027-01-04"
-   ],
-   [
     "Darryn Peterson",
     "G",
     "yok",
@@ -839,13 +881,6 @@
   ],
   "Washington Wizards": [
    [
-    "Will Riley",
-    "G",
-    "şüpheli",
-    "Head",
-    "2027-01-01"
-   ],
-   [
     "Draymond Green",
     "PF",
     "yok",
@@ -853,11 +888,11 @@
     "2027-01-05"
    ],
    [
-    "Kyshawn George",
+    "Tristan Vukcevic",
     "F",
     "yok",
-    "Groin Soreness",
-    "2027-01-01"
+    "Hip Pinched Nerve",
+    "2027-01-05"
    ],
    [
     "Kristaps Porzingis",
@@ -867,18 +902,32 @@
     "2027-01-15"
    ],
    [
+    "Will Riley",
+    "G",
+    "şüpheli",
+    "Head",
+    "2027-01-01"
+   ],
+   [
+    "Alex Sarr",
+    "C",
+    "şüpheli",
+    "Thumb Sprain",
+    "2027-01-01"
+   ],
+   [
+    "Kyshawn George",
+    "F",
+    "yok",
+    "Groin Soreness",
+    "2027-01-03"
+   ],
+   [
     "Moses Moody",
     "G",
     "yok",
     "Knee Surgery",
     "2027-01-15"
-   ],
-   [
-    "Tristan Vukcevic",
-    "F",
-    "yok",
-    "Hip Pinched Nerve",
-    "2027-01-05"
    ],
    [
     "Justin Champagnie",
@@ -897,5 +946,26 @@
   ]
  },
  "ok": true,
- "gece": []
+ "gece": [
+  {
+   "c": 3420788,
+   "t": "2027-01-02T01:00+03:00",
+   "h": "Washington",
+   "a": "San Antonio",
+   "eh": [
+    "Draymond Green",
+    "Tristan Vukcevic",
+    "Kristaps Porzingis",
+    "Kyshawn George",
+    "Moses Moody",
+    "Justin Champagnie",
+    "Jamir Watkins"
+   ],
+   "ea": [
+    "Jayden Quaintance",
+    "Keldon Johnson",
+    "De'Aaron Fox"
+   ]
+  }
+ ]
 }

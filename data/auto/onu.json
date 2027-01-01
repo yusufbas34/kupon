@@ -1265,5 +1265,392 @@
     "Oran 1,91 → 1,90, belirgin değişiklik yok"
    ]
   }
+ },
+ "2027-01-01": {
+  "3420658|1,5 Üst": {
+   "zaman": "2027-01-01T10:36+03:00",
+   "eksik0": {
+    "h": [
+     "Flynn Downes (sakat)",
+     "James Bree (sakat)",
+     "Welington (sakat)"
+    ],
+    "a": [
+     "Dylan Lawlor (sakat)",
+     "Gabriel Osho (sakat)",
+     "Perry Ng (sakat)",
+     "William Fish (sakat)",
+     "Yousef Salech (cezalı)"
+    ]
+   },
+   "durum": "bekliyor",
+   "son": false,
+   "hazir": false,
+   "not_": []
+  },
+  "3420645|1,5 Üst": {
+   "zaman": "2027-01-01T10:36+03:00",
+   "eksik0": {
+    "h": [
+     "Cristiano Ronaldo (sakat)",
+     "Sultan Al-Ghannam (sakat)"
+    ],
+    "a": []
+   },
+   "durum": "bekliyor",
+   "son": false,
+   "hazir": false,
+   "not_": []
+  },
+  "3420659|1,5 Üst": {
+   "zaman": "2027-01-01T10:36+03:00",
+   "eksik0": {
+    "h": [
+     "Connor Barron (sakat)",
+     "Myles Peart-Harris (sakat)",
+     "Will Lankshear (sakat)"
+    ],
+    "a": [
+     "Callum Lang (sakat)",
+     "Harry Clarke (sakat)",
+     "Johnny Kenny (sakat)",
+     "Liam Lindsay (sakat)",
+     "Pol Valentín (sakat)"
+    ]
+   },
+   "durum": "bekliyor",
+   "son": false,
+   "hazir": false,
+   "not_": []
+  },
+  "3420644|1,5 Üst": {
+   "zaman": "2027-01-01T10:36+03:00",
+   "eksik0": {
+    "h": [],
+    "a": []
+   },
+   "durum": "bekliyor",
+   "son": false,
+   "hazir": false,
+   "not_": []
+  },
+  "3420677|Korner 13,5 Alt": {
+   "zaman": "2027-01-01T10:36+03:00",
+   "eksik0": {
+    "h": [
+     "Brenden Aaronson (sakat)",
+     "Mateo Joseph (sakat)"
+    ],
+    "a": []
+   },
+   "durum": "bekliyor",
+   "son": false,
+   "hazir": false,
+   "not_": []
+  },
+  "3420660|Korner 7,5 Üst": {
+   "zaman": "2027-01-01T10:36+03:00",
+   "eksik0": {
+    "h": [
+     "Jeremy Ngakia (sakat)",
+     "Jordan Zemura (sakat)",
+     "Marc Bola (sakat)",
+     "Nikoloz Chikovani (sakat)",
+     "Othmane Maamma (sakat)",
+     "Soumaila Coulibaly (sakat)"
+    ],
+    "a": [
+     "Alfie Lloyd (sakat)",
+     "Amadou Salif Mbengue (sakat)",
+     "Dennis Cirkin (sakat)",
+     "Jake Clarke-Salter (sakat)",
+     "Jimmy Dunne (sakat)",
+     "Kwame Poku (sakat)"
+    ]
+   },
+   "oran": [
+    1.07,
+    1.07
+   ],
+   "durum": "bekliyor",
+   "son": false,
+   "hazir": false,
+   "not_": [
+    "Oran 1,07 → 1,07, belirgin değişiklik yok"
+   ]
+  },
+  "3420662|Korner 7,5 Üst": {
+   "zaman": "2027-01-01T10:36+03:00",
+   "eksik0": {
+    "h": [
+     "Ethan Laird (sakat)",
+     "Marc Leonard (sakat)"
+    ],
+    "a": [
+     "Colby Bishop (sakat)",
+     "Jayden Meghoma (sakat)",
+     "Josh Murphy (sakat)",
+     "Keshi Anderson (sakat)",
+     "Luke Brooke-Smith (sakat)",
+     "Marko Milovanović (sakat)",
+     "Nicolas Schmid (sakat)",
+     "Thomas Waddingham (sakat)"
+    ]
+   },
+   "oran": [
+    1.07,
+    1.07
+   ],
+   "durum": "bekliyor",
+   "son": false,
+   "hazir": false,
+   "not_": [
+    "Oran 1,07 → 1,07, belirgin değişiklik yok"
+   ]
+  },
+  "3420665|Korner 7,5 Üst": {
+   "zaman": "2027-01-01T10:36+03:00",
+   "eksik0": {
+    "h": [
+     "Brayann Pereira (sakat)",
+     "Conor Townsend (sakat)",
+     "Isaac Price (sakat)",
+     "Nolan Galves (sakat)",
+     "Ousmane Diakité (sakat)",
+     "Tammer Bany (sakat)",
+     "Toby Collyer (sakat)"
+    ],
+    "a": [
+     "Ato Ampah (sakat)",
+     "Djibril Soumaré (sakat)",
+     "Eric Bocat (sakat)",
+     "Lamine Cissé (sakat)"
+    ]
+   },
+   "oran": [
+    1.08,
+    1.08
+   ],
+   "durum": "bekliyor",
+   "son": false,
+   "hazir": false,
+   "not_": [
+    "Oran 1,08 → 1,08, belirgin değişiklik yok"
+   ]
+  },
+  "3420659|ÇŞ 1-2": {
+   "zaman": "2027-01-01T10:36+03:00",
+   "eksik0": {
+    "h": [
+     "Connor Barron (sakat)",
+     "Myles Peart-Harris (sakat)",
+     "Will Lankshear (sakat)"
+    ],
+    "a": [
+     "Callum Lang (sakat)",
+     "Harry Clarke (sakat)",
+     "Johnny Kenny (sakat)",
+     "Liam Lindsay (sakat)",
+     "Pol Valentín (sakat)"
+    ]
+   },
+   "durum": "bekliyor",
+   "son": false,
+   "hazir": false,
+   "not_": []
+  },
+  "3420667|ÇŞ 1-X": {
+   "zaman": "2027-01-01T10:36+03:00",
+   "eksik0": {
+    "h": [
+     "Adam Idah (sakat)",
+     "Cameron Burgess (sakat)",
+     "Gonçalo Franco (sakat)",
+     "Jay Fulton (sakat)",
+     "Marko Stamenić (sakat)",
+     "Moussa Kounfolo Yeo (sakat)",
+     "Paul Farman (sakat)",
+     "Tiago Parente (sakat)"
+    ],
+    "a": [
+     "Collins Sichenje (sakat)",
+     "Danny McNamara (sakat)",
+     "Harvey Knibbs (sakat)",
+     "Nathaniel Chalobah (sakat)",
+     "Robert Apter (sakat)",
+     "William Mannion (sakat)"
+    ]
+   },
+   "durum": "bekliyor",
+   "son": false,
+   "hazir": false,
+   "not_": []
+  },
+  "3420657|ÇŞ X-2": {
+   "zaman": "2027-01-01T10:36+03:00",
+   "eksik0": {
+    "h": [
+     "Cameron Pring (sakat)",
+     "Gibson Yah (sakat)",
+     "Lorent Tolaj (sakat)",
+     "Scott Twine (sakat)"
+    ],
+    "a": [
+     "Alphonse Aréola (sakat)",
+     "Edson Álvarez (sakat)",
+     "Edvin Austbø (sakat)",
+     "Jarrod Bowen (sakat)",
+     "Kyle Walker-Peters (sakat)",
+     "Manor Solomon (sakat)"
+    ]
+   },
+   "durum": "bekliyor",
+   "son": false,
+   "hazir": false,
+   "not_": []
+  },
+  "3420661|ÇŞ 1-X": {
+   "zaman": "2027-01-01T10:36+03:00",
+   "eksik0": {
+    "h": [
+     "Ali Ahmed (sakat)",
+     "Anis Ben Slimane (sakat)",
+     "Kenny McLean (cezalı)",
+     "Oscar Schwartau (sakat)"
+    ],
+    "a": [
+     "Conor McGrandles (sakat)",
+     "Daniel Oyegoke (sakat)",
+     "Deji Elerewe (sakat)"
+    ]
+   },
+   "durum": "bekliyor",
+   "son": false,
+   "hazir": false,
+   "not_": []
+  },
+  "3420661|1,5 Üst": {
+   "zaman": "2027-01-01T10:36+03:00",
+   "eksik0": {
+    "h": [
+     "Ali Ahmed (sakat)",
+     "Anis Ben Slimane (sakat)",
+     "Kenny McLean (cezalı)",
+     "Oscar Schwartau (sakat)"
+    ],
+    "a": [
+     "Conor McGrandles (sakat)",
+     "Daniel Oyegoke (sakat)",
+     "Deji Elerewe (sakat)"
+    ]
+   },
+   "oran": [
+    1.08,
+    1.09
+   ],
+   "durum": "bekliyor",
+   "son": false,
+   "hazir": false,
+   "not_": [
+    "Oran 1,08 → 1,09, belirgin değişiklik yok"
+   ]
+  },
+  "3423722|MS 1 (Houston kazanır)": {
+   "zaman": "2027-01-01T10:36+03:00",
+   "nba0": {
+    "h": [],
+    "a": [
+     "Tobi Lawal",
+     "Kyrie Irving",
+     "Dereck Lively II",
+     "P.J. Washington",
+     "Jett Howard"
+    ]
+   },
+   "durum": "bekliyor",
+   "son": false,
+   "hazir": false,
+   "not_": []
+  },
+  "3420645|İY 1,5 Üst": {
+   "zaman": "2027-01-01T10:36+03:00",
+   "eksik0": {
+    "h": [
+     "Cristiano Ronaldo (sakat)",
+     "Sultan Al-Ghannam (sakat)"
+    ],
+    "a": []
+   },
+   "oran": [
+    1.76,
+    1.76
+   ],
+   "durum": "bekliyor",
+   "son": false,
+   "hazir": false,
+   "not_": [
+    "Oran 1,76 → 1,76, belirgin değişiklik yok"
+   ]
+  },
+  "3420664|Korner 10,5 Üst": {
+   "zaman": "2027-01-01T10:36+03:00",
+   "eksik0": {
+    "h": [
+     "Alfie Doughty (sakat)",
+     "Caleb Taylor (sakat)",
+     "Daniel Kelly (sakat)",
+     "Filip Marschall (sakat)",
+     "Jordi Osei-Tutu (sakat)",
+     "Josh Coburn (sakat)",
+     "Zak Sturge (sakat)"
+    ],
+    "a": [
+     "Adam Armstrong (cezalı)",
+     "Ghislain Konan (sakat)",
+     "Ladislav Krejčí (sakat)",
+     "Nasser Djiga (sakat)",
+     "Raúl Jiménez (sakat)"
+    ]
+   },
+   "oran": [
+    1.66,
+    1.66
+   ],
+   "durum": "bekliyor",
+   "son": false,
+   "hazir": false,
+   "not_": [
+    "Oran 1,66 → 1,66, belirgin değişiklik yok"
+   ]
+  },
+  "3420657|3,5 Üst": {
+   "zaman": "2027-01-01T10:36+03:00",
+   "eksik0": {
+    "h": [
+     "Cameron Pring (sakat)",
+     "Gibson Yah (sakat)",
+     "Lorent Tolaj (sakat)",
+     "Scott Twine (sakat)"
+    ],
+    "a": [
+     "Alphonse Aréola (sakat)",
+     "Edson Álvarez (sakat)",
+     "Edvin Austbø (sakat)",
+     "Jarrod Bowen (sakat)",
+     "Kyle Walker-Peters (sakat)",
+     "Manor Solomon (sakat)"
+    ]
+   },
+   "oran": [
+    2.8,
+    2.81
+   ],
+   "durum": "bekliyor",
+   "son": false,
+   "hazir": false,
+   "not_": [
+    "Oran 2,80 → 2,81, belirgin değişiklik yok"
+   ]
+  }
  }
 }
