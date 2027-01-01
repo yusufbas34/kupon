@@ -1,5 +1,5 @@
 {
- "zaman": "2027-01-01T21:31+03:00",
+ "zaman": "2027-01-01T23:10+03:00",
  "esik": {
   "n": 20,
   "z": -2,
@@ -31,8 +31,7 @@
    "neden": {
     "sans": 1,
     "okuma": 3,
-    "arada": 1,
-    "belirsiz": 1
+    "arada": 2
    },
    "ad": "1,5 Üst"
   },
@@ -249,10 +248,10 @@
   ]
  },
  "sayim": {
-  "sans": 11,
-  "okuma": 16,
-  "arada": 8,
-  "belirsiz": 23
+  "sans": 12,
+  "okuma": 17,
+  "arada": 9,
+  "belirsiz": 20
  },
  "yatan": [
   {
@@ -266,8 +265,8 @@
    "o": "2,80",
    "pr": 30,
    "skor": "İY 0-1, MS 1-2",
-   "karar": "belirsiz",
-   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "karar": "sans",
+   "neden": "Pozisyon vardı, gol olmadı (isabetli şut 6–5).",
    "isaret": [],
    "kapanis": 2.82
   },
@@ -282,8 +281,8 @@
    "o": "1,76",
    "pr": 43,
    "skor": "İY 0-1",
-   "karar": "belirsiz",
-   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "karar": "okuma",
+   "neden": "Maçın tamamında az pozisyon üretildi (xG 1,00–0,61 · isabetli şut 2–4).",
    "isaret": [],
    "kapanis": 1.74
   },
@@ -298,8 +297,8 @@
    "o": "1,11",
    "pr": 82,
    "skor": "İY 0-1, MS 0-1",
-   "karar": "belirsiz",
-   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "karar": "arada",
+   "neden": "Ne kapalı ne açık bir maçtı (xG 1,00–0,61 · isabetli şut 2–4).",
    "isaret": [
     "dn"
    ],

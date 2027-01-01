@@ -195,8 +195,8 @@
        "sira": 15,
        "o": 1.15,
        "kod": 3420664,
-       "res": "pending",
-       "skor": null,
+       "res": "won",
+       "skor": "12 korner",
        "x": 1.31,
        "m": "Millwall – Wolverhampton"
       },
@@ -216,8 +216,8 @@
        "sira": 11,
        "o": 1.17,
        "kod": 3420657,
-       "res": "pending",
-       "skor": null,
+       "res": "lost",
+       "skor": "8 korner",
        "x": 1.31,
        "m": "Bristol City – West Ham"
       },
@@ -237,8 +237,8 @@
        "sira": 4,
        "o": 1.12,
        "kod": 3420658,
-       "res": "pending",
-       "skor": null,
+       "res": "lost",
+       "skor": "8 korner",
        "x": 1.26,
        "m": "Southampton – Cardiff City"
       },
@@ -258,8 +258,8 @@
        "sira": 20,
        "o": null,
        "kod": 3420645,
-       "res": "pending",
-       "skor": null,
+       "res": "lost",
+       "skor": "6 korner",
        "xs": 3,
        "xg": "2027-01-01",
        "m": "AL Nassr – Al Hilal"
@@ -283,7 +283,7 @@
        "res": "pending",
        "skor": null,
        "m": "Dundee – Dundee Utd",
-       "x": 1.23
+       "x": 1.22
       },
       {
        "id": 211232,
@@ -304,7 +304,7 @@
        "res": "pending",
        "skor": null,
        "m": "Falkirk – Hibernian",
-       "x": 1.25
+       "x": 1.26
       },
       {
        "id": 211233,
@@ -362,7 +362,7 @@
         12.8
        ],
        "sira": 14,
-       "o": 1.1,
+       "o": 1.09,
        "kod": 3423121,
        "res": "pending",
        "skor": null,
@@ -437,15 +437,15 @@
       "pr": 0.4,
       "ort": 75.8,
       "ic": [
-       2.41,
+       2.39,
        7
       ],
       "dis": [
-       41.58,
+       41.57,
        17
       ],
-      "tutan": 5,
-      "yatan": 3,
+      "tutan": 6,
+      "yatan": 6,
       "res": "lost"
      },
      "guclu": {
@@ -457,11 +457,11 @@
        1
       ],
       "dis": [
-       4.08,
+       4.04,
        7
       ],
       "tutan": 2,
-      "yatan": 1,
+      "yatan": 2,
       "res": "lost"
      }
     },
@@ -612,8 +612,8 @@
        "sira": 15,
        "o": 1,
        "kod": 3420644,
-       "res": "pending",
-       "skor": null,
+       "res": "won",
+       "skor": "2-2",
        "x": 1.19,
        "m": "Neom SC – Ahli Saudi"
       },
@@ -633,8 +633,8 @@
        "sira": 9,
        "o": null,
        "kod": 3420645,
-       "res": "pending",
-       "skor": null,
+       "res": "lost",
+       "skor": "0-1",
        "x": 1.11,
        "m": "AL Nassr – Al Hilal"
       },
@@ -740,7 +740,7 @@
        "kod": 3423121,
        "res": "pending",
        "skor": null,
-       "x": 1.04,
+       "x": 1.03,
        "m": "AS Roma – Frosinone"
       },
       {
@@ -898,11 +898,11 @@
        4
       ],
       "dis": [
-       15.18,
+       15.03,
        20
       ],
-      "tutan": 5,
-      "yatan": 1,
+      "tutan": 6,
+      "yatan": 2,
       "res": "lost"
      },
      "guclu": {
@@ -914,7 +914,7 @@
        0
       ],
       "dis": [
-       2.39,
+       2.36,
        8
       ],
       "tutan": 1,
@@ -1069,8 +1069,8 @@
        "sira": 7,
        "o": 1.14,
        "kod": 3420644,
-       "res": "pending",
-       "skor": null,
+       "res": "won",
+       "skor": "İY 1-1",
        "x": 1.24,
        "m": "Neom SC – Ahli Saudi"
       },
@@ -1090,8 +1090,8 @@
        "sira": 18,
        "o": 1.15,
        "kod": 3420667,
-       "res": "pending",
-       "skor": null,
+       "res": "won",
+       "skor": "İY 3-1",
        "x": 1.29,
        "m": "Swansea City – Charlton"
       },
@@ -1111,8 +1111,8 @@
        "sira": 3,
        "o": 1.06,
        "kod": 3420645,
-       "res": "pending",
-       "skor": null,
+       "res": "won",
+       "skor": "İY 0-1",
        "x": 1.24,
        "m": "AL Nassr – Al Hilal"
       },
@@ -1134,7 +1134,7 @@
        "kod": 3423152,
        "res": "pending",
        "skor": null,
-       "x": 1.28,
+       "x": 1.27,
        "m": "Dundee – Dundee Utd"
       },
       {
@@ -1353,10 +1353,10 @@
        13
       ],
       "dis": [
-       33.99,
+       33.72,
        18
       ],
-      "tutan": 5,
+      "tutan": 8,
       "yatan": 1,
       "res": "lost"
      },
@@ -1369,10 +1369,10 @@
        5
       ],
       "dis": [
-       3.58,
+       3.56,
        7
       ],
-      "tutan": 1,
+      "tutan": 3,
       "yatan": 1,
       "res": "lost"
      }
@@ -1380,5 +1380,5 @@
    ]
   }
  ],
- "zaman": "2027-01-01T13:54+03:00"
+ "zaman": "2027-01-01T23:10+03:00"
 }
