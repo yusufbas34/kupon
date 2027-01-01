@@ -1,5 +1,5 @@
 {
- "zaman": "2027-01-01T18:55+03:00",
+ "zaman": "2027-01-01T18:56+03:00",
  "esik": {
   "n": 20,
   "z": -2,
@@ -9,14 +9,14 @@
  },
  "tur": {
   "gol": {
-   "n": 17,
-   "tutan": 12,
-   "beklenen": 13.1,
+   "n": 18,
+   "tutan": 13,
+   "beklenen": 13.9,
    "cesit": {
     "Maçta 1,5 Üst": {
-     "n": 17,
-     "tutan": 12,
-     "beklenen": 13.1,
+     "n": 18,
+     "tutan": 13,
+     "beklenen": 13.9,
      "okuma": 0,
      "ders": null
     },
@@ -178,11 +178,11 @@
    "ad": "Oran 1,07 ve altı"
   },
   "dn": {
-   "n": 30,
-   "tutan": 26,
-   "beklenen": 24.0,
-   "son_n": 30,
-   "z": 0.9,
+   "n": 31,
+   "tutan": 27,
+   "beklenen": 24.8,
+   "son_n": 31,
+   "z": 0.99,
    "dinlenme": null,
    "suphe": false,
    "ad": "Nesine'nin oran vermediği seçim"
@@ -251,9 +251,6 @@
    "dn"
   ],
   "3420659|1,5 Üst": [
-   "dn"
-  ],
-  "3420644|1,5 Üst": [
    "dn"
   ],
   "3420677|Korner 13,5 Alt": [
