@@ -14,6 +14,54 @@
      "alt": [],
      "code": 3418708,
      "dn": true,
+     "id": "3418708",
+     "l": "Suudi Arabistan Pro Lig",
+     "m": "AL Khlood – AL Hazem",
+     "mbs": 1,
+     "o": "1,19",
+     "p": "1,5 Üst",
+     "pf": null,
+     "pl": 79.2,
+     "pm": 77.5,
+     "pr": 78,
+     "px": null,
+     "res": "won",
+     "score": "İY 0-1, MS 1-3",
+     "src": [
+      "Nesine bülteni (31 Ara 05.23)",
+      "iddaa·lab modeli (31 Ara 05.23)",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner: BSD, bu sezonun maçları",
+      "Dış görüş: Avrupa piyasası",
+      "Kadro: otomatik kontrol edilmedi",
+      "BetExplorer dış piyasa (31 Ara 06.55): sitede bu maç için henüz hiçbir şirket oran vermiyor, dış oran alınamadı"
+     ],
+     "t": "18:10",
+     "vt": 84.2,
+     "why": [
+      "Seçim: maçta en az 2 gol olursa tutar, aksi halde yatar.",
+      "Piyasa: Nesine bu seçime oran vermiyor. Avrupa bahis şirketlerinin ortalama oranı 1,19 → pay ayıklanınca %77,5.",
+      "Son maçlarda bu seçim: AL Khlood 20/20 tutardı, AL Hazem 15/20 tutardı.",
+      "iddaa·lab modeli: beklenen gol 1,67 – 1,27, bu seçim %79,2.",
+      "En olası skorlar (model): 1-1 (%11), 2-1 (%9), 1-0 (%9), 2-0 (%7).",
+      "AL Khlood son 5 maç: Al-Nassr Riyadh 0-2 (D) · Al-Fateh Al-Hasa 2-1 (D) · Al-Hilal Riyadh 2-2 (İ) · Abha 1-1 (D) · Neom SC 3-1 (D) → maç başı 1,6 attı, 1,4 yedi; 2,5 üst 3/5, KG var 4/5.",
+      "AL Hazem son 5 maç: Al-Qadisiyah 1-6 (İ) · AL Ettifaq FC 1-2 (D) · Al-Riyadh 6-2 (D) · Al-Nassr Riyadh 0-1 (İ) · Al-Khaleej Saihat 2-4 (D) → maç başı 2,0 attı, 3,0 yedi; 2,5 üst 4/5, KG var 4/5.",
+      "Gol istatistiği: AL Khlood maç başı genelde 1,6 attı / 1,4 rakip (son 5), iç sahada 1,2 attı / 2,4 rakip (son 5); AL Hazem maç başı genelde 2,0 attı / 3,0 rakip (son 5), dış sahada 2,0 attı / 2,4 rakip (son 5).",
+      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 3,1 (1,6 + 1,6) → 1,5 üst %82, 2,5 üst %60, 3,5 üst %38.",
+      "Korner istatistiği: AL Khlood maç başı genelde 5,3 kullandı / 7,5 rakip (son 5), iç sahada 4,3 kullandı / 7,7 rakip (son 5); AL Hazem maç başı genelde 3,9 kullandı / 6,5 rakip (son 5), dış sahada 3,4 kullandı / 5,5 rakip (son 5).",
+      "Korner birleşik: beklenen toplam 10,1 (5,5 + 4,6) → 7,5 üst %76, 8,5 üst %65, 9,5 üst %54, 10,5 üst %42.",
+      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %81,5.",
+      "Dış görüş: Avrupa piyasası %77,5.",
+      "Risk: Seçimin yatma ihtimali %22.",
+      "Kadro ve sakatlık (BSD): AL Khlood: bildirilen eksik yok; AL Hazem: bildirilen eksik yok.",
+      "Güven: (%77,5 piyasa + %79,2 model) / 2 → %78.",
+      "Yorum: 1,5 Üst'te piyasa %77,5, model %79,2 ve geçmiş %81,5 aynı yönde; güven %78, 1,19 oranın başa başı %84,0. Beklenen gol 3,1 (1,5 Üst %82, 2,5 Üst %60), çizginin 1,6 üstünde; son 20 maçta AL Khlood 20/20, AL Hazem 15/20 (deplasmanda 9/11).",
+      "Kadro: BSD'de iki takımda bildirilen eksik yok; arama özetinde AL Khlood'da Edgaras Utkus'un olmadığı yazıyor (tek kaynak).",
+      "Son 10 xG ortalaması AL Khlood 1,9, AL Hazem 1,1; 3,5 Üst oranı 2,32'den 2,20'ye inmiş, bu gol tarafını destekliyor. Nesine'de yok, dış oran.",
+      "Eksik veri: resmî kadro ve hava bilgisi yok, Utkus haberi doğrulanmadı."
+     ],
+     "xf": null,
+     "xo": "1,19",
      "form": {
       "a": {
        "last": [
@@ -125,177 +173,12 @@
        "10-09 iç Al-Qadisiyah 0-5 SL"
       ],
       "tablo": null
-     },
-     "id": "3418708",
-     "l": "Suudi Arabistan Pro Lig",
-     "m": "AL Khlood – AL Hazem",
-     "mbs": 1,
-     "o": "1,19",
-     "p": "1,5 Üst",
-     "pf": null,
-     "pl": 79.2,
-     "pm": 77.5,
-     "pr": 78,
-     "px": null,
-     "res": "won",
-     "score": "İY 0-1, MS 1-3",
-     "src": [
-      "Nesine bülteni (31 Ara 05.23)",
-      "iddaa·lab modeli (31 Ara 05.23)",
-      "iddaa.com takım geçmişi (son 20 maç)",
-      "Korner: BSD, bu sezonun maçları",
-      "Dış görüş: Avrupa piyasası",
-      "Kadro: otomatik kontrol edilmedi",
-      "BetExplorer dış piyasa (31 Ara 06.55): sitede bu maç için henüz hiçbir şirket oran vermiyor, dış oran alınamadı"
-     ],
-     "t": "18:10",
-     "vt": 84.2,
-     "why": [
-      "Seçim: maçta en az 2 gol olursa tutar, aksi halde yatar.",
-      "Piyasa: Nesine bu seçime oran vermiyor. Avrupa bahis şirketlerinin ortalama oranı 1,19 → pay ayıklanınca %77,5.",
-      "Son maçlarda bu seçim: AL Khlood 20/20 tutardı, AL Hazem 15/20 tutardı.",
-      "iddaa·lab modeli: beklenen gol 1,67 – 1,27, bu seçim %79,2.",
-      "En olası skorlar (model): 1-1 (%11), 2-1 (%9), 1-0 (%9), 2-0 (%7).",
-      "AL Khlood son 5 maç: Al-Nassr Riyadh 0-2 (D) · Al-Fateh Al-Hasa 2-1 (D) · Al-Hilal Riyadh 2-2 (İ) · Abha 1-1 (D) · Neom SC 3-1 (D) → maç başı 1,6 attı, 1,4 yedi; 2,5 üst 3/5, KG var 4/5.",
-      "AL Hazem son 5 maç: Al-Qadisiyah 1-6 (İ) · AL Ettifaq FC 1-2 (D) · Al-Riyadh 6-2 (D) · Al-Nassr Riyadh 0-1 (İ) · Al-Khaleej Saihat 2-4 (D) → maç başı 2,0 attı, 3,0 yedi; 2,5 üst 4/5, KG var 4/5.",
-      "Gol istatistiği: AL Khlood maç başı genelde 1,6 attı / 1,4 rakip (son 5), iç sahada 1,2 attı / 2,4 rakip (son 5); AL Hazem maç başı genelde 2,0 attı / 3,0 rakip (son 5), dış sahada 2,0 attı / 2,4 rakip (son 5).",
-      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 3,1 (1,6 + 1,6) → 1,5 üst %82, 2,5 üst %60, 3,5 üst %38.",
-      "Korner istatistiği: AL Khlood maç başı genelde 5,3 kullandı / 7,5 rakip (son 5), iç sahada 4,3 kullandı / 7,7 rakip (son 5); AL Hazem maç başı genelde 3,9 kullandı / 6,5 rakip (son 5), dış sahada 3,4 kullandı / 5,5 rakip (son 5).",
-      "Korner birleşik: beklenen toplam 10,1 (5,5 + 4,6) → 7,5 üst %76, 8,5 üst %65, 9,5 üst %54, 10,5 üst %42.",
-      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %81,5.",
-      "Dış görüş: Avrupa piyasası %77,5.",
-      "Risk: Seçimin yatma ihtimali %22.",
-      "Kadro ve sakatlık (BSD): AL Khlood: bildirilen eksik yok; AL Hazem: bildirilen eksik yok.",
-      "Güven: (%77,5 piyasa + %79,2 model) / 2 → %78.",
-      "Yorum: 1,5 Üst'te piyasa %77,5, model %79,2 ve geçmiş %81,5 aynı yönde; güven %78, 1,19 oranın başa başı %84,0. Beklenen gol 3,1 (1,5 Üst %82, 2,5 Üst %60), çizginin 1,6 üstünde; son 20 maçta AL Khlood 20/20, AL Hazem 15/20 (deplasmanda 9/11).",
-      "Kadro: BSD'de iki takımda bildirilen eksik yok; arama özetinde AL Khlood'da Edgaras Utkus'un olmadığı yazıyor (tek kaynak).",
-      "Son 10 xG ortalaması AL Khlood 1,9, AL Hazem 1,1; 3,5 Üst oranı 2,32'den 2,20'ye inmiş, bu gol tarafını destekliyor. Nesine'de yok, dış oran.",
-      "Eksik veri: resmî kadro ve hava bilgisi yok, Utkus haberi doğrulanmadı."
-     ],
-     "xf": null,
-     "xo": "1,19"
+     }
     },
     {
      "alt": [],
      "code": 3418707,
      "dn": true,
-     "form": {
-      "a": {
-       "last": [
-        {
-         "d": "2026-12-18",
-         "ft": "2-0",
-         "ht": "1-0",
-         "opp": "Al-Faisaly Harmah (İ)",
-         "r": "G"
-        },
-        {
-         "d": "2026-12-12",
-         "ft": "0-0",
-         "ht": "0-0",
-         "opp": "Neom SC (D)",
-         "r": "B"
-        },
-        {
-         "d": "2026-12-09",
-         "ft": "3-1",
-         "ht": "2-0",
-         "opp": "Al-Rayyan (D)",
-         "r": "G"
-        },
-        {
-         "d": "2026-12-03",
-         "ft": "2-1",
-         "ht": "1-0",
-         "opp": "Abha (İ)",
-         "r": "G"
-        },
-        {
-         "d": "2026-11-28",
-         "ft": "1-3",
-         "ht": "1-1",
-         "opp": "Al Ahli Jeddah (D)",
-         "r": "M"
-        }
-       ],
-       "side": "maç",
-       "team": "AL Taawoun"
-      },
-      "h": {
-       "last": [
-        {
-         "d": "2026-12-21",
-         "ft": "4-4",
-         "ht": "2-3",
-         "opp": "Al-Shabab Riyadh (İ)",
-         "r": "B"
-        },
-        {
-         "d": "2026-12-17",
-         "ft": "2-0",
-         "ht": "2-0",
-         "opp": "Al-Riyadh (D)",
-         "r": "G"
-        },
-        {
-         "d": "2026-12-11",
-         "ft": "1-1",
-         "ht": "0-1",
-         "opp": "Al Ahli Jeddah (İ)",
-         "r": "B"
-        },
-        {
-         "d": "2026-12-07",
-         "ft": "2-4",
-         "ht": "0-2",
-         "opp": "Al-Wasl FC (D)",
-         "r": "M"
-        },
-        {
-         "d": "2026-12-04",
-         "ft": "2-2",
-         "ht": "1-1",
-         "opp": "Al-Khaleej Saihat (D)",
-         "r": "B"
-        }
-       ],
-       "side": "maç",
-       "team": "AL Ittihad"
-      }
-     },
-     "ham": {
-      "aralarinda": [
-       "04-29 dep AL Taawoun FC 2-0 SL",
-       "01-03 iç AL Taawoun FC 1-0 SL",
-       "02-06 dep AL Taawoun FC 2-1 SL",
-       "08-29 iç AL Taawoun FC 2-1 SL"
-      ],
-      "dep": [
-       "12-18 iç Al-Faisaly Harmah 2-0 SL",
-       "12-12 dep Neom SC 0-0 SL",
-       "12-09 dep Al-Rayyan 3-1 AK",
-       "12-03 iç Abha 2-1 SL",
-       "11-28 dep Al Ahli Jeddah 1-3 SL",
-       "11-25 iç Al Nahda 0-0 AK",
-       "11-04 iç AL Faisaly 3-1 AK",
-       "10-31 iç AL Ettifaq FC 1-1 SL",
-       "10-28 dep AL Faisaly 2-0 AK",
-       "10-24 dep Al-Riyadh 1-2 SL"
-      ],
-      "ev": [
-       "12-21 iç Al-Shabab Riyadh 4-4 SL",
-       "12-17 dep Al-Riyadh 2-0 SL",
-       "12-11 iç Al Ahli Jeddah 1-1 SL",
-       "12-07 dep Al-Wasl FC 2-4 AŞL",
-       "12-04 dep Al-Khaleej Saihat 2-2 SL",
-       "11-27 iç Neom SC 1-0 SL",
-       "11-23 iç FC Pakhtakor Tashkent 2-0 AŞL",
-       "11-02 iç AL Ain FC 1-4 AŞL",
-       "10-30 dep Abha 1-1 SL",
-       "10-26 dep FK Neftchi Fargona 2-1 AŞL"
-      ],
-      "tablo": null
-     },
      "id": "3418707",
      "l": "Suudi Arabistan Pro Lig",
      "m": "AL Ittihad – AL Taawoun",
@@ -345,55 +228,7 @@
       "Eksik veri: AL Ittihad için güncel sakat listesi, AL Taawoun'un tablo sırası ve resmî kadrolar yok."
      ],
      "xf": null,
-     "xo": "1,15"
-    }
-   ],
-   "name": "1,5 Üst Kuponu 1",
-   "note": "Nesine'de olmayan seçim: AL Khlood – AL Hazem (1,5 Üst), AL Ittihad – AL Taawoun (1,5 Üst). Bu maçta yazan oran Avrupa ortalamasıdır, kupon bu haliyle Nesine'de oynanamaz. Risk: pas (başa baş için güven %73,0 gerekir). 1,5 Üst 1 (1,37) pas: oranın başa başı %73,0, kupon güveni %60,8 ve 3 basamak tutma ihtimali %22; ilk maçın kadro haberi tek kaynaklı, merdiven için zayıf.",
-   "odd": "1,37",
-   "puan": {
-    "analizci": [
-     6,
-     "İki seçimde üç ölçü birbirine yakın ve beklenen gol 2,8 ile 3,1, ama 1,37 oran %60,8 kupon güvenine göre düşük.",
-     "ajan"
-    ],
-    "arastirmaci": [
-     6,
-     "1,5 Üst kuponunun ilk maçı: BSD'de eksik yok, arama Utkus eksikliğini gösteriyor (tek kaynak); Hazem düşme baskısı altında, model güveni yüksek ama haber tek kaynaklı.",
-     "ajan"
-    ],
-    "risk": [
-     4,
-     "Oran 1,37 için başa baş %73,0, kupon güveni %60,8 ve 3 basamak tutma ihtimali %22; ilk maçın kadro haberi tek kaynaklı, 15 basamak için tutma ihtimali %0,1 olduğundan merdivene uygunluğu sınırlı.",
-     "ajan"
-    ],
-    "sef": [
-     5.5,
-     "Gol beklentisi iki maçta da çizginin üstünde ama iki ayak birden %60,8 ve 1,37 oran bunu karşılamıyor.",
-     "ajan"
-    ],
-    "skor": [
-     5.8,
-     "Bu tür seçimlerimiz 13/20 tuttu, beklediğimiz 13,1.",
-     "hesap"
-    ],
-    "veri": [
-     6.5,
-     "Oran zaten dış piyasadan, Nesine bu seçime oran vermiyor.",
-     "hesap"
-    ]
-   },
-   "status": "won",
-   "tur": "gol"
-  },
-  {
-   "conf": 56.9,
-   "id": "d31k2",
-   "items": [
-    {
-     "alt": [],
-     "code": 3418707,
-     "dn": true,
+     "xo": "1,15",
      "form": {
       "a": {
        "last": [
@@ -510,7 +345,55 @@
        "10-26 dep FK Neftchi Fargona 2-1 AŞL"
       ],
       "tablo": null
-     },
+     }
+    }
+   ],
+   "name": "1,5 Üst Kuponu 1",
+   "note": "Nesine'de olmayan seçim: AL Khlood – AL Hazem (1,5 Üst), AL Ittihad – AL Taawoun (1,5 Üst). Bu maçta yazan oran Avrupa ortalamasıdır, kupon bu haliyle Nesine'de oynanamaz. Risk: pas (başa baş için güven %73,0 gerekir). 1,5 Üst 1 (1,37) pas: oranın başa başı %73,0, kupon güveni %60,8 ve 3 basamak tutma ihtimali %22; ilk maçın kadro haberi tek kaynaklı, merdiven için zayıf.",
+   "odd": "1,37",
+   "puan": {
+    "analizci": [
+     6,
+     "İki seçimde üç ölçü birbirine yakın ve beklenen gol 2,8 ile 3,1, ama 1,37 oran %60,8 kupon güvenine göre düşük.",
+     "ajan"
+    ],
+    "arastirmaci": [
+     6,
+     "1,5 Üst kuponunun ilk maçı: BSD'de eksik yok, arama Utkus eksikliğini gösteriyor (tek kaynak); Hazem düşme baskısı altında, model güveni yüksek ama haber tek kaynaklı.",
+     "ajan"
+    ],
+    "risk": [
+     4,
+     "Oran 1,37 için başa baş %73,0, kupon güveni %60,8 ve 3 basamak tutma ihtimali %22; ilk maçın kadro haberi tek kaynaklı, 15 basamak için tutma ihtimali %0,1 olduğundan merdivene uygunluğu sınırlı.",
+     "ajan"
+    ],
+    "sef": [
+     5.5,
+     "Gol beklentisi iki maçta da çizginin üstünde ama iki ayak birden %60,8 ve 1,37 oran bunu karşılamıyor.",
+     "ajan"
+    ],
+    "skor": [
+     5.8,
+     "Bu tür seçimlerimiz 13/20 tuttu, beklediğimiz 13,1.",
+     "hesap"
+    ],
+    "veri": [
+     6.5,
+     "Oran zaten dış piyasadan, Nesine bu seçime oran vermiyor.",
+     "hesap"
+    ]
+   },
+   "status": "won",
+   "tur": "gol"
+  },
+  {
+   "conf": 56.9,
+   "id": "d31k2",
+   "items": [
+    {
+     "alt": [],
+     "code": 3418707,
+     "dn": true,
      "id": "3418707",
      "k": "s3418707",
      "l": "Suudi Arabistan Pro Lig",
@@ -562,615 +445,7 @@
       "Eksik veri: Ittihad'ın güncel sakat listesi ve Taawoun'un tablo sırası bulunamadı."
      ],
      "xf": null,
-     "xo": "1,10"
-    },
-    {
-     "alt": [],
-     "code": 3418709,
-     "dn": false,
-     "form": {
-      "a": {
-       "last": [
-        {
-         "d": "2026-12-16",
-         "ft": "2-4",
-         "ht": "1-2",
-         "opp": "Al-Nassr Riyadh (İ)",
-         "r": "M"
-        },
-        {
-         "d": "2026-12-10",
-         "ft": "1-1",
-         "ht": "1-1",
-         "opp": "Al Diraiyah (D)",
-         "r": "B"
-        },
-        {
-         "d": "2026-12-05",
-         "ft": "3-1",
-         "ht": "0-1",
-         "opp": "Al-Fateh Al-Hasa (İ)",
-         "r": "G"
-        },
-        {
-         "d": "2026-11-27",
-         "ft": "0-2",
-         "ht": "0-0",
-         "opp": "Al-Qadisiyah (D)",
-         "r": "M"
-        },
-        {
-         "d": "2026-10-31",
-         "ft": "4-1",
-         "ht": "1-1",
-         "opp": "Al-Faisaly Harmah (İ)",
-         "r": "G"
-        }
-       ],
-       "side": "maç",
-       "team": "AL Fayha"
-      },
-      "h": {
-       "last": [
-        {
-         "d": "2026-12-15",
-         "ft": "1-3",
-         "ht": "1-2",
-         "opp": "Al Ahli Jeddah (D)",
-         "r": "M"
-        },
-        {
-         "d": "2026-12-12",
-         "ft": "2-1",
-         "ht": "0-0",
-         "opp": "AL Hazem FC (İ)",
-         "r": "G"
-        },
-        {
-         "d": "2026-12-03",
-         "ft": "0-1",
-         "ht": "0-0",
-         "opp": "Al-Shabab Riyadh (D)",
-         "r": "M"
-        },
-        {
-         "d": "2026-11-28",
-         "ft": "1-3",
-         "ht": "1-1",
-         "opp": "Al-Hilal Riyadh (İ)",
-         "r": "M"
-        },
-        {
-         "d": "2026-10-31",
-         "ft": "1-1",
-         "ht": "0-1",
-         "opp": "AL Taawoun FC (D)",
-         "r": "B"
-        }
-       ],
-       "side": "maç",
-       "team": "AL Ettifaq"
-      }
-     },
-     "ham": {
-      "aralarinda": [
-       "03-13 dep AL Fayha FC 0-1 SL",
-       "11-22 iç AL Fayha FC 3-2 SL",
-       "03-15 iç AL Fayha FC 0-2 SL",
-       "10-26 dep AL Fayha FC 1-1 SL"
-      ],
-      "dep": [
-       "12-16 iç Al-Nassr Riyadh 2-4 SL",
-       "12-10 dep Al Diraiyah 1-1 SL",
-       "12-05 iç Al-Fateh Al-Hasa 3-1 SL",
-       "11-27 dep Al-Qadisiyah 0-2 SL",
-       "10-31 iç Al-Faisaly Harmah 4-1 SL",
-       "10-22 dep AL Hazem FC 2-2 SL",
-       "10-19 iç Al Ahli Jeddah 2-3 SL",
-       "10-15 dep Al-Khaleej Saihat 0-2 SL",
-       "10-11 iç Al-Riyadh 1-1 SL",
-       "09-12 dep Al-Shabab Riyadh 0-0 SL"
-      ],
-      "ev": [
-       "12-15 dep Al Ahli Jeddah 1-3 SL",
-       "12-12 iç AL Hazem FC 2-1 SL",
-       "12-03 dep Al-Shabab Riyadh 0-1 SL",
-       "11-28 iç Al-Hilal Riyadh 1-3 SL",
-       "10-31 dep AL Taawoun FC 1-1 SL",
-       "10-24 dep AL Khlood 3-0 SL",
-       "10-20 iç AL Ittihad 1-4 SL",
-       "10-17 dep Neom SC 1-0 SL",
-       "10-10 iç Al-Khaleej Saihat 1-1 SL",
-       "09-11 dep Al-Qadisiyah 3-3 SL"
-      ],
-      "tablo": null
-     },
-     "id": "3418709",
-     "l": "Suudi Arabistan Pro Lig",
-     "m": "AL Ettifaq – AL Fayha",
-     "mbs": 1,
-     "o": "1,09",
-     "p": "ÇŞ 1-X",
-     "pf": null,
-     "pl": 73.9,
-     "pm": 74.2,
-     "pr": 72,
-     "px": null,
-     "res": "won",
-     "score": "İY 1-0, MS 2-1",
-     "src": [
-      "Nesine bülteni (31 Ara 05.23)",
-      "iddaa·lab modeli (31 Ara 05.23)",
-      "iddaa.com takım geçmişi (son 20 maç)",
-      "Korner: BSD, bu sezonun maçları",
-      "Dış görüş: Avrupa piyasası",
-      "Kadro: otomatik kontrol edilmedi",
-      "BetExplorer dış piyasa (31 Ara 06.55): sitede bu maç için henüz hiçbir şirket oran vermiyor, dış oran alınamadı"
-     ],
-     "t": "16:10",
-     "vt": 71.4,
-     "why": [
-      "Seçim: deplasman kazanmazsa tutar, aksi halde yatar.",
-      "Piyasa: Nesine oranı 1,09 → pay ayıklanınca %74,2.",
-      "Son maçlarda bu seçim: AL Ettifaq 12/20 tutardı, AL Fayha 16/20 tutardı.",
-      "iddaa·lab modeli: beklenen gol 1,76 – 1,23, bu seçim %73,9.",
-      "En olası skorlar (model): 1-1 (%11), 2-1 (%10), 1-0 (%9), 2-0 (%8).",
-      "AL Ettifaq son 5 maç: Al Ahli Jeddah 1-3 (D) · AL Hazem FC 2-1 (İ) · Al-Shabab Riyadh 0-1 (D) · Al-Hilal Riyadh 1-3 (İ) · AL Taawoun FC 1-1 (D) → maç başı 1,0 attı, 1,8 yedi; 2,5 üst 3/5, KG var 4/5.",
-      "AL Fayha son 5 maç: Al-Nassr Riyadh 2-4 (İ) · Al Diraiyah 1-1 (D) · Al-Fateh Al-Hasa 3-1 (İ) · Al-Qadisiyah 0-2 (D) · Al-Faisaly Harmah 4-1 (İ) → maç başı 2,0 attı, 1,8 yedi; 2,5 üst 3/5, KG var 4/5.",
-      "Gol istatistiği: AL Ettifaq maç başı genelde 1,0 attı / 1,8 rakip (son 5), iç sahada 1,0 attı / 1,8 rakip (son 5); AL Fayha maç başı genelde 2,0 attı / 1,8 rakip (son 5), dış sahada 0,6 attı / 1,4 rakip (son 5).",
-      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,9 (1,5 + 1,3) → 1,5 üst %78, 2,5 üst %55, 3,5 üst %33.",
-      "Korner istatistiği: AL Ettifaq maç başı genelde 4,1 kullandı / 5,4 rakip (son 5), iç sahada 5,1 kullandı / 4,3 rakip (son 5); AL Fayha maç başı genelde 3,8 kullandı / 7,8 rakip (son 5), dış sahada 4,3 kullandı / 6,8 rakip (son 5).",
-      "Korner birleşik: beklenen toplam 9,9 (5,7 + 4,2) → 7,5 üst %74, 8,5 üst %63, 9,5 üst %52, 10,5 üst %40.",
-      "Aralarındaki son 4 maç istatistiği: AL Fayha 1-0 AL Ettifaq · AL Ettifaq 3-2 AL Fayha · AL Ettifaq 0-2 AL Fayha · AL Fayha 1-1 AL Ettifaq; 2,5 üst 1/4.",
-      "Takım gücü (rakibe göre düzeltilmiş): beklenen gol 1,6 – 1,4.",
-      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %69,3.",
-      "Dış piyasa: Avrupa bahis şirketlerinin ortalama oranı 1,22, Nesine 1,09.",
-      "Dış görüş: Avrupa piyasası %74,2.",
-      "Risk: Seçimin yatma ihtimali %28.",
-      "Kadro ve sakatlık (BSD): AL Ettifaq: bildirilen eksik yok; AL Fayha: bildirilen eksik yok.",
-      "Güven: (%74,2 piyasa + %73,9 model) / 2, geçmiş maçlar ve dış görüşler daha düşük olduğu için aşağı çekildi → %72.",
-      "Yorum: ÇŞ 1-X'te piyasa %74,2, model %73,9, geçmiş %69,3; güven %72, hedef olan %75'in altında ve 1,09 oranın başa başı %91,7. AL Fayha deplasmandaki son 11 maçın 10'unda kazanamadı, AL Ettifaq ise evinde seçimi 9 maçta yalnızca 5 kez tutturdu.",
-      "Kadro: BSD'de eksik yok; arama özetinde Ettifaq'ta Larsson ve Rayane Messi yok, Pedro Henrique ile Dembele şüpheli, Fayha'da üç oyuncu şüpheli (doğrulanmadı).",
-      "Arama özetine göre Ettifaq 9. sırada 22 puan, Fayha 12. sırada 15 puan. İki takım da son 14 günde maç oynamadı. Nesine'de yok, dış oran.",
-      "Eksik veri: iki kadro kaynağı birbiriyle çelişiyor, resmî ilk 11 yok."
-     ],
-     "xf": null,
-     "xo": "1,22"
-    }
-   ],
-   "name": "Maç Sonucu Kuponu 1",
-   "note": "Nesine'de olmayan seçim: AL Ittihad – AL Taawoun (ÇŞ 1-X). Bu maçta yazan oran Avrupa ortalamasıdır, kupon bu haliyle Nesine'de oynanamaz. Risk: pas (başa baş için güven %83,3 gerekir). Maç Sonucu 1 (1,20) pas: başa baş %83,3, kupon güveni %56,9 ve 3 basamak tutma ihtimali %18; Ettifaq ayağı (%72) hedefin altında.",
-   "odd": "1,20",
-   "puan": {
-    "analizci": [
-     4.5,
-     "Ettifaq ayağı %72 güvenle hedefin altında ve 1,20 oran %56,9 kupon güvenini karşılamıyor.",
-     "ajan"
-    ],
-    "arastirmaci": [
-     4,
-     "Maç Sonucu kuponunda Ittihad–Taawoun ÇŞ 1-X: Ittihad'ın Al-Ghamdi eksiği ve Taawoun'un cezalı/sakat çelişkisi belirsiz; Ittihad'ın puan baskısı ÇŞ için olumlu ama kadro doğrulanamadı.",
-     "ajan"
-    ],
-    "risk": [
-     3,
-     "Oran 1,20 için başa baş %83,3, kupon güveni %56,9 ve 3 basamak tutma ihtimali %18; Ettifaq ayağı (%72) hedefin altında, Ettifaq ayağı %72 ile zayıf.",
-     "ajan"
-    ],
-    "sef": [
-     3.5,
-     "1,20 oran için iki maçın birden tutması gerekiyor (%56,9) ve Ettifaq ayağı %72 ile hedefin altında.",
-     "ajan"
-    ],
-    "skor": [
-     6.5,
-     "Bu tür seçimlerimiz 12/15 tuttu, beklediğimiz 11,7.",
-     "hesap"
-    ],
-    "veri": [
-     2.2,
-     "2 seçimin 1 tanesinde dış oranla karşılaştırdım, Nesine ortalama %11 az veriyor.",
-     "hesap"
-    ]
-   },
-   "status": "won",
-   "tur": "sonuc"
-  },
-  {
-   "conf": 77,
-   "id": "d31t1",
-   "items": [
-    {
-     "alt": [],
-     "code": 3418709,
-     "dn": true,
-     "form": {
-      "a": {
-       "last": [
-        {
-         "d": "2026-12-16",
-         "ft": "2-4",
-         "ht": "1-2",
-         "opp": "Al-Nassr Riyadh (İ)",
-         "r": "M"
-        },
-        {
-         "d": "2026-12-10",
-         "ft": "1-1",
-         "ht": "1-1",
-         "opp": "Al Diraiyah (D)",
-         "r": "B"
-        },
-        {
-         "d": "2026-12-05",
-         "ft": "3-1",
-         "ht": "0-1",
-         "opp": "Al-Fateh Al-Hasa (İ)",
-         "r": "G"
-        },
-        {
-         "d": "2026-11-27",
-         "ft": "0-2",
-         "ht": "0-0",
-         "opp": "Al-Qadisiyah (D)",
-         "r": "M"
-        },
-        {
-         "d": "2026-10-31",
-         "ft": "4-1",
-         "ht": "1-1",
-         "opp": "Al-Faisaly Harmah (İ)",
-         "r": "G"
-        }
-       ],
-       "side": "maç",
-       "team": "AL Fayha"
-      },
-      "h": {
-       "last": [
-        {
-         "d": "2026-12-15",
-         "ft": "1-3",
-         "ht": "1-2",
-         "opp": "Al Ahli Jeddah (D)",
-         "r": "M"
-        },
-        {
-         "d": "2026-12-12",
-         "ft": "2-1",
-         "ht": "0-0",
-         "opp": "AL Hazem FC (İ)",
-         "r": "G"
-        },
-        {
-         "d": "2026-12-03",
-         "ft": "0-1",
-         "ht": "0-0",
-         "opp": "Al-Shabab Riyadh (D)",
-         "r": "M"
-        },
-        {
-         "d": "2026-11-28",
-         "ft": "1-3",
-         "ht": "1-1",
-         "opp": "Al-Hilal Riyadh (İ)",
-         "r": "M"
-        },
-        {
-         "d": "2026-10-31",
-         "ft": "1-1",
-         "ht": "0-1",
-         "opp": "AL Taawoun FC (D)",
-         "r": "B"
-        }
-       ],
-       "side": "maç",
-       "team": "AL Ettifaq"
-      }
-     },
-     "ham": {
-      "aralarinda": [
-       "03-13 dep AL Fayha FC 0-1 SL",
-       "11-22 iç AL Fayha FC 3-2 SL",
-       "03-15 iç AL Fayha FC 0-2 SL",
-       "10-26 dep AL Fayha FC 1-1 SL"
-      ],
-      "dep": [
-       "12-16 iç Al-Nassr Riyadh 2-4 SL",
-       "12-10 dep Al Diraiyah 1-1 SL",
-       "12-05 iç Al-Fateh Al-Hasa 3-1 SL",
-       "11-27 dep Al-Qadisiyah 0-2 SL",
-       "10-31 iç Al-Faisaly Harmah 4-1 SL",
-       "10-22 dep AL Hazem FC 2-2 SL",
-       "10-19 iç Al Ahli Jeddah 2-3 SL",
-       "10-15 dep Al-Khaleej Saihat 0-2 SL",
-       "10-11 iç Al-Riyadh 1-1 SL",
-       "09-12 dep Al-Shabab Riyadh 0-0 SL"
-      ],
-      "ev": [
-       "12-15 dep Al Ahli Jeddah 1-3 SL",
-       "12-12 iç AL Hazem FC 2-1 SL",
-       "12-03 dep Al-Shabab Riyadh 0-1 SL",
-       "11-28 iç Al-Hilal Riyadh 1-3 SL",
-       "10-31 dep AL Taawoun FC 1-1 SL",
-       "10-24 dep AL Khlood 3-0 SL",
-       "10-20 iç AL Ittihad 1-4 SL",
-       "10-17 dep Neom SC 1-0 SL",
-       "10-10 iç Al-Khaleej Saihat 1-1 SL",
-       "09-11 dep Al-Qadisiyah 3-3 SL"
-      ],
-      "tablo": null
-     },
-     "id": "3418709",
-     "k": "t3418709",
-     "l": "Suudi Arabistan Pro Lig",
-     "m": "AL Ettifaq – AL Fayha",
-     "mbs": 1,
-     "o": "1,20",
-     "p": "1,5 Üst",
-     "pf": null,
-     "pl": 79.8,
-     "pm": 76.7,
-     "pr": 77,
-     "px": null,
-     "res": "won",
-     "score": "İY 1-0, MS 2-1",
-     "src": [
-      "Nesine bülteni (31 Ara 05.23)",
-      "iddaa·lab modeli (31 Ara 05.23)",
-      "iddaa.com takım geçmişi (son 20 maç)",
-      "Korner: BSD, bu sezonun maçları",
-      "Dış görüş: Avrupa piyasası",
-      "Kadro: otomatik kontrol edilmedi",
-      "BetExplorer dış piyasa (31 Ara 06.55): sitede bu maç için henüz hiçbir şirket oran vermiyor, dış oran alınamadı"
-     ],
-     "t": "16:10",
-     "vt": 77.2,
-     "why": [
-      "Seçim: maçta en az 2 gol olursa tutar, aksi halde yatar.",
-      "Piyasa: Nesine bu seçime oran vermiyor. Avrupa bahis şirketlerinin ortalama oranı 1,20 → pay ayıklanınca %76,7.",
-      "Son maçlarda bu seçim: AL Ettifaq 14/20 tutardı, AL Fayha 17/20 tutardı.",
-      "iddaa·lab modeli: beklenen gol 1,76 – 1,23, bu seçim %79,8.",
-      "En olası skorlar (model): 1-1 (%11), 2-1 (%10), 1-0 (%9), 2-0 (%8).",
-      "AL Ettifaq son 5 maç: Al Ahli Jeddah 1-3 (D) · AL Hazem FC 2-1 (İ) · Al-Shabab Riyadh 0-1 (D) · Al-Hilal Riyadh 1-3 (İ) · AL Taawoun FC 1-1 (D) → maç başı 1,0 attı, 1,8 yedi; 2,5 üst 3/5, KG var 4/5.",
-      "AL Fayha son 5 maç: Al-Nassr Riyadh 2-4 (İ) · Al Diraiyah 1-1 (D) · Al-Fateh Al-Hasa 3-1 (İ) · Al-Qadisiyah 0-2 (D) · Al-Faisaly Harmah 4-1 (İ) → maç başı 2,0 attı, 1,8 yedi; 2,5 üst 3/5, KG var 4/5.",
-      "Gol istatistiği: AL Ettifaq maç başı genelde 1,0 attı / 1,8 rakip (son 5), iç sahada 1,0 attı / 1,8 rakip (son 5); AL Fayha maç başı genelde 2,0 attı / 1,8 rakip (son 5), dış sahada 0,6 attı / 1,4 rakip (son 5).",
-      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,9 (1,5 + 1,3) → 1,5 üst %78, 2,5 üst %55, 3,5 üst %33.",
-      "Korner istatistiği: AL Ettifaq maç başı genelde 4,1 kullandı / 5,4 rakip (son 5), iç sahada 5,1 kullandı / 4,3 rakip (son 5); AL Fayha maç başı genelde 3,8 kullandı / 7,8 rakip (son 5), dış sahada 4,3 kullandı / 6,8 rakip (son 5).",
-      "Korner birleşik: beklenen toplam 9,9 (5,7 + 4,2) → 7,5 üst %74, 8,5 üst %63, 9,5 üst %52, 10,5 üst %40.",
-      "Aralarındaki son 4 maç istatistiği: AL Fayha 1-0 AL Ettifaq · AL Ettifaq 3-2 AL Fayha · AL Ettifaq 0-2 AL Fayha · AL Fayha 1-1 AL Ettifaq; 2,5 üst 1/4.",
-      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %78,2.",
-      "Dış görüş: Avrupa piyasası %76,7.",
-      "Risk: Seçimin yatma ihtimali %23.",
-      "Kadro ve sakatlık (BSD): AL Ettifaq: bildirilen eksik yok; AL Fayha: bildirilen eksik yok.",
-      "Güven: (%76,7 piyasa + %79,8 model) / 2 → %77.",
-      "Yorum: 1,5 Üst'te piyasa %76,7, model %79,8, geçmiş %78,2; güven %77, 1,20 oranın başa başı %83,3. Beklenen gol 2,9 (1,5 Üst %78, 2,5 Üst %55); seçim Ettifaq'ın evinde 9 maçta 8, Fayha'nın deplasmanda 11 maçta 9, aralarında 4 maçta 3 kez tuttu.",
-      "Kadro: BSD'de eksik yok; arama özetinde Ettifaq'ta Larsson ve Rayane Messi yok, iki oyuncu daha şüpheli (doğrulanmadı).",
-      "Zayıf taraf takımların kendi üretimi: son 10 xG ortalaması 1,2 ve 1,0, toplamı 2,2. Buna karşılık 2,5 Üst oranı 1,49'dan 1,41'e, KG Var 1,43'ten 1,36'ya indi. Nesine'de yok, dış oran.",
-      "Eksik veri: resmî kadro ve hava bilgisi yok, hücum eksikleri doğrulanamadı."
-     ],
-     "xf": null,
-     "xo": "1,20"
-    }
-   ],
-   "name": "Günün Tek Maçı",
-   "note": "Nesine'de olmayan seçim: AL Ettifaq – AL Fayha (1,5 Üst). Bu maçta yazan oran Avrupa ortalamasıdır, kupon bu haliyle Nesine'de oynanamaz. Risk: pas (başa baş için güven %83,3 gerekir). Günün Tek Maçı (1,20) pas: başa baş %83,3, seçim güveni %77; merdiven için bugünkü en yüksek tutma ihtimali (3 basamak %46), ama oran riski karşılanmıyor ve Ettifaq haberi doğrulanmadı.",
-   "odd": "1,20",
-   "puan": {
-    "analizci": [
-     5.5,
-     "Tek seçimde güven %77 ve piyasa, model, geçmiş uyumlu; xG toplamının 2,2 olması ve doğrulanmayan hücum eksikleri puanı sınırlıyor.",
-     "ajan"
-    ],
-    "arastirmaci": [
-     4,
-     "Günün Tek Maçı Ettifaq–Fayha 1,5 Üst: Ettifaq'ın üç eksiği ve Fayha'nın üç şüpheli oyuncusu gol üretimini zayıflatabilir; BSD \"eksik yok\" ile çelişiyor, haber kısmen doğrulanmış.",
-     "ajan"
-    ],
-    "risk": [
-     4.5,
-     "Oran 1,20 için başa baş %83,3, seçim güveni %77; merdiven için bugünkü en yüksek tutma ihtimali (3 basamak %46, 15 basamak %2,0), ama oran riski yine karşılamıyor ve Ettifaq haberi doğrulanmadığı için puanı sınırlı.",
-     "ajan"
-    ],
-    "sef": [
-     5,
-     "Tek maç ve %77 ile günün en yüksek tutma ihtimali; doğrulanmayan hücum eksikleri ve 2,2'lik xG toplamı puanı düşürüyor.",
-     "ajan"
-    ],
-    "skor": [
-     5.8,
-     "Bu tür seçimlerimiz 13/20 tuttu, beklediğimiz 13,1.",
-     "hesap"
-    ],
-    "veri": [
-     6.5,
-     "Oran zaten dış piyasadan, Nesine bu seçime oran vermiyor.",
-     "hesap"
-    ]
-   },
-   "status": "won",
-   "tur": "tek"
-  },
-  {
-   "conf": 5.3,
-   "id": "d31g1",
-   "items": [
-    {
-     "alt": [
-      "İY 1,5 Üst 2,04 (%38)",
-      "Korner 10,5 Üst 1,67 (%44)"
-     ],
-     "code": 3418708,
-     "dn": false,
-     "form": {
-      "a": {
-       "last": [
-        {
-         "d": "2026-12-15",
-         "ft": "1-6",
-         "ht": "1-3",
-         "opp": "Al-Qadisiyah (İ)",
-         "r": "M"
-        },
-        {
-         "d": "2026-12-12",
-         "ft": "1-2",
-         "ht": "0-0",
-         "opp": "AL Ettifaq FC (D)",
-         "r": "M"
-        },
-        {
-         "d": "2026-12-05",
-         "ft": "6-2",
-         "ht": "3-2",
-         "opp": "Al-Riyadh (D)",
-         "r": "G"
-        },
-        {
-         "d": "2026-11-28",
-         "ft": "0-1",
-         "ht": "0-1",
-         "opp": "Al-Nassr Riyadh (İ)",
-         "r": "M"
-        },
-        {
-         "d": "2026-10-29",
-         "ft": "2-4",
-         "ht": "2-1",
-         "opp": "Al-Khaleej Saihat (D)",
-         "r": "M"
-        }
-       ],
-       "side": "maç",
-       "team": "AL Hazem"
-      },
-      "h": {
-       "last": [
-        {
-         "d": "2026-12-20",
-         "ft": "0-2",
-         "ht": "0-2",
-         "opp": "Al-Nassr Riyadh (D)",
-         "r": "M"
-        },
-        {
-         "d": "2026-12-16",
-         "ft": "2-1",
-         "ht": "0-1",
-         "opp": "Al-Fateh Al-Hasa (D)",
-         "r": "G"
-        },
-        {
-         "d": "2026-12-11",
-         "ft": "2-2",
-         "ht": "1-0",
-         "opp": "Al-Hilal Riyadh (İ)",
-         "r": "B"
-        },
-        {
-         "d": "2026-12-07",
-         "ft": "1-1",
-         "ht": "0-0",
-         "opp": "Abha (D)",
-         "r": "B"
-        },
-        {
-         "d": "2026-12-04",
-         "ft": "3-1",
-         "ht": "1-0",
-         "opp": "Neom SC (D)",
-         "r": "G"
-        }
-       ],
-       "side": "maç",
-       "team": "AL Khlood"
-      }
-     },
-     "ham": {
-      "aralarinda": [],
-      "dep": [
-       "12-15 iç Al-Qadisiyah 1-6 SL",
-       "12-12 dep AL Ettifaq FC 1-2 SL",
-       "12-05 dep Al-Riyadh 6-2 SL",
-       "11-28 iç Al-Nassr Riyadh 0-1 SL",
-       "10-29 dep Al-Khaleej Saihat 2-4 SL",
-       "10-22 iç AL Fayha FC 2-2 SL",
-       "10-19 dep Al-Hilal Riyadh 0-1 SL",
-       "10-15 iç Al-Fateh Al-Hasa 2-3 SL",
-       "10-10 iç Neom SC 1-1 SL",
-       "09-11 dep Al Ahli Jeddah 1-3 SL"
-      ],
-      "ev": [
-       "12-20 dep Al-Nassr Riyadh 0-2 SK",
-       "12-16 dep Al-Fateh Al-Hasa 2-1 SL",
-       "12-11 iç Al-Hilal Riyadh 2-2 SL",
-       "12-07 dep Abha 1-1 SL",
-       "12-04 dep Neom SC 3-1 SL",
-       "11-27 iç Al-Khaleej Saihat 2-1 SL",
-       "10-29 dep Al-Nassr Riyadh 3-5 SL",
-       "10-24 iç AL Ettifaq FC 0-3 SL",
-       "10-15 dep Al-Faisaly Harmah 2-3 SL",
-       "10-09 iç Al-Qadisiyah 0-5 SL"
-      ],
-      "tablo": null
-     },
-     "id": "g3418708",
-     "k": "g3418708",
-     "l": "Suudi Arabistan Pro Lig",
-     "m": "AL Khlood – AL Hazem",
-     "mbs": 1,
-     "o": "2,20",
-     "p": "3,5 Üst",
-     "pf": null,
-     "pl": 33.9,
-     "pm": 36.4,
-     "pr": 35,
-     "px": null,
-     "res": "won",
-     "score": "İY 0-1, MS 1-3",
-     "src": [
-      "Nesine bülteni (31 Ara 05.23)",
-      "iddaa·lab modeli (31 Ara 05.23)",
-      "iddaa.com takım geçmişi (son 20 maç)",
-      "Korner: BSD, bu sezonun maçları",
-      "Dış görüş: Avrupa piyasası",
-      "Kadro: otomatik kontrol edilmedi"
-     ],
-     "t": "18:10",
-     "vt": 42.1,
-     "why": [
-      "Seçim: maçta en az 4 gol olursa tutar, aksi halde yatar.",
-      "Piyasa: Nesine oranı 2,20 → pay ayıklanınca %36,4.",
-      "Performans: ortalamanın üstünde (kendi beklentimiz %38, piyasa %36; bu seçenekte olağan %34, güçlü sınırı %38).",
-      "Son maçlarda bu seçim: AL Khlood 9/20 tutardı, AL Hazem 9/20 tutardı.",
-      "iddaa·lab modeli: beklenen gol 1,67 – 1,27, bu seçim %33,9.",
-      "En olası skorlar (model): 1-1 (%11), 2-1 (%9), 1-0 (%9), 2-0 (%7).",
-      "AL Khlood son 5 maç: Al-Nassr Riyadh 0-2 (D) · Al-Fateh Al-Hasa 2-1 (D) · Al-Hilal Riyadh 2-2 (İ) · Abha 1-1 (D) · Neom SC 3-1 (D) → maç başı 1,6 attı, 1,4 yedi; 2,5 üst 3/5, KG var 4/5.",
-      "AL Hazem son 5 maç: Al-Qadisiyah 1-6 (İ) · AL Ettifaq FC 1-2 (D) · Al-Riyadh 6-2 (D) · Al-Nassr Riyadh 0-1 (İ) · Al-Khaleej Saihat 2-4 (D) → maç başı 2,0 attı, 3,0 yedi; 2,5 üst 4/5, KG var 4/5.",
-      "Gol istatistiği: AL Khlood maç başı genelde 1,6 attı / 1,4 rakip (son 5), iç sahada 1,2 attı / 2,4 rakip (son 5); AL Hazem maç başı genelde 2,0 attı / 3,0 rakip (son 5), dış sahada 2,0 attı / 2,4 rakip (son 5).",
-      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 3,1 (1,6 + 1,6) → 1,5 üst %82, 2,5 üst %60, 3,5 üst %38.",
-      "Korner istatistiği: AL Khlood maç başı genelde 5,3 kullandı / 7,5 rakip (son 5), iç sahada 4,3 kullandı / 7,7 rakip (son 5); AL Hazem maç başı genelde 3,9 kullandı / 6,5 rakip (son 5), dış sahada 3,4 kullandı / 5,5 rakip (son 5).",
-      "Korner birleşik: beklenen toplam 10,1 (5,5 + 4,6) → 7,5 üst %76, 8,5 üst %65, 9,5 üst %54, 10,5 üst %42.",
-      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %37,5.",
-      "Dış piyasa: Avrupa bahis şirketlerinin ortalama oranı 2,57, Nesine 2,20.",
-      "Dış görüş: Avrupa piyasası %35,8.",
-      "Risk: Seçimin yatma ihtimali %65.",
-      "Kadro ve sakatlık (BSD): AL Khlood: bildirilen eksik yok; AL Hazem: bildirilen eksik yok.",
-      "Güven: (%36,4 piyasa + %33,9 model) / 2 → %35.",
-      "Yorum: 3,5 Üst için seçim güveni yaklaşık %35, 2,20 oranın başa başı %45,5. Beklenen gol 3,1 (3,5 Üst %38), xG ortalamaları 1,9 ve 1,1; son 20 maçta iki takımda da 9/20 (Hazem deplasmanda 6/11), oran 2,32'den 2,20'ye indi.",
-      "Kadro: BSD'de eksik yok; Khlood'da Utkus'un olmadığı yalnızca tek kaynakta geçiyor.",
-      "Eksik veri: şut ve kaleci ortalamaları bulunamadı."
-     ],
-     "xf": null,
-     "xo": "2,57"
-    },
-    {
-     "alt": [
-      "Korner 10,5 Üst 1,69 (%45)",
-      "3,5 Üst 2,09 (%35)"
-     ],
-     "code": 3418707,
-     "dn": false,
+     "xo": "1,10",
      "form": {
       "a": {
        "last": [
@@ -1287,66 +562,63 @@
        "10-26 dep FK Neftchi Fargona 2-1 AŞL"
       ],
       "tablo": null
-     },
-     "id": "g3418707",
-     "k": "g3418707",
+     }
+    },
+    {
+     "alt": [],
+     "code": 3418709,
+     "dn": false,
+     "id": "3418709",
      "l": "Suudi Arabistan Pro Lig",
-     "m": "AL Ittihad – AL Taawoun",
+     "m": "AL Ettifaq – AL Fayha",
      "mbs": 1,
-     "o": "1,95",
-     "p": "İY 1,5 Üst",
+     "o": "1,09",
+     "p": "ÇŞ 1-X",
      "pf": null,
-     "pl": 38.3,
-     "pm": 41.1,
-     "pr": 39,
+     "pl": 73.9,
+     "pm": 74.2,
+     "pr": 72,
      "px": null,
-     "res": "lost",
-     "score": "İY 1-0",
+     "res": "won",
+     "score": "İY 1-0, MS 2-1",
      "src": [
       "Nesine bülteni (31 Ara 05.23)",
       "iddaa·lab modeli (31 Ara 05.23)",
       "iddaa.com takım geçmişi (son 20 maç)",
       "Korner: BSD, bu sezonun maçları",
       "Dış görüş: Avrupa piyasası",
-      "Kadro: otomatik kontrol edilmedi"
+      "Kadro: otomatik kontrol edilmedi",
+      "BetExplorer dış piyasa (31 Ara 06.55): sitede bu maç için henüz hiçbir şirket oran vermiyor, dış oran alınamadı"
      ],
-     "t": "20:00",
-     "vt": 45.4,
+     "t": "16:10",
+     "vt": 71.4,
      "why": [
-      "Seçim: ilk yarıda en az 2 gol olursa tutar, aksi halde yatar.",
-      "Piyasa: Nesine oranı 1,95 → pay ayıklanınca %41,1.",
-      "Performans: ortalamanın altında (kendi beklentimiz %35, piyasa %41; bu seçenekte olağan %38, güçlü sınırı %41).",
-      "Son maçlarda bu seçim: AL Ittihad 13/20 tutardı, AL Taawoun 6/20 tutardı.",
-      "iddaa·lab modeli: beklenen gol 1,79 – 1,16, bu seçim %38,3.",
+      "Seçim: deplasman kazanmazsa tutar, aksi halde yatar.",
+      "Piyasa: Nesine oranı 1,09 → pay ayıklanınca %74,2.",
+      "Son maçlarda bu seçim: AL Ettifaq 12/20 tutardı, AL Fayha 16/20 tutardı.",
+      "iddaa·lab modeli: beklenen gol 1,76 – 1,23, bu seçim %73,9.",
       "En olası skorlar (model): 1-1 (%11), 2-1 (%10), 1-0 (%9), 2-0 (%8).",
-      "AL Ittihad son 5 maç: Al-Shabab Riyadh 4-4 (İ) · Al-Riyadh 2-0 (D) · Al Ahli Jeddah 1-1 (İ) · Al-Wasl FC 2-4 (D) · Al-Khaleej Saihat 2-2 (D) → maç başı 2,2 attı, 2,2 yedi; 2,5 üst 3/5, KG var 4/5.",
-      "AL Taawoun son 5 maç: Al-Faisaly Harmah 2-0 (İ) · Neom SC 0-0 (D) · Al-Rayyan 3-1 (D) · Abha 2-1 (İ) · Al Ahli Jeddah 1-3 (D) → maç başı 1,6 attı, 1,0 yedi; 2,5 üst 3/5, KG var 3/5.",
-      "Gol istatistiği: AL Ittihad maç başı genelde 2,2 attı / 2,2 rakip (son 5), iç sahada 1,8 attı / 1,8 rakip (son 5); AL Taawoun maç başı genelde 1,6 attı / 1,0 rakip (son 5), dış sahada 1,4 attı / 1,2 rakip (son 5).",
-      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,8 (1,6 + 1,2) → 1,5 üst %76, 2,5 üst %52, 3,5 üst %30.",
-      "Korner istatistiği: AL Ittihad maç başı genelde 6,5 kullandı / 3,9 rakip (son 5), iç sahada 6,3 kullandı / 4,7 rakip (son 5); AL Taawoun maç başı genelde 4,0 kullandı / 5,8 rakip (son 5), dış sahada 4,9 kullandı / 4,9 rakip (son 5).",
-      "Korner birleşik: beklenen toplam 10,5 (5,6 + 4,9) → 7,5 üst %80, 8,5 üst %70, 9,5 üst %59, 10,5 üst %47.",
-      "Aralarındaki son 4 maç istatistiği: AL Taawoun 0-2 AL Ittihad · AL Ittihad 1-0 AL Taawoun · AL Taawoun 1-2 AL Ittihad · AL Ittihad 2-1 AL Taawoun; 2,5 üst 2/4.",
-      "xG istatistiği (son 5): AL Ittihad 0,66 üretti / 1,35 verdi.",
-      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %35,4.",
-      "Dış görüş: Avrupa piyasası %42,8.",
-      "Risk: Seçimin yatma ihtimali %61.",
-      "Kadro ve sakatlık (BSD): AL Ittihad: Hamed Al-Ghamdi (sakat); AL Taawoun: Bassam Al-Hurayji (cezalı).",
-      "Güven: (%41,1 piyasa + %38,3 model) / 2 → %39.",
-      "Yorum: İY 1,5 Üst için güven yaklaşık %39, 1,95 oranın başa başı %51,3. Beklenen gol 2,8 ve xG 2,0 ile 1,0; seçim Ittihad'ın son 20 maçında 13, Taawoun'unkinde yalnızca 6 kez tuttu, yani yükü ev sahibi taşıyor.",
-      "Kadro: Al-Ghamdi (sakat) ve Al-Hurayji (cezalı) yok; Taawoun için iki ek eksik haberi doğrulanmadı.",
-      "Eksik veri: şut ve isabetli şut ortalamaları bulunamadı."
+      "AL Ettifaq son 5 maç: Al Ahli Jeddah 1-3 (D) · AL Hazem FC 2-1 (İ) · Al-Shabab Riyadh 0-1 (D) · Al-Hilal Riyadh 1-3 (İ) · AL Taawoun FC 1-1 (D) → maç başı 1,0 attı, 1,8 yedi; 2,5 üst 3/5, KG var 4/5.",
+      "AL Fayha son 5 maç: Al-Nassr Riyadh 2-4 (İ) · Al Diraiyah 1-1 (D) · Al-Fateh Al-Hasa 3-1 (İ) · Al-Qadisiyah 0-2 (D) · Al-Faisaly Harmah 4-1 (İ) → maç başı 2,0 attı, 1,8 yedi; 2,5 üst 3/5, KG var 4/5.",
+      "Gol istatistiği: AL Ettifaq maç başı genelde 1,0 attı / 1,8 rakip (son 5), iç sahada 1,0 attı / 1,8 rakip (son 5); AL Fayha maç başı genelde 2,0 attı / 1,8 rakip (son 5), dış sahada 0,6 attı / 1,4 rakip (son 5).",
+      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,9 (1,5 + 1,3) → 1,5 üst %78, 2,5 üst %55, 3,5 üst %33.",
+      "Korner istatistiği: AL Ettifaq maç başı genelde 4,1 kullandı / 5,4 rakip (son 5), iç sahada 5,1 kullandı / 4,3 rakip (son 5); AL Fayha maç başı genelde 3,8 kullandı / 7,8 rakip (son 5), dış sahada 4,3 kullandı / 6,8 rakip (son 5).",
+      "Korner birleşik: beklenen toplam 9,9 (5,7 + 4,2) → 7,5 üst %74, 8,5 üst %63, 9,5 üst %52, 10,5 üst %40.",
+      "Aralarındaki son 4 maç istatistiği: AL Fayha 1-0 AL Ettifaq · AL Ettifaq 3-2 AL Fayha · AL Ettifaq 0-2 AL Fayha · AL Fayha 1-1 AL Ettifaq; 2,5 üst 1/4.",
+      "Takım gücü (rakibe göre düzeltilmiş): beklenen gol 1,6 – 1,4.",
+      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %69,3.",
+      "Dış piyasa: Avrupa bahis şirketlerinin ortalama oranı 1,22, Nesine 1,09.",
+      "Dış görüş: Avrupa piyasası %74,2.",
+      "Risk: Seçimin yatma ihtimali %28.",
+      "Kadro ve sakatlık (BSD): AL Ettifaq: bildirilen eksik yok; AL Fayha: bildirilen eksik yok.",
+      "Güven: (%74,2 piyasa + %73,9 model) / 2, geçmiş maçlar ve dış görüşler daha düşük olduğu için aşağı çekildi → %72.",
+      "Yorum: ÇŞ 1-X'te piyasa %74,2, model %73,9, geçmiş %69,3; güven %72, hedef olan %75'in altında ve 1,09 oranın başa başı %91,7. AL Fayha deplasmandaki son 11 maçın 10'unda kazanamadı, AL Ettifaq ise evinde seçimi 9 maçta yalnızca 5 kez tutturdu.",
+      "Kadro: BSD'de eksik yok; arama özetinde Ettifaq'ta Larsson ve Rayane Messi yok, Pedro Henrique ile Dembele şüpheli, Fayha'da üç oyuncu şüpheli (doğrulanmadı).",
+      "Arama özetine göre Ettifaq 9. sırada 22 puan, Fayha 12. sırada 15 puan. İki takım da son 14 günde maç oynamadı. Nesine'de yok, dış oran.",
+      "Eksik veri: iki kadro kaynağı birbiriyle çelişiyor, resmî ilk 11 yok."
      ],
-     "xf": "2,34",
-     "xo": "2,18"
-    },
-    {
-     "alt": [
-      "3,5 Üst 2,18 (%34)",
-      "İY 1,5 Üst 2,03 (%38)",
-      "İY Korner 4,5 Üst 1,59 (%48)"
-     ],
-     "code": 3418709,
-     "dn": false,
+     "xf": null,
+     "xo": "1,22",
      "form": {
       "a": {
        "last": [
@@ -1463,7 +735,618 @@
        "09-11 dep Al-Qadisiyah 3-3 SL"
       ],
       "tablo": null
+     }
+    }
+   ],
+   "name": "Maç Sonucu Kuponu 1",
+   "note": "Nesine'de olmayan seçim: AL Ittihad – AL Taawoun (ÇŞ 1-X). Bu maçta yazan oran Avrupa ortalamasıdır, kupon bu haliyle Nesine'de oynanamaz. Risk: pas (başa baş için güven %83,3 gerekir). Maç Sonucu 1 (1,20) pas: başa baş %83,3, kupon güveni %56,9 ve 3 basamak tutma ihtimali %18; Ettifaq ayağı (%72) hedefin altında.",
+   "odd": "1,20",
+   "puan": {
+    "analizci": [
+     4.5,
+     "Ettifaq ayağı %72 güvenle hedefin altında ve 1,20 oran %56,9 kupon güvenini karşılamıyor.",
+     "ajan"
+    ],
+    "arastirmaci": [
+     4,
+     "Maç Sonucu kuponunda Ittihad–Taawoun ÇŞ 1-X: Ittihad'ın Al-Ghamdi eksiği ve Taawoun'un cezalı/sakat çelişkisi belirsiz; Ittihad'ın puan baskısı ÇŞ için olumlu ama kadro doğrulanamadı.",
+     "ajan"
+    ],
+    "risk": [
+     3,
+     "Oran 1,20 için başa baş %83,3, kupon güveni %56,9 ve 3 basamak tutma ihtimali %18; Ettifaq ayağı (%72) hedefin altında, Ettifaq ayağı %72 ile zayıf.",
+     "ajan"
+    ],
+    "sef": [
+     3.5,
+     "1,20 oran için iki maçın birden tutması gerekiyor (%56,9) ve Ettifaq ayağı %72 ile hedefin altında.",
+     "ajan"
+    ],
+    "skor": [
+     6.5,
+     "Bu tür seçimlerimiz 12/15 tuttu, beklediğimiz 11,7.",
+     "hesap"
+    ],
+    "veri": [
+     2.2,
+     "2 seçimin 1 tanesinde dış oranla karşılaştırdım, Nesine ortalama %11 az veriyor.",
+     "hesap"
+    ]
+   },
+   "status": "won",
+   "tur": "sonuc"
+  },
+  {
+   "conf": 77,
+   "id": "d31t1",
+   "items": [
+    {
+     "alt": [],
+     "code": 3418709,
+     "dn": true,
+     "id": "3418709",
+     "k": "t3418709",
+     "l": "Suudi Arabistan Pro Lig",
+     "m": "AL Ettifaq – AL Fayha",
+     "mbs": 1,
+     "o": "1,20",
+     "p": "1,5 Üst",
+     "pf": null,
+     "pl": 79.8,
+     "pm": 76.7,
+     "pr": 77,
+     "px": null,
+     "res": "won",
+     "score": "İY 1-0, MS 2-1",
+     "src": [
+      "Nesine bülteni (31 Ara 05.23)",
+      "iddaa·lab modeli (31 Ara 05.23)",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner: BSD, bu sezonun maçları",
+      "Dış görüş: Avrupa piyasası",
+      "Kadro: otomatik kontrol edilmedi",
+      "BetExplorer dış piyasa (31 Ara 06.55): sitede bu maç için henüz hiçbir şirket oran vermiyor, dış oran alınamadı"
+     ],
+     "t": "16:10",
+     "vt": 77.2,
+     "why": [
+      "Seçim: maçta en az 2 gol olursa tutar, aksi halde yatar.",
+      "Piyasa: Nesine bu seçime oran vermiyor. Avrupa bahis şirketlerinin ortalama oranı 1,20 → pay ayıklanınca %76,7.",
+      "Son maçlarda bu seçim: AL Ettifaq 14/20 tutardı, AL Fayha 17/20 tutardı.",
+      "iddaa·lab modeli: beklenen gol 1,76 – 1,23, bu seçim %79,8.",
+      "En olası skorlar (model): 1-1 (%11), 2-1 (%10), 1-0 (%9), 2-0 (%8).",
+      "AL Ettifaq son 5 maç: Al Ahli Jeddah 1-3 (D) · AL Hazem FC 2-1 (İ) · Al-Shabab Riyadh 0-1 (D) · Al-Hilal Riyadh 1-3 (İ) · AL Taawoun FC 1-1 (D) → maç başı 1,0 attı, 1,8 yedi; 2,5 üst 3/5, KG var 4/5.",
+      "AL Fayha son 5 maç: Al-Nassr Riyadh 2-4 (İ) · Al Diraiyah 1-1 (D) · Al-Fateh Al-Hasa 3-1 (İ) · Al-Qadisiyah 0-2 (D) · Al-Faisaly Harmah 4-1 (İ) → maç başı 2,0 attı, 1,8 yedi; 2,5 üst 3/5, KG var 4/5.",
+      "Gol istatistiği: AL Ettifaq maç başı genelde 1,0 attı / 1,8 rakip (son 5), iç sahada 1,0 attı / 1,8 rakip (son 5); AL Fayha maç başı genelde 2,0 attı / 1,8 rakip (son 5), dış sahada 0,6 attı / 1,4 rakip (son 5).",
+      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,9 (1,5 + 1,3) → 1,5 üst %78, 2,5 üst %55, 3,5 üst %33.",
+      "Korner istatistiği: AL Ettifaq maç başı genelde 4,1 kullandı / 5,4 rakip (son 5), iç sahada 5,1 kullandı / 4,3 rakip (son 5); AL Fayha maç başı genelde 3,8 kullandı / 7,8 rakip (son 5), dış sahada 4,3 kullandı / 6,8 rakip (son 5).",
+      "Korner birleşik: beklenen toplam 9,9 (5,7 + 4,2) → 7,5 üst %74, 8,5 üst %63, 9,5 üst %52, 10,5 üst %40.",
+      "Aralarındaki son 4 maç istatistiği: AL Fayha 1-0 AL Ettifaq · AL Ettifaq 3-2 AL Fayha · AL Ettifaq 0-2 AL Fayha · AL Fayha 1-1 AL Ettifaq; 2,5 üst 1/4.",
+      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %78,2.",
+      "Dış görüş: Avrupa piyasası %76,7.",
+      "Risk: Seçimin yatma ihtimali %23.",
+      "Kadro ve sakatlık (BSD): AL Ettifaq: bildirilen eksik yok; AL Fayha: bildirilen eksik yok.",
+      "Güven: (%76,7 piyasa + %79,8 model) / 2 → %77.",
+      "Yorum: 1,5 Üst'te piyasa %76,7, model %79,8, geçmiş %78,2; güven %77, 1,20 oranın başa başı %83,3. Beklenen gol 2,9 (1,5 Üst %78, 2,5 Üst %55); seçim Ettifaq'ın evinde 9 maçta 8, Fayha'nın deplasmanda 11 maçta 9, aralarında 4 maçta 3 kez tuttu.",
+      "Kadro: BSD'de eksik yok; arama özetinde Ettifaq'ta Larsson ve Rayane Messi yok, iki oyuncu daha şüpheli (doğrulanmadı).",
+      "Zayıf taraf takımların kendi üretimi: son 10 xG ortalaması 1,2 ve 1,0, toplamı 2,2. Buna karşılık 2,5 Üst oranı 1,49'dan 1,41'e, KG Var 1,43'ten 1,36'ya indi. Nesine'de yok, dış oran.",
+      "Eksik veri: resmî kadro ve hava bilgisi yok, hücum eksikleri doğrulanamadı."
+     ],
+     "xf": null,
+     "xo": "1,20",
+     "form": {
+      "a": {
+       "last": [
+        {
+         "d": "2026-12-16",
+         "ft": "2-4",
+         "ht": "1-2",
+         "opp": "Al-Nassr Riyadh (İ)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-10",
+         "ft": "1-1",
+         "ht": "1-1",
+         "opp": "Al Diraiyah (D)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-05",
+         "ft": "3-1",
+         "ht": "0-1",
+         "opp": "Al-Fateh Al-Hasa (İ)",
+         "r": "G"
+        },
+        {
+         "d": "2026-11-27",
+         "ft": "0-2",
+         "ht": "0-0",
+         "opp": "Al-Qadisiyah (D)",
+         "r": "M"
+        },
+        {
+         "d": "2026-10-31",
+         "ft": "4-1",
+         "ht": "1-1",
+         "opp": "Al-Faisaly Harmah (İ)",
+         "r": "G"
+        }
+       ],
+       "side": "maç",
+       "team": "AL Fayha"
+      },
+      "h": {
+       "last": [
+        {
+         "d": "2026-12-15",
+         "ft": "1-3",
+         "ht": "1-2",
+         "opp": "Al Ahli Jeddah (D)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-12",
+         "ft": "2-1",
+         "ht": "0-0",
+         "opp": "AL Hazem FC (İ)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-03",
+         "ft": "0-1",
+         "ht": "0-0",
+         "opp": "Al-Shabab Riyadh (D)",
+         "r": "M"
+        },
+        {
+         "d": "2026-11-28",
+         "ft": "1-3",
+         "ht": "1-1",
+         "opp": "Al-Hilal Riyadh (İ)",
+         "r": "M"
+        },
+        {
+         "d": "2026-10-31",
+         "ft": "1-1",
+         "ht": "0-1",
+         "opp": "AL Taawoun FC (D)",
+         "r": "B"
+        }
+       ],
+       "side": "maç",
+       "team": "AL Ettifaq"
+      }
      },
+     "ham": {
+      "aralarinda": [
+       "03-13 dep AL Fayha FC 0-1 SL",
+       "11-22 iç AL Fayha FC 3-2 SL",
+       "03-15 iç AL Fayha FC 0-2 SL",
+       "10-26 dep AL Fayha FC 1-1 SL"
+      ],
+      "dep": [
+       "12-16 iç Al-Nassr Riyadh 2-4 SL",
+       "12-10 dep Al Diraiyah 1-1 SL",
+       "12-05 iç Al-Fateh Al-Hasa 3-1 SL",
+       "11-27 dep Al-Qadisiyah 0-2 SL",
+       "10-31 iç Al-Faisaly Harmah 4-1 SL",
+       "10-22 dep AL Hazem FC 2-2 SL",
+       "10-19 iç Al Ahli Jeddah 2-3 SL",
+       "10-15 dep Al-Khaleej Saihat 0-2 SL",
+       "10-11 iç Al-Riyadh 1-1 SL",
+       "09-12 dep Al-Shabab Riyadh 0-0 SL"
+      ],
+      "ev": [
+       "12-15 dep Al Ahli Jeddah 1-3 SL",
+       "12-12 iç AL Hazem FC 2-1 SL",
+       "12-03 dep Al-Shabab Riyadh 0-1 SL",
+       "11-28 iç Al-Hilal Riyadh 1-3 SL",
+       "10-31 dep AL Taawoun FC 1-1 SL",
+       "10-24 dep AL Khlood 3-0 SL",
+       "10-20 iç AL Ittihad 1-4 SL",
+       "10-17 dep Neom SC 1-0 SL",
+       "10-10 iç Al-Khaleej Saihat 1-1 SL",
+       "09-11 dep Al-Qadisiyah 3-3 SL"
+      ],
+      "tablo": null
+     }
+    }
+   ],
+   "name": "Günün Tek Maçı",
+   "note": "Nesine'de olmayan seçim: AL Ettifaq – AL Fayha (1,5 Üst). Bu maçta yazan oran Avrupa ortalamasıdır, kupon bu haliyle Nesine'de oynanamaz. Risk: pas (başa baş için güven %83,3 gerekir). Günün Tek Maçı (1,20) pas: başa baş %83,3, seçim güveni %77; merdiven için bugünkü en yüksek tutma ihtimali (3 basamak %46), ama oran riski karşılanmıyor ve Ettifaq haberi doğrulanmadı.",
+   "odd": "1,20",
+   "puan": {
+    "analizci": [
+     5.5,
+     "Tek seçimde güven %77 ve piyasa, model, geçmiş uyumlu; xG toplamının 2,2 olması ve doğrulanmayan hücum eksikleri puanı sınırlıyor.",
+     "ajan"
+    ],
+    "arastirmaci": [
+     4,
+     "Günün Tek Maçı Ettifaq–Fayha 1,5 Üst: Ettifaq'ın üç eksiği ve Fayha'nın üç şüpheli oyuncusu gol üretimini zayıflatabilir; BSD \"eksik yok\" ile çelişiyor, haber kısmen doğrulanmış.",
+     "ajan"
+    ],
+    "risk": [
+     4.5,
+     "Oran 1,20 için başa baş %83,3, seçim güveni %77; merdiven için bugünkü en yüksek tutma ihtimali (3 basamak %46, 15 basamak %2,0), ama oran riski yine karşılamıyor ve Ettifaq haberi doğrulanmadığı için puanı sınırlı.",
+     "ajan"
+    ],
+    "sef": [
+     5,
+     "Tek maç ve %77 ile günün en yüksek tutma ihtimali; doğrulanmayan hücum eksikleri ve 2,2'lik xG toplamı puanı düşürüyor.",
+     "ajan"
+    ],
+    "skor": [
+     5.8,
+     "Bu tür seçimlerimiz 13/20 tuttu, beklediğimiz 13,1.",
+     "hesap"
+    ],
+    "veri": [
+     6.5,
+     "Oran zaten dış piyasadan, Nesine bu seçime oran vermiyor.",
+     "hesap"
+    ]
+   },
+   "status": "won",
+   "tur": "tek"
+  },
+  {
+   "conf": 5.3,
+   "id": "d31g1",
+   "items": [
+    {
+     "alt": [
+      "İY 1,5 Üst 2,04 (%38)",
+      "Korner 10,5 Üst 1,67 (%44)"
+     ],
+     "code": 3418708,
+     "dn": false,
+     "id": "g3418708",
+     "k": "g3418708",
+     "l": "Suudi Arabistan Pro Lig",
+     "m": "AL Khlood – AL Hazem",
+     "mbs": 1,
+     "o": "2,20",
+     "p": "3,5 Üst",
+     "pf": null,
+     "pl": 33.9,
+     "pm": 36.4,
+     "pr": 35,
+     "px": null,
+     "res": "won",
+     "score": "İY 0-1, MS 1-3",
+     "src": [
+      "Nesine bülteni (31 Ara 05.23)",
+      "iddaa·lab modeli (31 Ara 05.23)",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner: BSD, bu sezonun maçları",
+      "Dış görüş: Avrupa piyasası",
+      "Kadro: otomatik kontrol edilmedi"
+     ],
+     "t": "18:10",
+     "vt": 42.1,
+     "why": [
+      "Seçim: maçta en az 4 gol olursa tutar, aksi halde yatar.",
+      "Piyasa: Nesine oranı 2,20 → pay ayıklanınca %36,4.",
+      "Performans: ortalamanın üstünde (kendi beklentimiz %38, piyasa %36; bu seçenekte olağan %34, güçlü sınırı %38).",
+      "Son maçlarda bu seçim: AL Khlood 9/20 tutardı, AL Hazem 9/20 tutardı.",
+      "iddaa·lab modeli: beklenen gol 1,67 – 1,27, bu seçim %33,9.",
+      "En olası skorlar (model): 1-1 (%11), 2-1 (%9), 1-0 (%9), 2-0 (%7).",
+      "AL Khlood son 5 maç: Al-Nassr Riyadh 0-2 (D) · Al-Fateh Al-Hasa 2-1 (D) · Al-Hilal Riyadh 2-2 (İ) · Abha 1-1 (D) · Neom SC 3-1 (D) → maç başı 1,6 attı, 1,4 yedi; 2,5 üst 3/5, KG var 4/5.",
+      "AL Hazem son 5 maç: Al-Qadisiyah 1-6 (İ) · AL Ettifaq FC 1-2 (D) · Al-Riyadh 6-2 (D) · Al-Nassr Riyadh 0-1 (İ) · Al-Khaleej Saihat 2-4 (D) → maç başı 2,0 attı, 3,0 yedi; 2,5 üst 4/5, KG var 4/5.",
+      "Gol istatistiği: AL Khlood maç başı genelde 1,6 attı / 1,4 rakip (son 5), iç sahada 1,2 attı / 2,4 rakip (son 5); AL Hazem maç başı genelde 2,0 attı / 3,0 rakip (son 5), dış sahada 2,0 attı / 2,4 rakip (son 5).",
+      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 3,1 (1,6 + 1,6) → 1,5 üst %82, 2,5 üst %60, 3,5 üst %38.",
+      "Korner istatistiği: AL Khlood maç başı genelde 5,3 kullandı / 7,5 rakip (son 5), iç sahada 4,3 kullandı / 7,7 rakip (son 5); AL Hazem maç başı genelde 3,9 kullandı / 6,5 rakip (son 5), dış sahada 3,4 kullandı / 5,5 rakip (son 5).",
+      "Korner birleşik: beklenen toplam 10,1 (5,5 + 4,6) → 7,5 üst %76, 8,5 üst %65, 9,5 üst %54, 10,5 üst %42.",
+      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %37,5.",
+      "Dış piyasa: Avrupa bahis şirketlerinin ortalama oranı 2,57, Nesine 2,20.",
+      "Dış görüş: Avrupa piyasası %35,8.",
+      "Risk: Seçimin yatma ihtimali %65.",
+      "Kadro ve sakatlık (BSD): AL Khlood: bildirilen eksik yok; AL Hazem: bildirilen eksik yok.",
+      "Güven: (%36,4 piyasa + %33,9 model) / 2 → %35.",
+      "Yorum: 3,5 Üst için seçim güveni yaklaşık %35, 2,20 oranın başa başı %45,5. Beklenen gol 3,1 (3,5 Üst %38), xG ortalamaları 1,9 ve 1,1; son 20 maçta iki takımda da 9/20 (Hazem deplasmanda 6/11), oran 2,32'den 2,20'ye indi.",
+      "Kadro: BSD'de eksik yok; Khlood'da Utkus'un olmadığı yalnızca tek kaynakta geçiyor.",
+      "Eksik veri: şut ve kaleci ortalamaları bulunamadı."
+     ],
+     "xf": null,
+     "xo": "2,57",
+     "form": {
+      "a": {
+       "last": [
+        {
+         "d": "2026-12-15",
+         "ft": "1-6",
+         "ht": "1-3",
+         "opp": "Al-Qadisiyah (İ)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-12",
+         "ft": "1-2",
+         "ht": "0-0",
+         "opp": "AL Ettifaq FC (D)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-05",
+         "ft": "6-2",
+         "ht": "3-2",
+         "opp": "Al-Riyadh (D)",
+         "r": "G"
+        },
+        {
+         "d": "2026-11-28",
+         "ft": "0-1",
+         "ht": "0-1",
+         "opp": "Al-Nassr Riyadh (İ)",
+         "r": "M"
+        },
+        {
+         "d": "2026-10-29",
+         "ft": "2-4",
+         "ht": "2-1",
+         "opp": "Al-Khaleej Saihat (D)",
+         "r": "M"
+        }
+       ],
+       "side": "maç",
+       "team": "AL Hazem"
+      },
+      "h": {
+       "last": [
+        {
+         "d": "2026-12-20",
+         "ft": "0-2",
+         "ht": "0-2",
+         "opp": "Al-Nassr Riyadh (D)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-16",
+         "ft": "2-1",
+         "ht": "0-1",
+         "opp": "Al-Fateh Al-Hasa (D)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-11",
+         "ft": "2-2",
+         "ht": "1-0",
+         "opp": "Al-Hilal Riyadh (İ)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-07",
+         "ft": "1-1",
+         "ht": "0-0",
+         "opp": "Abha (D)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-04",
+         "ft": "3-1",
+         "ht": "1-0",
+         "opp": "Neom SC (D)",
+         "r": "G"
+        }
+       ],
+       "side": "maç",
+       "team": "AL Khlood"
+      }
+     },
+     "ham": {
+      "aralarinda": [],
+      "dep": [
+       "12-15 iç Al-Qadisiyah 1-6 SL",
+       "12-12 dep AL Ettifaq FC 1-2 SL",
+       "12-05 dep Al-Riyadh 6-2 SL",
+       "11-28 iç Al-Nassr Riyadh 0-1 SL",
+       "10-29 dep Al-Khaleej Saihat 2-4 SL",
+       "10-22 iç AL Fayha FC 2-2 SL",
+       "10-19 dep Al-Hilal Riyadh 0-1 SL",
+       "10-15 iç Al-Fateh Al-Hasa 2-3 SL",
+       "10-10 iç Neom SC 1-1 SL",
+       "09-11 dep Al Ahli Jeddah 1-3 SL"
+      ],
+      "ev": [
+       "12-20 dep Al-Nassr Riyadh 0-2 SK",
+       "12-16 dep Al-Fateh Al-Hasa 2-1 SL",
+       "12-11 iç Al-Hilal Riyadh 2-2 SL",
+       "12-07 dep Abha 1-1 SL",
+       "12-04 dep Neom SC 3-1 SL",
+       "11-27 iç Al-Khaleej Saihat 2-1 SL",
+       "10-29 dep Al-Nassr Riyadh 3-5 SL",
+       "10-24 iç AL Ettifaq FC 0-3 SL",
+       "10-15 dep Al-Faisaly Harmah 2-3 SL",
+       "10-09 iç Al-Qadisiyah 0-5 SL"
+      ],
+      "tablo": null
+     }
+    },
+    {
+     "alt": [
+      "Korner 10,5 Üst 1,69 (%45)",
+      "3,5 Üst 2,09 (%35)"
+     ],
+     "code": 3418707,
+     "dn": false,
+     "id": "g3418707",
+     "k": "g3418707",
+     "l": "Suudi Arabistan Pro Lig",
+     "m": "AL Ittihad – AL Taawoun",
+     "mbs": 1,
+     "o": "1,95",
+     "p": "İY 1,5 Üst",
+     "pf": null,
+     "pl": 38.3,
+     "pm": 41.1,
+     "pr": 39,
+     "px": null,
+     "res": "lost",
+     "score": "İY 1-0",
+     "src": [
+      "Nesine bülteni (31 Ara 05.23)",
+      "iddaa·lab modeli (31 Ara 05.23)",
+      "iddaa.com takım geçmişi (son 20 maç)",
+      "Korner: BSD, bu sezonun maçları",
+      "Dış görüş: Avrupa piyasası",
+      "Kadro: otomatik kontrol edilmedi"
+     ],
+     "t": "20:00",
+     "vt": 45.4,
+     "why": [
+      "Seçim: ilk yarıda en az 2 gol olursa tutar, aksi halde yatar.",
+      "Piyasa: Nesine oranı 1,95 → pay ayıklanınca %41,1.",
+      "Performans: ortalamanın altında (kendi beklentimiz %35, piyasa %41; bu seçenekte olağan %38, güçlü sınırı %41).",
+      "Son maçlarda bu seçim: AL Ittihad 13/20 tutardı, AL Taawoun 6/20 tutardı.",
+      "iddaa·lab modeli: beklenen gol 1,79 – 1,16, bu seçim %38,3.",
+      "En olası skorlar (model): 1-1 (%11), 2-1 (%10), 1-0 (%9), 2-0 (%8).",
+      "AL Ittihad son 5 maç: Al-Shabab Riyadh 4-4 (İ) · Al-Riyadh 2-0 (D) · Al Ahli Jeddah 1-1 (İ) · Al-Wasl FC 2-4 (D) · Al-Khaleej Saihat 2-2 (D) → maç başı 2,2 attı, 2,2 yedi; 2,5 üst 3/5, KG var 4/5.",
+      "AL Taawoun son 5 maç: Al-Faisaly Harmah 2-0 (İ) · Neom SC 0-0 (D) · Al-Rayyan 3-1 (D) · Abha 2-1 (İ) · Al Ahli Jeddah 1-3 (D) → maç başı 1,6 attı, 1,0 yedi; 2,5 üst 3/5, KG var 3/5.",
+      "Gol istatistiği: AL Ittihad maç başı genelde 2,2 attı / 2,2 rakip (son 5), iç sahada 1,8 attı / 1,8 rakip (son 5); AL Taawoun maç başı genelde 1,6 attı / 1,0 rakip (son 5), dış sahada 1,4 attı / 1,2 rakip (son 5).",
+      "Gol birleşik (son 20 maç ve lig ortalaması): beklenen toplam 2,8 (1,6 + 1,2) → 1,5 üst %76, 2,5 üst %52, 3,5 üst %30.",
+      "Korner istatistiği: AL Ittihad maç başı genelde 6,5 kullandı / 3,9 rakip (son 5), iç sahada 6,3 kullandı / 4,7 rakip (son 5); AL Taawoun maç başı genelde 4,0 kullandı / 5,8 rakip (son 5), dış sahada 4,9 kullandı / 4,9 rakip (son 5).",
+      "Korner birleşik: beklenen toplam 10,5 (5,6 + 4,9) → 7,5 üst %80, 8,5 üst %70, 9,5 üst %59, 10,5 üst %47.",
+      "Aralarındaki son 4 maç istatistiği: AL Taawoun 0-2 AL Ittihad · AL Ittihad 1-0 AL Taawoun · AL Taawoun 1-2 AL Ittihad · AL Ittihad 2-1 AL Taawoun; 2,5 üst 2/4.",
+      "xG istatistiği (son 5): AL Ittihad 0,66 üretti / 1,35 verdi.",
+      "Geçmiş maç istatistiği: iki takımın birleşik gol beklentisine göre bu seçim %35,4.",
+      "Dış görüş: Avrupa piyasası %42,8.",
+      "Risk: Seçimin yatma ihtimali %61.",
+      "Kadro ve sakatlık (BSD): AL Ittihad: Hamed Al-Ghamdi (sakat); AL Taawoun: Bassam Al-Hurayji (cezalı).",
+      "Güven: (%41,1 piyasa + %38,3 model) / 2 → %39.",
+      "Yorum: İY 1,5 Üst için güven yaklaşık %39, 1,95 oranın başa başı %51,3. Beklenen gol 2,8 ve xG 2,0 ile 1,0; seçim Ittihad'ın son 20 maçında 13, Taawoun'unkinde yalnızca 6 kez tuttu, yani yükü ev sahibi taşıyor.",
+      "Kadro: Al-Ghamdi (sakat) ve Al-Hurayji (cezalı) yok; Taawoun için iki ek eksik haberi doğrulanmadı.",
+      "Eksik veri: şut ve isabetli şut ortalamaları bulunamadı."
+     ],
+     "xf": "2,34",
+     "xo": "2,18",
+     "form": {
+      "a": {
+       "last": [
+        {
+         "d": "2026-12-18",
+         "ft": "2-0",
+         "ht": "1-0",
+         "opp": "Al-Faisaly Harmah (İ)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-12",
+         "ft": "0-0",
+         "ht": "0-0",
+         "opp": "Neom SC (D)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-09",
+         "ft": "3-1",
+         "ht": "2-0",
+         "opp": "Al-Rayyan (D)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-03",
+         "ft": "2-1",
+         "ht": "1-0",
+         "opp": "Abha (İ)",
+         "r": "G"
+        },
+        {
+         "d": "2026-11-28",
+         "ft": "1-3",
+         "ht": "1-1",
+         "opp": "Al Ahli Jeddah (D)",
+         "r": "M"
+        }
+       ],
+       "side": "maç",
+       "team": "AL Taawoun"
+      },
+      "h": {
+       "last": [
+        {
+         "d": "2026-12-21",
+         "ft": "4-4",
+         "ht": "2-3",
+         "opp": "Al-Shabab Riyadh (İ)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-17",
+         "ft": "2-0",
+         "ht": "2-0",
+         "opp": "Al-Riyadh (D)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-11",
+         "ft": "1-1",
+         "ht": "0-1",
+         "opp": "Al Ahli Jeddah (İ)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-07",
+         "ft": "2-4",
+         "ht": "0-2",
+         "opp": "Al-Wasl FC (D)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-04",
+         "ft": "2-2",
+         "ht": "1-1",
+         "opp": "Al-Khaleej Saihat (D)",
+         "r": "B"
+        }
+       ],
+       "side": "maç",
+       "team": "AL Ittihad"
+      }
+     },
+     "ham": {
+      "aralarinda": [
+       "04-29 dep AL Taawoun FC 2-0 SL",
+       "01-03 iç AL Taawoun FC 1-0 SL",
+       "02-06 dep AL Taawoun FC 2-1 SL",
+       "08-29 iç AL Taawoun FC 2-1 SL"
+      ],
+      "dep": [
+       "12-18 iç Al-Faisaly Harmah 2-0 SL",
+       "12-12 dep Neom SC 0-0 SL",
+       "12-09 dep Al-Rayyan 3-1 AK",
+       "12-03 iç Abha 2-1 SL",
+       "11-28 dep Al Ahli Jeddah 1-3 SL",
+       "11-25 iç Al Nahda 0-0 AK",
+       "11-04 iç AL Faisaly 3-1 AK",
+       "10-31 iç AL Ettifaq FC 1-1 SL",
+       "10-28 dep AL Faisaly 2-0 AK",
+       "10-24 dep Al-Riyadh 1-2 SL"
+      ],
+      "ev": [
+       "12-21 iç Al-Shabab Riyadh 4-4 SL",
+       "12-17 dep Al-Riyadh 2-0 SL",
+       "12-11 iç Al Ahli Jeddah 1-1 SL",
+       "12-07 dep Al-Wasl FC 2-4 AŞL",
+       "12-04 dep Al-Khaleej Saihat 2-2 SL",
+       "11-27 iç Neom SC 1-0 SL",
+       "11-23 iç FC Pakhtakor Tashkent 2-0 AŞL",
+       "11-02 iç AL Ain FC 1-4 AŞL",
+       "10-30 dep Abha 1-1 SL",
+       "10-26 dep FK Neftchi Fargona 2-1 AŞL"
+      ],
+      "tablo": null
+     }
+    },
+    {
+     "alt": [
+      "3,5 Üst 2,18 (%34)",
+      "İY 1,5 Üst 2,03 (%38)",
+      "İY Korner 4,5 Üst 1,59 (%48)"
+     ],
+     "code": 3418709,
+     "dn": false,
      "id": "g3418709",
      "k": "g3418709",
      "l": "Suudi Arabistan Pro Lig",
@@ -1508,7 +1391,124 @@
       "Uyarı: bu seçim için korner geçmişi yok. Seçim, üç farklı pazar ve en az 8 toplam oran şartı birlikte sağlansın diye korundu."
      ],
      "xf": null,
-     "xo": "2,18"
+     "xo": "2,18",
+     "form": {
+      "a": {
+       "last": [
+        {
+         "d": "2026-12-16",
+         "ft": "2-4",
+         "ht": "1-2",
+         "opp": "Al-Nassr Riyadh (İ)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-10",
+         "ft": "1-1",
+         "ht": "1-1",
+         "opp": "Al Diraiyah (D)",
+         "r": "B"
+        },
+        {
+         "d": "2026-12-05",
+         "ft": "3-1",
+         "ht": "0-1",
+         "opp": "Al-Fateh Al-Hasa (İ)",
+         "r": "G"
+        },
+        {
+         "d": "2026-11-27",
+         "ft": "0-2",
+         "ht": "0-0",
+         "opp": "Al-Qadisiyah (D)",
+         "r": "M"
+        },
+        {
+         "d": "2026-10-31",
+         "ft": "4-1",
+         "ht": "1-1",
+         "opp": "Al-Faisaly Harmah (İ)",
+         "r": "G"
+        }
+       ],
+       "side": "maç",
+       "team": "AL Fayha"
+      },
+      "h": {
+       "last": [
+        {
+         "d": "2026-12-15",
+         "ft": "1-3",
+         "ht": "1-2",
+         "opp": "Al Ahli Jeddah (D)",
+         "r": "M"
+        },
+        {
+         "d": "2026-12-12",
+         "ft": "2-1",
+         "ht": "0-0",
+         "opp": "AL Hazem FC (İ)",
+         "r": "G"
+        },
+        {
+         "d": "2026-12-03",
+         "ft": "0-1",
+         "ht": "0-0",
+         "opp": "Al-Shabab Riyadh (D)",
+         "r": "M"
+        },
+        {
+         "d": "2026-11-28",
+         "ft": "1-3",
+         "ht": "1-1",
+         "opp": "Al-Hilal Riyadh (İ)",
+         "r": "M"
+        },
+        {
+         "d": "2026-10-31",
+         "ft": "1-1",
+         "ht": "0-1",
+         "opp": "AL Taawoun FC (D)",
+         "r": "B"
+        }
+       ],
+       "side": "maç",
+       "team": "AL Ettifaq"
+      }
+     },
+     "ham": {
+      "aralarinda": [
+       "03-13 dep AL Fayha FC 0-1 SL",
+       "11-22 iç AL Fayha FC 3-2 SL",
+       "03-15 iç AL Fayha FC 0-2 SL",
+       "10-26 dep AL Fayha FC 1-1 SL"
+      ],
+      "dep": [
+       "12-16 iç Al-Nassr Riyadh 2-4 SL",
+       "12-10 dep Al Diraiyah 1-1 SL",
+       "12-05 iç Al-Fateh Al-Hasa 3-1 SL",
+       "11-27 dep Al-Qadisiyah 0-2 SL",
+       "10-31 iç Al-Faisaly Harmah 4-1 SL",
+       "10-22 dep AL Hazem FC 2-2 SL",
+       "10-19 iç Al Ahli Jeddah 2-3 SL",
+       "10-15 dep Al-Khaleej Saihat 0-2 SL",
+       "10-11 iç Al-Riyadh 1-1 SL",
+       "09-12 dep Al-Shabab Riyadh 0-0 SL"
+      ],
+      "ev": [
+       "12-15 dep Al Ahli Jeddah 1-3 SL",
+       "12-12 iç AL Hazem FC 2-1 SL",
+       "12-03 dep Al-Shabab Riyadh 0-1 SL",
+       "11-28 iç Al-Hilal Riyadh 1-3 SL",
+       "10-31 dep AL Taawoun FC 1-1 SL",
+       "10-24 dep AL Khlood 3-0 SL",
+       "10-20 iç AL Ittihad 1-4 SL",
+       "10-17 dep Neom SC 1-0 SL",
+       "10-10 iç Al-Khaleej Saihat 1-1 SL",
+       "09-11 dep Al-Qadisiyah 3-3 SL"
+      ],
+      "tablo": null
+     }
     }
    ],
    "name": "Genel Kupon",
