@@ -8,67 +8,65 @@ En güvenilir kupon %79,0; art arda 5 basamak ≈ %30,8.
 3423253 | 18:00 Liverpool – Coventry | İngiltere Premier Lig | 1,5 Üst 1,07 | piyasa 87.2 model 85.1 geçmiş 80.5 · Avrupa piyasası 87.2 → %85 (başa baş %93,5) | alt: - | ⚠ Nesine'de yok, dış oran
   birleşik: gol 3,0 (1,5Ü %81, 2,5Ü %58, 3,5Ü %36) | korner 10,0 (7,5Ü %75, 8,5Ü %65, 9,5Ü %53, 10,5Ü %42) | sari 3,5 (3,5Ü %47, 4,5Ü %28)
   eksik (BSD): Liverpool: Bradley Barcola (sakat), Conor Bradley (sakat), Hugo Ekitiké (sakat), Virgil van Dijk (sakat), Wataru Endo (sakat); Coventry: Frank Onyeka (cezalı), Haji Wright (sakat)
-  oran hareketi: Korner 12,5 Üst 2,67→2,50, Korner 11,5 Üst 2,07→1,95, Ev Korner 7,5 Üst 1,84→1,76, Korner 10,5 Üst 1,64→1,57
+  oran hareketi: Korner 12,5 Üst 2,67→2,50, Korner 11,5 Üst 2,07→1,95, Korner 10,5 Üst 1,64→1,56, Dep 1,5 Üst 3,76→3,94
 3423142 | 19:30 AL Qadisiyah – AL Khaleej Saihat | Suudi Arabistan Pro Lig | 1,5 Üst 1,06 | piyasa 86.6 model 87.4 geçmiş 79.8 · Avrupa piyasası 86.6 → %85 (başa baş %94,3) | alt: - | ⚠ Nesine'de yok, dış oran
   birleşik: gol 3,0 (1,5Ü %80, 2,5Ü %57, 3,5Ü %35)
   eksik (BSD): AL Qadisiyah: bildirilen eksik yok; AL Khaleej Saihat: Majed Omar Kanabah (cezalı)
-  oran hareketi: MS 2 6,65→5,90, Dep 1,5 Üst 2,84→2,62, ÇŞ X-2 2,61→2,43, MS X 5,19→4,90
 
 ## 1,5 Üst Kuponu 2 · oran 1,17 · güven %70.5 · risk: pas (başa baş için güven %85,5 gerekir)
 3425766 | 23:00 Espanyol – Barcelona | İspanya La Liga | 1,5 Üst 1,06 | piyasa 88.8 model 84.5 geçmiş 80.1 · Football Analytics 84.4 · Avrupa piyasası 88.8 → %85 (başa baş %94,3) | alt: - | ⚠ Nesine'de yok, dış oran
   birleşik: gol 3,0 (1,5Ü %80, 2,5Ü %58, 3,5Ü %35) | korner 9,8 (7,5Ü %74, 8,5Ü %63, 9,5Ü %51, 10,5Ü %40)
   eksik (BSD): Espanyol: Álex Calatrava (sakat), Edu Expósito (sakat), Gabriel Moscardo (sakat); Barcelona: Andreas Christensen (sakat), Frenkie de Jong (sakat), Gerard Martín (cezalı), Hamza Abdelkarim (sakat), Lamine Yamal (sakat), Roony Bardghji (sakat)
-  oran hareketi: Ev 1,5 Üst 4,00→3,37, Ev 0,5 Üst 1,52→1,38, KG Var 1,59→1,45, Dep Korner 6,5 Üst 1,63→1,56
+  oran hareketi: Ev 1,5 Üst 4,00→3,40, Ev 0,5 Üst 1,52→1,39, KG Var 1,59→1,46, 4,5 Üst 2,30→2,20
 3423255 | 18:00 Arsenal – Ipswich Town | İngiltere Premier Lig | 1,5 Üst 1,10 | piyasa 84.4 model 82.6 geçmiş 79.9 · Football Analytics 85.1 · Avrupa piyasası 84.4 → %83 (başa baş %90,9) | alt: - | ⚠ Nesine'de yok, dış oran
   birleşik: gol 3,0 (1,5Ü %80, 2,5Ü %57, 3,5Ü %35) | korner 9,2 (7,5Ü %67, 8,5Ü %55, 9,5Ü %43, 10,5Ü %32) | sari 4,0 (3,5Ü %58, 4,5Ü %38)
   eksik (BSD): Arsenal: bildirilen eksik yok; Ipswich Town: bildirilen eksik yok
-  oran hareketi: KG Yok 1,47→1,41, Dep 0,5 Üst 1,82→1,90, KG Var 1,93→2,02
+  oran hareketi: 2,5 Alt 2,48→2,20, Ev 1,5 Alt 3,56→3,24, İY 0,5 Alt 3,93→3,58, KG Yok 1,47→1,35
 
 ## Korner Kuponu 1 · oran 1,12 · güven %69.7 · risk: pas (başa baş için güven %89,3 gerekir)
 r3423253 | 18:00 Liverpool – Coventry | İngiltere Premier Lig | Korner 15,5 Alt 1,06 | piyasa 87.6 model - geçmiş 93.5 bizim veri 92.1 · Avrupa piyasası 87.6 → %86 (başa baş %94,3) | alt: Korner 14,5 Alt 1,09 (Nesine yok) (%81); Korner 7,5 Üst 1,13 (Nesine yok) (%79); Korner 13,5 Alt 1,18 (Nesine yok) (%75) | ⚠ Nesine'de yok, dış oran
   birleşik: gol 3,0 (1,5Ü %81, 2,5Ü %58, 3,5Ü %36) | korner 10,0 (7,5Ü %75, 8,5Ü %65, 9,5Ü %53, 10,5Ü %42) | sari 3,5 (3,5Ü %47, 4,5Ü %28)
   eksik (BSD): Liverpool: Bradley Barcola (sakat), Conor Bradley (sakat), Hugo Ekitiké (sakat), Virgil van Dijk (sakat), Wataru Endo (sakat); Coventry: Frank Onyeka (cezalı), Haji Wright (sakat)
-  oran hareketi: Korner 12,5 Üst 2,67→2,50, Korner 11,5 Üst 2,07→1,95, Ev Korner 7,5 Üst 1,84→1,76, Korner 10,5 Üst 1,64→1,57
+  oran hareketi: Korner 12,5 Üst 2,67→2,50, Korner 11,5 Üst 2,07→1,95, Korner 10,5 Üst 1,64→1,56, Dep 1,5 Üst 3,76→3,94
 3423154 | 18:00 Motherwell – St. Johnstone | İskoçya Premiership | Korner 6,5 Üst 1,06 | piyasa 82.8 model - geçmiş 90.4 bizim veri 89.1 · Avrupa piyasası 82.8 → %81 (başa baş %94,3) | alt: Korner 14,5 Alt 1,08 (Nesine yok) (%80); Korner 7,5 Üst 1,14 (Nesine yok) (%77); Korner 13,5 Alt 1,15 (Nesine yok) (%77) | ⚠ Nesine'de yok, dış oran
   birleşik: gol 3,0 (1,5Ü %80, 2,5Ü %58, 3,5Ü %35) | korner 11,1 (7,5Ü %84, 8,5Ü %75, 9,5Ü %65, 10,5Ü %53) | sari 3,1 (3,5Ü %39, 4,5Ü %21)
   eksik (BSD): Motherwell: Dylan Williams (sakat), Ibrahim Said (sakat), Joe Hodge (sakat), Lukas Fadinger (cezalı), Stephen O'Donnell (sakat); St. Johnstone: Morgan Boyes (sakat), Unax Álvarez (sakat)
-  oran hareketi: 1,5 Alt 3,48→3,29, Ev 1,5 Üst 1,70→1,77, 3,5 Üst 2,64→2,80
+  oran hareketi: 1,5 Alt 3,48→3,21, 2,5 Alt 1,76→1,66, İY 0,5 Alt 2,77→2,62, Ev 1,5 Alt 1,64→1,56
 
 ## Korner Kuponu 2 · oran 1,19 · güven %65.6 · risk: pas (başa baş için güven %84,0 gerekir)
 3423252 | 15:30 Brighton – Man. Utd | İngiltere Premier Lig | Korner 6,5 Üst 1,09 | piyasa 82.7 model - geçmiş 84.0 bizim veri 88.7 · Avrupa piyasası 82.7 → %81 (başa baş %91,7) | alt: Korner 13,5 Alt 1,09 (Nesine yok) (%82); Korner 12,5 Alt 1,17 (Nesine yok) (%75); Korner 7,5 Üst 1,11 (%71) | ⚠ Nesine'de yok, dış oran
   birleşik: gol 2,9 (1,5Ü %79, 2,5Ü %56, 3,5Ü %34) | korner 9,9 (7,5Ü %75, 8,5Ü %64, 9,5Ü %52, 10,5Ü %41) | sari 4,7 (3,5Ü %68, 4,5Ü %50)
   eksik (BSD): Brighton: Malick Yalcouyé (sakat), Stefanos Tzimas (sakat); Man. Utd: Andrey Santos (cezalı), Benjamin Šeško (sakat), Carlos Baleba (sakat), Manuel Ugarte (sakat), Mason Mount (sakat), Matheus Cunha (sakat), Matthijs de Ligt (sakat)
-  oran hareketi: MS 1 1,61→1,53, Ev 1,5 Üst 1,44→1,38, ÇŞ X-2 1,70→1,78, Ev 1,5 Alt 1,97→2,08
 r3423255 | 18:00 Arsenal – Ipswich Town | İngiltere Premier Lig | Korner 13,5 Alt 1,09 | piyasa 82.5 model - geçmiş 89.8 bizim veri 88.4 · Avrupa piyasası 82.5 → %81 (başa baş %91,7) | alt: Korner 12,5 Alt 1,19 (Nesine yok) (%75); Korner 6,5 Üst 1,10 (Nesine yok) (%80); Korner 7,5 Üst 1,11 (%71) | ⚠ Nesine'de yok, dış oran
   birleşik: gol 3,0 (1,5Ü %80, 2,5Ü %57, 3,5Ü %35) | korner 9,2 (7,5Ü %67, 8,5Ü %55, 9,5Ü %43, 10,5Ü %32) | sari 4,0 (3,5Ü %58, 4,5Ü %38)
   eksik (BSD): Arsenal: bildirilen eksik yok; Ipswich Town: bildirilen eksik yok
-  oran hareketi: KG Yok 1,47→1,41, Dep 0,5 Üst 1,82→1,90, KG Var 1,93→2,02
+  oran hareketi: 2,5 Alt 2,48→2,20, Ev 1,5 Alt 3,56→3,24, İY 0,5 Alt 3,93→3,58, KG Yok 1,47→1,35
 
 ## Maç Sonucu Kuponu 1 · oran 1,20 · güven %74.0 · risk: pas (başa baş için güven %83,3 gerekir)
 s3423255 | 18:00 Arsenal – Ipswich Town | İngiltere Premier Lig | ÇŞ 1-2 1,08 | piyasa 88.7 model 85.7 geçmiş 84.9 · Football Analytics 87.2 · Avrupa piyasası 88.7 → %87 (başa baş %92,6) | alt: MS 1 1,15 (Nesine yok) (%80) | ⚠ Nesine'de yok, dış oran
   birleşik: gol 3,0 (1,5Ü %80, 2,5Ü %57, 3,5Ü %35) | korner 9,2 (7,5Ü %67, 8,5Ü %55, 9,5Ü %43, 10,5Ü %32) | sari 4,0 (3,5Ü %58, 4,5Ü %38)
   eksik (BSD): Arsenal: bildirilen eksik yok; Ipswich Town: bildirilen eksik yok
-  oran hareketi: KG Yok 1,47→1,41, Dep 0,5 Üst 1,82→1,90, KG Var 1,93→2,02
+  oran hareketi: 2,5 Alt 2,48→2,20, Ev 1,5 Alt 3,56→3,24, İY 0,5 Alt 3,93→3,58, KG Yok 1,47→1,35
 3423270 | 23:00 Toulouse – Angers | Fransa Ligue 1 | ÇŞ 1-X 1,11 | piyasa 84.9 model 85.9 geçmiş 86.7 · Football Analytics 82.4 · Avrupa piyasası 84.9 → %85 (başa baş %90,1) | alt: - | ⚠ Nesine'de yok, dış oran
   birleşik: gol 2,9 (1,5Ü %78, 2,5Ü %55, 3,5Ü %33) | korner 10,0 (7,5Ü %76, 8,5Ü %65, 9,5Ü %54, 10,5Ü %42)
   eksik (BSD): Toulouse: Rasmus Nicolaisen (sakat); Angers: Bané Diatta (sakat)
-  oran hareketi: 2,5 Alt 2,03→1,93, İY 0,5 Alt 3,23→3,10, 2,5 Üst 1,41→1,47, Dep 1,5 Üst 3,34→3,54
+  oran hareketi: 3,5 Üst 2,22→2,31
 
 ## Maç Sonucu Kuponu 2 · oran 1,29 · güven %66.4 · risk: pas (başa baş için güven %77,5 gerekir)
 3423121 | 20:00 AS Roma – Frosinone | İtalya Serie A | ÇŞ 1-X 1,14 | piyasa 83.2 model 83.3 geçmiş 85.9 · Football Analytics 82.1 · Avrupa piyasası 83.2 → %83 (başa baş %87,7) | alt: ÇŞ 1-2 1,14 (Nesine yok) (%82) | ⚠ Nesine'de yok, dış oran
   birleşik: gol 3,0 (1,5Ü %80, 2,5Ü %58, 3,5Ü %36) | korner 11,0 (7,5Ü %83, 8,5Ü %75, 9,5Ü %64, 10,5Ü %53)
   eksik (BSD): AS Roma: Gianluca Mancini (sakat), Lorenzo Pellegrini (sakat), Nahuel Molina (sakat), Wesley (sakat); Frosinone: Anthony Oyono (sakat), Omar Fayed (sakat)
-  oran hareketi: 4,5 Üst 1,97→1,78, Korner 9,5 Alt 2,47→2,31, 3,5 Üst 1,36→1,28, Korner 10,5 Alt 1,90→1,79
+  oran hareketi: 4,5 Üst 1,97→1,79, Korner 9,5 Alt 2,47→2,31, 3,5 Üst 1,36→1,28, Korner 10,5 Alt 1,90→1,79
 3423271 | 23:00 Lorient – Auxerre | Fransa Ligue 1 | ÇŞ 1-X 1,13 | piyasa 83.7 model 78.4 geçmiş 80.9 · Football Analytics 75.4 · Avrupa piyasası 83.7 → %80 (başa baş %88,5) | alt: ÇŞ 1-2 1,10 (%74) | ⚠ Nesine'de yok, dış oran
   birleşik: gol 2,9 (1,5Ü %78, 2,5Ü %55, 3,5Ü %32) | korner 10,0 (7,5Ü %75, 8,5Ü %64, 9,5Ü %53, 10,5Ü %41)
   eksik (BSD): Lorient: Bandiougou Fadiga (sakat), Ibrahima Baldé (sakat), Mohamed Bamba (sakat); Auxerre: Assane Dioussé (sakat), Danny Namaso (sakat), Lamine Sy (sakat), Romain Faivre (sakat), Sekou Fofana (sakat)
-  oran hareketi: 1,5 Alt 2,94→2,81, Dep 0,5 Alt 1,96→1,88, KG Var 1,75→1,82, MS 2 4,46→4,64
+  oran hareketi: Dep 0,5 Alt 1,96→1,84, 1,5 Alt 2,94→2,80, KG Yok 1,59→1,52, Dep 0,5 Üst 1,45→1,52
 
 ## Günün Tek Maçı · oran 1,12 · güven %79 · risk: pas (başa baş için güven %89,3 gerekir)
 3423256 | 18:00 Brentford – Crystal Palace | İngiltere Premier Lig | Korner 13,5 Alt 1,12 | piyasa 80.5 model - geçmiş 86.0 bizim veri 89.5 · Avrupa piyasası 80.5 → %79 (başa baş %89,3) | alt: Korner 6,5 Üst 1,07 (Nesine yok) (%83); Korner 7,5 Üst 1,17 (Nesine yok) (%76); Korner 12,5 Alt 1,11 (%72) | ⚠ Nesine'de yok, dış oran
   birleşik: gol 3,0 (1,5Ü %81, 2,5Ü %59, 3,5Ü %36) | korner 9,8 (7,5Ü %73, 8,5Ü %62, 9,5Ü %50, 10,5Ü %39) | sari 3,6 (3,5Ü %48, 4,5Ü %29)
   eksik (BSD): Brentford: Jannik Schuster (sakat), Kaye Furo (sakat); Crystal Palace: Chadi Riad (sakat), Cheick Doucouré (sakat), Daichi Kamada (cezalı), Honest Ahanor (sakat), Quinten Timber (sakat)
-  oran hareketi: Dep 0,5 Alt 2,44→2,12, KG Yok 1,99→1,79, 2,5 Alt 2,13→1,98, Dep 1,5 Alt 1,19→1,11
+  oran hareketi: Dep 0,5 Alt 2,44→2,20, KG Yok 1,99→1,84, 2,5 Alt 2,13→1,97, İY 0,5 Alt 3,33→3,15
 
 ## Genel Kupon · oran 8,08 · güven %6.0 · risk: pas (başa baş için güven %12,4 gerekir)
 g3423152 | 15:30 Dundee – Dundee Utd | İskoçya Premiership | 3,5 Üst 2,37 | piyasa 35.2 model 36.4 geçmiş 36.4 · Avrupa piyasası 35.2 → %35 (başa baş %42,2) | alt: İY 1,5 Üst 2,18 (%39)
@@ -78,11 +76,11 @@ g3423152 | 15:30 Dundee – Dundee Utd | İskoçya Premiership | 3,5 Üst 2,37 |
 g3423270 | 23:00 Toulouse – Angers | Fransa Ligue 1 | İY 1,5 Üst 2,08 | piyasa 40.1 model 35.2 geçmiş 37.2 · Football Analytics 36.3 · Avrupa piyasası 39.7 → %37 (başa baş %48,1) | alt: 3,5 Üst 2,28 (%33); KG Var 1,58 (%50); Korner 10,5 Üst 2,01 (%39); İY Korner 4,5 Üst 1,66 (%47); Korner 9,5 Üst 1,59 (%49)
   birleşik: gol 2,9 (1,5Ü %78, 2,5Ü %55, 3,5Ü %33) | korner 10,0 (7,5Ü %76, 8,5Ü %65, 9,5Ü %54, 10,5Ü %42)
   eksik (BSD): Toulouse: Rasmus Nicolaisen (sakat); Angers: Bané Diatta (sakat)
-  oran hareketi: 2,5 Alt 2,03→1,93, İY 0,5 Alt 3,23→3,10, 2,5 Üst 1,41→1,47, Dep 1,5 Üst 3,34→3,54
+  oran hareketi: 3,5 Üst 2,22→2,31
 g3425768 | 16:00 Vallecano – Atl Madrid | İspanya La Liga | Korner 10,5 Üst 1,64 | piyasa 49.2 model - geçmiş 45.4 → %46 (başa baş %61,0) | alt: İY 1,5 Üst 2,20 (%37); 3,5 Üst 2,45 (%33)
   birleşik: gol 2,9 (1,5Ü %78, 2,5Ü %55, 3,5Ü %32) | korner 10,3 (7,5Ü %78, 8,5Ü %68, 9,5Ü %57, 10,5Ü %45)
   eksik (BSD): Vallecano: Alemão (sakat), Augusto Batalla (sakat), Luiz Felipe (sakat); Atl Madrid: Ademola Lookman (sakat), Alex Baena (sakat), Morten Hjulmand (sakat)
-  oran hareketi: Ev Korner 4,5 Üst 1,67→1,57, Dep Korner 5,5 Alt 1,72→1,62, Dep Korner 5,5 Üst 1,53→1,61, Ev Korner 4,5 Alt 1,57→1,67
+  oran hareketi: Ev Korner 4,5 Üst 1,67→1,57, Dep Korner 5,5 Alt 1,72→1,62, Ev 1,5 Üst 2,96→3,11, Dep Korner 5,5 Üst 1,53→1,61
 
 ## Yedek: 1,5 Üst (yalnızca bu türün kuponuna ve Günün Tek Maçı kuponuna girer)
 3423153 | 18:00 Hearts – Kilmarnock | İskoçya Premiership | 1,5 Üst 1,08 | piyasa 86.3 model 82.3 geçmiş 80.5 · Avrupa piyasası 86.3 → %83 (başa baş %92,6) | alt: - | ⚠ Nesine'de yok, dış oran
@@ -92,25 +90,24 @@ g3425768 | 16:00 Vallecano – Atl Madrid | İspanya La Liga | Korner 10,5 Üst 
 u3423252 | 15:30 Brighton – Man. Utd | İngiltere Premier Lig | 1,5 Üst 1,14 | piyasa 81.9 model 81.5 geçmiş 79.0 · Avrupa piyasası 81.9 → %81 (başa baş %87,7) | alt: - | ⚠ Nesine'de yok, dış oran
   birleşik: gol 2,9 (1,5Ü %79, 2,5Ü %56, 3,5Ü %34) | korner 9,9 (7,5Ü %75, 8,5Ü %64, 9,5Ü %52, 10,5Ü %41) | sari 4,7 (3,5Ü %68, 4,5Ü %50)
   eksik (BSD): Brighton: Malick Yalcouyé (sakat), Stefanos Tzimas (sakat); Man. Utd: Andrey Santos (cezalı), Benjamin Šeško (sakat), Carlos Baleba (sakat), Manuel Ugarte (sakat), Mason Mount (sakat), Matheus Cunha (sakat), Matthijs de Ligt (sakat)
-  oran hareketi: MS 1 1,61→1,53, Ev 1,5 Üst 1,44→1,38, ÇŞ X-2 1,70→1,78, Ev 1,5 Alt 1,97→2,08
 u3423256 | 18:00 Brentford – Crystal Palace | İngiltere Premier Lig | 1,5 Üst 1,16 | piyasa 80.0 model 80.4 geçmiş 80.7 · Football Analytics 84.0 · Avrupa piyasası 80.0 → %80 (başa baş %86,2) | alt: - | ⚠ Nesine'de yok, dış oran
   birleşik: gol 3,0 (1,5Ü %81, 2,5Ü %59, 3,5Ü %36) | korner 9,8 (7,5Ü %73, 8,5Ü %62, 9,5Ü %50, 10,5Ü %39) | sari 3,6 (3,5Ü %48, 4,5Ü %29)
   eksik (BSD): Brentford: Jannik Schuster (sakat), Kaye Furo (sakat); Crystal Palace: Chadi Riad (sakat), Cheick Doucouré (sakat), Daichi Kamada (cezalı), Honest Ahanor (sakat), Quinten Timber (sakat)
-  oran hareketi: Dep 0,5 Alt 2,44→2,12, KG Yok 1,99→1,79, 2,5 Alt 2,13→1,98, Dep 1,5 Alt 1,19→1,11
+  oran hareketi: Dep 0,5 Alt 2,44→2,20, KG Yok 1,99→1,84, 2,5 Alt 2,13→1,97, İY 0,5 Alt 3,33→3,15
 3423267 | 23:00 Monaco – Nice | Fransa Ligue 1 | 1,5 Üst 1,19 | piyasa 78.4 model 80.3 geçmiş 77.9 · Football Analytics 83.5 · Avrupa piyasası 78.4 → %79 (başa baş %84,0) | alt: - | ⚠ Nesine'de yok, dış oran
   birleşik: gol 2,9 (1,5Ü %78, 2,5Ü %54, 3,5Ü %32) | korner 9,3 (7,5Ü %68, 8,5Ü %56, 9,5Ü %44, 10,5Ü %33)
   eksik (BSD): Monaco: Paris Brunner (sakat), Vanderson (sakat); Nice: Antoine Mendy (sakat), Laurent Abergel (sakat), Moise Bombito (sakat)
-  oran hareketi: Dep 0,5 Alt 2,88→2,57, 2,5 Alt 2,00→1,80, KG Yok 2,09→1,90, İY 0,5 Alt 3,10→2,84
+  oran hareketi: 2,5 Alt 2,00→1,79, İY 0,5 Alt 3,10→2,83, Dep 0,5 Alt 2,88→2,63, KG Yok 2,09→1,91
 
 ## Yedek: Korner (yalnızca bu türün kuponuna ve Günün Tek Maçı kuponuna girer)
 3423250 | 18:00 Sunderland – Hull City | İngiltere Premier Lig | Korner 13,5 Alt 1,07 | piyasa 84.5 model - geçmiş 86.6 bizim veri 85.5 · Avrupa piyasası 84.5 → %83 (başa baş %93,5) | alt: Korner 6,5 Üst 1,11 (Nesine yok) (%80); Korner 12,5 Alt 1,15 (Nesine yok) (%77); Korner 7,5 Üst 1,13 (%70) | ⚠ Nesine'de yok, dış oran
   birleşik: gol 2,6 (1,5Ü %73, 2,5Ü %48, 3,5Ü %27) | korner 9,7 (7,5Ü %73, 8,5Ü %61, 9,5Ü %50, 10,5Ü %38) | sari 4,8 (3,5Ü %70, 4,5Ü %51)
   eksik (BSD): Sunderland: Alan Browne (sakat), Brian Brobbey (sakat), Granit Xhaka (sakat), Romaine Mundle (sakat), Thomas Meunier (sakat); Hull City: Eliot Matazo (sakat), Elliot Stroud (sakat), Oliver McBurnie (sakat), Tim Iroegbunam (sakat)
-  oran hareketi: 1,5 Alt 2,61→2,21, Dep 0,5 Alt 2,12→1,84, KG Yok 1,58→1,41, 2,5 Alt 1,44→1,29
+  oran hareketi: 1,5 Alt 2,61→2,33, Dep 0,5 Alt 2,12→1,93, KG Yok 1,58→1,47, 2,5 Alt 1,44→1,34
 3423254 | 20:30 Bournemouth – Aston Villa | İngiltere Premier Lig | Korner 6,5 Üst 1,09 | piyasa 83.2 model - geçmiş 82.2 bizim veri 85.3 · Avrupa piyasası 83.2 → %82 (başa baş %91,7) | alt: Korner 13,5 Alt 1,09 (Nesine yok) (%81); Korner 12,5 Alt 1,18 (Nesine yok) (%75); Korner 7,5 Üst 1,08 (%73) | ⚠ Nesine'de yok, dış oran
   birleşik: gol 2,9 (1,5Ü %79, 2,5Ü %55, 3,5Ü %33) | korner 9,7 (7,5Ü %72, 8,5Ü %61, 9,5Ü %49, 10,5Ü %38) | sari 4,3 (3,5Ü %62, 4,5Ü %43)
   eksik (BSD): Bournemouth: Alex Tóth (sakat), Juanlu Sánchez (sakat), Ryan Christie (cezalı); Aston Villa: Amadou Onana (sakat), Leon Goretzka (sakat), Tyrone Mings (cezalı)
-  oran hareketi: 4,5 Üst 3,92→3,60, 3,5 Üst 2,16→2,03, Ev 1,5 Üst 1,70→1,60, 3,5 Alt 1,35→1,41
+  oran hareketi: MS 1 2,03→1,85, Ev 1,5 Üst 1,70→1,58, 4,5 Üst 3,92→3,71, Dep 0,5 Alt 3,48→3,31
 3423151 | 18:00 Falkirk – Hibernian | İskoçya Premiership | Korner 7,5 Üst 1,12 | piyasa 79.4 model - geçmiş 83.5 bizim veri 87.9 · Avrupa piyasası 79.4 → %78 (başa baş %89,3) | alt: Korner 14,5 Alt 1,09 (Nesine yok) (%79); Korner 13,5 Alt 1,16 (Nesine yok) (%76) | ⚠ Nesine'de yok, dış oran
   birleşik: gol 2,8 (1,5Ü %78, 2,5Ü %54, 3,5Ü %32) | korner 11,0 (7,5Ü %84, 8,5Ü %75, 9,5Ü %64, 10,5Ü %53) | sari 4,0 (3,5Ü %57, 4,5Ü %37)
   eksik (BSD): Falkirk: Brad Spencer (sakat), Connor McLeod (sakat), Finley Barbrook (sakat), Keelan Adams (sakat), Liam Henderson (sakat), Ryan Strain (sakat); Hibernian: Ante Šuto (sakat), Felix Passlack (sakat), Kanayochukwu Megwa (sakat), Rocky Bushiri (sakat)
@@ -124,29 +121,28 @@ u3423256 | 18:00 Brentford – Crystal Palace | İngiltere Premier Lig | 1,5 Üs
 3432611 | 23:30 Sporting CP – Santa Clara | Portekiz Premier Lig | ÇŞ 1-2 1,14 | piyasa 81.6 model 76.6 geçmiş 75.9 · Football Analytics 78.6 · Avrupa piyasası 81.6 → %78 (başa baş %87,7) | alt: - | ⚠ Nesine'de yok, dış oran
   birleşik: gol 2,8 (1,5Ü %77, 2,5Ü %53, 3,5Ü %30) | korner 9,4 (7,5Ü %70, 8,5Ü %58, 9,5Ü %46, 10,5Ü %35)
   eksik (BSD): Sporting CP: Luis Javier Suárez (cezalı); Santa Clara: Lucas Soares (sakat)
-  oran hareketi: 3,5 Üst 2,28→2,07, 4,5 Üst 3,89→3,62, KG Var 1,72→1,62, Ev Korner 6,5 Alt 1,58→1,49
+  oran hareketi: 4,5 Üst 3,89→3,62, Ev Korner 6,5 Alt 1,58→1,49, Dep Korner 2,5 Alt 1,87→1,98, Ev Korner 6,5 Üst 1,65→1,77
 s3423256 | 18:00 Brentford – Crystal Palace | İngiltere Premier Lig | ÇŞ 1-X 1,15 | piyasa 82.7 model 73.0 geçmiş 89.2 · Football Analytics 87.4 · Avrupa piyasası 82.7 → %77 (başa baş %87,0) | alt: - | ⚠ Nesine'de yok, dış oran, piyasa-model farkı 10
   birleşik: gol 3,0 (1,5Ü %81, 2,5Ü %59, 3,5Ü %36) | korner 9,8 (7,5Ü %73, 8,5Ü %62, 9,5Ü %50, 10,5Ü %39) | sari 3,6 (3,5Ü %48, 4,5Ü %29)
   eksik (BSD): Brentford: Jannik Schuster (sakat), Kaye Furo (sakat); Crystal Palace: Chadi Riad (sakat), Cheick Doucouré (sakat), Daichi Kamada (cezalı), Honest Ahanor (sakat), Quinten Timber (sakat)
-  oran hareketi: Dep 0,5 Alt 2,44→2,12, KG Yok 1,99→1,79, 2,5 Alt 2,13→1,98, Dep 1,5 Alt 1,19→1,11
+  oran hareketi: Dep 0,5 Alt 2,44→2,20, KG Yok 1,99→1,84, 2,5 Alt 2,13→1,97, İY 0,5 Alt 3,33→3,15
 s3423267 | 23:00 Monaco – Nice | Fransa Ligue 1 | ÇŞ 1-X 1,12 | piyasa 74.1 model 78.5 geçmiş 72.9 · Football Analytics 84.5 · Avrupa piyasası 74.8 → %76 (başa baş %89,3) | alt: -
   birleşik: gol 2,9 (1,5Ü %78, 2,5Ü %54, 3,5Ü %32) | korner 9,3 (7,5Ü %68, 8,5Ü %56, 9,5Ü %44, 10,5Ü %33)
   eksik (BSD): Monaco: Paris Brunner (sakat), Vanderson (sakat); Nice: Antoine Mendy (sakat), Laurent Abergel (sakat), Moise Bombito (sakat)
-  oran hareketi: Dep 0,5 Alt 2,88→2,57, 2,5 Alt 2,00→1,80, KG Yok 2,09→1,90, İY 0,5 Alt 3,10→2,84
+  oran hareketi: 2,5 Alt 2,00→1,79, İY 0,5 Alt 3,10→2,83, Dep 0,5 Alt 2,88→2,63, KG Yok 2,09→1,91
 3425768 | 16:00 Vallecano – Atl Madrid | İspanya La Liga | ÇŞ X-2 1,18 | piyasa 80.7 model 70.7 geçmiş 79.4 · Football Analytics 70.5 · Avrupa piyasası 80.7 → %75 (başa baş %84,7) | alt: - | ⚠ Nesine'de yok, dış oran, piyasa-model farkı 10
   birleşik: gol 2,9 (1,5Ü %78, 2,5Ü %55, 3,5Ü %32) | korner 10,3 (7,5Ü %78, 8,5Ü %68, 9,5Ü %57, 10,5Ü %45)
   eksik (BSD): Vallecano: Alemão (sakat), Augusto Batalla (sakat), Luiz Felipe (sakat); Atl Madrid: Ademola Lookman (sakat), Alex Baena (sakat), Morten Hjulmand (sakat)
-  oran hareketi: Ev Korner 4,5 Üst 1,67→1,57, Dep Korner 5,5 Alt 1,72→1,62, Dep Korner 5,5 Üst 1,53→1,61, Ev Korner 4,5 Alt 1,57→1,67
+  oran hareketi: Ev Korner 4,5 Üst 1,67→1,57, Dep Korner 5,5 Alt 1,72→1,62, Ev 1,5 Üst 2,96→3,11, Dep Korner 5,5 Üst 1,53→1,61
 
 ## Yedek: Genel Kupon (yalnızca bu türün kuponuna girer)
 g3423253 | 18:00 Liverpool – Coventry | İngiltere Premier Lig | İY 1,5 Üst 1,67 | piyasa 49.8 model 45.0 geçmiş 39.6 · Avrupa piyasası 50.2 → %46 (başa baş %59,9) | alt: 3,5 Üst 1,65 (%45); Korner 10,5 Üst 1,62 (%47); KG Var 1,60 (%54)
   birleşik: gol 3,0 (1,5Ü %81, 2,5Ü %58, 3,5Ü %36) | korner 10,0 (7,5Ü %75, 8,5Ü %65, 9,5Ü %53, 10,5Ü %42) | sari 3,5 (3,5Ü %47, 4,5Ü %28)
   eksik (BSD): Liverpool: Bradley Barcola (sakat), Conor Bradley (sakat), Hugo Ekitiké (sakat), Virgil van Dijk (sakat), Wataru Endo (sakat); Coventry: Frank Onyeka (cezalı), Haji Wright (sakat)
-  oran hareketi: Korner 12,5 Üst 2,67→2,50, Korner 11,5 Üst 2,07→1,95, Ev Korner 7,5 Üst 1,84→1,76, Korner 10,5 Üst 1,64→1,57
+  oran hareketi: Korner 12,5 Üst 2,67→2,50, Korner 11,5 Üst 2,07→1,95, Korner 10,5 Üst 1,64→1,56, Dep 1,5 Üst 3,76→3,94
 g3423142 | 19:30 AL Qadisiyah – AL Khaleej Saihat | Suudi Arabistan Pro Lig | İY 1,5 Üst 1,58 | piyasa 50.8 model 48.0 geçmiş 38.8 · Avrupa piyasası 52.2 → %47 (başa baş %63,3) | alt: Korner 10,5 Üst 1,57 (%48)
   birleşik: gol 3,0 (1,5Ü %80, 2,5Ü %57, 3,5Ü %35)
   eksik (BSD): AL Qadisiyah: bildirilen eksik yok; AL Khaleej Saihat: Majed Omar Kanabah (cezalı)
-  oran hareketi: MS 2 6,65→5,90, Dep 1,5 Üst 2,84→2,62, ÇŞ X-2 2,61→2,43, MS X 5,19→4,90
 g3423153 | 18:00 Hearts – Kilmarnock | İskoçya Premiership | İY 1,5 Üst 1,72 | piyasa 48.3 model 41.5 geçmiş 39.6 · Avrupa piyasası 48.5 → %44 (başa baş %58,1) | alt: -
   birleşik: gol 3,0 (1,5Ü %80, 2,5Ü %58, 3,5Ü %36) | korner 10,9 (7,5Ü %82, 8,5Ü %73, 9,5Ü %63, 10,5Ü %51) | sari 4,8 (3,5Ü %71, 4,5Ü %53)
   eksik (BSD): Hearts: Calvin Miller (sakat), Craig Halkett (sakat), Harry Milne (sakat), Oisin McEntee (sakat), Rogers Mato (sakat); Kilmarnock: Max Stryjek (sakat), Michael John Kamara (sakat)
@@ -154,12 +150,13 @@ g3423153 | 18:00 Hearts – Kilmarnock | İskoçya Premiership | İY 1,5 Üst 1,
 g3423255 | 18:00 Arsenal – Ipswich Town | İngiltere Premier Lig | İY 1,5 Üst 1,77 | piyasa 47.2 model 41.8 geçmiş 38.9 · Football Analytics 44.9 · Avrupa piyasası 46.9 → %44 (başa baş %56,5) | alt: 3,5 Üst 1,82 (%42); Korner 10,5 Üst 1,95 (%38); İY Korner 4,5 Üst 1,64 (%47); Korner 9,5 Üst 1,55 (%48); KG Var 2,02 (%43)
   birleşik: gol 3,0 (1,5Ü %80, 2,5Ü %57, 3,5Ü %35) | korner 9,2 (7,5Ü %67, 8,5Ü %55, 9,5Ü %43, 10,5Ü %32) | sari 4,0 (3,5Ü %58, 4,5Ü %38)
   eksik (BSD): Arsenal: bildirilen eksik yok; Ipswich Town: bildirilen eksik yok
-  oran hareketi: KG Yok 1,47→1,41, Dep 0,5 Üst 1,82→1,90, KG Var 1,93→2,02
+  oran hareketi: 2,5 Alt 2,48→2,20, Ev 1,5 Alt 3,56→3,24, İY 0,5 Alt 3,93→3,58, KG Yok 1,47→1,35
 g3423268 | 23:00 Troyes – Rennes | Fransa Ligue 1 | 3,5 Üst 2,13 | piyasa 39.1 model 34.9 geçmiş 36.8 · Football Analytics 42.9 · Avrupa piyasası 37.0 → %37 (başa baş %46,9) | alt: İY 1,5 Üst 2,02 (%39); Korner 9,5 Üst 1,65 (%48); İY Korner 4,5 Üst 1,70 (%46); Korner 10,5 Üst 2,09 (%37)
   birleşik: gol 3,1 (1,5Ü %81, 2,5Ü %59, 3,5Ü %37)
+  oran hareketi: 4,5 Üst 3,85→3,49, 3,5 Üst 2,14→2,00, Ev 1,5 Üst 2,19→2,08, 2,5 Üst 1,39→1,33
 
 ## Bu sabahki kaynaklar
-Geldi: nesine_skor (1), nesine_bulten (659), iddaa_lab (132), arsiv (1928), iddaa_gecmis (35), football_analytics (19), odds_api (32), sportmonks (528), openligadb (144), sportmonks_oran (11), canli_oneri (29), bsd (32), nba (30), bsd_oran (32)
+Geldi: nesine_skor (4), nesine_bulten (657), iddaa_lab (132), arsiv (1932), iddaa_gecmis (35), football_analytics (19), odds_api (32), sportmonks (528), openligadb (144), sportmonks_oran (11), canli_oneri (29), bsd (32), nba (30), bsd_oran (32)
 Gelmedi: clubelo (URLError)
 Yoklanan açık kaynaklar: OpenLigaDB yanıt verdi, TheSportsDB yanıt verdi. Tüm liste ve nedenleri: data/kaynak_listesi.json
 
@@ -168,7 +165,7 @@ Yoklanan açık kaynaklar: OpenLigaDB yanıt verdi, TheSportsDB yanıt verdi. T�
 Seçimler: beklenen %68,4, gerçekte %95 aralık %61–%80
 Taslak karnesi: ajanların çıkardığı seçimler 5/5 (beklenen 3,8), koydukları 3/4 (beklenen 3,1), ortak olanlar 44/52 (beklenen 40,5) → karar erken, 20 çıkarılmış seçim gerekir
 Piyasa mı model mi (56 seçim, log kaybı düşük iyi): piyasa 0,536, model 0,551 → fark henüz şanstan ayırt edilemiyor
-Pay ayıklama (670 maç): oransal 0,7839, üs 0,7860, shin 0,7833 · üs daha iyi değil · shin için karar erken
+Pay ayıklama (674 maç): oransal 0,7842, üs 0,7864, shin 0,7836 · üs daha iyi değil · shin için karar erken
 Kuponlar: Futbol 20/31 (beklenen 18,8, 1 birimlik oyunda 31 → 24,6) · Basket 3/5 (beklenen 3,4, 1 birimlik oyunda 5 → 3,2) · Genel 0/7 (beklenen 0,4, 1 birimlik oyunda 7 → 0,0) · Günün Tek Maçı 5/5 (beklenen 3,9, 1 birimlik oyunda 5 → 5,6)
 Son 7 gün: Futbol 19/30 (beklenen 18,2, 1 birimlik oyunda 30 → 23,4) · Basket 3/4 (beklenen 2,8, 1 birimlik oyunda 4 → 3,2) · Genel 0/7 (beklenen 0,4, 1 birimlik oyunda 7 → 0,0) · Günün Tek Maçı 5/5 (beklenen 3,9, 1 birimlik oyunda 5 → 5,6)
 Seçim türü: Alt 1/1 (beklenen 0,7, 1 birimlik oyunda 1 → 1,1) · Çifte şans 18/21 (beklenen 16,3, 1 birimlik oyunda 21 → 19,9) · Üst 21/32 (beklenen 20,9, 1 birimlik oyunda 32 → 28,1) · Korner 20/28 (beklenen 19,2, 1 birimlik oyunda 28 → 22,4) · Maç sonucu 2/5 (beklenen 2,6, 1 birimlik oyunda 5 → 2,2) · Diğer 1/1 (beklenen 0,4, 1 birimlik oyunda 1 → 2,1)

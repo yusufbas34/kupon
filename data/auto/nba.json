@@ -997,6 +997,87 @@
     "Miles McBride",
     "Mohamed Diawara"
    ]
+  },
+  {
+   "c": 3426158,
+   "t": "2027-01-03T03:00+03:00",
+   "h": "New Orleans",
+   "a": "Miami",
+   "eh": [],
+   "ea": []
+  },
+  {
+   "c": 3426160,
+   "t": "2027-01-03T03:00+03:00",
+   "h": "Indiana",
+   "a": "Minnesota",
+   "eh": [
+    "Quenton Jackson",
+    "Tyrese Haliburton",
+    "Ben Sheppard"
+   ],
+   "ea": [
+    "Terrence Shannon Jr.",
+    "Bones Hyland",
+    "Jaylen Clark",
+    "Jonathan Kuminga",
+    "Joan Beringer",
+    "Anthony Edwards"
+   ]
+  },
+  {
+   "c": 3426164,
+   "t": "2027-01-03T03:30+03:00",
+   "h": "Atlanta",
+   "a": "Dallas",
+   "eh": [
+    "Jock Landale",
+    "Mouhamed Gueye",
+    "Aaron Wiggins",
+    "Jalen Johnson",
+    "Asa Newell",
+    "Henri Veesaar"
+   ],
+   "ea": [
+    "Caleb Martin",
+    "Daniel Gafford",
+    "Cooper Flagg",
+    "Tobi Lawal",
+    "Kyrie Irving",
+    "Dereck Lively II",
+    "P.J. Washington",
+    "Jett Howard"
+   ]
+  },
+  {
+   "c": 3426163,
+   "t": "2027-01-03T04:00+03:00",
+   "h": "Chicago",
+   "a": "LA Lakers",
+   "eh": [
+    "Jalen Smith"
+   ],
+   "ea": []
+  },
+  {
+   "c": 3426165,
+   "t": "2027-01-03T04:00+03:00",
+   "h": "Oklahoma",
+   "a": "Utah",
+   "eh": [
+    "Chet Holmgren",
+    "Ajay Mitchell",
+    "Jalen Williams",
+    "Thomas Sorber",
+    "Cason Wallace"
+   ],
+   "ea": [
+    "Josh Green",
+    "Ace Bailey",
+    "Jaxson Hayes",
+    "Jusuf Nurkic",
+    "Darryn Peterson"
+   ]
   }
  ]
 }
