@@ -969,21 +969,33 @@
  "ok": true,
  "gece": [
   {
-   "c": 3423724,
-   "t": "2027-01-02T05:30+03:00",
-   "h": "Utah",
-   "a": "Boston",
+   "c": 3423720,
+   "t": "2027-01-02T21:00+03:00",
+   "h": "Charlotte",
+   "a": "Cleveland",
    "eh": [
-    "Josh Green",
-    "Ace Bailey",
-    "Jaxson Hayes",
-    "Jusuf Nurkic",
-    "Darryn Peterson"
+    "Kon Knueppel",
+    "Coby White"
    ],
    "ea": [
-    "Devin Carter",
-    "Mitchell Robinson",
-    "Jayson Tatum"
+    "Jaylon Tyson",
+    "Nae'Qwan Tomlin"
+   ]
+  },
+  {
+   "c": 3423719,
+   "t": "2027-01-03T01:00+03:00",
+   "h": "Denver",
+   "a": "New York",
+   "eh": [
+    "Derrick Jones Jr.",
+    "Rui Hachimura",
+    "Spencer Jones"
+   ],
+   "ea": [
+    "Jordan Clarkson",
+    "Miles McBride",
+    "Mohamed Diawara"
    ]
   }
  ]
