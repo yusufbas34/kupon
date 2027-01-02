@@ -1,1289 +1,3650 @@
 {
- "gun": "2027-01-01",
+ "gun": "2027-01-02",
  "kaynak": {
   "bsd": {
-   "3420643": {
+   "3423119": {
     "eksik": {
-     "Abha Club": [
-      "Basil Yousef Al-Sayyali (sakat)"
+     "Fiorentina": [
+      "Christ Inao Oulaï (cezalı)",
+      "Fabiano Parisi (sakat)",
+      "Marin Pongračić (sakat)",
+      "Pedro Gonçalves (sakat)",
+      "Víctor Valdepeñas (sakat)"
      ],
-     "AL Fateh SC": [
-      "Faisal Al Abdulwahed (cezalı)"
+     "Lazio": [
+      "Alfonso Pedraza (sakat)",
+      "Danilho Doekhi (sakat)",
+      "Fisayo Dele-Bashiru (sakat)",
+      "Josip Šutalo (sakat)",
+      "Nicolò Rovella (sakat)"
      ]
     }
    },
-   "3420644": {
+   "3423120": {
     "eksik": {
-     "Neom SC": [],
-     "Ahli Saudi": []
-    }
-   },
-   "3420645": {
-    "eksik": {
-     "AL Nassr": [
-      "Cristiano Ronaldo (sakat)",
-      "Sultan Al-Ghannam (sakat)"
+     "Cagliari": [
+      "Kevin Carlos Omoruyi (sakat)",
+      "Mattia Felici (sakat)",
+      "Raphael Kofler (sakat)",
+      "Yerry Mina (sakat)"
      ],
-     "Al Hilal": []
-    }
-   },
-   "3420656": {
-    "eksik": {
-     "Derby County": [
-      "Craig Forsyth (sakat)",
-      "David Ozoh (sakat)",
-      "Derry Murkin (sakat)",
-      "Matt Clarke (sakat)",
-      "Sondre Langås (sakat)"
-     ],
-     "Blackburn R.": [
-      "Adam Forshaw (sakat)",
-      "Balázs Tóth (sakat)",
-      "Mathias Jørgensen (sakat)",
-      "Ryan Alebiosu (sakat)",
-      "Scott Wharton (sakat)",
-      "Todd Cantwell (sakat)"
+     "Genoa": [
+      "Junior Messias (sakat)",
+      "Lorenzo Colombo (sakat)",
+      "Lorenzo Lucca (sakat)"
      ]
     }
    },
-   "3420657": {
+   "3423121": {
     "eksik": {
-     "Bristol City": [
-      "Cameron Pring (sakat)",
-      "Gibson Yah (sakat)",
-      "Lorent Tolaj (sakat)",
-      "Scott Twine (sakat)"
+     "AS Roma": [
+      "Gianluca Mancini (sakat)",
+      "Lorenzo Pellegrini (sakat)",
+      "Nahuel Molina (sakat)",
+      "Wesley (sakat)"
      ],
-     "West Ham": [
-      "Alphonse Aréola (sakat)",
-      "Edson Álvarez (sakat)",
-      "Edvin Austbø (sakat)",
-      "Jarrod Bowen (sakat)",
-      "Kyle Walker-Peters (sakat)",
-      "Manor Solomon (sakat)"
+     "Frosinone": [
+      "Anthony Oyono (sakat)",
+      "Omar Fayed (sakat)"
      ]
     }
    },
-   "3420658": {
+   "3423122": {
     "eksik": {
-     "Southampton": [
-      "Flynn Downes (sakat)",
-      "James Bree (sakat)",
-      "Welington (sakat)"
+     "AC Monza": [
+      "Cyril Ngonge (sakat)",
+      "Ebenezer Akinsanmiro (sakat)",
+      "Michael Folorunsho (sakat)",
+      "Samuele Birindelli (sakat)"
      ],
-     "Cardiff City": [
-      "Dylan Lawlor (sakat)",
-      "Gabriel Osho (sakat)",
-      "Perry Ng (sakat)",
-      "William Fish (sakat)",
-      "Yousef Salech (cezalı)"
+     "AC Milan": [
+      "Adrien Rabiot (sakat)",
+      "Alexis Saelemaekers (sakat)",
+      "Mario Gila (sakat)",
+      "Matteo Gabbia (sakat)",
+      "Pervis Estupiñán (sakat)",
+      "Pietro Terracciano (sakat)",
+      "Samuel Chukwueze (sakat)"
      ]
     }
    },
-   "3420659": {
+   "3423123": {
     "eksik": {
-     "Middlesbrough": [
-      "Connor Barron (sakat)",
-      "Myles Peart-Harris (sakat)",
-      "Will Lankshear (sakat)"
+     "Torino": [
+      "Ardian Ismajli (sakat)",
+      "Rafik Belghali (sakat)",
+      "Ricardo Rodríguez (sakat)",
+      "Rolando Mandragora (sakat)"
      ],
-     "Preston": [
-      "Callum Lang (sakat)",
-      "Harry Clarke (sakat)",
-      "Johnny Kenny (sakat)",
-      "Liam Lindsay (sakat)",
-      "Pol Valentín (sakat)"
+     "Venezia": [
+      "Juan Jesus (cezalı)",
+      "Simon Sohm (sakat)"
      ]
     }
    },
-   "3420660": {
+   "3423142": {
     "eksik": {
-     "Watford": [
-      "Jeremy Ngakia (sakat)",
-      "Jordan Zemura (sakat)",
-      "Marc Bola (sakat)",
-      "Nikoloz Chikovani (sakat)",
-      "Othmane Maamma (sakat)",
-      "Soumaila Coulibaly (sakat)"
-     ],
-     "QPR": [
-      "Alfie Lloyd (sakat)",
-      "Amadou Salif Mbengue (sakat)",
-      "Dennis Cirkin (sakat)",
-      "Jake Clarke-Salter (sakat)",
-      "Jimmy Dunne (sakat)",
-      "Kwame Poku (sakat)"
+     "AL Qadisiyah": [],
+     "AL Khaleej Saihat": [
+      "Majed Omar Kanabah (cezalı)"
      ]
     }
    },
-   "3420661": {
+   "3423143": {
     "eksik": {
-     "Norwich City": [
-      "Ali Ahmed (sakat)",
-      "Anis Ben Slimane (sakat)",
-      "Kenny McLean (cezalı)",
-      "Oscar Schwartau (sakat)"
+     "AL Faisaly (Sar)": [],
+     "AL Riyadh": []
+    }
+   },
+   "3423151": {
+    "eksik": {
+     "Falkirk": [
+      "Brad Spencer (sakat)",
+      "Connor McLeod (sakat)",
+      "Finley Barbrook (sakat)",
+      "Keelan Adams (sakat)",
+      "Liam Henderson (sakat)",
+      "Ryan Strain (sakat)"
      ],
-     "Lincoln City": [
-      "Conor McGrandles (sakat)",
-      "Daniel Oyegoke (sakat)",
-      "Deji Elerewe (sakat)"
+     "Hibernian": [
+      "Ante Šuto (sakat)",
+      "Felix Passlack (sakat)",
+      "Kanayochukwu Megwa (sakat)",
+      "Rocky Bushiri (sakat)"
      ]
     }
    },
-   "3420662": {
+   "3423152": {
     "eksik": {
-     "Birmingham": [
-      "Ethan Laird (sakat)",
-      "Marc Leonard (sakat)"
+     "Dundee": [
+      "Brad Halliday (sakat)",
+      "Finlay Robertson (sakat)",
+      "Owen Bevan (sakat)",
+      "Owen Goodman (cezalı)",
+      "Simon Murray (sakat)"
      ],
-     "Portsmouth": [
-      "Colby Bishop (sakat)",
-      "Jayden Meghoma (sakat)",
-      "Josh Murphy (sakat)",
-      "Keshi Anderson (sakat)",
-      "Luke Brooke-Smith (sakat)",
-      "Marko Milovanović (sakat)",
-      "Nicolas Schmid (sakat)",
-      "Thomas Waddingham (sakat)"
+     "Dundee Utd": [
+      "Lyall Cameron (sakat)",
+      "Neil Farrugia (sakat)"
      ]
     }
    },
-   "3420663": {
+   "3423153": {
     "eksik": {
-     "Burnley": [
-      "Hannibal Mejbri (sakat)",
-      "Hjalmar Ekdal (sakat)",
-      "Jacob Bruun Larsen (sakat)",
-      "Jamie Vardy (sakat)",
-      "Jordan Beyer (sakat)",
-      "Josh Cullen (cezalı)",
-      "Kyle Walker (sakat)",
-      "Michael Obafemi (sakat)",
-      "Mike Trésor (sakat)",
-      "Reo Hatate (sakat)"
+     "Hearts": [
+      "Calvin Miller (sakat)",
+      "Craig Halkett (sakat)",
+      "Harry Milne (sakat)",
+      "Oisin McEntee (sakat)",
+      "Rogers Mato (sakat)"
      ],
-     "Sheffield Utd": [
-      "Femi Seriki (sakat)",
-      "Matt Doherty (sakat)",
-      "Michael Cooper (sakat)",
-      "Ryan One (sakat)",
-      "Tahith Chong (sakat)"
+     "Kilmarnock": [
+      "Max Stryjek (sakat)",
+      "Michael John Kamara (sakat)"
      ]
     }
    },
-   "3420664": {
+   "3423154": {
     "eksik": {
-     "Millwall": [
-      "Alfie Doughty (sakat)",
-      "Caleb Taylor (sakat)",
-      "Daniel Kelly (sakat)",
-      "Filip Marschall (sakat)",
-      "Jordi Osei-Tutu (sakat)",
-      "Josh Coburn (sakat)",
-      "Zak Sturge (sakat)"
+     "Motherwell": [
+      "Dylan Williams (sakat)",
+      "Ibrahim Said (sakat)",
+      "Joe Hodge (sakat)",
+      "Lukas Fadinger (cezalı)",
+      "Stephen O'Donnell (sakat)"
      ],
-     "Wolverhampton": [
-      "Adam Armstrong (cezalı)",
-      "Ghislain Konan (sakat)",
-      "Ladislav Krejčí (sakat)",
-      "Nasser Djiga (sakat)",
-      "Raúl Jiménez (sakat)"
+     "St. Johnstone": [
+      "Morgan Boyes (sakat)",
+      "Unax Álvarez (sakat)"
      ]
     }
    },
-   "3420665": {
+   "3423250": {
     "eksik": {
-     "W. Bromwich": [
-      "Brayann Pereira (sakat)",
-      "Conor Townsend (sakat)",
-      "Isaac Price (sakat)",
-      "Nolan Galves (sakat)",
-      "Ousmane Diakité (sakat)",
-      "Tammer Bany (sakat)",
-      "Toby Collyer (sakat)"
+     "Sunderland": [
+      "Alan Browne (sakat)",
+      "Brian Brobbey (sakat)",
+      "Granit Xhaka (sakat)",
+      "Romaine Mundle (sakat)",
+      "Thomas Meunier (sakat)"
      ],
-     "Stoke City": [
-      "Ato Ampah (sakat)",
-      "Djibril Soumaré (sakat)",
-      "Eric Bocat (sakat)",
-      "Lamine Cissé (sakat)"
+     "Hull City": [
+      "Eliot Matazo (sakat)",
+      "Elliot Stroud (sakat)",
+      "Oliver McBurnie (sakat)",
+      "Tim Iroegbunam (sakat)"
      ]
     }
    },
-   "3420666": {
+   "3423251": {
     "eksik": {
-     "Wrexham": [
-      "Callum O'Hare (sakat)",
-      "Josh Windass (sakat)",
-      "Nathan Broadhead (cezalı)",
-      "Oliver Rathbone (sakat)",
-      "Sam Smith (sakat)",
-      "Zak Vyner (sakat)"
+     "Nottingham F.": [
+      "Chris Wood (sakat)"
      ],
-     "Bolton": [
-      "Akin Famewo (sakat)",
-      "Gavin Bazunu (sakat)",
-      "John McAtee (sakat)"
+     "Fulham": [
+      "Benjamin Lecomte (sakat)",
+      "Josh King (sakat)",
+      "Oscar Bobb (sakat)",
+      "Ryan Sessegnon (sakat)"
      ]
     }
    },
-   "3420667": {
+   "3423252": {
     "eksik": {
-     "Swansea City": [
-      "Adam Idah (sakat)",
-      "Cameron Burgess (sakat)",
-      "Gonçalo Franco (sakat)",
-      "Jay Fulton (sakat)",
-      "Marko Stamenić (sakat)",
-      "Moussa Kounfolo Yeo (sakat)",
-      "Paul Farman (sakat)",
-      "Tiago Parente (sakat)"
+     "Brighton": [
+      "Malick Yalcouyé (sakat)",
+      "Stefanos Tzimas (sakat)"
      ],
-     "Charlton": [
-      "Collins Sichenje (sakat)",
-      "Danny McNamara (sakat)",
-      "Harvey Knibbs (sakat)",
-      "Nathaniel Chalobah (sakat)",
-      "Robert Apter (sakat)",
-      "William Mannion (sakat)"
+     "Man. Utd": [
+      "Andrey Santos (cezalı)",
+      "Benjamin Šeško (sakat)",
+      "Carlos Baleba (sakat)",
+      "Manuel Ugarte (sakat)",
+      "Mason Mount (sakat)",
+      "Matheus Cunha (sakat)",
+      "Matthijs de Ligt (sakat)"
      ]
     }
    },
-   "3420677": {
+   "3423253": {
     "eksik": {
-     "Leeds Utd": [
-      "Brenden Aaronson (sakat)",
-      "Mateo Joseph (sakat)"
+     "Liverpool": [
+      "Bradley Barcola (sakat)",
+      "Conor Bradley (sakat)",
+      "Hugo Ekitiké (sakat)",
+      "Virgil van Dijk (sakat)",
+      "Wataru Endo (sakat)"
      ],
-     "Everton": []
+     "Coventry": [
+      "Frank Onyeka (cezalı)",
+      "Haji Wright (sakat)"
+     ]
+    }
+   },
+   "3423254": {
+    "eksik": {
+     "Bournemouth": [
+      "Alex Tóth (sakat)",
+      "Juanlu Sánchez (sakat)",
+      "Ryan Christie (cezalı)"
+     ],
+     "Aston Villa": [
+      "Amadou Onana (sakat)",
+      "Leon Goretzka (sakat)",
+      "Tyrone Mings (cezalı)"
+     ]
+    }
+   },
+   "3423255": {
+    "eksik": {
+     "Arsenal": [],
+     "Ipswich Town": []
+    }
+   },
+   "3423256": {
+    "eksik": {
+     "Brentford": [
+      "Jannik Schuster (sakat)",
+      "Kaye Furo (sakat)"
+     ],
+     "Crystal Palace": [
+      "Chadi Riad (sakat)",
+      "Cheick Doucouré (sakat)",
+      "Daichi Kamada (cezalı)",
+      "Honest Ahanor (sakat)",
+      "Quinten Timber (sakat)"
+     ]
+    }
+   },
+   "3423259": {
+    "eksik": {
+     "Dunkerque": [],
+     "US Boulogne": []
+    }
+   },
+   "3423260": {
+    "eksik": {
+     "Clermont": [],
+     "Pau": []
+    }
+   },
+   "3423262": {
+    "eksik": {
+     "Montpellier": [],
+     "Guingamp": []
+    }
+   },
+   "3423263": {
+    "eksik": {
+     "Rodez AF": [],
+     "Red Star": []
+    }
+   },
+   "3423265": {
+    "eksik": {
+     "Grenoble": [],
+     "Sochaux": []
+    }
+   },
+   "3423266": {
+    "eksik": {
+     "Dijon": [],
+     "Nantes": []
+    }
+   },
+   "3423267": {
+    "eksik": {
+     "Monaco": [
+      "Paris Brunner (sakat)",
+      "Vanderson (sakat)"
+     ],
+     "Nice": [
+      "Antoine Mendy (sakat)",
+      "Laurent Abergel (sakat)",
+      "Moise Bombito (sakat)"
+     ]
+    }
+   },
+   "3423270": {
+    "eksik": {
+     "Toulouse": [
+      "Rasmus Nicolaisen (sakat)"
+     ],
+     "Angers": [
+      "Bané Diatta (sakat)"
+     ]
+    }
+   },
+   "3423271": {
+    "eksik": {
+     "Lorient": [
+      "Bandiougou Fadiga (sakat)",
+      "Ibrahima Baldé (sakat)",
+      "Mohamed Bamba (sakat)"
+     ],
+     "Auxerre": [
+      "Assane Dioussé (sakat)",
+      "Danny Namaso (sakat)",
+      "Lamine Sy (sakat)",
+      "Romain Faivre (sakat)",
+      "Sekou Fofana (sakat)"
+     ]
+    }
+   },
+   "3425766": {
+    "eksik": {
+     "Espanyol": [
+      "Álex Calatrava (sakat)",
+      "Edu Expósito (sakat)",
+      "Gabriel Moscardo (sakat)"
+     ],
+     "Barcelona": [
+      "Andreas Christensen (sakat)",
+      "Frenkie de Jong (sakat)",
+      "Gerard Martín (cezalı)",
+      "Hamza Abdelkarim (sakat)",
+      "Lamine Yamal (sakat)",
+      "Roony Bardghji (sakat)"
+     ]
+    }
+   },
+   "3425767": {
+    "eksik": {
+     "Levante": [
+      "Jeremy Toljan (sakat)",
+      "Manuel Sánchez (sakat)",
+      "Nacho Pérez (cezalı)",
+      "Oriol Rey (sakat)"
+     ],
+     "Valencia": [
+      "Aliou Dieng (sakat)",
+      "Diego López (sakat)",
+      "Jesús Vázquez (sakat)"
+     ]
+    }
+   },
+   "3425768": {
+    "eksik": {
+     "Vallecano": [
+      "Alemão (sakat)",
+      "Augusto Batalla (sakat)",
+      "Luiz Felipe (sakat)"
+     ],
+     "Atl Madrid": [
+      "Ademola Lookman (sakat)",
+      "Alex Baena (sakat)",
+      "Morten Hjulmand (sakat)"
+     ]
+    }
+   },
+   "3425774": {
+    "eksik": {
+     "R. Sociedad": [
+      "Carlos Soler (sakat)",
+      "Job Ochieng (sakat)"
+     ],
+     "Osasuna": [
+      "Abel Bretones (sakat)",
+      "Aitor Fernández (sakat)",
+      "Enzo Boyomo (cezalı)",
+      "Jon Moncayola (cezalı)"
+     ]
+    }
+   },
+   "3432611": {
+    "eksik": {
+     "Sporting CP": [
+      "Luis Javier Suárez (cezalı)"
+     ],
+     "Santa Clara": [
+      "Lucas Soares (sakat)"
+     ]
     }
    }
   },
   "football_analytics": {
-   "3420658": {
+   "3423119": {
     "lam": [
-     2.64,
-     1.212
+     1.141,
+     1.876
     ]
    },
-   "3420661": {
+   "3423120": {
     "lam": [
-     2.233,
-     0.915
+     1.172,
+     1.273
     ]
    },
-   "3420663": {
+   "3423121": {
     "lam": [
-     1.491,
-     1.856
+     2.844,
+     1.485
     ]
    },
-   "3420664": {
+   "3423122": {
     "lam": [
-     1.323,
-     1.527
+     1.335,
+     2.335
     ]
    },
-   "3420677": {
+   "3423123": {
     "lam": [
-     1.494,
-     0.904
+     1.801,
+     0.912
+    ]
+   },
+   "3423250": {
+    "lam": [
+     0.94,
+     1.21
+    ]
+   },
+   "3423251": {
+    "lam": [
+     1.391,
+     0.913
+    ]
+   },
+   "3423254": {
+    "lam": [
+     1.766,
+     1.332
+    ]
+   },
+   "3423255": {
+    "lam": [
+     2.723,
+     0.656
+    ]
+   },
+   "3423256": {
+    "lam": [
+     2.384,
+     0.907
+    ]
+   },
+   "3423267": {
+    "lam": [
+     2.252,
+     0.999
+    ]
+   },
+   "3423268": {
+    "lam": [
+     1.148,
+     2.193
+    ]
+   },
+   "3423270": {
+    "lam": [
+     1.905,
+     0.918
+    ]
+   },
+   "3423271": {
+    "lam": [
+     1.611,
+     1.045
+    ]
+   },
+   "3425766": {
+    "lam": [
+     0.917,
+     2.401
+    ]
+   },
+   "3425767": {
+    "lam": [
+     1.576,
+     1.166
+    ]
+   },
+   "3425768": {
+    "lam": [
+     1.179,
+     1.518
+    ]
+   },
+   "3425774": {
+    "lam": [
+     2.19,
+     1.203
+    ]
+   },
+   "3432611": {
+    "lam": [
+     1.944,
+     0.885
     ]
    }
   },
   "odds_api": {
-   "3420656": {
+   "3423250": {
     "ms": {
-     "2": 0.316,
-     "0": 0.4082,
-     "1": 0.2758
+     "2": 0.23,
+     "0": 0.4745,
+     "1": 0.2955
     },
     "au": {
-     "2.5": 0.4999
+     "2.5": 0.399
     },
     "oran": {
-     "2": 2.945,
-     "1": 2.28,
-     "X": 3.374,
-     "2.5 Over": 1.873,
-     "2.5 Under": 1.872
+     "2": 4.153,
+     "1": 2.01,
+     "X": 3.229,
+     "2.5 Over": 2.358,
+     "2.5 Under": 1.566
     },
-    "n": 22
+    "n": 23
    },
-   "3420657": {
+   "3423251": {
     "ms": {
-     "0": 0.1895,
-     "2": 0.5711,
-     "1": 0.2394
+     "2": 0.2198,
+     "0": 0.5117,
+     "1": 0.2685
     },
     "au": {
-     "2.5": 0.5209
+     "2.5": 0.4778
     },
     "oran": {
-     "1": 4.93,
-     "2": 1.632,
-     "X": 3.894,
-     "2.5 Over": 1.801,
-     "2.5 Under": 1.957
+     "2": 4.341,
+     "1": 1.862,
+     "X": 3.549,
+     "2.5 Over": 1.979,
+     "2.5 Under": 1.811
     },
-    "n": 22
+    "n": 25
    },
-   "3420658": {
+   "3423252": {
     "ms": {
-     "2": 0.2881,
-     "0": 0.4806,
-     "1": 0.2313
+     "0": 0.5371,
+     "2": 0.2326,
+     "1": 0.2303
     },
     "au": {
-     "3.5": 0.5265
+     "3.5": 0.4236
     },
     "oran": {
-     "2": 3.221,
-     "1": 1.929,
-     "X": 4.009,
-     "3.5 Over": 1.761,
-     "3.5 Under": 1.959
+     "1": 1.774,
+     "2": 4.098,
+     "X": 4.14,
+     "3.5 Over": 2.229,
+     "3.5 Under": 1.637
     },
-    "n": 22
+    "n": 25
    },
-   "3420659": {
+   "3423253": {
     "ms": {
-     "0": 0.7265,
-     "2": 0.1066,
-     "1": 0.1669
+     "2": 0.0818,
+     "0": 0.7815,
+     "1": 0.1367
     },
     "au": {
-     "3.5": 0.4352
+     "3.5": 0.5173
     },
     "oran": {
-     "1": 1.282,
-     "2": 8.805,
-     "X": 5.59,
-     "3.5 Over": 2.129,
-     "3.5 Under": 1.639
+     "2": 11.771,
+     "1": 1.221,
+     "X": 6.991,
+     "3.5 Over": 1.832,
+     "3.5 Under": 1.964
     },
-    "n": 22
+    "n": 25
    },
-   "3420660": {
+   "3423254": {
     "ms": {
-     "2": 0.3984,
-     "0": 0.3303,
-     "1": 0.2713
+     "2": 0.3119,
+     "0": 0.4275,
+     "1": 0.2606
     },
     "au": {
-     "2.5": 0.5255
+     "2.5": 0.5966,
+     "3.5": 0.4047
     },
     "oran": {
-     "2": 2.336,
-     "1": 2.817,
-     "X": 3.431,
-     "2.5 Over": 1.777,
-     "2.5 Under": 1.969
+     "2": 3.045,
+     "1": 2.22,
+     "X": 3.643,
+     "2.5 Over": 1.589,
+     "2.5 Under": 2.35,
+     "3.5 Over": 2.288,
+     "3.5 Under": 1.555
     },
-    "n": 22
+    "n": 25
    },
-   "3420661": {
+   "3423255": {
     "ms": {
-     "2": 0.1915,
-     "0": 0.5783,
-     "1": 0.2302
+     "0": 0.8342,
+     "2": 0.0528,
+     "1": 0.113
     },
     "au": {
-     "2.5": 0.5528
+     "3.5": 0.4659
     },
     "oran": {
-     "2": 4.872,
-     "1": 1.611,
-     "X": 4.048,
-     "2.5 Over": 1.689,
-     "2.5 Under": 2.087
+     "1": 1.146,
+     "2": 18.402,
+     "X": 8.496,
+     "3.5 Over": 2.033,
+     "3.5 Under": 1.772
     },
-    "n": 22
+    "n": 25
    },
-   "3420662": {
+   "3423256": {
     "ms": {
-     "0": 0.5367,
-     "2": 0.2033,
-     "1": 0.2599
+     "0": 0.6072,
+     "2": 0.1727,
+     "1": 0.2201
     },
     "au": {
-     "2.5": 0.4777
+     "2.5": 0.5993,
+     "3.5": 0.3978
     },
     "oran": {
-     "1": 1.737,
-     "2": 4.6,
-     "X": 3.588,
-     "2.5 Over": 1.953,
-     "2.5 Under": 1.786
+     "1": 1.565,
+     "2": 5.521,
+     "X": 4.319,
+     "2.5 Over": 1.58,
+     "2.5 Under": 2.363,
+     "3.5 Over": 2.353,
+     "3.5 Under": 1.553
     },
-    "n": 22
+    "n": 25
    },
-   "3420663": {
+   "3423259": {
     "ms": {
-     "0": 0.3043,
-     "2": 0.4187,
-     "1": 0.277
+     "2": 0.3324,
+     "0": 0.3864,
+     "1": 0.2812
     },
     "au": {
      "2.5": 0.5134
     },
     "oran": {
-     "1": 3.06,
-     "2": 2.222,
-     "X": 3.358,
-     "2.5 Over": 1.821,
-     "2.5 Under": 1.92
-    },
-    "n": 22
-   },
-   "3420664": {
-    "ms": {
-     "0": 0.2741,
-     "2": 0.4582,
-     "1": 0.2677
-    },
-    "au": {
-     "2.5": 0.52
-    },
-    "oran": {
-     "1": 3.401,
-     "2": 2.032,
-     "X": 3.479,
-     "2.5 Over": 1.801,
-     "2.5 Under": 1.95
-    },
-    "n": 22
-   },
-   "3420665": {
-    "ms": {
-     "2": 0.2875,
-     "0": 0.4266,
-     "1": 0.2858
-    },
-    "au": {
-     "2.5": 0.451
-    },
-    "oran": {
-     "2": 3.239,
-     "1": 2.18,
-     "X": 3.254,
-     "2.5 Over": 2.07,
-     "2.5 Under": 1.7
-    },
-    "n": 22
-   },
-   "3420666": {
-    "ms": {
-     "2": 0.2423,
-     "0": 0.4894,
-     "1": 0.2684
-    },
-    "au": {
-     "2.5": 0.4889
-    },
-    "oran": {
-     "2": 3.849,
-     "1": 1.903,
-     "X": 3.468,
-     "2.5 Over": 1.918,
-     "2.5 Under": 1.833
-    },
-    "n": 22
-   },
-   "3420667": {
-    "ms": {
-     "2": 0.1691,
-     "0": 0.6075,
-     "1": 0.2233
-    },
-    "au": {
-     "2.5": 0.5622
-    },
-    "oran": {
-     "2": 5.524,
-     "1": 1.532,
-     "X": 4.173,
-     "2.5 Over": 1.662,
-     "2.5 Under": 2.135
-    },
-    "n": 22
-   },
-   "3420643": {
-    "ms": {
-     "0": 0.395,
-     "2": 0.331,
-     "1": 0.2741
-    },
-    "au": {
-     "2.5": 0.5118
-    },
-    "oran": {
-     "1": 2.296,
-     "2": 2.745,
-     "X": 3.311,
-     "2.5 Over": 1.806,
-     "2.5 Under": 1.893
-    },
-    "n": 14
-   },
-   "3420644": {
-    "ms": {
-     "2": 0.4612,
-     "0": 0.2795,
-     "1": 0.2592
-    },
-    "au": {
-     "2.5": 0.5626
-    },
-    "oran": {
-     "2": 1.97,
-     "1": 3.253,
-     "X": 3.505,
-     "2.5 Over": 1.637,
-     "2.5 Under": 2.105
-    },
-    "n": 14
-   },
-   "3420645": {
-    "ms": {
-     "2": 0.4836,
-     "0": 0.2741,
-     "1": 0.2423
-    },
-    "au": {
-     "2.5": 0.6461,
-     "3.5": 0.4695
-    },
-    "oran": {
-     "2": 1.869,
-     "1": 3.309,
-     "X": 3.731,
-     "2.5 Over": 1.413,
-     "2.5 Under": 2.58,
-     "3.5 Over": 1.967,
-     "3.5 Under": 1.74
-    },
-    "n": 14
-   },
-   "3423721": {
-    "ms": {
-     "0": 0.1877,
-     "2": 0.8123
-    },
-    "hnd": {
-     "11.5": 0.5079
-    },
-    "au": {
-     "225.5": 0.5025,
-     "224.5": 0.5133
-    },
-    "oran": {
-     "1": 5.033,
-     "2": 1.158,
-     "hnd 11.5 1": 1.85,
-     "hnd 11.5 2": 1.906,
-     "225.5 Over": 1.86,
-     "225.5 Under": 1.877,
-     "224.5 Over": 1.84,
-     "224.5 Under": 1.94
-    },
-    "n": 18
-   },
-   "3423722": {
-    "ms": {
-     "2": 0.1307,
-     "0": 0.8693
-    },
-    "hnd": {
-     "-15.5": 0.498
-    },
-    "au": {
-     "220.5": 0.5059
-    },
-    "oran": {
-     "2": 7.289,
-     "1": 1.084,
-     "hnd -15.5 2": 1.893,
-     "hnd -15.5 1": 1.908,
-     "220.5 Over": 1.861,
-     "220.5 Under": 1.906
-    },
-    "n": 22
-   },
-   "3423724": {
-    "ms": {
-     "2": 0.7169,
-     "0": 0.2831
-    },
-    "hnd": {
-     "7.5": 0.4967
-    },
-    "au": {
-     "223.5": 0.5044,
-     "224.5": 0.4986
-    },
-    "oran": {
-     "2": 1.298,
-     "1": 3.288,
-     "hnd 7.5 2": 1.896,
-     "hnd 7.5 1": 1.921,
-     "223.5 Over": 1.876,
-     "223.5 Under": 1.909,
-     "224.5 Over": 1.858,
-     "224.5 Under": 1.848
+     "2": 2.782,
+     "1": 2.393,
+     "X": 3.29,
+     "2.5 Over": 1.811,
+     "2.5 Under": 1.911
     },
     "n": 21
    },
-   "3420677": {
+   "3423260": {
     "ms": {
-     "2": 0.2037,
-     "0": 0.531,
-     "1": 0.2653
+     "0": 0.3407,
+     "2": 0.3792,
+     "1": 0.2801
     },
     "au": {
-     "2.5": 0.466
+     "2.5": 0.4849
     },
     "oran": {
-     "2": 4.686,
-     "1": 1.796,
-     "X": 3.595,
-     "2.5 Over": 2.029,
-     "2.5 Under": 1.771
+     "1": 2.716,
+     "2": 2.438,
+     "X": 3.301,
+     "2.5 Over": 1.921,
+     "2.5 Under": 1.809
+    },
+    "n": 21
+   },
+   "3423262": {
+    "ms": {
+     "2": 0.2643,
+     "0": 0.4665,
+     "1": 0.2691
+    },
+    "au": {
+     "2.5": 0.5268
+    },
+    "oran": {
+     "2": 3.5,
+     "1": 1.982,
+     "X": 3.437,
+     "2.5 Over": 1.765,
+     "2.5 Under": 1.964
+    },
+    "n": 21
+   },
+   "3423263": {
+    "ms": {
+     "2": 0.3635,
+     "0": 0.3627,
+     "1": 0.2738
+    },
+    "au": {
+     "2.5": 0.5856
+    },
+    "oran": {
+     "2": 2.54,
+     "1": 2.546,
+     "X": 3.373,
+     "2.5 Over": 1.571,
+     "2.5 Under": 2.22
+    },
+    "n": 21
+   },
+   "3423265": {
+    "ms": {
+     "0": 0.381,
+     "2": 0.3122,
+     "1": 0.3069
+    },
+    "au": {
+     "2.5": 0.4108
+    },
+    "oran": {
+     "1": 2.427,
+     "2": 2.96,
+     "X": 3.012,
+     "2.5 Over": 2.251,
+     "2.5 Under": 1.568
+    },
+    "n": 21
+   },
+   "3423266": {
+    "ms": {
+     "0": 0.3419,
+     "2": 0.3779,
+     "1": 0.2802
+    },
+    "au": {
+     "2.5": 0.4955
+    },
+    "oran": {
+     "1": 2.71,
+     "2": 2.452,
+     "X": 3.307,
+     "2.5 Over": 1.877,
+     "2.5 Under": 1.844
+    },
+    "n": 21
+   },
+   "3423119": {
+    "ms": {
+     "0": 0.276,
+     "2": 0.4729,
+     "1": 0.2511
+    },
+    "au": {
+     "2.5": 0.5937
+    },
+    "oran": {
+     "1": 3.445,
+     "2": 2.009,
+     "X": 3.787,
+     "2.5 Over": 1.584,
+     "2.5 Under": 2.315
+    },
+    "n": 24
+   },
+   "3423120": {
+    "ms": {
+     "0": 0.3511,
+     "2": 0.3329,
+     "1": 0.316
+    },
+    "au": {
+     "2.5": 0.3895
+    },
+    "oran": {
+     "1": 2.711,
+     "2": 2.859,
+     "X": 3.012,
+     "2.5 Over": 2.423,
+     "2.5 Under": 1.545
     },
     "n": 25
    },
-   "3420696": {
+   "3423121": {
     "ms": {
-     "2": 0.3468,
-     "0": 0.6532
-    },
-    "hnd": {
-     "-5.5": 0.4974
+     "0": 0.6612,
+     "2": 0.1679,
+     "1": 0.1708
     },
     "au": {
-     "186.5": 0.5017
+     "4.5": 0.4543
     },
     "oran": {
-     "2": 2.693,
-     "1": 1.43,
-     "hnd -5.5 2": 1.86,
-     "hnd -5.5 1": 1.88,
-     "186.5 Over": 1.863,
-     "186.5 Under": 1.875
+     "1": 1.432,
+     "2": 5.674,
+     "X": 5.551,
+     "4.5 Over": 2.077,
+     "4.5 Under": 1.729
     },
-    "n": 6
+    "n": 25
+   },
+   "3423122": {
+    "ms": {
+     "2": 0.5224,
+     "0": 0.224,
+     "1": 0.2536
+    },
+    "au": {
+     "2.5": 0.5346
+    },
+    "oran": {
+     "2": 1.819,
+     "1": 4.245,
+     "X": 3.748,
+     "2.5 Over": 1.763,
+     "2.5 Under": 2.025
+    },
+    "n": 25
+   },
+   "3423123": {
+    "ms": {
+     "0": 0.4173,
+     "2": 0.2904,
+     "1": 0.2922
+    },
+    "au": {
+     "2.5": 0.4747
+    },
+    "oran": {
+     "1": 2.279,
+     "2": 3.276,
+     "X": 3.255,
+     "2.5 Over": 1.996,
+     "2.5 Under": 1.803
+    },
+    "n": 25
+   },
+   "3423267": {
+    "ms": {
+     "0": 0.4928,
+     "2": 0.2521,
+     "1": 0.255
+    },
+    "au": {
+     "2.5": 0.5766
+    },
+    "oran": {
+     "1": 1.92,
+     "2": 3.755,
+     "X": 3.71,
+     "2.5 Over": 1.63,
+     "2.5 Under": 2.219
+    },
+    "n": 22
+   },
+   "3423268": {
+    "ms": {
+     "2": 0.4828,
+     "0": 0.2666,
+     "1": 0.2506
+    },
+    "au": {
+     "2.5": 0.5953
+    },
+    "oran": {
+     "2": 1.958,
+     "1": 3.547,
+     "X": 3.773,
+     "2.5 Over": 1.58,
+     "2.5 Under": 2.324
+    },
+    "n": 22
+   },
+   "3423270": {
+    "ms": {
+     "2": 0.1515,
+     "0": 0.6382,
+     "1": 0.2103
+    },
+    "au": {
+     "2.5": 0.5846
+    },
+    "oran": {
+     "2": 6.247,
+     "1": 1.48,
+     "X": 4.494,
+     "2.5 Over": 1.603,
+     "2.5 Under": 2.256
+    },
+    "n": 22
+   },
+   "3423271": {
+    "ms": {
+     "2": 0.1626,
+     "0": 0.5948,
+     "1": 0.2426
+    },
+    "au": {
+     "2.5": 0.4729
+    },
+    "oran": {
+     "2": 5.84,
+     "1": 1.593,
+     "X": 3.905,
+     "2.5 Over": 1.995,
+     "2.5 Under": 1.789
+    },
+    "n": 22
+   },
+   "3423151": {
+    "ms": {
+     "0": 0.3144,
+     "2": 0.4136,
+     "1": 0.272
+    },
+    "au": {
+     "2.5": 0.5371
+    },
+    "oran": {
+     "1": 2.953,
+     "2": 2.243,
+     "X": 3.41,
+     "2.5 Over": 1.732,
+     "2.5 Under": 2.009
+    },
+    "n": 18
+   },
+   "3423152": {
+    "ms": {
+     "0": 0.3185,
+     "2": 0.4146,
+     "1": 0.2669
+    },
+    "au": {
+     "2.5": 0.5659
+    },
+    "oran": {
+     "1": 2.912,
+     "2": 2.236,
+     "X": 3.474,
+     "2.5 Over": 1.644,
+     "2.5 Under": 2.142
+    },
+    "n": 18
+   },
+   "3423153": {
+    "ms": {
+     "0": 0.7119,
+     "2": 0.1199,
+     "1": 0.1681
+    },
+    "au": {
+     "3.5": 0.4849
+    },
+    "oran": {
+     "1": 1.303,
+     "2": 7.78,
+     "X": 5.546,
+     "3.5 Over": 1.923,
+     "3.5 Under": 1.811
+    },
+    "n": 18
+   },
+   "3423154": {
+    "ms": {
+     "0": 0.47,
+     "2": 0.2641,
+     "1": 0.2659
+    },
+    "au": {
+     "2.5": 0.5298
+    },
+    "oran": {
+     "1": 1.976,
+     "2": 3.517,
+     "X": 3.491,
+     "2.5 Over": 1.762,
+     "2.5 Under": 1.985
+    },
+    "n": 18
+   },
+   "3425766": {
+    "ms": {
+     "2": 0.8179,
+     "0": 0.0679,
+     "1": 0.1143
+    },
+    "au": {
+     "3.5": 0.578
+    },
+    "oran": {
+     "2": 1.165,
+     "1": 14.259,
+     "X": 8.378,
+     "3.5 Over": 1.62,
+     "3.5 Under": 2.219
+    },
+    "n": 21
+   },
+   "3425767": {
+    "ms": {
+     "0": 0.3634,
+     "2": 0.3453,
+     "1": 0.2912
+    },
+    "au": {
+     "2.5": 0.4691
+    },
+    "oran": {
+     "1": 2.623,
+     "2": 2.761,
+     "X": 3.274,
+     "2.5 Over": 2.022,
+     "2.5 Under": 1.786
+    },
+    "n": 21
+   },
+   "3425768": {
+    "ms": {
+     "2": 0.5718,
+     "0": 0.1928,
+     "1": 0.2354
+    },
+    "au": {
+     "2.5": 0.5588
+    },
+    "oran": {
+     "2": 1.669,
+     "1": 4.959,
+     "X": 4.056,
+     "2.5 Over": 1.696,
+     "2.5 Under": 2.147
+    },
+    "n": 20
+   },
+   "3425774": {
+    "ms": {
+     "2": 0.1906,
+     "0": 0.5843,
+     "1": 0.2251
+    },
+    "au": {
+     "2.5": 0.5895
+    },
+    "oran": {
+     "2": 5.002,
+     "1": 1.629,
+     "X": 4.23,
+     "2.5 Over": 1.594,
+     "2.5 Under": 2.29
+    },
+    "n": 21
+   },
+   "3423142": {
+    "ms": {
+     "2": 0.1186,
+     "0": 0.7286,
+     "1": 0.1528
+    },
+    "au": {
+     "3.5": 0.5449
+    },
+    "oran": {
+     "2": 7.744,
+     "1": 1.238,
+     "X": 5.93,
+     "3.5 Over": 1.682,
+     "3.5 Under": 2.014
+    },
+    "n": 13
+   },
+   "3423143": {
+    "ms": {
+     "0": 0.4691,
+     "2": 0.2741,
+     "1": 0.2567
+    },
+    "au": {
+     "2.5": 0.5529
+    },
+    "oran": {
+     "1": 1.921,
+     "2": 3.294,
+     "X": 3.511,
+     "2.5 Over": 1.667,
+     "2.5 Under": 2.062
+    },
+    "n": 14
    }
   },
   "sportmonks_oran": {
-   "3420677": {
+   "3423151": {
     "o": {
-     "ust 1.5 Üst": 1.33,
-     "ust 1.5 Alt": 3.23,
-     "ms 0 1": 1.7953,
-     "ms 0 X": 3.5382,
-     "ms 0 2": 4.5659,
-     "ev 1.5 Üst": 1.938,
-     "ev 1.5 Alt": 1.846,
-     "dep 1.5 Üst": 3.826,
-     "dep 1.5 Alt": 1.248,
-     "kg 0 Var": 1.8817,
-     "kg 0 Yok": 1.8717,
-     "ust 2.5 Üst": 2.0543,
-     "ust 2.5 Alt": 1.7829,
-     "evkor 5.5 Alt": 1.83,
-     "evkor 5.5 Üst": 1.83,
-     "depkor 3.5 Üst": 1.66,
-     "depkor 3.5 Alt": 2.1,
-     "kor 6.5 Üst": 1.0933,
-     "kor 6.5 Alt": 5.1733,
-     "iy 0.5 Üst": 1.3943,
-     "iy 0.5 Alt": 2.8529,
-     "ev 3.5 Üst": 8.8,
-     "ev 3.5 Alt": 1.04,
-     "iy 1.5 Üst": 2.9043,
-     "iy 1.5 Alt": 1.3843,
-     "iy 2.5 Üst": 7.5,
-     "iy 2.5 Alt": 1.0717,
-     "dep 0.5 Üst": 1.546,
-     "dep 0.5 Alt": 2.338,
-     "kor 9.5 Alt": 1.938,
-     "kor 9.5 Üst": 1.786,
-     "ust 4.5 Üst": 7.318,
-     "ust 4.5 Alt": 1.07,
-     "ust 0.5 Alt": 9.575,
-     "ust 0.5 Üst": 1.0375,
-     "ust 5.5 Üst": 13.6167,
-     "ust 5.5 Alt": 1.0233,
-     "ust 6.5 Üst": 36.0,
+     "ust 3.5 Alt": 1.3667,
+     "ust 3.5 Üst": 2.8917,
+     "ms 0 2": 2.2347,
+     "ms 0 1": 2.9794,
+     "ms 0 X": 3.4276,
+     "ust 4.5 Üst": 5.4817,
+     "ust 4.5 Alt": 1.12,
+     "iykor 4.5 Üst": 1.75,
+     "iykor 4.5 Alt": 2.05,
+     "kor 10.5 Üst": 1.85,
+     "kor 10.5 Alt": 1.86,
+     "evkor 4.5 Üst": 1.72,
+     "evkor 4.5 Alt": 2.0,
+     "depkor 5.5 Üst": 1.9,
+     "depkor 5.5 Alt": 1.8,
+     "ust 0.5 Üst": 1.03,
+     "ust 0.5 Alt": 11.875,
+     "ust 1.5 Üst": 1.215,
+     "ust 1.5 Alt": 3.965,
+     "ust 6.5 Üst": 22.6667,
      "ust 6.5 Alt": 1.01,
-     "ev 2.5 Alt": 1.226,
-     "ev 2.5 Üst": 3.972,
-     "dep 2.5 Üst": 10.6667,
-     "dep 2.5 Alt": 1.03,
-     "ust 3.5 Alt": 1.274,
-     "ust 3.5 Üst": 3.594,
-     "iy 3.5 Üst": 16.3333,
-     "iy 3.5 Alt": 1.0167,
-     "ev 0.5 Üst": 1.1533,
-     "ev 0.5 Alt": 4.5533,
-     "kor 8.5 Alt": 2.52,
-     "kor 8.5 Üst": 1.4475,
-     "kor 10.5 Üst": 2.2525,
-     "kor 10.5 Alt": 1.5675,
-     "kor 5.5 Üst": 1.03,
-     "kor 5.5 Alt": 8.35,
-     "iykor 4.5 Alt": 1.85,
-     "iykor 4.5 Üst": 1.95,
-     "kor 4.5 Üst": 1.01,
-     "kor 4.5 Alt": 13.0,
-     "kor 7.5 Üst": 1.2333,
-     "kor 7.5 Alt": 3.39,
-     "kor 11.5 Üst": 2.9733,
-     "kor 11.5 Alt": 1.3167,
-     "kor 12.5 Üst": 4.09,
-     "kor 12.5 Alt": 1.1633,
-     "kor 13.5 Üst": 5.7,
-     "kor 13.5 Alt": 1.08,
-     "kor 14.5 Üst": 9.0,
-     "kor 14.5 Alt": 1.03
+     "iy 2.5 Alt": 1.09,
+     "iy 2.5 Üst": 6.0667,
+     "kg 0 Var": 1.6083,
+     "kg 0 Yok": 2.1967,
+     "dep 0.5 Üst": 1.184,
+     "dep 0.5 Alt": 4.266,
+     "ust 5.5 Alt": 1.04,
+     "ust 5.5 Üst": 10.25,
+     "iy 0.5 Üst": 1.3143,
+     "iy 0.5 Alt": 3.2,
+     "ev 1.5 Üst": 2.492,
+     "ev 1.5 Alt": 1.504,
+     "ev 2.5 Üst": 5.7875,
+     "ev 2.5 Alt": 1.0975,
+     "ev 0.5 Üst": 1.284,
+     "ev 0.5 Alt": 3.358,
+     "kor 7.5 Üst": 1.125,
+     "kor 7.5 Alt": 4.36,
+     "kor 12.5 Alt": 1.285,
+     "kor 12.5 Üst": 2.915,
+     "kor 13.5 Alt": 1.16,
+     "kor 13.5 Üst": 3.925,
+     "kor 11.5 Alt": 1.5167,
+     "kor 11.5 Üst": 2.3233,
+     "kor 6.5 Alt": 5.32,
+     "kor 6.5 Üst": 1.05,
+     "kor 14.5 Üst": 4.55,
+     "kor 14.5 Alt": 1.09,
+     "kor 9.5 Üst": 1.5033,
+     "kor 9.5 Alt": 2.35,
+     "iy 3.5 Alt": 1.0225,
+     "iy 3.5 Üst": 14.5,
+     "iy 1.5 Alt": 1.4714,
+     "iy 1.5 Üst": 2.5114,
+     "dep 1.5 Alt": 1.734,
+     "dep 1.5 Üst": 2.048,
+     "dep 2.5 Üst": 4.322,
+     "dep 2.5 Alt": 1.186,
+     "dep 3.5 Üst": 9.0,
+     "dep 3.5 Alt": 1.05,
+     "kor 8.5 Üst": 1.26,
+     "kor 8.5 Alt": 3.06,
+     "ust 2.5 Üst": 1.7686,
+     "ust 2.5 Alt": 2.0143
     },
     "pd": {
-     "ust 1.5 Üst": 0.7079,
-     "ust 1.5 Alt": 0.2921,
-     "ms 0 1": 0.5258,
-     "ms 0 X": 0.267,
-     "ms 0 2": 0.2072,
-     "ev 1.5 Üst": 0.4878,
-     "ev 1.5 Alt": 0.5122,
-     "dep 1.5 Üst": 0.2462,
-     "dep 1.5 Alt": 0.7538,
-     "kg 0 Var": 0.4986,
-     "kg 0 Yok": 0.5014,
-     "ust 2.5 Üst": 0.4647,
-     "ust 2.5 Alt": 0.5353,
-     "evkor 5.5 Alt": 0.5,
-     "evkor 5.5 Üst": 0.5,
-     "depkor 3.5 Üst": 0.5585,
-     "depkor 3.5 Alt": 0.4415,
-     "kor 6.5 Üst": 0.8245,
-     "kor 6.5 Alt": 0.1755,
-     "iy 0.5 Üst": 0.6714,
-     "iy 0.5 Alt": 0.3286,
-     "ev 3.5 Üst": 0.1064,
-     "ev 3.5 Alt": 0.8936,
-     "iy 1.5 Üst": 0.3233,
-     "iy 1.5 Alt": 0.6767,
-     "iy 2.5 Üst": 0.1262,
-     "iy 2.5 Alt": 0.8738,
-     "dep 0.5 Üst": 0.602,
-     "dep 0.5 Alt": 0.398,
-     "kor 9.5 Alt": 0.4796,
-     "kor 9.5 Üst": 0.5204,
-     "ust 4.5 Üst": 0.1278,
-     "ust 4.5 Alt": 0.8722,
-     "ust 0.5 Alt": 0.0984,
-     "ust 0.5 Üst": 0.9016,
-     "ust 5.5 Üst": 0.0727,
-     "ust 5.5 Alt": 0.9273,
-     "ust 6.5 Üst": 0.0273,
-     "ust 6.5 Alt": 0.9727,
-     "ev 2.5 Alt": 0.7638,
-     "ev 2.5 Üst": 0.2362,
-     "dep 2.5 Üst": 0.0886,
-     "dep 2.5 Alt": 0.9114,
-     "ust 3.5 Alt": 0.738,
-     "ust 3.5 Üst": 0.262,
-     "iy 3.5 Üst": 0.0625,
-     "iy 3.5 Alt": 0.9375,
-     "ev 0.5 Üst": 0.7973,
-     "ev 0.5 Alt": 0.2027,
-     "kor 8.5 Alt": 0.3649,
-     "kor 8.5 Üst": 0.6351,
-     "kor 10.5 Üst": 0.4106,
-     "kor 10.5 Alt": 0.5894,
-     "kor 5.5 Üst": 0.89,
-     "kor 5.5 Alt": 0.11,
-     "iykor 4.5 Alt": 0.5132,
-     "iykor 4.5 Üst": 0.4868,
-     "kor 4.5 Üst": 0.9279,
-     "kor 4.5 Alt": 0.0721,
-     "kor 7.5 Üst": 0.733,
-     "kor 7.5 Alt": 0.267,
-     "kor 11.5 Üst": 0.308,
-     "kor 11.5 Alt": 0.692,
-     "kor 12.5 Üst": 0.2245,
-     "kor 12.5 Alt": 0.7755,
-     "kor 13.5 Üst": 0.1638,
-     "kor 13.5 Alt": 0.8362,
-     "kor 14.5 Üst": 0.1027,
-     "kor 14.5 Alt": 0.8973
+     "ust 3.5 Alt": 0.6791,
+     "ust 3.5 Üst": 0.3209,
+     "ms 0 2": 0.4162,
+     "ms 0 1": 0.3125,
+     "ms 0 X": 0.2714,
+     "ust 4.5 Üst": 0.1697,
+     "ust 4.5 Alt": 0.8303,
+     "iykor 4.5 Üst": 0.5395,
+     "iykor 4.5 Alt": 0.4605,
+     "kor 10.5 Üst": 0.5014,
+     "kor 10.5 Alt": 0.4986,
+     "evkor 4.5 Üst": 0.5376,
+     "evkor 4.5 Alt": 0.4624,
+     "depkor 5.5 Üst": 0.4865,
+     "depkor 5.5 Alt": 0.5135,
+     "ust 0.5 Üst": 0.9185,
+     "ust 0.5 Alt": 0.0815,
+     "ust 1.5 Üst": 0.7653,
+     "ust 1.5 Alt": 0.2347,
+     "ust 6.5 Üst": 0.0431,
+     "ust 6.5 Alt": 0.9569,
+     "iy 2.5 Alt": 0.8469,
+     "iy 2.5 Üst": 0.1531,
+     "kg 0 Var": 0.5772,
+     "kg 0 Yok": 0.4228,
+     "dep 0.5 Üst": 0.7824,
+     "dep 0.5 Alt": 0.2176,
+     "ust 5.5 Alt": 0.9063,
+     "ust 5.5 Üst": 0.0937,
+     "iy 0.5 Üst": 0.7085,
+     "iy 0.5 Alt": 0.2915,
+     "ev 1.5 Üst": 0.3766,
+     "ev 1.5 Alt": 0.6234,
+     "ev 2.5 Üst": 0.1599,
+     "ev 2.5 Alt": 0.8401,
+     "ev 0.5 Üst": 0.7233,
+     "ev 0.5 Alt": 0.2767,
+     "kor 7.5 Üst": 0.7938,
+     "kor 7.5 Alt": 0.2062,
+     "kor 12.5 Alt": 0.6936,
+     "kor 12.5 Üst": 0.3064,
+     "kor 13.5 Alt": 0.7706,
+     "kor 13.5 Üst": 0.2294,
+     "kor 11.5 Alt": 0.6049,
+     "kor 11.5 Üst": 0.3951,
+     "kor 6.5 Alt": 0.1648,
+     "kor 6.5 Üst": 0.8352,
+     "kor 14.5 Üst": 0.1933,
+     "kor 14.5 Alt": 0.8067,
+     "kor 9.5 Üst": 0.6099,
+     "kor 9.5 Alt": 0.3901,
+     "iy 3.5 Alt": 0.9304,
+     "iy 3.5 Üst": 0.0696,
+     "iy 1.5 Alt": 0.6303,
+     "iy 1.5 Üst": 0.3697,
+     "dep 1.5 Alt": 0.5414,
+     "dep 1.5 Üst": 0.4586,
+     "dep 2.5 Üst": 0.2157,
+     "dep 2.5 Alt": 0.7843,
+     "dep 3.5 Üst": 0.1045,
+     "dep 3.5 Alt": 0.8955,
+     "kor 8.5 Üst": 0.708,
+     "kor 8.5 Alt": 0.292,
+     "ust 2.5 Üst": 0.5325,
+     "ust 2.5 Alt": 0.4675
     },
     "n": 17
+   },
+   "3423152": {
+    "o": {
+     "ms 0 1": 2.858,
+     "ms 0 X": 3.534,
+     "ms 0 2": 2.246,
+     "ust 5.5 Üst": 9.16,
+     "ust 5.5 Alt": 1.034,
+     "ust 6.5 Üst": 19.6667,
+     "ust 6.5 Alt": 1.0167,
+     "kg 0 Var": 1.525,
+     "kg 0 Yok": 2.38,
+     "kor 10.5 Üst": 1.7525,
+     "kor 10.5 Alt": 1.965,
+     "iy 2.5 Üst": 5.4167,
+     "iy 2.5 Alt": 1.1167,
+     "evkor 4.5 Alt": 2.0,
+     "evkor 4.5 Üst": 1.72,
+     "depkor 5.5 Üst": 1.83,
+     "depkor 5.5 Alt": 1.83,
+     "ust 2.5 Üst": 1.6633,
+     "ust 2.5 Alt": 2.165,
+     "ust 0.5 Üst": 1.0225,
+     "ust 0.5 Alt": 13.1,
+     "ust 1.5 Üst": 1.1883,
+     "ust 1.5 Alt": 4.3017,
+     "ust 3.5 Üst": 2.64,
+     "ust 3.5 Alt": 1.435,
+     "ust 4.5 Üst": 4.79,
+     "ust 4.5 Alt": 1.1517,
+     "iy 0.5 Üst": 1.2767,
+     "iy 0.5 Alt": 3.4167,
+     "iy 1.5 Üst": 2.3714,
+     "iy 1.5 Alt": 1.5229,
+     "iy 3.5 Üst": 14.0,
+     "iy 3.5 Alt": 1.025,
+     "kor 9.5 Alt": 2.505,
+     "kor 9.5 Üst": 1.415,
+     "ev 0.5 Üst": 1.254,
+     "ev 0.5 Alt": 3.642,
+     "ev 1.5 Üst": 2.3,
+     "ev 1.5 Alt": 1.59,
+     "kor 11.5 Üst": 2.15,
+     "kor 11.5 Alt": 1.6167,
+     "dep 2.5 Alt": 1.2133,
+     "dep 2.5 Üst": 3.96,
+     "dep 3.5 Üst": 8.1,
+     "dep 3.5 Alt": 1.04,
+     "dep 1.5 Üst": 1.9867,
+     "dep 1.5 Alt": 1.8033,
+     "dep 0.5 Üst": 1.1833,
+     "dep 0.5 Alt": 4.5267,
+     "ev 2.5 Üst": 4.9125,
+     "ev 2.5 Alt": 1.1425,
+     "kor 13.5 Üst": 3.555,
+     "kor 13.5 Alt": 1.195,
+     "kor 7.5 Üst": 1.105,
+     "kor 7.5 Alt": 4.75,
+     "kor 12.5 Üst": 2.725,
+     "kor 12.5 Alt": 1.35,
+     "kor 8.5 Üst": 1.22,
+     "kor 8.5 Alt": 3.335,
+     "kor 14.5 Üst": 4.17,
+     "kor 14.5 Alt": 1.12
+    },
+    "pd": {
+     "ms 0 1": 0.3247,
+     "ms 0 X": 0.2624,
+     "ms 0 2": 0.4128,
+     "ust 5.5 Üst": 0.1024,
+     "ust 5.5 Alt": 0.8976,
+     "ust 6.5 Üst": 0.0493,
+     "ust 6.5 Alt": 0.9507,
+     "kg 0 Var": 0.6093,
+     "kg 0 Yok": 0.3907,
+     "kor 10.5 Üst": 0.5286,
+     "kor 10.5 Alt": 0.4714,
+     "iy 2.5 Üst": 0.1724,
+     "iy 2.5 Alt": 0.8276,
+     "evkor 4.5 Alt": 0.4624,
+     "evkor 4.5 Üst": 0.5376,
+     "depkor 5.5 Üst": 0.5,
+     "depkor 5.5 Alt": 0.5,
+     "ust 2.5 Üst": 0.5655,
+     "ust 2.5 Alt": 0.4345,
+     "ust 0.5 Üst": 0.9257,
+     "ust 0.5 Alt": 0.0743,
+     "ust 1.5 Üst": 0.7834,
+     "ust 1.5 Alt": 0.2166,
+     "ust 3.5 Üst": 0.3525,
+     "ust 3.5 Alt": 0.6475,
+     "ust 4.5 Üst": 0.1943,
+     "ust 4.5 Alt": 0.8057,
+     "iy 0.5 Üst": 0.7279,
+     "iy 0.5 Alt": 0.2721,
+     "iy 1.5 Üst": 0.3912,
+     "iy 1.5 Alt": 0.6088,
+     "iy 3.5 Üst": 0.0703,
+     "iy 3.5 Alt": 0.9297,
+     "kor 9.5 Alt": 0.361,
+     "kor 9.5 Üst": 0.639,
+     "ev 0.5 Üst": 0.7437,
+     "ev 0.5 Alt": 0.2563,
+     "ev 1.5 Üst": 0.4092,
+     "ev 1.5 Alt": 0.5908,
+     "kor 11.5 Üst": 0.4292,
+     "kor 11.5 Alt": 0.5708,
+     "dep 2.5 Alt": 0.7649,
+     "dep 2.5 Üst": 0.2351,
+     "dep 3.5 Üst": 0.1148,
+     "dep 3.5 Alt": 0.8852,
+     "dep 1.5 Üst": 0.4759,
+     "dep 1.5 Alt": 0.5241,
+     "dep 0.5 Üst": 0.7927,
+     "dep 0.5 Alt": 0.2073,
+     "ev 2.5 Üst": 0.1899,
+     "ev 2.5 Alt": 0.8101,
+     "kor 13.5 Üst": 0.2527,
+     "kor 13.5 Alt": 0.7473,
+     "kor 7.5 Üst": 0.8101,
+     "kor 7.5 Alt": 0.1899,
+     "kor 12.5 Üst": 0.3315,
+     "kor 12.5 Alt": 0.6685,
+     "kor 8.5 Üst": 0.7318,
+     "kor 8.5 Alt": 0.2682,
+     "kor 14.5 Üst": 0.2117,
+     "kor 14.5 Alt": 0.7883
+    },
+    "n": 16
+   },
+   "3423153": {
+    "o": {
+     "ev 3.5 Alt": 1.308,
+     "ev 3.5 Üst": 3.222,
+     "ms 0 X": 5.5594,
+     "ms 0 2": 7.7065,
+     "ms 0 1": 1.3118,
+     "iy 0.5 Üst": 1.1583,
+     "iy 0.5 Alt": 4.53,
+     "iy 1.5 Üst": 1.9263,
+     "iy 1.5 Alt": 1.8163,
+     "iy 2.5 Üst": 3.8333,
+     "iy 2.5 Alt": 1.2183,
+     "iy 3.5 Alt": 1.046,
+     "iy 3.5 Üst": 8.84,
+     "iy 4.5 Alt": 1.015,
+     "iy 4.5 Üst": 18.75,
+     "ust 4.5 Üst": 3.0867,
+     "ust 4.5 Alt": 1.3333,
+     "ev 1.5 Alt": 3.562,
+     "ev 1.5 Üst": 1.252,
+     "ust 1.5 Alt": 6.7967,
+     "ust 1.5 Üst": 1.0767,
+     "kg 0 Var": 1.6033,
+     "kg 0 Yok": 2.2133,
+     "evkor 6.5 Alt": 2.1,
+     "evkor 6.5 Üst": 1.66,
+     "ust 3.5 Üst": 1.9343,
+     "ust 3.5 Alt": 1.8386,
+     "kor 14.5 Alt": 1.1,
+     "kor 14.5 Üst": 4.35,
+     "dep 2.5 Üst": 10.0,
+     "dep 2.5 Alt": 1.04,
+     "dep 0.5 Üst": 1.536,
+     "dep 0.5 Alt": 2.392,
+     "ust 2.5 Üst": 1.3433,
+     "ust 2.5 Alt": 3.025,
+     "ust 5.5 Üst": 5.4933,
+     "ust 5.5 Alt": 1.1183,
+     "ust 6.5 Üst": 10.125,
+     "ust 6.5 Alt": 1.045,
+     "ust 7.5 Üst": 19.6667,
+     "ust 7.5 Alt": 1.0167,
+     "kor 10.5 Üst": 1.8025,
+     "kor 10.5 Alt": 1.9075,
+     "kor 11.5 Üst": 2.24,
+     "kor 11.5 Alt": 1.57,
+     "ust 0.5 Üst": 1.01,
+     "ust 0.5 Alt": 22.3,
+     "kor 9.5 Üst": 1.46,
+     "kor 9.5 Alt": 2.4567,
+     "ev 2.5 Üst": 1.89,
+     "ev 2.5 Alt": 1.842,
+     "ev 0.5 Üst": 1.01,
+     "ev 0.5 Alt": 10.5,
+     "dep 1.5 Alt": 1.256,
+     "dep 1.5 Üst": 3.528,
+     "ev 4.5 Alt": 1.1,
+     "ev 4.5 Üst": 5.75,
+     "kor 12.5 Üst": 2.885,
+     "kor 12.5 Alt": 1.315,
+     "kor 8.5 Üst": 1.25,
+     "kor 8.5 Alt": 3.125,
+     "kor 13.5 Üst": 3.77,
+     "kor 13.5 Alt": 1.175,
+     "kor 7.5 Üst": 1.12,
+     "kor 7.5 Alt": 4.475,
+     "depkor 3.5 Üst": 2.1,
+     "depkor 3.5 Alt": 1.66
+    },
+    "pd": {
+     "ev 3.5 Alt": 0.711,
+     "ev 3.5 Üst": 0.289,
+     "ms 0 X": 0.1681,
+     "ms 0 2": 0.1214,
+     "ms 0 1": 0.7105,
+     "iy 0.5 Üst": 0.7962,
+     "iy 0.5 Alt": 0.2038,
+     "iy 1.5 Üst": 0.4853,
+     "iy 1.5 Alt": 0.5147,
+     "iy 2.5 Üst": 0.2416,
+     "iy 2.5 Alt": 0.7584,
+     "iy 3.5 Alt": 0.8933,
+     "iy 3.5 Üst": 0.1067,
+     "iy 4.5 Alt": 0.9438,
+     "iy 4.5 Üst": 0.0562,
+     "ust 4.5 Üst": 0.3018,
+     "ust 4.5 Alt": 0.6982,
+     "ev 1.5 Alt": 0.2606,
+     "ev 1.5 Üst": 0.7394,
+     "ust 1.5 Alt": 0.137,
+     "ust 1.5 Üst": 0.863,
+     "kg 0 Var": 0.5798,
+     "kg 0 Yok": 0.4202,
+     "evkor 6.5 Alt": 0.4415,
+     "evkor 6.5 Üst": 0.5585,
+     "ust 3.5 Üst": 0.4874,
+     "ust 3.5 Alt": 0.5126,
+     "kor 14.5 Alt": 0.7982,
+     "kor 14.5 Üst": 0.2018,
+     "dep 2.5 Üst": 0.0942,
+     "dep 2.5 Alt": 0.9058,
+     "dep 0.5 Üst": 0.6088,
+     "dep 0.5 Alt": 0.3912,
+     "ust 2.5 Üst": 0.6924,
+     "ust 2.5 Alt": 0.3076,
+     "ust 5.5 Üst": 0.1696,
+     "ust 5.5 Alt": 0.8304,
+     "ust 6.5 Üst": 0.0936,
+     "ust 6.5 Alt": 0.9064,
+     "ust 7.5 Üst": 0.0493,
+     "ust 7.5 Alt": 0.9507,
+     "kor 10.5 Üst": 0.514,
+     "kor 10.5 Alt": 0.486,
+     "kor 11.5 Üst": 0.4121,
+     "kor 11.5 Alt": 0.5879,
+     "ust 0.5 Üst": 0.953,
+     "ust 0.5 Alt": 0.047,
+     "kor 9.5 Üst": 0.6269,
+     "kor 9.5 Alt": 0.3731,
+     "ev 2.5 Üst": 0.4935,
+     "ev 2.5 Alt": 0.5065,
+     "ev 0.5 Üst": 0.9123,
+     "ev 0.5 Alt": 0.0877,
+     "dep 1.5 Alt": 0.737,
+     "dep 1.5 Üst": 0.263,
+     "ev 4.5 Alt": 0.8392,
+     "ev 4.5 Üst": 0.1608,
+     "kor 12.5 Üst": 0.3136,
+     "kor 12.5 Alt": 0.6864,
+     "kor 8.5 Üst": 0.7142,
+     "kor 8.5 Alt": 0.2858,
+     "kor 13.5 Üst": 0.2391,
+     "kor 13.5 Alt": 0.7609,
+     "kor 7.5 Üst": 0.7991,
+     "kor 7.5 Alt": 0.2009,
+     "depkor 3.5 Üst": 0.4415,
+     "depkor 3.5 Alt": 0.5585
+    },
+    "n": 17
+   },
+   "3423154": {
+    "o": {
+     "ms 0 2": 3.4771,
+     "ms 0 X": 3.4971,
+     "ms 0 1": 1.9965,
+     "ust 0.5 Üst": 1.0325,
+     "ust 0.5 Alt": 11.375,
+     "ust 3.5 Alt": 1.355,
+     "ust 3.5 Üst": 2.965,
+     "ev 1.5 Üst": 1.892,
+     "ev 1.5 Alt": 1.848,
+     "dep 1.5 Alt": 1.396,
+     "dep 1.5 Üst": 2.804,
+     "kor 10.5 Üst": 1.91,
+     "kor 10.5 Alt": 1.8025,
+     "ust 5.5 Üst": 10.5,
+     "ust 5.5 Alt": 1.04,
+     "ust 1.5 Alt": 3.8267,
+     "ust 1.5 Üst": 1.2283,
+     "ust 4.5 Alt": 1.1133,
+     "ust 4.5 Üst": 5.67,
+     "ust 6.5 Alt": 1.01,
+     "ust 6.5 Üst": 24.0,
+     "iy 2.5 Alt": 1.085,
+     "iy 2.5 Üst": 6.2,
+     "iy 3.5 Alt": 1.0225,
+     "iy 3.5 Üst": 14.75,
+     "iy 0.5 Üst": 1.3257,
+     "iy 0.5 Alt": 3.1229,
+     "dep 0.5 Üst": 1.354,
+     "dep 0.5 Alt": 2.934,
+     "kg 0 Yok": 2.0967,
+     "kg 0 Var": 1.6717,
+     "ust 2.5 Üst": 1.79,
+     "ust 2.5 Alt": 1.9857,
+     "iy 1.5 Üst": 2.5671,
+     "iy 1.5 Alt": 1.4543,
+     "kor 9.5 Üst": 1.5567,
+     "kor 9.5 Alt": 2.2333,
+     "depkor 4.5 Alt": 1.72,
+     "depkor 4.5 Üst": 2.0,
+     "ev 2.5 Üst": 3.826,
+     "ev 2.5 Alt": 1.222,
+     "dep 2.5 Üst": 6.825,
+     "dep 2.5 Alt": 1.06,
+     "kor 6.5 Üst": 1.06,
+     "kor 6.5 Alt": 5.09,
+     "kor 12.5 Üst": 3.06,
+     "kor 12.5 Alt": 1.26,
+     "kor 13.5 Üst": 4.11,
+     "kor 13.5 Alt": 1.145,
+     "ev 0.5 Üst": 1.1467,
+     "ev 0.5 Alt": 4.47,
+     "ev 3.5 Üst": 8.2333,
+     "ev 3.5 Alt": 1.0333,
+     "kor 8.5 Üst": 1.285,
+     "kor 8.5 Alt": 2.925,
+     "kor 7.5 Üst": 1.14,
+     "kor 7.5 Alt": 4.16,
+     "kor 11.5 Üst": 2.37,
+     "kor 11.5 Alt": 1.465,
+     "evkor 5.5 Üst": 1.72,
+     "evkor 5.5 Alt": 2.0,
+     "kor 14.5 Üst": 4.8,
+     "kor 14.5 Alt": 1.08
+    },
+    "pd": {
+     "ms 0 2": 0.2679,
+     "ms 0 X": 0.2661,
+     "ms 0 1": 0.466,
+     "ust 0.5 Üst": 0.9156,
+     "ust 0.5 Alt": 0.0844,
+     "ust 3.5 Alt": 0.6863,
+     "ust 3.5 Üst": 0.3137,
+     "ev 1.5 Üst": 0.4941,
+     "ev 1.5 Alt": 0.5059,
+     "dep 1.5 Alt": 0.6675,
+     "dep 1.5 Üst": 0.3325,
+     "kor 10.5 Üst": 0.4857,
+     "kor 10.5 Alt": 0.5143,
+     "ust 5.5 Üst": 0.092,
+     "ust 5.5 Alt": 0.908,
+     "ust 1.5 Alt": 0.2433,
+     "ust 1.5 Üst": 0.7567,
+     "ust 4.5 Alt": 0.8358,
+     "ust 4.5 Üst": 0.1642,
+     "ust 6.5 Alt": 0.9595,
+     "ust 6.5 Üst": 0.0405,
+     "iy 2.5 Alt": 0.8501,
+     "iy 2.5 Üst": 0.1499,
+     "iy 3.5 Alt": 0.9312,
+     "iy 3.5 Üst": 0.0688,
+     "iy 0.5 Üst": 0.7015,
+     "iy 0.5 Alt": 0.2985,
+     "dep 0.5 Üst": 0.6842,
+     "dep 0.5 Alt": 0.3158,
+     "kg 0 Yok": 0.4437,
+     "kg 0 Var": 0.5563,
+     "ust 2.5 Üst": 0.5259,
+     "ust 2.5 Alt": 0.4741,
+     "iy 1.5 Üst": 0.3617,
+     "iy 1.5 Alt": 0.6383,
+     "kor 9.5 Üst": 0.5893,
+     "kor 9.5 Alt": 0.4107,
+     "depkor 4.5 Alt": 0.5376,
+     "depkor 4.5 Üst": 0.4624,
+     "ev 2.5 Üst": 0.2424,
+     "ev 2.5 Alt": 0.7576,
+     "dep 2.5 Üst": 0.1345,
+     "dep 2.5 Alt": 0.8655,
+     "kor 6.5 Üst": 0.8276,
+     "kor 6.5 Alt": 0.1724,
+     "kor 12.5 Üst": 0.292,
+     "kor 12.5 Alt": 0.708,
+     "kor 13.5 Üst": 0.2188,
+     "kor 13.5 Alt": 0.7812,
+     "ev 0.5 Üst": 0.7956,
+     "ev 0.5 Alt": 0.2044,
+     "ev 3.5 Üst": 0.1125,
+     "ev 3.5 Alt": 0.8875,
+     "kor 8.5 Üst": 0.6943,
+     "kor 8.5 Alt": 0.3057,
+     "kor 7.5 Üst": 0.7837,
+     "kor 7.5 Alt": 0.2163,
+     "kor 11.5 Üst": 0.382,
+     "kor 11.5 Alt": 0.618,
+     "evkor 5.5 Üst": 0.5376,
+     "evkor 5.5 Alt": 0.4624,
+     "kor 14.5 Üst": 0.1837,
+     "kor 14.5 Alt": 0.8163
+    },
+    "n": 17
+   },
+   "3423250": {
+    "o": {
+     "dep 1.5 Alt": 1.234,
+     "dep 1.5 Üst": 3.984,
+     "ms 0 2": 4.0156,
+     "ms 0 1": 2.0175,
+     "ms 0 X": 3.2025,
+     "depkor 3.5 Üst": 1.72,
+     "depkor 3.5 Alt": 2.0,
+     "ust 3.5 Üst": 4.366,
+     "ust 3.5 Alt": 1.188,
+     "kg 0 Var": 2.0317,
+     "kg 0 Yok": 1.7217,
+     "ust 1.5 Üst": 1.44,
+     "ust 1.5 Alt": 2.6933,
+     "ust 0.5 Alt": 6.906,
+     "ust 0.5 Üst": 1.074,
+     "iy 2.5 Alt": 1.0467,
+     "iy 2.5 Üst": 9.0667,
+     "ev 0.5 Alt": 3.688,
+     "ev 0.5 Üst": 1.24,
+     "dep 0.5 Alt": 2.256,
+     "dep 0.5 Üst": 1.584,
+     "iykor 4.5 Üst": 2.0,
+     "iykor 4.5 Alt": 1.8,
+     "ust 4.5 Üst": 9.61,
+     "ust 4.5 Alt": 1.036,
+     "iy 0.5 Üst": 1.4843,
+     "iy 0.5 Alt": 2.5214,
+     "ust 2.5 Alt": 1.5767,
+     "ust 2.5 Üst": 2.4083,
+     "iy 1.5 Üst": 3.3233,
+     "iy 1.5 Alt": 1.3067,
+     "ust 5.5 Üst": 18.9833,
+     "ust 5.5 Alt": 1.0133,
+     "kor 9.5 Üst": 1.856,
+     "kor 9.5 Alt": 1.862,
+     "kor 10.5 Üst": 2.3425,
+     "kor 10.5 Alt": 1.5175,
+     "evkor 5.5 Üst": 1.9,
+     "evkor 5.5 Alt": 1.8,
+     "iy 3.5 Üst": 31.0,
+     "iy 3.5 Alt": 1.01,
+     "ev 2.5 Alt": 1.135,
+     "ev 2.5 Üst": 5.125,
+     "ev 1.5 Üst": 2.292,
+     "ev 1.5 Alt": 1.604,
+     "kor 4.5 Üst": 1.01,
+     "kor 4.5 Alt": 17.0,
+     "kor 13.5 Üst": 5.9167,
+     "kor 13.5 Alt": 1.0667,
+     "kor 15.5 Alt": 1.01,
+     "kor 15.5 Üst": 11.0,
+     "kor 8.5 Üst": 1.4925,
+     "kor 8.5 Alt": 2.4075,
+     "kor 12.5 Üst": 4.2567,
+     "kor 12.5 Alt": 1.15,
+     "kor 5.5 Üst": 1.025,
+     "kor 5.5 Alt": 8.55,
+     "kor 7.5 Üst": 1.2467,
+     "kor 7.5 Alt": 3.2967,
+     "kor 11.5 Üst": 3.08,
+     "kor 11.5 Alt": 1.2767,
+     "kor 6.5 Üst": 1.11,
+     "kor 6.5 Alt": 4.8967,
+     "kor 14.5 Alt": 1.05,
+     "kor 14.5 Üst": 8.0,
+     "dep 2.5 Üst": 9.5,
+     "dep 2.5 Alt": 1.03
+    },
+    "pd": {
+     "dep 1.5 Alt": 0.7627,
+     "dep 1.5 Üst": 0.2373,
+     "ms 0 2": 0.236,
+     "ms 0 1": 0.4687,
+     "ms 0 X": 0.2953,
+     "depkor 3.5 Üst": 0.5376,
+     "depkor 3.5 Alt": 0.4624,
+     "ust 3.5 Üst": 0.2144,
+     "ust 3.5 Alt": 0.7856,
+     "kg 0 Var": 0.4587,
+     "kg 0 Yok": 0.5413,
+     "ust 1.5 Üst": 0.6515,
+     "ust 1.5 Alt": 0.3485,
+     "ust 0.5 Alt": 0.1362,
+     "ust 0.5 Üst": 0.8638,
+     "iy 2.5 Alt": 0.8942,
+     "iy 2.5 Üst": 0.1058,
+     "ev 0.5 Alt": 0.2517,
+     "ev 0.5 Üst": 0.7483,
+     "dep 0.5 Alt": 0.4125,
+     "dep 0.5 Üst": 0.5875,
+     "iykor 4.5 Üst": 0.4737,
+     "iykor 4.5 Alt": 0.5263,
+     "ust 4.5 Üst": 0.0981,
+     "ust 4.5 Alt": 0.9019,
+     "iy 0.5 Üst": 0.6293,
+     "iy 0.5 Alt": 0.3707,
+     "ust 2.5 Alt": 0.6042,
+     "ust 2.5 Üst": 0.3958,
+     "iy 1.5 Üst": 0.2828,
+     "iy 1.5 Alt": 0.7172,
+     "ust 5.5 Üst": 0.0588,
+     "ust 5.5 Alt": 0.9412,
+     "kor 9.5 Üst": 0.5008,
+     "kor 9.5 Alt": 0.4992,
+     "kor 10.5 Üst": 0.3932,
+     "kor 10.5 Alt": 0.6068,
+     "evkor 5.5 Üst": 0.4865,
+     "evkor 5.5 Alt": 0.5135,
+     "iy 3.5 Üst": 0.0316,
+     "iy 3.5 Alt": 0.9684,
+     "ev 2.5 Alt": 0.8181,
+     "ev 2.5 Üst": 0.1819,
+     "ev 1.5 Üst": 0.4117,
+     "ev 1.5 Alt": 0.5883,
+     "kor 4.5 Üst": 0.9439,
+     "kor 4.5 Alt": 0.0561,
+     "kor 13.5 Üst": 0.1547,
+     "kor 13.5 Alt": 0.8453,
+     "kor 15.5 Alt": 0.9159,
+     "kor 15.5 Üst": 0.0841,
+     "kor 8.5 Üst": 0.6171,
+     "kor 8.5 Alt": 0.3829,
+     "kor 12.5 Üst": 0.2136,
+     "kor 12.5 Alt": 0.7864,
+     "kor 5.5 Üst": 0.8927,
+     "kor 5.5 Alt": 0.1073,
+     "kor 7.5 Üst": 0.7246,
+     "kor 7.5 Alt": 0.2754,
+     "kor 11.5 Üst": 0.2933,
+     "kor 11.5 Alt": 0.7067,
+     "kor 6.5 Üst": 0.8132,
+     "kor 6.5 Alt": 0.1868,
+     "kor 14.5 Alt": 0.884,
+     "kor 14.5 Üst": 0.116,
+     "dep 2.5 Üst": 0.0978,
+     "dep 2.5 Alt": 0.9022
+    },
+    "n": 16
+   },
+   "3423251": {
+    "o": {
+     "ev 0.5 Üst": 1.1667,
+     "ev 0.5 Alt": 4.6333,
+     "ust 1.5 Alt": 3.3183,
+     "ust 1.5 Üst": 1.31,
+     "ms 0 1": 1.8675,
+     "ms 0 X": 3.5381,
+     "ms 0 2": 4.245,
+     "iy 0.5 Üst": 1.3871,
+     "iy 0.5 Alt": 2.8671,
+     "ust 2.5 Alt": 1.8217,
+     "ust 2.5 Üst": 1.9933,
+     "ust 0.5 Alt": 9.59,
+     "ust 0.5 Üst": 1.032,
+     "ust 4.5 Üst": 6.702,
+     "ust 4.5 Alt": 1.082,
+     "dep 1.5 Üst": 3.438,
+     "dep 1.5 Alt": 1.286,
+     "kor 9.5 Üst": 2.004,
+     "kor 9.5 Alt": 1.734,
+     "evkor 5.5 Üst": 2.2,
+     "evkor 5.5 Alt": 1.61,
+     "depkor 3.5 Alt": 2.0,
+     "depkor 3.5 Üst": 1.72,
+     "ust 3.5 Alt": 1.3,
+     "ust 3.5 Üst": 3.4067,
+     "kg 0 Yok": 1.935,
+     "kg 0 Var": 1.7983,
+     "dep 2.5 Üst": 9.4667,
+     "dep 2.5 Alt": 1.0333,
+     "iy 2.5 Üst": 7.1667,
+     "iy 2.5 Alt": 1.0767,
+     "ust 6.5 Üst": 36.0,
+     "ust 6.5 Alt": 1.01,
+     "iy 1.5 Alt": 1.4029,
+     "iy 1.5 Üst": 2.7857,
+     "ev 1.5 Alt": 1.83,
+     "ev 1.5 Üst": 1.938,
+     "ev 2.5 Üst": 4.042,
+     "ev 2.5 Alt": 1.22,
+     "ev 3.5 Üst": 9.1667,
+     "ev 3.5 Alt": 1.0333,
+     "iy 3.5 Üst": 15.6667,
+     "iy 3.5 Alt": 1.0167,
+     "dep 0.5 Alt": 2.512,
+     "dep 0.5 Üst": 1.496,
+     "kor 8.5 Üst": 1.575,
+     "kor 8.5 Alt": 2.245,
+     "kor 7.5 Üst": 1.3033,
+     "kor 7.5 Alt": 3.03,
+     "kor 5.5 Üst": 1.0467,
+     "kor 5.5 Alt": 6.7967,
+     "kor 11.5 Üst": 3.4233,
+     "kor 11.5 Alt": 1.23,
+     "kor 15.5 Alt": 1.01,
+     "kor 15.5 Üst": 13.0,
+     "kor 10.5 Üst": 2.55,
+     "kor 10.5 Alt": 1.42,
+     "kor 6.5 Üst": 1.1367,
+     "kor 6.5 Alt": 4.5,
+     "ust 5.5 Üst": 13.2833,
+     "ust 5.5 Alt": 1.0233,
+     "kor 12.5 Üst": 4.8167,
+     "kor 12.5 Alt": 1.1167,
+     "kor 13.5 Üst": 7.4,
+     "kor 13.5 Alt": 1.045,
+     "kor 14.5 Üst": 10.0,
+     "kor 14.5 Alt": 1.02,
+     "kor 4.5 Üst": 1.01,
+     "kor 4.5 Alt": 13.0
+    },
+    "pd": {
+     "ev 0.5 Üst": 0.7984,
+     "ev 0.5 Alt": 0.2016,
+     "ust 1.5 Alt": 0.2835,
+     "ust 1.5 Üst": 0.7165,
+     "ms 0 1": 0.5079,
+     "ms 0 X": 0.2682,
+     "ms 0 2": 0.2239,
+     "iy 0.5 Üst": 0.6736,
+     "iy 0.5 Alt": 0.3264,
+     "ust 2.5 Alt": 0.5224,
+     "ust 2.5 Üst": 0.4776,
+     "ust 0.5 Alt": 0.0984,
+     "ust 0.5 Üst": 0.9016,
+     "ust 4.5 Üst": 0.1396,
+     "ust 4.5 Alt": 0.8604,
+     "dep 1.5 Üst": 0.2726,
+     "dep 1.5 Alt": 0.7274,
+     "kor 9.5 Üst": 0.4639,
+     "kor 9.5 Alt": 0.5361,
+     "evkor 5.5 Üst": 0.4226,
+     "evkor 5.5 Alt": 0.5774,
+     "depkor 3.5 Alt": 0.4624,
+     "depkor 3.5 Üst": 0.5376,
+     "ust 3.5 Alt": 0.7235,
+     "ust 3.5 Üst": 0.2765,
+     "kg 0 Yok": 0.4818,
+     "kg 0 Var": 0.5182,
+     "dep 2.5 Üst": 0.0997,
+     "dep 2.5 Alt": 0.9003,
+     "iy 2.5 Üst": 0.1322,
+     "iy 2.5 Alt": 0.8678,
+     "ust 6.5 Üst": 0.0273,
+     "ust 6.5 Alt": 0.9727,
+     "iy 1.5 Alt": 0.6648,
+     "iy 1.5 Üst": 0.3352,
+     "ev 1.5 Alt": 0.5144,
+     "ev 1.5 Üst": 0.4856,
+     "ev 2.5 Üst": 0.232,
+     "ev 2.5 Alt": 0.768,
+     "ev 3.5 Üst": 0.1027,
+     "ev 3.5 Alt": 0.8973,
+     "iy 3.5 Üst": 0.0638,
+     "iy 3.5 Alt": 0.9362,
+     "dep 0.5 Alt": 0.3733,
+     "dep 0.5 Üst": 0.6267,
+     "kor 8.5 Üst": 0.5875,
+     "kor 8.5 Alt": 0.4125,
+     "kor 7.5 Üst": 0.6986,
+     "kor 7.5 Alt": 0.3014,
+     "kor 5.5 Üst": 0.8631,
+     "kor 5.5 Alt": 0.1369,
+     "kor 11.5 Üst": 0.2647,
+     "kor 11.5 Alt": 0.7353,
+     "kor 15.5 Alt": 0.9279,
+     "kor 15.5 Üst": 0.0721,
+     "kor 10.5 Üst": 0.3577,
+     "kor 10.5 Alt": 0.6423,
+     "kor 6.5 Üst": 0.7959,
+     "kor 6.5 Alt": 0.2041,
+     "ust 5.5 Üst": 0.0739,
+     "ust 5.5 Alt": 0.9261,
+     "kor 12.5 Üst": 0.1895,
+     "kor 12.5 Alt": 0.8105,
+     "kor 13.5 Üst": 0.1237,
+     "kor 13.5 Alt": 0.8763,
+     "kor 14.5 Üst": 0.0926,
+     "kor 14.5 Alt": 0.9074,
+     "kor 4.5 Üst": 0.9279,
+     "kor 4.5 Alt": 0.0721
+    },
+    "n": 16
+   },
+   "3423252": {
+    "o": {
+     "ms 0 1": 1.776,
+     "ms 0 X": 4.0667,
+     "ms 0 2": 4.0887,
+     "iy 1.5 Üst": 2.1514,
+     "iy 1.5 Alt": 1.66,
+     "ev 0.5 Alt": 6.4167,
+     "ev 0.5 Üst": 1.07,
+     "dep 1.5 Üst": 2.538,
+     "dep 1.5 Alt": 1.496,
+     "kor 9.5 Üst": 1.794,
+     "kor 9.5 Alt": 1.94,
+     "iy 3.5 Alt": 1.0275,
+     "iy 3.5 Üst": 11.625,
+     "kor 8.5 Üst": 1.4475,
+     "kor 8.5 Alt": 2.5425,
+     "ust 1.5 Üst": 1.136,
+     "ust 1.5 Alt": 5.19,
+     "ust 7.5 Üst": 22.2833,
+     "ust 7.5 Alt": 1.0133,
+     "ust 2.5 Üst": 1.4917,
+     "ust 2.5 Alt": 2.5333,
+     "ust 0.5 Üst": 1.015,
+     "ust 0.5 Alt": 21.0,
+     "ust 3.5 Alt": 1.6433,
+     "ust 3.5 Üst": 2.2633,
+     "ust 4.5 Alt": 1.246,
+     "ust 4.5 Üst": 3.77,
+     "ust 5.5 Alt": 1.072,
+     "ust 5.5 Üst": 7.186,
+     "kg 0 Yok": 2.485,
+     "kg 0 Var": 1.4833,
+     "ust 6.5 Alt": 1.03,
+     "ust 6.5 Üst": 12.9,
+     "evkor 5.5 Üst": 2.0,
+     "evkor 5.5 Alt": 1.72,
+     "iy 0.5 Üst": 1.2267,
+     "iy 0.5 Alt": 3.905,
+     "ev 1.5 Üst": 1.556,
+     "ev 1.5 Alt": 2.388,
+     "ev 2.5 Alt": 1.428,
+     "ev 2.5 Üst": 2.754,
+     "ev 3.5 Üst": 5.3333,
+     "ev 3.5 Alt": 1.12,
+     "dep 0.5 Üst": 1.296,
+     "dep 0.5 Alt": 3.268,
+     "iy 2.5 Alt": 1.1683,
+     "iy 2.5 Üst": 4.755,
+     "ev 4.5 Üst": 12.0,
+     "ev 4.5 Alt": 1.01,
+     "dep 2.5 Alt": 1.1025,
+     "dep 2.5 Üst": 5.925,
+     "depkor 4.5 Alt": 1.61,
+     "depkor 4.5 Üst": 2.2,
+     "kor 7.5 Üst": 1.2233,
+     "kor 7.5 Alt": 3.4667,
+     "kor 12.5 Alt": 1.1733,
+     "kor 12.5 Üst": 3.93,
+     "kor 13.5 Üst": 5.3733,
+     "kor 13.5 Alt": 1.0867,
+     "kor 14.5 Üst": 8.0,
+     "kor 14.5 Alt": 1.05,
+     "kor 15.5 Alt": 1.01,
+     "kor 15.5 Üst": 11.0,
+     "kor 4.5 Üst": 1.01,
+     "kor 4.5 Alt": 17.0,
+     "kor 6.5 Üst": 1.0933,
+     "kor 6.5 Alt": 5.3733,
+     "kor 10.5 Üst": 2.2625,
+     "kor 10.5 Alt": 1.5575,
+     "kor 5.5 Üst": 1.02,
+     "kor 5.5 Alt": 8.75,
+     "kor 11.5 Üst": 2.9067,
+     "kor 11.5 Alt": 1.3233,
+     "iykor 4.5 Üst": 1.97,
+     "iykor 4.5 Alt": 1.82,
+     "iy 4.5 Üst": 34.0,
+     "iy 4.5 Alt": 1.01
+    },
+    "pd": {
+     "ms 0 1": 0.5343,
+     "ms 0 X": 0.2335,
+     "ms 0 2": 0.2323,
+     "iy 1.5 Üst": 0.4356,
+     "iy 1.5 Alt": 0.5644,
+     "ev 0.5 Alt": 0.1445,
+     "ev 0.5 Üst": 0.8555,
+     "dep 1.5 Üst": 0.371,
+     "dep 1.5 Alt": 0.629,
+     "kor 9.5 Üst": 0.5196,
+     "kor 9.5 Alt": 0.4804,
+     "iy 3.5 Alt": 0.9172,
+     "iy 3.5 Üst": 0.0828,
+     "kor 8.5 Üst": 0.6368,
+     "kor 8.5 Alt": 0.3632,
+     "ust 1.5 Üst": 0.8189,
+     "ust 1.5 Alt": 0.1811,
+     "ust 7.5 Üst": 0.0543,
+     "ust 7.5 Alt": 0.9457,
+     "ust 2.5 Üst": 0.6293,
+     "ust 2.5 Alt": 0.3707,
+     "ust 0.5 Üst": 0.9535,
+     "ust 0.5 Alt": 0.0465,
+     "ust 3.5 Alt": 0.5793,
+     "ust 3.5 Üst": 0.4207,
+     "ust 4.5 Alt": 0.7513,
+     "ust 4.5 Üst": 0.2487,
+     "ust 5.5 Alt": 0.8699,
+     "ust 5.5 Üst": 0.1301,
+     "kg 0 Yok": 0.3739,
+     "kg 0 Var": 0.6261,
+     "ust 6.5 Alt": 0.9218,
+     "ust 6.5 Üst": 0.0782,
+     "evkor 5.5 Üst": 0.4624,
+     "evkor 5.5 Alt": 0.5376,
+     "iy 0.5 Üst": 0.7609,
+     "iy 0.5 Alt": 0.2391,
+     "ev 1.5 Üst": 0.6054,
+     "ev 1.5 Alt": 0.3946,
+     "ev 2.5 Alt": 0.6584,
+     "ev 2.5 Üst": 0.3416,
+     "ev 3.5 Üst": 0.1736,
+     "ev 3.5 Alt": 0.8264,
+     "dep 0.5 Üst": 0.7159,
+     "dep 0.5 Alt": 0.2841,
+     "iy 2.5 Alt": 0.8022,
+     "iy 2.5 Üst": 0.1978,
+     "ev 4.5 Üst": 0.0776,
+     "ev 4.5 Alt": 0.9224,
+     "dep 2.5 Alt": 0.8431,
+     "dep 2.5 Üst": 0.1569,
+     "depkor 4.5 Alt": 0.5774,
+     "depkor 4.5 Üst": 0.4226,
+     "kor 7.5 Üst": 0.7381,
+     "kor 7.5 Alt": 0.2619,
+     "kor 12.5 Alt": 0.7695,
+     "kor 12.5 Üst": 0.2305,
+     "kor 13.5 Üst": 0.1697,
+     "kor 13.5 Alt": 0.8303,
+     "kor 14.5 Üst": 0.116,
+     "kor 14.5 Alt": 0.884,
+     "kor 15.5 Alt": 0.9159,
+     "kor 15.5 Üst": 0.0841,
+     "kor 4.5 Üst": 0.9439,
+     "kor 4.5 Alt": 0.0561,
+     "kor 6.5 Üst": 0.8273,
+     "kor 6.5 Alt": 0.1727,
+     "kor 10.5 Üst": 0.4077,
+     "kor 10.5 Alt": 0.5923,
+     "kor 5.5 Üst": 0.8956,
+     "kor 5.5 Alt": 0.1044,
+     "kor 11.5 Üst": 0.3129,
+     "kor 11.5 Alt": 0.6871,
+     "iykor 4.5 Üst": 0.4802,
+     "iykor 4.5 Alt": 0.5198,
+     "iy 4.5 Üst": 0.0288,
+     "iy 4.5 Alt": 0.9712
+    },
+    "n": 15
+   },
+   "3423253": {
+    "o": {
+     "kor 10.5 Alt": 1.872,
+     "kor 10.5 Üst": 1.854,
+     "ms 0 X": 7.1106,
+     "ms 0 1": 1.2144,
+     "ms 0 2": 11.3831,
+     "ust 4.5 Üst": 2.8583,
+     "ust 4.5 Alt": 1.4,
+     "kg 0 Yok": 2.02,
+     "kg 0 Var": 1.7317,
+     "evkor 7.5 Üst": 2.0,
+     "evkor 7.5 Alt": 1.72,
+     "ust 1.5 Üst": 1.068,
+     "ust 1.5 Alt": 7.314,
+     "ust 5.5 Üst": 4.974,
+     "ust 5.5 Alt": 1.148,
+     "ust 3.5 Alt": 1.9483,
+     "ust 3.5 Üst": 1.8667,
+     "iy 1.5 Alt": 1.8814,
+     "iy 1.5 Üst": 1.8671,
+     "iy 4.5 Alt": 1.015,
+     "iy 4.5 Üst": 18.0,
+     "dep 1.5 Üst": 4.184,
+     "dep 1.5 Alt": 1.196,
+     "depkor 2.5 Üst": 1.66,
+     "depkor 2.5 Alt": 2.1,
+     "ust 2.5 Alt": 3.205,
+     "ust 2.5 Üst": 1.3267,
+     "iy 0.5 Üst": 1.16,
+     "iy 0.5 Alt": 4.7667,
+     "iy 2.5 Üst": 3.7517,
+     "iy 2.5 Alt": 1.245,
+     "ust 6.5 Alt": 1.0475,
+     "ust 6.5 Üst": 9.5125,
+     "ev 4.5 Alt": 1.145,
+     "ev 4.5 Üst": 4.75,
+     "ust 7.5 Üst": 15.9333,
+     "ust 7.5 Alt": 1.0167,
+     "dep 0.5 Üst": 1.66,
+     "dep 0.5 Alt": 2.146,
+     "iy 3.5 Üst": 8.95,
+     "iy 3.5 Alt": 1.055,
+     "ust 0.5 Üst": 1.01,
+     "ust 0.5 Alt": 30.0,
+     "ust 8.5 Alt": 1.01,
+     "ust 8.5 Üst": 36.0,
+     "ev 5.5 Üst": 10.0,
+     "ev 5.5 Alt": 1.03,
+     "ev 1.5 Üst": 1.198,
+     "ev 1.5 Alt": 4.222,
+     "ev 2.5 Üst": 1.702,
+     "ev 2.5 Alt": 2.096,
+     "kor 8.5 Üst": 1.27,
+     "kor 8.5 Alt": 3.1333,
+     "kor 9.5 Üst": 1.5025,
+     "kor 9.5 Alt": 2.375,
+     "kor 7.5 Üst": 1.1267,
+     "kor 7.5 Alt": 4.6233,
+     "ev 3.5 Alt": 1.414,
+     "ev 3.5 Üst": 2.748,
+     "kor 6.5 Üst": 1.04,
+     "kor 6.5 Alt": 7.4,
+     "kor 5.5 Üst": 1.01,
+     "kor 5.5 Alt": 11.0,
+     "kor 15.5 Alt": 1.06,
+     "kor 15.5 Üst": 7.5,
+     "kor 11.5 Üst": 2.2975,
+     "kor 11.5 Alt": 1.535,
+     "kor 12.5 Alt": 1.3067,
+     "kor 12.5 Üst": 2.8767,
+     "kor 13.5 Üst": 3.9133,
+     "kor 13.5 Alt": 1.1767,
+     "kor 14.5 Üst": 5.28,
+     "kor 14.5 Alt": 1.09,
+     "dep 2.5 Üst": 10.25,
+     "dep 2.5 Alt": 1.02
+    },
+    "pd": {
+     "kor 10.5 Alt": 0.4976,
+     "kor 10.5 Üst": 0.5024,
+     "ms 0 X": 0.1337,
+     "ms 0 1": 0.7821,
+     "ms 0 2": 0.0843,
+     "ust 4.5 Üst": 0.3289,
+     "ust 4.5 Alt": 0.6711,
+     "kg 0 Yok": 0.4616,
+     "kg 0 Var": 0.5384,
+     "evkor 7.5 Üst": 0.4624,
+     "evkor 7.5 Alt": 0.5376,
+     "ust 1.5 Üst": 0.8718,
+     "ust 1.5 Alt": 0.1282,
+     "ust 5.5 Üst": 0.1878,
+     "ust 5.5 Alt": 0.8122,
+     "ust 3.5 Alt": 0.4894,
+     "ust 3.5 Üst": 0.5106,
+     "iy 1.5 Alt": 0.4981,
+     "iy 1.5 Üst": 0.5019,
+     "iy 4.5 Alt": 0.9426,
+     "iy 4.5 Üst": 0.0574,
+     "dep 1.5 Üst": 0.2228,
+     "dep 1.5 Alt": 0.7772,
+     "depkor 2.5 Üst": 0.5585,
+     "depkor 2.5 Alt": 0.4415,
+     "ust 2.5 Alt": 0.2931,
+     "ust 2.5 Üst": 0.7069,
+     "iy 0.5 Üst": 0.804,
+     "iy 0.5 Alt": 0.196,
+     "iy 2.5 Üst": 0.2497,
+     "iy 2.5 Alt": 0.7503,
+     "ust 6.5 Alt": 0.9005,
+     "ust 6.5 Üst": 0.0995,
+     "ev 4.5 Alt": 0.8054,
+     "ev 4.5 Üst": 0.1946,
+     "ust 7.5 Üst": 0.0652,
+     "ust 7.5 Alt": 0.9348,
+     "dep 0.5 Üst": 0.5638,
+     "dep 0.5 Alt": 0.4362,
+     "iy 3.5 Üst": 0.1073,
+     "iy 3.5 Alt": 0.8927,
+     "ust 0.5 Üst": 0.9669,
+     "ust 0.5 Alt": 0.0331,
+     "ust 8.5 Alt": 0.9727,
+     "ust 8.5 Üst": 0.0273,
+     "ev 5.5 Üst": 0.0934,
+     "ev 5.5 Alt": 0.9066,
+     "ev 1.5 Üst": 0.7785,
+     "ev 1.5 Alt": 0.2215,
+     "ev 2.5 Üst": 0.5518,
+     "ev 2.5 Alt": 0.4482,
+     "kor 8.5 Üst": 0.7112,
+     "kor 8.5 Alt": 0.2888,
+     "kor 9.5 Üst": 0.6125,
+     "kor 9.5 Alt": 0.3875,
+     "kor 7.5 Üst": 0.8023,
+     "kor 7.5 Alt": 0.1977,
+     "ev 3.5 Alt": 0.6601,
+     "ev 3.5 Üst": 0.3399,
+     "kor 6.5 Üst": 0.8768,
+     "kor 6.5 Alt": 0.1232,
+     "kor 5.5 Üst": 0.9159,
+     "kor 5.5 Alt": 0.0841,
+     "kor 15.5 Alt": 0.8762,
+     "kor 15.5 Üst": 0.1238,
+     "kor 11.5 Üst": 0.4006,
+     "kor 11.5 Alt": 0.5994,
+     "kor 12.5 Alt": 0.6876,
+     "kor 12.5 Üst": 0.3124,
+     "kor 13.5 Üst": 0.2317,
+     "kor 13.5 Alt": 0.7683,
+     "kor 14.5 Üst": 0.1722,
+     "kor 14.5 Alt": 0.8278,
+     "dep 2.5 Üst": 0.0905,
+     "dep 2.5 Alt": 0.9095
+    },
+    "n": 16
+   },
+   "3423254": {
+    "o": {
+     "ms 0 1": 2.2193,
+     "ms 0 X": 3.654,
+     "ms 0 2": 3.0173,
+     "ust 3.5 Alt": 1.5533,
+     "ust 3.5 Üst": 2.3817,
+     "ev 2.5 Alt": 1.265,
+     "ev 2.5 Üst": 3.605,
+     "ust 2.5 Üst": 1.58,
+     "ust 2.5 Alt": 2.3917,
+     "kor 9.5 Üst": 1.744,
+     "kor 9.5 Alt": 1.986,
+     "ust 0.5 Alt": 15.6667,
+     "ust 0.5 Üst": 1.0167,
+     "ust 4.5 Alt": 1.202,
+     "ust 4.5 Üst": 4.126,
+     "ust 5.5 Alt": 1.052,
+     "ust 5.5 Üst": 8.16,
+     "iy 2.5 Üst": 5.0917,
+     "iy 2.5 Alt": 1.14,
+     "iy 3.5 Üst": 12.625,
+     "iy 3.5 Alt": 1.035,
+     "iy 0.5 Alt": 3.645,
+     "iy 0.5 Üst": 1.26,
+     "iy 1.5 Üst": 2.2343,
+     "iy 1.5 Alt": 1.6057,
+     "ust 6.5 Alt": 1.0167,
+     "ust 6.5 Üst": 14.6,
+     "kg 0 Var": 1.465,
+     "kg 0 Yok": 2.555,
+     "kor 10.5 Üst": 2.2025,
+     "kor 10.5 Alt": 1.5975,
+     "kor 7.5 Üst": 1.2067,
+     "kor 7.5 Alt": 3.61,
+     "kor 11.5 Üst": 2.85,
+     "kor 11.5 Alt": 1.3367,
+     "kor 12.5 Üst": 3.84,
+     "kor 12.5 Alt": 1.18,
+     "kor 6.5 Üst": 1.0867,
+     "kor 6.5 Alt": 5.4833,
+     "kor 13.5 Alt": 1.0933,
+     "kor 13.5 Üst": 5.24,
+     "ust 1.5 Üst": 1.158,
+     "ust 1.5 Alt": 4.74,
+     "ev 3.5 Alt": 1.05,
+     "ev 3.5 Üst": 7.7,
+     "ev 1.5 Üst": 1.82,
+     "ev 1.5 Alt": 1.948,
+     "dep 1.5 Üst": 2.19,
+     "dep 1.5 Alt": 1.658,
+     "dep 2.5 Üst": 4.825,
+     "dep 2.5 Alt": 1.15,
+     "iykor 4.5 Üst": 1.92,
+     "iykor 4.5 Alt": 1.87,
+     "ev 0.5 Üst": 1.1267,
+     "ev 0.5 Alt": 4.9167,
+     "dep 0.5 Alt": 3.896,
+     "dep 0.5 Üst": 1.218,
+     "depkor 4.5 Üst": 1.9,
+     "depkor 4.5 Alt": 1.8,
+     "kor 14.5 Üst": 8.0,
+     "kor 14.5 Alt": 1.05,
+     "kor 15.5 Üst": 11.0,
+     "kor 15.5 Alt": 1.01,
+     "kor 8.5 Üst": 1.41,
+     "kor 8.5 Alt": 2.6,
+     "kor 4.5 Üst": 1.01,
+     "kor 4.5 Alt": 17.0,
+     "kor 5.5 Üst": 1.02,
+     "kor 5.5 Alt": 8.9,
+     "ust 7.5 Üst": 36.0,
+     "ust 7.5 Alt": 1.01,
+     "evkor 5.5 Alt": 1.66,
+     "evkor 5.5 Üst": 2.1
+    },
+    "pd": {
+     "ms 0 1": 0.4267,
+     "ms 0 X": 0.2592,
+     "ms 0 2": 0.3142,
+     "ust 3.5 Alt": 0.6052,
+     "ust 3.5 Üst": 0.3948,
+     "ev 2.5 Alt": 0.74,
+     "ev 2.5 Üst": 0.26,
+     "ust 2.5 Üst": 0.6021,
+     "ust 2.5 Alt": 0.3979,
+     "kor 9.5 Üst": 0.5324,
+     "kor 9.5 Alt": 0.4676,
+     "ust 0.5 Alt": 0.0633,
+     "ust 0.5 Üst": 0.9367,
+     "ust 4.5 Alt": 0.7741,
+     "ust 4.5 Üst": 0.2259,
+     "ust 5.5 Alt": 0.8856,
+     "ust 5.5 Üst": 0.1144,
+     "iy 2.5 Üst": 0.1838,
+     "iy 2.5 Alt": 0.8162,
+     "iy 3.5 Üst": 0.0784,
+     "iy 3.5 Alt": 0.9216,
+     "iy 0.5 Alt": 0.257,
+     "iy 0.5 Üst": 0.743,
+     "iy 1.5 Üst": 0.4183,
+     "iy 1.5 Alt": 0.5817,
+     "ust 6.5 Alt": 0.931,
+     "ust 6.5 Üst": 0.069,
+     "kg 0 Var": 0.6353,
+     "kg 0 Yok": 0.3647,
+     "kor 10.5 Üst": 0.4204,
+     "kor 10.5 Alt": 0.5796,
+     "kor 7.5 Üst": 0.7484,
+     "kor 7.5 Alt": 0.2516,
+     "kor 11.5 Üst": 0.3194,
+     "kor 11.5 Alt": 0.6806,
+     "kor 12.5 Üst": 0.2359,
+     "kor 12.5 Alt": 0.7641,
+     "kor 6.5 Üst": 0.8317,
+     "kor 6.5 Alt": 0.1683,
+     "kor 13.5 Alt": 0.8257,
+     "kor 13.5 Üst": 0.1743,
+     "ust 1.5 Üst": 0.8027,
+     "ust 1.5 Alt": 0.1973,
+     "ev 3.5 Alt": 0.8795,
+     "ev 3.5 Üst": 0.1205,
+     "ev 1.5 Üst": 0.517,
+     "ev 1.5 Alt": 0.483,
+     "dep 1.5 Üst": 0.431,
+     "dep 1.5 Alt": 0.569,
+     "dep 2.5 Üst": 0.1925,
+     "dep 2.5 Alt": 0.8075,
+     "iykor 4.5 Üst": 0.4934,
+     "iykor 4.5 Alt": 0.5066,
+     "ev 0.5 Üst": 0.8126,
+     "ev 0.5 Alt": 0.1874,
+     "dep 0.5 Alt": 0.2382,
+     "dep 0.5 Üst": 0.7618,
+     "depkor 4.5 Üst": 0.4865,
+     "depkor 4.5 Alt": 0.5135,
+     "kor 14.5 Üst": 0.116,
+     "kor 14.5 Alt": 0.884,
+     "kor 15.5 Üst": 0.0841,
+     "kor 15.5 Alt": 0.9159,
+     "kor 8.5 Üst": 0.6481,
+     "kor 8.5 Alt": 0.3519,
+     "kor 4.5 Üst": 0.9439,
+     "kor 4.5 Alt": 0.0561,
+     "kor 5.5 Üst": 0.8972,
+     "kor 5.5 Alt": 0.1028,
+     "ust 7.5 Üst": 0.0273,
+     "ust 7.5 Alt": 0.9727,
+     "evkor 5.5 Alt": 0.5585,
+     "evkor 5.5 Üst": 0.4415
+    },
+    "n": 15
+   },
+   "3423255": {
+    "o": {
+     "ust 5.5 Üst": 6.138,
+     "ust 5.5 Alt": 1.1,
+     "kg 0 Yok": 1.6217,
+     "kg 0 Var": 2.1867,
+     "ust 4.5 Üst": 3.266,
+     "ust 4.5 Alt": 1.316,
+     "ev 1.5 Üst": 1.188,
+     "ev 1.5 Alt": 4.4,
+     "iy 4.5 Alt": 1.0125,
+     "iy 4.5 Üst": 20.5,
+     "ms 0 1": 1.1406,
+     "ms 0 X": 8.5081,
+     "ms 0 2": 17.6788,
+     "dep 1.5 Üst": 6.7875,
+     "dep 1.5 Alt": 1.085,
+     "iy 2.5 Üst": 4.155,
+     "iy 2.5 Alt": 1.2033,
+     "iy 3.5 Üst": 10.0,
+     "iy 3.5 Alt": 1.0425,
+     "iykor 4.5 Alt": 2.0,
+     "iykor 4.5 Üst": 1.8,
+     "kor 9.5 Üst": 1.78,
+     "kor 9.5 Alt": 1.956,
+     "kor 4.5 Alt": 13.0,
+     "kor 4.5 Üst": 1.01,
+     "ev 4.5 Alt": 1.14,
+     "ev 4.5 Üst": 4.975,
+     "ust 3.5 Üst": 2.04,
+     "ust 3.5 Alt": 1.775,
+     "dep 0.5 Alt": 1.662,
+     "dep 0.5 Üst": 2.134,
+     "iy 0.5 Üst": 1.1817,
+     "iy 0.5 Alt": 4.46,
+     "kor 8.5 Üst": 1.435,
+     "kor 8.5 Alt": 2.5575,
+     "ust 2.5 Üst": 1.4017,
+     "ust 2.5 Alt": 2.85,
+     "ust 0.5 Üst": 1.01,
+     "ust 0.5 Alt": 25.0,
+     "ust 7.5 Üst": 17.95,
+     "ust 7.5 Alt": 1.0133,
+     "iy 1.5 Üst": 1.9971,
+     "iy 1.5 Alt": 1.7643,
+     "ev 5.5 Alt": 1.03,
+     "ev 5.5 Üst": 10.0,
+     "kor 12.5 Üst": 3.7967,
+     "kor 12.5 Alt": 1.1867,
+     "ust 6.5 Üst": 10.55,
+     "ust 6.5 Alt": 1.035,
+     "ev 3.5 Üst": 2.75,
+     "ev 3.5 Alt": 1.416,
+     "ev 0.5 Üst": 1.01,
+     "ev 0.5 Alt": 13.0,
+     "kor 6.5 Üst": 1.0967,
+     "kor 6.5 Alt": 5.15,
+     "kor 14.5 Üst": 6.785,
+     "kor 14.5 Alt": 1.045,
+     "kor 15.5 Üst": 11.0,
+     "kor 15.5 Alt": 1.01,
+     "ev 2.5 Alt": 2.134,
+     "ev 2.5 Üst": 1.69,
+     "kor 10.5 Üst": 2.2225,
+     "kor 10.5 Alt": 1.58,
+     "kor 5.5 Alt": 8.4,
+     "kor 5.5 Üst": 1.03,
+     "kor 11.5 Üst": 2.8667,
+     "kor 11.5 Alt": 1.33,
+     "kor 13.5 Üst": 5.18,
+     "kor 13.5 Alt": 1.0933,
+     "ust 1.5 Üst": 1.102,
+     "ust 1.5 Alt": 6.016,
+     "kor 7.5 Üst": 1.2233,
+     "kor 7.5 Alt": 3.4933,
+     "evkor 6.5 Üst": 1.72,
+     "evkor 6.5 Alt": 2.0,
+     "depkor 2.5 Üst": 1.83,
+     "depkor 2.5 Alt": 1.83
+    },
+    "pd": {
+     "ust 5.5 Üst": 0.1525,
+     "ust 5.5 Alt": 0.8475,
+     "kg 0 Yok": 0.5741,
+     "kg 0 Var": 0.4259,
+     "ust 4.5 Üst": 0.2874,
+     "ust 4.5 Alt": 0.7126,
+     "ev 1.5 Üst": 0.7872,
+     "ev 1.5 Alt": 0.2128,
+     "iy 4.5 Alt": 0.9496,
+     "iy 4.5 Üst": 0.0504,
+     "ms 0 1": 0.833,
+     "ms 0 X": 0.112,
+     "ms 0 2": 0.055,
+     "dep 1.5 Üst": 0.138,
+     "dep 1.5 Alt": 0.862,
+     "iy 2.5 Üst": 0.2249,
+     "iy 2.5 Alt": 0.7751,
+     "iy 3.5 Üst": 0.0965,
+     "iy 3.5 Alt": 0.9035,
+     "iykor 4.5 Alt": 0.4737,
+     "iykor 4.5 Üst": 0.5263,
+     "kor 9.5 Üst": 0.5235,
+     "kor 9.5 Alt": 0.4765,
+     "kor 4.5 Alt": 0.0721,
+     "kor 4.5 Üst": 0.9279,
+     "ev 4.5 Alt": 0.8133,
+     "ev 4.5 Üst": 0.1867,
+     "ust 3.5 Üst": 0.4653,
+     "ust 3.5 Alt": 0.5347,
+     "dep 0.5 Alt": 0.562,
+     "dep 0.5 Üst": 0.438,
+     "iy 0.5 Üst": 0.7905,
+     "iy 0.5 Alt": 0.2095,
+     "kor 8.5 Üst": 0.6405,
+     "kor 8.5 Alt": 0.3595,
+     "ust 2.5 Üst": 0.6701,
+     "ust 2.5 Alt": 0.3299,
+     "ust 0.5 Üst": 0.9602,
+     "ust 0.5 Alt": 0.0398,
+     "ust 7.5 Üst": 0.0606,
+     "ust 7.5 Alt": 0.9394,
+     "iy 1.5 Üst": 0.4691,
+     "iy 1.5 Alt": 0.5309,
+     "ev 5.5 Alt": 0.9064,
+     "ev 5.5 Üst": 0.0936,
+     "kor 12.5 Üst": 0.2386,
+     "kor 12.5 Alt": 0.7614,
+     "ust 6.5 Üst": 0.0903,
+     "ust 6.5 Alt": 0.9097,
+     "ev 3.5 Üst": 0.3402,
+     "ev 3.5 Alt": 0.6598,
+     "ev 0.5 Üst": 0.9279,
+     "ev 0.5 Alt": 0.0721,
+     "kor 6.5 Üst": 0.8231,
+     "kor 6.5 Alt": 0.1769,
+     "kor 14.5 Üst": 0.1367,
+     "kor 14.5 Alt": 0.8633,
+     "kor 15.5 Üst": 0.0841,
+     "kor 15.5 Alt": 0.9159,
+     "ev 2.5 Alt": 0.442,
+     "ev 2.5 Üst": 0.558,
+     "kor 10.5 Üst": 0.4156,
+     "kor 10.5 Alt": 0.5844,
+     "kor 5.5 Alt": 0.1095,
+     "kor 5.5 Üst": 0.8905,
+     "kor 11.5 Üst": 0.3171,
+     "kor 11.5 Alt": 0.6829,
+     "kor 13.5 Üst": 0.1754,
+     "kor 13.5 Alt": 0.8246,
+     "ust 1.5 Üst": 0.8437,
+     "ust 1.5 Alt": 0.1563,
+     "kor 7.5 Üst": 0.7401,
+     "kor 7.5 Alt": 0.2599,
+     "evkor 6.5 Üst": 0.5376,
+     "evkor 6.5 Alt": 0.4624,
+     "depkor 2.5 Üst": 0.5,
+     "depkor 2.5 Alt": 0.5
+    },
+    "n": 16
+   },
+   "3423256": {
+    "o": {
+     "dep 1.5 Üst": 3.266,
+     "dep 1.5 Alt": 1.316,
+     "iy 2.5 Üst": 5.0917,
+     "iy 2.5 Alt": 1.145,
+     "ms 0 2": 5.5044,
+     "ms 0 1": 1.5588,
+     "ms 0 X": 4.3325,
+     "kg 0 Yok": 2.17,
+     "kg 0 Var": 1.63,
+     "iy 1.5 Üst": 2.2671,
+     "iy 1.5 Alt": 1.5957,
+     "ev 0.5 Alt": 7.0,
+     "ev 0.5 Üst": 1.06,
+     "ev 1.5 Üst": 1.496,
+     "ev 1.5 Alt": 2.512,
+     "depkor 3.5 Üst": 2.0,
+     "depkor 3.5 Alt": 1.72,
+     "iy 3.5 Üst": 12.75,
+     "iy 3.5 Alt": 1.035,
+     "dep 2.5 Alt": 1.0467,
+     "dep 2.5 Üst": 8.2667,
+     "ust 0.5 Üst": 1.0167,
+     "ust 0.5 Alt": 15.6667,
+     "ust 2.5 Üst": 1.5833,
+     "ust 2.5 Alt": 2.3567,
+     "ev 3.5 Üst": 4.8,
+     "ev 3.5 Alt": 1.15,
+     "dep 0.5 Üst": 1.444,
+     "dep 0.5 Alt": 2.634,
+     "ev 2.5 Üst": 2.592,
+     "ev 2.5 Alt": 1.476,
+     "kor 5.5 Üst": 1.02,
+     "kor 5.5 Alt": 10.0,
+     "kor 11.5 Üst": 2.5967,
+     "kor 11.5 Alt": 1.4,
+     "kor 7.5 Üst": 1.17,
+     "kor 7.5 Alt": 3.9867,
+     "kor 12.5 Üst": 3.4667,
+     "kor 12.5 Alt": 1.2233,
+     "kor 9.5 Alt": 2.134,
+     "kor 9.5 Üst": 1.644,
+     "ust 1.5 Üst": 1.16,
+     "ust 1.5 Alt": 4.656,
+     "ust 5.5 Alt": 1.056,
+     "ust 5.5 Üst": 7.99,
+     "ust 7.5 Üst": 36.0,
+     "ust 7.5 Alt": 1.01,
+     "ust 6.5 Üst": 14.9333,
+     "ust 6.5 Alt": 1.0167,
+     "iy 4.5 Üst": 36.0,
+     "iy 4.5 Alt": 1.01,
+     "iy 0.5 Üst": 1.2533,
+     "iy 0.5 Alt": 3.6517,
+     "ust 3.5 Üst": 2.4433,
+     "ust 3.5 Alt": 1.5483,
+     "ust 4.5 Üst": 4.148,
+     "ust 4.5 Alt": 1.204,
+     "evkor 6.5 Üst": 1.9,
+     "evkor 6.5 Alt": 1.8,
+     "kor 14.5 Üst": 6.4733,
+     "kor 14.5 Alt": 1.0533,
+     "kor 8.5 Üst": 1.3567,
+     "kor 8.5 Alt": 2.7867,
+     "kor 10.5 Üst": 2.0425,
+     "kor 10.5 Alt": 1.6975,
+     "kor 13.5 Üst": 4.6667,
+     "kor 13.5 Alt": 1.12,
+     "kor 15.5 Üst": 9.0,
+     "kor 15.5 Alt": 1.03,
+     "ev 4.5 Üst": 12.0,
+     "ev 4.5 Alt": 1.03,
+     "kor 6.5 Alt": 5.95,
+     "kor 6.5 Üst": 1.07,
+     "iykor 4.5 Üst": 1.8,
+     "iykor 4.5 Alt": 2.0
+    },
+    "pd": {
+     "dep 1.5 Üst": 0.2873,
+     "dep 1.5 Alt": 0.7127,
+     "iy 2.5 Üst": 0.1845,
+     "iy 2.5 Alt": 0.8155,
+     "ms 0 2": 0.1725,
+     "ms 0 1": 0.6085,
+     "ms 0 X": 0.219,
+     "kg 0 Yok": 0.4291,
+     "kg 0 Var": 0.5709,
+     "iy 1.5 Üst": 0.4131,
+     "iy 1.5 Alt": 0.5869,
+     "ev 0.5 Alt": 0.1325,
+     "ev 0.5 Üst": 0.8675,
+     "ev 1.5 Üst": 0.6267,
+     "ev 1.5 Alt": 0.3733,
+     "depkor 3.5 Üst": 0.4624,
+     "depkor 3.5 Alt": 0.5376,
+     "iy 3.5 Üst": 0.0777,
+     "iy 3.5 Alt": 0.9223,
+     "dep 2.5 Alt": 0.8873,
+     "dep 2.5 Üst": 0.1127,
+     "ust 0.5 Üst": 0.9367,
+     "ust 0.5 Alt": 0.0633,
+     "ust 2.5 Üst": 0.5981,
+     "ust 2.5 Alt": 0.4019,
+     "ev 3.5 Üst": 0.1934,
+     "ev 3.5 Alt": 0.8066,
+     "dep 0.5 Üst": 0.6458,
+     "dep 0.5 Alt": 0.3542,
+     "ev 2.5 Üst": 0.363,
+     "ev 2.5 Alt": 0.637,
+     "kor 5.5 Üst": 0.9074,
+     "kor 5.5 Alt": 0.0926,
+     "kor 11.5 Üst": 0.3504,
+     "kor 11.5 Alt": 0.6496,
+     "kor 7.5 Üst": 0.7717,
+     "kor 7.5 Alt": 0.2283,
+     "kor 12.5 Üst": 0.2616,
+     "kor 12.5 Alt": 0.7384,
+     "kor 9.5 Alt": 0.4352,
+     "kor 9.5 Üst": 0.5648,
+     "ust 1.5 Üst": 0.7996,
+     "ust 1.5 Alt": 0.2004,
+     "ust 5.5 Alt": 0.8828,
+     "ust 5.5 Üst": 0.1172,
+     "ust 7.5 Üst": 0.0273,
+     "ust 7.5 Alt": 0.9727,
+     "ust 6.5 Üst": 0.068,
+     "ust 6.5 Alt": 0.932,
+     "iy 4.5 Üst": 0.0273,
+     "iy 4.5 Alt": 0.9727,
+     "iy 0.5 Üst": 0.7443,
+     "iy 0.5 Alt": 0.2557,
+     "ust 3.5 Üst": 0.388,
+     "ust 3.5 Alt": 0.612,
+     "ust 4.5 Üst": 0.2253,
+     "ust 4.5 Alt": 0.7747,
+     "evkor 6.5 Üst": 0.4865,
+     "evkor 6.5 Alt": 0.5135,
+     "kor 14.5 Üst": 0.1426,
+     "kor 14.5 Alt": 0.8574,
+     "kor 8.5 Üst": 0.6725,
+     "kor 8.5 Alt": 0.3275,
+     "kor 10.5 Üst": 0.4539,
+     "kor 10.5 Alt": 0.5461,
+     "kor 13.5 Üst": 0.1949,
+     "kor 13.5 Alt": 0.8051,
+     "kor 15.5 Üst": 0.1027,
+     "kor 15.5 Alt": 0.8973,
+     "ev 4.5 Üst": 0.079,
+     "ev 4.5 Alt": 0.921,
+     "kor 6.5 Alt": 0.1551,
+     "kor 6.5 Üst": 0.8449,
+     "iykor 4.5 Üst": 0.5263,
+     "iykor 4.5 Alt": 0.4737
+    },
+    "n": 16
    }
   },
   "bsd_oran": {
-   "3420643": {
+   "3423119": {
     "o": {
-     "ms 0 1": 2.34,
-     "ms 0 X": 3.34,
-     "ms 0 2": 2.75,
-     "kg 0 Var": 1.66,
-     "kg 0 Yok": 2.07,
-     "ust 1.5 Üst": 1.25,
-     "ust 1.5 Alt": 3.53,
-     "ust 2.5 Üst": 1.82,
-     "ust 2.5 Alt": 1.87,
-     "ust 3.5 Üst": 3.04,
-     "ust 3.5 Alt": 1.32
+     "ms 0 1": 3.39,
+     "ms 0 X": 3.76,
+     "ms 0 2": 1.98,
+     "kg 0 Var": 1.51,
+     "kg 0 Yok": 2.43,
+     "ust 1.5 Üst": 1.17,
+     "ust 1.5 Alt": 4.68,
+     "ust 2.5 Üst": 1.57,
+     "ust 2.5 Alt": 2.31,
+     "ust 3.5 Üst": 2.41,
+     "ust 3.5 Alt": 1.52
     },
     "pd": {
-     "ms 0 1": 0.3919,
-     "ms 0 X": 0.2746,
-     "ms 0 2": 0.3335,
-     "kg 0 Var": 0.555,
-     "kg 0 Yok": 0.445,
-     "ust 1.5 Üst": 0.7385,
-     "ust 1.5 Alt": 0.2615,
-     "ust 2.5 Üst": 0.5068,
-     "ust 2.5 Alt": 0.4932,
-     "ust 3.5 Üst": 0.3028,
-     "ust 3.5 Alt": 0.6972
+     "ms 0 1": 0.2767,
+     "ms 0 X": 0.2495,
+     "ms 0 2": 0.4738,
+     "kg 0 Var": 0.6168,
+     "kg 0 Yok": 0.3832,
+     "ust 1.5 Üst": 0.8,
+     "ust 1.5 Alt": 0.2,
+     "ust 2.5 Üst": 0.5954,
+     "ust 2.5 Alt": 0.4046,
+     "ust 3.5 Üst": 0.3868,
+     "ust 3.5 Alt": 0.6132
     },
     "n": 1
    },
-   "3420644": {
+   "3423120": {
     "o": {
-     "ms 0 1": 3.32,
-     "ms 0 X": 3.61,
-     "ms 0 2": 1.96,
-     "kg 0 Var": 1.56,
-     "kg 0 Yok": 2.24,
+     "ms 0 1": 2.68,
+     "ms 0 X": 2.99,
+     "ms 0 2": 2.83,
+     "kg 0 Var": 1.97,
+     "kg 0 Yok": 1.76,
+     "ust 1.5 Üst": 1.44,
+     "ust 1.5 Alt": 2.63,
+     "ust 2.5 Üst": 2.4,
+     "ust 2.5 Alt": 1.53,
+     "ust 3.5 Üst": 4.52,
+     "ust 3.5 Alt": 1.17
+    },
+    "pd": {
+     "ms 0 1": 0.3517,
+     "ms 0 X": 0.3152,
+     "ms 0 2": 0.3331,
+     "kg 0 Var": 0.4718,
+     "kg 0 Yok": 0.5282,
+     "ust 1.5 Üst": 0.6462,
+     "ust 1.5 Alt": 0.3538,
+     "ust 2.5 Üst": 0.3893,
+     "ust 2.5 Alt": 0.6107,
+     "ust 3.5 Üst": 0.2056,
+     "ust 3.5 Alt": 0.7944
+    },
+    "n": 1
+   },
+   "3423121": {
+    "o": {
+     "ms 0 1": 1.43,
+     "ms 0 X": 5.43,
+     "ms 0 2": 5.52,
+     "kg 0 Var": 1.29,
+     "kg 0 Yok": 3.33,
+     "ust 1.5 Üst": 1.03,
+     "ust 1.5 Alt": 10.27,
+     "ust 2.5 Üst": 1.17,
+     "ust 2.5 Alt": 4.65,
+     "ust 3.5 Üst": 1.47,
+     "ust 3.5 Alt": 2.54
+    },
+    "pd": {
+     "ms 0 1": 0.6569,
+     "ms 0 X": 0.173,
+     "ms 0 2": 0.1702,
+     "kg 0 Var": 0.7208,
+     "kg 0 Yok": 0.2792,
+     "ust 1.5 Üst": 0.9088,
+     "ust 1.5 Alt": 0.0912,
+     "ust 2.5 Üst": 0.799,
+     "ust 2.5 Alt": 0.201,
+     "ust 3.5 Üst": 0.6334,
+     "ust 3.5 Alt": 0.3666
+    },
+    "n": 1
+   },
+   "3423122": {
+    "o": {
+     "ms 0 1": 4.22,
+     "ms 0 X": 3.71,
+     "ms 0 2": 1.8,
+     "kg 0 Var": 1.69,
+     "kg 0 Yok": 2.07,
+     "ust 1.5 Üst": 1.23,
+     "ust 1.5 Alt": 3.9,
+     "ust 2.5 Üst": 1.75,
+     "ust 2.5 Alt": 2.02,
+     "ust 3.5 Üst": 2.83,
+     "ust 3.5 Alt": 1.39
+    },
+    "pd": {
+     "ms 0 1": 0.2231,
+     "ms 0 X": 0.2538,
+     "ms 0 2": 0.5231,
+     "kg 0 Var": 0.5505,
+     "kg 0 Yok": 0.4495,
+     "ust 1.5 Üst": 0.7602,
+     "ust 1.5 Alt": 0.2398,
+     "ust 2.5 Üst": 0.5358,
+     "ust 2.5 Alt": 0.4642,
+     "ust 3.5 Üst": 0.3294,
+     "ust 3.5 Alt": 0.6706
+    },
+    "n": 1
+   },
+   "3423123": {
+    "o": {
+     "ms 0 1": 2.25,
+     "ms 0 X": 3.24,
+     "ms 0 2": 3.22,
+     "kg 0 Var": 1.74,
+     "kg 0 Yok": 2.0,
+     "ust 1.5 Üst": 1.3,
+     "ust 1.5 Alt": 3.3,
+     "ust 2.5 Üst": 1.97,
+     "ust 2.5 Alt": 1.79,
+     "ust 3.5 Üst": 3.39,
+     "ust 3.5 Alt": 1.29
+    },
+    "pd": {
+     "ms 0 1": 0.4179,
+     "ms 0 X": 0.2902,
+     "ms 0 2": 0.292,
+     "kg 0 Var": 0.5348,
+     "kg 0 Yok": 0.4652,
+     "ust 1.5 Üst": 0.7174,
+     "ust 1.5 Alt": 0.2826,
+     "ust 2.5 Üst": 0.4761,
+     "ust 2.5 Alt": 0.5239,
+     "ust 3.5 Üst": 0.2756,
+     "ust 3.5 Alt": 0.7244
+    },
+    "n": 1
+   },
+   "3423142": {
+    "o": {
+     "ms 0 1": 1.26,
+     "ms 0 X": 6.11,
+     "ms 0 2": 7.66,
+     "kg 0 Var": 1.57,
+     "kg 0 Yok": 2.22,
+     "ust 1.5 Üst": 1.06,
+     "ust 1.5 Alt": 6.82,
+     "ust 2.5 Üst": 1.28,
+     "ust 2.5 Alt": 3.3,
+     "ust 3.5 Üst": 1.74,
+     "ust 3.5 Alt": 1.96
+    },
+    "pd": {
+     "ms 0 1": 0.7295,
+     "ms 0 X": 0.1504,
+     "ms 0 2": 0.12,
+     "kg 0 Var": 0.5858,
+     "kg 0 Yok": 0.4142,
+     "ust 1.5 Üst": 0.8655,
+     "ust 1.5 Alt": 0.1345,
+     "ust 2.5 Üst": 0.7205,
+     "ust 2.5 Alt": 0.2795,
+     "ust 3.5 Üst": 0.5297,
+     "ust 3.5 Alt": 0.4703
+    },
+    "n": 1
+   },
+   "3423143": {
+    "o": {
+     "ms 0 1": 1.96,
+     "ms 0 X": 3.54,
+     "ms 0 2": 3.35,
+     "kg 0 Var": 1.59,
+     "kg 0 Yok": 2.19,
+     "ust 1.5 Üst": 1.2,
+     "ust 1.5 Alt": 3.99,
+     "ust 2.5 Üst": 1.67,
+     "ust 2.5 Alt": 2.06,
+     "ust 3.5 Üst": 2.64,
+     "ust 3.5 Alt": 1.41
+    },
+    "pd": {
+     "ms 0 1": 0.4676,
+     "ms 0 X": 0.2589,
+     "ms 0 2": 0.2736,
+     "kg 0 Var": 0.5794,
+     "kg 0 Yok": 0.4206,
+     "ust 1.5 Üst": 0.7688,
+     "ust 1.5 Alt": 0.2312,
+     "ust 2.5 Üst": 0.5523,
+     "ust 2.5 Alt": 0.4477,
+     "ust 3.5 Üst": 0.3481,
+     "ust 3.5 Alt": 0.6519
+    },
+    "n": 1
+   },
+   "3423151": {
+    "o": {
+     "ms 0 1": 2.98,
+     "ms 0 X": 3.42,
+     "ms 0 2": 2.22,
+     "kg 0 Var": 1.6,
+     "kg 0 Yok": 2.17,
+     "ust 1.5 Üst": 1.22,
+     "ust 1.5 Alt": 3.81,
+     "ust 2.5 Üst": 1.73,
+     "ust 2.5 Alt": 1.99,
+     "ust 3.5 Üst": 2.82,
+     "ust 3.5 Alt": 1.38
+    },
+    "pd": {
+     "ms 0 1": 0.3112,
+     "ms 0 X": 0.2711,
+     "ms 0 2": 0.4177,
+     "kg 0 Var": 0.5756,
+     "kg 0 Yok": 0.4244,
+     "ust 1.5 Üst": 0.7575,
+     "ust 1.5 Alt": 0.2425,
+     "ust 2.5 Üst": 0.5349,
+     "ust 2.5 Alt": 0.4651,
+     "ust 3.5 Üst": 0.3286,
+     "ust 3.5 Alt": 0.6714
+    },
+    "n": 1
+   },
+   "3423152": {
+    "o": {
+     "ms 0 1": 2.52,
+     "ms 0 X": 3.5,
+     "ms 0 2": 2.24,
+     "kg 0 Var": 1.54,
+     "kg 0 Yok": 2.33,
+     "ust 1.5 Üst": 1.19,
+     "ust 1.5 Alt": 4.18,
+     "ust 2.5 Üst": 1.64,
+     "ust 2.5 Alt": 2.13,
+     "ust 3.5 Üst": 2.57,
+     "ust 3.5 Alt": 1.44
+    },
+    "pd": {
+     "ms 0 1": 0.3515,
+     "ms 0 X": 0.2531,
+     "ms 0 2": 0.3954,
+     "kg 0 Var": 0.6021,
+     "kg 0 Yok": 0.3979,
+     "ust 1.5 Üst": 0.7784,
+     "ust 1.5 Alt": 0.2216,
+     "ust 2.5 Üst": 0.565,
+     "ust 2.5 Alt": 0.435,
+     "ust 3.5 Üst": 0.3591,
+     "ust 3.5 Alt": 0.6409
+    },
+    "n": 1
+   },
+   "3423153": {
+    "o": {
+     "ms 0 1": 1.33,
+     "ms 0 X": 5.33,
+     "ms 0 2": 7.12,
+     "kg 0 Var": 1.6,
+     "kg 0 Yok": 2.18,
+     "ust 1.5 Üst": 1.09,
+     "ust 1.5 Alt": 6.25,
+     "ust 2.5 Üst": 1.35,
+     "ust 2.5 Alt": 2.92,
+     "ust 3.5 Üst": 1.9,
+     "ust 3.5 Alt": 1.8
+    },
+    "pd": {
+     "ms 0 1": 0.6962,
+     "ms 0 X": 0.1737,
+     "ms 0 2": 0.1301,
+     "kg 0 Var": 0.5767,
+     "kg 0 Yok": 0.4233,
+     "ust 1.5 Üst": 0.8515,
+     "ust 1.5 Alt": 0.1485,
+     "ust 2.5 Üst": 0.6838,
+     "ust 2.5 Alt": 0.3162,
+     "ust 3.5 Üst": 0.4865,
+     "ust 3.5 Alt": 0.5135
+    },
+    "n": 1
+   },
+   "3423154": {
+    "o": {
+     "ms 0 1": 1.96,
+     "ms 0 X": 3.53,
+     "ms 0 2": 3.52,
+     "kg 0 Var": 1.65,
+     "kg 0 Yok": 2.1,
+     "ust 1.5 Üst": 1.23,
+     "ust 1.5 Alt": 3.71,
+     "ust 2.5 Üst": 1.76,
+     "ust 2.5 Alt": 1.96,
+     "ust 3.5 Üst": 2.89,
+     "ust 3.5 Alt": 1.36
+    },
+    "pd": {
+     "ms 0 1": 0.4735,
+     "ms 0 X": 0.2629,
+     "ms 0 2": 0.2636,
+     "kg 0 Var": 0.56,
+     "kg 0 Yok": 0.44,
+     "ust 1.5 Üst": 0.751,
+     "ust 1.5 Alt": 0.249,
+     "ust 2.5 Üst": 0.5269,
+     "ust 2.5 Alt": 0.4731,
+     "ust 3.5 Üst": 0.32,
+     "ust 3.5 Alt": 0.68
+    },
+    "n": 1
+   },
+   "3423250": {
+    "o": {
+     "ms 0 1": 2.0,
+     "ms 0 X": 3.21,
+     "ms 0 2": 3.99,
+     "kg 0 Var": 2.02,
+     "kg 0 Yok": 1.73,
+     "ust 1.5 Üst": 1.43,
+     "ust 1.5 Alt": 2.7,
+     "ust 2.5 Üst": 2.34,
+     "ust 2.5 Alt": 1.57,
+     "ust 3.5 Üst": 4.39,
+     "ust 3.5 Alt": 1.19
+    },
+    "pd": {
+     "ms 0 1": 0.4707,
+     "ms 0 X": 0.2933,
+     "ms 0 2": 0.236,
+     "kg 0 Var": 0.4613,
+     "kg 0 Yok": 0.5387,
+     "ust 1.5 Üst": 0.6538,
+     "ust 1.5 Alt": 0.3462,
+     "ust 2.5 Üst": 0.4015,
+     "ust 2.5 Alt": 0.5985,
+     "ust 3.5 Üst": 0.2133,
+     "ust 3.5 Alt": 0.7867
+    },
+    "n": 1
+   },
+   "3423251": {
+    "o": {
+     "ms 0 1": 1.86,
+     "ms 0 X": 3.51,
+     "ms 0 2": 4.24,
+     "kg 0 Var": 1.82,
+     "kg 0 Yok": 1.91,
+     "ust 1.5 Üst": 1.3,
+     "ust 1.5 Alt": 3.29,
+     "ust 2.5 Üst": 1.97,
+     "ust 2.5 Alt": 1.79,
+     "ust 3.5 Üst": 3.4,
+     "ust 3.5 Alt": 1.29
+    },
+    "pd": {
+     "ms 0 1": 0.508,
+     "ms 0 X": 0.2692,
+     "ms 0 2": 0.2228,
+     "kg 0 Var": 0.5121,
+     "kg 0 Yok": 0.4879,
+     "ust 1.5 Üst": 0.7168,
+     "ust 1.5 Alt": 0.2832,
+     "ust 2.5 Üst": 0.4761,
+     "ust 2.5 Alt": 0.5239,
+     "ust 3.5 Üst": 0.2751,
+     "ust 3.5 Alt": 0.7249
+    },
+    "n": 1
+   },
+   "3423252": {
+    "o": {
+     "ms 0 1": 1.77,
+     "ms 0 X": 4.06,
+     "ms 0 2": 4.02,
+     "kg 0 Var": 1.5,
+     "kg 0 Yok": 2.48,
+     "ust 1.5 Üst": 1.14,
+     "ust 1.5 Alt": 5.11,
+     "ust 2.5 Üst": 1.51,
+     "ust 2.5 Alt": 2.48,
+     "ust 3.5 Üst": 2.23,
+     "ust 3.5 Alt": 1.61
+    },
+    "pd": {
+     "ms 0 1": 0.533,
+     "ms 0 X": 0.2324,
+     "ms 0 2": 0.2347,
+     "kg 0 Var": 0.6231,
+     "kg 0 Yok": 0.3769,
+     "ust 1.5 Üst": 0.8176,
+     "ust 1.5 Alt": 0.1824,
+     "ust 2.5 Üst": 0.6216,
+     "ust 2.5 Alt": 0.3784,
+     "ust 3.5 Üst": 0.4193,
+     "ust 3.5 Alt": 0.5807
+    },
+    "n": 1
+   },
+   "3423253": {
+    "o": {
+     "ms 0 1": 1.22,
+     "ms 0 X": 6.84,
+     "ms 0 2": 10.91,
+     "kg 0 Var": 1.73,
+     "kg 0 Yok": 2.02,
+     "ust 1.5 Üst": 1.08,
+     "ust 1.5 Alt": 6.97,
+     "ust 2.5 Üst": 1.32,
+     "ust 2.5 Alt": 3.2,
+     "ust 3.5 Üst": 1.83,
+     "ust 3.5 Alt": 1.92
+    },
+    "pd": {
+     "ms 0 1": 0.7751,
+     "ms 0 X": 0.1382,
+     "ms 0 2": 0.0867,
+     "kg 0 Var": 0.5387,
+     "kg 0 Yok": 0.4613,
+     "ust 1.5 Üst": 0.8658,
+     "ust 1.5 Alt": 0.1342,
+     "ust 2.5 Üst": 0.708,
+     "ust 2.5 Alt": 0.292,
+     "ust 3.5 Üst": 0.512,
+     "ust 3.5 Alt": 0.488
+    },
+    "n": 1
+   },
+   "3423254": {
+    "o": {
+     "ms 0 1": 2.21,
+     "ms 0 X": 3.63,
+     "ms 0 2": 3.0,
+     "kg 0 Var": 1.48,
+     "kg 0 Yok": 2.55,
+     "ust 1.5 Üst": 1.16,
+     "ust 1.5 Alt": 4.87,
+     "ust 2.5 Üst": 1.58,
+     "ust 2.5 Alt": 2.35,
+     "ust 3.5 Üst": 2.38,
+     "ust 3.5 Alt": 1.55
+    },
+    "pd": {
+     "ms 0 1": 0.4264,
+     "ms 0 X": 0.2596,
+     "ms 0 2": 0.3141,
+     "kg 0 Var": 0.6328,
+     "kg 0 Yok": 0.3672,
+     "ust 1.5 Üst": 0.8076,
+     "ust 1.5 Alt": 0.1924,
+     "ust 2.5 Üst": 0.598,
+     "ust 2.5 Alt": 0.402,
+     "ust 3.5 Üst": 0.3944,
+     "ust 3.5 Alt": 0.6056
+    },
+    "n": 1
+   },
+   "3423255": {
+    "o": {
+     "ms 0 1": 1.15,
+     "ms 0 X": 8.08,
+     "ms 0 2": 16.62,
+     "kg 0 Var": 2.2,
+     "kg 0 Yok": 1.62,
+     "ust 1.5 Üst": 1.11,
+     "ust 1.5 Alt": 5.97,
+     "ust 2.5 Üst": 1.4,
+     "ust 2.5 Alt": 2.81,
+     "ust 3.5 Üst": 2.03,
+     "ust 3.5 Alt": 1.74
+    },
+    "pd": {
+     "ms 0 1": 0.8254,
+     "ms 0 X": 0.1175,
+     "ms 0 2": 0.0571,
+     "kg 0 Var": 0.4241,
+     "kg 0 Yok": 0.5759,
+     "ust 1.5 Üst": 0.8432,
+     "ust 1.5 Alt": 0.1568,
+     "ust 2.5 Üst": 0.6675,
+     "ust 2.5 Alt": 0.3325,
+     "ust 3.5 Üst": 0.4615,
+     "ust 3.5 Alt": 0.5385
+    },
+    "n": 1
+   },
+   "3423256": {
+    "o": {
+     "ms 0 1": 1.56,
+     "ms 0 X": 4.3,
+     "ms 0 2": 5.42,
+     "kg 0 Var": 1.63,
+     "kg 0 Yok": 2.17,
+     "ust 1.5 Üst": 1.16,
+     "ust 1.5 Alt": 4.73,
+     "ust 2.5 Üst": 1.56,
+     "ust 2.5 Alt": 2.35,
+     "ust 3.5 Üst": 2.38,
+     "ust 3.5 Alt": 1.54
+    },
+    "pd": {
+     "ms 0 1": 0.6058,
+     "ms 0 X": 0.2198,
+     "ms 0 2": 0.1744,
+     "kg 0 Var": 0.5711,
+     "kg 0 Yok": 0.4289,
+     "ust 1.5 Üst": 0.8031,
+     "ust 1.5 Alt": 0.1969,
+     "ust 2.5 Üst": 0.601,
+     "ust 2.5 Alt": 0.399,
+     "ust 3.5 Üst": 0.3929,
+     "ust 3.5 Alt": 0.6071
+    },
+    "n": 1
+   },
+   "3423259": {
+    "o": {
+     "ms 0 1": 2.39,
+     "ms 0 X": 3.28,
+     "ms 0 2": 2.74,
+     "kg 0 Var": 1.64,
+     "kg 0 Yok": 2.1,
+     "ust 1.5 Üst": 1.25,
+     "ust 1.5 Alt": 3.53,
+     "ust 2.5 Üst": 1.81,
+     "ust 2.5 Alt": 1.89,
+     "ust 3.5 Üst": 2.99,
+     "ust 3.5 Alt": 1.33
+    },
+    "pd": {
+     "ms 0 1": 0.3845,
+     "ms 0 X": 0.2802,
+     "ms 0 2": 0.3354,
+     "kg 0 Var": 0.5615,
+     "kg 0 Yok": 0.4385,
+     "ust 1.5 Üst": 0.7385,
+     "ust 1.5 Alt": 0.2615,
+     "ust 2.5 Üst": 0.5108,
+     "ust 2.5 Alt": 0.4892,
+     "ust 3.5 Üst": 0.3079,
+     "ust 3.5 Alt": 0.6921
+    },
+    "n": 1
+   },
+   "3423260": {
+    "o": {
+     "ms 0 1": 2.71,
+     "ms 0 X": 3.29,
+     "ms 0 2": 2.43,
+     "kg 0 Var": 1.71,
+     "kg 0 Yok": 2.0,
+     "ust 1.5 Üst": 1.28,
+     "ust 1.5 Alt": 3.29,
+     "ust 2.5 Üst": 1.91,
+     "ust 2.5 Alt": 1.79,
+     "ust 3.5 Üst": 3.24,
+     "ust 3.5 Alt": 1.29
+    },
+    "pd": {
+     "ms 0 1": 0.3403,
+     "ms 0 X": 0.2803,
+     "ms 0 2": 0.3795,
+     "kg 0 Var": 0.5391,
+     "kg 0 Yok": 0.4609,
+     "ust 1.5 Üst": 0.7199,
+     "ust 1.5 Alt": 0.2801,
+     "ust 2.5 Üst": 0.4838,
+     "ust 2.5 Alt": 0.5162,
+     "ust 3.5 Üst": 0.2848,
+     "ust 3.5 Alt": 0.7152
+    },
+    "n": 1
+   },
+   "3423262": {
+    "o": {
+     "ms 0 1": 1.96,
+     "ms 0 X": 3.43,
+     "ms 0 2": 3.53,
+     "kg 0 Var": 1.65,
+     "kg 0 Yok": 2.08,
+     "ust 1.5 Üst": 1.23,
+     "ust 1.5 Alt": 3.7,
+     "ust 2.5 Üst": 1.76,
+     "ust 2.5 Alt": 1.95,
+     "ust 3.5 Üst": 2.85,
+     "ust 3.5 Alt": 1.36
+    },
+    "pd": {
+     "ms 0 1": 0.4702,
+     "ms 0 X": 0.2687,
+     "ms 0 2": 0.2611,
+     "kg 0 Var": 0.5576,
+     "kg 0 Yok": 0.4424,
+     "ust 1.5 Üst": 0.7505,
+     "ust 1.5 Alt": 0.2495,
+     "ust 2.5 Üst": 0.5256,
+     "ust 2.5 Alt": 0.4744,
+     "ust 3.5 Üst": 0.323,
+     "ust 3.5 Alt": 0.677
+    },
+    "n": 1
+   },
+   "3423263": {
+    "o": {
+     "ms 0 1": 2.52,
+     "ms 0 X": 3.38,
+     "ms 0 2": 2.53,
+     "kg 0 Var": 1.48,
+     "kg 0 Yok": 2.45,
      "ust 1.5 Üst": 1.17,
-     "ust 1.5 Alt": 4.42,
+     "ust 1.5 Alt": 4.4,
      "ust 2.5 Üst": 1.59,
-     "ust 2.5 Alt": 2.19,
+     "ust 2.5 Alt": 2.21,
      "ust 3.5 Üst": 2.42,
      "ust 3.5 Alt": 1.48
     },
     "pd": {
-     "ms 0 1": 0.2767,
-     "ms 0 X": 0.2545,
-     "ms 0 2": 0.4688,
-     "kg 0 Var": 0.5895,
-     "kg 0 Yok": 0.4105,
-     "ust 1.5 Üst": 0.7907,
-     "ust 1.5 Alt": 0.2093,
-     "ust 2.5 Üst": 0.5794,
-     "ust 2.5 Alt": 0.4206,
+     "ms 0 1": 0.3647,
+     "ms 0 X": 0.2719,
+     "ms 0 2": 0.3633,
+     "kg 0 Var": 0.6234,
+     "kg 0 Yok": 0.3766,
+     "ust 1.5 Üst": 0.7899,
+     "ust 1.5 Alt": 0.2101,
+     "ust 2.5 Üst": 0.5816,
+     "ust 2.5 Alt": 0.4184,
      "ust 3.5 Üst": 0.3795,
      "ust 3.5 Alt": 0.6205
     },
     "n": 1
    },
-   "3420645": {
+   "3423265": {
     "o": {
-     "ms 0 1": 3.35,
-     "ms 0 X": 3.69,
-     "ms 0 2": 1.92,
-     "kg 0 Var": 1.41,
-     "kg 0 Yok": 2.67,
-     "ust 1.5 Üst": 1.11,
-     "ust 1.5 Alt": 5.52,
-     "ust 2.5 Üst": 1.41,
-     "ust 2.5 Alt": 2.64,
-     "ust 3.5 Üst": 2.05,
-     "ust 3.5 Alt": 1.68
+     "ms 0 1": 2.41,
+     "ms 0 X": 3.03,
+     "ms 0 2": 2.92,
+     "kg 0 Var": 1.94,
+     "kg 0 Yok": 1.76,
+     "ust 1.5 Üst": 1.4,
+     "ust 1.5 Alt": 2.66,
+     "ust 2.5 Üst": 2.26,
+     "ust 2.5 Alt": 1.55,
+     "ust 3.5 Üst": 4.19,
+     "ust 3.5 Alt": 1.18
     },
     "pd": {
-     "ms 0 1": 0.2738,
-     "ms 0 X": 0.2485,
-     "ms 0 2": 0.4777,
-     "kg 0 Var": 0.6544,
-     "kg 0 Yok": 0.3456,
-     "ust 1.5 Üst": 0.8326,
-     "ust 1.5 Alt": 0.1674,
-     "ust 2.5 Üst": 0.6519,
-     "ust 2.5 Alt": 0.3481,
-     "ust 3.5 Üst": 0.4504,
-     "ust 3.5 Alt": 0.5496
+     "ms 0 1": 0.3816,
+     "ms 0 X": 0.3035,
+     "ms 0 2": 0.3149,
+     "kg 0 Var": 0.4757,
+     "kg 0 Yok": 0.5243,
+     "ust 1.5 Üst": 0.6552,
+     "ust 1.5 Alt": 0.3448,
+     "ust 2.5 Üst": 0.4068,
+     "ust 2.5 Alt": 0.5932,
+     "ust 3.5 Üst": 0.2197,
+     "ust 3.5 Alt": 0.7803
     },
     "n": 1
    },
-   "3420656": {
+   "3423266": {
     "o": {
-     "ms 0 1": 2.29,
-     "ms 0 X": 3.38,
-     "ms 0 2": 2.94,
-     "kg 0 Var": 1.68,
-     "kg 0 Yok": 2.07,
+     "ms 0 1": 2.7,
+     "ms 0 X": 3.27,
+     "ms 0 2": 2.43,
+     "kg 0 Var": 1.67,
+     "kg 0 Yok": 2.06,
      "ust 1.5 Üst": 1.26,
-     "ust 1.5 Alt": 3.5,
-     "ust 2.5 Üst": 1.85,
-     "ust 2.5 Alt": 1.86,
-     "ust 3.5 Üst": 3.08,
-     "ust 3.5 Alt": 1.32
+     "ust 1.5 Alt": 3.4,
+     "ust 2.5 Üst": 1.86,
+     "ust 2.5 Alt": 1.84,
+     "ust 3.5 Üst": 3.11,
+     "ust 3.5 Alt": 1.31
     },
     "pd": {
-     "ms 0 1": 0.4071,
-     "ms 0 X": 0.2758,
-     "ms 0 2": 0.3171,
-     "kg 0 Var": 0.552,
-     "kg 0 Yok": 0.448,
-     "ust 1.5 Üst": 0.7353,
-     "ust 1.5 Alt": 0.2647,
-     "ust 2.5 Üst": 0.5013,
-     "ust 2.5 Alt": 0.4987,
-     "ust 3.5 Üst": 0.3,
-     "ust 3.5 Alt": 0.7
+     "ms 0 1": 0.3405,
+     "ms 0 X": 0.2812,
+     "ms 0 2": 0.3783,
+     "kg 0 Var": 0.5523,
+     "kg 0 Yok": 0.4477,
+     "ust 1.5 Üst": 0.7296,
+     "ust 1.5 Alt": 0.2704,
+     "ust 2.5 Üst": 0.4973,
+     "ust 2.5 Alt": 0.5027,
+     "ust 3.5 Üst": 0.2964,
+     "ust 3.5 Alt": 0.7036
     },
     "n": 1
    },
-   "3420657": {
+   "3423267": {
     "o": {
-     "ms 0 1": 4.92,
-     "ms 0 X": 3.88,
-     "ms 0 2": 1.64,
-     "kg 0 Var": 1.78,
-     "kg 0 Yok": 1.92,
-     "ust 1.5 Üst": 1.23,
-     "ust 1.5 Alt": 3.77,
-     "ust 2.5 Üst": 1.76,
-     "ust 2.5 Alt": 1.97,
-     "ust 3.5 Üst": 2.86,
-     "ust 3.5 Alt": 1.37
+     "ms 0 1": 1.91,
+     "ms 0 X": 3.7,
+     "ms 0 2": 3.7,
+     "kg 0 Var": 1.55,
+     "kg 0 Yok": 2.3,
+     "ust 1.5 Üst": 1.19,
+     "ust 1.5 Alt": 4.31,
+     "ust 2.5 Üst": 1.63,
+     "ust 2.5 Alt": 2.18,
+     "ust 3.5 Üst": 2.54,
+     "ust 3.5 Alt": 1.47
     },
     "pd": {
-     "ms 0 1": 0.1898,
-     "ms 0 X": 0.2407,
-     "ms 0 2": 0.5695,
-     "kg 0 Var": 0.5189,
-     "kg 0 Yok": 0.4811,
-     "ust 1.5 Üst": 0.754,
-     "ust 1.5 Alt": 0.246,
-     "ust 2.5 Üst": 0.5282,
-     "ust 2.5 Alt": 0.4718,
-     "ust 3.5 Üst": 0.3239,
-     "ust 3.5 Alt": 0.6761
+     "ms 0 1": 0.492,
+     "ms 0 X": 0.254,
+     "ms 0 2": 0.254,
+     "kg 0 Var": 0.5974,
+     "kg 0 Yok": 0.4026,
+     "ust 1.5 Üst": 0.7836,
+     "ust 1.5 Alt": 0.2164,
+     "ust 2.5 Üst": 0.5722,
+     "ust 2.5 Alt": 0.4278,
+     "ust 3.5 Üst": 0.3666,
+     "ust 3.5 Alt": 0.6334
     },
     "n": 1
    },
-   "3420658": {
+   "3423270": {
     "o": {
-     "ms 0 1": 1.93,
-     "ms 0 X": 4.02,
-     "ms 0 2": 3.24,
-     "kg 0 Var": 1.31,
-     "kg 0 Yok": 3.22,
-     "ust 1.5 Üst": 1.07,
-     "ust 1.5 Alt": 6.85,
-     "ust 2.5 Üst": 1.3,
-     "ust 2.5 Alt": 3.19,
-     "ust 3.5 Üst": 1.76,
-     "ust 3.5 Alt": 1.95
-    },
-    "pd": {
-     "ms 0 1": 0.4817,
-     "ms 0 X": 0.2313,
-     "ms 0 2": 0.287,
-     "kg 0 Var": 0.7108,
-     "kg 0 Yok": 0.2892,
-     "ust 1.5 Üst": 0.8649,
-     "ust 1.5 Alt": 0.1351,
-     "ust 2.5 Üst": 0.7105,
-     "ust 2.5 Alt": 0.2895,
-     "ust 3.5 Üst": 0.5256,
-     "ust 3.5 Alt": 0.4744
-    },
-    "n": 1
-   },
-   "3420659": {
-    "o": {
-     "ms 0 1": 1.28,
-     "ms 0 X": 5.68,
-     "ms 0 2": 8.93,
-     "kg 0 Var": 1.83,
-     "kg 0 Yok": 1.87,
-     "ust 1.5 Üst": 1.13,
-     "ust 1.5 Alt": 5.24,
-     "ust 2.5 Üst": 1.45,
-     "ust 2.5 Alt": 2.56,
-     "ust 3.5 Üst": 2.15,
-     "ust 3.5 Alt": 1.64
-    },
-    "pd": {
-     "ms 0 1": 0.7306,
-     "ms 0 X": 0.1646,
-     "ms 0 2": 0.1047,
-     "kg 0 Var": 0.5054,
-     "kg 0 Yok": 0.4946,
-     "ust 1.5 Üst": 0.8226,
-     "ust 1.5 Alt": 0.1774,
-     "ust 2.5 Üst": 0.6384,
-     "ust 2.5 Alt": 0.3616,
-     "ust 3.5 Üst": 0.4327,
-     "ust 3.5 Alt": 0.5673
-    },
-    "n": 1
-   },
-   "3420660": {
-    "o": {
-     "ms 0 1": 2.81,
-     "ms 0 X": 3.43,
-     "ms 0 2": 2.34,
-     "kg 0 Var": 1.62,
-     "kg 0 Yok": 2.16,
-     "ust 1.5 Üst": 1.23,
-     "ust 1.5 Alt": 3.73,
-     "ust 2.5 Üst": 1.76,
-     "ust 2.5 Alt": 1.96,
-     "ust 3.5 Üst": 2.87,
-     "ust 3.5 Alt": 1.37
-    },
-    "pd": {
-     "ms 0 1": 0.3311,
-     "ms 0 X": 0.2713,
-     "ms 0 2": 0.3976,
-     "kg 0 Var": 0.5714,
-     "kg 0 Yok": 0.4286,
-     "ust 1.5 Üst": 0.752,
-     "ust 1.5 Alt": 0.248,
-     "ust 2.5 Üst": 0.5269,
-     "ust 2.5 Alt": 0.4731,
-     "ust 3.5 Üst": 0.3231,
-     "ust 3.5 Alt": 0.6769
-    },
-    "n": 1
-   },
-   "3420661": {
-    "o": {
-     "ms 0 1": 1.62,
-     "ms 0 X": 4.03,
-     "ms 0 2": 4.83,
+     "ms 0 1": 1.48,
+     "ms 0 X": 4.45,
+     "ms 0 2": 6.12,
      "kg 0 Var": 1.72,
      "kg 0 Yok": 2.0,
-     "ust 1.5 Üst": 1.21,
-     "ust 1.5 Alt": 3.97,
-     "ust 2.5 Üst": 1.69,
-     "ust 2.5 Alt": 2.06,
-     "ust 3.5 Üst": 2.72,
-     "ust 3.5 Alt": 1.4
+     "ust 1.5 Üst": 1.17,
+     "ust 1.5 Alt": 4.49,
+     "ust 2.5 Üst": 1.59,
+     "ust 2.5 Alt": 2.25,
+     "ust 3.5 Üst": 2.47,
+     "ust 3.5 Alt": 1.49
     },
     "pd": {
-     "ms 0 1": 0.5756,
-     "ms 0 X": 0.2314,
-     "ms 0 2": 0.1931,
+     "ms 0 1": 0.6352,
+     "ms 0 X": 0.2112,
+     "ms 0 2": 0.1536,
      "kg 0 Var": 0.5376,
      "kg 0 Yok": 0.4624,
-     "ust 1.5 Üst": 0.7664,
-     "ust 1.5 Alt": 0.2336,
-     "ust 2.5 Üst": 0.5493,
-     "ust 2.5 Alt": 0.4507,
-     "ust 3.5 Üst": 0.3398,
-     "ust 3.5 Alt": 0.6602
+     "ust 1.5 Üst": 0.7933,
+     "ust 1.5 Alt": 0.2067,
+     "ust 2.5 Üst": 0.5859,
+     "ust 2.5 Alt": 0.4141,
+     "ust 3.5 Üst": 0.3763,
+     "ust 3.5 Alt": 0.6237
     },
     "n": 1
    },
-   "3420662": {
+   "3423271": {
     "o": {
-     "ms 0 1": 1.75,
-     "ms 0 X": 3.58,
-     "ms 0 2": 4.54,
-     "kg 0 Var": 1.87,
-     "kg 0 Yok": 1.83,
-     "ust 1.5 Üst": 1.3,
-     "ust 1.5 Alt": 3.25,
-     "ust 2.5 Üst": 1.95,
-     "ust 2.5 Alt": 1.78,
-     "ust 3.5 Üst": 3.36,
-     "ust 3.5 Alt": 1.28
-    },
-    "pd": {
-     "ms 0 1": 0.5335,
-     "ms 0 X": 0.2608,
-     "ms 0 2": 0.2057,
-     "kg 0 Var": 0.4946,
-     "kg 0 Yok": 0.5054,
-     "ust 1.5 Üst": 0.7143,
-     "ust 1.5 Alt": 0.2857,
-     "ust 2.5 Üst": 0.4772,
-     "ust 2.5 Alt": 0.5228,
-     "ust 3.5 Üst": 0.2759,
-     "ust 3.5 Alt": 0.7241
-    },
-    "n": 1
-   },
-   "3420663": {
-    "o": {
-     "ms 0 1": 3.05,
-     "ms 0 X": 3.37,
-     "ms 0 2": 2.22,
-     "kg 0 Var": 1.66,
-     "kg 0 Yok": 2.09,
-     "ust 1.5 Üst": 1.25,
-     "ust 1.5 Alt": 3.56,
-     "ust 2.5 Üst": 1.82,
-     "ust 2.5 Alt": 1.9,
-     "ust 3.5 Üst": 3.02,
-     "ust 3.5 Alt": 1.33
-    },
-    "pd": {
-     "ms 0 1": 0.305,
-     "ms 0 X": 0.276,
-     "ms 0 2": 0.419,
-     "kg 0 Var": 0.5573,
-     "kg 0 Yok": 0.4427,
-     "ust 1.5 Üst": 0.7401,
-     "ust 1.5 Alt": 0.2599,
-     "ust 2.5 Üst": 0.5108,
-     "ust 2.5 Alt": 0.4892,
-     "ust 3.5 Üst": 0.3057,
-     "ust 3.5 Alt": 0.6943
-    },
-    "n": 1
-   },
-   "3420664": {
-    "o": {
-     "ms 0 1": 3.38,
-     "ms 0 X": 3.48,
-     "ms 0 2": 2.04,
-     "kg 0 Var": 1.67,
-     "kg 0 Yok": 2.08,
-     "ust 1.5 Üst": 1.24,
-     "ust 1.5 Alt": 3.65,
-     "ust 2.5 Üst": 1.78,
-     "ust 2.5 Alt": 1.94,
-     "ust 3.5 Üst": 2.93,
-     "ust 3.5 Alt": 1.35
-    },
-    "pd": {
-     "ms 0 1": 0.2756,
-     "ms 0 X": 0.2677,
-     "ms 0 2": 0.4567,
-     "kg 0 Var": 0.5547,
-     "kg 0 Yok": 0.4453,
-     "ust 1.5 Üst": 0.7464,
-     "ust 1.5 Alt": 0.2536,
-     "ust 2.5 Üst": 0.5215,
-     "ust 2.5 Alt": 0.4785,
-     "ust 3.5 Üst": 0.3154,
-     "ust 3.5 Alt": 0.6846
-    },
-    "n": 1
-   },
-   "3420665": {
-    "o": {
-     "ms 0 1": 2.17,
-     "ms 0 X": 3.27,
-     "ms 0 2": 3.29,
-     "kg 0 Var": 1.81,
-     "kg 0 Yok": 1.89,
-     "ust 1.5 Üst": 1.34,
-     "ust 1.5 Alt": 2.94,
-     "ust 2.5 Üst": 2.09,
-     "ust 2.5 Alt": 1.67,
-     "ust 3.5 Üst": 3.76,
-     "ust 3.5 Alt": 1.23
-    },
-    "pd": {
-     "ms 0 1": 0.4304,
-     "ms 0 X": 0.2856,
-     "ms 0 2": 0.2839,
-     "kg 0 Var": 0.5108,
-     "kg 0 Yok": 0.4892,
-     "ust 1.5 Üst": 0.6869,
-     "ust 1.5 Alt": 0.3131,
-     "ust 2.5 Üst": 0.4441,
-     "ust 2.5 Alt": 0.5559,
-     "ust 3.5 Üst": 0.2465,
-     "ust 3.5 Alt": 0.7535
-    },
-    "n": 1
-   },
-   "3420666": {
-    "o": {
-     "ms 0 1": 1.9,
-     "ms 0 X": 3.47,
-     "ms 0 2": 3.87,
-     "kg 0 Var": 1.78,
-     "kg 0 Yok": 1.92,
-     "ust 1.5 Üst": 1.28,
-     "ust 1.5 Alt": 3.28,
-     "ust 2.5 Üst": 1.91,
-     "ust 2.5 Alt": 1.8,
-     "ust 3.5 Üst": 3.27,
-     "ust 3.5 Alt": 1.28
-    },
-    "pd": {
-     "ms 0 1": 0.4906,
-     "ms 0 X": 0.2686,
-     "ms 0 2": 0.2408,
-     "kg 0 Var": 0.5189,
-     "kg 0 Yok": 0.4811,
-     "ust 1.5 Üst": 0.7193,
-     "ust 1.5 Alt": 0.2807,
-     "ust 2.5 Üst": 0.4852,
-     "ust 2.5 Alt": 0.5148,
-     "ust 3.5 Üst": 0.2813,
-     "ust 3.5 Alt": 0.7187
-    },
-    "n": 1
-   },
-   "3420667": {
-    "o": {
-     "ms 0 1": 1.54,
-     "ms 0 X": 4.16,
-     "ms 0 2": 5.43,
-     "kg 0 Var": 1.73,
-     "kg 0 Yok": 1.99,
-     "ust 1.5 Üst": 1.2,
-     "ust 1.5 Alt": 3.99,
-     "ust 2.5 Üst": 1.68,
-     "ust 2.5 Alt": 2.08,
-     "ust 3.5 Üst": 2.69,
-     "ust 3.5 Alt": 1.41
-    },
-    "pd": {
-     "ms 0 1": 0.6047,
-     "ms 0 X": 0.2238,
-     "ms 0 2": 0.1715,
-     "kg 0 Var": 0.5349,
-     "kg 0 Yok": 0.4651,
-     "ust 1.5 Üst": 0.7688,
-     "ust 1.5 Alt": 0.2312,
-     "ust 2.5 Üst": 0.5532,
-     "ust 2.5 Alt": 0.4468,
-     "ust 3.5 Üst": 0.3439,
-     "ust 3.5 Alt": 0.6561
-    },
-    "n": 1
-   },
-   "3420677": {
-    "o": {
-     "ms 0 1": 1.8,
-     "ms 0 X": 3.54,
-     "ms 0 2": 4.57,
-     "kg 0 Var": 1.89,
-     "kg 0 Yok": 1.84,
-     "ust 1.5 Üst": 1.32,
-     "ust 1.5 Alt": 3.18,
-     "ust 2.5 Üst": 2.02,
-     "ust 2.5 Alt": 1.75,
-     "ust 3.5 Üst": 3.54,
+     "ms 0 1": 1.61,
+     "ms 0 X": 3.82,
+     "ms 0 2": 5.57,
+     "kg 0 Var": 1.97,
+     "kg 0 Yok": 1.75,
+     "ust 1.5 Üst": 1.31,
+     "ust 1.5 Alt": 3.21,
+     "ust 2.5 Üst": 1.99,
+     "ust 2.5 Alt": 1.76,
+     "ust 3.5 Üst": 3.48,
      "ust 3.5 Alt": 1.27
     },
     "pd": {
-     "ms 0 1": 0.5257,
-     "ms 0 X": 0.2673,
-     "ms 0 2": 0.207,
-     "kg 0 Var": 0.4933,
-     "kg 0 Yok": 0.5067,
-     "ust 1.5 Üst": 0.7067,
-     "ust 1.5 Alt": 0.2933,
-     "ust 2.5 Üst": 0.4642,
-     "ust 2.5 Alt": 0.5358,
-     "ust 3.5 Üst": 0.264,
-     "ust 3.5 Alt": 0.736
+     "ms 0 1": 0.5846,
+     "ms 0 X": 0.2464,
+     "ms 0 2": 0.169,
+     "kg 0 Var": 0.4704,
+     "kg 0 Yok": 0.5296,
+     "ust 1.5 Üst": 0.7102,
+     "ust 1.5 Alt": 0.2898,
+     "ust 2.5 Üst": 0.4693,
+     "ust 2.5 Alt": 0.5307,
+     "ust 3.5 Üst": 0.2674,
+     "ust 3.5 Alt": 0.7326
+    },
+    "n": 1
+   },
+   "3425766": {
+    "o": {
+     "ms 0 1": 13.67,
+     "ms 0 X": 8.17,
+     "ms 0 2": 1.16,
+     "kg 0 Var": 1.72,
+     "kg 0 Yok": 2.03,
+     "ust 1.5 Üst": 1.06,
+     "ust 1.5 Alt": 8.39,
+     "ust 2.5 Üst": 1.24,
+     "ust 2.5 Alt": 3.76,
+     "ust 3.5 Üst": 1.65,
+     "ust 3.5 Alt": 2.16
+    },
+    "pd": {
+     "ms 0 1": 0.0692,
+     "ms 0 X": 0.1157,
+     "ms 0 2": 0.8151,
+     "kg 0 Var": 0.5413,
+     "kg 0 Yok": 0.4587,
+     "ust 1.5 Üst": 0.8878,
+     "ust 1.5 Alt": 0.1122,
+     "ust 2.5 Üst": 0.752,
+     "ust 2.5 Alt": 0.248,
+     "ust 3.5 Üst": 0.5669,
+     "ust 3.5 Alt": 0.4331
+    },
+    "n": 1
+   },
+   "3425767": {
+    "o": {
+     "ms 0 1": 2.6,
+     "ms 0 X": 3.26,
+     "ms 0 2": 2.72,
+     "kg 0 Var": 1.74,
+     "kg 0 Yok": 2.01,
+     "ust 1.5 Üst": 1.3,
+     "ust 1.5 Alt": 3.29,
+     "ust 2.5 Üst": 1.97,
+     "ust 2.5 Alt": 1.79,
+     "ust 3.5 Üst": 3.4,
+     "ust 3.5 Alt": 1.29
+    },
+    "pd": {
+     "ms 0 1": 0.3632,
+     "ms 0 X": 0.2897,
+     "ms 0 2": 0.3472,
+     "kg 0 Var": 0.536,
+     "kg 0 Yok": 0.464,
+     "ust 1.5 Üst": 0.7168,
+     "ust 1.5 Alt": 0.2832,
+     "ust 2.5 Üst": 0.4761,
+     "ust 2.5 Alt": 0.5239,
+     "ust 3.5 Üst": 0.2751,
+     "ust 3.5 Alt": 0.7249
+    },
+    "n": 1
+   },
+   "3425768": {
+    "o": {
+     "ms 0 1": 4.8,
+     "ms 0 X": 3.96,
+     "ms 0 2": 1.67,
+     "kg 0 Var": 1.69,
+     "kg 0 Yok": 2.07,
+     "ust 1.5 Üst": 1.21,
+     "ust 1.5 Alt": 4.08,
+     "ust 2.5 Üst": 1.69,
+     "ust 2.5 Alt": 2.1,
+     "ust 3.5 Üst": 2.7,
+     "ust 3.5 Alt": 1.42
+    },
+    "pd": {
+     "ms 0 1": 0.1966,
+     "ms 0 X": 0.2383,
+     "ms 0 2": 0.5651,
+     "kg 0 Var": 0.5505,
+     "kg 0 Yok": 0.4495,
+     "ust 1.5 Üst": 0.7713,
+     "ust 1.5 Alt": 0.2287,
+     "ust 2.5 Üst": 0.5541,
+     "ust 2.5 Alt": 0.4459,
+     "ust 3.5 Üst": 0.3447,
+     "ust 3.5 Alt": 0.6553
+    },
+    "n": 1
+   },
+   "3425774": {
+    "o": {
+     "ms 0 1": 1.63,
+     "ms 0 X": 4.16,
+     "ms 0 2": 4.87,
+     "kg 0 Var": 1.62,
+     "kg 0 Yok": 2.23,
+     "ust 1.5 Üst": 1.17,
+     "ust 1.5 Alt": 4.73,
+     "ust 2.5 Üst": 1.59,
+     "ust 2.5 Alt": 2.31,
+     "ust 3.5 Üst": 2.44,
+     "ust 3.5 Alt": 1.52
+    },
+    "pd": {
+     "ms 0 1": 0.5792,
+     "ms 0 X": 0.2269,
+     "ms 0 2": 0.1939,
+     "kg 0 Var": 0.5792,
+     "kg 0 Yok": 0.4208,
+     "ust 1.5 Üst": 0.8017,
+     "ust 1.5 Alt": 0.1983,
+     "ust 2.5 Üst": 0.5923,
+     "ust 2.5 Alt": 0.4077,
+     "ust 3.5 Üst": 0.3838,
+     "ust 3.5 Alt": 0.6162
+    },
+    "n": 1
+   },
+   "3432611": {
+    "o": {
+     "ms 0 1": 1.32,
+     "ms 0 X": 5.07,
+     "ms 0 2": 8.53,
+     "kg 0 Var": 1.95,
+     "kg 0 Yok": 1.75,
+     "ust 1.5 Üst": 1.18,
+     "ust 1.5 Alt": 4.29,
+     "ust 2.5 Üst": 1.61,
+     "ust 2.5 Alt": 2.18,
+     "ust 3.5 Üst": 2.54,
+     "ust 3.5 Alt": 1.46
+    },
+    "pd": {
+     "ms 0 1": 0.7067,
+     "ms 0 X": 0.184,
+     "ms 0 2": 0.1094,
+     "kg 0 Var": 0.473,
+     "kg 0 Yok": 0.527,
+     "ust 1.5 Üst": 0.7843,
+     "ust 1.5 Alt": 0.2157,
+     "ust 2.5 Üst": 0.5752,
+     "ust 2.5 Alt": 0.4248,
+     "ust 3.5 Üst": 0.365,
+     "ust 3.5 Alt": 0.635
     },
     "n": 1
    }
