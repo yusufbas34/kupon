@@ -66,10 +66,10 @@
    "beklenen": 62.2
   },
   "neden": {
-   "sans": 2,
-   "okuma": 7,
+   "sans": 3,
+   "okuma": 10,
    "arada": 2,
-   "belirsiz": 6
+   "belirsiz": 2
   },
   "satir": [
    "44 kuponun 28 tanesi tuttu, beklenen 28,3: beklendiği kadar.",
@@ -217,10 +217,10 @@
     "beklenen": 45.5
    },
    "neden": {
-    "sans": 1,
-    "okuma": 4,
+    "sans": 2,
+    "okuma": 7,
     "arada": 2,
-    "belirsiz": 5
+    "belirsiz": 1
    },
    "satir": [
     "32 kuponun 21 tanesi tuttu, beklenen 21,0: beklendiği kadar.",

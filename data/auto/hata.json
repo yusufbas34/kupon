@@ -1,5 +1,5 @@
 {
- "zaman": "2027-01-02T20:50+03:00",
+ "zaman": "2027-01-02T21:37+03:00",
  "esik": {
   "n": 20,
   "z": -2,
@@ -51,13 +51,13 @@
      "n": 11,
      "tutan": 7,
      "beklenen": 8.9,
-     "okuma": 1,
-     "ders": null
+     "okuma": 4,
+     "ders": "korner beklentisi çizgiden en az 2,5 az olmalı"
     }
    },
    "neden": {
-    "okuma": 2,
-    "belirsiz": 4
+    "sans": 1,
+    "okuma": 5
    },
    "ad": "Korner"
   },
@@ -264,10 +264,10 @@
   "g3423270|İY 1,5 Üst": []
  },
  "sayim": {
-  "sans": 12,
-  "okuma": 17,
+  "sans": 13,
+  "okuma": 20,
   "arada": 9,
-  "belirsiz": 25
+  "belirsiz": 21
  },
  "yatan": [
   {
@@ -281,8 +281,8 @@
    "o": "1,12",
    "pr": 79,
    "skor": "İY 1-2, MS 4-4, korner 8-8",
-   "karar": "belirsiz",
-   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "karar": "okuma",
+   "neden": "Maçta 16 korner oldu, çizgi 13,5. Korner beklentimiz tutmadı.",
    "isaret": [
     "ayrisma",
     "dn"
@@ -300,8 +300,8 @@
    "o": "1,09",
    "pr": 81,
    "skor": "İY 0-0, MS 2-0, korner 11-7",
-   "karar": "belirsiz",
-   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "karar": "okuma",
+   "neden": "Maçta 18 korner oldu, çizgi 13,5. Korner beklentimiz tutmadı.",
    "isaret": [
     "dn"
    ],
@@ -318,8 +318,8 @@
    "o": "1,06",
    "pr": 81,
    "skor": "İY 0-0, MS 3-0, korner 3-3",
-   "karar": "belirsiz",
-   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "karar": "sans",
+   "neden": "Kıl payı: maçta 6 korner oldu, çizgi 6,5.",
    "isaret": [
     "oran",
     "dn"
@@ -337,8 +337,8 @@
    "o": "1,06",
    "pr": 86,
    "skor": "İY 0-1, MS 2-1, korner 16-5",
-   "karar": "belirsiz",
-   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "karar": "okuma",
+   "neden": "Maçta 21 korner oldu, çizgi 15,5. Korner beklentimiz tutmadı.",
    "isaret": [
     "oran",
     "dn"
