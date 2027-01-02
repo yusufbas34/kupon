@@ -1213,6 +1213,41 @@
    "pr": 81,
    "res": "lost",
    "score": "İY 0-0, MS 3-0, korner 3-3"
+  },
+  "3423253|1,5 Üst": {
+   "m": "Liverpool – Coventry",
+   "p": "1,5 Üst",
+   "pr": 85,
+   "res": "won",
+   "score": "İY 0-1, MS 2-1"
+  },
+  "3423255|1,5 Üst": {
+   "m": "Arsenal – Ipswich Town",
+   "p": "1,5 Üst",
+   "pr": 83,
+   "res": "won",
+   "score": "İY 0-0, MS 2-0"
+  },
+  "3423253|Korner 15,5 Alt": {
+   "m": "Liverpool – Coventry",
+   "p": "Korner 15,5 Alt",
+   "pr": 86,
+   "res": "lost",
+   "score": "İY 0-1, MS 2-1, korner 16-5"
+  },
+  "3423255|Korner 13,5 Alt": {
+   "m": "Arsenal – Ipswich Town",
+   "p": "Korner 13,5 Alt",
+   "pr": 81,
+   "res": "lost",
+   "score": "İY 0-0, MS 2-0, korner 11-7"
+  },
+  "3423255|ÇŞ 1-2": {
+   "m": "Arsenal – Ipswich Town",
+   "p": "ÇŞ 1-2",
+   "pr": 87,
+   "res": "won",
+   "score": "İY 0-0, MS 2-0"
   }
  }
 }

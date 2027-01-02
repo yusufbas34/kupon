@@ -1,5 +1,5 @@
 {
- "zaman": "2027-01-02T19:51+03:00",
+ "zaman": "2027-01-02T19:56+03:00",
  "esik": {
   "n": 20,
   "z": -2,
@@ -9,14 +9,14 @@
  },
  "tur": {
   "gol": {
-   "n": 22,
-   "tutan": 16,
-   "beklenen": 17.1,
+   "n": 24,
+   "tutan": 18,
+   "beklenen": 18.8,
    "cesit": {
     "Maçta 1,5 Üst": {
-     "n": 22,
-     "tutan": 16,
-     "beklenen": 17.1,
+     "n": 24,
+     "tutan": 18,
+     "beklenen": 18.8,
      "okuma": 0,
      "ders": null
     },
@@ -36,9 +36,9 @@
    "ad": "1,5 Üst"
   },
   "korner": {
-   "n": 23,
+   "n": 25,
    "tutan": 20,
-   "beklenen": 17.9,
+   "beklenen": 19.6,
    "cesit": {
     "Korner Üst": {
      "n": 15,
@@ -48,28 +48,28 @@
      "ders": null
     },
     "Korner Alt": {
-     "n": 8,
+     "n": 10,
      "tutan": 7,
-     "beklenen": 6.5,
+     "beklenen": 8.2,
      "okuma": 1,
      "ders": null
     }
    },
    "neden": {
     "okuma": 2,
-    "belirsiz": 1
+    "belirsiz": 3
    },
    "ad": "Korner"
   },
   "sonuc": {
-   "n": 22,
-   "tutan": 19,
-   "beklenen": 17.2,
+   "n": 23,
+   "tutan": 20,
+   "beklenen": 18.1,
    "cesit": {
     "ÇŞ 1-2": {
-     "n": 5,
-     "tutan": 4,
-     "beklenen": 3.9,
+     "n": 6,
+     "tutan": 5,
+     "beklenen": 4.7,
      "okuma": 1,
      "ders": null
     },
@@ -169,21 +169,21 @@
    "ad": "Korner beklentisi çizgiye 1 kornerden yakın"
   },
   "oran": {
-   "n": 25,
-   "tutan": 21,
-   "beklenen": 19.0,
-   "son_n": 25,
-   "z": 0.94,
+   "n": 27,
+   "tutan": 22,
+   "beklenen": 20.7,
+   "son_n": 27,
+   "z": 0.59,
    "dinlenme": null,
    "suphe": false,
    "ad": "Oran 1,07 ve altı"
   },
   "dn": {
-   "n": 41,
-   "tutan": 35,
-   "beklenen": 32.8,
+   "n": 46,
+   "tutan": 38,
+   "beklenen": 37.0,
    "son_n": 40,
-   "z": 0.77,
+   "z": -0.12,
    "dinlenme": null,
    "suphe": false,
    "ad": "Nesine'nin oran vermediği seçim"
@@ -244,29 +244,12 @@
   }
  },
  "uyari": {
-  "3423253|1,5 Üst": [
-   "oran",
-   "dn"
-  ],
   "3423142|1,5 Üst": [
    "oran",
    "dn"
   ],
   "3425766|1,5 Üst": [
    "oran",
-   "dn"
-  ],
-  "3423255|1,5 Üst": [
-   "dn"
-  ],
-  "r3423253|Korner 15,5 Alt": [
-   "oran",
-   "dn"
-  ],
-  "r3423255|Korner 13,5 Alt": [
-   "dn"
-  ],
-  "s3423255|ÇŞ 1-2": [
    "dn"
   ],
   "3423270|ÇŞ 1-X": [
@@ -288,9 +271,27 @@
   "sans": 12,
   "okuma": 17,
   "arada": 9,
-  "belirsiz": 22
+  "belirsiz": 24
  },
  "yatan": [
+  {
+   "tur": "korner",
+   "gun": "2027-01-02",
+   "kupon": "Korner Kuponu 2",
+   "kod": "r3423255",
+   "m": "Arsenal – Ipswich Town",
+   "l": "İngiltere Premier Lig",
+   "p": "Korner 13,5 Alt",
+   "o": "1,09",
+   "pr": 81,
+   "skor": "İY 0-0, MS 2-0, korner 11-7",
+   "karar": "belirsiz",
+   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "isaret": [
+    "dn"
+   ],
+   "kapanis": null
+  },
   {
    "tur": "korner",
    "gun": "2027-01-02",
@@ -302,6 +303,25 @@
    "o": "1,06",
    "pr": 81,
    "skor": "İY 0-0, MS 3-0, korner 3-3",
+   "karar": "belirsiz",
+   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "isaret": [
+    "oran",
+    "dn"
+   ],
+   "kapanis": null
+  },
+  {
+   "tur": "korner",
+   "gun": "2027-01-02",
+   "kupon": "Korner Kuponu 1",
+   "kod": "r3423253",
+   "m": "Liverpool – Coventry",
+   "l": "İngiltere Premier Lig",
+   "p": "Korner 15,5 Alt",
+   "o": "1,06",
+   "pr": 86,
+   "skor": "İY 0-1, MS 2-1, korner 16-5",
    "karar": "belirsiz",
    "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
    "isaret": [
@@ -1254,38 +1274,6 @@
    "isaret": [
     "ayrisma"
    ],
-   "kapanis": null
-  },
-  {
-   "tur": null,
-   "gun": "2026-12-11",
-   "kupon": "Kupon 3",
-   "kod": "3374876",
-   "m": "Elche – Sevilla",
-   "l": "İspanya La Liga",
-   "p": "1,5 Üst",
-   "o": "1,12",
-   "pr": 75,
-   "skor": "İY 0-0, MS 0-0",
-   "karar": "okuma",
-   "neden": "Maç kapalı geçti (xG 0,93–0,52 · isabetli şut 2–3). Gol beklentisi yüksek kalmış.",
-   "isaret": [],
-   "kapanis": null
-  },
-  {
-   "tur": null,
-   "gun": "2026-12-11",
-   "kupon": "Kupon 2",
-   "kod": "3368349",
-   "m": "Guingamp – Dijon",
-   "l": "Fransa Ligue 2",
-   "p": "İY 0,5 Üst",
-   "o": "1,17",
-   "pr": 73,
-   "skor": "İY 0-0, MS 0-1",
-   "karar": "arada",
-   "neden": "Çizgiye yakın bir maçtı (xG 0,41–0,89 · isabetli şut 3–3).",
-   "isaret": [],
    "kapanis": null
   }
  ]
