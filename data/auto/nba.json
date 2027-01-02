@@ -1078,6 +1078,36 @@
     "Jusuf Nurkic",
     "Darryn Peterson"
    ]
+  },
+  {
+   "c": 3426161,
+   "t": "2027-01-03T04:30+03:00",
+   "h": "Golden State",
+   "a": "Brooklyn",
+   "eh": [
+    "Brandin Podziemski",
+    "De'Anthony Melton",
+    "Jimmy Butler III"
+   ],
+   "ea": [
+    "Nolan Traore"
+   ]
+  },
+  {
+   "c": 3426166,
+   "t": "2027-01-03T05:00+03:00",
+   "h": "Phoenix",
+   "a": "Sacramento",
+   "eh": [
+    "Koa Peat",
+    "Dillon Brooks",
+    "Mark Williams"
+   ],
+   "ea": [
+    "Leaky Black",
+    "Gabe Vincent",
+    "Ben Simmons"
+   ]
   }
  ]
 }
