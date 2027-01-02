@@ -1604,7 +1604,7 @@
    ]
   },
   "3423722|MS 1 (Houston kazanır)": {
-   "zaman": "2027-01-01T23:51+03:00",
+   "zaman": "2027-01-02T03:40+03:00",
    "nba0": {
     "h": [],
     "a": [
@@ -1615,10 +1615,13 @@
      "Jett Howard"
     ]
    },
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
-   "not_": []
+   "durum": "dikkat",
+   "son": true,
+   "hazir": true,
+   "not_": [
+    "Houston: kupondan sonra eksik listesine giren Marcus Smart",
+    "Dallas: kupondan sonra eksik listesine giren Caleb Martin, Daniel Gafford, Cooper Flagg"
+   ]
   },
   "3420645|İY 1,5 Üst": {
    "zaman": "2027-01-01T18:40+03:00",
