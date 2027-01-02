@@ -1,8 +1,15 @@
 {
- "deneme": "2027-01-02T03:40+03:00",
- "zaman": "2027-01-02T03:40+03:00",
+ "deneme": "2027-01-02T20:33+03:00",
+ "zaman": "2027-01-02T20:33+03:00",
  "takim": {
   "Atlanta Hawks": [
+   [
+    "Corey Kispert",
+    "F",
+    "yok",
+    "Personal",
+    "2027-01-04"
+   ],
    [
     "Jock Landale",
     "C",
@@ -48,24 +55,31 @@
   ],
   "Boston Celtics": [
    [
-    "Devin Carter",
-    "G",
-    "yok",
-    "Wrist Sprain",
-    "2027-01-02"
-   ],
-   [
-    "Mitchell Robinson",
-    "C",
-    "yok",
-    "Rest",
+    "Paul George",
+    "F",
+    "şüpheli",
+    "Arm",
     "2027-01-02"
    ],
    [
     "Jayson Tatum",
     "F",
-    "yok",
+    "şüpheli",
     "Rest",
+    "2027-01-02"
+   ],
+   [
+    "Mitchell Robinson",
+    "C",
+    "şüpheli",
+    "Rest",
+    "2027-01-02"
+   ],
+   [
+    "Devin Carter",
+    "G",
+    "şüpheli",
+    "Wrist Sprain",
     "2027-01-02"
    ]
   ],
@@ -80,11 +94,11 @@
   ],
   "Charlotte Hornets": [
    [
-    "Grant Williams",
-    "F",
-    "şüpheli",
-    "Personal",
-    "2027-01-02"
+    "Ryan Kalkbrenner",
+    "C",
+    "yok",
+    "Thigh Soreness",
+    "2027-01-03"
    ],
    [
     "Kon Knueppel",
@@ -126,18 +140,18 @@
   ],
   "Cleveland Cavaliers": [
    [
-    "Jaylon Tyson",
-    "G",
-    "yok",
-    "Ankle",
-    "2027-01-02"
-   ],
-   [
     "Jarrett Allen",
     "C",
-    "şüpheli",
+    "yok",
     "Knee",
-    "2027-01-02"
+    "2027-01-03"
+   ],
+   [
+    "Craig Porter Jr.",
+    "G",
+    "yok",
+    "Illness",
+    "2027-01-03"
    ],
    [
     "Ernest Udeh Jr.",
@@ -156,23 +170,23 @@
   ],
   "Dallas Mavericks": [
    [
-    "Caleb Martin",
+    "Daniel Gafford",
     "F",
-    "yok",
-    "Ankle Bruise",
+    "şüpheli",
+    "Knee",
     "2027-01-02"
    ],
    [
-    "Daniel Gafford",
+    "Caleb Martin",
     "F",
-    "yok",
-    "Knee",
+    "şüpheli",
+    "Ankle Bruise",
     "2027-01-02"
    ],
    [
     "Cooper Flagg",
     "F",
-    "yok",
+    "şüpheli",
     "Arm Strain",
     "2027-01-02"
    ],
@@ -214,6 +228,13 @@
   ],
   "Denver Nuggets": [
    [
+    "Kris Dunn",
+    "G",
+    "Suspension",
+    "Suspension",
+    "2027-01-03"
+   ],
+   [
     "Derrick Jones Jr.",
     "F",
     "yok",
@@ -236,6 +257,13 @@
    ]
   ],
   "Detroit Pistons": [
+   [
+    "Paul Reed",
+    "F",
+    "şüpheli",
+    "Head",
+    "2027-01-03"
+   ],
    [
     "Ugonna Onyenso",
     "C",
@@ -267,18 +295,18 @@
   ],
   "Golden State Warriors": [
    [
-    "Brandin Podziemski",
+    "De'Anthony Melton",
     "G",
     "yok",
-    "Oblique Strain",
-    "2027-01-15"
+    "Knee",
+    "2027-01-06"
    ],
    [
     "Gary Payton II",
     "G",
-    "şüpheli",
+    "yok",
     "Knee",
-    "2027-01-02"
+    "2027-01-06"
    ],
    [
     "Stephen Curry",
@@ -288,11 +316,11 @@
     "2027-01-02"
    ],
    [
-    "De'Anthony Melton",
+    "Brandin Podziemski",
     "G",
     "yok",
-    "Knee Soreness",
-    "2027-01-02"
+    "Oblique Strain",
+    "2027-01-15"
    ],
    [
     "Jimmy Butler III",
@@ -306,7 +334,7 @@
    [
     "Marcus Smart",
     "G",
-    "yok",
+    "şüpheli",
     "Illness",
     "2027-01-03"
    ],
@@ -343,9 +371,16 @@
   ],
   "LA Clippers": [
    [
+    "Jalen Pickett",
+    "G",
+    "şüpheli",
+    "Calf Bruise",
+    "2027-01-03"
+   ],
+   [
     "Baba Miller",
     "F",
-    "yok",
+    "şüpheli",
     "Foot",
     "2027-01-03"
    ],
@@ -528,36 +563,6 @@
     "2027-01-18"
    ]
   ],
-  "New Orleans Pelicans": [
-   [
-    "Herbert Jones",
-    "F",
-    "şüpheli",
-    "Ankle Sprain",
-    "2027-01-02"
-   ],
-   [
-    "Saddiq Bey",
-    "F",
-    "şüpheli",
-    "Illness",
-    "2027-01-02"
-   ],
-   [
-    "Zion Williamson",
-    "F",
-    "şüpheli",
-    "Back",
-    "2027-01-02"
-   ],
-   [
-    "Michael Porter Jr.",
-    "F",
-    "şüpheli",
-    "Illness",
-    "2027-01-02"
-   ]
-  ],
   "New York Knicks": [
    [
     "Landry Shamet",
@@ -599,7 +604,7 @@
     "F",
     "şüpheli",
     "Hamstring",
-    "2027-01-01"
+    "2027-01-03"
    ]
   ],
   "Oklahoma City Thunder": [
@@ -685,17 +690,17 @@
   ],
   "Philadelphia 76ers": [
    [
-    "Kentavious Caldwell-Pope",
+    "VJ Edgecombe",
     "G",
-    "yok",
-    "Toe Sprain",
+    "şüpheli",
+    "Back",
     "2027-01-04"
    ],
    [
-    "VJ Edgecombe",
+    "Kentavious Caldwell-Pope",
     "G",
-    "yok",
-    "Back",
+    "şüpheli",
+    "Toe Sprain",
     "2027-01-04"
    ],
    [
@@ -730,6 +735,13 @@
    ]
   ],
   "Portland Trail Blazers": [
+   [
+    "Ja Morant",
+    "G",
+    "şüpheli",
+    "Illness",
+    "2027-01-02"
+   ],
    [
     "Chris Youngblood",
     "G",
@@ -786,7 +798,14 @@
    [
     "Julian Champagnie",
     "F",
-    "yok",
+    "şüpheli",
+    "Rest",
+    "2027-01-03"
+   ],
+   [
+    "Stephon Castle",
+    "G",
+    "şüpheli",
     "Rest",
     "2027-01-03"
    ],
@@ -796,13 +815,6 @@
     "yok",
     "Hamstring Strain",
     "2027-01-06"
-   ],
-   [
-    "Stephon Castle",
-    "G",
-    "yok",
-    "Rest",
-    "2027-01-03"
    ],
    [
     "Jayden Quaintance",
@@ -830,7 +842,7 @@
    [
     "Jakob Poeltl",
     "C",
-    "yok",
+    "şüpheli",
     "Ribs Bruise",
     "2027-01-03"
    ],
@@ -858,25 +870,25 @@
   ],
   "Utah Jazz": [
    [
+    "Jaxson Hayes",
+    "C",
+    "şüpheli",
+    "Knee Tendinitis",
+    "2027-01-02"
+   ],
+   [
+    "Ace Bailey",
+    "G",
+    "şüpheli",
+    "Hip Soreness",
+    "2027-01-02"
+   ],
+   [
     "Josh Green",
     "G",
     "yok",
     "Ankle Sprain",
     "2027-01-04"
-   ],
-   [
-    "Ace Bailey",
-    "G",
-    "yok",
-    "Hip Soreness",
-    "2027-01-02"
-   ],
-   [
-    "Jaxson Hayes",
-    "C",
-    "yok",
-    "Knee Tendinitis",
-    "2027-01-02"
    ],
    [
     "Jusuf Nurkic",
@@ -911,7 +923,7 @@
    [
     "Will Riley",
     "G",
-    "yok",
+    "şüpheli",
     "Head",
     "2027-01-03"
    ],
@@ -919,14 +931,7 @@
     "Draymond Green",
     "PF",
     "yok",
-    "Not Injury Related",
-    "2027-01-05"
-   ],
-   [
-    "Tristan Vukcevic",
-    "F",
-    "yok",
-    "Hip Pinched Nerve",
+    "Not Injury Related Not Specified",
     "2027-01-05"
    ],
    [
@@ -967,5 +972,157 @@
   ]
  },
  "ok": true,
- "gece": []
+ "gece": [
+  {
+   "c": 3423720,
+   "t": "2027-01-02T21:00+03:00",
+   "h": "Charlotte",
+   "a": "Cleveland",
+   "eh": [
+    "Ryan Kalkbrenner",
+    "Kon Knueppel",
+    "Coby White"
+   ],
+   "ea": [
+    "Jarrett Allen",
+    "Craig Porter Jr.",
+    "Nae'Qwan Tomlin"
+   ]
+  },
+  {
+   "c": 3423719,
+   "t": "2027-01-03T01:00+03:00",
+   "h": "Denver",
+   "a": "New York",
+   "eh": [
+    "Derrick Jones Jr.",
+    "Rui Hachimura",
+    "Spencer Jones"
+   ],
+   "ea": [
+    "Jordan Clarkson",
+    "Miles McBride",
+    "Mohamed Diawara"
+   ]
+  },
+  {
+   "c": 3426158,
+   "t": "2027-01-03T03:00+03:00",
+   "h": "New Orleans",
+   "a": "Miami",
+   "eh": [],
+   "ea": []
+  },
+  {
+   "c": 3426160,
+   "t": "2027-01-03T03:00+03:00",
+   "h": "Indiana",
+   "a": "Minnesota",
+   "eh": [
+    "Quenton Jackson",
+    "Tyrese Haliburton",
+    "Ben Sheppard"
+   ],
+   "ea": [
+    "Terrence Shannon Jr.",
+    "Bones Hyland",
+    "Jaylen Clark",
+    "Jonathan Kuminga",
+    "Joan Beringer",
+    "Anthony Edwards"
+   ]
+  },
+  {
+   "c": 3426164,
+   "t": "2027-01-03T03:30+03:00",
+   "h": "Atlanta",
+   "a": "Dallas",
+   "eh": [
+    "Corey Kispert",
+    "Jock Landale",
+    "Mouhamed Gueye",
+    "Aaron Wiggins",
+    "Jalen Johnson",
+    "Asa Newell",
+    "Henri Veesaar"
+   ],
+   "ea": [
+    "Tobi Lawal",
+    "Kyrie Irving",
+    "Dereck Lively II",
+    "P.J. Washington",
+    "Jett Howard"
+   ]
+  },
+  {
+   "c": 3426163,
+   "t": "2027-01-03T04:00+03:00",
+   "h": "Chicago",
+   "a": "LA Lakers",
+   "eh": [
+    "Jalen Smith"
+   ],
+   "ea": []
+  },
+  {
+   "c": 3426165,
+   "t": "2027-01-03T04:00+03:00",
+   "h": "Oklahoma",
+   "a": "Utah",
+   "eh": [
+    "Chet Holmgren",
+    "Ajay Mitchell",
+    "Jalen Williams",
+    "Thomas Sorber",
+    "Cason Wallace"
+   ],
+   "ea": [
+    "Josh Green",
+    "Jusuf Nurkic",
+    "Darryn Peterson"
+   ]
+  },
+  {
+   "c": 3426161,
+   "t": "2027-01-03T04:30+03:00",
+   "h": "Golden State",
+   "a": "Brooklyn",
+   "eh": [
+    "De'Anthony Melton",
+    "Gary Payton II",
+    "Brandin Podziemski",
+    "Jimmy Butler III"
+   ],
+   "ea": [
+    "Nolan Traore"
+   ]
+  },
+  {
+   "c": 3426166,
+   "t": "2027-01-03T05:00+03:00",
+   "h": "Phoenix",
+   "a": "Sacramento",
+   "eh": [
+    "Koa Peat",
+    "Dillon Brooks",
+    "Mark Williams"
+   ],
+   "ea": [
+    "Leaky Black",
+    "Gabe Vincent",
+    "Ben Simmons"
+   ]
+  },
+  {
+   "c": 3426168,
+   "t": "2027-01-03T06:00+03:00",
+   "h": "Portland",
+   "a": "Boston",
+   "eh": [
+    "Vit Krejci",
+    "Shaedon Sharpe"
+   ],
+   "ea": []
+  }
+ ]
 }

@@ -1756,7 +1756,7 @@
    ]
   },
   "3425766|1,5 Üst": {
-   "zaman": "2027-01-02T19:10+03:00",
+   "zaman": "2027-01-02T20:33+03:00",
    "eksik0": {
     "h": [
      "Álex Calatrava (sakat)",
@@ -1900,7 +1900,7 @@
    ]
   },
   "3423270|ÇŞ 1-X": {
-   "zaman": "2027-01-02T19:10+03:00",
+   "zaman": "2027-01-02T20:33+03:00",
    "eksik0": {
     "h": [
      "Rasmus Nicolaisen (sakat)"
@@ -1909,10 +1909,12 @@
      "Bané Diatta (sakat)"
     ]
    },
-   "durum": "bekliyor",
+   "durum": "dikkat",
    "son": false,
    "hazir": false,
-   "not_": []
+   "not_": [
+    "Angers: kupondan sonra eksik listesine giren Emmanuel Biumla (sakat), Jordan Lefort (sakat)"
+   ]
   },
   "3423121|ÇŞ 1-X": {
    "zaman": "2027-01-02T19:10+03:00",
@@ -1938,7 +1940,7 @@
    ]
   },
   "3423271|ÇŞ 1-X": {
-   "zaman": "2027-01-02T19:10+03:00",
+   "zaman": "2027-01-02T20:33+03:00",
    "eksik0": {
     "h": [
      "Bandiougou Fadiga (sakat)",
@@ -1953,10 +1955,12 @@
      "Sekou Fofana (sakat)"
     ]
    },
-   "durum": "bekliyor",
+   "durum": "dikkat",
    "son": false,
    "hazir": false,
-   "not_": []
+   "not_": [
+    "Lorient: kupondan sonra eksik listesine giren Nathaniel Adjei (sakat)"
+   ]
   },
   "3423256|Korner 13,5 Alt": {
    "zaman": "2027-01-02T17:10+03:00",
@@ -2013,7 +2017,7 @@
    ]
   },
   "3423270|İY 1,5 Üst": {
-   "zaman": "2027-01-02T19:10+03:00",
+   "zaman": "2027-01-02T20:33+03:00",
    "eksik0": {
     "h": [
      "Rasmus Nicolaisen (sakat)"
@@ -2026,10 +2030,11 @@
     2.08,
     2.03
    ],
-   "durum": "bekliyor",
+   "durum": "dikkat",
    "son": false,
    "hazir": false,
    "not_": [
+    "Angers: kupondan sonra eksik listesine giren Emmanuel Biumla (sakat), Jordan Lefort (sakat)",
     "Oran 2,08 → 2,03, belirgin değişiklik yok"
    ]
   },
