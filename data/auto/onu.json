@@ -1739,7 +1739,7 @@
    ]
   },
   "3423142|1,5 Üst": {
-   "zaman": "2027-01-02T18:40+03:00",
+   "zaman": "2027-01-02T19:10+03:00",
    "eksik0": {
     "h": [],
     "a": [
@@ -1748,14 +1748,15 @@
    },
    "durum": "dikkat",
    "son": true,
-   "hazir": false,
+   "hazir": true,
    "not_": [
     "AL Qadisiyah: kupondan sonra eksik listesine giren Christopher Baah (cezalı), Julián Quiñones (sakat), Mohammed Hamad Al-Qahtani (cezalı)",
-    "AL Khaleej Saihat: kupondan sonra eksik listesine giren Omar Mascarell (sakat)"
+    "AL Khaleej Saihat: kupondan sonra eksik listesine giren Omar Mascarell (sakat)",
+    "Kesin kadro kaynağımıza düşmedi"
    ]
   },
   "3425766|1,5 Üst": {
-   "zaman": "2027-01-02T18:40+03:00",
+   "zaman": "2027-01-02T19:10+03:00",
    "eksik0": {
     "h": [
      "Álex Calatrava (sakat)",
@@ -1899,7 +1900,7 @@
    ]
   },
   "3423270|ÇŞ 1-X": {
-   "zaman": "2027-01-02T18:40+03:00",
+   "zaman": "2027-01-02T19:10+03:00",
    "eksik0": {
     "h": [
      "Rasmus Nicolaisen (sakat)"
@@ -1914,7 +1915,7 @@
    "not_": []
   },
   "3423121|ÇŞ 1-X": {
-   "zaman": "2027-01-02T18:40+03:00",
+   "zaman": "2027-01-02T19:10+03:00",
    "eksik0": {
     "h": [
      "Gianluca Mancini (sakat)",
@@ -1927,13 +1928,17 @@
      "Omar Fayed (sakat)"
     ]
    },
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
-   "not_": []
+   "kadro": true,
+   "durum": "tamam",
+   "son": true,
+   "hazir": true,
+   "not_": [
+    "AS Roma: beklenen 11'den 3 değişiklik, olağan",
+    "Frosinone: beklenen 11'den 1 değişiklik, olağan"
+   ]
   },
   "3423271|ÇŞ 1-X": {
-   "zaman": "2027-01-02T18:40+03:00",
+   "zaman": "2027-01-02T19:10+03:00",
    "eksik0": {
     "h": [
      "Bandiougou Fadiga (sakat)",
@@ -2008,7 +2013,7 @@
    ]
   },
   "3423270|İY 1,5 Üst": {
-   "zaman": "2027-01-02T18:40+03:00",
+   "zaman": "2027-01-02T19:10+03:00",
    "eksik0": {
     "h": [
      "Rasmus Nicolaisen (sakat)"
