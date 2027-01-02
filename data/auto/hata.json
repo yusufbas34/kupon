@@ -1,5 +1,5 @@
 {
- "zaman": "2027-01-02T16:50+03:00",
+ "zaman": "2027-01-02T17:26+03:00",
  "esik": {
   "n": 20,
   "z": -2,
@@ -36,14 +36,14 @@
    "ad": "1,5 Üst"
   },
   "korner": {
-   "n": 21,
-   "tutan": 19,
-   "beklenen": 16.3,
+   "n": 22,
+   "tutan": 20,
+   "beklenen": 17.1,
    "cesit": {
     "Korner Üst": {
-     "n": 13,
-     "tutan": 12,
-     "beklenen": 9.8,
+     "n": 14,
+     "tutan": 13,
+     "beklenen": 10.6,
      "okuma": 1,
      "ders": null
     },
@@ -178,11 +178,11 @@
    "ad": "Oran 1,07 ve altı"
   },
   "dn": {
-   "n": 39,
-   "tutan": 34,
-   "beklenen": 31.2,
-   "son_n": 39,
-   "z": 1.12,
+   "n": 40,
+   "tutan": 35,
+   "beklenen": 32.0,
+   "son_n": 40,
+   "z": 1.18,
    "dinlenme": null,
    "suphe": false,
    "ad": "Nesine'nin oran vermediği seçim"
@@ -209,7 +209,7 @@
   ]
  ],
  "kapanis": {
-  "n": 45,
+  "n": 46,
   "dustu": {
    "n": 17,
    "tutan": 8
@@ -219,10 +219,10 @@
    "tutan": 7
   },
   "cikti": {
-   "n": 18,
-   "tutan": 10
+   "n": 19,
+   "tutan": 11
   },
-  "ort": -0.45,
+  "ort": -0.67,
   "tur": {
    "gol": [
     10,
@@ -237,8 +237,8 @@
     0.69
    ],
    "genel": [
-    21,
-    -0.87
+    22,
+    -1.31
    ]
   }
  },
@@ -266,9 +266,6 @@
    "oran",
    "dn"
   ],
-  "3423252|Korner 6,5 Üst": [
-   "dn"
-  ],
   "r3423255|Korner 13,5 Alt": [
    "dn"
   ],
@@ -288,7 +285,6 @@
    "ayrisma",
    "dn"
   ],
-  "g3423152|3,5 Üst": [],
   "g3423270|İY 1,5 Üst": [],
   "g3425768|Korner 10,5 Üst": [
    "korner"

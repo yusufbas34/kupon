@@ -1184,5 +1184,21 @@
    "res": "lost",
    "score": "İY 47-64, MS 104-114"
   }
+ },
+ "2027-01-02": {
+  "3423252|Korner 6,5 Üst": {
+   "m": "Brighton – Man. Utd",
+   "p": "Korner 6,5 Üst",
+   "pr": 81,
+   "res": "won",
+   "score": "İY 1-0, MS 4-2, korner 7-3"
+  },
+  "3423152|3,5 Üst": {
+   "m": "Dundee – Dundee Utd",
+   "p": "3,5 Üst",
+   "pr": 35,
+   "res": "won",
+   "score": "İY 1-1, MS 2-2"
+  }
  }
 }
