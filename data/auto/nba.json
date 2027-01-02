@@ -969,42 +969,6 @@
  "ok": true,
  "gece": [
   {
-   "c": 3423721,
-   "t": "2027-01-02T04:00+03:00",
-   "h": "Milwaukee",
-   "a": "Philadelphia",
-   "eh": [
-    "Ryan Rollins",
-    "Kyle Kuzma",
-    "Jaime Jaquez Jr.",
-    "Myles Turner"
-   ],
-   "ea": [
-    "Kentavious Caldwell-Pope",
-    "VJ Edgecombe",
-    "Ariel Hukporti"
-   ]
-  },
-  {
-   "c": 3423722,
-   "t": "2027-01-02T04:30+03:00",
-   "h": "Houston",
-   "a": "Dallas",
-   "eh": [
-    "Marcus Smart"
-   ],
-   "ea": [
-    "Caleb Martin",
-    "Daniel Gafford",
-    "Cooper Flagg",
-    "Tobi Lawal",
-    "Kyrie Irving",
-    "Dereck Lively II",
-    "P.J. Washington",
-    "Jett Howard"
-   ]
-  },
-  {
    "c": 3423724,
    "t": "2027-01-02T05:30+03:00",
    "h": "Utah",
