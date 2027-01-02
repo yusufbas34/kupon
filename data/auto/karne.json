@@ -27,10 +27,10 @@
  },
  "secim": {
   "Futbol": {
-   "n": 98,
-   "tutan": 69,
-   "beklenen": 67.6,
-   "donus": 84.26
+   "n": 99,
+   "tutan": 70,
+   "beklenen": 68.5,
+   "donus": 85.4
   },
   "Basket": {
    "n": 5,
@@ -88,6 +88,12 @@
    "beklenen": 7.0,
    "donus": 9.1
   },
+  "İtalya Serie A": {
+   "n": 1,
+   "tutan": 1,
+   "beklenen": 0.8,
+   "donus": 1.14
+  },
   "İspanya La Liga": {
    "n": 1,
    "tutan": 1,
@@ -103,10 +109,10 @@
    "donus": 1.08
   },
   "Çifte şans": {
-   "n": 22,
-   "tutan": 19,
-   "beklenen": 17.2,
-   "donus": 20.96
+   "n": 23,
+   "tutan": 20,
+   "beklenen": 18.0,
+   "donus": 22.1
   },
   "Üst": {
    "n": 35,
@@ -141,10 +147,10 @@
    "donus": 33.37
   },
   "1,10–1,19": {
-   "n": 36,
-   "tutan": 28,
-   "beklenen": 28.1,
-   "donus": 31.72
+   "n": 37,
+   "tutan": 29,
+   "beklenen": 28.9,
+   "donus": 32.86
   },
   "1,30 ve üstü": {
    "n": 23,
@@ -167,10 +173,10 @@
    "donus": 30.56
   },
   "Model görüşü var": {
-   "n": 60,
-   "tutan": 43,
-   "beklenen": 41.2,
-   "donus": 53.7
+   "n": 61,
+   "tutan": 44,
+   "beklenen": 42.1,
+   "donus": 54.84
   }
  },
  "kupon_7gun": {
@@ -200,24 +206,24 @@
   }
  },
  "olcum": {
-  "n": 98,
-  "brier": 0.1793,
-  "temel": 0.2084,
+  "n": 99,
+  "brier": 0.1778,
+  "temel": 0.2071,
   "kapanis_n": 47,
   "dusen": 17,
   "kapanis_ort": -0.76,
   "aralik": [
-   60.7,
-   78.5
+   61.1,
+   78.8
   ],
-  "beklenen": 69.0
+  "beklenen": 69.2
  },
  "yaris": {
-  "n": 60,
-  "piyasa": 0.5251,
-  "model": 0.5398,
-  "fark": 0.0147,
-  "pay": 0.0185
+  "n": 61,
+  "piyasa": 0.5195,
+  "model": 0.534,
+  "fark": 0.0145,
+  "pay": 0.0182
  },
  "pay": {
   "n": 862,
@@ -317,10 +323,10 @@
  "taslak": {
   "secim": {
    "ortak": {
-    "n": 60,
-    "tutan": 48,
-    "beklenen": 47.1,
-    "bekleyen": 5
+    "n": 61,
+    "tutan": 49,
+    "beklenen": 47.9,
+    "bekleyen": 4
    },
    "cikan": {
     "n": 5,

@@ -1,5 +1,5 @@
 {
- "zaman": "2027-01-02T21:37+03:00",
+ "zaman": "2027-01-02T21:56+03:00",
  "esik": {
   "n": 20,
   "z": -2,
@@ -62,9 +62,9 @@
    "ad": "Korner"
   },
   "sonuc": {
-   "n": 23,
-   "tutan": 20,
-   "beklenen": 18.1,
+   "n": 24,
+   "tutan": 21,
+   "beklenen": 18.9,
    "cesit": {
     "ÇŞ 1-2": {
      "n": 6,
@@ -74,9 +74,9 @@
      "ders": null
     },
     "ÇŞ 1-X ve X-2": {
-     "n": 15,
-     "tutan": 13,
-     "beklenen": 11.8,
+     "n": 16,
+     "tutan": 14,
+     "beklenen": 12.6,
      "okuma": 0,
      "ders": null
     },
@@ -179,11 +179,11 @@
    "ad": "Oran 1,07 ve altı"
   },
   "dn": {
-   "n": 47,
-   "tutan": 38,
-   "beklenen": 37.8,
+   "n": 48,
+   "tutan": 39,
+   "beklenen": 38.7,
    "son_n": 40,
-   "z": -0.5,
+   "z": -0.12,
    "dinlenme": null,
    "suphe": false,
    "ad": "Nesine'nin oran vermediği seçim"
@@ -253,9 +253,6 @@
    "dn"
   ],
   "3423270|ÇŞ 1-X": [
-   "dn"
-  ],
-  "3423121|ÇŞ 1-X": [
    "dn"
   ],
   "3423271|ÇŞ 1-X": [
