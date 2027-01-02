@@ -1,5 +1,5 @@
 {
- "zaman": "2027-01-02T17:10+03:00",
+ "zaman": "2027-01-02T18:40+03:00",
  "mac": {
   "3420658": {
    "h": "Southampton",
@@ -17118,7 +17118,398 @@
       "J. King"
      ]
     },
-    "zaman": "2027-01-02T17:10+03:00"
+    "zaman": "2027-01-02T18:40+03:00"
+   },
+   "kadro": {
+    "h": {
+     "n": "AL Qadisiyah FC",
+     "lu": "https://smart-images.iddaa.com/soccer-team-logo/2a0b8e94-a87a-44b4-9fe2-667b092a3652.png",
+     "m": "B.Rodgers",
+     "jc": "f72d39",
+     "jnc": "ffffff",
+     "p": [
+      {
+       "spi": "70987",
+       "n": "K.Casteels",
+       "p": "Kaleci",
+       "j": 1,
+       "r": false
+      },
+      {
+       "spi": "223316",
+       "n": "A.A.Al-Kassar",
+       "p": "Kaleci",
+       "j": 28,
+       "r": true,
+       "mp": 2,
+       "gs": 0
+      },
+      {
+       "spi": "2680781",
+       "n": "M.W.Abu Al Shamat",
+       "p": "Savunma",
+       "j": 2,
+       "r": false
+      },
+      {
+       "spi": "2787079",
+       "n": "J.Thakri",
+       "p": "Savunma",
+       "j": 4,
+       "r": true,
+       "mp": 12,
+       "gs": 0
+      },
+      {
+       "spi": "3131724",
+       "n": "A.B.Diabate",
+       "p": "Savunma",
+       "j": 26,
+       "r": true,
+       "mp": 1,
+       "gs": 0
+      },
+      {
+       "spi": "3147630",
+       "n": "A.Al Siyahi",
+       "p": "Savunma",
+       "j": 35,
+       "r": true,
+       "mp": 3,
+       "gs": 0
+      },
+      {
+       "spi": "160923",
+       "n": "Y.Al Shahrani",
+       "p": "Savunma",
+       "j": 12,
+       "r": false
+      },
+      {
+       "spi": "69404",
+       "n": "Nacho",
+       "p": "Savunma",
+       "j": 6,
+       "r": false
+      },
+      {
+       "spi": "1726022",
+       "n": "G.Alvarez",
+       "p": "Savunma",
+       "j": 17,
+       "r": false
+      },
+      {
+       "spi": "2219362",
+       "n": "M.H.Alqahtani",
+       "p": "Orta Saha",
+       "j": 15,
+       "r": true,
+       "mp": 15,
+       "gs": 2
+      },
+      {
+       "spi": "2604685",
+       "n": "A.Al Jaber",
+       "p": "Orta Saha",
+       "j": 18,
+       "r": true,
+       "mp": 3,
+       "gs": 0
+      },
+      {
+       "spi": "3063273",
+       "n": "Eyad Sidi M Houssa",
+       "p": "Orta Saha",
+       "j": 27,
+       "r": true,
+       "mp": 6,
+       "gs": 0
+      },
+      {
+       "spi": "1252938",
+       "n": "A.Al Salem",
+       "p": "Orta Saha",
+       "j": 9,
+       "r": true,
+       "mp": 10,
+       "gs": 2
+      },
+      {
+       "spi": "237068",
+       "n": "J.Weigl",
+       "p": "Orta Saha",
+       "j": 5,
+       "r": false
+      },
+      {
+       "spi": "947374",
+       "n": "A.A.Hazazi",
+       "p": "Orta Saha",
+       "j": 11,
+       "r": true
+      },
+      {
+       "spi": "1253990",
+       "n": "T.Reijnders",
+       "p": "Orta Saha",
+       "j": 14,
+       "r": false
+      },
+      {
+       "spi": "1575524",
+       "n": "T.Al Ammar",
+       "p": "Orta Saha",
+       "j": 7,
+       "r": true,
+       "mp": 16,
+       "gs": 2
+      },
+      {
+       "spi": "2144600",
+       "n": "M.F.Al Juwayr",
+       "p": "Orta Saha",
+       "j": 10,
+       "r": false
+      },
+      {
+       "spi": "2336819",
+       "n": "S.Suleiman",
+       "p": "Hücum",
+       "j": 70,
+       "r": false
+      },
+      {
+       "spi": "2563991",
+       "n": "A.Al-Aliwah",
+       "p": "Hücum",
+       "j": 46,
+       "r": true,
+       "mp": 3,
+       "gs": 0
+      },
+      {
+       "spi": "2578161",
+       "n": "C.Bonsu Baah",
+       "p": "Hücum",
+       "j": 22,
+       "r": true,
+       "mp": 12,
+       "gs": 1
+      },
+      {
+       "spi": "1006387",
+       "n": "J.Quinones",
+       "p": "Hücum",
+       "j": 33,
+       "r": false
+      },
+      {
+       "spi": "1372572",
+       "n": "M.Retegui",
+       "p": "Hücum",
+       "j": 32,
+       "r": false
+      }
+     ]
+    },
+    "a": {
+     "n": "AL Khaleej Saihat FC",
+     "lu": "https://smart-images.iddaa.com/soccer-team-logo/10e8ea66-65cc-4ac0-8699-c160428c5644.png",
+     "m": "J.M.Teixeira Gomes",
+     "f": "4-4-2",
+     "jc": "eadd04",
+     "jnc": "006938",
+     "p": [
+      {
+       "spi": "39457",
+       "n": "A.Moris",
+       "p": "Kaleci",
+       "lp": "Kaleci",
+       "j": 49,
+       "r": false,
+       "o": 1
+      },
+      {
+       "spi": "963881",
+       "n": "M.Al Haidari",
+       "p": "Kaleci",
+       "j": 96,
+       "r": true,
+       "mp": 4,
+       "gs": 0
+      },
+      {
+       "spi": "2014535",
+       "n": "A.Asiri",
+       "p": "Savunma",
+       "lp": "Sağ Bek",
+       "j": 13,
+       "r": false,
+       "o": 2
+      },
+      {
+       "spi": "1029561",
+       "n": "K.Kouyate",
+       "p": "Savunma",
+       "lp": "Stoper",
+       "j": 4,
+       "r": false,
+       "o": 3
+      },
+      {
+       "spi": "1353180",
+       "n": "M.Al-Khubrani",
+       "p": "Savunma",
+       "lp": "Stoper",
+       "j": 3,
+       "r": false,
+       "o": 4
+      },
+      {
+       "spi": "190139",
+       "n": "Rebocho",
+       "p": "Savunma",
+       "lp": "Sol Bek",
+       "j": 5,
+       "r": false,
+       "o": 5
+      },
+      {
+       "spi": "1574682",
+       "n": "F.A.Al Sagourq",
+       "p": "Savunma",
+       "lp": "Sağ Kanat",
+       "j": 27,
+       "r": false,
+       "o": 6
+      },
+      {
+       "spi": "2733516",
+       "n": "A.S.Al Shaafi",
+       "p": "Savunma",
+       "j": 14,
+       "r": true,
+       "mp": 3,
+       "gs": 0
+      },
+      {
+       "spi": "160901",
+       "n": "A.F.Al Hafith",
+       "p": "Savunma",
+       "j": 17,
+       "r": true,
+       "mp": 9,
+       "gs": 0
+      },
+      {
+       "spi": "1576268",
+       "n": "M.Hamzi",
+       "p": "Orta Saha",
+       "lp": "Merkez Orta Saha",
+       "j": 15,
+       "r": false,
+       "o": 7
+      },
+      {
+       "spi": "604512",
+       "n": "M.O.Kanabah",
+       "p": "Orta Saha",
+       "lp": "Merkez Orta Saha",
+       "j": 12,
+       "r": false,
+       "o": 8
+      },
+      {
+       "spi": "318649",
+       "n": "A.Fulgini",
+       "p": "Orta Saha",
+       "lp": "Sol Kanat",
+       "j": 10,
+       "r": false,
+       "o": 9
+      },
+      {
+       "spi": "3106728",
+       "n": "A.Mboge",
+       "p": "Orta Saha",
+       "j": 88,
+       "r": true,
+       "mp": 1,
+       "gs": 0
+      },
+      {
+       "spi": "100621",
+       "n": "J.King",
+       "p": "Hücum",
+       "lp": "Santrafor",
+       "j": 7,
+       "r": false,
+       "o": 10
+      },
+      {
+       "spi": "1380815",
+       "n": "M.Barrow",
+       "p": "Hücum",
+       "lp": "Santrafor",
+       "j": 99,
+       "r": false,
+       "o": 11
+      },
+      {
+       "spi": "2953821",
+       "n": "M.Benegas",
+       "p": "Hücum",
+       "j": 9,
+       "r": true,
+       "mp": 6,
+       "gs": 1
+      },
+      {
+       "spi": "2768323",
+       "n": "T.F.Al Khaibri",
+       "p": "Hücum",
+       "j": 90,
+       "r": true,
+       "mp": 10,
+       "gs": 1
+      },
+      {
+       "spi": "2654867",
+       "n": "N.Al-Sadi",
+       "p": "Hücum",
+       "j": 18,
+       "r": true,
+       "mp": 12,
+       "gs": 0
+      },
+      {
+       "spi": "374514",
+       "n": "S.Al Amari",
+       "p": "Hücum",
+       "j": 11,
+       "r": true,
+       "mp": 15,
+       "gs": 1
+      },
+      {
+       "spi": "2249761",
+       "n": "H.Al Eisa",
+       "p": "Hücum",
+       "j": 28,
+       "r": true,
+       "mp": 10,
+       "gs": 0
+      }
+     ]
+    },
+    "pm": true,
+    "pl": false,
+    "seid": "76638984",
+    "src": "Mixed",
+    "ei": 3423142,
+    "sp": 1,
+    "bp": 0
    }
   },
   "3425766": {
@@ -17132,8 +17523,8 @@
      77.2
     ],
     "Ev 1,5 Alt": [
-     1.1,
-     75.9
+     1.09,
+     76.4
     ],
     "2,5 Üst": [
      1.1,
@@ -17161,7 +17552,7 @@
     ],
     "Dep 3,5 Alt": [
      1.35,
-     61.6
+     61.5
     ],
     "4,5 Alt": [
      1.35,
@@ -17171,13 +17562,13 @@
      1.32,
      61.2
     ],
+    "Dep 2,5 Üst": [
+     1.38,
+     60.2
+    ],
     "Ev 0,5 Üst": [
      1.41,
-     59.2
-    ],
-    "Dep 2,5 Üst": [
-     1.39,
-     59.9
+     58.9
     ],
     "3,5 Üst": [
      1.46,
@@ -17185,7 +17576,7 @@
     ],
     "KG Var": [
      1.47,
-     56.8
+     56.4
     ],
     "Korner 9,5 Üst": [
      1.4,
@@ -17203,13 +17594,13 @@
      1.51,
      53.7
     ],
-    "Ev Korner 3,5 Üst": [
-     1.61,
-     50.3
-    ],
     "Dep Korner 6,5 Alt": [
      1.59,
      50.9
+    ],
+    "Ev Korner 3,5 Üst": [
+     1.59,
+     50.8
     ],
     "İY Korner 4,5 Alt": [
      1.75,
@@ -17224,8 +17615,8 @@
      47.4
     ],
     "KG Yok": [
-     1.93,
-     43.2
+     1.9,
+     43.6
     ],
     "3,5 Alt": [
      1.94,
@@ -17235,25 +17626,25 @@
      1.93,
      42.0
     ],
-    "Dep 2,5 Alt": [
-     2.08,
-     40.1
-    ],
     "Ev 0,5 Alt": [
-     2.05,
-     40.8
+     2.02,
+     41.1
+    ],
+    "Dep 2,5 Alt": [
+     2.09,
+     39.8
     ],
     "4,5 Üst": [
      2.19,
      38.1
     ],
     "Dep 3,5 Üst": [
-     2.17,
-     38.4
+     2.16,
+     38.5
     ],
     "Ev Korner 3,5 Alt": [
-     1.63,
-     49.7
+     1.64,
+     49.2
     ],
     "İY Korner 5,5 Üst": [
      2.08,
@@ -17283,20 +17674,20 @@
      2.81,
      28.7
     ],
-    "Ev 1,5 Üst": [
-     3.47,
-     24.1
-    ],
     "2,5 Alt": [
      3.44,
      24.2
+    ],
+    "Ev 1,5 Üst": [
+     3.53,
+     23.6
     ],
     "5,5 Üst": [
      3.65,
      22.8
     ]
    },
-   "zaman": "2027-01-02T17:10+03:00",
+   "zaman": "2027-01-02T18:40+03:00",
    "iz": {
     "1,5 Üst": []
    },
@@ -22071,7 +22462,7 @@
      16.8
     ]
    },
-   "zaman": "2027-01-02T17:10+03:00",
+   "zaman": "2027-01-02T18:40+03:00",
    "iz": {
     "İY 1,5 Üst": [
      [
@@ -22703,190 +23094,190 @@
    "oran": {
     "Ev 1,5 Üst": [
      1.06,
-     78.5
+     78.4
     ],
     "Dep 0,5 Üst": [
-     1.14,
-     73.1
+     1.11,
+     74.9
     ],
     "5,5 Alt": [
-     1.15,
-     72.6
-    ],
-    "Korner 8,5 Üst": [
-     1.09,
-     74.4
+     1.17,
+     71.5
     ],
     "KG Var": [
-     1.2,
-     69.5
+     1.17,
+     71.2
     ],
-    "MS 1": [
-     1.19,
-     69.7
+    "Korner 13,5 Alt": [
+     1.13,
+     71.5
     ],
     "İY Korner 6,5 Alt": [
-     1.17,
-     69.1
+     1.19,
+     68.1
+    ],
+    "MS 1": [
+     1.23,
+     67.9
     ],
     "İY 2,5 Alt": [
-     1.21,
-     68.7
+     1.23,
+     68.0
     ],
     "Ev 3,5 Alt": [
-     1.29,
-     64.9
-    ],
-    "Korner 12,5 Alt": [
-     1.25,
-     64.7
-    ],
-    "3,5 Üst": [
-     1.34,
-     62.1
-    ],
-    "Dep 1,5 Alt": [
-     1.37,
-     60.9
-    ],
-    "Korner 9,5 Üst": [
-     1.24,
+     1.28,
      65.1
     ],
+    "3,5 Üst": [
+     1.31,
+     63.3
+    ],
+    "Korner 12,5 Alt": [
+     1.28,
+     63.2
+    ],
+    "Korner 9,5 Üst": [
+     1.22,
+     66.4
+    ],
     "İY 1,5 Üst": [
-     1.45,
-     57.5
+     1.43,
+     58.3
+    ],
+    "Dep 1,5 Alt": [
+     1.43,
+     58.3
     ],
     "Ev 2,5 Üst": [
      1.47,
-     56.6
-    ],
-    "4,5 Alt": [
-     1.47,
      56.5
     ],
-    "İY Korner 5,5 Alt": [
-     1.44,
-     56.1
-    ],
-    "Korner 11,5 Alt": [
-     1.47,
-     55.2
+    "4,5 Alt": [
+     1.5,
+     55.4
     ],
     "Dep Korner 4,5 Alt": [
-     1.45,
-     55.9
+     1.47,
+     55.0
+    ],
+    "İY Korner 5,5 Alt": [
+     1.47,
+     55.0
     ],
     "İY Korner 4,5 Üst": [
-     1.38,
-     58.7
+     1.35,
+     59.9
     ],
-    "Ev Korner 6,5 Alt": [
-     1.64,
-     49.2
+    "Korner 11,5 Alt": [
+     1.51,
+     53.5
     ],
     "Korner 10,5 Üst": [
-     1.47,
-     54.9
+     1.43,
+     56.5
     ],
-    "Korner 10,5 Alt": [
-     1.79,
-     45.1
-    ],
-    "Dep Korner 4,5 Üst": [
-     1.84,
-     44.1
-    ],
-    "Ev 2,5 Alt": [
-     1.92,
-     43.4
+    "Ev Korner 6,5 Alt": [
+     1.68,
+     48.1
     ],
     "4,5 Üst": [
+     1.86,
+     44.6
+    ],
+    "Dep Korner 4,5 Üst": [
+     1.8,
+     45.0
+    ],
+    "Ev 2,5 Alt": [
      1.91,
      43.5
     ],
-    "İY 1,5 Alt": [
-     1.96,
-     42.5
+    "Korner 10,5 Alt": [
+     1.86,
+     43.5
     ],
     "Ev Korner 6,5 Üst": [
-     1.59,
-     50.8
+     1.56,
+     51.9
     ],
-    "İY Korner 4,5 Alt": [
-     1.96,
-     41.3
+    "İY 1,5 Alt": [
+     2,
+     41.7
     ],
     "Dep 1,5 Üst": [
-     2.13,
-     39.1
+     2,
+     41.7
+    ],
+    "İY Korner 4,5 Alt": [
+     2.02,
+     40.1
     ],
     "İY Korner 5,5 Üst": [
-     1.84,
-     43.9
+     1.8,
+     45.0
     ],
     "Korner 11,5 Üst": [
-     1.81,
-     44.8
+     1.74,
+     46.5
     ],
     "3,5 Alt": [
-     2.2,
-     37.9
+     2.26,
+     36.7
     ],
     "Ev 3,5 Üst": [
-     2.38,
-     35.1
-    ],
-    "Korner 9,5 Alt": [
-     2.31,
+     2.39,
      34.9
     ],
-    "İY 2,5 Üst": [
-     2.66,
-     31.3
+    "Korner 9,5 Alt": [
+     2.41,
+     33.6
     ],
-    "KG Yok": [
-     2.73,
-     30.5
+    "İY 2,5 Üst": [
+     2.61,
+     32.0
     ],
     "ÇŞ X-2": [
-     2.62,
-     30.3
+     2.5,
+     32.1
     ],
     "Korner 12,5 Üst": [
-     2.29,
-     35.3
+     2.2,
+     36.8
     ],
     "5,5 Üst": [
-     3.04,
-     27.4
+     2.93,
+     28.5
     ],
-    "Dep 0,5 Alt": [
-     3.1,
-     26.9
+    "KG Yok": [
+     2.89,
+     28.8
     ],
     "İY Korner 6,5 Üst": [
-     2.62,
-     30.9
+     2.54,
+     31.9
     ],
-    "Korner 8,5 Alt": [
-     3.16,
-     25.6
+    "Dep 0,5 Alt": [
+     3.32,
+     25.1
+    ],
+    "Korner 13,5 Üst": [
+     2.84,
+     28.5
     ],
     "Ev 1,5 Alt": [
-     3.88,
-     21.5
+     3.85,
+     21.6
     ],
     "MS X": [
-     5.34,
-     15.5
+     5.18,
+     16.1
     ],
     "MS 2": [
-     5.63,
-     14.7
+     5.22,
+     16.0
     ]
    },
-   "zaman": "2027-01-02T17:10+03:00",
+   "zaman": "2027-01-02T18:40+03:00",
    "iz": {
     "ÇŞ 1-X": []
    },
@@ -23423,7 +23814,389 @@
       "T. Bobček"
      ]
     },
-    "zaman": "2027-01-02T17:10+03:00"
+    "zaman": "2027-01-02T18:40+03:00"
+   },
+   "kadro": {
+    "h": {
+     "n": "AS Roma",
+     "lu": "https://smart-images.iddaa.com/soccer-team-logo/38752116-df74-430f-ad44-e4811568c50c.png",
+     "m": "G.P.Gasperini",
+     "f": "3-4-2-1",
+     "jc": "990000",
+     "jnc": "f0a400",
+     "p": [
+      {
+       "n": "M. Svilar",
+       "p": "Kaleci",
+       "ps": "Merkez",
+       "px": "50",
+       "py": "12",
+       "j": 99,
+       "r": false
+      },
+      {
+       "n": "L. Balerdi",
+       "p": "Savunma",
+       "ps": "Sol/Merkez",
+       "px": "76",
+       "py": "32",
+       "j": 26,
+       "r": false
+      },
+      {
+       "n": "E. Ndicka",
+       "p": "Savunma",
+       "ps": "Merkez",
+       "px": "50",
+       "py": "32",
+       "j": 5,
+       "r": false
+      },
+      {
+       "n": "D. Ghilardi",
+       "p": "Savunma",
+       "ps": "Merkez/Sağ",
+       "px": "24",
+       "py": "32",
+       "j": 87,
+       "r": false
+      },
+      {
+       "n": "D. Rensch",
+       "p": "Orta Saha",
+       "ps": "Sol",
+       "px": "87",
+       "py": "56",
+       "j": 2,
+       "r": false
+      },
+      {
+       "n": "M. Koné",
+       "p": "Orta Saha",
+       "ps": "Sol/Merkez",
+       "px": "65",
+       "py": "50",
+       "j": 17,
+       "r": false
+      },
+      {
+       "n": "B. Cristante",
+       "p": "Orta Saha",
+       "ps": "Merkez/Sağ",
+       "px": "35",
+       "py": "50",
+       "j": 4,
+       "r": false
+      },
+      {
+       "n": "E. Lulli",
+       "p": "Orta Saha",
+       "ps": "Sağ",
+       "px": "13",
+       "py": "56",
+       "j": 77,
+       "r": false
+      },
+      {
+       "n": "P. Dybala",
+       "p": "Ofansif Orta Saha",
+       "ps": "Sol/Merkez",
+       "px": "75",
+       "py": "76",
+       "j": 21,
+       "r": false
+      },
+      {
+       "n": "M. Soulé",
+       "p": "Ofansif Orta Saha",
+       "ps": "Merkez/Sağ",
+       "px": "25",
+       "py": "76",
+       "j": 18,
+       "r": false
+      },
+      {
+       "n": "D. Malen",
+       "p": "Santrafor",
+       "ps": "Merkez",
+       "px": "50",
+       "py": "90",
+       "j": 14,
+       "r": false
+      },
+      {
+       "n": "G. De Marzi",
+       "p": "Kaleci",
+       "j": 70,
+       "r": true
+      },
+      {
+       "n": "P. Gollini",
+       "p": "Kaleci",
+       "j": 95,
+       "r": true
+      },
+      {
+       "n": "K. Koulierakis",
+       "p": "Savunma",
+       "j": 3,
+       "r": true
+      },
+      {
+       "n": "A. Di Nunzio",
+       "p": "Orta Saha",
+       "j": 63,
+       "r": true
+      },
+      {
+       "n": "Rodrigo Mora",
+       "p": "Orta Saha",
+       "j": 86,
+       "r": true
+      },
+      {
+       "n": "N. Pisilli",
+       "p": "Orta Saha",
+       "j": 61,
+       "r": true
+      },
+      {
+       "n": "M. de Roon",
+       "p": "Orta Saha",
+       "j": 15,
+       "r": true
+      },
+      {
+       "n": "S. Castro",
+       "p": "Hücum",
+       "j": 9,
+       "r": true
+      },
+      {
+       "n": "Mario Hermoso",
+       "p": "Savunma",
+       "i": true,
+       "m": true
+      },
+      {
+       "n": "G. Mancini",
+       "p": "Savunma",
+       "i": true,
+       "m": true
+      },
+      {
+       "n": "N. Molina",
+       "p": "Savunma",
+       "i": true,
+       "m": true
+      }
+     ]
+    },
+    "a": {
+     "n": "Frosinone",
+     "lu": "https://smart-images.iddaa.com/soccer-team-logo/1172bcf9-59d1-4353-8636-7ac7f4a65583.png",
+     "m": "M.Alvini",
+     "f": "4-2-3-1",
+     "jc": "eeae0d",
+     "jnc": "013aad",
+     "p": [
+      {
+       "n": "L. Palmisani",
+       "p": "Kaleci",
+       "ps": "Merkez",
+       "px": "50",
+       "py": "12",
+       "j": 22,
+       "r": false
+      },
+      {
+       "n": "G. Bracaglia",
+       "p": "Savunma",
+       "ps": "Sol",
+       "px": "87",
+       "py": "38",
+       "j": 79,
+       "r": false
+      },
+      {
+       "n": "G. Calvani",
+       "p": "Savunma",
+       "ps": "Sol/Merkez",
+       "px": "64",
+       "py": "32",
+       "j": 3,
+       "r": false
+      },
+      {
+       "n": "I. Monterisi",
+       "p": "Savunma",
+       "ps": "Merkez/Sağ",
+       "px": "36",
+       "py": "32",
+       "j": 30,
+       "r": false
+      },
+      {
+       "n": "E. Tchato",
+       "p": "Savunma",
+       "ps": "Sağ",
+       "px": "13",
+       "py": "38",
+       "j": 90,
+       "r": false
+      },
+      {
+       "n": "G. Calò",
+       "p": "Defansif Orta Saha",
+       "ps": "Sol/Merkez",
+       "px": "64",
+       "py": "50",
+       "j": 14,
+       "r": false
+      },
+      {
+       "n": "P. Masini",
+       "p": "Defansif Orta Saha",
+       "ps": "Merkez/Sağ",
+       "px": "36",
+       "py": "50",
+       "j": 73,
+       "r": false
+      },
+      {
+       "n": "G. Kvernadze",
+       "p": "Ofansif Orta Saha",
+       "ps": "Sol",
+       "px": "78",
+       "py": "70",
+       "j": 17,
+       "r": false
+      },
+      {
+       "n": "R. Schmid",
+       "p": "Ofansif Orta Saha",
+       "ps": "Merkez",
+       "px": "50",
+       "py": "70",
+       "j": 10,
+       "r": false
+      },
+      {
+       "n": "F. Ghedjemis",
+       "p": "Ofansif Orta Saha",
+       "ps": "Sağ",
+       "px": "22",
+       "py": "70",
+       "j": 7,
+       "r": false
+      },
+      {
+       "n": "A. Raimondo",
+       "p": "Santrafor",
+       "ps": "Merkez",
+       "px": "50",
+       "py": "90",
+       "j": 9,
+       "r": false
+      },
+      {
+       "n": "S. Desplanches",
+       "p": "Kaleci",
+       "j": 91,
+       "r": true
+      },
+      {
+       "n": "W. Amey",
+       "p": "Savunma",
+       "j": 5,
+       "r": true
+      },
+      {
+       "n": "G. Cittadini",
+       "p": "Savunma",
+       "j": 2,
+       "r": true
+      },
+      {
+       "n": "A. Terzić",
+       "p": "Savunma",
+       "j": 71,
+       "r": true
+      },
+      {
+       "n": "M. Cichella",
+       "p": "Orta Saha",
+       "j": 16,
+       "r": true
+      },
+      {
+       "n": "A. El Azzouzi",
+       "p": "Orta Saha",
+       "j": 34,
+       "r": true
+      },
+      {
+       "n": "F. Grillitsch",
+       "p": "Orta Saha",
+       "j": 27,
+       "r": true
+      },
+      {
+       "n": "L. Hasa",
+       "p": "Orta Saha",
+       "j": 70,
+       "r": true
+      },
+      {
+       "n": "P. Abraham",
+       "p": "Hücum",
+       "r": true
+      },
+      {
+       "n": "T. Bobček",
+       "p": "Hücum",
+       "j": 89,
+       "r": true
+      },
+      {
+       "n": "D. Bîrligea",
+       "p": "Hücum",
+       "j": 11,
+       "r": true
+      },
+      {
+       "n": "S. Fini",
+       "p": "Hücum",
+       "j": 40,
+       "r": true
+      },
+      {
+       "n": "A. Zerbin",
+       "p": "Hücum",
+       "j": 24,
+       "r": true
+      },
+      {
+       "n": "A. Oyono",
+       "p": "Savunma",
+       "i": true,
+       "m": true
+      },
+      {
+       "n": "Omar Fayed",
+       "p": "Savunma",
+       "i": true,
+       "m": true
+      }
+     ]
+    },
+    "pm": false,
+    "pl": true,
+    "seid": "89hvn9yl8va0l9833l8y8bj84",
+    "src": "Mixed",
+    "ei": 3423121,
+    "sp": 1,
+    "bp": 0
    }
   },
   "3423271": {
@@ -23434,7 +24207,7 @@
    "oran": {
     "ÇŞ 1-2": [
      1.11,
-     75.6
+     75.5
     ],
     "3,5 Alt": [
      1.13,
@@ -23477,8 +24250,8 @@
      61.2
     ],
     "MS 1": [
-     1.41,
-     58.8
+     1.42,
+     58.7
     ],
     "Dep 0,5 Üst": [
      1.51,
@@ -23500,13 +24273,13 @@
      1.54,
      53.9
     ],
+    "Dep Korner 3,5 Üst": [
+     1.52,
+     53.1
+    ],
     "İY Korner 4,5 Alt": [
      1.46,
      55.5
-    ],
-    "Dep Korner 3,5 Üst": [
-     1.53,
-     52.9
     ],
     "Ev 1,5 Üst": [
      1.6,
@@ -23546,11 +24319,11 @@
     ],
     "Dep Korner 3,5 Alt": [
      1.72,
-     47.1
+     46.9
     ],
     "ÇŞ X-2": [
      1.96,
-     41.2
+     41.3
     ],
     "Korner 8,5 Alt": [
      1.84,
@@ -23598,14 +24371,14 @@
     ],
     "MS X": [
      3.4,
-     24.4
+     24.5
     ],
     "MS 2": [
-     4.95,
+     4.96,
      16.8
     ]
    },
-   "zaman": "2027-01-02T17:10+03:00",
+   "zaman": "2027-01-02T18:40+03:00",
    "iz": {
     "ÇŞ 1-X": []
    },
