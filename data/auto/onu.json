@@ -1715,7 +1715,7 @@
  },
  "2027-01-02": {
   "3423253|1,5 Üst": {
-   "zaman": "2027-01-02T14:40+03:00",
+   "zaman": "2027-01-02T15:10+03:00",
    "eksik0": {
     "h": [
      "Bradley Barcola (sakat)",
@@ -1735,7 +1735,7 @@
    "not_": []
   },
   "3423142|1,5 Üst": {
-   "zaman": "2027-01-02T14:40+03:00",
+   "zaman": "2027-01-02T15:10+03:00",
    "eksik0": {
     "h": [],
     "a": [
@@ -1751,7 +1751,7 @@
    ]
   },
   "3425766|1,5 Üst": {
-   "zaman": "2027-01-02T14:40+03:00",
+   "zaman": "2027-01-02T15:10+03:00",
    "eksik0": {
     "h": [
      "Álex Calatrava (sakat)",
@@ -1773,7 +1773,7 @@
    "not_": []
   },
   "3423255|1,5 Üst": {
-   "zaman": "2027-01-02T14:40+03:00",
+   "zaman": "2027-01-02T15:10+03:00",
    "eksik0": {
     "h": [],
     "a": []
@@ -1786,7 +1786,7 @@
    ]
   },
   "3423253|Korner 15,5 Alt": {
-   "zaman": "2027-01-02T14:40+03:00",
+   "zaman": "2027-01-02T15:10+03:00",
    "eksik0": {
     "h": [
      "Bradley Barcola (sakat)",
@@ -1806,7 +1806,7 @@
    "not_": []
   },
   "3423154|Korner 6,5 Üst": {
-   "zaman": "2027-01-02T14:40+03:00",
+   "zaman": "2027-01-02T15:10+03:00",
    "eksik0": {
     "h": [
      "Dylan Williams (sakat)",
@@ -1826,7 +1826,7 @@
    "not_": []
   },
   "3423252|Korner 6,5 Üst": {
-   "zaman": "2027-01-02T14:40+03:00",
+   "zaman": "2027-01-02T15:10+03:00",
    "eksik0": {
     "h": [
      "Malick Yalcouyé (sakat)",
@@ -1852,7 +1852,7 @@
    ]
   },
   "3423255|Korner 13,5 Alt": {
-   "zaman": "2027-01-02T14:40+03:00",
+   "zaman": "2027-01-02T15:10+03:00",
    "eksik0": {
     "h": [],
     "a": []
@@ -1865,7 +1865,7 @@
    ]
   },
   "3423255|ÇŞ 1-2": {
-   "zaman": "2027-01-02T14:40+03:00",
+   "zaman": "2027-01-02T15:10+03:00",
    "eksik0": {
     "h": [],
     "a": []
@@ -1878,7 +1878,7 @@
    ]
   },
   "3423270|ÇŞ 1-X": {
-   "zaman": "2027-01-02T14:40+03:00",
+   "zaman": "2027-01-02T15:10+03:00",
    "eksik0": {
     "h": [
      "Rasmus Nicolaisen (sakat)"
@@ -1893,7 +1893,7 @@
    "not_": []
   },
   "3423121|ÇŞ 1-X": {
-   "zaman": "2027-01-02T14:40+03:00",
+   "zaman": "2027-01-02T15:10+03:00",
    "eksik0": {
     "h": [
      "Gianluca Mancini (sakat)",
@@ -1912,7 +1912,7 @@
    "not_": []
   },
   "3423271|ÇŞ 1-X": {
-   "zaman": "2027-01-02T14:40+03:00",
+   "zaman": "2027-01-02T15:10+03:00",
    "eksik0": {
     "h": [
      "Bandiougou Fadiga (sakat)",
@@ -1933,7 +1933,7 @@
    "not_": []
   },
   "3423256|Korner 13,5 Alt": {
-   "zaman": "2027-01-02T14:40+03:00",
+   "zaman": "2027-01-02T15:10+03:00",
    "eksik0": {
     "h": [
      "Jannik Schuster (sakat)",
@@ -1955,7 +1955,7 @@
    ]
   },
   "3423152|3,5 Üst": {
-   "zaman": "2027-01-02T14:40+03:00",
+   "zaman": "2027-01-02T15:10+03:00",
    "eksik0": {
     "h": [
      "Brad Halliday (sakat)",
@@ -1972,7 +1972,7 @@
    "kadro": true,
    "oran": [
     2.37,
-    2.6
+    2.65
    ],
    "durum": "dikkat",
    "son": true,
@@ -1980,11 +1980,11 @@
    "not_": [
     "Dundee: beklenen 11'den 2 değişiklik, olağan",
     "Dundee Utd: beklenen 11'den 2 değişiklik, olağan",
-    "Oran 2,37 → 2,60 yükseldi: piyasa bu seçime 4 puan daha az güveniyor"
+    "Oran 2,37 → 2,65 yükseldi: piyasa bu seçime 4 puan daha az güveniyor"
    ]
   },
   "3423270|İY 1,5 Üst": {
-   "zaman": "2027-01-02T14:40+03:00",
+   "zaman": "2027-01-02T15:10+03:00",
    "eksik0": {
     "h": [
      "Rasmus Nicolaisen (sakat)"
@@ -1995,17 +1995,17 @@
    },
    "oran": [
     2.08,
-    2.05
+    2.03
    ],
    "durum": "bekliyor",
    "son": false,
    "hazir": false,
    "not_": [
-    "Oran 2,08 → 2,05, belirgin değişiklik yok"
+    "Oran 2,08 → 2,03, belirgin değişiklik yok"
    ]
   },
   "3425768|Korner 10,5 Üst": {
-   "zaman": "2027-01-02T14:40+03:00",
+   "zaman": "2027-01-02T15:10+03:00",
    "eksik0": {
     "h": [
      "Alemão (sakat)",
@@ -2018,14 +2018,17 @@
      "Morten Hjulmand (sakat)"
     ]
    },
+   "kadro": true,
    "oran": [
     1.64,
     1.72
    ],
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
+   "durum": "tamam",
+   "son": true,
+   "hazir": true,
    "not_": [
+    "Vallecano: beklenen 11'den 2 değişiklik, olağan",
+    "Atl Madrid: beklenen 11'den 2 değişiklik, olağan",
     "Oran 1,64 → 1,72, belirgin değişiklik yok"
    ]
   }
