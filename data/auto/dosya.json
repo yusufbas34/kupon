@@ -1,5 +1,5 @@
 {
- "zaman": "2027-01-02T20:33+03:00",
+ "zaman": "2027-01-02T22:10+03:00",
  "mac": {
   "3420658": {
    "h": "Southampton",
@@ -15663,6 +15663,15 @@
    "krn": {
     "h": [
      [
+      "2027-01-02",
+      1,
+      "Coventry",
+      16,
+      5,
+      null,
+      null
+     ],
+     [
       "2026-12-30",
       0,
       "Aston Villa",
@@ -15835,6 +15844,15 @@
      ]
     ],
     "a": [
+     [
+      "2027-01-02",
+      0,
+      "Liverpool",
+      5,
+      16,
+      null,
+      null
+     ],
      [
       "2026-12-30",
       1,
@@ -17518,176 +17536,184 @@
    "sp": 1,
    "bas": "2027-01-02T23:00+03:00",
    "oran": {
-    "5,5 Alt": [
+    "Dep 4,5 Alt": [
      1.08,
-     77.0
-    ],
-    "Ev 1,5 Alt": [
-     1.09,
-     76.5
+     77.3
     ],
     "2,5 Üst": [
+     1.08,
+     76.9
+    ],
+    "Ev 1,5 Alt": [
+     1.1,
+     75.9
+    ],
+    "5,5 Alt": [
      1.1,
      75.9
     ],
     "İY 2,5 Alt": [
-     1.16,
-     71.7
+     1.17,
+     71.0
     ],
     "Korner 12,5 Alt": [
-     1.13,
-     71.3
+     1.14,
+     70.9
     ],
     "İY Korner 3,5 Üst": [
      1.17,
-     69.1
+     69.3
     ],
     "Korner 8,5 Üst": [
-     1.18,
-     68.4
+     1.17,
+     68.9
     ],
     "Korner 11,5 Alt": [
-     1.29,
-     62.6
+     1.3,
+     62.2
     ],
-    "Dep 3,5 Alt": [
-     1.36,
-     61.1
-    ],
-    "4,5 Alt": [
+    "Dep 2,5 Üst": [
      1.35,
      61.6
     ],
-    "İY Korner 5,5 Alt": [
-     1.32,
-     61.2
+    "4,5 Alt": [
+     1.38,
+     60.3
     ],
-    "Dep 2,5 Üst": [
-     1.37,
-     60.6
+    "İY Korner 5,5 Alt": [
+     1.33,
+     61.0
     ],
     "Ev 0,5 Üst": [
-     1.41,
-     58.9
+     1.4,
+     59.4
+    ],
+    "Dep 3,5 Alt": [
+     1.39,
+     59.9
     ],
     "3,5 Üst": [
-     1.46,
-     57.2
+     1.42,
+     58.5
     ],
     "KG Var": [
-     1.47,
-     56.4
+     1.46,
+     57.1
     ],
     "Korner 9,5 Üst": [
-     1.4,
-     58.0
+     1.39,
+     58.4
     ],
     "İY 1,5 Üst": [
-     1.53,
-     54.6
+     1.5,
+     55.5
     ],
     "Korner 10,5 Alt": [
-     1.54,
-     52.6
+     1.55,
+     52.2
     ],
     "İY Korner 4,5 Üst": [
-     1.51,
-     53.7
+     1.5,
+     54.0
     ],
     "Dep Korner 6,5 Alt": [
      1.6,
-     50.6
+     50.5
     ],
     "Ev Korner 3,5 Üst": [
-     1.62,
-     49.8
+     1.6,
+     50.5
     ],
     "İY Korner 4,5 Alt": [
-     1.75,
-     46.3
-    ],
-    "İY 1,5 Alt": [
-     1.84,
-     45.4
+     1.76,
+     46.0
     ],
     "Korner 10,5 Üst": [
-     1.71,
-     47.4
+     1.69,
+     47.8
+    ],
+    "İY 1,5 Alt": [
+     1.87,
+     44.5
     ],
     "KG Yok": [
-     1.9,
-     43.6
+     1.94,
+     42.9
     ],
     "3,5 Alt": [
-     1.95,
-     42.8
+     2,
+     41.5
     ],
     "Korner 9,5 Alt": [
-     1.93,
-     42.0
+     1.95,
+     41.6
+    ],
+    "Dep 3,5 Üst": [
+     2.08,
+     40.1
     ],
     "Ev 0,5 Alt": [
-     2.02,
-     41.1
-    ],
-    "Dep 2,5 Alt": [
-     2.11,
-     39.4
+     2.05,
+     40.6
     ],
     "4,5 Üst": [
+     2.1,
+     39.7
+    ],
+    "Dep 2,5 Alt": [
      2.17,
      38.4
     ],
-    "Dep 3,5 Üst": [
-     2.14,
-     38.9
-    ],
-    "Ev Korner 3,5 Alt": [
-     1.61,
-     50.2
-    ],
     "İY Korner 5,5 Üst": [
      2.08,
-     38.8
+     39.0
     ],
-    "Dep Korner 6,5 Üst": [
-     1.64,
-     49.4
+    "Ev Korner 3,5 Alt": [
+     1.63,
+     49.5
     ],
     "Korner 11,5 Üst": [
-     2.16,
-     37.4
+     2.14,
+     37.8
+    ],
+    "Dep Korner 6,5 Üst": [
+     1.63,
+     49.5
     ],
     "Korner 8,5 Alt": [
-     2.56,
-     31.6
+     2.59,
+     31.1
     ],
     "İY Korner 3,5 Alt": [
-     2.62,
-     30.9
+     2.64,
+     30.7
     ],
     "İY 2,5 Üst": [
-     2.94,
-     28.3
+     2.86,
+     29.0
     ],
     "Korner 12,5 Üst": [
-     2.81,
-     28.7
-    ],
-    "2,5 Alt": [
-     3.46,
-     24.1
+     2.78,
+     29.1
     ],
     "Ev 1,5 Üst": [
-     3.54,
-     23.5
+     3.47,
+     24.1
     ],
     "5,5 Üst": [
-     3.62,
-     23.0
+     3.47,
+     24.1
+    ],
+    "2,5 Alt": [
+     3.59,
+     23.1
+    ],
+    "Dep 4,5 Üst": [
+     3.67,
+     22.7
     ]
    },
-   "zaman": "2027-01-02T20:33+03:00",
+   "zaman": "2027-01-02T22:10+03:00",
    "iz": {
     "1,5 Üst": []
    },
@@ -17766,40 +17792,54 @@
       "Roony Bardghji (sakat)"
      ]
     },
-    "durum": "tahmini",
+    "durum": "açıklandı",
     "dizilis": {
-     "h": "4-2-3-1",
+     "h": "3-4-2-1",
      "a": "4-3-3"
     },
     "on1": {
      "h": [
       "A. Fortuño",
-      "R. Hinojo",
-      "L. Cabrera",
       "C. Riedel",
-      "O. E. Hilali",
-      "P. Lozano",
       "V. Drkušić",
-      "B. Zaragoza",
+      "Q. Hartman",
+      "O. E. Hilali",
       "J. Hernández",
-      "A. S. Vargas",
+      "P. Lozano",
+      "R. Hinojo",
+      "J. Carreras",
+      "B. Zaragoza",
       "R. Fernández"
      ],
      "a": [
       "J. García",
-      "A. Balde",
-      "P. Cubarsí",
-      "E. García",
+      "X. Espart",
       "J. Koundé",
+      "P. Cubarsí",
+      "J. Cancelo",
+      "F. López",
       "Rodri",
+      "D. Olmo",
+      "L. Yamal",
+      "Raphinha",
+      "A. Gordon"
+     ]
+    },
+    "zaman": "2027-01-02T22:10+03:00",
+    "surpriz": {
+     "h": [
+      "L. Cabrera",
+      "A. S. Vargas"
+     ],
+     "a": [
+      "A. Balde",
+      "E. García",
       "Pedri",
       "M. Bernal",
-      "Raphinha",
       "G. Jesus",
       "K. Adeyemi"
      ]
-    },
-    "zaman": "2027-01-02T20:33+03:00"
+    }
    }
   },
   "3423255": {
@@ -18551,6 +18591,15 @@
    "krn": {
     "h": [
      [
+      "2027-01-02",
+      1,
+      "Ipswich Town",
+      11,
+      7,
+      null,
+      null
+     ],
+     [
       "2026-12-30",
       0,
       "Fulham",
@@ -18714,6 +18763,15 @@
      ]
     ],
     "a": [
+     [
+      "2027-01-02",
+      0,
+      "Arsenal",
+      7,
+      11,
+      null,
+      null
+     ],
      [
       "2026-12-30",
       1,
@@ -19994,6 +20052,15 @@
    "krn": {
     "h": [
      [
+      "2027-01-02",
+      1,
+      "St. Johnstone",
+      3,
+      3,
+      null,
+      null
+     ],
+     [
       "2026-12-30",
       0,
       "Aberdeen",
@@ -20163,18 +20230,18 @@
       7,
       3,
       4
-     ],
-     [
-      "2026-08-09",
-      1,
-      "Falkirk",
-      2,
-      2,
-      2,
-      0
      ]
     ],
     "a": [
+     [
+      "2027-01-02",
+      0,
+      "Motherwell",
+      3,
+      3,
+      null,
+      null
+     ],
      [
       "2026-12-30",
       1,
@@ -21498,6 +21565,15 @@
    "krn": {
     "h": [
      [
+      "2027-01-02",
+      1,
+      "Man. Utd",
+      7,
+      3,
+      null,
+      null
+     ],
+     [
       "2026-12-29",
       0,
       "Tottenham",
@@ -21670,6 +21746,15 @@
      ]
     ],
     "a": [
+     [
+      "2027-01-02",
+      0,
+      "Brighton",
+      3,
+      7,
+      null,
+      null
+     ],
      [
       "2026-12-30",
       1,
@@ -22289,13 +22374,17 @@
    "sp": 1,
    "bas": "2027-01-02T23:00+03:00",
    "oran": {
+    "4,5 Alt": [
+     1.06,
+     78.5
+    ],
     "İY 0,5 Üst": [
      1.11,
-     74.6
+     74.7
     ],
     "Dep 1,5 Alt": [
      1.14,
-     73.1
+     72.9
     ],
     "Korner 7,5 Üst": [
      1.12,
@@ -22310,8 +22399,8 @@
      66.3
     ],
     "Ev 2,5 Alt": [
-     1.29,
-     64.3
+     1.3,
+     64.1
     ],
     "İY Korner 3,5 Üst": [
      1.25,
@@ -22319,39 +22408,39 @@
     ],
     "MS 1": [
      1.34,
-     62.3
+     62.2
     ],
     "Dep 0,5 Üst": [
-     1.33,
-     62.5
+     1.32,
+     62.9
     ],
     "Ev 1,5 Üst": [
      1.35,
-     61.9
+     62.0
     ],
     "3,5 Alt": [
      1.35,
-     61.8
+     61.6
     ],
     "Korner 8,5 Üst": [
      1.32,
      61.4
     ],
-    "İY 1,5 Alt": [
-     1.41,
-     59.0
-    ],
     "2,5 Üst": [
-     1.4,
-     59.7
+     1.39,
+     59.9
     ],
     "Korner 10,5 Alt": [
      1.35,
      60.1
     ],
+    "İY 1,5 Alt": [
+     1.41,
+     58.9
+    ],
     "KG Var": [
-     1.51,
-     55.2
+     1.5,
+     55.6
     ],
     "İY Korner 4,5 Alt": [
      1.57,
@@ -22386,36 +22475,36 @@
      50.9
     ],
     "KG Yok": [
-     1.86,
-     44.8
-    ],
-    "2,5 Alt": [
-     2.07,
-     40.3
+     1.88,
+     44.4
     ],
     "İY 1,5 Üst": [
-     2.03,
-     41.0
+     2.02,
+     41.1
+    ],
+    "2,5 Alt": [
+     2.08,
+     40.1
     ],
     "Korner 10,5 Üst": [
      2.03,
      39.9
     ],
     "Ev 1,5 Alt": [
-     2.19,
-     38.1
+     2.2,
+     38.0
     ],
     "3,5 Üst": [
-     2.18,
-     38.2
+     2.17,
+     38.4
     ],
     "Dep 0,5 Alt": [
-     2.22,
-     37.5
+     2.24,
+     37.1
     ],
     "ÇŞ X-2": [
      2.14,
-     37.7
+     37.8
     ],
     "Korner 8,5 Alt": [
      2.1,
@@ -22423,7 +22512,7 @@
     ],
     "Ev 2,5 Üst": [
      2.32,
-     35.7
+     35.9
     ],
     "İY Korner 3,5 Alt": [
      2.29,
@@ -22438,31 +22527,31 @@
      30.5
     ],
     "Dep 1,5 Üst": [
-     3.1,
-     26.9
+     3.06,
+     27.1
     ],
     "Korner 7,5 Alt": [
      2.87,
      28.1
     ],
     "İY 0,5 Alt": [
-     3.26,
-     25.4
+     3.28,
+     25.3
     ],
     "4,5 Üst": [
-     3.92,
-     21.1
+     3.87,
+     21.5
     ],
     "MS X": [
      4,
-     20.9
+     20.8
     ],
     "MS 2": [
-     4.94,
-     16.9
+     4.9,
+     17.0
     ]
    },
-   "zaman": "2027-01-02T20:33+03:00",
+   "zaman": "2027-01-02T22:10+03:00",
    "iz": {
     "İY 1,5 Üst": [
      [
@@ -22499,6 +22588,11 @@
       "2027-01-02T15:10+03:00",
       2.03,
       41.0
+     ],
+     [
+      "2027-01-02T22:10+03:00",
+      2.02,
+      41.1
      ]
     ],
     "ÇŞ 1-X": []
@@ -23052,40 +23146,408 @@
       "Jordan Lefort (sakat)"
      ]
     },
-    "durum": "tahmini",
+    "durum": "açıklandı",
     "dizilis": {
      "h": "4-4-2",
-     "a": "4-2-3-1"
+     "a": "3-5-2"
     },
     "on1": {
      "h": [
       "G. Restes",
-      "C. Tapé",
-      "M. McKenzie",
+      "I. Diallo",
       "S. Koumbassa",
+      "A. Vossah",
+      "C. Tapé",
+      "T. Jørgensen",
+      "C. Cásseres Jr.",
       "N. Sigur",
       "S. Oppong",
-      "C. Cásseres Jr.",
-      "T. Jørgensen",
       "A. Dønnum",
-      "C. Tengstedt",
-      "J. Russell Rowe"
+      "C. Tengstedt"
      ],
      "a": [
       "A. Lopes",
-      "J. Kalulu",
-      "B. Van den Boomen",
+      "M. Louer",
       "O. Camara",
+      "F. Mendy",
       "C. Arcus",
-      "Y. Belkhdim",
       "H. Belkebla",
+      "B. Van den Boomen",
+      "Y. Belkhdim",
+      "J. Kalulu",
       "A. Sbai",
+      "A. E. Ouazzani"
+     ]
+    },
+    "zaman": "2027-01-02T22:10+03:00",
+    "surpriz": {
+     "h": [
+      "M. McKenzie",
+      "J. Russell Rowe"
+     ],
+     "a": [
       "A. Bermont",
       "J. Allevinah",
       "P. Peter"
      ]
+    }
+   },
+   "kadro": {
+    "h": {
+     "n": "Toulouse",
+     "lu": "https://smart-images.iddaa.com/soccer-team-logo/9dec27a1-ca63-4ad3-97da-0fd910f63956.png",
+     "f": "4-2-3-1",
+     "p": [
+      {
+       "n": "G. Restes",
+       "p": "Kaleci",
+       "ps": "Merkez",
+       "px": "50",
+       "py": "12",
+       "j": 16,
+       "r": false
+      },
+      {
+       "n": "C. Tapé",
+       "p": "Savunma",
+       "ps": "Sol",
+       "px": "87",
+       "py": "38",
+       "j": 12,
+       "r": false
+      },
+      {
+       "n": "M. Akinjogunla",
+       "p": "Savunma",
+       "ps": "Sol/Merkez",
+       "px": "64",
+       "py": "32",
+       "j": 34,
+       "r": false
+      },
+      {
+       "n": "S. Koumbassa",
+       "p": "Savunma",
+       "ps": "Merkez/Sağ",
+       "px": "36",
+       "py": "32",
+       "j": 5,
+       "r": false
+      },
+      {
+       "n": "I. Diallo",
+       "p": "Savunma",
+       "ps": "Sağ",
+       "px": "13",
+       "py": "38",
+       "j": 94,
+       "r": false
+      },
+      {
+       "n": "C. Cásseres",
+       "p": "Defansif Orta Saha",
+       "ps": "Sol/Merkez",
+       "px": "64",
+       "py": "50",
+       "j": 23,
+       "r": false
+      },
+      {
+       "n": "N. Sigur",
+       "p": "Defansif Orta Saha",
+       "ps": "Merkez/Sağ",
+       "px": "36",
+       "py": "50",
+       "j": 14,
+       "r": false
+      },
+      {
+       "n": "S. Oppong",
+       "p": "Ofansif Orta Saha",
+       "ps": "Sol",
+       "px": "78",
+       "py": "70",
+       "j": 11,
+       "r": false
+      },
+      {
+       "n": "A. Dønnum",
+       "p": "Ofansif Orta Saha",
+       "ps": "Merkez",
+       "px": "50",
+       "py": "70",
+       "j": 15,
+       "r": false
+      },
+      {
+       "n": "T. Jørgensen",
+       "p": "Ofansif Orta Saha",
+       "ps": "Sağ",
+       "px": "22",
+       "py": "70",
+       "j": 8,
+       "r": false
+      },
+      {
+       "n": "C. Tengstedt",
+       "p": "Santrafor",
+       "ps": "Merkez",
+       "px": "50",
+       "py": "90",
+       "j": 20,
+       "r": false
+      },
+      {
+       "n": "T. Collin",
+       "p": "Kaleci",
+       "j": 1,
+       "r": true
+      },
+      {
+       "n": "M. Niflore",
+       "p": "Kaleci",
+       "j": 60,
+       "r": true
+      },
+      {
+       "n": "M. Amougou",
+       "p": "Orta Saha",
+       "j": 18,
+       "r": true
+      },
+      {
+       "n": "A. Francis",
+       "p": "Orta Saha",
+       "j": 17,
+       "r": true
+      },
+      {
+       "n": "R. Messali",
+       "p": "Orta Saha",
+       "j": 22,
+       "r": true
+      },
+      {
+       "n": "A. Vossah",
+       "p": "Orta Saha",
+       "j": 6,
+       "r": true
+      },
+      {
+       "n": "A. Amaaouch",
+       "p": "Hücum",
+       "j": 49,
+       "r": true
+      },
+      {
+       "n": "I. Azizi",
+       "p": "Hücum",
+       "j": 37,
+       "r": true
+      },
+      {
+       "n": "J. Russell-Rowe",
+       "p": "Hücum",
+       "j": 13,
+       "r": true
+      },
+      {
+       "n": "J. Vignolo",
+       "p": "Hücum",
+       "j": 7,
+       "r": true
+      },
+      {
+       "n": "R. Nicolaisen",
+       "p": "Savunma",
+       "i": true,
+       "m": true
+      },
+      {
+       "n": "S. Hidalgo",
+       "p": "Hücum",
+       "i": true,
+       "m": true
+      }
+     ]
     },
-    "zaman": "2027-01-02T20:33+03:00"
+    "a": {
+     "n": "Angers",
+     "lu": "https://smart-images.iddaa.com/soccer-team-logo/25a6edb4-d55b-4bdf-b60f-fb574ca9322d.png",
+     "f": "5-3-2",
+     "p": [
+      {
+       "n": "Anthony Lopes",
+       "p": "Kaleci",
+       "ps": "Merkez",
+       "px": "50",
+       "py": "12",
+       "j": 1,
+       "r": false
+      },
+      {
+       "n": "Y. Belkhdim",
+       "p": "Savunma",
+       "ps": "Sol/Merkez",
+       "px": "72",
+       "py": "32",
+       "j": 14,
+       "r": false
+      },
+      {
+       "n": "O. Camara",
+       "p": "Savunma",
+       "ps": "Merkez",
+       "px": "50",
+       "py": "32",
+       "j": 4,
+       "r": false
+      },
+      {
+       "n": "C. Arcus",
+       "p": "Savunma",
+       "ps": "Merkez/Sağ",
+       "px": "28",
+       "py": "32",
+       "j": 2,
+       "r": false
+      },
+      {
+       "n": "B. van den Boomen",
+       "p": "Orta Saha",
+       "ps": "Sol/Merkez",
+       "px": "76",
+       "py": "60",
+       "j": 8,
+       "r": false
+      },
+      {
+       "n": "H. Belkebla",
+       "p": "Orta Saha",
+       "ps": "Merkez",
+       "px": "50",
+       "py": "60",
+       "j": 93,
+       "r": false
+      },
+      {
+       "n": "H. Djibirin",
+       "p": "Orta Saha",
+       "ps": "Merkez/Sağ",
+       "px": "24",
+       "py": "60",
+       "j": 11,
+       "r": false
+      },
+      {
+       "n": "A. Sbaï",
+       "p": "Santrafor",
+       "ps": "Sol/Merkez",
+       "px": "65",
+       "py": "90",
+       "j": 10,
+       "r": false
+      },
+      {
+       "n": "A. El Ouazzani",
+       "p": "Santrafor",
+       "ps": "Merkez/Sağ",
+       "px": "35",
+       "py": "90",
+       "j": 19,
+       "r": false
+      },
+      {
+       "n": "J. Kalulu",
+       "ps": "Sol",
+       "px": "88",
+       "py": "38",
+       "j": 17,
+       "r": false
+      },
+      {
+       "n": "L. Raolisoa",
+       "ps": "Sağ",
+       "px": "12",
+       "py": "38",
+       "j": 27,
+       "r": false
+      },
+      {
+       "n": "O. Pona",
+       "p": "Kaleci",
+       "j": 40,
+       "r": true
+      },
+      {
+       "n": "M. Louër",
+       "p": "Savunma",
+       "j": 20,
+       "r": true
+      },
+      {
+       "n": "A. Bermont",
+       "p": "Orta Saha",
+       "j": 26,
+       "r": true
+      },
+      {
+       "n": "L. Mouton",
+       "p": "Orta Saha",
+       "j": 6,
+       "r": true
+      },
+      {
+       "n": "M. Diallo",
+       "p": "Hücum",
+       "j": 35,
+       "r": true
+      },
+      {
+       "n": "U. Simbakoli",
+       "p": "Hücum",
+       "j": 7,
+       "r": true
+      },
+      {
+       "n": "P. Peter",
+       "p": "Hücum",
+       "j": 9,
+       "r": true
+      },
+      {
+       "n": "J. Lefort",
+       "p": "Savunma",
+       "i": true,
+       "m": true
+      },
+      {
+       "n": "E. Biumla",
+       "p": "Orta Saha",
+       "i": true,
+       "m": true
+      },
+      {
+       "n": "M. Gernigon",
+       "p": "Savunma",
+       "i": true,
+       "m": true
+      },
+      {
+       "n": "B. Diatta",
+       "p": "Orta Saha",
+       "i": true,
+       "m": true
+      }
+     ]
+    },
+    "pm": false,
+    "pl": true,
+    "seid": "ajmd2qk29kvfay42xnnez0ums",
+    "src": "Mixed",
+    "ei": 3423270,
+    "sp": 1,
+    "bp": 0
    }
   },
   "3423121": {
@@ -24221,41 +24683,45 @@
    "sp": 1,
    "bas": "2027-01-02T23:00+03:00",
    "oran": {
+    "Dep 1,5 Alt": [
+     1.06,
+     78.5
+    ],
     "ÇŞ 1-2": [
      1.11,
-     75.3
-    ],
-    "Ev 2,5 Alt": [
-     1.12,
-     74.1
-    ],
-    "3,5 Alt": [
-     1.13,
-     73.7
+     75.7
     ],
     "1,5 Üst": [
+     1.14,
+     73.2
+    ],
+    "Ev 2,5 Alt": [
+     1.15,
+     72.6
+    ],
+    "3,5 Alt": [
      1.16,
-     71.7
+     71.9
     ],
     "Korner 11,5 Alt": [
      1.09,
      74.2
     ],
+    "İY 0,5 Üst": [
+     1.21,
+     68.8
+    ],
     "İY Korner 5,5 Alt": [
      1.16,
      69.8
     ],
-    "İY 1,5 Alt": [
-     1.23,
-     67.5
-    ],
-    "İY 0,5 Üst": [
-     1.23,
-     67.6
-    ],
     "Korner 7,5 Üst": [
      1.21,
      67.0
+    ],
+    "İY 1,5 Alt": [
+     1.26,
+     66.2
     ],
     "Korner 10,5 Alt": [
      1.23,
@@ -24266,12 +24732,12 @@
      61.2
     ],
     "MS 1": [
-     1.43,
-     58.3
+     1.41,
+     58.9
     ],
     "Dep 0,5 Üst": [
-     1.5,
-     55.6
+     1.47,
+     56.6
     ],
     "Ev Korner 5,5 Alt": [
      1.46,
@@ -24281,21 +24747,21 @@
      1.45,
      55.9
     ],
-    "2,5 Alt": [
-     1.57,
-     53.1
-    ],
-    "KG Yok": [
-     1.55,
-     53.6
+    "Ev 1,5 Üst": [
+     1.56,
+     53.3
     ],
     "İY Korner 4,5 Alt": [
      1.46,
      55.5
     ],
-    "Ev 1,5 Üst": [
-     1.61,
-     51.7
+    "KG Yok": [
+     1.59,
+     52.3
+    ],
+    "2,5 Alt": [
+     1.63,
+     51.2
     ],
     "Dep Korner 3,5 Üst": [
      1.56,
@@ -24305,21 +24771,17 @@
      1.47,
      55.2
     ],
-    "Ev 1,5 Alt": [
-     1.72,
-     48.3
+    "2,5 Üst": [
+     1.71,
+     48.8
     ],
     "KG Var": [
-     1.79,
-     46.4
+     1.74,
+     47.7
     ],
-    "2,5 Üst": [
+    "Ev 1,5 Alt": [
      1.78,
-     46.9
-    ],
-    "Dep 0,5 Alt": [
-     1.88,
-     44.4
+     46.7
     ],
     "Ev Korner 5,5 Üst": [
      1.82,
@@ -24333,13 +24795,17 @@
      1.81,
      44.8
     ],
+    "Dep 0,5 Alt": [
+     1.92,
+     43.4
+    ],
     "Dep Korner 3,5 Alt": [
      1.68,
      48.1
     ],
     "ÇŞ X-2": [
-     1.95,
-     41.7
+     1.97,
+     41.1
     ],
     "Korner 8,5 Alt": [
      1.84,
@@ -24353,13 +24819,13 @@
      2.35,
      34.4
     ],
-    "İY 0,5 Alt": [
-     2.57,
-     32.4
-    ],
     "İY 1,5 Üst": [
-     2.56,
-     32.5
+     2.47,
+     33.8
+    ],
+    "İY 0,5 Alt": [
+     2.67,
+     31.2
     ],
     "İY Korner 5,5 Üst": [
      2.68,
@@ -24369,32 +24835,36 @@
      2.46,
      33.0
     ],
-    "1,5 Alt": [
-     2.94,
-     28.3
-    ],
     "3,5 Üst": [
-     3.16,
-     26.3
+     2.97,
+     28.1
     ],
     "Ev 2,5 Üst": [
-     3.2,
-     25.9
+     3.04,
+     27.4
+    ],
+    "1,5 Alt": [
+     3.11,
+     26.8
     ],
     "Korner 11,5 Üst": [
      3.14,
      25.8
     ],
     "MS X": [
-     3.38,
-     24.7
+     3.42,
+     24.3
+    ],
+    "Dep 1,5 Üst": [
+     3.88,
+     21.5
     ],
     "MS 2": [
-     4.89,
-     17.0
+     4.92,
+     16.9
     ]
    },
-   "zaman": "2027-01-02T20:33+03:00",
+   "zaman": "2027-01-02T22:10+03:00",
    "iz": {
     "ÇŞ 1-X": []
    },
@@ -24922,7 +25392,7 @@
       "Sekou Fofana (sakat)"
      ]
     },
-    "durum": "tahmini",
+    "durum": "açıklandı",
     "dizilis": {
      "h": "3-4-2-1",
      "a": "3-4-2-1"
@@ -24933,29 +25403,464 @@
       "S. Kuzmić",
       "M. Talbi",
       "S. I. Touré",
-      "J. Makengo",
-      "N. Cadiou",
+      "D. Sylla",
       "A. A. Ebong",
-      "G. Bernardeau",
-      "A. Kouassi",
-      "M. Koné",
-      "D. Sylla"
+      "N. Cadiou",
+      "T. L. Bris",
+      "J. Makengo",
+      "I. S. Jensen",
+      "M. Koné"
      ],
      "a": [
       "P. Nardi",
-      "F. Oppegård",
       "A. Tuanzebe",
-      "S. Diomandé",
-      "M. Senaya",
-      "A. Piedfort",
-      "N. Ahamada",
-      "P. Ekwah",
+      "T. Siwe",
       "R. Mandengue",
-      "C. Archer",
-      "R. Lascary"
+      "M. Senaya",
+      "N. Ahamada",
+      "A. Piedfort",
+      "F. Oppegård",
+      "R. Faivre",
+      "R. Lascary",
+      "C. Archer"
      ]
     },
-    "zaman": "2027-01-02T20:33+03:00"
+    "zaman": "2027-01-02T22:10+03:00",
+    "surpriz": {
+     "h": [
+      "G. Bernardeau",
+      "A. Kouassi"
+     ],
+     "a": [
+      "S. Diomandé",
+      "P. Ekwah"
+     ]
+    }
+   },
+   "kadro": {
+    "h": {
+     "n": "Lorient",
+     "lu": "https://smart-images.iddaa.com/soccer-team-logo/67a21f65-6a93-42d6-85bd-150615d44649.png",
+     "m": "A.Dujeux",
+     "f": "3-4-2-1",
+     "jc": "f4521d",
+     "jnc": "ffffff",
+     "p": [
+      {
+       "spi": "149656",
+       "n": "Y.Mvogo",
+       "p": "Kaleci",
+       "lp": "Kaleci",
+       "j": 38,
+       "r": false,
+       "o": 1
+      },
+      {
+       "spi": "583312",
+       "n": "B.Kamara",
+       "p": "Kaleci",
+       "j": 21,
+       "r": true
+      },
+      {
+       "spi": "2115010",
+       "n": "S.Kuzmic",
+       "p": "Savunma",
+       "lp": "Stoper",
+       "j": 30,
+       "r": false,
+       "o": 2
+      },
+      {
+       "spi": "1131883",
+       "n": "M.Talbi",
+       "p": "Savunma",
+       "lp": "Stoper",
+       "j": 3,
+       "r": false,
+       "o": 3
+      },
+      {
+       "spi": "1986917",
+       "n": "S.Toure",
+       "p": "Savunma",
+       "lp": "Stoper",
+       "j": 95,
+       "r": false,
+       "o": 4
+      },
+      {
+       "spi": "2423749",
+       "n": "D.Sylla",
+       "p": "Savunma",
+       "lp": "Sağ Kanat",
+       "j": 20,
+       "r": false,
+       "o": 5
+      },
+      {
+       "spi": "2800787",
+       "n": "A.Kouassi",
+       "p": "Savunma",
+       "j": 43,
+       "r": true,
+       "mp": 13,
+       "gs": 0
+      },
+      {
+       "spi": "2249153",
+       "n": "N.E.Obaretin",
+       "p": "Savunma",
+       "j": 55,
+       "r": true,
+       "mp": 5,
+       "gs": 0
+      },
+      {
+       "spi": "769167",
+       "n": "A.Georgen",
+       "p": "Savunma",
+       "j": 2,
+       "r": true,
+       "mp": 3,
+       "gs": 0
+      },
+      {
+       "spi": "2755253",
+       "n": "A.A.Ebong",
+       "p": "Orta Saha",
+       "lp": "Merkez Orta Saha",
+       "j": 62,
+       "r": false,
+       "o": 6
+      },
+      {
+       "spi": "1871362",
+       "n": "N.Cadiou",
+       "p": "Orta Saha",
+       "lp": "Merkez Orta Saha",
+       "j": 8,
+       "r": false,
+       "o": 7
+      },
+      {
+       "spi": "2218286",
+       "n": "T.Le Bris",
+       "p": "Orta Saha",
+       "lp": "Sol Kanat",
+       "j": 11,
+       "r": false,
+       "o": 8
+      },
+      {
+       "spi": "769161",
+       "n": "J.Makengo",
+       "p": "Orta Saha",
+       "lp": "Santrafor",
+       "j": 17,
+       "r": false,
+       "o": 9
+      },
+      {
+       "spi": "2091607",
+       "n": "I.Jensen",
+       "p": "Orta Saha",
+       "lp": "Santrafor",
+       "j": 10,
+       "r": false,
+       "o": 10
+      },
+      {
+       "spi": "2918605",
+       "n": "G.Bernardeau",
+       "p": "Orta Saha",
+       "j": 33,
+       "r": true,
+       "mp": 14,
+       "gs": 2
+      },
+      {
+       "spi": "2431465",
+       "n": "P.Katseris",
+       "p": "Orta Saha",
+       "j": 77,
+       "r": true,
+       "mp": 5,
+       "gs": 0
+      },
+      {
+       "spi": "2133634",
+       "n": "N.Mbamba",
+       "p": "Orta Saha",
+       "j": 72,
+       "r": true,
+       "mp": 7,
+       "gs": 2
+      },
+      {
+       "spi": "3135028",
+       "n": "M.Kone",
+       "p": "Hücum",
+       "lp": "Santrafor",
+       "j": 42,
+       "r": false,
+       "o": 11
+      },
+      {
+       "spi": "1957939",
+       "n": "S.Faye",
+       "p": "Hücum",
+       "j": 19,
+       "r": true,
+       "mp": 11,
+       "gs": 0
+      },
+      {
+       "spi": "1113037",
+       "n": "T.Aiyegun",
+       "p": "Hücum",
+       "j": 15,
+       "r": true,
+       "mp": 7,
+       "gs": 0
+      },
+      {
+       "spi": "2197330",
+       "n": "I.Balde",
+       "p": "Hücum",
+       "j": 18,
+       "i": true,
+       "s": false,
+       "m": true,
+       "mp": 8,
+       "gs": 1
+      }
+     ]
+    },
+    "a": {
+     "n": "AJ Auxerre",
+     "lu": "https://smart-images.iddaa.com/soccer-team-logo/9c88204b-cf2d-4e52-ae43-e2c4465759d8.png",
+     "m": "W.Still",
+     "f": "3-4-2-1",
+     "jc": "ffffff",
+     "jnc": "2654d7",
+     "p": [
+      {
+       "spi": "155717",
+       "n": "P.Nardi",
+       "p": "Kaleci",
+       "lp": "Kaleci",
+       "j": 1,
+       "r": false,
+       "o": 1
+      },
+      {
+       "spi": "2397971",
+       "n": "M.Diop",
+       "p": "Kaleci",
+       "j": 23,
+       "r": true,
+       "mp": 6,
+       "gs": 0
+      },
+      {
+       "spi": "908340",
+       "n": "A.Tuanzebe",
+       "p": "Savunma",
+       "lp": "Stoper",
+       "j": 4,
+       "r": false,
+       "o": 2
+      },
+      {
+       "spi": "2836657",
+       "n": "T.Siwe",
+       "p": "Savunma",
+       "lp": "Stoper",
+       "j": 13,
+       "r": false,
+       "o": 3
+      },
+      {
+       "spi": "2126276",
+       "n": "M.Senaya",
+       "p": "Savunma",
+       "lp": "Sağ Kanat",
+       "j": 29,
+       "r": false,
+       "o": 5
+      },
+      {
+       "spi": "2355187",
+       "n": "A.Piedfort",
+       "p": "Savunma",
+       "lp": "Merkez Orta Saha",
+       "j": 46,
+       "r": false,
+       "o": 7
+      },
+      {
+       "spi": "1641594",
+       "n": "F.Oppegard",
+       "p": "Savunma",
+       "lp": "Sol Kanat",
+       "j": 22,
+       "r": false,
+       "o": 8
+      },
+      {
+       "spi": "2650649",
+       "n": "C.Akpa",
+       "p": "Savunma",
+       "j": 92,
+       "r": true,
+       "mp": 11,
+       "gs": 0
+      },
+      {
+       "spi": "2602845",
+       "n": "C.Melik Makosso",
+       "p": "Savunma",
+       "j": 15,
+       "r": true,
+       "mp": 10,
+       "gs": 0
+      },
+      {
+       "spi": "1948352",
+       "n": "S.Diomande",
+       "p": "Savunma",
+       "j": 20,
+       "r": true,
+       "mp": 7,
+       "gs": 0
+      },
+      {
+       "spi": "1794502",
+       "n": "B.Okoh",
+       "p": "Savunma",
+       "j": 24,
+       "r": true
+      },
+      {
+       "spi": "2837661",
+       "n": "S.Fofana",
+       "p": "Savunma",
+       "j": 93,
+       "i": true,
+       "s": false,
+       "m": true
+      },
+      {
+       "spi": "2755231",
+       "n": "R.Mandengue",
+       "p": "Orta Saha",
+       "lp": "Stoper",
+       "j": 32,
+       "r": false,
+       "o": 4
+      },
+      {
+       "spi": "1644134",
+       "n": "N.Ahamada",
+       "p": "Orta Saha",
+       "lp": "Merkez Orta Saha",
+       "j": 8,
+       "r": false,
+       "o": 6
+      },
+      {
+       "spi": "1368608",
+       "n": "R.Faivre",
+       "p": "Orta Saha",
+       "lp": "Santrafor",
+       "j": 21,
+       "r": false,
+       "o": 9
+      },
+      {
+       "spi": "2285697",
+       "n": "P.Ekwah",
+       "p": "Orta Saha",
+       "j": 17,
+       "r": true,
+       "mp": 10,
+       "gs": 0
+      },
+      {
+       "spi": "2237742",
+       "n": "K.Danois",
+       "p": "Orta Saha",
+       "j": 5,
+       "r": true,
+       "mp": 12,
+       "gs": 0
+      },
+      {
+       "spi": "782240",
+       "n": "A.Diousse",
+       "p": "Orta Saha",
+       "j": 18,
+       "i": true,
+       "s": false,
+       "m": true
+      },
+      {
+       "spi": "2295963",
+       "n": "L.Sy",
+       "p": "Orta Saha",
+       "j": 27,
+       "i": true,
+       "s": false,
+       "m": true,
+       "mp": 11,
+       "gs": 1
+      },
+      {
+       "spi": "2431729",
+       "n": "R.L.Lascary",
+       "p": "Hücum",
+       "lp": "Santrafor",
+       "j": 3,
+       "r": false,
+       "o": 10
+      },
+      {
+       "spi": "1868542",
+       "n": "C.Archer",
+       "p": "Hücum",
+       "lp": "Santrafor",
+       "j": 9,
+       "r": false,
+       "o": 11
+      },
+      {
+       "spi": "2859201",
+       "n": "A.Zossou",
+       "p": "Hücum",
+       "j": 77,
+       "r": true,
+       "mp": 7,
+       "gs": 0
+      },
+      {
+       "spi": "3114342",
+       "n": "M.Cissokho",
+       "p": "Hücum",
+       "j": 44,
+       "r": true,
+       "mp": 2,
+       "gs": 0
+      }
+     ]
+    },
+    "pm": false,
+    "pl": false,
+    "seid": "72036372",
+    "src": "Mixed",
+    "ei": 3423271,
+    "sp": 1,
+    "bp": 0
    }
   },
   "3423256": {
@@ -25728,6 +26633,15 @@
    "krn": {
     "h": [
      [
+      "2027-01-02",
+      1,
+      "Crystal Palace",
+      8,
+      8,
+      null,
+      null
+     ],
+     [
       "2026-12-30",
       0,
       "Coventry",
@@ -25891,6 +26805,15 @@
      ]
     ],
     "a": [
+     [
+      "2027-01-02",
+      0,
+      "Brentford",
+      8,
+      8,
+      null,
+      null
+     ],
      [
       "2026-12-30",
       1,
@@ -28407,8 +29330,28 @@
     }
    },
    "krn": {
-    "h": [],
-    "a": []
+    "h": [
+     [
+      "2027-01-02",
+      1,
+      "Atl Madrid",
+      7,
+      4,
+      null,
+      null
+     ]
+    ],
+    "a": [
+     [
+      "2027-01-02",
+      0,
+      "Vallecano",
+      4,
+      7,
+      null,
+      null
+     ]
+    ]
    },
    "kadro": {
     "h": {

@@ -1756,7 +1756,7 @@
    ]
   },
   "3425766|1,5 Üst": {
-   "zaman": "2027-01-02T20:33+03:00",
+   "zaman": "2027-01-02T22:10+03:00",
    "eksik0": {
     "h": [
      "Álex Calatrava (sakat)",
@@ -1772,10 +1772,14 @@
      "Roony Bardghji (sakat)"
     ]
    },
-   "durum": "bekliyor",
-   "son": false,
-   "hazir": false,
-   "not_": []
+   "kadro": true,
+   "durum": "dikkat",
+   "son": true,
+   "hazir": true,
+   "not_": [
+    "Espanyol: beklenen 11'den 2 değişiklik, olağan",
+    "Barcelona: beklenen 11'den 6 oyuncu yok (A. Balde, E. García, Pedri, M. Bernal, G. Jesus, K. Adeyemi)"
+   ]
   },
   "3423255|1,5 Üst": {
    "zaman": "2027-01-02T17:10+03:00",
@@ -1900,7 +1904,7 @@
    ]
   },
   "3423270|ÇŞ 1-X": {
-   "zaman": "2027-01-02T20:33+03:00",
+   "zaman": "2027-01-02T22:10+03:00",
    "eksik0": {
     "h": [
      "Rasmus Nicolaisen (sakat)"
@@ -1909,11 +1913,14 @@
      "Bané Diatta (sakat)"
     ]
    },
+   "kadro": true,
    "durum": "dikkat",
-   "son": false,
-   "hazir": false,
+   "son": true,
+   "hazir": true,
    "not_": [
-    "Angers: kupondan sonra eksik listesine giren Emmanuel Biumla (sakat), Jordan Lefort (sakat)"
+    "Angers: kupondan sonra eksik listesine giren Emmanuel Biumla (sakat), Jordan Lefort (sakat)",
+    "Toulouse: beklenen 11'den 2 değişiklik, olağan",
+    "Angers: beklenen 11'den 3 değişiklik, olağan"
    ]
   },
   "3423121|ÇŞ 1-X": {
@@ -1940,7 +1947,7 @@
    ]
   },
   "3423271|ÇŞ 1-X": {
-   "zaman": "2027-01-02T20:33+03:00",
+   "zaman": "2027-01-02T22:10+03:00",
    "eksik0": {
     "h": [
      "Bandiougou Fadiga (sakat)",
@@ -1955,11 +1962,14 @@
      "Sekou Fofana (sakat)"
     ]
    },
+   "kadro": true,
    "durum": "dikkat",
-   "son": false,
-   "hazir": false,
+   "son": true,
+   "hazir": true,
    "not_": [
-    "Lorient: kupondan sonra eksik listesine giren Nathaniel Adjei (sakat)"
+    "Lorient: kupondan sonra eksik listesine giren Nathaniel Adjei (sakat)",
+    "Lorient: beklenen 11'den 2 değişiklik, olağan",
+    "Auxerre: beklenen 11'den 2 değişiklik, olağan"
    ]
   },
   "3423256|Korner 13,5 Alt": {
@@ -2017,7 +2027,7 @@
    ]
   },
   "3423270|İY 1,5 Üst": {
-   "zaman": "2027-01-02T20:33+03:00",
+   "zaman": "2027-01-02T22:10+03:00",
    "eksik0": {
     "h": [
      "Rasmus Nicolaisen (sakat)"
@@ -2026,16 +2036,19 @@
      "Bané Diatta (sakat)"
     ]
    },
+   "kadro": true,
    "oran": [
     2.08,
-    2.03
+    2.02
    ],
    "durum": "dikkat",
-   "son": false,
-   "hazir": false,
+   "son": true,
+   "hazir": true,
    "not_": [
     "Angers: kupondan sonra eksik listesine giren Emmanuel Biumla (sakat), Jordan Lefort (sakat)",
-    "Oran 2,08 → 2,03, belirgin değişiklik yok"
+    "Toulouse: beklenen 11'den 2 değişiklik, olağan",
+    "Angers: beklenen 11'den 3 değişiklik, olağan",
+    "Oran 2,08 → 2,02, belirgin değişiklik yok"
    ]
   },
   "3425768|Korner 10,5 Üst": {
