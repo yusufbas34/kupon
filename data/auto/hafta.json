@@ -3,11 +3,11 @@
   "bas": "2026-12-25",
   "son": "2027-01-02",
   "kupon": {
-   "n": 43,
+   "n": 44,
    "tutan": 28,
-   "beklenen": 27.5,
+   "beklenen": 28.3,
    "donus": 33.36,
-   "bekleyen": 5
+   "bekleyen": 4
   },
   "tur": {
    "Sürpriz": {
@@ -18,11 +18,11 @@
     "bekleyen": 1
    },
    "Günün Tek Maçı": {
-    "n": 5,
+    "n": 6,
     "tutan": 5,
-    "beklenen": 3.9,
+    "beklenen": 4.7,
     "donus": 5.58,
-    "bekleyen": 1
+    "bekleyen": 0
    },
    "Basket": {
     "n": 5,
@@ -61,20 +61,20 @@
    }
   },
   "secim": {
-   "n": 79,
+   "n": 80,
    "tutan": 63,
-   "beklenen": 61.4
+   "beklenen": 62.2
   },
   "neden": {
    "sans": 2,
    "okuma": 7,
    "arada": 2,
-   "belirsiz": 5
+   "belirsiz": 6
   },
   "satir": [
-   "43 kuponun 28 tanesi tuttu, beklenen 27,5: beklendiği kadar.",
-   "Hepsi eşit oynansaydı 100 birimin 78 birimi dönerdi.",
-   "En iyi giden: Günün Tek Maçı (5/5).",
+   "44 kuponun 28 tanesi tuttu, beklenen 28,3: beklendiği kadar.",
+   "Hepsi eşit oynansaydı 100 birimin 76 birimi dönerdi.",
+   "En iyi giden: Maç Sonucu (7/10).",
    "En çok zorlanan: 1,5 Üst (4/10)."
   ],
   "yorum": null,
@@ -161,11 +161,11 @@
    "bas": "2026-12-28",
    "son": "2027-01-03",
    "kupon": {
-    "n": 31,
+    "n": 32,
     "tutan": 21,
-    "beklenen": 20.2,
+    "beklenen": 21.0,
     "donus": 25.08,
-    "bekleyen": 5
+    "bekleyen": 4
    },
    "tur": {
     "Sürpriz": {
@@ -176,11 +176,11 @@
      "bekleyen": 1
     },
     "Günün Tek Maçı": {
-     "n": 5,
+     "n": 6,
      "tutan": 5,
-     "beklenen": 3.9,
+     "beklenen": 4.7,
      "donus": 5.58,
-     "bekleyen": 1
+     "bekleyen": 0
     },
     "Basket": {
      "n": 3,
@@ -212,19 +212,19 @@
     }
    },
    "secim": {
-    "n": 57,
+    "n": 58,
     "tutan": 46,
-    "beklenen": 44.7
+    "beklenen": 45.5
    },
    "neden": {
     "sans": 1,
     "okuma": 4,
     "arada": 2,
-    "belirsiz": 4
+    "belirsiz": 5
    },
    "satir": [
-    "31 kuponun 21 tanesi tuttu, beklenen 20,2: beklendiği kadar.",
-    "Hepsi eşit oynansaydı 100 birimin 81 birimi dönerdi.",
+    "32 kuponun 21 tanesi tuttu, beklenen 21,0: beklendiği kadar.",
+    "Hepsi eşit oynansaydı 100 birimin 78 birimi dönerdi.",
     "En iyi giden: Maç Sonucu (6/7).",
     "En çok zorlanan: 1,5 Üst (3/7)."
    ],

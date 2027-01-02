@@ -1,5 +1,5 @@
 {
- "zaman": "2027-01-02T19:56+03:00",
+ "zaman": "2027-01-02T20:01+03:00",
  "esik": {
   "n": 20,
   "z": -2,
@@ -36,9 +36,9 @@
    "ad": "1,5 Üst"
   },
   "korner": {
-   "n": 25,
+   "n": 26,
    "tutan": 20,
-   "beklenen": 19.6,
+   "beklenen": 20.4,
    "cesit": {
     "Korner Üst": {
      "n": 15,
@@ -48,16 +48,16 @@
      "ders": null
     },
     "Korner Alt": {
-     "n": 10,
+     "n": 11,
      "tutan": 7,
-     "beklenen": 8.2,
+     "beklenen": 8.9,
      "okuma": 1,
      "ders": null
     }
    },
    "neden": {
     "okuma": 2,
-    "belirsiz": 3
+    "belirsiz": 4
    },
    "ad": "Korner"
   },
@@ -129,11 +129,11 @@
  },
  "isaret": {
   "ayrisma": {
-   "n": 12,
+   "n": 13,
    "tutan": 9,
-   "beklenen": 9.3,
-   "son_n": 12,
-   "z": -0.24,
+   "beklenen": 10.1,
+   "son_n": 13,
+   "z": -0.76,
    "dinlenme": null,
    "suphe": false,
    "ad": "Kaynaklar anlaşamıyor (piyasa ile model, kornerde kendi verimiz de, arasında 8 puan ve üstü fark)"
@@ -179,11 +179,11 @@
    "ad": "Oran 1,07 ve altı"
   },
   "dn": {
-   "n": 46,
+   "n": 47,
    "tutan": 38,
-   "beklenen": 37.0,
+   "beklenen": 37.8,
    "son_n": 40,
-   "z": -0.12,
+   "z": -0.5,
    "dinlenme": null,
    "suphe": false,
    "ad": "Nesine'nin oran vermediği seçim"
@@ -261,19 +261,34 @@
   "3423271|ÇŞ 1-X": [
    "dn"
   ],
-  "3423256|Korner 13,5 Alt": [
-   "ayrisma",
-   "dn"
-  ],
   "g3423270|İY 1,5 Üst": []
  },
  "sayim": {
   "sans": 12,
   "okuma": 17,
   "arada": 9,
-  "belirsiz": 24
+  "belirsiz": 25
  },
  "yatan": [
+  {
+   "tur": "korner",
+   "gun": "2027-01-02",
+   "kupon": "Günün Tek Maçı",
+   "kod": "3423256",
+   "m": "Brentford – Crystal Palace",
+   "l": "İngiltere Premier Lig",
+   "p": "Korner 13,5 Alt",
+   "o": "1,12",
+   "pr": 79,
+   "skor": "İY 1-2, MS 4-4, korner 8-8",
+   "karar": "belirsiz",
+   "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
+   "isaret": [
+    "ayrisma",
+    "dn"
+   ],
+   "kapanis": null
+  },
   {
    "tur": "korner",
    "gun": "2027-01-02",
@@ -1253,24 +1268,6 @@
    "skor": "İY 2-0, MS 4-0",
    "karar": "belirsiz",
    "neden": "Bu maçın ya da seçim türünün istatistiği yok, yalnızca skoru biliyoruz.",
-   "isaret": [
-    "ayrisma"
-   ],
-   "kapanis": null
-  },
-  {
-   "tur": null,
-   "gun": "2026-12-12",
-   "kupon": "Kupon 2",
-   "kod": "3373294",
-   "m": "Eyüpspor – Galatasaray",
-   "l": "Türkiye Süper Ligi",
-   "p": "İY 2,5 Alt",
-   "o": "1,10",
-   "pr": 79,
-   "skor": "İY 0-3, MS 0-4",
-   "karar": "sans",
-   "neden": "Az pozisyondan çok gol çıktı (xG 0,04–1,86 · isabetli şut 0–11).",
    "isaret": [
     "ayrisma"
    ],
