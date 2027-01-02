@@ -1,5 +1,5 @@
 {
- "zaman": "2027-01-02T05:40+03:00",
+ "zaman": "2027-01-02T06:57+03:00",
  "esik": {
   "n": 20,
   "z": -2,
@@ -94,14 +94,14 @@
    "ad": "Maç Sonucu"
   },
   "basket": {
-   "n": 4,
+   "n": 5,
    "tutan": 3,
-   "beklenen": 2.7,
+   "beklenen": 3.4,
    "cesit": {
     "Basket maç sonucu": {
-     "n": 4,
+     "n": 5,
      "tutan": 3,
-     "beklenen": 2.7,
+     "beklenen": 3.4,
      "okuma": 0,
      "ders": null
     },
@@ -121,7 +121,7 @@
     }
    },
    "neden": {
-    "belirsiz": 1
+    "belirsiz": 2
    },
    "ad": "Basket"
   }
@@ -242,12 +242,63 @@
    ]
   }
  },
- "uyari": {},
+ "uyari": {
+  "3423253|1,5 Üst": [
+   "oran",
+   "dn"
+  ],
+  "3423142|1,5 Üst": [
+   "oran",
+   "dn"
+  ],
+  "3425766|1,5 Üst": [
+   "oran",
+   "dn"
+  ],
+  "3423255|1,5 Üst": [
+   "dn"
+  ],
+  "r3423253|Korner 15,5 Alt": [
+   "oran",
+   "dn"
+  ],
+  "3423154|Korner 6,5 Üst": [
+   "oran",
+   "dn"
+  ],
+  "3423252|Korner 6,5 Üst": [
+   "dn"
+  ],
+  "r3423255|Korner 13,5 Alt": [
+   "dn"
+  ],
+  "s3423255|ÇŞ 1-2": [
+   "dn"
+  ],
+  "3423270|ÇŞ 1-X": [
+   "dn"
+  ],
+  "3423121|ÇŞ 1-X": [
+   "dn"
+  ],
+  "3423271|ÇŞ 1-X": [
+   "dn"
+  ],
+  "3423256|Korner 13,5 Alt": [
+   "ayrisma",
+   "dn"
+  ],
+  "g3423152|3,5 Üst": [],
+  "g3423270|İY 1,5 Üst": [],
+  "g3425768|Korner 10,5 Üst": [
+   "korner"
+  ]
+ },
  "sayim": {
   "sans": 12,
   "okuma": 17,
   "arada": 9,
-  "belirsiz": 20
+  "belirsiz": 21
  },
  "yatan": [
   {
@@ -281,6 +332,22 @@
    "neden": "Maçın tamamında az pozisyon üretildi (xG 1,00–0,61 · isabetli şut 2–4).",
    "isaret": [],
    "kapanis": 1.74
+  },
+  {
+   "tur": "basket",
+   "gun": "2027-01-01",
+   "kupon": "Basket Kuponu",
+   "kod": "3423722",
+   "m": "Houston – Dallas",
+   "l": "NBA",
+   "p": "MS 1 (Houston kazanır)",
+   "o": "1,08",
+   "pr": 72,
+   "skor": "İY 47-64, MS 104-114",
+   "karar": "belirsiz",
+   "neden": "Basket istatistiği henüz yorumlanmıyor.",
+   "isaret": [],
+   "kapanis": null
   },
   {
    "tur": "gol",
