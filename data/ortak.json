@@ -159,5 +159,32 @@
     "1,5 Üst Kuponu 1"
    ]
   }
+ },
+ "2027-01-02": {
+  "kupon": "d2t1",
+  "ad": "Günün Tek Maçı",
+  "zaman": "2027-01-02T06:27+03:00",
+  "oy": {
+   "sef": [
+    "0",
+    "Günün en yüksek tutma ihtimali bunda ve tek maç olduğu için tek riski var. Oran 1,12 uzun vadede kazandırmaz, o yüzden çekinceyle.",
+    "Günün Tek Maçı"
+   ],
+   "arastirmaci": [
+    "-",
+    "Oyum bu kupona ama çekincem var: Arsenal–Ipswich'te Saka'nın durumu şüpheli, Toulouse–Angers ayağı için 2 Ocak haberi bulunamadı.",
+    "Maç Sonucu Kuponu 1"
+   ],
+   "analizci": [
+    "+",
+    "Üç aday içinde tutma ihtimali en yüksek olan bu (%79,0): korner beklentisi 9,8 ile çizginin 3,7 altında, bizim veri %89,5. Güncel kadro haberi yok ve oran Nesine'de değil, dış oran.",
+    "Günün Tek Maçı"
+   ],
+   "risk": [
+    "0",
+    "İlle oynanacaksa en az kötü seçenek: tutma ihtimali %79 ile üç adayın en yükseği. Oran 1,12 riski karşılamıyor (uzun vadede yaklaşık −0,12 birim) ve Palace eksikleri doğrulanmadığı için + vermiyorum.",
+    "Günün Tek Maçı"
+   ]
+  }
  }
 }
